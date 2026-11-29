@@ -1,5 +1,5 @@
 {
-  "$schema": "../schema/business-schema.json",
+  "$schema": "../schema/site-schema.json",
   "slug": "cargo-mercantile",
   "businessName": "Cargo Mercantile",
   "trade": "Gift shop",
@@ -36,10 +36,6 @@
   "heroImage": null,
   "model3d": "gift-box",
   "model3dTrade": "retail/gift",
-  "colors": {
-    "primary": "#0E2D46",
-    "accent": "#E04529"
-  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -59,5 +55,9 @@
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
     "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
+  },
+  "theme": {
+    "primary": "#E04529",
+    "dark": "#0E2D46"
   }
 }

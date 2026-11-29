@@ -1,76 +1,112 @@
 {
-  "_howToEdit": "Each entry is matched against a mock's \"trade\" text. An entry matches if ANY of its \"match\" keywords appears as a whole word (plurals count; end a keyword with * to match word starts, e.g. \"auto*\" matches \"automotive\"). The FIRST matching entry wins, so keep specific trades ABOVE general ones (retail is near the bottom because \"shop\" appears in many trades). To add a trade: copy an entry, change category + match + texts. ctaText = the button text when a mock's JSON has no ctaText. ctaTarget = where those buttons scroll: \"quote\" (the demo form), \"services\" (the services/menu grid) or \"visit\" (address + hours in the footer). servicesTitle = heading over the services grid. formTitle = heading on the demo form.",
+  "_howToEdit": "Defaults per trade, used ONLY when a mock's JSON doesn't set that thing itself. An entry matches a mock's \"trade\" text if ANY \"match\" keyword appears as a whole word (plurals count; end with * to match word starts, e.g. \"auto*\" = automotive). FIRST match wins — keep specific trades ABOVE retail (\"shop\" is in many trades). To add a trade: copy an entry, change category + match + the texts. ctaText = main button text. ctaTarget = where buttons scroll: \"schedule\" (the booking form), \"services\", \"contact\" (footer). themePreset = a name from config/themes.json. ctaBandTitle = the 2-line headline of the bright band under the hero. bookingTitle = the 2-line heading over the booking form (line 2 is highlighted). extraField = the 4th form field (null = none). notesField = the last form field. serviceIcons = icon per service, in order (names: see MUSE.md Part 4.6).",
   "trades": [
     {
       "category": "auto",
-      "match": ["auto*", "collision", "body shop", "mechanic", "car", "tire", "tyre", "detailing", "transmission", "brake"],
-      "ctaText": "Get a repair quote",
-      "ctaTarget": "quote",
-      "servicesTitle": "What we fix",
-      "formTitle": "Get a repair quote"
+      "match": ["auto*", "collision", "body shop", "mechanic", "car", "tire", "tyre", "detailing", "transmission", "brake", "towing"],
+      "ctaText": "Schedule Estimate", "ctaTarget": "schedule",
+      "servicesTitle": "What We Fix", "formTitle": "Book Your Free Estimate",
+      "themePreset": "sky-navy",
+      "ctaBandTitle": ["Ready To Get", "Your Car Fixed?"],
+      "bookingTitle": ["Schedule Your", "Auto Estimate"],
+      "extraField": { "label": "Vehicle", "placeholder": "2020 Honda Accord" },
+      "notesField": { "label": "What happened?", "placeholder": "Rear bumper damage from a parking-lot accident…" },
+      "serviceIcons": ["wrench-screwdriver", "paint-brush", "wrench", "scale", "clipboard-check", "sparkles"]
     },
     {
       "category": "marine",
       "match": ["marine", "boat", "outboard", "yacht", "dock", "pontoon"],
-      "ctaText": "Get a quote",
-      "ctaTarget": "quote",
-      "servicesTitle": "What we do",
-      "formTitle": "Request a quote"
+      "ctaText": "Get a Quote", "ctaTarget": "schedule",
+      "servicesTitle": "What We Do", "formTitle": "Request a Quote",
+      "themePreset": "aqua-deep",
+      "ctaBandTitle": ["Ready To Get", "On The Water?"],
+      "bookingTitle": ["Book Your", "Service Visit"],
+      "extraField": { "label": "Boat / engine", "placeholder": "2019 bass boat, 90hp outboard" },
+      "notesField": { "label": "What do you need?", "placeholder": "Annual service, trailer lights, repower quote…" },
+      "serviceIcons": ["truck", "wrench-screwdriver", "bolt", "cog", "currency", "check-badge"]
     },
     {
       "category": "salon/beauty",
       "match": ["nail", "salon", "beauty", "hair", "barber", "lash", "brow", "spa", "esthetic*", "makeup", "wax*", "manicure", "pedicure"],
-      "ctaText": "Book an appointment",
-      "ctaTarget": "quote",
-      "servicesTitle": "Services",
-      "formTitle": "Book an appointment"
+      "ctaText": "Book Now", "ctaTarget": "schedule",
+      "servicesTitle": "Services", "formTitle": "Book Your Appointment",
+      "themePreset": "pink-plum",
+      "ctaBandTitle": ["Ready For", "Your Next Look?"],
+      "bookingTitle": ["Book Your", "Appointment"],
+      "extraField": { "label": "Service", "placeholder": "Gel manicure + nail art" },
+      "notesField": { "label": "Anything we should know?", "placeholder": "Inspiration, length, colours…" },
+      "serviceIcons": ["sparkles", "swatch", "heart", "star", "scissors", "face-smile"]
     },
     {
       "category": "food",
       "match": ["restaurant", "food", "coffee", "cafe", "café", "bakery", "kitchen", "grill", "bbq", "barbecue", "catering", "pizza", "diner", "bistro", "eatery", "deli", "juice", "smoothie", "dessert*", "ice cream", "taco*", "lounge", "bar"],
-      "ctaText": "See the menu",
-      "ctaTarget": "services",
-      "servicesTitle": "On the menu",
-      "formTitle": "Ask about an order"
+      "ctaText": "See the Menu", "ctaTarget": "services",
+      "servicesTitle": "On the Menu", "formTitle": "Reserve or Order",
+      "themePreset": "copper-espresso",
+      "ctaBandTitle": ["Hungry?", "Come See Us."],
+      "bookingTitle": ["Reserve", "Your Table"],
+      "extraField": { "label": "Party size", "placeholder": "4 people" },
+      "notesField": { "label": "Order or event details", "placeholder": "Catering for 30, Saturday afternoon…" },
+      "serviceIcons": ["fire", "cake", "heart", "star", "shopping-bag", "user-group"]
     },
     {
       "category": "contractor",
       "match": ["contractor", "construction", "remodel*", "roof*", "plumb*", "electric*", "hvac", "landscap*", "lawn", "painting", "painter", "handyman", "concrete", "fence", "fencing", "flooring", "pressure wash*"],
-      "ctaText": "Get a free estimate",
-      "ctaTarget": "quote",
-      "servicesTitle": "What we do",
-      "formTitle": "Get a free estimate"
+      "ctaText": "Get a Free Estimate", "ctaTarget": "schedule",
+      "servicesTitle": "What We Do", "formTitle": "Book Your Free Estimate",
+      "themePreset": "amber-charcoal",
+      "ctaBandTitle": ["Ready To Start", "Your Project?"],
+      "bookingTitle": ["Schedule Your", "Free Estimate"],
+      "extraField": { "label": "Project", "placeholder": "Kitchen remodel" },
+      "notesField": { "label": "Project details", "placeholder": "Size, timeline, anything we should know…" },
+      "serviceIcons": ["home", "wrench-screwdriver", "bolt", "paint-brush", "clipboard-check", "shield-check"]
     },
     {
       "category": "cleaning",
       "match": ["cleaning", "cleaner", "janitorial", "maid", "housekeeping"],
-      "ctaText": "Get a free estimate",
-      "ctaTarget": "quote",
-      "servicesTitle": "What we clean",
-      "formTitle": "Get a free estimate"
+      "ctaText": "Get a Free Quote", "ctaTarget": "schedule",
+      "servicesTitle": "What We Clean", "formTitle": "Book a Cleaning",
+      "themePreset": "teal-navy",
+      "ctaBandTitle": ["Ready For", "A Spotless Space?"],
+      "bookingTitle": ["Book Your", "Cleaning"],
+      "extraField": { "label": "Property", "placeholder": "3-bed home / office suite" },
+      "notesField": { "label": "Anything else?", "placeholder": "Pets, access, focus areas…" },
+      "serviceIcons": ["sparkles", "home", "building", "check-badge", "calendar", "shield-check"]
     },
     {
       "category": "fitness",
       "match": ["fitness", "gym", "personal train*", "trainer", "crossfit", "yoga", "pilates", "boxing", "martial art*"],
-      "ctaText": "Book a session",
-      "ctaTarget": "quote",
-      "servicesTitle": "Train with us",
-      "formTitle": "Book a session"
+      "ctaText": "Book a Session", "ctaTarget": "schedule",
+      "servicesTitle": "Train With Us", "formTitle": "Book Your First Session",
+      "themePreset": "red-black",
+      "ctaBandTitle": ["Ready To", "Get Moving?"],
+      "bookingTitle": ["Book Your", "First Session"],
+      "extraField": { "label": "Goal", "placeholder": "Build strength, lose 10 lbs…" },
+      "notesField": { "label": "Anything we should know?", "placeholder": "Injuries, experience, schedule…" },
+      "serviceIcons": ["bolt", "fire", "trophy", "heart", "user-group", "calendar"]
     },
     {
       "category": "retail",
       "match": ["gift", "boutique", "store", "mercantile", "retail", "shop", "market", "florist", "jewel*", "thrift", "antique*"],
-      "ctaText": "Visit us today",
-      "ctaTarget": "visit",
-      "servicesTitle": "What you'll find",
-      "formTitle": "Ask us anything"
+      "ctaText": "Visit Us Today", "ctaTarget": "contact",
+      "servicesTitle": "What You'll Find", "formTitle": "Ask Us Anything",
+      "themePreset": "orange-slate",
+      "ctaBandTitle": ["Come Find", "Something Good."],
+      "bookingTitle": ["Plan Your", "Visit"],
+      "extraField": null,
+      "notesField": { "label": "What are you looking for?", "placeholder": "A gift for…" },
+      "serviceIcons": ["gift", "shopping-bag", "tag", "heart", "sparkles", "map-pin"]
     }
   ],
   "default": {
     "category": "default",
-    "ctaText": "Contact us",
-    "ctaTarget": "quote",
-    "servicesTitle": "What we do",
-    "formTitle": "Get in touch"
+    "ctaText": "Contact Us", "ctaTarget": "schedule",
+    "servicesTitle": "What We Do", "formTitle": "Get In Touch",
+    "themePreset": "gold-navy",
+    "ctaBandTitle": ["Ready When", "You Are."],
+    "bookingTitle": ["Let's", "Talk"],
+    "extraField": null,
+    "notesField": { "label": "How can we help?", "placeholder": "Tell us what you need…" },
+    "serviceIcons": ["check-badge", "star", "sparkles", "heart", "bolt", "shield-check"]
   }
 }

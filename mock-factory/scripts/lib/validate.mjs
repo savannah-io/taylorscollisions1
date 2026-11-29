@@ -12,12 +12,18 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { normalizeHex } from './theme.mjs'
+import { resolveLocalAsset } from './validate-assets.mjs'
+import { buildSite } from './site.mjs'
+export { resolveLocalAsset }
 
 export const KNOWN_FIELDS = [
   'slug', 'businessName', 'trade', 'town', 'headline', 'subHeadline', 'phone', 'email',
   'address', 'hours', 'services', 'whyUs', 'about', 'rating', 'reviewCount', 'reviews',
   'heroImage', 'model3d', 'model3dTrade', 'colors', 'ctaText', 'logoUrl', 'imageUrls',
   'lead', '_meta', '$schema', '_comment', '_comments',
+  // Taylor's-template fields (v2)
+  'theme', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
+  'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects',
 ]
 const REQUIRED = ['slug', 'businessName', 'trade', 'town', 'headline', 'services']
 const RESERVED_SLUGS = new Set(['404', '500', 'index', 'api', 'static', 'assets', 'favicon', 'robots', 'sitemap'])
@@ -79,22 +85,6 @@ function jsonErrorWhere(raw, err) {
   return lc ? `line ${lc[1]}, column ${lc[2]}` : 'unknown position'
 }
 
-/**
- * Resolve a file path written in a JSON (heroImage / logoUrl / imageUrls) to
- * an absolute path inside the mock-factory folder. Accepts the forms Muse is
- * likely to write: "generated/x.webp", "mock-factory/generated/x.webp",
- * "./generated/x.webp", "/generated/x.webp".
- */
-export function resolveLocalAsset(rootDir, value) {
-  if (typeof value !== 'string' || !value.trim()) return { kind: 'empty' }
-  const v = value.trim()
-  if (/^(https?:)?\/\//i.test(v) || /^data:/i.test(v)) return { kind: 'url', value: v }
-  let rel = v.replace(/\\/g, '/').replace(/^\.?\//, '').replace(/^mock-factory\//, '')
-  const abs = path.resolve(rootDir, rel)
-  if (!abs.startsWith(path.resolve(rootDir) + path.sep)) return { kind: 'outside', value: v }
-  return { kind: 'file', rel, abs, exists: fs.existsSync(abs) && fs.statSync(abs).isFile() }
-}
-
 /** US-style phone → { display, tel } or a warning. */
 function parsePhone(raw) {
   const s = str(raw)
@@ -121,7 +111,7 @@ function parsePhone(raw) {
  * @param {object} p.tradeDefaults parsed config/trade-defaults.json
  * @param {object} p.site        parsed config/site.json
  */
-export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site }) {
+export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site, themesDoc, fontsDoc }) {
   const errors = [], warnings = [], tips = []
   const err = (field, message) => errors.push({ field, message })
   const warn = (field, message) => warnings.push({ field, message })
@@ -194,7 +184,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       const n = i + 1
       if (typeof s === 'string' && s.trim()) {
         warn('services', `Service #${n} ("${s.trim()}") is plain text — it was used as the name with no description. Write it as { "name": "…", "blurb": "…" }.`)
-        services.push({ name: s.trim(), blurb: null })
+        services.push({ name: s.trim(), blurb: null, icon: null })
         return
       }
       if (!s || typeof s !== 'object') { warn('services', `Service #${n} is empty or not an object — skipped.`); return }
@@ -202,7 +192,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       const blurb = str(s.blurb ?? s.description)
       if (!name) { warn('services', `Service #${n} has no "name" — skipped.`); return }
       if (!blurb) warn('services', `Service "${name}" has no "blurb" — shown without a description.`)
-      services.push({ name, blurb })
+      services.push({ name, blurb, icon: typeof s.icon === 'string' ? s.icon.trim() : null })
     })
     if (services.length < 3) {
       err('services', `"services" needs at least 3 usable services — found ${services.length}. Use the business's real services from their public pages; never invent them.`)
@@ -233,8 +223,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     if (!Array.isArray(j.reviews)) err('reviews', '"reviews" must be a list of real review texts, e.g. ["Great service…"], or [] for none.')
     else {
       j.reviews.forEach((r, i) => {
-        if (typeof r === 'string' && r.trim()) reviews.push({ text: r.trim(), author: null })
-        else if (r && typeof r === 'object' && str(r.text)) reviews.push({ text: str(r.text), author: str(r.author) })
+        if (typeof r === 'string' && r.trim()) reviews.push({ text: r.trim(), author: null, rating: null })
+        else if (r && typeof r === 'object' && str(r.text)) reviews.push({ text: str(r.text), author: str(r.author), rating: typeof r.rating === 'number' && r.rating >= 0 && r.rating <= 5 ? r.rating : null })
         else warn('reviews', `Review #${i + 1} is empty — skipped.`)
       })
       if (reviews.length > 6) { warn('reviews', `${reviews.length} reviews given; the page shows the first 6.`); reviews = reviews.slice(0, 6) }
@@ -242,7 +232,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
   }
 
   // ---- Simple optional text fields ---------------------------------------
-  for (const f of ['subHeadline', 'address', 'hours', 'about', 'ctaText', 'email', 'model3d', 'model3dTrade']) {
+  for (const f of ['subHeadline', 'address', 'about', 'ctaText', 'email', 'model3d', 'model3dTrade']) {
     if (!isBlank(j[f]) && typeof j[f] !== 'string') warn(f, `"${f}" should be text or null — it was ignored.`)
   }
   const headline = str(j.headline)
@@ -290,45 +280,6 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
   const ctaText = str(j.ctaText) || td.ctaText
   if (td.category === 'default' && trade) tip('trade', `No entry in config/trade-defaults.json matches "${trade}", so the generic CTA "${td.ctaText}" is used. Add a matching keyword there to give this trade its own default.`)
 
-  // ---- heroImage ---------------------------------------------------------
-  let heroImage = null
-  const genDir = path.join(rootDir, 'generated')
-  const autoHero = result.slug && fs.existsSync(genDir)
-    ? fs.readdirSync(genDir).find((f) => f.startsWith(`${result.slug}-hero.`) && IMAGE_EXT.has(path.extname(f).toLowerCase()))
-    : null
-  if (!isBlank(j.heroImage)) {
-    const r = resolveLocalAsset(rootDir, j.heroImage)
-    if (r.kind === 'url') warn('heroImage', `heroImage must be a file saved in generated/ (e.g. "generated/${result.slug || 'slug'}-hero.webp"), not a web link — the theme-colour hero was used.`)
-    else if (r.kind === 'outside') warn('heroImage', `heroImage "${j.heroImage}" points outside the mock-factory folder — ignored.`)
-    else if (r.kind === 'file' && !IMAGE_EXT.has(path.extname(r.rel).toLowerCase())) warn('heroImage', `heroImage must be a .webp, .jpg, .png or .avif image — got "${path.extname(r.rel)}". The theme-colour hero was used.`)
-    else if (r.kind === 'file' && !r.exists) warn('heroImage', `No image found at "${r.rel}" — the theme-colour hero was used. Save the generated image there (or set heroImage to null).`)
-    else if (r.kind === 'file') heroImage = r
-  } else if (autoHero) {
-    tip('heroImage', `Found generated/${autoHero}, but heroImage is null so it isn't used. To use it, set "heroImage": "generated/${autoHero}".`)
-  }
-
-  // ---- logoUrl / imageUrls (local files only) ------------------------------
-  let logo = null
-  if (!isBlank(j.logoUrl)) {
-    const r = resolveLocalAsset(rootDir, j.logoUrl)
-    if (r.kind === 'url') warn('logoUrl', 'logoUrl must be a file saved in generated/ (e.g. "generated/<slug>-logo.png"), not a web link — the text wordmark was used.')
-    else if (r.kind !== 'file' || !r.exists) warn('logoUrl', `No logo file found at "${j.logoUrl}" — the text wordmark was used.`)
-    else if (!LOGO_EXT.has(path.extname(r.rel).toLowerCase())) warn('logoUrl', 'logoUrl must be .png, .webp, .jpg or .svg — the text wordmark was used.')
-    else logo = r
-  }
-  const images = []
-  if (!isBlank(j.imageUrls)) {
-    if (!Array.isArray(j.imageUrls)) warn('imageUrls', '"imageUrls" should be a list of image files in generated/ — ignored.')
-    else j.imageUrls.forEach((u, i) => {
-      const r = resolveLocalAsset(rootDir, u)
-      if (r.kind === 'url') warn('imageUrls', `Image #${i + 1} is a web link — save business photos into generated/ and list those paths instead. Skipped.`)
-      else if (r.kind !== 'file' || !r.exists) warn('imageUrls', `Image #${i + 1} ("${u}") wasn't found — skipped.`)
-      else if (!IMAGE_EXT.has(path.extname(r.rel).toLowerCase())) warn('imageUrls', `Image #${i + 1} must be .webp, .jpg, .png or .avif — skipped.`)
-      else images.push(r)
-    })
-    if (images.length > 6) { warn('imageUrls', `${images.length} images; the gallery shows the first 6.`); images.length = 6 }
-  }
-
   // ---- model3d (stockpile) ---------------------------------------------------
   let model = null
   const modelId = str(j.model3d)
@@ -348,7 +299,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
 
   // ---- Taylor's data must never leak into another mock --------------------
   if (result.slug && result.slug !== 'taylors') {
-    const scan = JSON.stringify({ ...j, lead: undefined, _meta: undefined })
+    // Only fields that can reach the page are scanned (not lead/_meta/_comments).
+    const scan = JSON.stringify({ ...j, lead: undefined, _meta: undefined, _comments: undefined, _comment: undefined })
     for (const fp of TAYLORS_FINGERPRINTS) {
       if (fp.re.test(scan)) err('(content)', `This mock contains ${fp.label}. Taylor's Collision details may only appear in taylors.json — remove it.`)
     }
@@ -371,7 +323,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     phone: phone.value,
     email,
     address: str(j.address),
-    hours: str(j.hours),
+    hours: typeof j.hours === 'string' ? str(j.hours) : null,
     services,
     whyUs,
     about: str(j.about),
@@ -383,10 +335,6 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     tradeCategory: td.category,
     servicesTitle: td.servicesTitle,
     formTitle: str(j.ctaText) && td.ctaTarget === 'quote' ? str(j.ctaText) : td.formTitle,
-    heroImageSource: heroImage ? heroImage.abs : null,
-    heroImageRel: heroImage ? heroImage.rel : null,
-    logoSource: logo ? logo.abs : null,
-    imageSources: images.map((r) => r.abs),
     model: model ? {
       id: model.id, file: model.file, title: model.title, author: model.author,
       licence: model.licence, attributionRequired: model.attributionRequired !== false,
@@ -394,6 +342,11 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       view: model.view || null,
     } : null,
   }
+  // Taylor's-template site object (theme, fonts, every section's text, assets).
+  const built = buildSite(j, result.data, { rootDir, td, themesDoc, fontsDoc, warn, tip })
+  result.data.site = built.site
+  result.data.fontSpecs = built.fontSpecs
+  result.data.siteAssets = built.assets
   return result
 }
 
@@ -432,6 +385,8 @@ export function loadAll(rootDir, { only = null } = {}) {
   }
   const site = readJson('config/site.json', {})
   const tradeDefaults = readJson('config/trade-defaults.json', { trades: [] })
+  const themesDoc = readJson('config/themes.json', { presets: {} })
+  const fontsDoc = readJson('config/fonts.json', { defaults: {}, display: {}, body: {} })
   const indexFile = readJson('assets-3d/INDEX.json', { models: [] })
   const index = Array.isArray(indexFile) ? indexFile : indexFile.models ?? []
 
@@ -444,7 +399,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   const seen = new Map()
   for (const f of files) {
     const raw = fs.readFileSync(path.join(mocksDir, f), 'utf8')
-    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site })
+    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc })
     if (r.slug && seen.has(r.slug)) {
       r.errors.push({ field: 'slug', message: `The slug "${r.slug}" is already used by ${seen.get(r.slug)}. Each business needs its own slug.` })
       r.ok = false
@@ -455,7 +410,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   // Non-JSON files dropped in mocks/ by mistake.
   const strays = fs.readdirSync(mocksDir).filter((f) => !f.toLowerCase().endsWith('.json') && !f.startsWith('.') && f !== 'README.md')
   const focus = only ? results.filter((r) => r.file === path.basename(only)) : results
-  return { site, tradeDefaults, index, results, focus, strays }
+  return { site, tradeDefaults, themesDoc, fontsDoc, index, results, focus, strays }
 }
 
 /** Human-readable report. Returns { text, counts }. */

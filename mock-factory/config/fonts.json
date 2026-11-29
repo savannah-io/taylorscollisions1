@@ -1,0 +1,26 @@
+{
+  "_howToUse": "A mock picks its fonts with \"fonts\": { \"display\": \"<display font>\", \"body\": \"<body font>\" }. display = the big uppercase headings (Taylor's uses Bebas Neue). body = paragraphs, buttons, labels (Taylor's uses Inter). Only the names listed below work (they're self-hosted — no Google Fonts calls). Leaving \"fonts\" out = Bebas Neue + Inter, exactly like Taylor's. widthFactor is technical (how wide the letters are — used to size headlines so they always fit on a phone); don't change it.",
+  "defaults": { "display": "Bebas Neue", "body": "Inter" },
+  "display": {
+    "Bebas Neue":        { "package": "@fontsource/bebas-neue",        "id": "bebas-neue",        "weights": [400], "weight": 400, "fallback": "Impact, ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.40, "style": "tall condensed — Taylor's" },
+    "Anton":             { "package": "@fontsource/anton",             "id": "anton",             "weights": [400], "weight": 400, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.47, "style": "heavy condensed — bold, loud" },
+    "Oswald":            { "package": "@fontsource/oswald",            "id": "oswald",            "weights": [600, 700], "weight": 700, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.50, "style": "condensed — clean, sporty" },
+    "Barlow Condensed":  { "package": "@fontsource/barlow-condensed",  "id": "barlow-condensed",  "weights": [700, 800], "weight": 800, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.46, "style": "condensed — industrial, trades" },
+    "Archivo Black":     { "package": "@fontsource/archivo-black",     "id": "archivo-black",     "weights": [400], "weight": 400, "fallback": "Arial Black, ui-sans-serif, sans-serif", "widthFactor": 0.80, "style": "wide heavy — retail, streetwear" },
+    "Montserrat":        { "package": "@fontsource/montserrat",        "id": "montserrat",        "weights": [800], "weight": 800, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.78, "style": "geometric bold — modern, friendly" },
+    "Poppins":           { "package": "@fontsource/poppins",           "id": "poppins",           "weights": [700], "weight": 700, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.74, "style": "rounded geometric — salons, cafés" },
+    "Righteous":         { "package": "@fontsource/righteous",         "id": "righteous",         "weights": [400], "weight": 400, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.66, "style": "retro rounded — diners, lounges, fun" },
+    "Playfair Display":  { "package": "@fontsource/playfair-display",  "id": "playfair-display",  "weights": [700, 800], "weight": 700, "fallback": "Georgia, serif", "widthFactor": 0.72, "style": "elegant serif — restaurants, boutiques, beauty" },
+    "DM Serif Display":  { "package": "@fontsource/dm-serif-display",  "id": "dm-serif-display",  "weights": [400], "weight": 400, "fallback": "Georgia, serif", "widthFactor": 0.66, "style": "classic serif — spas, florists, upscale" }
+  },
+  "body": {
+    "Inter":     { "package": "@fontsource-variable/inter", "id": "inter", "variable": true, "fallback": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif", "style": "neutral — Taylor's" },
+    "DM Sans":   { "package": "@fontsource/dm-sans",   "id": "dm-sans",   "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "soft modern" },
+    "Montserrat":{ "package": "@fontsource/montserrat","id": "montserrat","weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "geometric" },
+    "Poppins":   { "package": "@fontsource/poppins",   "id": "poppins",   "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "rounded, friendly" },
+    "Lato":      { "package": "@fontsource/lato",      "id": "lato",      "weights": [400, 700, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "warm classic" },
+    "Nunito":    { "package": "@fontsource/nunito",    "id": "nunito",    "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "round, soft" },
+    "Open Sans": { "package": "@fontsource/open-sans", "id": "open-sans", "weights": [400, 500, 600, 700, 800], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "plain, very readable" },
+    "Roboto":    { "package": "@fontsource/roboto",    "id": "roboto",    "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "neutral, techy" }
+  }
+}

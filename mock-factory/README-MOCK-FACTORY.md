@@ -130,65 +130,55 @@ A batch of 10 builds in about 15 seconds locally; Vercel then takes 1–2 minute
 
 ## 4. The JSON contract
 
-The full schema is `schema/business-schema.json`. Each sample file points at it with
-`"$schema"`, so editors validate as you type. Here is a fully commented example.
-**The comments are for reading only; real JSON can't contain comments.**
+**Every mock is the Taylor's Collision homepage design, rebuilt from one JSON file.** The JSON
+sets the words, images, colours, fonts and which sections show; the code never changes per
+prospect.
+
+- **Full reference with every field:** `MUSE.md` Part 4 (page anatomy, field tables, colours,
+  fonts, logo, hero image/video, icons, sections, quick switches).
+- **Every field filled in:** `mocks/taylors.json`, which reproduces taylorscollision.com. Compare it
+  with https://boro-mocks.vercel.app/taylors/.
+- **Starter:** `mocks/_TEMPLATE.json`. Every control is present and set to `null` = default.
+- **Editor validation:** `schema/site-schema.json` (each sample points to it with `"$schema"`).
+
+**Rule for every field:** `null`/missing = smart default · `false` = hide · `[]` = none. Claims
+(`hero.stats`, `process`, `guarantee`, `rating`, `reviews`) appear only when provided, and only
+from real, sourced facts.
+
+A minimal mock needs only the core fields; everything else defaults from its trade:
 
 ```jsonc
 {
-  "$schema": "../schema/business-schema.json",   // optional; enables editor checks
+  "slug": "eclipse-studio",                 // = file name, becomes /eclipse-studio/
+  "businessName": "Eclipse Studio",
+  "trade": "Nail studio",                   // → trade defaults: buttons, theme, form fields, icons
+  "town": "Statesboro, GA",
+  "headline": "Nails that get booked, not just liked",
+  "services": [ { "name": "Acrylic Sets", "blurb": "Full sets from $45." }, … 3–6 real ones ],
 
-  // ---- REQUIRED ----
-  "slug": "eclipse-studio",          // lowercase-hyphens; = file name; becomes /eclipse-studio/
-  "businessName": "Eclipse Studio",  // exactly as the business writes it; shown as the text wordmark
-  "trade": "Nail studio",            // free text; picks the CTA default (config/trade-defaults.json)
-  "town": "Statesboro, GA",          // "City, ST". Only the state known? Use that, note it in _meta.fieldGaps
-  "headline": "Nails that get booked, not just liked",  // your copy, grounded in their words; ≤ ~45 chars reads best; last word gets the accent colour
-  "services": [                      // 3–6 of their REAL services (from their public pages). More than 6? The first 6 are shown
-    { "name": "Acrylic Sets", "blurb": "Full sets from $45; fill-ins $40." },
-    { "name": "Manicures",    "blurb": "Regular $20 · gel $35." },
-    { "name": "Pedicures",    "blurb": "Five levels, from $28 to $68." }
-  ],
-
-  // ---- OPTIONAL: null / [] = section hidden or default used. Never invented ----
-  "subHeadline": "Custom nail artistry in Statesboro.",  // null = no sub-headline
-  "phone": "(912) 555-0100",         // public BUSINESS phone → click-to-call everywhere. null = no call buttons
-  "email": "studio@example.com",     // public business email only. Never a guessed personal one
-  "address": "840 Buckhead Dr, Suite E, Statesboro, GA 30458",  // null = not shown (town still shown)
-  "hours": "Tue–Sat 9–6",            // as published. null = "Call for hours"
-  "whyUs": ["Walk-ins welcome", "Licensed techs", "Online booking"],  // 3 TRUE points; null = Boro defaults (they describe the site, not the business)
-  "about": "2–3 factual sentences from public sources.",  // null = About section hidden
-  "rating": 4.8,                     // REAL verified Google rating only (0–5). null = trust line hidden
-  "reviewCount": 37,                 // REAL count only. Shown as "37+ reviews". null = hidden
-  "reviews": [                       // REAL review text only. [] = Reviews section hidden
-    "Plain text works…",
-    { "text": "…or text with an author", "author": "Jordan P." }
-  ],
-  "heroImage": "generated/eclipse-studio-hero.webp",  // §8. null or missing file = theme-colour hero (never blocks)
-  "model3d": "nail-polish",          // a stockpile id (assets-3d/INDEX.json) that reads instantly as their trade, or null
-  "model3dTrade": "salon/beauty — nails",  // note for the tracker; not rendered
-  "colors": { "primary": "#A38EC7", "accent": "#CEA9E3" },  // their brand-ish hexes; null = Boro navy #001344 + gold #B9832D; either one alone is fine
-  "ctaText": "Book an appointment",  // null = trade default
-  "logoUrl": "generated/eclipse-studio-logo.png",  // their logo saved in generated/ (not a web link); null = text wordmark
-  "imageUrls": ["generated/eclipse-studio-1.webp"],  // THEIR business photos only, saved in generated/. Never a headshot. [] = no gallery
-
-  // ---- IGNORED BY THE PAGE (your provenance) ----
-  "lead": { "platform": "Instagram", "askerHandle": "@…", "askQuote": "…", "sourcePostUrl": "…", "postDate": "2026-09-26", "tier": 1 },
-  "_meta": { "builtFrom": ["…"], "fieldGaps": ["phone: not public — null"] }
+  // optional — the main levers:
+  "theme": "lavender-midnight",             // ONE colour setting: preset or { "primary", "dark" }
+  "fonts": { "display": "DM Serif Display", "body": "DM Sans" },
+  "logo": "generated/eclipse-studio-logo.png",
+  "hero": { "background": { "desktop": "generated/eclipse-studio-hero.webp",
+                            "mobile":  "generated/eclipse-studio-hero-mobile.webp",
+                            "video":   null, "videoMobile": null } },
+  "model3d": "nail-polish",
+  "phone": null, "address": "840 Buckhead Dr, Suite E, Statesboro, GA 30458", "hours": null
 }
 ```
 
-**Validation rules.** Errors mean the file is skipped; warnings mean it's built and
-something was ignored.
+The old flat fields still work: `colors` → `theme`, `heroImage` → `hero.background.desktop`,
+`logoUrl` → `logo`, `subHeadline` → `hero.subheadline`, `whyUs` → guarantee badges.
+
+**Validation:** errors mean the file is skipped; warnings mean it's built and something fell back.
 
 | Problem | Result |
 |---|---|
-| Not valid JSON, a required field missing, fewer than 3 services, bad slug, duplicate slug | **Error**: skipped, with a plain-English reason |
-| `rating` / `reviewCount` isn't a real number (e.g. `"4.8 stars"`) | **Error**: never guessed |
-| Leftover `REPLACE…` text copied from the template | **Error** |
-| Taylor's Collision phone, address, email or name in any mock except `taylors.json` | **Error** |
-| Misspelled field (`subheadline`) | Warning: "did you mean `subHeadline`?" |
-| Bad colour hex, missing hero/logo file, unknown or undownloaded `model3d`, a web link where a file is expected | Warning + safe fallback |
+| Not valid JSON, a required field missing, fewer than 3 services, bad or duplicate slug | **Error**: skipped, with a plain-English reason |
+| `rating` / `reviewCount` not a real number, leftover `REPLACE…`, Taylor's details in another mock | **Error** |
+| Misspelled field, including inside blocks (`hero.subHeadline`) | Warning: "did you mean `hero.subheadline`?" |
+| Unknown theme, font or icon; too-light colour; missing image/video file; video over 15 MB | Warning + safe fallback |
 
 Files starting with `_` (like `_TEMPLATE.json`) are never built.
 
@@ -196,15 +186,21 @@ Files starting with `_` (like `_TEMPLATE.json`) are never built.
 
 ## 5. What a mock page contains
 
-Top bar (text wordmark, click-to-call, CTA) → hero (hero image or theme-colour pattern,
-headline, sub-headline, Call + CTA buttons, trust line **only if** `rating` is set,
-drag-to-rotate 3D model **only if** `model3d` is set and downloaded) → services grid →
-why-us strip → about (if any) → gallery (if any) → reviews (**only if** real reviews) →
-3-step **demo** quote form → footer (phone, email, address, hours, service area, 3D
-credits, mock line) → a sticky Call / CTA bar on phones.
+Taylor's homepage, top to bottom:
 
-Without a 3D model or hero image, the desktop hero shows a glass panel listing their
-first services, town and hours. It's built only from their JSON.
+1. Top announcement bar
+2. Header (logo + menu + button)
+3. Hero: image/video background, 3-line headline, buttons, stats, desktop 3D tile
+4. Bright CTA band with the phone 3D tile
+5. Dark "how it works" (if given)
+6. **Demo** booking calendar
+7. Guarantee badges + certifications (if given)
+8. Services bento grid
+9. Reviews (if real)
+10. White footer with the mandatory mock line
+
+Sections can be reordered or hidden with `sections`. Cursor halo, sparks and ambient
+particles are switched with `effects`.
 
 ---
 
@@ -242,17 +238,20 @@ dashboard.
 
 ## 8. The Taylor's-style hero: 3D stockpile + generated hero images (Part 5B)
 
-### 8a. Hero background image (Muse generates it at mock time)
+### 8a. Hero background: image and/or video (Muse makes them at mock time)
 
-Prompt formula, word for word:
-
+Prompt formula for the image, word for word:
 > "Wide hero background for a [trade] business website, [their main service in action, e.g. 'a nail tech finishing a gel manicure, close-up hands'], dramatic lighting like a high-end auto shop site, dark rich tones with [prospect's primary color] accents, clean uncluttered space on the left third for headline text, photorealistic, no text, no logos, no signage, no people's faces in focus."
 
-- Landscape, about **1920×1080**. `.webp` preferred; `.jpg`, `.png` and `.avif` are accepted.
-  The build makes 1920px and 960px (phone) WebP versions itself.
-- Save as `generated/<slug>-hero.webp` and set `"heroImage": "generated/<slug>-hero.webp"`.
-- Never text in the image, never a fake storefront presented as theirs, never faces in focus.
-- Missing or broken image: the theme-colour hero is used. A mock never blocks on its image.
+| Slot | Spec |
+|---|---|
+| `hero.background.desktop` | Wide, ~1920×1080, `.webp`/`.jpg`/`.png` |
+| `hero.background.mobile` | Tall, ~1080×1920 (falls back to the desktop image) |
+| `hero.background.video` / `videoMobile` | `.mp4`/`.webm`, ≤15 MB, ~10 s loop, no sound. Each device downloads only its own clip; the image shows until it plays |
+
+Save the files in `generated/<slug>-…` and reference them from the JSON. Missing or broken
+files fall back to the dark theme-coloured hero, so a mock never blocks on its media. Never
+text in the image, never a fake storefront presented as theirs, never faces in focus.
 
 ### 8b. 3D stockpile (`assets-3d/`)
 
@@ -351,15 +350,32 @@ Also: `lead` and `_meta` never reach a page, and the site root lists nothing.
 
 ---
 
-## 11. CTA defaults by trade
+## 11. Defaults by trade
 
-`config/trade-defaults.json` maps `trade` text to the default CTA, where the CTA buttons
-scroll to, the services heading and the form heading. Seeded with: auto → "Get a repair
-quote", marine → "Get a quote", salon/beauty → "Book an appointment", food → "See the
-menu", contractor → "Get a free estimate", cleaning, fitness, retail → "Visit us today",
-default → "Contact us". To add a trade, copy an entry and change its `match` keywords.
-The first match wins, so put specific trades above general ones. `npm run mocks:check`
-tells you when a trade matched nothing.
+`config/trade-defaults.json` gives every trade its own defaults, used only when a mock leaves
+that field `null`:
+
+- button text and where it scrolls
+- services and form headings
+- starting colour theme
+- the CTA-band headline (Taylor's "Ready To Get / Your Car Fixed?" adapted per trade)
+- the booking form's extra field (Taylor's "Vehicle" → "Boat / engine", "Party size"…)
+- service icons
+
+| Trade | Main button | Theme preset |
+|---|---|---|
+| Auto | "Schedule Estimate" | `sky-navy` |
+| Marine | "Get a Quote" | `aqua-deep` |
+| Salon/beauty | "Book Now" | `pink-plum` |
+| Food | "See the Menu" | `copper-espresso` |
+| Contractor | "Get a Free Estimate" | `amber-charcoal` |
+| Cleaning | "Get a Free Quote" | `teal-navy` |
+| Fitness | "Book a Session" | `red-black` |
+| Retail | "Visit Us Today" | `orange-slate` |
+| Default | "Contact Us" | `gold-navy` |
+
+To add a trade, copy an entry and change its `match` keywords. The first match wins, so keep
+specific trades above `retail`.
 
 ---
 
@@ -392,11 +408,14 @@ mock-factory/
   mocks/                 one JSON per prospect (+ _TEMPLATE.json, never built)
   generated/             hero images / logos / photos Muse saves (<slug>-hero.webp …)
   assets-3d/INDEX.json   licence-checked 3D stockpile; models/<id>.glb files
-  config/site.json       baseUrl, deploy branch, Boro default colours and why-us
-  config/trade-defaults.json  CTA defaults by trade (Muse edits this)
-  schema/business-schema.json the JSON contract
+  config/themes.json     colour presets (one "theme" setting recolours a whole mock)
+  config/fonts.json      the self-hosted fonts a mock can choose
+  config/site.json       baseUrl, deploy branch, Boro defaults
+  config/trade-defaults.json  per-trade defaults: buttons, theme, form fields, icons (Muse edits this)
+  schema/site-schema.json the JSON contract (business-schema.json = Muse's original, kept for reference)
   scripts/               check · prepare · finish · batch · remove · serve · status-board · ops · stockpile-*
   MUSE.md                Muse's remote operating manual (start here)
-  src/                   the page template (Next.js 14 static export, Tailwind, react-three-fiber)
+  src/components/tc/     the template: Taylor's Collision homepage components, ported 1:1
+                         (Next.js 14 static export, Tailwind, framer-motion, react-three-fiber)
   vercel.json            build settings + noindex/CSP headers
 ```

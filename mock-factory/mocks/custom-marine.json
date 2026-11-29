@@ -1,5 +1,5 @@
 {
-  "$schema": "../schema/business-schema.json",
+  "$schema": "../schema/site-schema.json",
   "slug": "custom-marine",
   "businessName": "Custom Marine",
   "trade": "Boat dealer & marine service",
@@ -40,9 +40,6 @@
   "heroImage": null,
   "model3d": "marine-bass-boat",
   "model3dTrade": "marine/boat",
-  "colors": {
-    "primary": "#130866"
-  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -63,5 +60,9 @@
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
     "doNotSend": "Sample for the acceptance test. Before any send: confirm the phone; the lead list said (912) 682-0500 but their own site lists (912) 681-7777."
+  },
+  "theme": {
+    "primary": "#1d4ed8",
+    "dark": "#130866"
   }
 }

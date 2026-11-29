@@ -1,5 +1,5 @@
 {
-  "$schema": "../schema/business-schema.json",
+  "$schema": "../schema/site-schema.json",
   "slug": "mugsys-coffee-co",
   "businessName": "Mugsy's",
   "trade": "Coffee shop & micro café",

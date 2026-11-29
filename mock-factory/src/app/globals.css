@@ -1,263 +1,580 @@
+/* ============================================================================
+   PORTED FROM the live Taylor's Collision site (src/app/globals.css), unchanged
+   except: every sky-blue colour literal → a theme variable (--p-50…950,
+   --hero-bg, --deep-bg). With theme "sky-navy" those variables hold Taylor's
+   exact values, so the result is identical; any other theme recolours it all.
+   ========================================================================== */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Visual language ported from the Taylor's Collision homepage: Bebas display
-   type, uppercase tracking, a dark layered hero, gradient CTAs, corner-bracket
-   3D tile, grain. All colours resolve through the per-mock CSS variables. */
-
 @layer base {
+  :root {
+    --foreground-rgb: 14, 22, 38;
+    --background-rgb: 255, 255, 255;
+    --header-h: 48px;
+    --header-h-md: 64px;
+    --announce-h: 26px;
+    --announce-h-md: 32px;
+  }
+
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 76px;
+    height: 100%;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
-    background: rgb(var(--ink-deep));
   }
+
   body {
-    @apply font-body bg-white;
-    color: rgb(var(--p-950));
-    letter-spacing: -0.011em;
+    min-height: 100%;
+    color: rgb(var(--foreground-rgb));
+    background: rgb(var(--background-rgb));
     overflow-x: hidden;
+    font-family: var(--font-body), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.011em;
   }
-  ::selection { background: rgb(var(--accent) / 0.3); }
-  :focus-visible {
-    outline: 2px solid rgb(var(--accent));
-    outline-offset: 3px;
-    border-radius: 6px;
+
+  ::selection {
+    @apply bg-primary-600/25 text-primary-900;
   }
 }
 
 @layer components {
-  .wrap { @apply mx-auto w-full max-w-site px-5 sm:px-8; }
-
-  .font-display, .display {
-    font-family: theme('fontFamily.display');
-    font-weight: 400;
-    letter-spacing: 0.01em;
-    line-height: 0.88;
-    text-transform: uppercase;
-  }
-
-  .eyebrow {
-    font-weight: 650;
-    font-size: 0.7rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-  }
-
-  /* ===== Buttons ===== */
-  .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-md font-semibold uppercase whitespace-nowrap;
-    padding: 0.95rem 1.6rem;
-    font-size: 0.8rem;
-    letter-spacing: 0.12em;
-    transition: transform 220ms cubic-bezier(.2,.7,.2,1), box-shadow 220ms, background-color 220ms, border-color 220ms;
-  }
-  .btn:active { transform: translateY(0) scale(0.98); }
-  .btn-accent {
-    color: rgb(var(--on-accent));
-    background: linear-gradient(180deg, rgb(var(--a-400)) 0%, rgb(var(--accent)) 100%);
-    box-shadow: 0 14px 36px -12px rgb(var(--accent) / 0.65), inset 0 1px 0 rgb(255 255 255 / 0.28);
-  }
-  .btn-accent:hover { transform: translateY(-1px); box-shadow: 0 18px 44px -12px rgb(var(--accent) / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.28); }
-  .btn-ghost {
-    color: #fff;
-    border: 1.5px solid rgb(255 255 255 / 0.5);
-    background: rgb(255 255 255 / 0.05);
-    backdrop-filter: blur(4px);
-  }
-  .btn-ghost:hover { background: rgb(255 255 255 / 0.12); border-color: #fff; transform: translateY(-1px); }
-  .btn-ink {
-    color: #fff;
-    background: linear-gradient(180deg, rgb(var(--p-800)) 0%, rgb(var(--ink)) 100%);
-    box-shadow: 0 14px 32px -14px rgb(var(--ink) / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.12);
-  }
-  .btn-ink:hover { transform: translateY(-1px); box-shadow: 0 18px 40px -14px rgb(var(--ink) / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.12); }
-
-  /* ===== Hero ===== */
-  .hero {
+  /* ===== HERO =====
+     Locks to viewport height so stats are always visible without scrolling.
+     Desktop: 2-col grid (content left / 3D model right).
+     Mobile: stacked, model is subtler accent. */
+  .hero-section {
     position: relative;
-    isolation: isolate;
     overflow: hidden;
-    background-color: rgb(var(--ink));
-    padding-top: calc(64px + 2.75rem);
-    padding-bottom: 3.5rem;
+    background-color: rgb(var(--hero-bg));
+    min-height: 100svh;
+    padding-top: calc(var(--header-h) + var(--announce-h));
+    padding-bottom: 1.25rem;
+    display: flex;
+    align-items: flex-start;
   }
+
+  @media (min-width: 768px) {
+    .hero-section {
+      padding-top: calc(var(--header-h-md) + var(--announce-h-md) + 0.5rem);
+      padding-bottom: 2.75rem;
+      max-height: 100vh;
+    }
+  }
+  /* Desktop: vertically center hero content in the available space below the
+     fixed header. Mobile stays top-aligned. */
   @media (min-width: 1024px) {
-    .hero {
-      min-height: 100svh;
-      display: flex;
+    .hero-section {
       align-items: center;
-      padding-top: calc(72px + 2rem);
-      padding-bottom: 3rem;
     }
   }
 
-  /* Fallback background — no photo needed. Layered radial light, a fine
-     grid fading out from the headline, diagonal stripes, grain. */
-  .hero-fallback {
-    background:
-      radial-gradient(60% 55% at 85% 12%, rgb(var(--accent) / 0.26) 0%, transparent 62%),
-      radial-gradient(55% 60% at 8% 100%, rgb(var(--p-500) / 0.42) 0%, transparent 64%),
-      radial-gradient(40% 35% at 50% 45%, rgb(var(--p-700) / 0.35) 0%, transparent 70%),
-      linear-gradient(165deg, rgb(var(--ink)) 0%, rgb(var(--ink-deep)) 100%);
-  }
-  .hero-grid-lines {
-    background-image:
-      linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px);
-    background-size: 56px 56px;
-    mask-image: radial-gradient(70% 70% at 30% 40%, #000 0%, transparent 75%);
-    -webkit-mask-image: radial-gradient(70% 70% at 30% 40%, #000 0%, transparent 75%);
-  }
-  .stripes {
-    background-image: repeating-linear-gradient(-45deg, transparent, transparent 40px, rgb(255 255 255 / 0.5) 40px, rgb(255 255 255 / 0.5) 80px);
+  /* Mobile: single column stack with explicit order so 3D sits between
+     headline and CTAs. Desktop: grid-template-areas put headline + rest in
+     left column with the 3D model spanning the right column. */
+  .hero-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
   }
 
-  /* Headline sizes chosen by headline length (see Hero.jsx). */
-  .hl { font-size: var(--hl-m); }
-  @media (min-width: 1024px) { .hl { font-size: var(--hl-d); } }
-  .hl-xl { --hl-m: clamp(3.6rem, 17vw, 6.5rem); --hl-d: clamp(5.5rem, 9vw, 9.5rem); }
-  .hl-lg { --hl-m: clamp(3.1rem, 13.5vw, 5.4rem); --hl-d: clamp(4.75rem, 7.6vw, 8.25rem); }
-  .hl-md { --hl-m: clamp(2.7rem, 11vw, 4.4rem); --hl-d: clamp(4rem, 6vw, 6.75rem); }
-  .hl-sm { --hl-m: clamp(2.3rem, 9.4vw, 3.7rem); --hl-d: clamp(3.3rem, 4.9vw, 5.5rem); }
+  /* Mobile/tablet only: with the 3D model relocated off the hero, keep the
+     remaining content (eyebrow → headline → subhead → CTAs → stats) as ONE
+     cohesive group and center that group vertically in the hero. Even,
+     deliberate internal spacing — not scattered. Gated to max-width:1023px
+     so the desktop grid layout is untouched. */
+  @media (max-width: 1023px) {
+    .hero-section {
+      align-items: center;
+    }
+    .hero-grid {
+      gap: 1.25rem;
+    }
+
+    /* --- Eyebrow → centered pill that pops --- */
+    .hero-eyebrow {
+      justify-content: center;
+      padding: 0.4rem 0.95rem;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgb(var(--p-300) / 0.3);
+      backdrop-filter: blur(4px);
+      margin-bottom: 1.1rem;
+    }
+    .hero-eyebrow-dash { display: none; }
+
+    /* --- Headline: tighter as a single power unit --- */
+    .hero-headline h1 { line-height: 0.84; }
+    .hero-headline { margin-bottom: 0; }
+
+    /* --- CTAs: shrink. Compact, side-by-side, not chunky full-width. --- */
+    .hero-cta-row { justify-content: center; }
+    .hero-rest .btn-cta {
+      padding: 0.7rem 1.15rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      flex: 0 1 auto;
+    }
+
+    /* --- Stats: a touch of separation from the CTAs --- */
+    .hero-stats { margin-top: 0.25rem; }
+
+    /* --- Scroll cue pinned to the bottom of the hero --- */
+    .hero-scroll-cue {
+      position: absolute;
+      left: 50%;
+      bottom: 0.9rem;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+      color: rgb(var(--p-200) / 0.75);
+      background: none;
+      border: none;
+      cursor: pointer;
+      animation: scroll-bob 2s ease-in-out infinite;
+    }
+    .hero-scroll-label {
+      font-size: 0.58rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+    .hero-scroll-cue svg { width: 1.1rem; height: 1.1rem; }
+  }
+
+  @keyframes scroll-bob {
+    0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.7; }
+    50% { transform: translateX(-50%) translateY(5px); opacity: 1; }
+  }
+  /* Mobile order: headline → 3D model → CTAs (subhead+buttons) → stats.
+     Desktop overrides via grid-template-areas. */
+  .hero-headline { order: 1; }
+  .hero-model-wrap { order: 2; }
+  .hero-rest { order: 3; }
+  .hero-stats { order: 4; }
+
+  /* Mobile-only h1 spread + size bump — slight letter-spacing, more
+     line-height. Desktop overrides below. */
+  .hero-headline h1 {
+    letter-spacing: 0.018em;
+    line-height: 0.92;
+    font-size: clamp(3rem, 13.5vw, 6.5rem);
+  }
+  /* Mobile / tablet: per-line font sizes so each row fills the column.
+     "EXPERT" + "REPAIR" (6 chars) get a bigger size than "AUTO BODY"
+     (9 chars) — magazine-headline style where every line spans the
+     same horizontal width. Active only below the desktop breakpoint. */
+  @media (max-width: 1023px) {
+    /* Per-line sizing on mobile/tablet. EXPERT + REPAIR slightly bigger
+       than AUTO BODY so each line reads at similar visual weight without
+       dominating the hero or pushing other elements off-screen. */
+    .hero-headline h1 .hero-line-tall {
+      font-size: clamp(3rem, 16vw, 7rem);
+      /* Heavy letter-spacing so 6-char EXPERT/REPAIR fill the column width. */
+      letter-spacing: 0.22em;
+    }
+    .hero-headline h1 .hero-line-wide {
+      font-size: clamp(2.5rem, 13vw, 5.75rem);
+      /* Lighter spacing — AUTO BODY already runs wide with a space. */
+      letter-spacing: 0.08em;
+    }
+    /* Mobile: center everything in the hero column. Desktop keeps the
+       left-aligned grid layout. */
+    .hero-headline,
+    .hero-rest,
+    .hero-stats {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-rest > .flex { justify-content: center; }
+
+    /* ===== Mobile headline lockup — sculpted editorial type ===== */
+    .hl-m {
+      position: relative;
+      display: block;
+      text-align: center;
+      letter-spacing: normal;
+      padding: 0.35rem 0 0.1rem;
+    }
+    .hl-glow {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      width: 116%;
+      height: 150%;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(
+        56% 50% at 50% 50%,
+        rgb(var(--p-400) / 0.34) 0%,
+        rgb(var(--p-500) / 0.12) 42%,
+        rgb(var(--hero-bg) / 0) 72%
+      );
+      filter: blur(34px);
+      opacity: 0.6;
+      z-index: 0;
+      pointer-events: none;
+      animation: hl-breathe 6.5s ease-in-out infinite;
+    }
+    .hl-clip {
+      position: relative;
+      z-index: 1;
+      display: block;
+      overflow: hidden;
+      line-height: 0.82;
+    }
+    .hl-clip-kicker { overflow: visible; }
+    .hl-word {
+      display: block;
+      will-change: transform;
+      line-height: 0.82;
+    }
+    .hl-expert,
+    .hl-repair {
+      font-size: clamp(3.7rem, 20vw, 6.25rem);
+      letter-spacing: 0.012em;
+      line-height: 0.8;
+    }
+    .hl-expert {
+      color: #ffffff;
+      text-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+    }
+    .hl-repair {
+      color: rgb(var(--p-300));
+      text-shadow: 0 0 34px rgb(var(--p-400) / 0.5),
+        0 8px 26px rgba(0, 0, 0, 0.4);
+    }
+    .hl-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      margin: 0.4rem 0 0.34rem;
+      font-size: clamp(0.95rem, 4.6vw, 1.45rem);
+      letter-spacing: 0.42em;
+      color: rgba(255, 255, 255, 0.82);
+      white-space: nowrap;
+      will-change: transform;
+    }
+    .hl-rule {
+      flex: 0 0 auto;
+      width: clamp(1.5rem, 9vw, 3rem);
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        rgb(var(--p-300) / 0) 0%,
+        rgb(var(--p-300) / 0.85) 50%,
+        rgb(var(--p-300) / 0) 100%
+      );
+    }
+
+    /* ===== Mobile supporting line (replaces pill chips) ===== */
+    .hero-subhead-m {
+      font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+      text-transform: none;
+      font-weight: 400;
+      font-size: clamp(0.84rem, 3.7vw, 1rem);
+      line-height: 1.55;
+      letter-spacing: 0.004em;
+      color: rgba(255, 255, 255, 0.74);
+      max-width: 30rem;
+      margin: 1.15rem auto 1.45rem;
+      text-wrap: balance;
+    }
+    .hero-subhead-m strong {
+      color: rgb(var(--p-200));
+      font-weight: 600;
+    }
+
+    /* ===== Scroll cue — travelling-dot track ===== */
+    .hero-scroll-cue {
+      animation: none;
+      gap: 0.55rem;
+    }
+    .hero-scroll-label {
+      font-size: 0.6rem;
+      letter-spacing: 0.24em;
+      color: rgb(var(--p-200) / 0.85);
+    }
+    .hero-scroll-track {
+      position: relative;
+      width: 1.5px;
+      height: 2.1rem;
+      border-radius: 1px;
+      background: linear-gradient(
+        to bottom,
+        rgb(var(--p-200) / 0.45),
+        rgb(var(--p-200) / 0.04)
+      );
+      overflow: hidden;
+    }
+    .hero-scroll-dot {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      width: 4px;
+      height: 8px;
+      border-radius: 2px;
+      background: rgb(var(--p-300));
+      box-shadow: 0 0 8px rgb(var(--p-300) / 0.85);
+      transform: translate(-50%, -120%);
+      animation: scroll-dot 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+  }
+
+  @keyframes hl-breathe {
+    0%, 100% { opacity: 0.5; transform: translate(-50%, -50%) scale(1); }
+    50% { opacity: 0.75; transform: translate(-50%, -50%) scale(1.06); }
+  }
+  @keyframes scroll-dot {
+    0% { transform: translate(-50%, -120%); opacity: 0; }
+    22% { opacity: 1; }
+    78% { opacity: 1; }
+    100% { transform: translate(-50%, 200%); opacity: 0; }
+  }
   @media (min-width: 1024px) {
-    .has-model .hl-xl { --hl-d: clamp(4.75rem, 7.4vw, 8rem); }
-    .has-model .hl-lg { --hl-d: clamp(4rem, 6.2vw, 6.75rem); }
-    .has-model .hl-md { --hl-d: clamp(3.4rem, 5vw, 5.5rem); }
-    .has-model .hl-sm { --hl-d: clamp(2.9rem, 4.1vw, 4.6rem); }
+    /* Desktop: bigger headline, tighter tracking, original line-height.
+       Sized so the full hero (headline + subhead + CTAs + stats) clears
+       100svh with a small margin under the stats. */
+    .hero-headline h1 {
+      letter-spacing: 0.005em;
+      line-height: 0.86;
+      font-size: clamp(4.5rem, 8.2vw, 9rem);
+    }
+    .hero-rest > p {
+      font-size: clamp(0.95rem, 1.3vw, 1.2rem) !important;
+      margin-top: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .hero-stats .font-display {
+      font-size: clamp(1.45rem, 2.55vw, 2.2rem) !important;
+    }
+    .hero-stats .stat-label {
+      font-size: 0.72rem !important;
+    }
+    .hero-rest .btn-cta {
+      padding-top: 0.9rem;
+      padding-bottom: 0.9rem;
+      padding-left: 1.75rem;
+      padding-right: 1.75rem;
+      font-size: 0.88rem;
+    }
+    /* Pull the stats border-top closer to the buttons. */
+    .hero-stats > div {
+      margin-top: 1.1rem !important;
+      padding-top: 1rem !important;
+    }
   }
 
-  /* Hero entrance — pure CSS so the first paint never waits on JavaScript. */
-  .rise { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
-  .rise-1 { animation-delay: 0.08s; }
-  .rise-2 { animation-delay: 0.2s; }
-  .rise-3 { animation-delay: 0.32s; }
-  .rise-4 { animation-delay: 0.44s; }
-  @keyframes rise {
-    from { opacity: 0; transform: translateY(14px); }
-    to { opacity: 1; transform: none; }
+  @media (min-width: 1024px) {
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      grid-template-rows: auto auto auto;
+      grid-template-areas:
+        "headline model"
+        "rest     model"
+        "stats    model";
+      column-gap: 3rem;
+      row-gap: 0;
+      align-items: center;
+    }
+    .hero-headline { grid-area: headline; order: unset; }
+    .hero-model-wrap { grid-area: model; order: unset; align-self: center; }
+    .hero-rest { grid-area: rest; order: unset; }
+    .hero-stats { grid-area: stats; order: unset; }
   }
 
-  /* ===== 3D model tile (Taylor's hero-model) ===== */
-  .model-tile {
+  .hero-content { position: relative; z-index: 2; max-width: 38rem; }
+
+  .hero-model {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 11;
+    z-index: 2;
+    aspect-ratio: 16 / 10;
+    max-height: 30vh;
+  }
+
+  @media (min-width: 1024px) {
+    .hero-model {
+      aspect-ratio: 5 / 4;
+      max-height: 60vh;
+    }
+  }
+
+  .hero-model-inner {
+    position: absolute;
+    inset: 0;
     border-radius: 1.5rem;
     overflow: hidden;
     background:
-      radial-gradient(60% 60% at 50% 50%, rgb(var(--accent) / 0.2) 0%, transparent 62%),
-      linear-gradient(160deg, rgb(var(--p-700) / 0.22), rgb(var(--ink-deep) / 0.55));
+      radial-gradient(60% 60% at 50% 50%, rgb(var(--p-500) / 0.16) 0%, rgb(var(--p-800) / 0) 60%),
+      linear-gradient(160deg, rgb(var(--p-600) / 0.10), rgb(var(--p-900) / 0.30));
     box-shadow:
-      inset 0 0 0 1px rgb(var(--a-300) / 0.22),
-      0 30px 60px -30px rgb(var(--accent) / 0.55);
-    touch-action: none;
+      inset 0 0 0 1px rgb(var(--p-300) / 0.18),
+      0 30px 60px -30px rgb(var(--p-500) / 0.55);
   }
-  @media (min-width: 1024px) {
-    .model-tile { aspect-ratio: 5 / 4; max-height: 64vh; }
-  }
-  .bracket { position: absolute; width: 1.25rem; height: 1.25rem; pointer-events: none; z-index: 10; border-color: rgb(var(--a-300) / 0.75); }
 
-  /* ===== Cards ===== */
-  .card {
+  .hero-model-inner > iframe,
+  .hero-model-inner > div {
     position: relative;
-    background: #fff;
-    border-radius: 1.25rem;
-    box-shadow:
-      0 0 0 1px rgb(var(--p-100)),
-      0 1px 2px rgb(var(--p-900) / 0.04),
-      0 18px 40px -28px rgb(var(--p-900) / 0.35);
-    transition: transform 280ms cubic-bezier(.2,.7,.2,1), box-shadow 280ms;
-  }
-  .card:hover {
-    transform: translateY(-3px);
-    box-shadow:
-      0 0 0 1px rgb(var(--accent) / 0.55),
-      0 1px 2px rgb(var(--p-900) / 0.04),
-      0 26px 50px -26px rgb(var(--p-900) / 0.45);
-  }
-  .card-bar {
-    position: absolute; left: 1.25rem; right: 1.25rem; bottom: 0; height: 3px;
-    border-radius: 3px 3px 0 0;
-    background: rgb(var(--accent));
-    transform: scaleX(0); transform-origin: left;
-    transition: transform 320ms cubic-bezier(.2,.7,.2,1);
-  }
-  .card:hover .card-bar { transform: scaleX(1); }
-
-  /* Light section wash + grain (Taylor's services/booking backdrop) */
-  .wash {
-    background:
-      radial-gradient(50% 40% at 0% 0%, rgb(var(--p-100) / 0.8) 0%, transparent 70%),
-      radial-gradient(45% 40% at 100% 100%, rgb(var(--a-100) / 0.7) 0%, transparent 70%),
-      #fff;
+    z-index: 1;
   }
 
-  /* ===== Form fields ===== */
-  .field {
-    @apply w-full rounded-xl bg-white px-4 py-3 text-[0.95rem] outline-none;
-    color: rgb(var(--p-950));
-    box-shadow: 0 0 0 1px rgb(var(--p-200));
-    transition: box-shadow 180ms;
+  .container { @apply mx-auto px-4; }
+
+  /* Fonts */
+  .font-body, .font-sans {
+    font-family: var(--font-body), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.011em;
   }
-  .field::placeholder { color: rgb(var(--p-400)); }
-  .field:focus { box-shadow: 0 0 0 2px rgb(var(--accent)); }
-  .label {
-    @apply mb-1.5 block text-[0.7rem] font-semibold uppercase;
+  .font-display, .display-heading {
+    font-family: var(--font-display), 'Bebas Neue', 'Impact', ui-sans-serif, system-ui, sans-serif;
+    font-weight: var(--font-display-weight, 400);
+    letter-spacing: 0.005em;
+    line-height: 0.86;
+    text-transform: uppercase;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium;
+    transition: transform 220ms cubic-bezier(.2,.7,.2,1), background-color 220ms, box-shadow 220ms, border-color 220ms;
+  }
+  .btn-primary { @apply bg-primary-600 text-white hover:bg-primary-700 shadow-lg hover:shadow-xl; }
+  .btn-outline { @apply border-2 border-white/80 text-white hover:bg-white hover:text-primary-900; }
+
+  .animate-blob { animation: blob 7s infinite; }
+  .animation-delay-2000 { animation-delay: 2s; }
+  .animation-delay-4000 { animation-delay: 4s; }
+
+  .stat-label {
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.58);
+  }
+
+  .btn-cta {
+    @apply inline-flex items-center justify-center px-7 py-3.5 rounded-md font-semibold tracking-wide uppercase text-sm;
+    transition: transform 220ms cubic-bezier(.2,.7,.2,1), box-shadow 220ms, background-color 220ms;
     letter-spacing: 0.12em;
-    color: rgb(var(--primary-on-light));
   }
-  .choice {
-    @apply flex w-full items-center justify-between gap-3 rounded-xl px-4 py-3.5 text-left text-[0.95rem] font-medium;
-    color: rgb(var(--p-950));
-    box-shadow: 0 0 0 1px rgb(var(--p-200));
-    transition: box-shadow 180ms, background-color 180ms, transform 180ms;
+  .btn-cta-primary {
+    background: linear-gradient(180deg, rgb(var(--p-500)) 0%, rgb(var(--p-600)) 100%);
+    color: #fff;
+    box-shadow: 0 14px 40px -10px rgb(var(--p-500) / 0.55), inset 0 1px 0 rgba(255,255,255,0.25);
   }
-  .choice:hover { box-shadow: 0 0 0 1.5px rgb(var(--accent)); background: rgb(var(--a-50)); }
-  .choice:active { transform: scale(0.99); }
-  .choice[aria-checked="true"] { box-shadow: 0 0 0 2px rgb(var(--accent)); background: rgb(var(--a-50)); }
+  .btn-cta-primary:hover { transform: translateY(-1px); box-shadow: 0 18px 44px -10px rgb(var(--p-500) / 0.7), inset 0 1px 0 rgba(255,255,255,0.25); }
+  .btn-cta-ghost {
+    color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.55);
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(4px);
+  }
+  .btn-cta-ghost:hover { background: rgba(255,255,255,0.1); border-color: #fff; transform: translateY(-1px); }
+
+  /* ===== Header / Announcement bar ===== */
+  .announce-bar {
+    background: linear-gradient(90deg, rgb(var(--p-800)) 0%, rgb(var(--p-600)) 35%, rgb(var(--p-500)) 65%, rgb(var(--p-600)) 100%);
+    background-size: 200% 100%;
+    animation: announce-shift 18s ease-in-out infinite;
+    color: #fff;
+    box-shadow: inset 0 -1px 0 rgba(255,255,255,0.12);
+  }
+
+  .nav-link {
+    font-family: var(--font-display), 'Bebas Neue', 'Impact', sans-serif;
+    letter-spacing: 0.12em;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    color: rgb(var(--p-900));
+    position: relative;
+    padding: 0.6rem 0.2rem;
+    transition: color 200ms ease;
+  }
+  .nav-link:hover { color: rgb(var(--p-600)); }
+  .nav-link.active { color: rgb(var(--p-500)); }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: 0.25rem;
+    height: 2px;
+    background: linear-gradient(90deg, rgb(var(--p-500)), rgb(var(--p-400)));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 280ms cubic-bezier(.2,.7,.2,1);
+    border-radius: 2px;
+  }
+  .nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
 }
 
 @layer utilities {
+  .transition-default { transition: transform 200ms ease-out, opacity 200ms ease-out, color 200ms ease-out; }
+  .focus-ring { @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-600; }
+  .text-gradient { @apply text-transparent bg-clip-text bg-gradient-to-r from-primary-500 to-primary-700; }
+
+  /* SVG grain */
   .grain { position: relative; }
   .grain::after {
     content: '';
     position: absolute;
     inset: 0;
     pointer-events: none;
-    opacity: 0.05;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.9'/></svg>");
+    opacity: 0.03;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.7'/></svg>");
   }
-  .grain-light::after { mix-blend-mode: multiply; opacity: 0.035; }
-  .text-balance { text-wrap: balance; }
-  .pb-safe { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+
+  /* xs breakpoint for hero CTAs */
+  @media (min-width: 420px) {
+    .xs\:flex-row { flex-direction: row; }
+  }
 }
 
-/* Scroll reveals — CSS scroll-driven animations, no JavaScript. Browsers
-   without support simply show everything immediately. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .reveal {
-      animation: reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 35%;
-    }
-  }
+@keyframes gradient {
+  0% { background-position: 0% 50% }
+  50% { background-position: 100% 50% }
+  100% { background-position: 0% 50% }
 }
-@keyframes reveal {
-  from { opacity: 0; transform: translateY(22px); }
-  to { opacity: 1; transform: none; }
+
+@keyframes blob {
+  0%   { transform: translate(0px, 0px) scale(1); }
+  33%  { transform: translate(30px, -50px) scale(1.1); }
+  66%  { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes announce-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+
+/* ---- Additions for the mock template (not in Taylor's globals.css) ---- */
+@layer base {
+  html { scroll-padding-top: 96px; }
+}
+/* .container as computed on the live Taylor's site: 1280px max, 16px sides. */
+.container { width: 100%; max-width: 80rem; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+
+/* Optional custom cursor images (Taylor's uses its logo mark) — set per mock. */
+[data-cursor] { cursor: var(--cursor-light), auto; }
+[data-cursor] a, [data-cursor] button, [data-cursor] [role="button"], [data-cursor] select { cursor: var(--cursor-light), pointer; }
+[data-cursor] .bg-primary-600, [data-cursor] .bg-primary-700, [data-cursor] .bg-primary-800, [data-cursor] .bg-primary-900,
+[data-cursor] [class*="from-primary-"], [data-cursor] .bg-gradient-to-br, [data-cursor] .bg-gradient-to-r { cursor: var(--cursor-dark), auto; }
+[data-cursor] [class*="from-primary-"] a, [data-cursor] [class*="from-primary-"] button,
+[data-cursor] .bg-gradient-to-br a, [data-cursor] .bg-gradient-to-br button,
+[data-cursor] .bg-gradient-to-r a, [data-cursor] .bg-gradient-to-r button { cursor: var(--cursor-dark), pointer; }

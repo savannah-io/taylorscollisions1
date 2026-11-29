@@ -21,6 +21,16 @@ the code.
 - Muse operates this remotely, via GitHub only (`MUSE.md`). Any change to commands, file
   paths, check names or ops tasks must be reflected in `MUSE.md` and the README.
 
+## The template is Taylor's Collision, ported 1:1
+`src/components/tc/` is the live Taylor's homepage (`../src/app/page.tsx` and its components),
+converted to JSX with every hard-coded value read from the mock JSON. `src/app/globals.css`
+is Taylor's `globals.css` with sky-blue literals swapped for theme variables (`--p-50…950`,
+`--hero-bg`, `--deep-bg`); theme `sky-navy` reproduces it exactly. Keep markup and classes
+faithful to Taylor's — compare against https://www.taylorscollision.com at 390px and 1440px.
+Data flow: mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs`
+(assets) → `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json
+overrides), the same as the live site.
+
 ## Keep it JavaScript
 The repo-root `tsconfig.json` includes `**/*.ts(x)`, so any TypeScript file here would be
 type-checked by Taylor's production build. Write `.js`/`.jsx`/`.mjs` only.

@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
  * Step 1 of every build: validate every mocks/*.json, then turn the valid ones
- * into page data + optimised assets for Next.js.
+ * into page data + optimised assets for the Taylor's template.
  *
  *   - Bad JSON files are reported in plain words and SKIPPED. Never fatal.
- *   - Writes .mockdata/mocks.json   (what the page template renders)
+ *   - Writes .mockdata/mocks.json   (what the template renders)
  *            .mockdata/report.json  (every file's status, for finish.mjs)
- *            public/<slug>/…        (hero / logo / gallery images, as WebP)
- *            public/_models/<id>.glb (only the 3D models actually used)
+ *            public/<slug>/…         (hero image/video, logo, badges, cursor)
+ *            public/_fonts/…         (only the fonts the mocks use)
+ *            public/_models/<id>.glb (only the 3D models the mocks use)
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -15,12 +16,12 @@ import { fileURLToPath } from 'node:url'
 import { execSync } from 'node:child_process'
 import sharp from 'sharp'
 import { loadAll, formatReport } from './lib/validate.mjs'
-import { buildTheme } from './lib/theme.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const PUBLIC = path.join(ROOT, 'public')
 const DATA = path.join(ROOT, '.mockdata')
 const isTTY = process.stdout.isTTY
+const MAX_VIDEO_MB = 15
 
 export function resolveBaseUrl(site) {
   const fromVercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -33,55 +34,76 @@ function currentCommit() {
   try { return execSync('git rev-parse HEAD', { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() } catch { return null }
 }
 
-async function processHero(src, slug, warnings) {
-  const outDir = path.join(PUBLIC, slug)
-  fs.mkdirSync(outDir, { recursive: true })
-  const img = sharp(src, { failOn: 'none' }).rotate()
-  const meta = await img.metadata()
-  if (!meta.width || !meta.height) throw new Error('could not read the image')
-  if (meta.width < 1200) warnings.push({ field: 'heroImage', message: `The hero image is only ${meta.width}px wide — it will look soft on desktop. Aim for 1920×1080.` })
-  if (meta.height > meta.width) warnings.push({ field: 'heroImage', message: 'The hero image is portrait. Heroes are wide — generate it landscape (about 1920×1080).' })
-  const variants = {}
-  for (const w of [1920, 960]) {
-    const file = `hero-${w}.webp`
-    const info = await sharp(src, { failOn: 'none' }).rotate()
-      .resize({ width: w, withoutEnlargement: true })
-      .webp({ quality: w > 1000 ? 74 : 70, effort: 5 })
-      .toFile(path.join(outDir, file))
-    variants[w] = { src: `/${slug}/${file}`, width: info.width, height: info.height }
-  }
-  const { dominant } = await sharp(src, { failOn: 'none' }).resize(64).stats()
-  return {
-    src: variants[1920].src,
-    srcSmall: variants[960].src,
-    width: variants[1920].width,
-    height: variants[1920].height,
-    smallWidth: variants[960].width,
-    dominant: `rgb(${dominant.r} ${dominant.g} ${dominant.b})`,
-  }
+const dir = (slug) => { const d = path.join(PUBLIC, slug); fs.mkdirSync(d, { recursive: true }); return d }
+
+async function webp(src, dest, { width, height, quality = 74, trim = false }) {
+  let img = sharp(src, { failOn: 'none' }).rotate()
+  if (trim) img = img.trim({ threshold: 12 })
+  const info = await img.resize({ width, height, withoutEnlargement: true, fit: 'inside' }).webp({ quality, alphaQuality: 100, effort: 5 }).toFile(dest)
+  return { width: info.width, height: info.height }
 }
 
-async function processLogo(src, slug) {
-  const outDir = path.join(PUBLIC, slug)
-  fs.mkdirSync(outDir, { recursive: true })
-  if (path.extname(src).toLowerCase() === '.svg') {
-    fs.copyFileSync(src, path.join(outDir, 'logo.svg'))
-    return { src: `/${slug}/logo.svg` }
+async function processAssets(slug, a, warnings) {
+  const out = { hero: {}, logo: null, certifications: [], cursor: {} }
+  const d = () => dir(slug)
+  // Hero background — desktop (wide) + mobile (portrait). Mobile falls back to desktop.
+  if (a.hero.desktop) {
+    const m = await sharp(a.hero.desktop, { failOn: 'none' }).metadata()
+    if (m.width < 1200) warnings.push({ field: 'hero.background.desktop', message: `The desktop hero image is only ${m.width}px wide — it will look soft. Aim for 1920×1080.` })
+    const i = await webp(a.hero.desktop, path.join(d(), 'hero-desktop.webp'), { width: 1920, quality: 76 })
+    out.hero.desktop = { src: `/${slug}/hero-desktop.webp`, ...i }
   }
-  const info = await sharp(src, { failOn: 'none' }).rotate().resize({ height: 160, withoutEnlargement: true }).webp({ quality: 90, alphaQuality: 100 }).toFile(path.join(outDir, 'logo.webp'))
-  return { src: `/${slug}/logo.webp`, width: info.width, height: info.height }
-}
-
-async function processGallery(srcs, slug) {
-  const outDir = path.join(PUBLIC, slug)
-  fs.mkdirSync(outDir, { recursive: true })
-  const out = []
-  for (const [i, src] of srcs.entries()) {
-    const file = `photo-${i + 1}.webp`
-    const info = await sharp(src, { failOn: 'none' }).rotate().resize({ width: 1200, withoutEnlargement: true }).webp({ quality: 74 }).toFile(path.join(outDir, file))
-    out.push({ src: `/${slug}/${file}`, width: info.width, height: info.height })
+  const mobileSrc = a.hero.mobile || a.hero.desktop
+  if (mobileSrc) {
+    const i = await webp(mobileSrc, path.join(d(), 'hero-mobile.webp'), { width: a.hero.mobile ? 900 : 1200, quality: 72 })
+    out.hero.mobile = { src: `/${slug}/hero-mobile.webp`, ...i }
+  }
+  for (const [key, file] of [['video', 'hero.mp4'], ['videoMobile', 'hero-mobile.mp4']]) {
+    const src = a.hero[key]
+    if (!src) continue
+    const mb = fs.statSync(src).size / 1e6
+    if (mb > MAX_VIDEO_MB) { warnings.push({ field: `hero.background.${key}`, message: `The video is ${mb.toFixed(1)} MB — over ${MAX_VIDEO_MB} MB it loads too slowly on phones, so it was skipped. Export a shorter/smaller clip (720p, ~10 s, no audio).` }); continue }
+    const ext = path.extname(src).toLowerCase()
+    const name = file.replace('.mp4', ext)
+    fs.copyFileSync(src, path.join(d(), name))
+    out.hero[key] = { src: `/${slug}/${name}`, type: ext === '.webm' ? 'video/webm' : 'video/mp4' }
+  }
+  // Logo — screenshots get their plain border trimmed automatically.
+  if (a.logo) {
+    if (path.extname(a.logo).toLowerCase() === '.svg') { fs.copyFileSync(a.logo, path.join(d(), 'logo.svg')); out.logo = { src: `/${slug}/logo.svg`, width: 496, height: 111 } }
+    else { const i = await webp(a.logo, path.join(d(), 'logo.webp'), { height: 240, quality: 92, trim: true }); out.logo = { src: `/${slug}/logo.webp`, ...i } }
+  }
+  for (const [n, c] of a.certifications.entries()) {
+    const i = await webp(c.abs, path.join(d(), `cert-${n + 1}.webp`), { height: 200, quality: 88 })
+    out.certifications.push({ src: `/${slug}/cert-${n + 1}.webp`, ...i })
+  }
+  for (const k of ['light', 'dark']) if (a.cursor[k]) {
+    await sharp(a.cursor[k]).resize({ width: 32, height: 32, fit: 'inside', withoutEnlargement: true }).png().toFile(path.join(d(), `cursor-${k}.png`))
+    out.cursor[k] = `/${slug}/cursor-${k}.png`
   }
   return out
+}
+
+/** Copy only the font files a mock uses; return its @font-face CSS. */
+function fontFaces(fontSpecs, copied) {
+  const css = []
+  const face = (family, file, weight) => `@font-face{font-family:"${family}";font-style:normal;font-display:swap;font-weight:${weight};src:url(/_fonts/${file}) format("woff2");}`
+  for (const role of ['display', 'body']) {
+    const f = fontSpecs[role]
+    const pkgDir = path.join(ROOT, 'node_modules', f.package, 'files')
+    if (f.variable) {
+      const file = `${f.id}-latin-wght-normal.woff2`
+      if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
+      css.push(face(f.name, file, '100 900'))
+    } else {
+      for (const w of f.weights) {
+        const file = `${f.id}-latin-${w}-normal.woff2`
+        if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
+        css.push(face(f.name, file, w))
+      }
+    }
+  }
+  return [...new Set(css)].join('')
 }
 
 async function main() {
@@ -90,39 +112,38 @@ async function main() {
 
   fs.rmSync(PUBLIC, { recursive: true, force: true })
   fs.rmSync(DATA, { recursive: true, force: true })
-  fs.mkdirSync(PUBLIC, { recursive: true })
+  fs.mkdirSync(path.join(PUBLIC, '_fonts'), { recursive: true })
   fs.mkdirSync(DATA, { recursive: true })
+  fs.cpSync(path.join(ROOT, 'static'), path.join(PUBLIC, '_static'), { recursive: true })
 
   const mocks = []
   const modelsUsed = new Map()
+  const fontsCopied = new Set()
 
   for (const r of results) {
     if (!r.ok) continue
     const d = r.data
     try {
-      const theme = buildTheme(d.colors.primary, d.colors.accent)
-      let hero = null
-      if (d.heroImageSource) {
-        try { hero = await processHero(d.heroImageSource, d.slug, r.warnings) }
-        catch (e) { r.warnings.push({ field: 'heroImage', message: `The hero image couldn't be read (${e.message}) — the theme-colour hero was used.` }) }
-      }
-      let logo = null
-      if (d.logoSource) {
-        try { logo = await processLogo(d.logoSource, d.slug) }
-        catch (e) { r.warnings.push({ field: 'logoUrl', message: `The logo couldn't be read (${e.message}) — the text wordmark was used.` }) }
-      }
-      let gallery = []
-      if (d.imageSources.length) {
-        try { gallery = await processGallery(d.imageSources, d.slug) }
-        catch (e) { r.warnings.push({ field: 'imageUrls', message: `A photo couldn't be read (${e.message}) — the gallery was hidden.` }) }
-      }
+      let files = { hero: {}, logo: null, certifications: [], cursor: {} }
+      try { files = await processAssets(d.slug, d.siteAssets, r.warnings) }
+      catch (e) { r.warnings.push({ field: '(images)', message: `An image couldn't be read (${e.message}) — fallbacks were used.` }) }
       let model = null
-      if (d.model) {
-        modelsUsed.set(d.model.id, d.model.file)
-        model = { ...d.model, src: `/_models/${d.model.id}.glb` }
-      }
-      const { heroImageSource, heroImageRel, logoSource, imageSources, ...rest } = d
-      mocks.push({ ...rest, theme, hero, logo, gallery, model })
+      if (d.model) { modelsUsed.set(d.model.id, d.model.file); model = { ...d.model, src: `/_models/${d.model.id}.glb` } }
+      const { siteAssets, fontSpecs, site: s, ...core } = d
+      const fontCss = fontFaces(fontSpecs, fontsCopied)
+      const certs = (s.guarantee?.certifications || []).map((c, i) => ({ ...c, ...(files.certifications[i] || {}) })).filter((c) => c.src)
+      mocks.push({
+        ...core,
+        model,
+        site: {
+          ...s,
+          logo: files.logo ? { ...files.logo, alt: s.logoAlt } : null,
+          hero: { ...s.hero, background: files.hero },
+          guarantee: s.guarantee ? { ...s.guarantee, certifications: certs } : null,
+          cursor: files.cursor.light || files.cursor.dark ? files.cursor : null,
+          fontCss,
+        },
+      })
     } catch (e) {
       r.ok = false
       r.errors.push({ field: '(build)', message: `Unexpected problem while preparing this mock: ${e.message}` })

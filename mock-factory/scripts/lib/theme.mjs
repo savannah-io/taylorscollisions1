@@ -161,3 +161,96 @@ export function buildTheme(primaryHex, accentHex) {
     },
   }
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SITE THEME (Taylor's-template). One setting → every colour on the page.
+//   "theme": "<preset>"  |  { "primary": "#hex", "dark": "#hex" }  |  { "preset": "<name>", ... overrides }
+// The palette follows the lightness curve of Taylor's sky-blue scale, so any
+// brand colour behaves like Taylor's (white text on buttons stays readable).
+// The darkest steps blend toward `dark`, so "blue + black" really reads black.
+// ─────────────────────────────────────────────────────────────────────────────
+const SKY = { 50: '#f0f9ff', 100: '#e0f2fe', 200: '#bae6fd', 300: '#7dd3fc', 400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1', 800: '#075985', 900: '#0c4a6e', 950: '#082f49' }
+const SKY_LCH = Object.fromEntries(Object.entries(SKY).map(([k, v]) => [k, rgbToOklch(hexToRgb(v))]))
+const DARK_MIX = { 800: 0.25, 900: 0.5, 950: 0.7 }
+
+const lchToLab = ({ L, C, h }) => ({ L, a: C * Math.cos(h), b: C * Math.sin(h) })
+const labToLch = ({ L, a, b }) => ({ L, C: Math.hypot(a, b), h: Math.atan2(b, a) })
+function mixRgb(rgbA, rgbB, t) {
+  const A = lchToLab(rgbToOklch(rgbA)), B = lchToLab(rgbToOklch(rgbB))
+  return oklchToRgb(labToLch({ L: A.L + (B.L - A.L) * t, a: A.a + (B.a - A.a) * t, b: A.b + (B.b - A.b) * t }))
+}
+const shiftHue = (rgb, deg, L) => { const c = rgbToOklch(rgb); return oklchToRgb({ L: L ?? c.L, C: c.C, h: c.h + (deg * Math.PI) / 180 }) }
+
+/** Resolve a theme spec into exact colours. Never throws; problems → warnings. */
+export function resolveSiteTheme(spec, themesDoc) {
+  const warnings = []
+  const presets = themesDoc?.presets ?? {}
+  const fallbackName = themesDoc?.default && presets[themesDoc.default] ? themesDoc.default : Object.keys(presets)[0]
+  let base = null, name = null
+  if (spec === undefined || spec === null || spec === '') {
+    name = fallbackName; base = presets[name]
+  } else if (typeof spec === 'string') {
+    if (presets[spec]) { name = spec; base = presets[spec] }
+    else { warnings.push(`theme "${spec}" isn't a preset in config/themes.json (presets: ${Object.keys(presets).join(', ')}) — "${fallbackName}" was used.`); name = fallbackName; base = presets[name] }
+  } else if (typeof spec === 'object' && !Array.isArray(spec)) {
+    if (spec.preset) {
+      if (presets[spec.preset]) { name = spec.preset; base = { ...presets[spec.preset] } }
+      else warnings.push(`theme.preset "${spec.preset}" isn't in config/themes.json — using the colours given.`)
+    }
+    base = { ...(base || {}), ...(spec.primary ? { primary: spec.primary, palette: undefined, beams: undefined } : {}), ...(spec.dark ? { dark: spec.dark, deep: undefined } : {}) }
+    name = name ? `${name} (customised)` : 'custom'
+  } else {
+    warnings.push('theme must be a preset name like "blue-black" or { "primary": "#hex", "dark": "#hex" } — the default was used.')
+    name = fallbackName; base = presets[name]
+  }
+  let primary = normalizeHex(base?.primary)
+  let dark = normalizeHex(base?.dark)
+  if (!primary) { warnings.push(`theme primary "${base?.primary}" isn't a hex colour like "#0ea5e9" — the default primary was used.`); primary = presets[fallbackName].primary; }
+  if (!dark) { warnings.push(`theme dark "${base?.dark}" isn't a hex colour like "#0c1830" — the default dark was used.`); dark = presets[fallbackName].dark }
+
+  const palette = {}
+  if (base?.palette && Object.keys(base.palette).length === 11) {
+    for (const s of STEPS) palette[s] = hexToRgb(normalizeHex(base.palette[s]))
+  } else {
+    // Step 500 = the exact brand colour. Lighter/darker steps follow the
+    // shape of Taylor's sky scale, re-anchored on the brand colour's lightness.
+    const p = rgbToOklch(hexToRgb(primary))
+    const darkRgb = hexToRgb(dark)
+    const L50 = SKY_LCH[50].L, L500 = SKY_LCH[500].L, L950 = SKY_LCH[950].L
+    for (const s of STEPS) {
+      const ref = SKY_LCH[s]
+      let L
+      if (s === 500) L = p.L
+      else if (ref.L > L500) L = p.L + ((ref.L - L500) / (L50 - L500)) * (Math.max(L50, p.L + 0.05) - p.L)
+      else L = p.L - ((L500 - ref.L) / (L500 - L950)) * (p.L - Math.min(L950, p.L - 0.1))
+      const C = s === 500 ? p.C : p.C * Math.min(1.15, ref.C / SKY_LCH[500].C)
+      let rgb = s === 500 ? hexToRgb(primary) : oklchToRgb({ L, C, h: p.h })
+      if (DARK_MIX[s]) rgb = mixRgb(rgb, darkRgb, DARK_MIX[s])
+      palette[s] = rgb
+    }
+    if (contrast(palette[500], [1, 1, 1]) < 2.2) warnings.push(`theme primary ${primary} is very light — white button text on it will be hard to read. Pick a deeper shade of their colour.`)
+  }
+  let darkRgb = hexToRgb(dark)
+  // The dark colour carries the hero/dark bands under white text — keep it dark.
+  const dl = rgbToOklch(darkRgb)
+  if (dl.L > 0.32) {
+    warnings.push(`theme dark ${dark} is too light for the hero background (white text must stay readable) — it was deepened automatically. Pick a navy/black/charcoal to control it exactly.`)
+    darkRgb = oklchToRgb({ L: 0.2, C: Math.min(dl.C, 0.08), h: dl.h })
+  }
+  const deepRgb = base?.deep && normalizeHex(base.deep) ? hexToRgb(normalizeHex(base.deep)) : mixRgb(darkRgb, [0, 0, 0], 0.35)
+  const beams = Array.isArray(base?.beams) && base.beams.length === 3
+    ? base.beams.map((h) => hexToRgb(normalizeHex(h)))
+    : [shiftHue(palette[400], -20, 0.8), palette[500], shiftHue(palette[400], -50, 0.78)]
+
+  const cssVars = { '--hero-bg': triplet(darkRgb), '--deep-bg': triplet(deepRgb) }
+  for (const s of STEPS) cssVars[`--p-${s}`] = triplet(palette[s])
+  const hex = (rgb) => toHex(rgb)
+  return {
+    name, warnings, cssVars,
+    colors: {
+      primary: hex(palette[500]), dark: hex(darkRgb), deep: hex(deepRgb),
+      ...Object.fromEntries(STEPS.map((s) => [`p${s}`, hex(palette[s])])),
+      beams: beams.map(hex),
+    },
+  }
+}

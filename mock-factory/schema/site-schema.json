@@ -1,0 +1,1385 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "boro-websites/site-schema.json",
+  "title": "Boro Websites mock — the Taylor's Collision design, driven by one JSON",
+  "description": "One file per prospect: mock-factory/mocks/<slug>.json. Every mock uses Taylor's Collision's homepage design; this file sets the words, images, colours, fonts and sections. Rule: null (or missing) = use the default; false = hide that thing; [] = none. Claims (stats, process, guarantee, reviews, rating) only from real, verified sources. Full guide: mock-factory/MUSE.md Part 4.",
+  "type": "object",
+  "required": [
+    "slug",
+    "businessName",
+    "trade",
+    "town",
+    "services"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "headline"
+      ]
+    },
+    {
+      "properties": {
+        "hero": {
+          "required": [
+            "headline"
+          ]
+        }
+      },
+      "required": [
+        "hero"
+      ]
+    }
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Lowercase business name with hyphens. = file name. Becomes the link /<slug>/."
+    },
+    "businessName": {
+      "type": "string",
+      "description": "Exactly as the business writes it. Shown as the text logo when there's no logo image."
+    },
+    "trade": {
+      "type": "string",
+      "description": "e.g. \"Nail studio\". Picks the trade defaults (button text, theme preset, form fields, icons) from config/trade-defaults.json."
+    },
+    "town": {
+      "type": "string",
+      "description": "\"City, ST\"."
+    },
+    "headline": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "A short sentence — split into Taylor's 3-line hero lockup automatically. Use hero.headline to control the lines."
+    },
+    "subHeadline": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Legacy name for hero.subheadline."
+    },
+    "theme": {
+      "description": "ONE setting for every colour. A preset name, or { primary, dark }, or { preset, primary?, dark? }. null = the trade's default preset.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "enum": [
+            "sky-navy",
+            "blue-black",
+            "royal-navy",
+            "aqua-deep",
+            "teal-navy",
+            "emerald-forest",
+            "lime-black",
+            "gold-navy",
+            "amber-charcoal",
+            "orange-slate",
+            "red-black",
+            "crimson-charcoal",
+            "copper-espresso",
+            "pink-plum",
+            "lavender-midnight",
+            "purple-black",
+            "slate-black"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "preset": {
+              "type": "string",
+              "enum": [
+                "sky-navy",
+                "blue-black",
+                "royal-navy",
+                "aqua-deep",
+                "teal-navy",
+                "emerald-forest",
+                "lime-black",
+                "gold-navy",
+                "amber-charcoal",
+                "orange-slate",
+                "red-black",
+                "crimson-charcoal",
+                "copper-espresso",
+                "pink-plum",
+                "lavender-midnight",
+                "purple-black",
+                "slate-black"
+              ]
+            },
+            "primary": {
+              "type": "string",
+              "pattern": "^#?[0-9A-Fa-f]{6}$",
+              "description": "Bright brand colour: buttons, highlights, glows."
+            },
+            "dark": {
+              "type": "string",
+              "pattern": "^#?[0-9A-Fa-f]{6}$",
+              "description": "Deep background colour: hero + dark bands. Must be dark (navy/black/charcoal)."
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "fonts": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "null = Bebas Neue + Inter (Taylor's).",
+      "properties": {
+        "display": {
+          "type": "string",
+          "enum": [
+            "Bebas Neue",
+            "Anton",
+            "Oswald",
+            "Barlow Condensed",
+            "Archivo Black",
+            "Montserrat",
+            "Poppins",
+            "Righteous",
+            "Playfair Display",
+            "DM Serif Display"
+          ],
+          "description": "Big uppercase headings."
+        },
+        "body": {
+          "type": "string",
+          "enum": [
+            "Inter",
+            "DM Sans",
+            "Montserrat",
+            "Poppins",
+            "Lato",
+            "Nunito",
+            "Open Sans",
+            "Roboto"
+          ],
+          "description": "Paragraphs, buttons, labels."
+        }
+      },
+      "additionalProperties": false
+    },
+    "logo": {
+      "description": "Their logo (screenshot it, save to generated/<slug>-logo.png — plain borders are trimmed automatically). null = text wordmark.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "src": {
+              "type": "string"
+            },
+            "alt": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "phone": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Public BUSINESS phone. Click-to-call everywhere. null = no call buttons."
+    },
+    "email": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Public business email only."
+    },
+    "address": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Street, City, ST ZIP — the first comma splits it onto two lines in the footer."
+    },
+    "hours": {
+      "description": "A plain string (\"Mon–Fri 9–6\") or a table for the footer.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "days": {
+                "type": "string"
+              },
+              "time": {
+                "type": "string"
+              },
+              "closed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "days",
+              "time"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "about": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "2–3 factual sentences — used in the footer brand column."
+    },
+    "ctaText": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Main button text. null = trade default."
+    },
+    "announcement": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "hours": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Short hours for the top bar, e.g. \"Mon–Fri · 8:30 AM – 6:00 PM\"."
+        },
+        "mobilePill": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Small pill on the phone top bar, e.g. \"Free Estimates\" — only if true for them."
+        },
+        "showAddress": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nav": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Top menu. null = Home / Services / Reviews (if any) / Contact.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "target": {
+            "description": "Where it goes: \"schedule\" (booking form), \"services\", \"reviews\", \"contact\" (footer), \"top\", \"call\" (phone), or a full https:// link.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "label",
+          "target"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "navCta": {
+      "description": "A button. null = default, false = hidden, a string = just the label, or { label, target }.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "boolean",
+          "const": false
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "target": {
+              "description": "Where it goes: \"schedule\" (booking form), \"services\", \"reviews\", \"contact\" (footer), \"top\", \"call\" (phone), or a full https:// link.",
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "hero": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "description": "Hero media. Files in generated/. Mobile falls back to desktop. All null = dark theme hero.",
+          "properties": {
+            "desktop": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Wide image, ~1920×1080 (.webp/.jpg/.png). Path to a file you saved in generated/ (e.g. \"generated/<slug>-hero.webp\"). Never a web link."
+            },
+            "mobile": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Tall image, ~1080×1920. Path to a file you saved in generated/ (e.g. \"generated/<slug>-hero.webp\"). Never a web link."
+            },
+            "video": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Desktop .mp4/.webm, ≤15 MB, no sound, ~10 s loop. Shown over the desktop image. Path to a file you saved in generated/ (e.g. \"generated/<slug>-hero.webp\"). Never a web link."
+            },
+            "videoMobile": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Phone .mp4/.webm, portrait, ≤15 MB. Path to a file you saved in generated/ (e.g. \"generated/<slug>-hero.webp\"). Never a web link."
+            }
+          }
+        },
+        "eyebrow": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Small line above the headline, e.g. \"Duluth, Georgia · Since 2010\". null = \"<town> · <trade>\"."
+        },
+        "headline": {
+          "description": "1–3 lines. 3 lines = white / small spaced kicker / accent colour. 2 lines = white / accent.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 3
+            }
+          ]
+        },
+        "tagline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Desktop-only short line under the headline, e.g. \"Lifetime warranty · Free estimates\"."
+        },
+        "subheadline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Sentence under the headline (phones; desktop too when no tagline). Wrap words in **double stars** to highlight them."
+        },
+        "primaryCta": {
+          "description": "A button. null = default, false = hidden, a string = just the label, or { label, target }.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "boolean",
+              "const": false
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "target": {
+                  "description": "Where it goes: \"schedule\" (booking form), \"services\", \"reviews\", \"contact\" (footer), \"top\", \"call\" (phone), or a full https:// link.",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "secondaryCta": {
+          "description": "A button. null = default, false = hidden, a string = just the label, or { label, target }.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "boolean",
+              "const": false
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "target": {
+                  "description": "Where it goes: \"schedule\" (booking form), \"services\", \"reviews\", \"contact\" (footer), \"top\", \"call\" (phone), or a full https:// link.",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "stats": {
+          "type": "array",
+          "maxItems": 4,
+          "description": "Up to 4 REAL numbers under the buttons. [] = derived from a real rating, or hidden.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value",
+              "label"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "scrollCue": {
+          "description": "Phone scroll hint text. null = \"See More\", false = hidden.",
+          "type": [
+            "string",
+            "null",
+            "boolean"
+          ]
+        }
+      }
+    },
+    "ctaBand": {
+      "description": "Bright band under the hero (holds the phone 3D tile). false = hidden.",
+      "anyOf": [
+        {
+          "type": "boolean",
+          "const": false
+        },
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kicker": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "title": {
+              "description": "1 line, or 2 lines [\"first\", \"second\"] — the second is highlighted.",
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 2
+                }
+              ]
+            },
+            "callLabel": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "bookLabel": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "process": {
+      "description": "Dark 'how it works' section. CLAIMS — real facts only. null = hidden.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "description": "1 line, or 2 lines [\"first\", \"second\"] — the second is highlighted.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 2
+            }
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "body": {
+                "type": "string"
+              },
+              "icon": {
+                "type": "string",
+                "enum": [
+                  "wrench-screwdriver",
+                  "wrench",
+                  "paint-brush",
+                  "scale",
+                  "clipboard-check",
+                  "sparkles",
+                  "truck",
+                  "bolt",
+                  "cog",
+                  "currency",
+                  "check-badge",
+                  "swatch",
+                  "heart",
+                  "star",
+                  "scissors",
+                  "face-smile",
+                  "fire",
+                  "cake",
+                  "shopping-bag",
+                  "user-group",
+                  "home",
+                  "shield-check",
+                  "building",
+                  "calendar",
+                  "trophy",
+                  "gift",
+                  "tag",
+                  "map-pin",
+                  "phone",
+                  "key",
+                  "clock",
+                  "camera",
+                  "chat",
+                  "sun",
+                  "beaker",
+                  "musical-note",
+                  "globe",
+                  "rocket",
+                  "hand-thumb-up"
+                ]
+              }
+            },
+            "required": [
+              "title"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "numbersTitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "numbers": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "sub": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value",
+              "label"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "promisesTitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "promises": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "booking": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "description": "The DEMO calendar form (never sends anything).",
+      "properties": {
+        "eyebrow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "description": "1 line, or 2 lines [\"first\", \"second\"] — the second is highlighted.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 2
+            }
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cardTitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cardSubtitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "closedDays": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          },
+          "description": "Weekdays greyed out: 0=Sun … 6=Sat."
+        },
+        "closedNote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "e.g. \"Closed weekends\"."
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "times": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "times"
+            ]
+          }
+        },
+        "extraField": {
+          "description": "4th field. null = trade default, false = none.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "boolean",
+              "const": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "placeholder": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "notesField": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "placeholder": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "submitLabel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "footnote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "guarantee": {
+      "description": "Badges + certification logos band. CLAIMS — real only. null = hidden.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "badges": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "image": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              },
+              "href": {
+                "type": "string",
+                "pattern": "^https://"
+              }
+            },
+            "required": [
+              "image"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "minItems": 3,
+      "description": "3–6 REAL services. First one is the big featured card.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "blurb": {
+            "type": "string"
+          },
+          "icon": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "wrench-screwdriver",
+              "wrench",
+              "paint-brush",
+              "scale",
+              "clipboard-check",
+              "sparkles",
+              "truck",
+              "bolt",
+              "cog",
+              "currency",
+              "check-badge",
+              "swatch",
+              "heart",
+              "star",
+              "scissors",
+              "face-smile",
+              "fire",
+              "cake",
+              "shopping-bag",
+              "user-group",
+              "home",
+              "shield-check",
+              "building",
+              "calendar",
+              "trophy",
+              "gift",
+              "tag",
+              "map-pin",
+              "phone",
+              "key",
+              "clock",
+              "camera",
+              "chat",
+              "sun",
+              "beaker",
+              "musical-note",
+              "globe",
+              "rocket",
+              "hand-thumb-up",
+              null
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "blurb"
+        ]
+      }
+    },
+    "servicesSection": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "featuredLabel": {
+          "type": [
+            "string",
+            "null",
+            "boolean"
+          ]
+        },
+        "button": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "href": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "rating": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 5,
+      "description": "REAL verified Google rating only."
+    },
+    "reviewCount": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "REAL count only."
+    },
+    "reviewsSource": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "google",
+        null
+      ],
+      "description": "\"google\" shows the Google badge + 'Verified Customer'."
+    },
+    "reviews": {
+      "type": "array",
+      "description": "REAL review text only. [] = section hidden.",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "author": {
+                "type": "string"
+              },
+              "rating": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 5
+              }
+            },
+            "required": [
+              "text"
+            ]
+          }
+        ]
+      }
+    },
+    "reviewsSection": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "badge": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "description": "1 line, or 2 lines [\"first\", \"second\"] — the second is highlighted.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 2
+            }
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "button": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "href": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "footer": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kicker": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "button": {
+          "description": "A button. null = default, false = hidden, a string = just the label, or { label, target }.",
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "boolean",
+              "const": false
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "target": {
+                  "description": "Where it goes: \"schedule\" (booking form), \"services\", \"reviews\", \"contact\" (footer), \"top\", \"call\" (phone), or a full https:// link.",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "about": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extraLink": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "href": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "social": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Real profile links only.",
+      "properties": {
+        "instagram": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "facebook": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "tiktok": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "youtube": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "x": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "linkedin": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "google": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "yelp": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Order + visibility. null = hero, ctaBand, process, booking, guarantee, services, reviews.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "hero",
+          "ctaBand",
+          "process",
+          "booking",
+          "guarantee",
+          "services",
+          "reviews"
+        ]
+      }
+    },
+    "effects": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cursorHalo": {
+          "type": "boolean"
+        },
+        "cursorSparks": {
+          "type": "boolean"
+        },
+        "ambientField": {
+          "type": "boolean"
+        },
+        "cursor": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "light": {
+              "type": "string"
+            },
+            "dark": {
+              "type": "string"
+            }
+          },
+          "description": "Optional custom cursor PNGs (≤32px) in generated/."
+        }
+      }
+    },
+    "model3d": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "A 3D stockpile id from assets-3d/INDEX.json that reads instantly as their trade, or null."
+    },
+    "model3dTrade": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "colors": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "LEGACY — use theme. Still accepted."
+    },
+    "heroImage": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "LEGACY — use hero.background.desktop."
+    },
+    "logoUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "LEGACY — use logo."
+    },
+    "imageUrls": {
+      "type": "array",
+      "description": "Not shown by this design."
+    },
+    "whyUs": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "LEGACY — becomes the guarantee badges when 'guarantee' is not set."
+    },
+    "lead": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Provenance (platform, handles, quote, post URL, postDate, tier). Never shown on the page — but public on GitHub."
+    },
+    "_meta": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "builtFrom": {
+          "type": "array"
+        },
+        "fieldGaps": {
+          "type": "array"
+        },
+        "doNotSend": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "_comments": {
+      "type": "object"
+    }
+  }
+}

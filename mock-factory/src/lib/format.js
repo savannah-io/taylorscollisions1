@@ -18,11 +18,9 @@ export function splitLastWord(text) {
   return i === -1 ? ['', t] : [t.slice(0, i), t.slice(i + 1)]
 }
 
-/** One-letter SVG favicon in the mock's own colours. */
-export function faviconDataUri(name, theme) {
+/** One-letter SVG favicon in the mock's own theme colour. */
+export function faviconDataUri(name, colors) {
   const letter = (name.match(/[A-Za-z0-9]/)?.[0] || '•').toUpperCase()
-  const bg = theme.swatch.accent
-  const fg = theme.swatch.onAccent
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${bg}"/><text x="32" y="45" font-family="Impact,Arial Narrow,sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="${fg}">${letter}</text></svg>`
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="${colors.p500}"/><text x="32" y="45" font-family="Impact,Arial Narrow,sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">${letter}</text></svg>`
   return `data:image/svg+xml,${encodeURIComponent(svg)}`
 }

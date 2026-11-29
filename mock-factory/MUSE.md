@@ -11,6 +11,7 @@ You never need a terminal, a local copy of the code, or a Vercel login.
 | Status board (start here every session) | Pinned issue **#8 "📋 Mock factory — live status"**: https://github.com/savannah-io/taylorscollisions1/issues/8 |
 | One-call operations | Workflow **"Mock factory — ops"**: https://github.com/savannah-io/taylorscollisions1/actions/workflows/mock-factory-ops.yml |
 | Live link list / live detail | https://boro-mocks.vercel.app/_links.txt · https://boro-mocks.vercel.app/_report.json |
+| Design | Every mock is the **Taylor's Collision homepage design**, generated from its JSON: see https://boro-mocks.vercel.app/taylors/ |
 | This manual | `mock-factory/MUSE.md` (always read the copy on `main`) |
 
 ## Contents
@@ -18,7 +19,7 @@ You never need a terminal, a local copy of the code, or a Vercel login.
 - Part 1 — Add these rules to your own standing instructions
 - Part 2 — How the system works
 - Part 3 — Mock a lead: the procedure
-- Part 4 — Every file you may change, and exactly how
+- Part 4 — Everything you can change (colours, fonts, logo, hero image/video, every text, sections) + quick switches
 - Part 5 — 3D models: find, check, add, use
 - Part 6 — Pre-send checklist + sending
 - Part 7 — The GitHub API calls
@@ -46,6 +47,10 @@ status board and Tracker first), a lead Ju told me to skip, or a lead that has s
 WHERE. GitHub repo savannah-io/taylorscollisions1, branch main, folder mock-factory/.
 Pushing a file to main = publishing it. Live: https://boro-mocks.vercel.app/<slug>/.
 Every session starts by reading pinned issue #8 "📋 Mock factory — live status".
+
+LOOK. Every mock is the Taylor's Collision homepage design. I control it only through the
+mock's JSON: theme (one colour setting), fonts, logo (screenshot), hero image/video
+(desktop + mobile), every text, which sections show. Never HTML, never code.
 
 WHAT I MAY CHANGE. Only mock-factory/mocks/, mock-factory/generated/, mock-factory/config/,
 and the "view" field of a model in mock-factory/assets-3d/INDEX.json. Stockpile additions and
@@ -84,8 +89,9 @@ live", I tell Ju; I don't touch code.
 - **There's no database server: the JSON files are the database.** Each prospect is one row,
   a file at `mock-factory/mocks/<slug>.json`. GitHub stores the files and keeps the history.
 - **Pushing to `main` is deploying.** When a file changes on `main`, Vercel automatically
-  rebuilds the site (1–3 minutes). Every valid JSON becomes a full mock homepage, with the
-  drag-to-rotate 3D model, hero image, services, demo form and so on. A file that's removed
+  rebuilds the site (1–3 minutes). Every valid JSON becomes a full mock homepage in the
+  **Taylor's Collision design**: hero image or video, the drag-to-rotate 3D model, services,
+  demo booking calendar, reviews and so on. These are generated pages, never hand-edited HTML. A file that's removed
   is taken down on the same rebuild.
 - **The checks tell you what happened.** About 30 s after a push, **"Validate mock JSON"**
   goes ✓/✗. Once the change is live, **"Live status"** goes ✓, and the status board updates.
@@ -112,7 +118,7 @@ every other mock stays live.
 - Is it a **Tier 1 / direct ask** (the business publicly asked for a website, designer or
   developer)? If not, stop.
 - Is it **already mocked**? Look for its business name on the status board (#8) and in the
-  Tracker. If a mock exists, update it (Part 9 · Edit) rather than creating a second one.
+  Tracker. If a mock exists, update it (Part 4.12) rather than creating a second one.
 
 ### Step 1 — Collect their REAL public facts
 Sources, in order: their own website → Google Business Profile → their Instagram/Facebook
@@ -126,32 +132,40 @@ in `_meta.builtFrom`.
 | Town | "City, ST". Only the state known? Use the state and note it in `_meta.fieldGaps` |
 | Phone / email | Public BUSINESS ones only. Personal or unverifiable → `null` |
 | Address, hours | As published, else `null` |
-| Services (3–6) | Their real services, menu sections or product types, from their pages, each with a one-line factual blurb. Prices only if they publish them |
-| About | 2–3 factual sentences (founded when, known for what), else `null` |
+| Services (3–6) | Their real services, menu sections or product types, each with a one-line factual blurb |
+| About | 2–3 factual sentences, else `null` |
 | Rating / reviews | Only real, verified Google numbers and real review text, else `null` / `[]` |
-| Colours | From their logo or site (hex), else `null` |
-| Logo / photos | Only if you can save their real logo or their own business photos. Never a person |
+| Claims (warranties, "since 2010", "24/7"…) | Only if THEY publish it. These feed `hero.stats`, `process`, `guarantee` |
+| Social links | Their real profile URLs, for `social` |
 
-Anything you couldn't find goes in `_meta.fieldGaps`, saying what's missing and why.
-**If a missing fact means the mock shouldn't go out yet, set `_meta.doNotSend` to the reason.**
+Anything you couldn't find goes in `_meta.fieldGaps`. If a missing fact means the mock
+shouldn't go out yet, set `_meta.doNotSend` to the reason.
 
 ### Step 2 — Choose the slug
 The business name in lowercase with hyphens, and nothing else: `Mugsy's` → `mugsys`,
 `Cargo Mercantile` → `cargo-mercantile`. Check the board that it isn't taken.
 
-### Step 3 — Choose the 3D model (Part 5)
-Pick a stockpile id that reads **instantly** as their trade. If nothing fits, use `null` and add a
-Tracker note `stockpile gap: <trade>` (and optionally Part 5.3 to add one).
+### Step 3 — Build their brand kit (Part 4.4–4.7)
+1. **Logo:** screenshot it from their website or Instagram profile picture, crop it to just the
+   logo, and save it as `mock-factory/generated/<slug>-logo.png` (Part 4.6). No usable logo?
+   Skip it; their name becomes a text logo.
+2. **Colours:** pick ONE theme (Part 4.4). Use a preset that matches their brand, or
+   `{ "primary": "<their main brand colour>", "dark": "<navy/black/charcoal>" }` taken from
+   their logo.
+3. **Fonts (optional):** pick a display + body pair that matches their vibe (Part 4.5).
+   Skip this step and you get Taylor's Bebas Neue + Inter.
+4. **3D model:** a stockpile id that reads instantly as their trade (Part 5), or `null` plus a
+   Tracker note `stockpile gap: <trade>`.
 
-### Step 4 — Generate and upload the hero image (Part 4.3)
-Use the prompt formula filled in with their trade, their top service and their colour.
-Upload it **first**, to `mock-factory/generated/<slug>-hero.webp`.
+### Step 4 — Hero background: image and/or video (Part 4.7)
+Generate a wide desktop image, and ideally a tall phone image, with the prompt formula.
+Optionally add a short muted video. Upload each to `generated/` **before** the JSON.
 
 ### Step 5 — Write the JSON and upload it
-Start from `mock-factory/mocks/_TEMPLATE.json` (Part 4.2 explains every field). Replace every
-`REPLACE…` value and delete the `_comments` block. Fill `lead` with the provenance:
-platform, handle, verbatim ask, post URL, post date, `tier: 1`.
-`PUT /contents/mock-factory/mocks/<slug>.json` (Part 7).
+Start from `mock-factory/mocks/_TEMPLATE.json` (every control is there, set to `null` =
+default). Replace every `REPLACE…` value, fill what you know (Part 4.3), and delete the
+`_comments` block. Fill `lead` with the provenance: platform, handle, verbatim ask, post URL,
+post date, `tier: 1`. Then `PUT /contents/mock-factory/mocks/<slug>.json` (Part 7).
 
 ### Step 6 — Verify (about 30 s, then 1–3 min)
 1. **"Validate mock JSON"** on your commit is ✓. If ✗: read its annotations, fix the named
@@ -168,8 +182,10 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 [ ] Tier 1 direct ask, not already mocked
 [ ] real facts collected, sources in _meta.builtFrom, gaps in _meta.fieldGaps
 [ ] slug chosen and free
+[ ] logo screenshot → generated/<slug>-logo.png (or none)
+[ ] theme chosen (preset or primary+dark) · fonts (optional)
 [ ] 3D model chosen (or null + "stockpile gap" note)
-[ ] hero image generated + uploaded to generated/<slug>-hero.webp
+[ ] hero desktop (+ mobile) image (+ optional video) uploaded to generated/
 [ ] JSON uploaded to mocks/<slug>.json
 [ ] Validate mock JSON ✓   [ ] Live status ✓   [ ] link returns 200
 [ ] logged in Master Tracker
@@ -178,107 +194,287 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 
 ---
 
-## Part 4 — Every file you may change, and exactly how
+## Part 4 — Everything you can change, and exactly how
+
+**Every mock is the Taylor's Collision homepage design, generated from its JSON.** You never
+edit HTML or code. You change the JSON, and the page rebuilds itself in Taylor's design with
+your words, images, colours and fonts. Open `https://boro-mocks.vercel.app/taylors/` to see
+the design with every section filled in. Its JSON (`mocks/taylors.json`) is the best example
+of every field.
+
+**The one rule for every field:** `null` (or missing) = use the smart default ·
+`false` = hide that thing · `[]` = none. Nothing is ever invented: sections whose data is
+missing are hidden.
 
 ### 4.1 File map
 
 | Path (inside `mock-factory/`) | What it is | You… |
 |---|---|---|
-| `mocks/<slug>.json` | One prospect's mock. **This is your main tool** | Create, edit, delete (Part 7) |
-| `mocks/_TEMPLATE.json` | The copy-me starter, with field notes. Never built | Read only, copy from it |
-| `generated/<slug>-hero.webp` | That mock's hero background image | Upload, replace, delete |
-| `generated/<slug>-logo.png` (`.webp`/`.svg`) | Their logo (optional) | Upload, replace, delete |
-| `generated/<slug>-photo-1.webp` … `-6` | Their own business photos (optional) | Upload, replace, delete |
-| `config/trade-defaults.json` | Default button text and headings per trade | Edit (4.4) |
-| `config/site.json` | Live address, default colours, default why-us points | Edit rarely (4.5) |
-| `assets-3d/INDEX.json` | The 3D stockpile list | **Only** edit a model's `view` (5.6). Add models via ops |
-| `assets-3d/models/*.glb` | 3D files | Never by hand; ops `stockpile-fetch` |
-| `schema/business-schema.json` | The JSON contract | Read only |
-| Everything else: `src/`, `scripts/`, `vercel.json`, `package*.json`, `.github/`, and anything outside `mock-factory/` | Code and the live Taylor's Collision site | **Never touch** |
+| `mocks/<slug>.json` | One prospect's whole site. **Your main tool** | Create, edit, delete (Part 7) |
+| `mocks/_TEMPLATE.json` | The copy-me starter with every control | Read only, copy from it |
+| `mocks/taylors.json` | Taylor's Collision fully filled in: the reference for every field | Read only |
+| `generated/<slug>-logo.png` | Their logo screenshot | Upload, replace, delete |
+| `generated/<slug>-hero.webp` / `-hero-mobile.webp` | Hero background images (desktop / phone) | Upload, replace, delete |
+| `generated/<slug>-hero.mp4` / `-hero-mobile.mp4` | Optional hero background videos | Upload, replace, delete |
+| `generated/<slug>-cert-1.png` … | Their real certification or badge images (optional) | Upload, replace, delete |
+| `config/themes.json` | The colour presets | Add a preset (4.4) |
+| `config/fonts.json` | The available fonts | Read only |
+| `config/trade-defaults.json` | Defaults per trade (button text, theme, form fields, icons) | Edit (4.10) |
+| `config/site.json` | Live address, Boro defaults | Edit rarely (4.11) |
+| `assets-3d/INDEX.json` | The 3D stockpile list | **Only** a model's `view` (5.6). Add models via ops |
+| `schema/site-schema.json` | The full JSON contract | Read only |
+| `src/`, `scripts/`, `vercel.json`, `package*.json`, `.github/`, anything outside `mock-factory/` | Code + the live Taylor's site | **Never touch** |
 
-File-naming rules for `generated/`: always start with the mock's slug and a hyphen. That's
-how takedowns and renames find the files.
+File-naming rule for `generated/`: always start with the slug and a hyphen. That's how
+takedowns and renames find the files.
 
-### 4.2 The mock JSON, field by field
+### 4.2 The page, top to bottom: which fields control what
 
-| Field | Required? | Type / example | What it changes on the page | Rules |
-|---|---|---|---|---|
-| `slug` | **yes** | `"eclipse-studio"` | The link `/<slug>/` | Lowercase letters, numbers, single hyphens. **Must equal the file name** |
-| `businessName` | **yes** | `"Eclipse Studio"` | Top-bar wordmark, headings, footer, favicon letter | Exactly as they write it |
-| `trade` | **yes** | `"Nail studio"` | Hero badge, footer. Also picks the default button text (4.4) | Plain words |
-| `town` | **yes** | `"Statesboro, GA"` | Hero badge, footer "service area" | "City, ST" |
-| `headline` | **yes** | `"Nails that get booked, not just liked"` | Big hero headline. The **last word** is shown in the accent colour | Your copy, grounded in their own words. Aim for ≤ 45 characters. No factual claims you can't source |
-| `services` | **yes, 3–6** | `[{"name":"Acrylic Sets","blurb":"Full sets from $45."}]` | Services grid, the hero side panel, the form's step-1 choices | Their real services. Over 6 = first 6 shown |
-| `subHeadline` | no | text or `null` | Line under the headline | |
-| `phone` | no | `"(912) 681-7777"` or `null` | Click-to-call buttons everywhere | Public business number only. `null` = no call buttons |
-| `email` | no | text or `null` | Footer, quote section | Public business email only |
-| `address` | no | text or `null` | Footer + About card (links to Google Maps) | |
-| `hours` | no | `"Mon–Fri 8:30am–5:30pm"` or `null` | Footer + About card | As published |
-| `whyUs` | no | `["…","…","…"]` or `null` | The 3-point strip | 3 TRUE points about them. `null` = Boro defaults (about the site) |
-| `about` | no | text or `null` | About section | 2–3 factual sentences. `null` hides the section |
-| `rating` | no | `4.8` or `null` | Stars trust line + reviews header | **Real verified Google rating only**, as a number |
-| `reviewCount` | no | `37` or `null` | "37+ reviews" | Real count only, as a whole number |
-| `reviews` | no | `["text"]` or `[{"text":"…","author":"Jordan P."}]` | Reviews section | Real review text only. `[]` hides the section |
-| `heroImage` | no | `"generated/<slug>-hero.webp"` or `null` | Hero background | The file must exist. `null` or missing = theme-colour hero |
-| `model3d` | no | `"nail-polish"` or `null` | Drag-to-rotate 3D model in the hero | A stockpile id (Part 5) |
-| `model3dTrade` | no | `"salon/beauty — nails"` | Nothing (your note) | |
-| `colors` | no | `{"primary":"#0E2D46","accent":"#E04529"}` or `null` | The whole colour scheme | Hex. Either one alone is fine. `null` = Boro navy + gold |
-| `ctaText` | no | `"Book a table"` or `null` | Every call-to-action button + form title | `null` = the trade default |
-| `logoUrl` | no | `"generated/<slug>-logo.png"` or `null` | Replaces the text wordmark in the top bar | Their real logo, saved in `generated/` |
-| `imageUrls` | no | `["generated/<slug>-photo-1.webp"]` or `[]` | A photo gallery after About | Their OWN business photos only, saved in `generated/`. Never people |
-| `lead` | no | object (below) | Nothing on the page | Provenance for you and the Tracker. Public on GitHub |
-| `_meta` | no | `{"builtFrom":[],"fieldGaps":[],"doNotSend":null}` | Nothing on the page | `doNotSend` text blocks sending (Part 6) |
+| # | Section (as on Taylor's page) | Controlled by | Hidden when |
+|---|---|---|---|
+| 1 | **Top bar**: phone · address · hours pill (phone: phone + small pill) | `phone`, `address`, `announcement.hours`, `announcement.mobilePill` | Each piece hides if null |
+| 2 | **Header**: logo + menu + button | `logo`, `businessName`, `nav`, `navCta` | Never (logo falls back to the name) |
+| 3 | **Hero**: background, small eyebrow line, 3-line headline, tagline, sub-headline, 2 buttons, stats, desktop 3D tile | `hero.*`, `model3d`, `theme`, `fonts` | Never |
+| 4 | **CTA band**: bright band with a big 2-line title, call + book buttons, and the phone 3D tile | `ctaBand.*`, `phone` | `"ctaBand": false` |
+| 5 | **How it works**: dark band with steps, "by the numbers", promises | `process.*` | `process` is null (the default) |
+| 6 | **Booking**: heading + the DEMO date → time → details calendar | `booking.*` | Taken out of `sections` |
+| 7 | **Guarantee**: badges + certification logos | `guarantee.*` (or real `whyUs` points) | `guarantee` is null |
+| 8 | **Services**: heading + bento grid (the first service is the big card) | `servicesSection.*`, `services[]` | Never (needs 3+ services) |
+| 9 | **Reviews**: badge, title, review cards | `reviewsSection.*`, `reviews[]`, `reviewsSource` | `reviews` is `[]` |
+| 10 | **Footer**: bright band + logo/about/social + Explore + Visit + Hours + mock line | `footer.*`, `about`, `social`, `address`, `hours`, `email` | Never (the mock line is mandatory) |
+| — | Section order + on/off | `sections` | — |
+| — | Cursor halo, sparks, ambient particles, custom cursor | `effects.*` | `false` each |
 
-`lead` object: `platform` (Instagram/Facebook/…), `askerHandle`, `askerName`, `askQuote`
-(verbatim, or null), `contactMethod` (exact channel + handle, as publicly given), `postDate`
-(the date **they** posted, YYYY-MM-DD; it drives the send timing), `sourcePostUrl`
-(never guessed), `tier` (`1`).
+### 4.3 Field reference
 
-**Must-knows:** no comments in real JSON; use straight quotes `"`; no comma after the last
-item; every `REPLACE…` placeholder must be gone; `null` (no quotes) for unknown.
+**Core (required)**
 
-### 4.3 Hero image (`generated/<slug>-hero.webp`)
+| Field | Example | Notes |
+|---|---|---|
+| `slug` | `"eclipse-studio"` | Lowercase-hyphen, **= file name**, becomes the link |
+| `businessName` | `"Eclipse Studio"` | Exactly as they write it |
+| `trade` | `"Nail studio"` | Picks the trade defaults (4.10) |
+| `town` | `"Statesboro, GA"` | |
+| `headline` *or* `hero.headline` | `"Nails that pop"` / `["Nails", "That", "Pop"]` | See hero below |
+| `services` | `[{ "name": "Acrylic Sets", "blurb": "Full sets from $45.", "icon": "sparkles" }]` | 3–6 real services. `icon` optional (4.8) |
 
-**Prompt formula** (fill the brackets):
-> "Wide hero background for a [trade] business website, [their main service in action, e.g. 'a nail tech finishing a gel manicure, close-up hands'], dramatic lighting like a high-end auto shop site, dark rich tones with [prospect's primary color] accents, clean uncluttered space on the left third for headline text, photorealistic, no text, no logos, no signage, no people's faces in focus."
+**Contact + brand**
 
-Filled examples:
-- Nail studio, lavender: *"… for a nail studio business website, a nail tech finishing a gel manicure, close-up hands, … dark rich tones with lavender (#A38EC7) accents, …"*
-- Soul food restaurant: *"… for a soul food restaurant business website, golden fried chicken, collard greens and mac and cheese being plated in a warm kitchen, … dark rich tones with gold accents, …"*
-- Boat dealer: *"… for a boat dealer business website, a bass boat cutting across a calm Georgia lake at golden hour, … dark rich tones with deep indigo (#130866) accents, …"*
+| Field | Example | Notes |
+|---|---|---|
+| `phone` | `"(912) 681-7777"` | Click-to-call everywhere. `null` = no call buttons |
+| `email` | `"hello@shop.com"` | Public business email only |
+| `address` | `"104 Rushing Ln, Statesboro, GA 30458"` | The first comma splits it onto 2 footer lines |
+| `hours` | `"Mon–Fri 9–6"` **or** `[{ "days": "Mon – Fri", "time": "8:30a – 6:00p" }, { "days": "Sat – Sun", "time": "Closed", "closed": true }]` | The table form makes Taylor's footer hours card |
+| `about` | `"Family-owned since…"` | Footer brand column |
+| `theme` | `"pink-plum"` or `{ "primary": "#E04529", "dark": "#0E2D46" }` | 4.4 |
+| `fonts` | `{ "display": "Anton", "body": "Poppins" }` | 4.5 |
+| `logo` | `"generated/eclipse-studio-logo.png"` | 4.6 |
+| `social` | `{ "instagram": "https://instagram.com/…", "facebook": "https://…" }` | Real profiles only: instagram, facebook, tiktok, youtube, x, linkedin, google, yelp |
+| `ctaText` | `"Book Now"` | Main button text everywhere. `null` = trade default |
 
-**Spec:** landscape, about 1920×1080. `.webp` preferred; `.jpg`/`.png` are accepted (the build
-compresses and makes a phone version). No text, no logos, no signage, no faces in focus, never
-a fake storefront presented as theirs.
-**Upload:** `PUT /contents/mock-factory/generated/<slug>-hero.webp` with the image bytes as
-base64 (Part 7), *then* set `"heroImage": "generated/<slug>-hero.webp"` in the JSON.
-**Replace:** PUT again, including the current file `sha`. **Remove:** set `heroImage` to
-`null`, then DELETE the file.
+**Top bar + menu**
 
-### 4.4 `config/trade-defaults.json` (button text per trade)
+| Field | Example | Notes |
+|---|---|---|
+| `announcement.hours` | `"Mon–Fri · 8:30 AM – 6:00 PM"` | The pill on the desktop top bar |
+| `announcement.mobilePill` | `"Free Estimates"` | Only if true for them |
+| `nav` | `[{ "label": "Services", "target": "services" }]` | Targets: `top`, `schedule`, `services`, `reviews`, `contact`, `call`, or an https link |
+| `navCta` | `{ "label": "Schedule Now", "target": "schedule" }` | `false` = no button |
 
-Used when a mock's `ctaText` is `null`. Each entry matches the mock's `trade` text if
-**any** keyword appears as a whole word (plurals count; `auto*` matches "automotive"). **The
-first match wins**, top to bottom: keep specific trades above `retail` ("shop" is in many trades).
+**Hero** (`hero.*`)
 
-```json
-{
-  "category": "bakery",
-  "match": ["bakery", "cake*", "cupcake", "pastr*", "donut"],
-  "ctaText": "Order a cake",
-  "ctaTarget": "quote",
-  "servicesTitle": "Fresh from the oven",
-  "formTitle": "Order a cake"
-}
-```
-`ctaTarget`: `quote` scrolls to the demo form, `services` to the services/menu grid, `visit`
-to the address and hours. To add a trade: GET the file, insert an entry like the one above
-**before the `retail` entry**, then PUT it with its `sha`. The board's tips show when a trade
-matched nothing.
+| Field | Example | Notes |
+|---|---|---|
+| `background` | `{ "desktop": "generated/x-hero.webp", "mobile": "generated/x-hero-mobile.webp", "video": "generated/x-hero.mp4", "videoMobile": "generated/x-hero-mobile.mp4" }` | 4.7. All null = dark theme-coloured hero |
+| `eyebrow` | `"Duluth, Georgia · Since 2010"` | Small line above the headline. `null` = "town · trade" |
+| `headline` | `["Expert", "Auto Body", "Repair"]` | **3 lines** = big white / small spaced "kicker" / big accent colour. **2 lines** = white / accent. **1 line** = accent. Short words look best (≤ 12 letters a line) |
+| `tagline` | `"Lifetime warranty · Insurance approved · Free estimates"` | Desktop line under the headline (spaced capitals) |
+| `subheadline` | `"Insurance-approved **collision repair** in Duluth"` | Phone sentence (desktop too if no tagline). `**stars**` = highlighted words |
+| `primaryCta` / `secondaryCta` | `{ "label": "Schedule Estimate", "target": "schedule" }` | `false` = hidden |
+| `stats` | `[{ "value": "5.0★", "label": "Google" }, { "value": "155+", "label": "Reviews" }]` | Up to 4. **Real only.** `[]` = made from a real rating, or hidden |
+| `scrollCue` | `"See Our Work"` | Phone scroll hint. `false` = hidden |
 
-### 4.5 `config/site.json` (rarely)
-`baseUrl` (the live address: leave it unless Ju moves the site), `defaultColors`,
-`defaultWhyUs` (the 3 points used when a mock's `whyUs` is null), `deployBranch` (leave as `main`).
+**CTA band** (`ctaBand.*`): `kicker` (small line, e.g. "Free. Fast. No Obligation."),
+`title` (`["Ready To Get", "Your Car Fixed?"]`, the second line is lighter), `callLabel`
+(`"Call (770) 495-0050"`), `bookLabel` (`"Book Online ↓"`). `"ctaBand": false` hides it.
+
+**How it works** (`process.*`, **claims, real only**): `eyebrow`, `title` (2 lines),
+`text`, `steps` (`[{ "title", "body", "icon" }]`, numbered automatically), `numbersTitle`,
+`numbers` (`[{ "value": "15+", "label": "Years", "sub": "Serving Duluth since 2010" }]`, up
+to 4), `promisesTitle`, `promises` (list of short lines).
+
+**Booking** (`booking.*`, the demo form): `eyebrow`, `title` (2 lines; the 2nd is
+highlighted), `text`, `cardTitle`, `cardSubtitle`, `closedDays` (`[0, 6]` = Sun + Sat greyed
+out), `closedNote` (`"Closed weekends"`), `slots`
+(`[{ "period": "Morning", "times": ["9:00 AM", "10:00 AM"] }]`), `extraField`
+(`{ "label": "Vehicle", "placeholder": "2020 Honda Accord" }`, `false` = none), `notesField`,
+`submitLabel`, `footnote`.
+
+**Guarantee** (`guarantee.*`, **claims, real only**): `eyebrow`, `badges`
+(`[{ "value": "LIFETIME", "label": "WARRANTY" }]`, up to 4), `certifications`
+(`[{ "image": "generated/<slug>-cert-1.png", "alt": "BBB Accredited", "href": "https://…" }]`,
+only their real certifications).
+
+**Services heading** (`servicesSection.*`): `eyebrow`, `title` (`"What We Fix."`), `text`,
+`featuredLabel` (link on the big card; `false` = none), `button`
+(`{ "label": "Explore Our Services", "href": "https://their-site.com/services" }`).
+
+**Reviews** (`reviewsSection.*` + `reviews` + `reviewsSource`): `reviews` =
+`[{ "text": "…", "author": "Jordan P.", "rating": 5 }]` (**real only**).
+`"reviewsSource": "google"` shows the Google badge and "Verified Customer". The section has
+`badge`, `title` (2 lines), `text`, and `button` (`{ "label": "View All Reviews", "href": "https://…" }`).
+
+**Footer** (`footer.*`): `kicker`, `title` (big line in the bright band), `button`, `about`,
+`extraLink` (`{ "label": "Join Our Team", "href": "https://…" }`). The mock line is always added.
+
+**Layout + effects**: `sections` = order and visibility, e.g.
+`["hero", "ctaBand", "services", "booking", "reviews"]` (the hero is always first).
+`effects` = `{ "cursorHalo": true, "cursorSparks": true, "ambientField": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
+
+**3D**: `model3d` (a stockpile id, Part 5), `model3dTrade` (your note).
+
+**Not shown on the page**: `lead`, `_meta` (`builtFrom`, `fieldGaps`, `doNotSend`), `_comments`.
+
+### 4.4 Colours: ONE setting (`theme`)
+`"theme": "<preset>"` recolours **everything**: buttons, gradients, glows, stripes, the
+calendar, the 3D lighting and the cursor effects.
+
+| Preset | Colours | Best for |
+|---|---|---|
+| `sky-navy` | Light blue + dark navy (Taylor's Collision — exact) | auto body, collision, mechanics, detailing |
+| `blue-black` | Blue + black | auto, towing, tech, anything bold |
+| `royal-navy` | Royal blue + deep navy | professional services, insurance, legal, real estate |
+| `aqua-deep` | Aqua + deep sea | marine, boats, pools, pressure washing |
+| `teal-navy` | Teal + navy | cleaning, medical, dental, wellness |
+| `emerald-forest` | Green + forest | landscaping, lawn care, outdoors, organic food |
+| `lime-black` | Lime + black | fitness, energy, sports |
+| `gold-navy` | Gold + navy (Boro house colours) | default / premium / anything |
+| `amber-charcoal` | Amber + charcoal | contractors, construction, roofing, trucking |
+| `orange-slate` | Orange + slate | retail, gift shops, hardware |
+| `red-black` | Red + black | fitness, barbers, BBQ, towing |
+| `crimson-charcoal` | Crimson + charcoal | restaurants, bars, lounges |
+| `copper-espresso` | Copper + espresso | coffee, bakeries, soul food, BBQ |
+| `pink-plum` | Pink + plum | salons, lashes, boutiques, desserts |
+| `lavender-midnight` | Lavender + midnight | nail studios, spas, beauty |
+| `purple-black` | Purple + black | lounges, nightlife, creative studios |
+| `slate-black` | Silver-slate + black (monochrome) | luxury, detailing, minimalist brands |
+
+**Custom from their logo:** `"theme": { "primary": "#E04529", "dark": "#0E2D46" }`.
+- `primary` = their brightest brand colour (buttons and highlights). Use a medium-to-strong
+  shade: very pale colours make white button text hard to read, and you'll get a warning.
+- `dark` = a navy, black, charcoal or very deep version of their colour (the hero and dark
+  bands). Too light and it's deepened automatically, with a warning.
+- Mix the two: `{ "preset": "pink-plum", "dark": "#000000" }` keeps a preset's primary and
+  swaps the dark.
+
+**Add a preset:** edit `config/themes.json` → copy any entry under `presets`, rename it, change
+`primary`, `dark`, `label` and `bestFor`. Every mock can then use it by name.
+
+### 4.5 Fonts (`fonts`)
+`"fonts": { "display": "<name>", "body": "<name>" }`. Only these names work (self-hosted,
+no Google calls):
+
+| Display (big headings) | Style |
+|---|---|
+| `Bebas Neue` | tall condensed — Taylor's |
+| `Anton` | heavy condensed — bold, loud |
+| `Oswald` | condensed — clean, sporty |
+| `Barlow Condensed` | condensed — industrial, trades |
+| `Archivo Black` | wide heavy — retail, streetwear |
+| `Montserrat` | geometric bold — modern, friendly |
+| `Poppins` | rounded geometric — salons, cafés |
+| `Righteous` | retro rounded — diners, lounges, fun |
+| `Playfair Display` | elegant serif — restaurants, boutiques, beauty |
+| `DM Serif Display` | classic serif — spas, florists, upscale |
+
+| Body (text, buttons) | Style |
+|---|---|
+| `Inter` | neutral — Taylor's |
+| `DM Sans` | soft modern |
+| `Montserrat` | geometric |
+| `Poppins` | rounded, friendly |
+| `Lato` | warm classic |
+| `Nunito` | round, soft |
+| `Open Sans` | plain, very readable |
+| `Roboto` | neutral, techy |
+
+Headlines resize themselves to fit phones for every font, but condensed fonts (Bebas Neue,
+Anton, Oswald, Barlow Condensed) look most like Taylor's.
+
+### 4.6 Logo (screenshot it)
+1. Find their logo: website header, Instagram or Facebook profile picture, Google Business
+   Profile, a sign in their own photos.
+2. Screenshot it as large and sharp as possible. Crop tight to just the logo, with no other
+   text or UI. A transparent or white background works best: the header and footer are white.
+3. Save as PNG and upload to `mock-factory/generated/<slug>-logo.png` (base64 PUT, Part 7).
+4. Set `"logo": "generated/<slug>-logo.png"`. Plain borders are trimmed automatically, and it's
+   sized to the header (about 250 px wide on desktop, 155 px on phones).
+- Never use a person's photo as a logo. No logo → `"logo": null`, and their name shows as a
+  styled text logo.
+
+### 4.7 Hero background: image and/or video, desktop and mobile
+| Slot | Spec | If missing |
+|---|---|---|
+| `hero.background.desktop` | Wide image, about **1920×1080** (16:9), `.webp`/`.jpg`/`.png` | Dark theme-coloured hero with ambient particles |
+| `hero.background.mobile` | Tall image, about **1080×1920** (9:16) | The desktop image, cropped to fit |
+| `hero.background.video` | `.mp4` (H.264) or `.webm`, **≤15 MB**, about 10 s loop, **no sound**, 1280×720+ | Desktop shows the image |
+| `hero.background.videoMobile` | Same, portrait 720×1280 | Phones show the mobile image |
+
+- Phones only download the phone video, and desktops only the desktop video. The image shows
+  until the video plays, and users who prefer reduced motion always see the image.
+- Generate images with this formula (keep it word for word):
+  > "Wide hero background for a [trade] business website, [their main service in action, e.g. 'a nail tech finishing a gel manicure, close-up hands'], dramatic lighting like a high-end auto shop site, dark rich tones with [prospect's primary color] accents, clean uncluttered space on the left third for headline text, photorealistic, no text, no logos, no signage, no people's faces in focus."
+- For the mobile image use the same prompt, but "Tall vertical hero background…" with
+  "clean space in the top half for headline text".
+- Their OWN real photo of their premises or work may be used instead, but never a stock photo
+  presented as theirs, never text in the image, and never faces in focus.
+- A dark overlay is always applied, so the headline stays readable on any image.
+
+### 4.8 Icons (for `services[].icon` and `process.steps[].icon`)
+`wrench-screwdriver` `wrench` `paint-brush` `scale` `clipboard-check` `sparkles` `truck` `bolt`
+`cog` `currency` `check-badge` `swatch` `heart` `star` `scissors` `face-smile` `fire` `cake`
+`shopping-bag` `user-group` `home` `shield-check` `building` `calendar` `trophy` `gift` `tag`
+`map-pin` `phone` `key` `clock` `camera` `chat` `sun` `beaker` `musical-note` `globe` `rocket`
+`hand-thumb-up`. Missing icons get the trade's defaults.
+
+### 4.9 Sections: order and on/off
+`"sections": ["hero", "ctaBand", "process", "booking", "guarantee", "services", "reviews"]` is
+Taylor's order (the default). Reorder or remove names to change the page. Sections without
+data are skipped automatically, so you don't need to remove them yourself.
+
+### 4.10 `config/trade-defaults.json` (defaults per trade)
+Used only when a mock leaves a field `null`. An entry matches the mock's `trade` text if any
+`match` keyword appears. **The first match wins**, so keep specific trades above `retail`.
+Each entry sets `ctaText`, `ctaTarget`, `servicesTitle`, `formTitle`, `themePreset`,
+`ctaBandTitle`, `bookingTitle`, `extraField`, `notesField` and `serviceIcons`. To add a trade,
+GET the file, copy an entry (e.g. auto), change `category`, `match` and the texts, and PUT it
+with its `sha`.
+
+### 4.11 `config/site.json` (rarely)
+`baseUrl` (the live address: leave it), `defaultWhyUs`, `deployBranch` (`main`).
+
+### 4.12 Switch things on command (each is one JSON edit, then PUT)
+| Ju says / you want | Change |
+|---|---|
+| "make it blue and black" | `"theme": "blue-black"` |
+| "use their brand colours" | `"theme": { "primary": "<logo colour>", "dark": "<dark>" }` |
+| "make it look more elegant" | `"fonts": { "display": "Playfair Display", "body": "Lato" }` |
+| "use their logo" | Upload `generated/<slug>-logo.png` → `"logo": "generated/<slug>-logo.png"` |
+| "change the name" | `"businessName": "…"` (the slug and link stay the same) |
+| "put a video in the hero" | Upload the mp4(s) → `hero.background.video` / `videoMobile` |
+| "new hero picture" | Upload → `hero.background.desktop` (+ `mobile`) |
+| "change the headline" | `hero.headline`: `["Line 1", "Line 2", "Line 3"]` |
+| "change the buttons" | `hero.primaryCta` / `secondaryCta` / `navCta` / `ctaText` |
+| "hide the bright band" | `"ctaBand": false` |
+| "add how-it-works" | Fill `process` (real steps only) |
+| "move services above booking" | `"sections": ["hero", "ctaBand", "services", "booking", "reviews"]` |
+| "turn off the cursor sparkles" | `"effects": { "cursorSparks": false }` |
+| "different 3D model" | `"model3d": "<id>"` (Part 5) |
+| "change the booking form" | `booking.cardTitle`, `extraField`, `slots`, `closedDays`… |
+| "add their reviews" | `reviews` (real), `reviewsSource: "google"` if from Google |
+
+Every edit: GET the file → change → PUT with `sha` → ✓ checks → live in 1–3 min.
 
 ---
 
@@ -529,9 +725,9 @@ read issue #8, then this manual. The Tracker is your outreach log.
 
 | Job | How |
 |---|---|
-| **Edit anything on a mock** | GET the JSON → change the field(s) (Part 4.2) → PUT with `sha` |
-| **Recolour** | `colors` → `{"primary":"#…","accent":"#…"}` |
-| **Change the button text** | `ctaText` on one mock, or a trade default (4.4) |
+| **Edit anything on a mock** | GET the JSON → change the field(s) (Part 4.3) → PUT with `sha` |
+| **Recolour / fonts / logo / hero / sections** | See Part 4.12 (one JSON edit each) |
+| **Change the button text** | `ctaText` on one mock, or a trade default (4.10) |
 | **Batch ("mock the new leads", up to 10)** | Part 3 for each. Bad files never block good ones. After the last PUT, wait for "Live status" ✓ on **that** commit, then copy the board's link list into the Tracker |
 | **Rename a slug** (changes the link) | Ops `{"task":"rename-mock","slug":"old","new_slug":"new"}`. It renames the JSON, the slug inside, and the `generated/` files and paths. The old link stops working, so update the Tracker |
 | **Take down** ("kill the mock for …") | Ops `{"task":"remove-mock","slug":"<slug>"}`. It deletes the JSON + `generated/<slug>-*`, commits, waits until live and refreshes the board. Done when `/<slug>/` shows "This mock isn't available" |

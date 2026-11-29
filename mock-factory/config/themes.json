@@ -1,0 +1,34 @@
+{
+  "_howToUse": "A mock's \"theme\" is ONE setting that recolours the whole site. Use a preset name, e.g. \"theme\": \"blue-black\", or a custom pair: \"theme\": { \"primary\": \"#0ea5e9\", \"dark\": \"#0c1830\" }. primary = the bright brand colour (buttons, highlights, glows, stripes). dark = the deep background colour (hero, dark bands). Pick primary from their logo/brand; pick dark as navy/black/charcoal/deep version of it. To add a preset: copy an entry, give it a new name, change primary + dark (+ label/bestFor).",
+  "default": "sky-navy",
+  "presets": {
+    "sky-navy": {
+      "label": "Light blue + dark navy (Taylor's Collision — exact)",
+      "bestFor": "auto body, collision, mechanics, detailing",
+      "primary": "#0ea5e9",
+      "dark": "#0c1830",
+      "deep": "#06121f",
+      "palette": {
+        "50": "#f0f9ff", "100": "#e0f2fe", "200": "#bae6fd", "300": "#7dd3fc", "400": "#38bdf8",
+        "500": "#0ea5e9", "600": "#0284c7", "700": "#0369a1", "800": "#075985", "900": "#0c4a6e", "950": "#082f49"
+      },
+      "beams": ["#22d3ee", "#0ea5e9", "#2dd4bf"]
+    },
+    "blue-black": { "label": "Blue + black", "bestFor": "auto, towing, tech, anything bold", "primary": "#2563eb", "dark": "#06070b" },
+    "royal-navy": { "label": "Royal blue + deep navy", "bestFor": "professional services, insurance, legal, real estate", "primary": "#1d4ed8", "dark": "#0a1630" },
+    "aqua-deep": { "label": "Aqua + deep sea", "bestFor": "marine, boats, pools, pressure washing", "primary": "#06b6d4", "dark": "#05222c" },
+    "teal-navy": { "label": "Teal + navy", "bestFor": "cleaning, medical, dental, wellness", "primary": "#0d9488", "dark": "#071c2c" },
+    "emerald-forest": { "label": "Green + forest", "bestFor": "landscaping, lawn care, outdoors, organic food", "primary": "#10b981", "dark": "#052e1f" },
+    "lime-black": { "label": "Lime + black", "bestFor": "fitness, energy, sports", "primary": "#65a30d", "dark": "#0b0f06" },
+    "gold-navy": { "label": "Gold + navy (Boro house colours)", "bestFor": "default / premium / anything", "primary": "#b9832d", "dark": "#001344" },
+    "amber-charcoal": { "label": "Amber + charcoal", "bestFor": "contractors, construction, roofing, trucking", "primary": "#d97706", "dark": "#1c1917" },
+    "orange-slate": { "label": "Orange + slate", "bestFor": "retail, gift shops, hardware", "primary": "#f97316", "dark": "#111827" },
+    "red-black": { "label": "Red + black", "bestFor": "fitness, barbers, BBQ, towing", "primary": "#dc2626", "dark": "#0a0a0a" },
+    "crimson-charcoal": { "label": "Crimson + charcoal", "bestFor": "restaurants, bars, lounges", "primary": "#e11d48", "dark": "#18181b" },
+    "copper-espresso": { "label": "Copper + espresso", "bestFor": "coffee, bakeries, soul food, BBQ", "primary": "#c2410c", "dark": "#1c0f0a" },
+    "pink-plum": { "label": "Pink + plum", "bestFor": "salons, lashes, boutiques, desserts", "primary": "#ec4899", "dark": "#2a0a1f" },
+    "lavender-midnight": { "label": "Lavender + midnight", "bestFor": "nail studios, spas, beauty", "primary": "#a78bfa", "dark": "#1a1033" },
+    "purple-black": { "label": "Purple + black", "bestFor": "lounges, nightlife, creative studios", "primary": "#7c3aed", "dark": "#0b0612" },
+    "slate-black": { "label": "Silver-slate + black (monochrome)", "bestFor": "luxury, detailing, minimalist brands", "primary": "#64748b", "dark": "#0b0d12" }
+  }
+}

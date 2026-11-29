@@ -1,0 +1,337 @@
+/**
+ * Turns one mock JSON into the complete "site" object the Taylor's-Collision
+ * template renders. Zero dependencies.
+ *
+ * Every block is OPTIONAL. Missing blocks get honest defaults built from the
+ * core fields (name, trade, town, services…) — never invented claims. Blocks
+ * that are claims by nature (hero stats, guarantee badges, the "how it works"
+ * section, reviews) only appear when the JSON provides them.
+ */
+import path from 'node:path'
+import { resolveLocalAsset } from './validate-assets.mjs'
+import { resolveSiteTheme, normalizeHex } from './theme.mjs'
+
+export const SECTION_IDS = ['hero', 'ctaBand', 'process', 'booking', 'guarantee', 'services', 'reviews']
+export const ICON_NAMES = [
+  'wrench-screwdriver', 'wrench', 'paint-brush', 'scale', 'clipboard-check', 'sparkles', 'truck', 'bolt', 'cog',
+  'currency', 'check-badge', 'swatch', 'heart', 'star', 'scissors', 'face-smile', 'fire', 'cake', 'shopping-bag',
+  'user-group', 'home', 'shield-check', 'building', 'calendar', 'trophy', 'gift', 'tag', 'map-pin', 'phone',
+  'key', 'clock', 'camera', 'chat', 'sun', 'beaker', 'musical-note', 'globe', 'rocket', 'hand-thumb-up',
+]
+const SOCIAL_NETWORKS = ['instagram', 'facebook', 'tiktok', 'youtube', 'x', 'linkedin', 'google', 'yelp']
+const IMG_EXT = new Set(['.webp', '.jpg', '.jpeg', '.png', '.avif'])
+const LOGO_EXT = new Set([...IMG_EXT, '.svg'])
+const VIDEO_EXT = new Set(['.mp4', '.webm'])
+
+// Known keys per block → typo detection ("did you mean …?").
+const BLOCK_KEYS = {
+  hero: ['eyebrow', 'headline', 'tagline', 'subheadline', 'primaryCta', 'secondaryCta', 'stats', 'scrollCue', 'background'],
+  'hero.background': ['desktop', 'mobile', 'video', 'videoMobile'],
+  ctaBand: ['kicker', 'title', 'callLabel', 'bookLabel'],
+  process: ['eyebrow', 'title', 'text', 'steps', 'numbersTitle', 'numbers', 'promisesTitle', 'promises'],
+  booking: ['eyebrow', 'title', 'text', 'cardTitle', 'cardSubtitle', 'closedDays', 'closedNote', 'slots', 'extraField', 'notesField', 'submitLabel', 'footnote'],
+  guarantee: ['eyebrow', 'badges', 'certifications'],
+  servicesSection: ['eyebrow', 'title', 'text', 'featuredLabel', 'button'],
+  reviewsSection: ['badge', 'title', 'text', 'button'],
+  footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
+  announcement: ['hours', 'mobilePill', 'showAddress'],
+  effects: ['cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
+  logo: ['src', 'alt'],
+  fonts: ['display', 'body'],
+}
+
+const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v)
+const txt = (v) => (typeof v === 'string' && v.trim() ? v.trim().replace(/\s+/g, ' ') : null)
+const lines2 = (v, fallback) => {
+  if (Array.isArray(v)) { const a = v.map(txt).filter(Boolean); if (a.length) return [a[0], a.slice(1).join(' ') || null] }
+  if (txt(v)) return [txt(v), null]
+  return fallback
+}
+
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)])
+  for (let j = 1; j <= b.length; j++) d[0][j] = j
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))
+  return d[a.length][b.length]
+}
+function checkKeys(obj, block, warn) {
+  if (!isObj(obj)) return
+  const known = BLOCK_KEYS[block] || []
+  for (const k of Object.keys(obj)) {
+    if (known.includes(k) || k.startsWith('_')) continue
+    const guess = known.find((x) => x.toLowerCase() === k.toLowerCase()) || known.find((x) => lev(x.toLowerCase(), k.toLowerCase()) <= 2)
+    warn(`${block}.${k}`, guess ? `Unknown field "${block}.${k}" — did you mean "${block}.${guess}"? It was ignored.` : `Unknown field "${block}.${k}" — it was ignored.`)
+  }
+}
+
+/** Split a headline into Taylor's 3-line lockup (line 3 gets the accent colour). */
+export function headlineLines(input) {
+  if (Array.isArray(input)) return input.map(txt).filter(Boolean).slice(0, 3)
+  const t = txt(input)
+  if (!t) return []
+  const words = t.split(' ')
+  if (words.length <= 3) return words
+  // Balance into 3 lines by characters, keeping word order.
+  const total = t.length
+  const out = [[], [], []]
+  let i = 0
+  for (const w of words) {
+    const used = out.slice(0, i + 1).flat().join(' ').length
+    if (i < 2 && used + w.length / 2 > ((i + 1) * total) / 3 && out[i].length) i++
+    out[i].push(w)
+  }
+  return out.map((l) => l.join(' ')).filter(Boolean)
+}
+
+function resolveTarget(target, phone) {
+  const t = txt(target)
+  if (!t) return null
+  if (/^https:\/\//i.test(t)) return t
+  if (t === 'call') return phone ? `tel:${phone.tel}` : '#schedule'
+  const id = t.replace(/^#/, '')
+  return ['top', 'schedule', 'services', 'reviews', 'contact', 'process', 'guarantee'].includes(id) ? `#${id}` : '#schedule'
+}
+// Rule for Muse: null (or missing) = use the default · false = hide it.
+function cta(v, defLabel, defTarget, phone) {
+  if (v === false) return null
+  if (typeof v === 'string') return { label: v, href: resolveTarget(defTarget, phone) }
+  if (isObj(v)) return { label: txt(v.label) || defLabel, href: resolveTarget(v.target || v.href || defTarget, phone) }
+  return defLabel ? { label: defLabel, href: resolveTarget(defTarget, phone) } : null
+}
+
+/**
+ * @returns site object (paths to source files are under `assets` for prepare.mjs)
+ */
+export function buildSite(j, core, ctx) {
+  const { rootDir, td, themesDoc, fontsDoc, warn, tip } = ctx
+  for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
+  if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
+  const assets = { hero: {}, logo: null, certifications: [], cursor: {} }
+
+  const asset = (field, value, exts, { required = false } = {}) => {
+    if (value === undefined || value === null || value === '') return null
+    const r = resolveLocalAsset(rootDir, value)
+    if (r.kind === 'url') { warn(field, `${field} must be a file saved in generated/ (upload it there), not a web link — ignored.`); return null }
+    if (r.kind !== 'file') { warn(field, `${field} "${value}" isn't a usable file path — ignored.`); return null }
+    if (!exts.has(path.extname(r.rel).toLowerCase())) { warn(field, `${field} must be one of ${[...exts].join(', ')} — got "${path.extname(r.rel)}". Ignored.`); return null }
+    if (!r.exists) { warn(field, `No file at "${r.rel}" — ${required ? 'it was skipped' : 'the fallback was used'}. Upload it to exactly that path, or set ${field} to null.`); return null }
+    return r.abs
+  }
+
+  // ---- theme (one setting) ------------------------------------------------
+  let themeSpec = j.theme ?? undefined // null = default, same as missing
+  if (themeSpec === undefined && isObj(j.colors)) {
+    // Legacy "colors": brighter one becomes primary, darker one the dark.
+    const a = normalizeHex(j.colors.accent), p = normalizeHex(j.colors.primary)
+    const lum = (h) => { const n = parseInt(h.slice(1), 16); return ((n >> 16) & 255) * 0.299 + ((n >> 8) & 255) * 0.587 + (n & 255) * 0.114 }
+    if (a && p) themeSpec = lum(a) >= lum(p) ? { primary: a, dark: p } : { primary: p, dark: a }
+    else if (a || p) {
+      // One legacy colour: dark ones become the background, bright ones the primary.
+      const one = a || p
+      themeSpec = lum(one) < 90 ? { preset: td.themePreset, dark: one } : { preset: td.themePreset, primary: one }
+    }
+  }
+  if (themeSpec === undefined) themeSpec = td.themePreset
+  const theme = resolveSiteTheme(themeSpec, themesDoc)
+  for (const w of theme.warnings) warn('theme', w)
+
+  // ---- fonts ----------------------------------------------------------------
+  const fspec = isObj(j.fonts) ? j.fonts : {}
+  const pickFont = (role) => {
+    const name = txt(fspec[role]) || fontsDoc.defaults[role]
+    if (fontsDoc[role][name]) return { name, ...fontsDoc[role][name] }
+    warn(`fonts.${role}`, `"${fspec[role]}" isn't an available ${role} font. Options: ${Object.keys(fontsDoc[role]).join(', ')}. ${fontsDoc.defaults[role]} was used.`)
+    return { name: fontsDoc.defaults[role], ...fontsDoc[role][fontsDoc.defaults[role]] }
+  }
+  const fonts = { display: pickFont('display'), body: pickFont('body') }
+
+  // ---- logo -------------------------------------------------------------------
+  const logoSpec = isObj(j.logo) ? j.logo : { src: j.logo ?? j.logoUrl }
+  assets.logo = asset('logo', logoSpec.src, LOGO_EXT)
+  const logoAlt = txt(logoSpec.alt) || core.businessName
+
+  // ---- contact ------------------------------------------------------------------
+  const phone = core.phone
+  const address = core.address
+  let addressLines = null
+  if (address) { const i = address.indexOf(','); addressLines = i > 0 ? [address.slice(0, i).trim(), address.slice(i + 1).trim()] : [address] }
+  let hoursRows = []
+  if (Array.isArray(j.hours)) hoursRows = j.hours.filter(isObj).map((r) => ({ days: txt(r.days), time: txt(r.time), closed: Boolean(r.closed) || /closed/i.test(r.time || '') })).filter((r) => r.days && r.time)
+  else if (core.hours) hoursRows = [{ days: null, time: core.hours, closed: false }]
+  const hoursShort = txt(j.announcement?.hours) || (typeof j.hours === 'string' ? txt(j.hours) : hoursRows[0] ? `${hoursRows[0].days} · ${hoursRows[0].time}` : null)
+
+  const social = []
+  if (isObj(j.social)) for (const [k, v] of Object.entries(j.social)) {
+    if (!SOCIAL_NETWORKS.includes(k)) { warn(`social.${k}`, `"${k}" isn't supported (use ${SOCIAL_NETWORKS.join(', ')}) — ignored.`); continue }
+    if (typeof v === 'string' && /^https:\/\//.test(v.trim())) social.push({ network: k, href: v.trim() })
+    else if (v) warn(`social.${k}`, `social.${k} must be a full https:// link to their real profile — ignored.`)
+  }
+
+  // ---- nav ---------------------------------------------------------------------
+  const hasReviews = core.reviews.length > 0
+  let nav = Array.isArray(j.nav) ? j.nav.filter(isObj).map((n) => ({ label: txt(n.label), href: resolveTarget(n.target || n.href, phone) })).filter((n) => n.label && n.href) : null
+  if (!nav || !nav.length) nav = [
+    { label: 'Home', href: '#top' }, { label: 'Services', href: '#services' },
+    ...(hasReviews ? [{ label: 'Reviews', href: '#reviews' }] : []), { label: 'Contact', href: '#contact' },
+  ]
+  const ctaTarget = { quote: 'schedule', visit: 'contact' }[core.cta.target] || core.cta.target || td.ctaTarget || 'schedule'
+  const primaryLabel = txt(j.ctaText) || td.ctaText
+  const navCta = cta(j.navCta, primaryLabel, ctaTarget, phone)
+
+  // ---- hero ---------------------------------------------------------------------
+  const h = isObj(j.hero) ? j.hero : {}
+  const headline = headlineLines(h.headline ?? core.headline)
+  if (!headline.length) warn('hero.headline', 'No headline — the hero needs one (hero.headline as 1–3 lines, or "headline").')
+  const bg = isObj(h.background) ? h.background : {}
+  assets.hero.desktop = asset('hero.background.desktop', bg.desktop ?? j.heroImage, IMG_EXT)
+  assets.hero.mobile = asset('hero.background.mobile', bg.mobile, IMG_EXT)
+  assets.hero.video = asset('hero.background.video', bg.video, VIDEO_EXT)
+  assets.hero.videoMobile = asset('hero.background.videoMobile', bg.videoMobile, VIDEO_EXT)
+  const stats = Array.isArray(h.stats) && h.stats.length ? h.stats.filter(isObj).map((s) => ({ value: txt(s.value), label: txt(s.label) })).filter((s) => s.value && s.label).slice(0, 4)
+    : core.rating !== null ? [{ value: `${core.rating.toFixed(1)}★`, label: 'Google' }, ...(core.reviewCount !== null ? [{ value: `${core.reviewCount}+`, label: 'Reviews' }] : [])] : []
+  const hero = {
+    eyebrow: txt(h.eyebrow) || `${core.town} · ${core.trade}`,
+    headline,
+    tagline: txt(h.tagline),
+    subheadline: txt(h.subheadline) || core.subHeadline,
+    primaryCta: cta(h.primaryCta, primaryLabel, ctaTarget, phone),
+    secondaryCta: cta(h.secondaryCta, phone ? 'Call Now' : 'Contact Us', phone ? 'call' : 'contact', phone),
+    stats,
+    scrollCue: h.scrollCue === false ? null : txt(h.scrollCue) || 'See More',
+  }
+
+  // ---- CTA band (bright band under the hero) -------------------------------------
+  const cb = j.ctaBand === false ? null : isObj(j.ctaBand) ? j.ctaBand : {}
+  const ctaBand = cb && {
+    kicker: txt(cb.kicker),
+    title: lines2(cb.title, td.ctaBandTitle || ['Ready When', 'You Are.']),
+    callLabel: phone ? (txt(cb.callLabel) || `Call ${phone.display}`) : null,
+    bookLabel: txt(cb.bookLabel) || `${primaryLabel} ↓`,
+  }
+
+  // ---- process ("how it works") — only when provided ------------------------------
+  let process = null
+  if (isObj(j.process)) {
+    const p = j.process
+    const steps = Array.isArray(p.steps) ? p.steps.filter(isObj).map((s, i) => ({ title: txt(s.title), body: txt(s.body), icon: iconName(s.icon, ['phone', 'wrench-screwdriver', 'key'][i] || 'check-badge', `process.steps[${i + 1}].icon`, warn) })).filter((s) => s.title) : []
+    const numbers = Array.isArray(p.numbers) ? p.numbers.filter(isObj).map((n) => ({ value: txt(n.value), label: txt(n.label), sub: txt(n.sub) })).filter((n) => n.value && n.label).slice(0, 4) : []
+    const promises = Array.isArray(p.promises) ? p.promises.map(txt).filter(Boolean) : []
+    if (steps.length || numbers.length || promises.length) process = {
+      eyebrow: txt(p.eyebrow) || 'How it works', title: lines2(p.title, ['How It', 'Works.']), text: txt(p.text),
+      steps, numbersTitle: txt(p.numbersTitle) || 'By the numbers', numbers, promisesTitle: txt(p.promisesTitle) || 'What you get', promises,
+    }
+  }
+
+  // ---- booking (DEMO calendar form) -------------------------------------------------
+  const bk = isObj(j.booking) ? j.booking : {}
+  const field = (v, def) => (v === false ? null : isObj(v) ? { label: txt(v.label) || def?.label || 'Details', placeholder: txt(v.placeholder) || def?.placeholder || '' } : def || null)
+  const closedDays = Array.isArray(bk.closedDays) ? bk.closedDays.filter((d) => Number.isInteger(d) && d >= 0 && d <= 6) : []
+  const slots = Array.isArray(bk.slots) && bk.slots.every((g) => isObj(g) && Array.isArray(g.times))
+    ? bk.slots.map((g) => ({ period: txt(g.period) || '', times: g.times.map(txt).filter(Boolean) }))
+    : [{ period: 'Morning', times: ['9:00 AM', '9:45 AM', '10:30 AM', '11:15 AM'] }, { period: 'Afternoon', times: ['12:00 PM', '12:45 PM', '1:30 PM', '2:15 PM', '3:00 PM', '3:45 PM', '4:00 PM'] }]
+  const booking = {
+    eyebrow: txt(bk.eyebrow) || 'Book With Us',
+    title: lines2(bk.title, td.bookingTitle || ['Get In', 'Touch']),
+    text: txt(bk.text),
+    cardTitle: txt(bk.cardTitle) || td.formTitle || 'Get In Touch',
+    cardSubtitle: txt(bk.cardSubtitle) || core.town,
+    closedDays,
+    closedNote: txt(bk.closedNote),
+    slots,
+    extraField: field(bk.extraField, td.extraField),
+    notesField: field(bk.notesField, td.notesField) || { label: 'Anything else?', placeholder: '' },
+    submitLabel: txt(bk.submitLabel) || 'Request This Time',
+    footnote: txt(bk.footnote),
+  }
+
+  // ---- guarantee band — only when provided (or real whyUs points) -------------------
+  let guarantee = null
+  if (isObj(j.guarantee)) {
+    const g = j.guarantee
+    const badges = Array.isArray(g.badges) ? g.badges.filter(isObj).map((b) => ({ value: txt(b.value), label: txt(b.label) })).filter((b) => b.value).slice(0, 4) : []
+    const certifications = []
+    if (Array.isArray(g.certifications)) g.certifications.forEach((c, i) => {
+      if (!isObj(c)) return
+      const abs = asset(`guarantee.certifications[${i + 1}].image`, c.image, IMG_EXT, { required: true })
+      if (abs) certifications.push({ abs, alt: txt(c.alt) || 'Certification', href: typeof c.href === 'string' && /^https:\/\//.test(c.href) ? c.href : null })
+    })
+    assets.certifications = certifications
+    if (badges.length || certifications.length) guarantee = { eyebrow: txt(g.eyebrow) || 'Our Guarantee', badges, certifications: certifications.map(({ abs, ...rest }) => rest) }
+  } else if (!core.whyUs.isDefault && core.whyUs.items.length) {
+    guarantee = { eyebrow: 'Why Choose Us', badges: core.whyUs.items.slice(0, 4).map((t) => ({ value: t, label: null })), certifications: [] }
+  }
+
+  // ---- services --------------------------------------------------------------------
+  const ss = isObj(j.servicesSection) ? j.servicesSection : {}
+  const services = core.services.map((s, i) => ({ ...s, icon: iconName(s.icon, (td.serviceIcons || [])[i] || 'check-badge', `services[${i + 1}].icon`, warn) }))
+  const servicesSection = {
+    eyebrow: txt(ss.eyebrow) || core.businessName,
+    title: txt(ss.title) || `${td.servicesTitle || 'What We Do'}.`,
+    text: txt(ss.text),
+    featuredLabel: ss.featuredLabel === false ? null : txt(ss.featuredLabel) || `${primaryLabel} →`,
+    button: isObj(ss.button) && txt(ss.button.label) && /^https:\/\//.test(ss.button.href || '') ? { label: txt(ss.button.label), href: ss.button.href } : null,
+  }
+
+  // ---- reviews (real only) ----------------------------------------------------------
+  const rs = isObj(j.reviewsSection) ? j.reviewsSection : {}
+  const google = j.reviewsSource === 'google'
+  const reviewsSection = {
+    badge: txt(rs.badge) || (google ? 'Verified Google Reviews' : 'Customer Reviews'),
+    google,
+    title: lines2(rs.title, ['What Our', 'Customers Say.']),
+    text: txt(rs.text),
+    button: isObj(rs.button) && txt(rs.button.label) && /^https:\/\//.test(rs.button.href || '') ? { label: txt(rs.button.label), href: rs.button.href } : null,
+  }
+
+  // ---- footer ------------------------------------------------------------------------
+  const ft = isObj(j.footer) ? j.footer : {}
+  const footer = {
+    kicker: txt(ft.kicker) || 'Ready when you are',
+    title: txt(ft.title) || `${core.businessName} · ${core.town}`,
+    button: cta(ft.button, primaryLabel, ctaTarget === 'contact' ? 'schedule' : ctaTarget, phone),
+    about: txt(ft.about) || core.about,
+    extraLink: isObj(ft.extraLink) && txt(ft.extraLink.label) && /^https:\/\//.test(ft.extraLink.href || '') ? { label: txt(ft.extraLink.label), href: ft.extraLink.href } : null,
+  }
+
+  // ---- announcement bar ---------------------------------------------------------------
+  const an = isObj(j.announcement) ? j.announcement : {}
+  const announcement = { hours: hoursShort, mobilePill: txt(an.mobilePill), showAddress: an.showAddress !== false }
+
+  // ---- section order -------------------------------------------------------------------
+  let sections = SECTION_IDS
+  if (Array.isArray(j.sections)) {
+    const bad = j.sections.filter((s) => !SECTION_IDS.includes(s))
+    if (bad.length) warn('sections', `Unknown section name(s): ${bad.join(', ')}. Use: ${SECTION_IDS.join(', ')}.`)
+    sections = j.sections.filter((s) => SECTION_IDS.includes(s))
+    if (!sections.includes('hero')) { sections = ['hero', ...sections]; warn('sections', 'The hero is always first — added back.') }
+    if (!sections.includes('booking')) tip('sections', 'The booking/demo form is hidden — every CTA button still scrolls to the footer contact details.')
+  }
+  sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : true))
+
+  // ---- effects --------------------------------------------------------------------------
+  const ef = isObj(j.effects) ? j.effects : {}
+  const cursorSpec = isObj(ef.cursor) ? ef.cursor : {}
+  assets.cursor.light = asset('effects.cursor.light', cursorSpec.light, new Set(['.png']))
+  assets.cursor.dark = asset('effects.cursor.dark', cursorSpec.dark, new Set(['.png']))
+  const effects = { cursorHalo: ef.cursorHalo !== false, cursorSparks: ef.cursorSparks !== false, ambientField: ef.ambientField !== false }
+
+  if (Array.isArray(j.imageUrls) && j.imageUrls.length) tip('imageUrls', 'imageUrls isn\'t shown by the Taylor\'s template. Use their best business photo as hero.background.desktop instead (only if it\'s their own photo).')
+
+  return {
+    site: {
+      theme: { name: theme.name, cssVars: theme.cssVars, colors: theme.colors },
+      fonts: { display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor }, body: { name: fonts.body.name } },
+      logoAlt, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      services, servicesSection, reviewsSection, footer, announcement, sections, effects,
+    },
+    fontSpecs: fonts,
+    assets,
+  }
+}
+
+function iconName(v, fallback, field, warn) {
+  if (v === undefined || v === null || v === '') return fallback
+  if (ICON_NAMES.includes(v)) return v
+  warn(field, `Icon "${v}" isn't available — "${fallback}" was used. Icons: ${ICON_NAMES.join(', ')}.`)
+  return fallback
+}

@@ -1,5 +1,5 @@
 {
-  "$schema": "../schema/business-schema.json",
+  "$schema": "../schema/site-schema.json",
   "slug": "eclipse-studio",
   "businessName": "Eclipse Studio",
   "trade": "Nail studio",
@@ -44,10 +44,6 @@
   "heroImage": null,
   "model3d": "nail-polish",
   "model3dTrade": "salon/beauty — nails",
-  "colors": {
-    "primary": "#A38EC7",
-    "accent": "#CEA9E3"
-  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -67,5 +63,10 @@
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
     "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
+  },
+  "theme": "lavender-midnight",
+  "fonts": {
+    "display": "DM Serif Display",
+    "body": "DM Sans"
   }
 }

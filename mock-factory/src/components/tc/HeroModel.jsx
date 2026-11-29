@@ -16,7 +16,7 @@ import { useGLTF, ContactShadows, Float, Environment, Lightformer, OrbitControls
 import { Suspense, useEffect, useMemo } from 'react'
 import * as THREE from 'three'
 
-export default function HeroModel({ src, view, swatch, onReady, rotateSpeed = 0.6 }) {
+export default function HeroModel({ src, view, colors, onReady, rotateSpeed = 0.6 }) {
   const yOffset = view?.yOffset ?? -0.15
   const reduceMotion = useMemo(
     () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,
@@ -32,12 +32,12 @@ export default function HeroModel({ src, view, swatch, onReady, rotateSpeed = 0.
     >
       <ambientLight intensity={0.55} />
       <directionalLight position={[6, 8, 4]} intensity={2.0} color="#ffffff" />
-      <pointLight position={[-5, 3, -4]} intensity={1.5} color={swatch?.a400 || '#38bdf8'} />
-      <pointLight position={[4, -2, 5]} intensity={1.0} color={swatch?.p300 || '#bae6fd'} />
+      <pointLight position={[-5, 3, -4]} intensity={1.5} color={colors?.p400 || '#38bdf8'} />
+      <pointLight position={[4, -2, 5]} intensity={1.0} color={colors?.p200 || '#bae6fd'} />
       <Environment resolution={256} frames={1}>
         <Lightformer form="rect" intensity={2.2} position={[0, 5, -6]} scale={[10, 4, 1]} />
         <Lightformer form="rect" intensity={1.4} position={[-6, 1.5, 0]} rotation-y={Math.PI / 2} scale={[8, 3, 1]} />
-        <Lightformer form="rect" intensity={1.2} position={[6, 1, 2]} rotation-y={-Math.PI / 2} scale={[8, 3, 1]} color={swatch?.a400 || '#ffffff'} />
+        <Lightformer form="rect" intensity={1.2} position={[6, 1, 2]} rotation-y={-Math.PI / 2} scale={[8, 3, 1]} color={colors?.p300 || '#ffffff'} />
         <Lightformer form="ring" intensity={1.6} position={[0, 6, 4]} scale={3} />
       </Environment>
 
@@ -53,7 +53,7 @@ export default function HeroModel({ src, view, swatch, onReady, rotateSpeed = 0.
         scale={8}
         blur={2.4}
         far={4}
-        color={swatch?.ink || '#0c4a6e'}
+        color={colors?.p900 || '#0c4a6e'}
       />
 
       <OrbitControls
