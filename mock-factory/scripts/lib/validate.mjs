@@ -22,7 +22,7 @@ export const KNOWN_FIELDS = [
   'heroImage', 'model3d', 'model3dTrade', 'colors', 'ctaText', 'logoUrl', 'imageUrls',
   'lead', '_meta', '$schema', '_comment', '_comments',
   // Taylor's-template fields (v2)
-  'theme', 'vibe', 'style', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
+  'theme', 'vibe', 'style', 'intro', 'ribbon', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
   'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery',
 ]
 
@@ -121,7 +121,7 @@ function parsePhone(raw) {
  * @param {object} p.tradeDefaults parsed config/trade-defaults.json
  * @param {object} p.site        parsed config/site.json
  */
-export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site, themesDoc, fontsDoc, vibesDoc }) {
+export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site, themesDoc, fontsDoc, vibesDoc, introsDoc }) {
   const errors = [], warnings = [], tips = []
   const err = (field, message) => errors.push({ field, message })
   const warn = (field, message) => warnings.push({ field, message })
@@ -246,7 +246,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       const blurb = str(s.blurb ?? s.description)
       if (!name) { warn('services', `Service #${n} has no "name" — skipped.`); return }
       if (!blurb) warn('services', `Service "${name}" has no "blurb" — shown without a description.`)
-      services.push({ name, blurb, icon: typeof s.icon === 'string' ? s.icon.trim() : null })
+      const price = typeof s.price === 'string' && s.price.trim() ? s.price.trim().slice(0, 24) : null
+      services.push({ name, blurb, icon: typeof s.icon === 'string' ? s.icon.trim() : null, price })
     })
     if (services.length < 3) {
       err('services', `"services" needs at least 3 usable services — found ${services.length}. Use the business's real services from their public pages; never invent them.`)
@@ -341,8 +342,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     const entry = index.find((m) => m.id === modelId)
     if (!entry) {
       warn('model3d', `"${modelId}" isn't in the 3D stockpile (assets-3d/INDEX.json). Known ids: ${index.map((m) => m.id).join(', ') || 'none yet'}. The hero shows without a 3D model.`)
-    } else if (!fs.existsSync(path.join(rootDir, 'assets-3d', entry.file))) {
-      warn('model3d', `"${modelId}" is in the stockpile index but its file (${entry.file}) hasn't been downloaded yet — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
+    } else if (!modelReady(rootDir, entry)) {
+      warn('model3d', `"${modelId}" is in the stockpile index but its dot figure (${entry.points || entry.file}) hasn't been made yet — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
     } else {
       model = entry
       const t = ` ${String(j.trade || '').toLowerCase()} `
@@ -350,7 +351,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       if (!isStarter(j.slug) && !fits) warn('model3d', `"${modelId}" is a ${entry.trade} model, but this business's trade is "${str(j.trade)}". Use a model that reads instantly as THEIR trade (Part 5), or null.`)
     }
   } else if (trade) {
-    const fits = suggestModels(trade, index).filter((m) => fs.existsSync(path.join(rootDir, 'assets-3d', m.file)))
+    const fits = suggestModels(trade, index).filter((m) => modelReady(rootDir, m))
     if (fits.length) tip('model3d', `model3d is null. Stockpile models that may fit "${trade}": ${fits.map((m) => `${m.id} (${m.title})`).join('; ')}. Only use one if it reads instantly as their trade.`)
   }
 
@@ -393,19 +394,23 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     servicesTitle: td.servicesTitle,
     formTitle: str(j.ctaText) && td.ctaTarget === 'quote' ? str(j.ctaText) : td.formTitle,
     model: model ? {
-      id: model.id, file: model.file, title: model.title, author: model.author,
+      id: model.id, file: model.file || null, points: modelPoints(rootDir, model), title: model.title, author: model.author,
       licence: model.licence, attributionRequired: model.attributionRequired !== false,
       attributionText: model.attributionText, sketchfabUrl: model.sketchfabUrl,
       view: model.view || null,
     } : null,
   }
   // Taylor's-template site object (theme, fonts, every section's text, assets).
-  const built = buildSite(j, result.data, { rootDir, td, themesDoc, fontsDoc, vibesDoc, warn, tip })
+  const built = buildSite(j, result.data, { rootDir, td, themesDoc, fontsDoc, vibesDoc, introsDoc, warn, tip })
   result.data.site = built.site
   result.data.fontSpecs = built.fontSpecs
   result.data.siteAssets = built.assets
   return result
 }
+
+/** A stockpile entry is usable when its baked dot figure (points/<id>.bin) or its GLB exists. */
+export const modelPoints = (rootDir, e) => (e.points && fs.existsSync(path.join(rootDir, 'assets-3d', e.points)) ? e.points : null)
+export const modelReady = (rootDir, e) => Boolean(modelPoints(rootDir, e) || (e.file && fs.existsSync(path.join(rootDir, 'assets-3d', e.file))))
 
 /** First trade-defaults entry whose keywords appear in the trade text. */
 export function matchTrade(trade, tradeDefaults) {
@@ -445,6 +450,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   const themesDoc = readJson('config/themes.json', { presets: {} })
   const fontsDoc = readJson('config/fonts.json', { defaults: {}, display: {}, body: {} })
   const vibesDoc = readJson('config/vibes.json', { vibes: {} })
+  const introsDoc = readJson('config/intros.json', { presets: {} })
   const indexFile = readJson('assets-3d/INDEX.json', { models: [] })
   const index = Array.isArray(indexFile) ? indexFile : indexFile.models ?? []
 
@@ -457,7 +463,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   const seen = new Map()
   for (const f of files) {
     const raw = fs.readFileSync(path.join(mocksDir, f), 'utf8')
-    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
+    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc, introsDoc })
     if (r.slug && seen.has(r.slug)) {
       r.errors.push({ field: 'slug', message: `The slug "${r.slug}" is already used by ${seen.get(r.slug)}. Each business needs its own slug.` })
       r.ok = false
@@ -474,7 +480,7 @@ export function loadAll(rootDir, { only = null } = {}) {
       const slug = `starter-${preset}`
       if (seen.has(slug)) continue
       const raw = JSON.stringify({ ...base, slug, theme: preset })
-      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
+      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc, introsDoc })
       r.preview = true
       if (r.data) r.data.preview = true
       results.push(r)
@@ -485,7 +491,7 @@ export function loadAll(rootDir, { only = null } = {}) {
       const slug = `starter-${vibe}`
       if (seen.has(slug)) continue
       const raw = JSON.stringify({ ...base, slug, vibe, theme: null, fonts: null, style: null })
-      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
+      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc, introsDoc })
       r.preview = true
       if (r.data) r.data.preview = true
       results.push(r)

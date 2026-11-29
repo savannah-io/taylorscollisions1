@@ -32,7 +32,7 @@ export default function GallerySection({ m }) {
             {g.eyebrow && <p className="eyebrow mb-6">{g.eyebrow}</p>}
             <Title lines={[g.title]} accent={Boolean(m.site.fonts.accent)} hlClass="text-hl" className="font-display text-fg h-section" />
           </div>
-          {g.text && <p className="lg:col-span-5 lede text-fg/65 lg:pb-3">{g.text}</p>}
+          {g.text && <p className="lg:col-span-5 lede text-fg/75 lg:pb-3">{g.text}</p>}
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
           {g.images.map((img, i) => { const l = layout(i); return (
@@ -47,7 +47,7 @@ export default function GallerySection({ m }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async" className={`h-full w-full object-cover ${l.img} transition-transform duration-[1200ms] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.06]`} />
               <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-primary-950/35 via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700" />
-              <span className="pointer-events-none absolute inset-x-0 bottom-0 h-0.5 bg-primary-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
+              {img.alt && <figcaption className="pointer-events-none absolute left-4 right-4 bottom-3.5 label !text-[10.5px] text-white/90 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-[opacity,transform] duration-500 hidden md:block">{img.alt}</figcaption>}
             </motion.figure>
           ) })}
         </div>

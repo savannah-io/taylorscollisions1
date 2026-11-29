@@ -36,7 +36,7 @@ const BLOCK_KEYS = {
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
   announcement: ['hours', 'mobilePill', 'showAddress'],
-  effects: ['particles', 'waves', 'smoothScroll', 'grain', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
+  effects: ['particles', 'waves', 'smoothScroll', 'grain', 'actionBar', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
   logo: ['src', 'alt', 'style'],
   fonts: ['display', 'body', 'accent'],
   style: ['grounds', 'buttons', 'corners', 'align', 'eyebrow', 'paper'],
@@ -107,7 +107,7 @@ function cta(v, defLabel, defTarget, phone) {
  * @returns site object (paths to source files are under `assets` for prepare.mjs)
  */
 export function buildSite(j, core, ctx) {
-  const { rootDir, td, themesDoc, fontsDoc, vibesDoc = { vibes: {} }, warn, tip } = ctx
+  const { rootDir, td, themesDoc, fontsDoc, vibesDoc = { vibes: {} }, introsDoc = { presets: {} }, warn, tip } = ctx
   for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
   if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
   const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
@@ -382,6 +382,24 @@ export function buildSite(j, core, ctx) {
   }
   if (style.label.font !== 'mono' && style.buttons.font !== 'mono') fonts.mono = null
 
+  // ---- ribbon: a slow marquee under the hero (their services, or their own words) -------------
+  let ribbon = null
+  if (j.ribbon !== false) {
+    const items = (Array.isArray(j.ribbon) ? j.ribbon.map(txt) : services.map((x) => x.name)).filter(Boolean).slice(0, 10)
+    if (items.length >= 2) ribbon = { items }
+    else if (Array.isArray(j.ribbon)) warn('ribbon', 'The ribbon needs at least 2 short items — hidden.')
+  }
+
+  // ---- intro (the loading screen: logo fills, then turns into dots) ------------------------
+  let intro = null
+  if (j.intro !== false) {
+    const IN = introsDoc.presets || {}
+    let name = typeof j.intro === 'string' ? j.intro.toLowerCase().trim() : null
+    if (name && !IN[name]) { warn('intro', `"${j.intro}" isn't an intro. Use one of: ${Object.keys(IN).join(', ')}, or false for none. The vibe's intro was used.`); name = null }
+    name = name || (IN[vibe.intro] ? vibe.intro : introsDoc.default)
+    if (IN[name]) { const { label, bestFor, ...p } = IN[name]; intro = { name, ...p } }
+  }
+
   // ---- effects --------------------------------------------------------------------------
   const ef = isObj(j.effects) ? j.effects : {}
   const cursorSpec = isObj(ef.cursor) ? ef.cursor : {}
@@ -394,6 +412,7 @@ export function buildSite(j, core, ctx) {
     smoothScroll: ef.smoothScroll !== false,
     grain: ef.grain !== false,
     cursorRing: ef.cursorHalo !== false,
+    actionBar: ef.actionBar !== false,
   }
 
 
@@ -407,7 +426,7 @@ export function buildSite(j, core, ctx) {
         mono: fonts.mono ? { name: fonts.mono.name } : null,
       },
       style,
-      logoAlt, logoStyle, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      logoAlt, logoStyle, intro, ribbon, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,

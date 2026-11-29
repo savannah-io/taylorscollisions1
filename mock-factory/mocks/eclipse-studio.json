@@ -165,26 +165,31 @@
     },
     {
       "name": "Acrylic & Dip",
+      "price": "From $40",
       "icon": "swatch",
       "blurb": "Acrylic full set $45, fill-in $40 · Dip/SNS full set $40."
     },
     {
       "name": "Builder Gel & Tap",
+      "price": "From $50",
       "icon": "star",
       "blurb": "Full sets $55 · fill-ins $50."
     },
     {
       "name": "GelX",
+      "price": "$60",
       "icon": "bolt",
       "blurb": "Full set $60 · soak-off $10."
     },
     {
       "name": "Manicures",
+      "price": "From $20",
       "icon": "hand-thumb-up",
       "blurb": "Gel $35 · regular $20."
     },
     {
       "name": "Pedicures",
+      "price": "From $28",
       "icon": "heart",
       "blurb": "Five tiers, from the $28 Express to the $68 Supernova with milk & honey and paraffin."
     }

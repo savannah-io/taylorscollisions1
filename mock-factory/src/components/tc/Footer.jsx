@@ -57,7 +57,7 @@ export default function Footer({ m }) {
         <div className="grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-12 pt-12 border-t border-white/10">
           <div className="col-span-2 md:col-span-4">
             <div className="h-10 md:h-11 mb-6 flex items-center max-w-[260px]"><Logo site={site} name={name} surface="dark" className="h-full" /></div>
-            {f.about && <p className="text-white/60 leading-relaxed text-[0.95rem] max-w-sm mb-6">{f.about}</p>}
+            {f.about && <p className="text-white/75 leading-relaxed text-[0.95rem] max-w-sm mb-6">{f.about}</p>}
             {site.social.length > 0 && (
               <div className="flex items-center gap-2">
                 {site.social.map(({ network, href }) => (
@@ -99,7 +99,7 @@ export default function Footer({ m }) {
                 ))}
               </dl>
             ) : (
-              <p className="text-white/60 text-[0.95rem]">{phone ? 'Call for hours' : 'Get in touch for hours'}</p>
+              <p className="text-white/75 text-[0.95rem]">{phone ? 'Call for hours' : 'Get in touch for hours'}</p>
             )}
             {f.extraLink && <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex link-u label text-primary-200">{f.extraLink.label}<Arrow className="w-3.5 h-3.5" /></a>}
           </Col>

@@ -96,3 +96,31 @@ export async function sampleModel(src, n, view) {
   }
   return { pos, nrm: out, w: 2 * maxR, h: y1 - y0 }
 }
+
+/**
+ * A baked dot figure (assets-3d/points/<id>.bin, made by scripts/bake-points.mjs):
+ *   "BDP1" · uint32 n · float32 w · float32 h · int16 positions (n×3, /32767×2) · int8 normals (n×3, /127)
+ * Points are stored in random order, so the first `want` are a fair sample (phones take fewer).
+ * The stockpile `view` (rotationY, scale, yOffset) is applied here, as for GLBs.
+ */
+export async function loadPoints(src, want, view) {
+  const buf = await (await fetch(src)).arrayBuffer()
+  const dv = new DataView(buf)
+  if (String.fromCharCode(dv.getUint8(0), dv.getUint8(1), dv.getUint8(2), dv.getUint8(3)) !== 'BDP1') throw new Error('not a BDP1 file')
+  const n = dv.getUint32(4, true)
+  const w = dv.getFloat32(8, true), h = dv.getFloat32(12, true)
+  const P = new Int16Array(buf, 16, n * 3)
+  const N = new Int8Array(buf, 16 + n * 6, n * 3)
+  const s = view?.scale ?? 1
+  const a = ((view?.rotationY ?? 0) * Math.PI) / 180, c = Math.cos(a), sn = Math.sin(a)
+  const yOff = (view?.yOffset ?? 0) * 0.5
+  const pos = new Float32Array(want * 3), nrm = new Float32Array(want * 3)
+  for (let i = 0; i < want; i++) {
+    const k = (i % n) * 3
+    const x = (P[k] / 32767) * 2 * s, y = (P[k + 1] / 32767) * 2 * s, z = (P[k + 2] / 32767) * 2 * s
+    pos[i * 3] = x * c + z * sn; pos[i * 3 + 1] = y + yOff; pos[i * 3 + 2] = -x * sn + z * c
+    const nx = N[k] / 127, ny = N[k + 1] / 127, nz = N[k + 2] / 127
+    nrm[i * 3] = nx * c + nz * sn; nrm[i * 3 + 1] = ny; nrm[i * 3 + 2] = -nx * sn + nz * c
+  }
+  return { pos, nrm, w: w * s, h: h * s }
+}

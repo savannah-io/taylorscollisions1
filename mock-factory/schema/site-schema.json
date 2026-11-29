@@ -994,6 +994,14 @@
               "hand-thumb-up",
               null
             ]
+          },
+          "price": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 24,
+            "description": "Their published price, e.g. \"From $40\"."
           }
         },
         "required": [
@@ -1347,6 +1355,10 @@
             }
           },
           "description": "Optional custom cursor PNGs (≤32px) in generated/."
+        },
+        "actionBar": {
+          "type": "boolean",
+          "description": "Phones: Book + Call bar pinned to the bottom. Default true."
         }
       }
     },
@@ -1538,6 +1550,47 @@
           ]
         }
       }
+    },
+    "intro": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "const": false
+        },
+        {
+          "enum": [
+            "bloom",
+            "reveal",
+            "ignite",
+            "calm",
+            "glow",
+            "slam",
+            "scan"
+          ]
+        }
+      ],
+      "description": "The loading screen (logo fills in two tones, then bursts into the 3D dots). null = the vibe's. config/intros.json"
+    },
+    "ribbon": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "const": false
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 10
+        }
+      ],
+      "description": "Marquee under the hero. null = their service names; array = your own short words; false = hide."
     }
   }
 }

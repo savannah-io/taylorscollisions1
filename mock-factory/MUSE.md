@@ -304,6 +304,9 @@ takedowns and renames find the files.
 | `theme` | `"mauve"` or `{ "primary": "#E04529", "dark": "#0E2D46" }` | 4.4 |
 | `style` | `{ "grounds": "dark", "buttons": "square" }` (rarely: overrides one piece of the vibe) | 4.4a |
 | `fonts` | `{ "display": "Anton", "body": "Archivo" }` (rarely: overrides the vibe's fonts) | 4.5 |
+| `intro` | `"bloom"` · `false` (null = the vibe's loading screen) | 4.4b |
+| `ribbon` | `null` = a slow marquee of their service names (with their photos) under the hero · `["Walk-ins welcome", "Gel-X", "Custom art"]` = your own short words · `false` = hide | — |
+| `services[].price` | `"From $40"` — exactly as THEY publish it; shown big on the card. null = no price | — |
 | `logo` | `"generated/eclipse-studio-logo.png"` | 4.6 |
 | `social` | `{ "instagram": "https://instagram.com/…", "facebook": "https://…" }` | Real profiles only: instagram, facebook, tiktok, youtube, x, linkedin, google, yelp |
 | `ctaText` | `"Book Now"` | Main button text everywhere. `null` = trade default |
@@ -370,6 +373,7 @@ Never people's faces in focus, never another business's or stock photos.
 **Layout + effects**: `sections` = order and visibility, e.g.
 `["hero", "ctaBand", "services", "gallery", "booking", "reviews"]` (the hero is always first).
 `effects` = `{ "particles": true, "waves": true, "smoothScroll": true, "grain": true, "cursorHalo": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
+`actionBar` = on phones, a Book + Call bar pinned to the bottom after the hero (default on).
 `particles` = the cloud of dots (3D model + section forms + name in dots), `waves` = the dotted
 wave field, `cursorHalo` = the dot-and-ring cursor with magnetic buttons, `cursor` = optional
 custom cursor PNGs instead of the ring. All default to on; leave `effects` out. (Old names still
@@ -409,6 +413,27 @@ cleaning and anything else → clean).
 **Girlier / softer** = `"vibe": "soft-luxe"` + a soft colour (`mauve`, `blush`, `lavender`,
 `plum`, `sage`). **More masculine / tougher** = `bold` or `street` + `blue`, `navy`,
 `charcoal`, `red`. **More upscale** = `editorial` + `gold`, `charcoal`, `burgundy`.
+
+### 4.4b The loading screen (`intro`)
+Every mock opens on a deep, theme-coloured screen where their logo fills in two tones. Then the
+logo **turns into dots**: they burst out with a flash, the curtain opens, and the dots gather into
+the hero's 3D figure while the camera glides in. The vibe picks the feel. Change it with
+`"intro": "<preset>"`, or turn it off with `"intro": false`. Repeat visits in the same session get a
+quick version.
+
+| Intro (write this) | Feel | Best for |
+|---|---|---|
+| `bloom` | Bloom — soft, slow, glowing | beauty, nails, lashes, spas, florists, bridal |
+| `reveal` | Reveal — a slow sweep of light, cinematic | luxury, fine dining, cocktail bars, jewellers, real estate |
+| `ignite` | Ignite — strong and punchy | auto, trades, contractors, marine |
+| `calm` | Calm — crisp and composed | medical, dental, legal, financial, professional services |
+| `glow` | Glow — warm, rising like steam | cafés, bakeries, restaurants, food |
+| `slam` | Slam — fast and loud | barbers, gyms, tattoo, streetwear |
+| `scan` | Scan — techy, precise | studios, tech, photographers, agencies |
+
+Default per vibe: soft-luxe → bloom, editorial → reveal, bold → ignite, clean → calm, warm → glow,
+street → slam, studio → scan. It uses their logo when it has a clean background. Otherwise it
+spells their name. Timings live in `config/intros.json`.
 
 ### 4.4 Colours: ONE word (`theme`)
 `"theme": "red"` recolours **everything**: buttons, bands, gradients, glows, stripes, the
@@ -606,6 +631,8 @@ with its `sha`.
 | "make it warmer / friendlier" | `"vibe": "warm"` |
 | "make it light instead of dark" (or the reverse) | `"style": { "grounds": "light" }` / `"dark"` |
 | "square buttons" / "round buttons" | `"style": { "buttons": "square" }` / `"pill"` |
+| "make the loading screen slower / more luxury" | `"intro": "reveal"` (or bloom) · punchier: `"ignite"` / `"slam"` · none: `false` |
+| "show their prices" | add `"price": "From $40"` to each service (their published prices only) |
 | "different heading font" | `"fonts": { "display": "Bodoni Moda" }` (4.5 list) |
 | "show the logo in their colours" | `"logo": { "src": "generated/<slug>-logo.png", "style": "original" }` |
 | "use their logo" | Upload `generated/<slug>-logo.png` → `"logo": "generated/<slug>-logo.png"` |

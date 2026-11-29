@@ -23,7 +23,7 @@ export default function ReviewsSection({ m }) {
           </div>
           <div className="lg:col-span-4">
             <div className="hidden lg:block h-[200px] mb-4" data-stage-box data-stage-dim="0.85" aria-hidden />
-            {r.text && <p className="lede text-fg/60">{r.text}</p>}
+            {r.text && <p className="lede text-fg/75">{r.text}</p>}
           </div>
         </div>
         <div className="grid md:grid-cols-3 gap-3 sm:gap-4">

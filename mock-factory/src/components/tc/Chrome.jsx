@@ -6,6 +6,7 @@
  */
 import dynamic from 'next/dynamic'
 import { useEffect, useRef, useState } from 'react'
+import { intro } from './intro'
 
 const Stage = dynamic(() => import('../stage/Stage'), { ssr: false, loading: () => null })
 
@@ -20,7 +21,9 @@ export default function Chrome({ m }) {
   useEffect(() => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches
-    setEnv({ reduce, fine, gl: !reduce && canGL() })
+    const gl = !reduce && canGL()
+    if (!gl || !fx.particles) intro.noStage(true)
+    setEnv({ reduce, fine, gl })
   }, [])
 
   // Lenis smooth scroll (wheel/trackpad; touch keeps native scrolling).
@@ -43,6 +46,7 @@ export default function Chrome({ m }) {
       <ScrollProgress />
       {fx.grain && !env.reduce && <div className="grain" aria-hidden />}
       {fx.cursorRing && env.fine && !env.reduce && !site.cursor && <Cursor />}
+      {fx.actionBar && (site.hero.primaryCta || m.phone) && <ActionBar m={m} />}
     </>
   )
 }
@@ -120,6 +124,37 @@ function Cursor() {
     <div className="cur" ref={el} aria-hidden>
       <div className="cur__dot" />
       <div className="cur__ring" />
+    </div>
+  )
+}
+
+/** Phones: Book + Call pinned to the bottom once the hero has scrolled away (hidden over the footer). */
+function ActionBar({ m }) {
+  const { site, phone } = m
+  const [on, setOn] = useState(false)
+  useEffect(() => {
+    let raf = 0
+    const read = () => {
+      raf = 0
+      const f = document.getElementById('contact')
+      const footerIn = f && f.getBoundingClientRect().top < window.innerHeight - 40
+      setOn(window.scrollY > window.innerHeight * 0.75 && !footerIn)
+    }
+    const fire = () => { if (!raf) raf = requestAnimationFrame(read) }
+    read()
+    window.addEventListener('scroll', fire, { passive: true })
+    return () => { window.removeEventListener('scroll', fire); cancelAnimationFrame(raf) }
+  }, [])
+  const cta = site.hero.primaryCta
+  return (
+    <div className={`action-bar md:hidden tone-${site.style.grounds === 'light' ? 'light' : 'dark'} ${on ? 'is-on' : ''}`} aria-hidden={!on}>
+      {cta && <a href={cta.href} className="btn-cta btn-cta-primary flex-1" tabIndex={on ? 0 : -1}>{cta.label}</a>}
+      {phone && (
+        <a href={`tel:${phone.tel}`} className={`btn-cta btn-cta-ghost ${cta ? '' : 'flex-1'}`} tabIndex={on ? 0 : -1} aria-label={`Call ${phone.display}`}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5.5 4h3.2l1.6 4.2-2.1 1.3a11 11 0 0 0 5.3 5.3l1.3-2.1 4.2 1.6v3.2a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 4 5.5 1.5 1.5 0 0 1 5.5 4z" /></svg>
+          Call
+        </a>
+      )}
     </div>
   )
 }

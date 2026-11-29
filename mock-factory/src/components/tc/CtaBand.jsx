@@ -10,7 +10,7 @@ export default function CtaBand({ m }) {
     <Section m={m} area="ctaBand" form="ring" className="py-24 sm:py-32 text-center">
       <div className="container z-content">
         <div className="relative max-w-4xl mx-auto">
-          <div className="absolute -inset-x-6 sm:-inset-x-28 -inset-y-16 sm:-inset-y-20 pointer-events-none" data-stage-box data-stage-dim="0.55" aria-hidden />
+          <div className="absolute -inset-x-6 sm:-inset-x-28 -inset-y-16 sm:-inset-y-20 pointer-events-none" data-stage-box data-stage-dim="0.4" aria-hidden />
           {c.kicker && <motion.p className="eyebrow mb-7 justify-center" initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }}>{c.kicker}</motion.p>}
           <Title lines={c.title} accent={Boolean(site.fonts.accent)} hlClass="text-hl" className="font-display text-fg h-section mb-10" />
           <motion.div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3 justify-center items-stretch sm:items-center max-w-xs sm:max-w-none mx-auto" initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2, duration: 0.8 }}>

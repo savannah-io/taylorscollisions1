@@ -8,7 +8,8 @@
     "fonts": "null = the vibe's fonts. Override one: { \"display\": \"…\", \"body\": \"…\", \"accent\": \"…\" | false }",
     "guide": "Every field explained: mock-factory/MUSE.md Part 4.",
     "vibe": "ONE word sets the look: soft-luxe (nails, salons, spas, boutiques), editorial (luxury, fine dining, jewellers), bold (auto, trades, contractors), clean (medical, legal, pro services), warm (cafés, bakeries, restaurants), street (barbers, tattoo, gyms), studio (photo, tech, creative). null = the trade's default. config/vibes.json + MUSE.md 4.4a",
-    "style": "null = the vibe's look. Override one: { \"grounds\": \"light|dark\", \"buttons\": \"pill|soft|square\", \"corners\": \"round|soft|sharp\", \"align\": \"left|center\" }"
+    "style": "null = the vibe's look. Override one: { \"grounds\": \"light|dark\", \"buttons\": \"pill|soft|square\", \"corners\": \"round|soft|sharp\", \"align\": \"left|center\" }",
+    "services[].price": "Optional: the price exactly as THEY publish it (\"From $40\", \"$60\", \"$12–18\"). Shown on the card. null = no price."
   },
   "slug": "starter",
   "businessName": "Your Company",
@@ -218,31 +219,37 @@
   "services": [
     {
       "name": "[Main Service]",
+      "price": "[From $00]",
       "icon": null,
       "blurb": "[Their #1 service in one or two factual sentences — this card is the big featured one.]"
     },
     {
       "name": "[Service 2]",
+      "price": "[From $00]",
       "icon": null,
       "blurb": "[One factual line.]"
     },
     {
       "name": "[Service 3]",
+      "price": "[From $00]",
       "icon": null,
       "blurb": "[One factual line.]"
     },
     {
       "name": "[Service 4]",
+      "price": null,
       "icon": null,
       "blurb": "[One factual line.]"
     },
     {
       "name": "[Service 5]",
+      "price": null,
       "icon": null,
       "blurb": "[One factual line.]"
     },
     {
       "name": "[Service 6]",
+      "price": null,
       "icon": null,
       "blurb": "[One factual line.]"
     }

@@ -15,7 +15,8 @@ import { Component, useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { cloudVert, cloudFrag, wavesVert, wavesFrag } from './shaders'
 import { orb, ring, lattice, sheet, helix, calendar, star, text as textShape, scatter, rnd, reseed } from './shapes'
-import { sampleModel } from './modelPoints'
+import { sampleModel, loadPoints } from './modelPoints'
+import { intro } from '../tc/intro'
 
 const FORMS = ['hero', 'ring', 'lattice', 'sheet', 'helix', 'calendar', 'star', 'text']
 // Nominal size (world units) for fitting each form into a screen box, and how it turns.
@@ -30,6 +31,40 @@ const FORM = {
   text: { w: 6.2, h: 1.4, spin: 0, tilt: 0, look: 0.04, dot: 0.6, push: 0.55 },
 }
 const CAM_Z = 7.4, FOV = 42
+const MODES = { radial: 0, swirl: 1, rise: 2, implode: 3, scan: 4 }
+
+/** Screen-space points (px) covering a logo image or a line of text drawn into `rect`. */
+async function markPoints(n, { logo, text, font, upper, rect }) {
+  const cw = Math.max(64, Math.min(900, Math.round(rect.w * 1.5))), ch = Math.max(16, Math.round((cw * rect.h) / Math.max(1, rect.w)))
+  const cv = document.createElement('canvas'); cv.width = cw; cv.height = ch
+  const ctx = cv.getContext('2d')
+  if (logo) {
+    const img = new Image(); img.src = logo
+    await img.decode()
+    const k = Math.min(cw / img.naturalWidth, ch / img.naturalHeight)
+    const w = img.naturalWidth * k, h = img.naturalHeight * k
+    ctx.drawImage(img, (cw - w) / 2, (ch - h) / 2, w, h)
+  } else {
+    let px = ch * 0.8
+    ctx.font = `${font.weight} ${px}px "${font.name}", sans-serif`
+    const s = upper ? text.toUpperCase() : text
+    const tw = ctx.measureText(s).width
+    if (tw > cw * 0.98) { px *= (cw * 0.98) / tw; ctx.font = `${font.weight} ${px}px "${font.name}", sans-serif` }
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
+    ctx.fillText(s, cw / 2, ch / 2)
+  }
+  const img = ctx.getImageData(0, 0, cw, ch).data
+  const hits = []
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) if (img[(y * cw + x) * 4 + 3] > 110) hits.push(x, y)
+  if (!hits.length) return null
+  const out = new Float32Array(n * 2), m = hits.length / 2
+  for (let i = 0; i < n; i++) {
+    const k = Math.floor(rnd() * m)
+    out[i * 2] = rect.x + ((hits[k * 2] + rnd()) / cw) * rect.w
+    out[i * 2 + 1] = rect.y + ((hits[k * 2 + 1] + rnd()) / ch) * rect.h
+  }
+  return out
+}
 const damp = THREE.MathUtils.damp
 const live = { px: 0, py: 0, pointerOn: 0 }
 const col = (hex) => new THREE.Color(hex)
@@ -37,7 +72,7 @@ const col = (hex) => new THREE.Color(hex)
 class Boundary extends Component {
   constructor(p) { super(p); this.state = { failed: false } }
   static getDerivedStateFromError() { return { failed: true } }
-  componentDidCatch() { document.documentElement.classList.remove('stage-on') }
+  componentDidCatch() { document.documentElement.classList.remove('stage-on'); intro.noStage(true) }
   render() { return this.state.failed ? null : this.props.children }
 }
 
@@ -70,6 +105,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
     g.setAttribute('aRand', new THREE.BufferAttribute(Float32Array.from({ length: count }, () => rnd()), 1))
     g.setAttribute('aSize', new THREE.BufferAttribute(Float32Array.from({ length: count }, () => 0.6 + Math.pow(rnd(), 3) * 2.2), 1))
     g.setAttribute('aNrm', new THREE.BufferAttribute(new Float32Array(count * 3), 3))
+    g.setAttribute('aStart', new THREE.BufferAttribute(new Float32Array(count * 3), 3))
     g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 30)
     return g
   }, [count])
@@ -83,6 +119,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
     uFrom: { value: 0 }, uTo: { value: 0 }, uT: { value: 0 }, uAssemble: { value: 0 }, uTime: { value: 0 },
     uPointer: { value: new THREE.Vector3(99, 99, 0) }, uPointerOn: { value: 0 }, uPixelRatio: { value: 1 }, uScale: { value: 13 },
     uShade: { value: 0 }, uDark: { value: 1 }, uDotScale: { value: 1 }, uDim: { value: 1 }, uSizeK: { value: 1 }, uPushR: { value: 1.5 },
+    uHoldEnd: { value: 0 }, uBlastEnd: { value: 0.1 }, uSpread: { value: 9 }, uMode: { value: 0 }, uOrigin: { value: new THREE.Vector3() }, uFlash: { value: 0.6 }, uVis: { value: 0 },
     uCA: { value: new THREE.Color() }, uCB: { value: new THREE.Color() }, uAcc: { value: new THREE.Color() }, uShadeCol: { value: new THREE.Color() },
   }), [])
 
@@ -90,7 +127,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
   useEffect(() => {
     let on = true
     const modelJob = model
-      ? Promise.race([sampleModel(model.src, count, model.view).catch(() => null), new Promise((r) => setTimeout(() => r(null), 7000))])
+      ? Promise.race([(model.format === 'bin' ? loadPoints(model.src, count, model.view) : sampleModel(model.src, count, model.view)).catch(() => null), new Promise((r) => setTimeout(() => r(null), 7000))])
       : Promise.resolve(null)
     modelJob.then((res) => {
       if (!on) return
@@ -102,6 +139,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
         FORM.hero.h = Math.max(1, res.h * 1.12)
       }
       setReady(true)
+      intro.stageReady(true)
     })
     const fontJob = Promise.race([document.fonts.load(`${font.weight} 120px "${font.name}"`).then(() => document.fonts.ready), new Promise((r) => setTimeout(r, 3000))]).catch(() => null)
     fontJob.then(() => {
@@ -112,7 +150,11 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
     return () => { on = false }
   }, [geo, uniforms, model, count, font, upper, name])
 
-  const st = useMemo(() => ({ m: 0, ang: 0, lastY: -1, moved: 0, v: new THREE.Vector3(), ray: new THREE.Ray(), plane: new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), pos: new THREE.Vector3(), first: true }), [])
+  // The intro: wait for the loading screen's "go", redraw its logo in dots at the same spot, then burst.
+  const run = useMemo(() => ({ phase: 'wait', t: 0, dur: 1800, dolly: 1, go: null }), [])
+  useEffect(() => intro.on((ph, data) => { if (ph === 'go' && data && !run.go) run.go = data }), [run])
+
+  const st = useMemo(() => ({ m: 0, ang: 0, lastY: -1, moved: 0, v: new THREE.Vector3(), ray: new THREE.Ray(), plane: new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), pos: new THREE.Vector3(), inv: new THREE.Matrix4(), first: true }), [])
 
   useFrame((state, dt) => {
     const d = Math.min(dt, 1 / 30)
@@ -121,7 +163,45 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
     u.uTime.value += d
     u.uPixelRatio.value = state.gl.getPixelRatio()
     u.uScale.value = mobile ? 10 : 13
-    if (ready) u.uAssemble.value = Math.min(1, u.uAssemble.value + d / 1.8)
+    if (ready && run.phase === 'wait') {
+      const g = run.go || (intro.phase() === 'done' ? {} : null)
+      if (g && grp.current) {
+        run.phase = 'prep'
+        const quick = Boolean(g.quick) || !g.rect
+        run.dur = quick ? 1900 : g.blastMs || 4600
+        run.dolly = quick ? 1 : g.dolly || 1.2
+        u.uMode.value = MODES[g.mode] ?? 0
+        u.uSpread.value = g.spread || 9
+        u.uFlash.value = g.flash ?? 0.6
+        u.uHoldEnd.value = g.rect ? Math.min(0.2, 380 / run.dur) : 0
+        u.uBlastEnd.value = u.uHoldEnd.value + (quick ? 0.12 : 0.1)
+        const start = g.rect
+          ? markPoints(count, { logo: g.logo, text: name, font, upper, rect: g.rect }).catch(() => null)
+          : Promise.resolve(null)
+        start.then((pts) => {
+          const a = geo.attributes.aStart.array
+          grp.current.updateMatrixWorld(true)
+          const visH = 2 * CAM_Z * Math.tan((FOV * Math.PI) / 360), visW = visH * (size.width / size.height)
+          const toLocal = (px, py) => st.v.set(((px / size.width) * 2 - 1) * visW / 2, (1 - (py / size.height) * 2) * visH / 2, 0).applyMatrix4(st.inv)
+          st.inv.copy(grp.current.matrixWorld).invert()
+          if (pts) for (let i = 0; i < count; i++) { toLocal(pts[i * 2], pts[i * 2 + 1]); a[i * 3] = st.v.x; a[i * 3 + 1] = st.v.y; a[i * 3 + 2] = st.v.z }
+          if (g.rect) { toLocal(g.rect.x + g.rect.w / 2, g.rect.y + g.rect.h / 2); u.uOrigin.value.copy(st.v) } else u.uOrigin.value.set(0, 0, 0)
+          if (!pts) a.fill(0)
+          geo.attributes.aStart.needsUpdate = true
+          run.phase = 'play'; run.t = 0; u.uVis.value = 1
+        })
+      }
+    }
+    if (run.phase === 'play') {
+      run.t += d * 1000
+      u.uAssemble.value = Math.min(1, run.t / run.dur)
+      if (u.uAssemble.value >= 1) run.phase = 'done'
+    }
+    // cinematic camera: pulls back as the dots burst, then glides in while they gather
+    const A0 = u.uAssemble.value, hE = u.uHoldEnd.value, bE = u.uBlastEnd.value
+    const pull = THREE.MathUtils.smoothstep(A0, hE, bE) * (1 - THREE.MathUtils.smoothstep(A0, bE, 0.97))
+    camera.position.z = CAM_Z * (1 + (run.dolly - 1) * pull)
+    const settle = THREE.MathUtils.smoothstep(A0, bE, 1)
 
     const list = secs.current
     if (!list.length || !grp.current) return
@@ -174,12 +254,12 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
 
     // Turn: the model turntables slowly and follows the pointer; flat forms face the camera.
     const FA = FORM[FORMS[A.form]], FB = FORM[FORMS[B.form]]
-    st.ang += d * THREE.MathUtils.lerp(FA.spin, FB.spin, e)
+    st.ang += d * THREE.MathUtils.lerp(FA.spin, FB.spin, e) * settle
     const wrap = ((st.ang + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI
     const spinW = THREE.MathUtils.lerp(FA.spin > 0 ? 1 : 0, FB.spin > 0 ? 1 : 0, e)
     const look = THREE.MathUtils.lerp(FA.look, FB.look, e)
-    grp.current.rotation.y = damp(grp.current.rotation.y, wrap * spinW + live.px * look, 6, d)
-    grp.current.rotation.x = damp(grp.current.rotation.x, THREE.MathUtils.lerp(FA.tilt, FB.tilt, e) - live.py * look * 0.5, 6, d)
+    grp.current.rotation.y = damp(grp.current.rotation.y, (wrap * spinW + live.px * look) * settle, 6, d)
+    grp.current.rotation.x = damp(grp.current.rotation.x, (THREE.MathUtils.lerp(FA.tilt, FB.tilt, e) - live.py * look * 0.5) * settle, 6, d)
     u.uSizeK.value = THREE.MathUtils.clamp(grp.current.scale.x, 0.4, 1) * THREE.MathUtils.lerp(FA.dot, FB.dot, e)
     u.uPushR.value = THREE.MathUtils.lerp(FA.push, FB.push, e)
 
@@ -260,7 +340,7 @@ function Waves({ count, mobile, colors }) {
     u.uPixelRatio.value = state.gl.getPixelRatio()
     u.uAspect.value = size.width / size.height
     u.uCamZ.value = camera.position.z
-    u.uOn.value = damp(u.uOn.value, 1, 1.2, d)
+    u.uOn.value = damp(u.uOn.value, intro.phase() === 'loading' ? 0 : 1, 0.9, d)
     const k = stageTone.dark
     u.uCol.value.lerpColors(light, darkC, k)
     u.uStrength.value = THREE.MathUtils.lerp(0.7, 1, k)
@@ -302,7 +382,7 @@ export default function Stage({ particles = true, waves = true, model, colors, f
           fallback={null}
         >
           {waves && <Waves count={mobile ? 8000 : 24000} mobile={mobile} colors={colors} />}
-          {particles && <Cloud count={mobile ? 16000 : 48000} mobile={mobile} model={model} colors={colors} font={font} upper={upper} name={name} />}
+          {particles && <Cloud count={mobile ? 16000 : 40000} mobile={mobile} model={model} colors={colors} font={font} upper={upper} name={name} />}
         </Canvas>
       </Boundary>
     </div>

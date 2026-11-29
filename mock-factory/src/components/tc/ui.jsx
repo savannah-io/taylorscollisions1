@@ -22,13 +22,13 @@ function tokens(line) {
  * (falsy skipped). The line at `accentLine` (default: the second) is set in the accent
  * italic when the mock has an accent font, else in the highlight colour. *word* = accent too.
  */
-export function Title({ as = 'h2', lines, accent, accentLine = 1, className = '', hlClass = '', lineClass = '', delay = 0, animate = 'inView', style }) {
+export function Title({ as = 'h2', lines, accent, accentLine = 1, className = '', hlClass = '', lineClass = '', delay = 0, animate = 'inView', play = true, style }) {
   const reduce = useReducedMotion()
   const list = (Array.isArray(lines) ? lines : [lines]).filter(Boolean)
   const Tag = motion[as] || motion.h2
   const container = { hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: delay } } }
   const word = { hidden: reduce ? { opacity: 0 } : { y: '110%' }, show: { y: 0, opacity: 1, transition: { duration: 0.95, ease: EASE } } }
-  const trigger = animate === 'mount' ? { initial: 'hidden', animate: 'show' } : { initial: 'hidden', whileInView: 'show', viewport: { once: true, margin: '-10% 0px' } }
+  const trigger = animate === 'mount' ? { initial: 'hidden', animate: play ? 'show' : 'hidden' } : { initial: 'hidden', whileInView: 'show', viewport: { once: true, margin: '-10% 0px' } }
   return (
     <Tag className={className} variants={container} {...trigger} aria-label={list.join(' ').replace(/\*/g, '')} style={style}>
       {list.map((line, li) => {

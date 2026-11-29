@@ -13,6 +13,8 @@ import ReviewsSection from './ReviewsSection'
 import GallerySection from './GallerySection'
 import Footer from './Footer'
 import Chrome from './Chrome'
+import Preloader from './Preloader'
+import Ribbon from './Ribbon'
 
 const SECTIONS = { hero: Hero, ctaBand: CtaBand, process: ProcessSection, booking: BookingSection, guarantee: GuaranteeSection, services: ServicesSection, gallery: GallerySection, reviews: ReviewsSection }
 
@@ -58,6 +60,7 @@ export default function SitePage({ m }) {
   return (
     <div style={style} data-mock={m.slug} data-vibe={S.vibe} data-eyebrow={S.eyebrow} data-align={S.align} {...(site.cursor ? { 'data-cursor': '' } : {})} className="font-body antialiased">
       <style dangerouslySetInnerHTML={{ __html: site.fontCss }} />
+      {site.intro && <Preloader m={m} />}
       <Chrome m={m} />
       <main className="min-h-screen">
         <Header m={m} />
@@ -67,6 +70,7 @@ export default function SitePage({ m }) {
             <div key={id} style={{ display: 'contents' }}>
               <S m={m} />
               {i === 0 && <div id="after-hero" />}
+              {i === 0 && site.ribbon && <Ribbon m={m} />}
             </div>
           )
         })}

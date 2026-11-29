@@ -7,9 +7,10 @@
 import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { Title, Rich, Arrow } from './ui'
+import { useIntroPhase } from './intro'
 
 const EASE = [0.16, 1, 0.3, 1]
-const fade = (delay) => ({ initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.9, delay, ease: EASE } })
+const fadeIn = (play, base) => (delay) => ({ initial: { opacity: 0, y: 14 }, animate: play ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }, transition: { duration: 1, delay: base + delay, ease: EASE } })
 
 export default function Hero({ m }) {
   const { site } = m
@@ -25,6 +26,11 @@ export default function Hero({ m }) {
   const bg = h.background || {}
   const hasBg = Boolean(bg.desktop || bg.mobile || bg.video || bg.videoMobile)
   const ground = tone === 'dark' ? 'var(--hero-bg)' : 'var(--paper)'
+  // With a loading screen, everything waits for the logo to burst into dots, then rises in.
+  const phase = useIntroPhase()
+  const play = phase !== 'loading'
+  const base = site.intro ? 0.55 : 0
+  const fade = fadeIn(play, base)
 
   return (
     <section className={`hero-section sec-hero sec-${tone}`} id="top" data-stage="hero" data-tone={tone}>
@@ -46,7 +52,7 @@ export default function Hero({ m }) {
         <div className="hero-grid">
           <div className="hero-headline hero-content">
             {h.eyebrow && <motion.p {...fade(0.1)} className="eyebrow mb-5 lg:mb-8">{h.eyebrow}</motion.p>}
-            <Title as="h1" animate="mount" delay={0.15} lines={lines} accent={Boolean(site.fonts.accent)} accentLine={lines.length - 1}
+            <Title as="h1" animate="mount" play={play} delay={base + 0.15} lines={lines} accent={Boolean(site.fonts.accent)} accentLine={lines.length - 1}
               hlClass="text-hl" className="hero-h1 font-display text-fg" style={sizes} />
           </div>
 
@@ -56,7 +62,7 @@ export default function Hero({ m }) {
 
           <div className="hero-rest hero-content">
             {(h.subheadline || h.tagline) && (
-              <motion.p {...fade(0.5)} className="lede text-fg/70 max-w-[33rem] lg:mt-8 [&_strong]:text-fg [&_strong]:font-semibold">
+              <motion.p {...fade(0.5)} className="lede text-fg/75 max-w-[33rem] lg:mt-8 [&_strong]:text-fg [&_strong]:font-semibold">
                 <Rich text={h.subheadline || h.tagline} />
               </motion.p>
             )}
@@ -72,7 +78,7 @@ export default function Hero({ m }) {
                 {h.stats.map((stat) => (
                   <div key={stat.label} className="flex flex-col gap-2">
                     <span className="font-display text-fg leading-none" style={{ fontSize: 'calc(clamp(1.5rem, 2.4vw, 2.15rem) * var(--display-scale, 1))' }}>{stat.value}</span>
-                    <span className="label text-fg/55 !text-[10px]">{stat.label}</span>
+                    <span className="label text-fg/65 !text-[10.5px]">{stat.label}</span>
                   </div>
                 ))}
               </div>

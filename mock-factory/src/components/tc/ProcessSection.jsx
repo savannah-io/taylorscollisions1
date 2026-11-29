@@ -16,7 +16,7 @@ export default function ProcessSection({ m }) {
           <div className={side ? 'lg:col-span-7' : 'lg:col-span-8'}>
             {p.eyebrow && <p className="eyebrow mb-6">{p.eyebrow}</p>}
             <Title lines={p.title} accent={Boolean(m.site.fonts.accent)} hlClass="text-hl" className="font-display text-fg h-section mb-6" />
-            {p.text && <motion.p className="lede text-fg/65 max-w-xl mb-12" initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15, duration: 0.9 }}>{p.text}</motion.p>}
+            {p.text && <motion.p className="lede text-fg/75 max-w-xl mb-12" initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15, duration: 0.9 }}>{p.text}</motion.p>}
             <ol className="border-t border-fg/10">
               {p.steps.map((step, i) => (
                 <motion.li key={step.title} className="group grid grid-cols-[2.75rem_1fr] sm:grid-cols-[4.5rem_1fr] gap-x-4 py-6 sm:py-7 border-b border-fg/10"
@@ -27,7 +27,7 @@ export default function ProcessSection({ m }) {
                       <h3 className="font-display text-fg" style={{ fontSize: 'calc(clamp(1.45rem, 2.4vw, 1.95rem) * var(--display-scale, 1))' }}>{step.title}</h3>
                       <Icon name={step.icon} className="w-[18px] h-[18px] text-hl/80 shrink-0 transition-transform duration-500 group-hover:translate-x-1" />
                     </div>
-                    {step.body && <p className="text-fg/60 leading-relaxed text-[0.97rem] max-w-lg">{step.body}</p>}
+                    {step.body && <p className="text-fg/75 leading-relaxed text-[0.97rem] max-w-lg">{step.body}</p>}
                   </div>
                 </motion.li>
               ))}

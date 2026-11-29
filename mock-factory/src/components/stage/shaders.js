@@ -39,9 +39,10 @@ vec3 curl(vec3 p){
 export const cloudVert = /* glsl */ `
 attribute vec3 aP1; attribute vec3 aP2; attribute vec3 aP3; attribute vec3 aP4;
 attribute vec3 aP5; attribute vec3 aP6; attribute vec3 aP7;
-attribute vec3 aScatter; attribute float aRand; attribute float aSize; attribute vec3 aNrm;
+attribute vec3 aScatter; attribute float aRand; attribute float aSize; attribute vec3 aNrm; attribute vec3 aStart;
 uniform float uFrom; uniform float uTo; uniform float uT;
 uniform float uAssemble; uniform float uTime;
+uniform float uHoldEnd; uniform float uBlastEnd; uniform float uSpread; uniform float uMode; uniform vec3 uOrigin; uniform float uFlash;
 uniform vec3 uPointer; uniform float uPointerOn; uniform float uPushR;
 uniform float uPixelRatio; uniform float uScale;
 uniform float uShade;      // 1 when form 0 is the sampled 3D model (normals valid)
@@ -71,11 +72,24 @@ void main(){
   // idle breathing (the model holds almost still)
   p += curl(p * 0.9 + uTime * 0.05) * 0.05 * (0.5 + aRand) * (1.0 - shadeW * 0.92);
 
-  // intro: a blast out to the edges, then the dots gather back in seven waves
-  float ex = clamp(uAssemble / 0.1, 0.0, 1.0); ex = 1.0 - pow(1.0 - ex, 4.0);
+  // intro: the dots hold the logo's shape, burst (style = uMode), then gather into the form in seven waves
+  float ex = smoothstep(uHoldEnd, uBlastEnd, uAssemble); ex = 1.0 - pow(1.0 - ex, 3.0);
+  float span = 1.0 - uBlastEnd;
   float wave = floor(aRand * 7.0) / 7.0;
-  float ga = clamp((uAssemble - 0.1 - wave * 0.62) / 0.28, 0.0, 1.0); ga = ga * ga * (3.0 - 2.0 * ga);
-  p = mix(mix(aScatter * 0.04, aScatter, ex), p, ga);
+  float ga = clamp((uAssemble - uBlastEnd - wave * span * 0.58) / (span * 0.42), 0.0, 1.0); ga = ga * ga * (3.0 - 2.0 * ga);
+  vec3 sc = aScatter * (uSpread / 9.0);
+  vec3 blast;
+  if (uMode < 0.5) blast = sc;                                                    // radial
+  else if (uMode < 1.5) {                                                         // swirl: a slow spiral
+    float a = (1.0 - ga) * 2.6 + aRand * 0.8; float cs = cos(a), sn = sin(a);
+    blast = vec3(sc.x * cs - sc.z * sn, sc.y * 0.6, sc.x * sn + sc.z * cs);
+  }
+  else if (uMode < 2.5) blast = vec3(sc.x * 0.9, abs(sc.y) * 0.7 + uSpread * 0.12, sc.z * 0.5);   // rise
+  else if (uMode < 3.5) blast = sc * 1.7;                                         // implode: far out, then slam in
+  else blast = vec3(sc.x * 1.6, (aRand - 0.5) * 0.3, sc.z * 0.25);              // scan: a horizontal sheet
+  vec3 startP = aStart + curl(aStart * 2.0 + uTime * 0.35) * 0.012;
+  blast.z *= 0.32; // keep the burst in a shallow band: no blobs flying into the camera
+  p = mix(mix(startP, uOrigin + blast, ex), p, ga);
 
   // pointer: dots get pushed away; on the model they lift off the surface
   vec3 d = p - uPointer;
@@ -95,10 +109,10 @@ void main(){
   gl_Position = projectionMatrix * mv;
   float ps = min(aSize * uScale * uSizeK * uPixelRatio / max(-mv.z, 0.1), 8.0 * uPixelRatio);
   float sd = (1.15 + aSize * 0.22) * uPixelRatio * uDotScale * (0.75 + 0.5 * ink) * (0.5 + 0.5 * facing);
-  gl_PointSize = mix(ps * (1.0 + burst * 0.5 + push * 0.7), sd * (1.0 + push * 0.3), vShade);
+  gl_PointSize = mix(ps * (1.0 + burst * 0.5 + push * 0.7 + (1.0 - ga) * ex * uFlash * 0.35), sd * (1.0 + push * 0.3), vShade);
 
   vAlpha = (0.55 + 0.45 * ga) * (1.0 - smoothstep(10.0, 18.0, -mv.z));
-  vBurst = max(burst, (1.0 - ga) * ex * 0.9);
+  vBurst = max(burst, (1.0 - ga) * ex * (0.5 + 0.5 * uFlash));
   vRand = aRand;
 }
 `
@@ -106,7 +120,7 @@ void main(){
 export const cloudFrag = /* glsl */ `
 precision highp float;
 uniform vec3 uCA; uniform vec3 uCB; uniform vec3 uAcc; uniform vec3 uShadeCol;
-uniform float uDim;
+uniform float uDim; uniform float uVis;
 varying float vAlpha; varying float vBurst; varying float vRand; varying float vShade; varying float vLit;
 void main(){
   vec2 c = gl_PointCoord - 0.5;
@@ -116,7 +130,7 @@ void main(){
   vec3 col = mix(uCA, uCB, vRand);
   col = mix(col, uShadeCol, vShade * 0.85);
   col = mix(col, uAcc, vBurst * 0.6);
-  float a = soft * vAlpha * uDim * mix(0.88, vLit, vShade);
+  float a = soft * vAlpha * uDim * uVis * mix(0.88, vLit, vShade);
   gl_FragColor = vec4(col, a);
   #include <colorspace_fragment>
 }

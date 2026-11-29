@@ -1,76 +1,283 @@
 {
-  "_howToUse": "ONE word sets the whole look: \"vibe\": \"soft-luxe\". A vibe picks the fonts, how labels and buttons look, corner shapes, light or dark grounds, and a default colour family. Pick it from what the business is and how it presents itself (bestFor + their own branding). \"theme\" still picks the colour and overrides the vibe's default colour. \"fonts\" and \"style\" can override single pieces. Everyday words work too (see words: \"girly\" → soft-luxe, \"rugged\" → bold…). Leaving \"vibe\" out = the trade's default vibe (config/trade-defaults.json).",
+  "_howToUse": "ONE word sets the whole look: \"vibe\": \"soft-luxe\". A vibe picks the fonts, how labels and buttons look, corner shapes, light or dark grounds, a default colour family and the loading-screen intro (config/intros.json). Pick it from what the business is and how it presents itself (bestFor + their own branding). \"theme\" still picks the colour and overrides the vibe's default colour. \"fonts\" and \"style\" can override single pieces. Everyday words work too (see words: \"girly\" → soft-luxe, \"rugged\" → bold…). Leaving \"vibe\" out = the trade's default vibe (config/trade-defaults.json).",
   "default": "clean",
   "vibes": {
     "soft-luxe": {
-      "label": "Soft luxe — feminine, polished, calm",
+      "label": {
+        "font": "body",
+        "size": 10.5,
+        "track": "0.26em",
+        "weight": 500,
+        "case": "upper"
+      },
       "bestFor": "nail studios, lashes & brows, hair & beauty salons, spas, med-spas, bridal, boutiques, florists, candles",
-      "words": ["girly", "girlie", "feminine", "beauty", "soft", "pretty", "dainty", "glam", "chic"],
+      "words": [
+        "girly",
+        "girlie",
+        "feminine",
+        "beauty",
+        "soft",
+        "pretty",
+        "dainty",
+        "glam",
+        "chic"
+      ],
       "theme": "mauve",
-      "fonts": { "display": "Cormorant Garamond", "body": "Jost", "accent": "Cormorant Garamond" },
-      "label": { "font": "body", "size": 10.5, "track": "0.26em", "weight": 500, "case": "upper" },
-      "buttons": { "shape": "pill", "case": "upper", "track": "0.2em", "size": 11, "weight": 500, "font": "body" },
-      "corners": "round", "grounds": "light", "paper": "warm", "eyebrow": "rule", "align": "left"
+      "intro": "bloom",
+      "fonts": {
+        "display": "Cormorant Garamond",
+        "body": "Jost",
+        "accent": "Cormorant Garamond"
+      },
+      "buttons": {
+        "shape": "pill",
+        "case": "upper",
+        "track": "0.2em",
+        "size": 11,
+        "weight": 500,
+        "font": "body"
+      },
+      "corners": "round",
+      "grounds": "light",
+      "paper": "warm",
+      "eyebrow": "rule",
+      "align": "left"
     },
     "editorial": {
-      "label": "Editorial luxury — dark, refined, high-end",
+      "label": {
+        "font": "body",
+        "size": 10.5,
+        "track": "0.24em",
+        "weight": 600,
+        "case": "upper"
+      },
       "bestFor": "fine dining, cocktail & wine bars, jewellers, watches, tailors, luxury real estate, interior design, custom homes, private chefs",
-      "words": ["luxury", "luxe", "upscale", "premium", "high-end", "elegant", "sophisticated", "exclusive"],
+      "words": [
+        "luxury",
+        "luxe",
+        "upscale",
+        "premium",
+        "high-end",
+        "elegant",
+        "sophisticated",
+        "exclusive"
+      ],
       "theme": "gold",
-      "fonts": { "display": "Bodoni Moda", "body": "Manrope", "accent": "Bodoni Moda" },
-      "label": { "font": "body", "size": 10.5, "track": "0.24em", "weight": 600, "case": "upper" },
-      "buttons": { "shape": "square", "case": "upper", "track": "0.2em", "size": 11, "weight": 600, "font": "body" },
-      "corners": "sharp", "grounds": "dark", "paper": "neutral", "eyebrow": "rule", "align": "left"
+      "intro": "reveal",
+      "fonts": {
+        "display": "Bodoni Moda",
+        "body": "Manrope",
+        "accent": "Bodoni Moda"
+      },
+      "buttons": {
+        "shape": "square",
+        "case": "upper",
+        "track": "0.2em",
+        "size": 11,
+        "weight": 600,
+        "font": "body"
+      },
+      "corners": "sharp",
+      "grounds": "dark",
+      "paper": "neutral",
+      "eyebrow": "rule",
+      "align": "left"
     },
     "bold": {
-      "label": "Bold trades — strong, direct, trustworthy",
+      "label": {
+        "font": "display",
+        "size": 13,
+        "track": "0.14em",
+        "weight": 600,
+        "case": "upper"
+      },
       "bestFor": "auto body, mechanics, tires, towing, roofing, contractors, construction, HVAC, plumbing, electrical, pressure washing, moving, marine services",
-      "words": ["rugged", "industrial", "trades", "tough", "strong", "masculine", "bold", "blue-collar"],
+      "words": [
+        "rugged",
+        "industrial",
+        "trades",
+        "tough",
+        "strong",
+        "masculine",
+        "bold",
+        "blue-collar"
+      ],
       "theme": "blue",
-      "fonts": { "display": "Barlow Condensed", "body": "Barlow", "accent": false },
-      "label": { "font": "display", "size": 13, "track": "0.14em", "weight": 600, "case": "upper" },
-      "buttons": { "shape": "soft", "case": "upper", "track": "0.1em", "size": 14, "weight": 700, "font": "display" },
-      "corners": "soft", "grounds": "dark", "paper": "cool", "eyebrow": "rule", "align": "left"
+      "intro": "ignite",
+      "fonts": {
+        "display": "Barlow Condensed",
+        "body": "Barlow",
+        "accent": false
+      },
+      "buttons": {
+        "shape": "soft",
+        "case": "upper",
+        "track": "0.1em",
+        "size": 14,
+        "weight": 700,
+        "font": "display"
+      },
+      "corners": "soft",
+      "grounds": "dark",
+      "paper": "cool",
+      "eyebrow": "rule",
+      "align": "left"
     },
     "clean": {
-      "label": "Clean professional — bright, calm, credible",
+      "label": {
+        "font": "body",
+        "size": 11,
+        "track": "0.16em",
+        "weight": 600,
+        "case": "upper"
+      },
       "bestFor": "dental, medical, chiropractic, therapy, law, accounting, insurance, financial advisers, IT services, cleaning, home services, tutoring",
-      "words": ["professional", "pro", "corporate", "medical", "trustworthy", "minimal", "simple", "fresh"],
+      "words": [
+        "professional",
+        "pro",
+        "corporate",
+        "medical",
+        "trustworthy",
+        "minimal",
+        "simple",
+        "fresh"
+      ],
       "theme": "teal",
-      "fonts": { "display": "Plus Jakarta Sans", "body": "Plus Jakarta Sans", "accent": "Newsreader" },
-      "label": { "font": "body", "size": 11, "track": "0.16em", "weight": 600, "case": "upper" },
-      "buttons": { "shape": "soft", "case": "normal", "track": "0em", "size": 14.5, "weight": 600, "font": "body" },
-      "corners": "soft", "grounds": "light", "paper": "cool", "eyebrow": "plain", "align": "left"
+      "intro": "calm",
+      "fonts": {
+        "display": "Plus Jakarta Sans",
+        "body": "Plus Jakarta Sans",
+        "accent": "Newsreader"
+      },
+      "buttons": {
+        "shape": "soft",
+        "case": "normal",
+        "track": "0em",
+        "size": 14.5,
+        "weight": 600,
+        "font": "body"
+      },
+      "corners": "soft",
+      "grounds": "light",
+      "paper": "cool",
+      "eyebrow": "plain",
+      "align": "left"
     },
     "warm": {
-      "label": "Warm & friendly — inviting, homemade, local",
+      "label": {
+        "font": "body",
+        "size": 11,
+        "track": "0.18em",
+        "weight": 600,
+        "case": "upper"
+      },
       "bestFor": "cafés, coffee shops, bakeries, restaurants, soul food, food trucks, ice cream, pet groomers, daycares, plant shops, farm stands",
-      "words": ["cozy", "friendly", "homey", "rustic", "inviting", "welcoming", "local", "family"],
+      "words": [
+        "cozy",
+        "friendly",
+        "homey",
+        "rustic",
+        "inviting",
+        "welcoming",
+        "local",
+        "family"
+      ],
       "theme": "terracotta",
-      "fonts": { "display": "Fraunces", "body": "Figtree", "accent": "Fraunces" },
-      "label": { "font": "body", "size": 11, "track": "0.18em", "weight": 600, "case": "upper" },
-      "buttons": { "shape": "pill", "case": "normal", "track": "0em", "size": 15, "weight": 600, "font": "body" },
-      "corners": "round", "grounds": "light", "paper": "warm", "eyebrow": "plain", "align": "left"
+      "intro": "glow",
+      "fonts": {
+        "display": "Fraunces",
+        "body": "Figtree",
+        "accent": "Fraunces"
+      },
+      "buttons": {
+        "shape": "pill",
+        "case": "normal",
+        "track": "0em",
+        "size": 15,
+        "weight": 600,
+        "font": "body"
+      },
+      "corners": "round",
+      "grounds": "light",
+      "paper": "warm",
+      "eyebrow": "plain",
+      "align": "left"
     },
     "street": {
-      "label": "Street — loud, edgy, confident",
+      "label": {
+        "font": "body",
+        "size": 11,
+        "track": "0.18em",
+        "weight": 700,
+        "case": "upper"
+      },
       "bestFor": "barbers, tattoo & piercing, streetwear, gyms, boxing & MMA, sneaker shops, nightlife, car audio & tint, skate shops",
-      "words": ["urban", "edgy", "gritty", "loud", "hype", "raw"],
+      "words": [
+        "urban",
+        "edgy",
+        "gritty",
+        "loud",
+        "hype",
+        "raw"
+      ],
       "theme": "red",
-      "fonts": { "display": "Anton", "body": "Archivo", "accent": false },
-      "label": { "font": "body", "size": 11, "track": "0.18em", "weight": 700, "case": "upper" },
-      "buttons": { "shape": "square", "case": "upper", "track": "0.12em", "size": 13, "weight": 700, "font": "body" },
-      "corners": "sharp", "grounds": "dark", "paper": "neutral", "eyebrow": "plain", "align": "left"
+      "intro": "slam",
+      "fonts": {
+        "display": "Anton",
+        "body": "Archivo",
+        "accent": false
+      },
+      "buttons": {
+        "shape": "square",
+        "case": "upper",
+        "track": "0.12em",
+        "size": 13,
+        "weight": 700,
+        "font": "body"
+      },
+      "corners": "sharp",
+      "grounds": "dark",
+      "paper": "neutral",
+      "eyebrow": "plain",
+      "align": "left"
     },
     "studio": {
-      "label": "Studio — modern, techy, creative",
+      "label": {
+        "font": "mono",
+        "size": 11,
+        "track": "0.16em",
+        "weight": 500,
+        "case": "upper"
+      },
       "bestFor": "photographers, videographers, design & marketing agencies, IT & tech, music & podcast studios, drones, gaming, co-working",
-      "words": ["techy", "tech", "creative", "futuristic", "digital", "modern"],
+      "words": [
+        "techy",
+        "tech",
+        "creative",
+        "futuristic",
+        "digital",
+        "modern"
+      ],
       "theme": "sky",
-      "fonts": { "display": "Bricolage Grotesque", "body": "Instrument Sans", "accent": "Instrument Serif" },
-      "label": { "font": "mono", "size": 11, "track": "0.16em", "weight": 500, "case": "upper" },
-      "buttons": { "shape": "pill", "case": "upper", "track": "0.14em", "size": 11.5, "weight": 500, "font": "mono" },
-      "corners": "round", "grounds": "dark", "paper": "cool", "eyebrow": "dot", "align": "left"
+      "intro": "scan",
+      "fonts": {
+        "display": "Bricolage Grotesque",
+        "body": "Instrument Sans",
+        "accent": "Instrument Serif"
+      },
+      "buttons": {
+        "shape": "pill",
+        "case": "upper",
+        "track": "0.14em",
+        "size": 11.5,
+        "weight": 500,
+        "font": "mono"
+      },
+      "corners": "round",
+      "grounds": "dark",
+      "paper": "cool",
+      "eyebrow": "dot",
+      "align": "left"
     }
   }
 }

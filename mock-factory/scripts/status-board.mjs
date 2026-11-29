@@ -40,7 +40,7 @@ const BASE = (process.env.MOCKS_BASE_URL || site.baseUrl || '').replace(/\/+$/, 
 const repoState = loadAll(ROOT) // what the repo (this checkout) contains
 const indexDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets-3d', 'INDEX.json'), 'utf8'))
 const models = indexDoc.models || []
-const downloaded = models.filter((m) => fs.existsSync(path.join(ROOT, 'assets-3d', m.file)))
+const downloaded = models.filter((m) => [m.points, m.file].some((f) => f && fs.existsSync(path.join(ROOT, 'assets-3d', f))))
 
 async function fetchLive() {
   if (!BASE) return { error: 'no-base-url' }

@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import { Icon } from './icons'
 import { Title, TiltCard, Arrow, Section } from './ui'
 
-function ServiceGrid({ services, featuredLabel, featuredHref }) {
+function ServiceGrid({ services, featuredLabel, featuredHref, ctaLabel }) {
   const n = services.length
   const bento = n === 3 || n === 5 || n === 6
   return (
@@ -15,16 +15,20 @@ function ServiceGrid({ services, featuredLabel, featuredHref }) {
         return (
           <motion.div key={service.name} className={`${large ? 'md:col-span-2 md:row-span-2' : ''} ${wideLast ? 'md:col-span-2' : ''}`}
             initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-8% 0px' }} transition={{ delay: (i % 3) * 0.08, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}>
-            <TiltCard className={`group h-full card overflow-hidden ${large ? 'p-7 sm:p-10 flex flex-col justify-between min-h-[300px] md:min-h-[360px]' : 'p-6 sm:p-7'}`} max={large ? 4 : 7}>
-              <div className="relative">
-                <div className="flex items-start justify-between mb-7 sm:mb-9">
-                  <span className={`icon-chip ${large ? 'w-14 h-14' : 'w-11 h-11'}`}><Icon name={service.icon} className={large ? 'w-7 h-7' : 'w-5 h-5'} strokeWidth={1.4} /></span>
-                  <span className="label text-fg/35">{String(i + 1).padStart(2, '0')}</span>
+            <TiltCard as="a" href={featuredHref} aria-label={`${service.name}${service.price ? ` — ${service.price}` : ''}: book`} className={`group h-full card overflow-hidden flex flex-col ${large ? 'p-7 sm:p-10 justify-between min-h-[300px] md:min-h-[380px]' : 'p-6 sm:p-7'}`} max={large ? 4 : 7}>
+              <div className="relative flex-1">
+                <div className="flex items-start justify-between gap-4 mb-7 sm:mb-9">
+                  <span className={`icon-chip shrink-0 ${large ? 'w-14 h-14' : 'w-11 h-11'}`}><Icon name={service.icon} className={large ? 'w-7 h-7' : 'w-5 h-5'} strokeWidth={1.4} /></span>
+                  {service.price
+                    ? <span className="font-display text-hl text-right leading-none pt-1" style={{ fontSize: `calc(${large ? '1.6rem' : '1.3rem'} * var(--display-scale, 1))` }}>{service.price}</span>
+                    : <span className="label text-fg/35 pt-1">{String(i + 1).padStart(2, '0')}</span>}
                 </div>
                 <h3 className={`font-display text-fg mb-3 ${large ? '' : 'h-card'}`} style={large ? { fontSize: 'calc(clamp(2rem, 3.4vw, 3rem) * var(--display-scale, 1))' } : undefined}>{service.name}</h3>
-                {service.blurb && <p className={`text-fg/60 leading-relaxed ${large ? 'text-base max-w-md' : 'text-[0.95rem]'}`}>{service.blurb}</p>}
+                {service.blurb && <p className={`text-fg/70 leading-relaxed ${large ? 'text-[1.05rem] max-w-md' : 'text-[1rem]'}`}>{service.blurb}</p>}
               </div>
-              {large && featuredLabel && <a href={featuredHref} className="relative mt-10 link-u label text-hl self-start">{featuredLabel.replace(/\s*→\s*$/, '')}<Arrow className="w-4 h-4" /></a>}
+              <span className={`relative mt-7 label text-hl inline-flex items-center gap-2 self-start ${large ? '' : 'opacity-80 group-hover:opacity-100 transition-opacity'}`}>
+                {large && featuredLabel ? featuredLabel : ctaLabel}<Arrow className="w-4 h-4 transition-transform duration-500 group-hover:translate-x-1" />
+              </span>
             </TiltCard>
           </motion.div>
         )
@@ -43,9 +47,9 @@ export default function ServicesSection({ m }) {
             {s.eyebrow && <p className="eyebrow mb-6">{s.eyebrow}</p>}
             <Title lines={[s.title]} accent={Boolean(m.site.fonts.accent)} hlClass="text-hl" className="font-display text-fg h-section" />
           </div>
-          {s.text && <motion.p className="lg:col-span-5 lede text-fg/65 lg:pb-3" initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15, duration: 0.9 }}>{s.text}</motion.p>}
+          {s.text && <motion.p className="lg:col-span-5 lede text-fg/75 lg:pb-3" initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15, duration: 0.9 }}>{s.text}</motion.p>}
         </div>
-        <ServiceGrid services={m.site.services} featuredLabel={s.featuredLabel} featuredHref={m.site.hero.primaryCta?.href || '#schedule'} />
+        <ServiceGrid services={m.site.services} featuredLabel={s.featuredLabel} featuredHref={m.site.hero.primaryCta?.href || '#schedule'} ctaLabel={m.site.hero.primaryCta?.label || 'Book'} />
         {s.button && <div className="mt-12 flex justify-center"><a href={s.button.href} target="_blank" rel="noopener noreferrer" className="btn-cta btn-cta-ghost">{s.button.label}<Arrow /></a></div>}
       </div>
     </Section>
