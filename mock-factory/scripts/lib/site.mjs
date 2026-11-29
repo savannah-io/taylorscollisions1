@@ -11,7 +11,7 @@ import path from 'node:path'
 import { resolveLocalAsset } from './validate-assets.mjs'
 import { resolveSiteTheme, normalizeHex } from './theme.mjs'
 
-export const SECTION_IDS = ['hero', 'ctaBand', 'process', 'booking', 'guarantee', 'services', 'reviews']
+export const SECTION_IDS = ['hero', 'ctaBand', 'process', 'booking', 'guarantee', 'services', 'gallery', 'reviews']
 export const ICON_NAMES = [
   'wrench-screwdriver', 'wrench', 'paint-brush', 'scale', 'clipboard-check', 'sparkles', 'truck', 'bolt', 'cog',
   'currency', 'check-badge', 'swatch', 'heart', 'star', 'scissors', 'face-smile', 'fire', 'cake', 'shopping-bag',
@@ -32,6 +32,7 @@ const BLOCK_KEYS = {
   booking: ['eyebrow', 'title', 'text', 'cardTitle', 'cardSubtitle', 'closedDays', 'closedNote', 'slots', 'extraField', 'notesField', 'submitLabel', 'footnote'],
   guarantee: ['eyebrow', 'badges', 'certifications'],
   servicesSection: ['eyebrow', 'title', 'text', 'featuredLabel', 'button'],
+  gallery: ['eyebrow', 'title', 'text', 'images'],
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
   announcement: ['hours', 'mobilePill', 'showAddress'],
@@ -106,7 +107,7 @@ export function buildSite(j, core, ctx) {
   const { rootDir, td, themesDoc, fontsDoc, warn, tip } = ctx
   for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
   if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
-  const assets = { hero: {}, logo: null, certifications: [], cursor: {} }
+  const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
 
   const asset = (field, value, exts, { required = false } = {}) => {
     if (value === undefined || value === null || value === '') return null
@@ -293,6 +294,16 @@ export function buildSite(j, core, ctx) {
     extraLink: isObj(ft.extraLink) && txt(ft.extraLink.label) && /^https:\/\//.test(ft.extraLink.href || '') ? { label: txt(ft.extraLink.label), href: ft.extraLink.href } : null,
   }
 
+  // ---- gallery — THEIR OWN photos only (work, premises, products; never people) ------------
+  const gl = isObj(j.gallery) ? j.gallery : {}
+  const rawImages = Array.isArray(gl.images) ? gl.images : Array.isArray(j.imageUrls) ? j.imageUrls : []
+  rawImages.slice(0, 9).forEach((img, i) => {
+    const spec = isObj(img) ? img : { src: img }
+    const abs = asset(`gallery.images[${i + 1}]`, spec.src, IMG_EXT, { required: true })
+    if (abs) assets.gallery.push({ abs, alt: txt(spec.alt) || `${core.businessName} — photo ${i + 1}` })
+  })
+  const gallery = assets.gallery.length ? { eyebrow: txt(gl.eyebrow) || core.businessName, title: txt(gl.title) || 'Our Work.', text: txt(gl.text) } : null
+
   // ---- announcement bar ---------------------------------------------------------------
   const an = isObj(j.announcement) ? j.announcement : {}
   const announcement = { hours: hoursShort, mobilePill: txt(an.mobilePill), showAddress: an.showAddress !== false }
@@ -306,7 +317,7 @@ export function buildSite(j, core, ctx) {
     if (!sections.includes('hero')) { sections = ['hero', ...sections]; warn('sections', 'The hero is always first — added back.') }
     if (!sections.includes('booking')) tip('sections', 'The booking/demo form is hidden — every CTA button still scrolls to the footer contact details.')
   }
-  sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : true))
+  sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : s === 'gallery' ? gallery : true))
 
   // ---- effects --------------------------------------------------------------------------
   const ef = isObj(j.effects) ? j.effects : {}
@@ -315,14 +326,13 @@ export function buildSite(j, core, ctx) {
   assets.cursor.dark = asset('effects.cursor.dark', cursorSpec.dark, new Set(['.png']))
   const effects = { cursorHalo: ef.cursorHalo !== false, cursorSparks: ef.cursorSparks !== false, ambientField: ef.ambientField !== false }
 
-  if (Array.isArray(j.imageUrls) && j.imageUrls.length) tip('imageUrls', 'imageUrls isn\'t shown by the Taylor\'s template. Use their best business photo as hero.background.desktop instead (only if it\'s their own photo).')
 
   return {
     site: {
       theme: { name: theme.name, cssVars: theme.cssVars, colors: theme.colors },
       fonts: { display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor }, body: { name: fonts.body.name } },
       logoAlt, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
-      services, servicesSection, reviewsSection, footer, announcement, sections, effects,
+      services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,
     assets,

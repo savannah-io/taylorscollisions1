@@ -44,7 +44,7 @@ async function webp(src, dest, { width, height, quality = 74, trim = false }) {
 }
 
 async function processAssets(slug, a, warnings) {
-  const out = { hero: {}, logo: null, certifications: [], cursor: {} }
+  const out = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
   const d = () => dir(slug)
   // Hero background — desktop (wide) + mobile (portrait). Mobile falls back to desktop.
   if (a.hero.desktop) {
@@ -76,6 +76,10 @@ async function processAssets(slug, a, warnings) {
   for (const [n, c] of a.certifications.entries()) {
     const i = await webp(c.abs, path.join(d(), `cert-${n + 1}.webp`), { height: 200, quality: 88 })
     out.certifications.push({ src: `/${slug}/cert-${n + 1}.webp`, ...i })
+  }
+  for (const [n, g] of a.gallery.entries()) {
+    const i = await webp(g.abs, path.join(d(), `photo-${n + 1}.webp`), { width: 1200, quality: 76 })
+    out.gallery.push({ src: `/${slug}/photo-${n + 1}.webp`, alt: g.alt, ...i })
   }
   for (const k of ['light', 'dark']) if (a.cursor[k]) {
     await sharp(a.cursor[k]).resize({ width: 32, height: 32, fit: 'inside', withoutEnlargement: true }).png().toFile(path.join(d(), `cursor-${k}.png`))
@@ -124,7 +128,7 @@ async function main() {
     if (!r.ok) continue
     const d = r.data
     try {
-      let files = { hero: {}, logo: null, certifications: [], cursor: {} }
+      let files = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
       try { files = await processAssets(d.slug, d.siteAssets, r.warnings) }
       catch (e) { r.warnings.push({ field: '(images)', message: `An image couldn't be read (${e.message}) — fallbacks were used.` }) }
       let model = null
@@ -140,6 +144,8 @@ async function main() {
           logo: files.logo ? { ...files.logo, alt: s.logoAlt } : null,
           hero: { ...s.hero, background: files.hero },
           guarantee: s.guarantee ? { ...s.guarantee, certifications: certs } : null,
+          gallery: s.gallery && files.gallery.length ? { ...s.gallery, images: files.gallery } : null,
+          sections: s.sections.filter((id) => id !== 'gallery' || files.gallery.length),
           cursor: files.cursor.light || files.cursor.dark ? files.cursor : null,
           fontCss,
         },
@@ -165,6 +171,7 @@ async function main() {
       businessName: r.data?.businessName ?? null,
       status: r.ok ? 'built' : 'error',
       doNotSend: r.doNotSend ?? null,
+      preview: Boolean(r.preview),
       errors: r.errors,
       warnings: r.warnings,
       tips: r.tips,

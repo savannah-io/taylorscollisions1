@@ -75,7 +75,7 @@ function main() {
     counts: { live: live.length, error: broken.length },
     mocks: report.mocks.map((r) => ({
       slug: r.slug, file: r.file, businessName: r.businessName, status: r.status,
-      url: r.url ?? null, model3d: r.model3d ?? null, heroImage: r.heroImage ?? false, doNotSend: r.doNotSend ?? null,
+      url: r.url ?? null, model3d: r.model3d ?? null, heroImage: r.heroImage ?? false, doNotSend: r.doNotSend ?? null, preview: Boolean(r.preview),
       errors: r.errors.map((e) => `${e.field}: ${e.message}`),
       warnings: r.warnings.map((w) => `${w.field}: ${w.message}`),
     })),
@@ -84,13 +84,15 @@ function main() {
   fs.writeFileSync(path.join(ROOT, '.mockdata', 'final-report.json'), JSON.stringify(publicReport, null, 2))
 
   const lines = [
-    ...live.map((r) => `${r.slug} → ${r.url}`),
+    ...live.filter((r) => !r.preview).map((r) => `${r.slug} → ${r.url}`),
     ...(broken.length ? ['', 'NOT LIVE (fix and push again):', ...broken.map((r) => `${r.file} → ${r.errors.map((e) => `${e.field}: ${e.message}`).join(' | ')}`)] : []),
   ]
   fs.writeFileSync(path.join(OUT, '_links.txt'), lines.join('\n') + '\n')
 
   console.log('\n── Safety audit + links ' + '─'.repeat(34))
-  for (const r of live) console.log(`${r.slug} → ${r.url}`)
+  for (const r of live.filter((x) => !x.preview)) console.log(`${r.slug} → ${r.url}`)
+  const previews = live.filter((x) => x.preview)
+  if (previews.length) console.log(`(+ ${previews.length} colour previews of the starter: ${base}/starter-<colour>/)`)
   if (broken.length) {
     console.log('\nNot built:')
     for (const r of broken) for (const e of r.errors) console.log(`  ${r.file} → ${e.field}: ${e.message}`)

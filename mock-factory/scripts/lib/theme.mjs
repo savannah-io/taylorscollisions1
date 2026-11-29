@@ -185,17 +185,30 @@ const shiftHue = (rgb, deg, L) => { const c = rgbToOklch(rgb); return oklchToRgb
 export function resolveSiteTheme(spec, themesDoc) {
   const warnings = []
   const presets = themesDoc?.presets ?? {}
+  const aliases = themesDoc?.aliases ?? {}
+  // "red", "Red", "dark red" → red · "yellow" → gold (aliases) · old names keep working.
+  const find = (n) => {
+    const k = String(n || '').trim().toLowerCase().replace(/\s+/g, '-')
+    if (presets[k]) return k
+    if (aliases[k] && presets[aliases[k]]) return aliases[k]
+    const last = k.split('-').pop()
+    if (presets[last]) return last
+    if (aliases[last] && presets[aliases[last]]) return aliases[last]
+    return null
+  }
   const fallbackName = themesDoc?.default && presets[themesDoc.default] ? themesDoc.default : Object.keys(presets)[0]
   let base = null, name = null
   if (spec === undefined || spec === null || spec === '') {
     name = fallbackName; base = presets[name]
   } else if (typeof spec === 'string') {
-    if (presets[spec]) { name = spec; base = presets[spec] }
-    else { warnings.push(`theme "${spec}" isn't a preset in config/themes.json (presets: ${Object.keys(presets).join(', ')}) — "${fallbackName}" was used.`); name = fallbackName; base = presets[name] }
+    const f = find(spec)
+    if (f) { name = f; base = presets[f] }
+    else { warnings.push(`theme "${spec}" isn't a colour preset (use: ${Object.keys(presets).join(', ')} — or words like yellow, maroon, lavender). "${fallbackName}" was used.`); name = fallbackName; base = presets[name] }
   } else if (typeof spec === 'object' && !Array.isArray(spec)) {
     if (spec.preset) {
-      if (presets[spec.preset]) { name = spec.preset; base = { ...presets[spec.preset] } }
-      else warnings.push(`theme.preset "${spec.preset}" isn't in config/themes.json — using the colours given.`)
+      const f = find(spec.preset)
+      if (f) { name = f; base = { ...presets[f] } }
+      else warnings.push(`theme.preset "${spec.preset}" isn't a colour preset — using the colours given.`)
     }
     base = { ...(base || {}), ...(spec.primary ? { primary: spec.primary, palette: undefined, beams: undefined } : {}), ...(spec.dark ? { dark: spec.dark, deep: undefined } : {}) }
     name = name ? `${name} (customised)` : 'custom'
@@ -221,7 +234,12 @@ export function resolveSiteTheme(spec, themesDoc) {
       const ref = SKY_LCH[s]
       let L
       if (s === 500) L = p.L
-      else if (ref.L > L500) L = p.L + ((ref.L - L500) / (L50 - L500)) * (Math.max(L50, p.L + 0.05) - p.L)
+      else if (ref.L > L500) {
+        L = p.L + ((ref.L - L500) / (L50 - L500)) * (Math.max(L50, p.L + 0.05) - p.L)
+        // 400 fills the big bright bands — keep it close to the brand colour so
+        // presets stay rich/royal rather than neon (300 stays light for text).
+        if (s === 400) L = p.L + (L - p.L) * 0.4
+      }
       else L = p.L - ((L500 - ref.L) / (L500 - L950)) * (p.L - Math.min(L950, p.L - 0.1))
       const C = s === 500 ? p.C : p.C * Math.min(1.15, ref.C / SKY_LCH[500].C)
       let rgb = s === 500 ? hexToRgb(primary) : oklchToRgb({ L, C, h: p.h })

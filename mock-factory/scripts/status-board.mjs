@@ -93,10 +93,12 @@ const vercel = await vercelStatus()
 // ----------------------------------------------------------------- board --
 const report = live.report
 const fullUrl = (u) => (u && !/^https?:/.test(u) ? `${BASE}${u}` : u)
-const liveMocks = report ? report.mocks.filter((m) => m.status === 'live').map((m) => ({ ...m, url: fullUrl(m.url) })) : []
+const allLive = report ? report.mocks.filter((m) => m.status === 'live').map((m) => ({ ...m, url: fullUrl(m.url) })) : []
+const liveMocks = allLive.filter((m) => !m.preview)
+const previewMocks = allLive.filter((m) => m.preview)
 const brokenLive = report ? report.mocks.filter((m) => m.status !== 'live') : []
-const brokenRepo = repoState.results.filter((r) => !r.ok)
-const repoSlugs = repoState.results.filter((r) => r.ok).map((r) => r.slug)
+const brokenRepo = repoState.results.filter((r) => !r.ok && !r.preview)
+const repoSlugs = repoState.results.filter((r) => r.ok && !r.preview).map((r) => r.slug)
 const liveSlugs = new Set(liveMocks.map((m) => m.slug))
 const pendingSlugs = repoSlugs.filter((s) => !liveSlugs.has(s))
 const goneButLive = report ? liveMocks.filter((m) => !repoSlugs.includes(m.slug)).map((m) => m.slug) : []
@@ -127,9 +129,12 @@ if (liveMocks.length) {
   for (const m of liveMocks) L.push(`| \`${m.slug}\` | ${cell(m.businessName)} | ${m.url} | ${m.model3d ? cell(m.model3d) : '—'} | ${m.heroImage ? '✅' : '—'} | ${m.doNotSend ? `🚫 ${cell(m.doNotSend)}` : '✅ after checklist'} | ${m.warnings.length ? `⚠️ ${m.warnings.length} warning${m.warnings.length > 1 ? 's' : ''}` : ''} |`)
 } else L.push('_None live yet._')
 L.push('')
+if (previewMocks.length) {
+  L.push(`**Colour presets — see each one live:** ${previewMocks.map((m) => `[${m.slug.replace('starter-', '')}](${m.url})`).join(' · ')}  (the starter template: ${fullUrl('/starter/')})`, '')
+}
 
 const notLive = [...brokenRepo.map((r) => ({ file: r.file, msgs: r.errors.map((e) => `**${e.field}**: ${e.message}`) }))]
-for (const b of brokenLive) if (!notLive.some((n) => n.file === b.file)) notLive.push({ file: b.file, msgs: b.errors.map((e) => cell(e)) })
+for (const b of brokenLive.filter((x) => !x.preview)) if (!notLive.some((n) => n.file === b.file)) notLive.push({ file: b.file, msgs: b.errors.map((e) => cell(e)) })
 L.push(`## ❌ Not live — needs fixing (${notLive.length})`, '')
 if (notLive.length) {
   L.push('| File | What to fix |', '|---|---|')
@@ -145,7 +150,7 @@ if (BASE && report && (pendingSlugs.length || goneButLive.length)) {
   L.push('')
 }
 
-const warned = repoState.results.filter((r) => r.ok && (r.warnings.length || r.tips.length))
+const warned = repoState.results.filter((r) => r.ok && !r.preview && (r.warnings.length || r.tips.length))
 if (warned.length) {
   L.push('## ⚠️ Warnings & tips (page is live; nothing faked — something was skipped or fell back)', '')
   for (const r of warned) {

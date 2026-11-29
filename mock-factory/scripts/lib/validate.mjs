@@ -23,8 +23,18 @@ export const KNOWN_FIELDS = [
   'lead', '_meta', '$schema', '_comment', '_comments',
   // Taylor's-template fields (v2)
   'theme', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
-  'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects',
+  'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery',
 ]
+
+/* Starter-template placeholders (mocks/starter.json). On any OTHER mock they are
+   never shown: in essential fields they stop the build; anywhere else that part
+   is hidden (treated as null) with a warning. */
+export const PLACEHOLDER_RE = /\[[A-Za-z][^\]]{0,240}\]|your\s*company|yourcompany|your\s*city|\(000\)\s*000-?0000|000[-.\s]?000[-.\s]?0000|123 main st|\bst 00000\b|\b0:00\s*(a\.?m\.?|p\.?m\.?|a|p)?\b|\b00\+|0\.0\s*★|since 0000|generated\/starter-/i
+const STARTER_SLUG = 'starter'
+const isStarter = (slug) => slug === STARTER_SLUG || String(slug || '').startsWith(STARTER_SLUG + '-') // starter-red etc. = colour previews
+const ESSENTIAL = /^(slug|businessName|trade|town|headline|hero\.headline(\[\d+\])?|services\[\d+\]\.name)$/
+// Fields whose parts don't make sense alone: one placeholder → the whole field is dropped.
+const ATOMIC = /^(hours|announcement\.hours)(\[|$)/
 const REQUIRED = ['slug', 'businessName', 'trade', 'town', 'headline', 'services']
 const RESERVED_SLUGS = new Set(['404', '500', 'index', 'api', 'static', 'assets', 'favicon', 'robots', 'sitemap'])
 const IMAGE_EXT = new Set(['.webp', '.jpg', '.jpeg', '.png', '.avif'])
@@ -142,6 +152,44 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       : `Unknown field "${key}" — it was ignored.`)
   }
 
+  // ---- Starter placeholders (everything copied from starter.json) ----------
+  if (!isStarter(j.slug)) {
+    const hits = []
+    const walk = (v, where, parent, key) => {
+      if (typeof v === 'string') { if (PLACEHOLDER_RE.test(v)) hits.push({ where, parent, key }) }
+      else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`, v, i))
+      else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, where ? `${where}.${k}` : k, v, k)
+    }
+    for (const [k, v] of Object.entries(j)) if (!['_comments', '_comment', '_meta', 'lead', '$schema'].includes(k)) walk(v, k, j, k)
+    const essential = hits.filter((h) => ESSENTIAL.test(h.where))
+    if (essential.length) err('(starter placeholders)', `These still have starter placeholder text: ${essential.map((h) => h.where).join(', ')}. Replace them with the business's real details — the page can't be built without them.`)
+    const soft = hits.filter((h) => !ESSENTIAL.test(h.where))
+    if (soft.length) {
+      const hidden = new Set()
+      const drops = new Map() // list path → Set of indexes to remove
+      const get = (path) => path.replace(/\[(\d+)\]/g, '.$1').split('.').reduce((o, k) => (o == null ? o : o[k]), j)
+      for (const h of soft) {
+        const atomic = ATOMIC.exec(h.where)
+        if (atomic) { if (atomic[1] === 'hours') j.hours = null; else if (j.announcement) j.announcement.hours = null; hidden.add(atomic[1]); continue }
+        const item = /^(.*)\[(\d+)\](?:\.(.+))?$/.exec(h.where)
+        if (item && item[1] !== 'services') {
+          // A placeholder inside a list item (stat, badge, review, photo, promise…) removes that item.
+          if (!drops.has(item[1])) drops.set(item[1], new Set())
+          drops.get(item[1]).add(Number(item[2]))
+          hidden.add(`${item[1]}[${item[2]}]`)
+        } else {
+          h.parent[h.key] = null // e.g. services[2].blurb, phone, footer.about → default / hidden
+          hidden.add(h.where)
+        }
+      }
+      for (const [path, idx] of drops) {
+        const list = get(path)
+        if (Array.isArray(list)) [...idx].sort((x, y) => y - x).forEach((i) => list.splice(i, 1))
+      }
+      warn('(starter placeholders)', `Hidden because they still had starter placeholder text: ${[...hidden].join(', ')}. Fill them with real info, or set them to null.`)
+    }
+  }
+
   // ---- Leftover template placeholders --------------------------------------
   const leftovers = []
   const walk = (v, where) => {
@@ -151,6 +199,12 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
   }
   for (const [k, v] of Object.entries(j)) if (!['_comments', '_comment', '_meta', 'lead'].includes(k)) walk(v, k)
   if (leftovers.length) err('(template)', `Still has template placeholder text in: ${leftovers.join(', ')}. Replace each REPLACE value with the business's real details (or null).`)
+
+  // hero.headline (1–3 lines) counts as the headline.
+  if (isBlank(j.headline) && j.hero && typeof j.hero === 'object') {
+    const hh = Array.isArray(j.hero.headline) ? j.hero.headline.filter((x) => typeof x === 'string' && x.trim()).join(' ') : j.hero.headline
+    if (typeof hh === 'string' && hh.trim()) j.headline = hh.trim()
+  }
 
   // ---- Required fields ----------------------------------------------------
   for (const f of REQUIRED) {
@@ -291,6 +345,9 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       warn('model3d', `"${modelId}" is in the stockpile index but its file (${entry.file}) hasn't been downloaded yet — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
     } else {
       model = entry
+      const t = ` ${String(j.trade || '').toLowerCase()} `
+      const fits = (entry.matchKeywords || []).some((kw) => keywordMatches(t, kw))
+      if (!isStarter(j.slug) && !fits) warn('model3d', `"${modelId}" is a ${entry.trade} model, but this business's trade is "${str(j.trade)}". Use a model that reads instantly as THEIR trade (Part 5), or null.`)
     }
   } else if (trade) {
     const fits = suggestModels(trade, index).filter((m) => fs.existsSync(path.join(rootDir, 'assets-3d', m.file)))
@@ -407,6 +464,22 @@ export function loadAll(rootDir, { only = null } = {}) {
     } else if (r.slug) seen.set(r.slug, f)
     results.push(r)
   }
+  // Colour previews: starter.json rendered in every theme preset → /starter-<preset>/.
+  // Generated on every build (never stored), so they always match the starter.
+  const starterFile = files.includes('starter.json') ? path.join(mocksDir, 'starter.json') : null
+  if (starterFile && !only) {
+    const base = JSON.parse(fs.readFileSync(starterFile, 'utf8'))
+    for (const preset of Object.keys(themesDoc.presets || {})) {
+      const slug = `starter-${preset}`
+      if (seen.has(slug)) continue
+      const raw = JSON.stringify({ ...base, slug, theme: preset })
+      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc })
+      r.preview = true
+      if (r.data) r.data.preview = true
+      results.push(r)
+      seen.set(slug, 'starter.json')
+    }
+  }
   // Non-JSON files dropped in mocks/ by mistake.
   const strays = fs.readdirSync(mocksDir).filter((f) => !f.toLowerCase().endsWith('.json') && !f.startsWith('.') && f !== 'README.md')
   const focus = only ? results.filter((r) => r.file === path.basename(only)) : results
@@ -418,6 +491,8 @@ export function formatReport(results, { color = false } = {}) {
   const c = (code, s) => (color ? `\x1b[${code}m${s}\x1b[0m` : s)
   const lines = []
   let ok = 0, bad = 0, warnCount = 0
+  const previews = results.filter((r) => r.preview)
+  results = results.filter((r) => !r.preview)
   for (const r of results) {
     if (r.ok) ok++; else bad++
     warnCount += r.warnings.length
@@ -429,5 +504,6 @@ export function formatReport(results, { color = false } = {}) {
     for (const w of r.warnings) lines.push(`    ${c('33', 'warning')} ${w.field}: ${w.message}`)
     for (const t of r.tips) lines.push(`    ${c('36', 'tip')}     ${t.field}: ${t.message}`)
   }
+  if (previews.length) lines.push(`${c('36', '◆')} colour previews of starter.json: ${previews.length} (${previews.filter((r) => r.ok).length} OK) → /starter-<colour>/`)
   return { text: lines.join('\n'), counts: { ok, bad, warnings: warnCount, total: results.length } }
 }

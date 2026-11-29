@@ -1,0 +1,321 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_comments": {
+    "WHAT THIS IS": "The STARTER — Taylor's Collision's exact design with placeholder info. Live at https://boro-mocks.vercel.app/starter/. For every new prospect: copy this file to mocks/<slug>.json, run the research prompt (mock-factory/RESEARCH-PROMPT.md), and replace what you find.",
+    "PLACEHOLDERS": "Anything like Your Company, (000) 000-0000, info@yourcompany.com, 123 Main Street, Your City, 0:00, 00+, 0.0★, [anything in square brackets] or a generated/starter-… image is a placeholder. On a prospect's mock: placeholders in slug / businessName / trade / town / headline / service names STOP the build; placeholders anywhere else are HIDDEN automatically. So: replace what you found, leave the rest — never type fake info.",
+    "null / false": "null = use the default for their trade · false = hide it · [] = none.",
+    "theme": "ONE colour word for their brand: sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown, charcoal (yellow → gold, maroon → burgundy, lavender → purple…). Or { \"primary\": \"#hex\", \"dark\": \"#hex\" }.",
+    "fonts": "{ \"display\": …, \"body\": … } from config/fonts.json. Bebas Neue + Inter = Taylor's.",
+    "guide": "Every field explained: mock-factory/MUSE.md Part 4."
+  },
+  "slug": "starter",
+  "businessName": "Your Company",
+  "trade": "Your trade",
+  "town": "Your City, ST",
+  "theme": "sky",
+  "fonts": {
+    "display": "Bebas Neue",
+    "body": "Inter"
+  },
+  "logo": {
+    "src": "generated/starter-logo.png",
+    "alt": "Your Company logo"
+  },
+  "phone": "(000) 000-0000",
+  "email": "info@yourcompany.com",
+  "address": "123 Main Street, Your City, ST 00000",
+  "hours": [
+    {
+      "days": "Mon – Fri",
+      "time": "0:00a – 0:00p"
+    },
+    {
+      "days": "Sat – Sun",
+      "time": "Closed",
+      "closed": true
+    }
+  ],
+  "about": "[2–3 factual sentences about Your Company — when it started, what it's known for, who it serves. From their own pages only.]",
+  "ctaText": null,
+  "announcement": {
+    "hours": "Mon–Fri · 0:00 AM – 0:00 PM",
+    "mobilePill": "[Their offer, e.g. Free Estimates]",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Reviews",
+      "target": "reviews"
+    },
+    {
+      "label": "Contact",
+      "target": "contact"
+    }
+  ],
+  "navCta": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/starter-hero-desktop.png",
+      "mobile": "generated/starter-hero-mobile.png",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Your City, ST · Since 0000",
+    "headline": [
+      "Your",
+      "Headline",
+      "Here"
+    ],
+    "tagline": "[Their offer] · [Their promise] · [What makes them different]",
+    "subheadline": "[One sentence: what **they do** and where — in their own words.]",
+    "primaryCta": null,
+    "secondaryCta": null,
+    "stats": [
+      {
+        "value": "0.0★",
+        "label": "Google"
+      },
+      {
+        "value": "00+",
+        "label": "Reviews"
+      },
+      {
+        "value": "[Claim]",
+        "label": "Guarantee"
+      },
+      {
+        "value": "[Claim]",
+        "label": "Offer"
+      }
+    ],
+    "scrollCue": "See Our Work"
+  },
+  "ctaBand": {
+    "kicker": "[Short promise, e.g. Free. Fast. No Obligation.]",
+    "title": null,
+    "callLabel": null,
+    "bookLabel": null
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": [
+      "Three Steps.",
+      "No Surprises."
+    ],
+    "text": "You reach out. We get to work. You get it done right — no runaround.",
+    "steps": [
+      {
+        "icon": "phone",
+        "title": "Reach Out",
+        "body": "Call, text or book online and tell us what you need."
+      },
+      {
+        "icon": "wrench-screwdriver",
+        "title": "We Get To Work",
+        "body": "We confirm the details with you, then get it done."
+      },
+      {
+        "icon": "check-badge",
+        "title": "You're All Set",
+        "body": "We keep you updated until it's finished."
+      }
+    ],
+    "numbersTitle": "By the numbers",
+    "numbers": [
+      {
+        "value": "00+",
+        "label": "Years",
+        "sub": "Serving Your City since 0000"
+      },
+      {
+        "value": "0.0★",
+        "label": "Google",
+        "sub": "00+ verified reviews"
+      },
+      {
+        "value": "[Claim]",
+        "label": "Guarantee",
+        "sub": "[Their real guarantee]"
+      },
+      {
+        "value": "[Claim]",
+        "label": "Availability",
+        "sub": "[e.g. open 7 days]"
+      }
+    ],
+    "promisesTitle": "What you get every time",
+    "promises": [
+      "[Real promise #1 from their pages]",
+      "[Real promise #2]",
+      "[Real promise #3]",
+      "[Real promise #4]"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book Your Visit",
+    "title": null,
+    "text": "Pick a day and time that works for you — we'll confirm it with you.",
+    "cardTitle": null,
+    "cardSubtitle": "[Visit length · In-person · Your City, ST]",
+    "closedDays": [
+      0
+    ],
+    "closedNote": "[Days they're closed]",
+    "slots": null,
+    "extraField": null,
+    "notesField": null,
+    "submitLabel": "Request This Time",
+    "footnote": null
+  },
+  "guarantee": {
+    "eyebrow": "Our Guarantee",
+    "badges": [
+      {
+        "value": "[Claim]",
+        "label": "[Label]"
+      },
+      {
+        "value": "[Claim]",
+        "label": "[Label]"
+      },
+      {
+        "value": "[Claim]",
+        "label": "[Label]"
+      },
+      {
+        "value": "[Claim]",
+        "label": "[Label]"
+      }
+    ],
+    "certifications": [
+      {
+        "image": "generated/starter-badge-1.png",
+        "alt": "[Their certification]"
+      },
+      {
+        "image": "generated/starter-badge-2.png",
+        "alt": "[Their award]"
+      }
+    ]
+  },
+  "servicesSection": {
+    "eyebrow": null,
+    "title": null,
+    "text": "[One sentence on what Your Company does best.]",
+    "featuredLabel": null,
+    "button": null
+  },
+  "services": [
+    {
+      "name": "[Main Service]",
+      "icon": null,
+      "blurb": "[Their #1 service in one or two factual sentences — this card is the big featured one.]"
+    },
+    {
+      "name": "[Service 2]",
+      "icon": null,
+      "blurb": "[One factual line.]"
+    },
+    {
+      "name": "[Service 3]",
+      "icon": null,
+      "blurb": "[One factual line.]"
+    },
+    {
+      "name": "[Service 4]",
+      "icon": null,
+      "blurb": "[One factual line.]"
+    },
+    {
+      "name": "[Service 5]",
+      "icon": null,
+      "blurb": "[One factual line.]"
+    },
+    {
+      "name": "[Service 6]",
+      "icon": null,
+      "blurb": "[One factual line.]"
+    }
+  ],
+  "gallery": {
+    "eyebrow": null,
+    "title": "Our Work.",
+    "text": null,
+    "images": [
+      "generated/starter-photo-1.png",
+      "generated/starter-photo-2.png",
+      "generated/starter-photo-3.png",
+      "generated/starter-photo-4.png"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": "google",
+  "reviews": [
+    {
+      "text": "[A real customer review, copied word for word from Google. Never invented.]",
+      "author": "[Customer name]",
+      "rating": 5
+    },
+    {
+      "text": "[A second real review.]",
+      "author": "[Customer name]",
+      "rating": 5
+    },
+    {
+      "text": "[A third real review.]",
+      "author": "[Customer name]",
+      "rating": 5
+    }
+  ],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": "[One line, e.g. We're committed to excellence on every job.]",
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "[A short closing line in their voice.]",
+    "button": null,
+    "about": null,
+    "extraLink": null
+  },
+  "social": {
+    "instagram": "https://instagram.com/yourcompany",
+    "facebook": "https://facebook.com/yourcompany"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "process",
+    "booking",
+    "guarantee",
+    "services",
+    "gallery",
+    "reviews"
+  ],
+  "effects": {
+    "cursorHalo": true,
+    "cursorSparks": true,
+    "ambientField": true,
+    "cursor": null
+  },
+  "model3d": "auto-sedan",
+  "model3dTrade": "[their trade — pick a stockpile model that reads instantly as it]",
+  "lead": null,
+  "_meta": {
+    "builtFrom": [],
+    "fieldGaps": [],
+    "doNotSend": "This is the starter template, not a prospect."
+  }
+}

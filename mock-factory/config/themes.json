@@ -1,34 +1,42 @@
 {
-  "_howToUse": "A mock's \"theme\" is ONE setting that recolours the whole site. Use a preset name, e.g. \"theme\": \"blue-black\", or a custom pair: \"theme\": { \"primary\": \"#0ea5e9\", \"dark\": \"#0c1830\" }. primary = the bright brand colour (buttons, highlights, glows, stripes). dark = the deep background colour (hero, dark bands). Pick primary from their logo/brand; pick dark as navy/black/charcoal/deep version of it. To add a preset: copy an entry, give it a new name, change primary + dark (+ label/bestFor).",
-  "default": "sky-navy",
+  "_howToUse": "ONE setting recolours a whole mock: \"theme\": \"<colour>\". Pick the colour family of their brand (their logo / sign / website) — e.g. \"red\", \"green\", \"purple\", \"gold\". Everyday words work too (\"yellow\" → gold, \"maroon\" → burgundy, \"lavender\" → purple — see aliases). Every preset is a tuned, darker, richer tone (royal not neon, forest not lime, gold not yellow) paired with a deep background. For an exact brand colour use { \"primary\": \"#hex\", \"dark\": \"#hex\" } instead. To add a preset: copy an entry under presets, rename it, change primary + dark.",
+  "default": "sky",
   "presets": {
-    "sky-navy": {
-      "label": "Light blue + dark navy (Taylor's Collision — exact)",
-      "bestFor": "auto body, collision, mechanics, detailing",
-      "primary": "#0ea5e9",
-      "dark": "#0c1830",
-      "deep": "#06121f",
-      "palette": {
-        "50": "#f0f9ff", "100": "#e0f2fe", "200": "#bae6fd", "300": "#7dd3fc", "400": "#38bdf8",
-        "500": "#0ea5e9", "600": "#0284c7", "700": "#0369a1", "800": "#075985", "900": "#0c4a6e", "950": "#082f49"
-      },
+    "sky": {
+      "label": "Light blue + deep navy — Taylor's Collision exact",
+      "bestFor": "the starter template; auto body, mechanics, detailing, anything clean + techy",
+      "primary": "#0ea5e9", "dark": "#0c1830", "deep": "#06121f",
+      "palette": { "50": "#f0f9ff", "100": "#e0f2fe", "200": "#bae6fd", "300": "#7dd3fc", "400": "#38bdf8", "500": "#0ea5e9", "600": "#0284c7", "700": "#0369a1", "800": "#075985", "900": "#0c4a6e", "950": "#082f49" },
       "beams": ["#22d3ee", "#0ea5e9", "#2dd4bf"]
     },
-    "blue-black": { "label": "Blue + black", "bestFor": "auto, towing, tech, anything bold", "primary": "#2563eb", "dark": "#06070b" },
-    "royal-navy": { "label": "Royal blue + deep navy", "bestFor": "professional services, insurance, legal, real estate", "primary": "#1d4ed8", "dark": "#0a1630" },
-    "aqua-deep": { "label": "Aqua + deep sea", "bestFor": "marine, boats, pools, pressure washing", "primary": "#06b6d4", "dark": "#05222c" },
-    "teal-navy": { "label": "Teal + navy", "bestFor": "cleaning, medical, dental, wellness", "primary": "#0d9488", "dark": "#071c2c" },
-    "emerald-forest": { "label": "Green + forest", "bestFor": "landscaping, lawn care, outdoors, organic food", "primary": "#10b981", "dark": "#052e1f" },
-    "lime-black": { "label": "Lime + black", "bestFor": "fitness, energy, sports", "primary": "#65a30d", "dark": "#0b0f06" },
-    "gold-navy": { "label": "Gold + navy (Boro house colours)", "bestFor": "default / premium / anything", "primary": "#b9832d", "dark": "#001344" },
-    "amber-charcoal": { "label": "Amber + charcoal", "bestFor": "contractors, construction, roofing, trucking", "primary": "#d97706", "dark": "#1c1917" },
-    "orange-slate": { "label": "Orange + slate", "bestFor": "retail, gift shops, hardware", "primary": "#f97316", "dark": "#111827" },
-    "red-black": { "label": "Red + black", "bestFor": "fitness, barbers, BBQ, towing", "primary": "#dc2626", "dark": "#0a0a0a" },
-    "crimson-charcoal": { "label": "Crimson + charcoal", "bestFor": "restaurants, bars, lounges", "primary": "#e11d48", "dark": "#18181b" },
-    "copper-espresso": { "label": "Copper + espresso", "bestFor": "coffee, bakeries, soul food, BBQ", "primary": "#c2410c", "dark": "#1c0f0a" },
-    "pink-plum": { "label": "Pink + plum", "bestFor": "salons, lashes, boutiques, desserts", "primary": "#ec4899", "dark": "#2a0a1f" },
-    "lavender-midnight": { "label": "Lavender + midnight", "bestFor": "nail studios, spas, beauty", "primary": "#a78bfa", "dark": "#1a1033" },
-    "purple-black": { "label": "Purple + black", "bestFor": "lounges, nightlife, creative studios", "primary": "#7c3aed", "dark": "#0b0612" },
-    "slate-black": { "label": "Silver-slate + black (monochrome)", "bestFor": "luxury, detailing, minimalist brands", "primary": "#64748b", "dark": "#0b0d12" }
+    "blue":     { "label": "Royal blue + midnight",      "bestFor": "auto, towing, plumbing, HVAC, insurance, tech",          "primary": "#2152c9", "dark": "#0a1328" },
+    "navy":     { "label": "Navy + deep navy",           "bestFor": "marine, legal, finance, real estate, security",           "primary": "#2e4b9a", "dark": "#070d1f" },
+    "teal":     { "label": "Deep teal + dark ocean",     "bestFor": "pools, cleaning, dental, medical, wellness, marine",      "primary": "#0f766e", "dark": "#05191b" },
+    "green":    { "label": "Forest green + evergreen",   "bestFor": "landscaping, lawn care, outdoors, garden centres, organic", "primary": "#1f7a45", "dark": "#06170d" },
+    "gold":     { "label": "Gold + near-black",          "bestFor": "construction, roofing, premium services, jewellers, barbers", "primary": "#b08a2e", "dark": "#121008" },
+    "boro":     { "label": "Gold + navy (Boro house colours)", "bestFor": "default / premium / anything",                   "primary": "#b9832d", "dark": "#001344" },
+    "orange":   { "label": "Burnt orange + charcoal",    "bestFor": "retail, hardware, BBQ, moving, auto parts",              "primary": "#c2410c", "dark": "#18100b" },
+    "red":      { "label": "Deep red + black",           "bestFor": "restaurants, fitness, towing, fire/safety, pizza",       "primary": "#b91c1c", "dark": "#140808" },
+    "burgundy": { "label": "Burgundy + wine-black",      "bestFor": "lounges, wine bars, steakhouses, salons, boutiques",     "primary": "#9f1d3e", "dark": "#180610" },
+    "pink":     { "label": "Rose + plum-black",          "bestFor": "salons, lashes, nails, bakeries, boutiques",             "primary": "#b8326e", "dark": "#1a0a13" },
+    "purple":   { "label": "Royal purple + midnight",    "bestFor": "nail studios, spas, beauty, lounges, creative studios",  "primary": "#6b3fc4", "dark": "#120b24" },
+    "brown":    { "label": "Coffee brown + espresso",    "bestFor": "coffee shops, bakeries, soul food, leather, woodwork",   "primary": "#8f5a2c", "dark": "#150e08" },
+    "charcoal": { "label": "Steel grey + black (monochrome)", "bestFor": "black/white/grey brands, luxury, detailing, minimalist", "primary": "#56657a", "dark": "#0b0d11" }
+  },
+  "aliases": {
+    "taylors": "sky", "sky-navy": "sky", "light-blue": "sky", "baby-blue": "sky", "cyan": "sky",
+    "royal-blue": "blue", "cobalt": "blue", "blue-black": "blue",
+    "indigo": "navy", "royal-navy": "navy", "dark-blue": "navy",
+    "aqua": "teal", "turquoise": "teal", "mint": "teal", "aqua-deep": "teal", "teal-navy": "teal",
+    "forest": "green", "emerald": "green", "lime": "green", "olive": "green", "sage": "green", "emerald-forest": "green", "lime-black": "green",
+    "yellow": "gold", "amber": "gold", "mustard": "gold", "amber-charcoal": "gold",
+    "gold-navy": "boro",
+    "rust": "orange", "copper": "orange", "orange-slate": "orange",
+    "crimson": "red", "scarlet": "red", "red-black": "red", "crimson-charcoal": "red",
+    "maroon": "burgundy", "wine": "burgundy", "oxblood": "burgundy",
+    "rose": "pink", "magenta": "pink", "fuchsia": "pink", "blush": "pink", "pink-plum": "pink",
+    "violet": "purple", "lavender": "purple", "plum": "purple", "lilac": "purple", "lavender-midnight": "purple", "purple-black": "purple",
+    "coffee": "brown", "espresso": "brown", "tan": "brown", "beige": "brown", "copper-espresso": "brown",
+    "black": "charcoal", "grey": "charcoal", "gray": "charcoal", "silver": "charcoal", "white": "charcoal", "monochrome": "charcoal", "slate-black": "charcoal"
   }
 }

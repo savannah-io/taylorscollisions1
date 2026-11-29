@@ -64,7 +64,7 @@
     ],
     "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
   },
-  "theme": "lavender-midnight",
+  "theme": "purple",
   "fonts": {
     "display": "DM Serif Display",
     "body": "DM Sans"
