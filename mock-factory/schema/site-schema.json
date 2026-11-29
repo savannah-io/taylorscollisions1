@@ -67,7 +67,7 @@
       "description": "Legacy name for hero.subheadline."
     },
     "theme": {
-      "description": "ONE setting for every colour. A colour word: sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown, charcoal (everyday words like yellow, maroon, lavender also work), or { primary, dark } / { preset, primary?, dark? }. null = the trade's default.",
+      "description": "ONE colour word (sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown, charcoal, mauve, blush, plum, lavender, sage, terracotta, sand; aliases like yellow, lilac, dusty-rose work) or { primary, dark }. null = the vibe's colour.",
       "anyOf": [
         {
           "type": "null"
@@ -115,11 +115,15 @@
         "object",
         "null"
       ],
-      "description": "null = Bricolage Grotesque + Instrument Sans + Instrument Serif italic accent.",
+      "description": "null = the vibe's fonts. Override one: display / body / accent (false = no accent).",
       "properties": {
         "display": {
           "type": "string",
           "enum": [
+            "Cormorant Garamond",
+            "Bodoni Moda",
+            "Fraunces",
+            "Plus Jakarta Sans",
             "Bricolage Grotesque",
             "Bebas Neue",
             "Anton",
@@ -137,6 +141,12 @@
         "body": {
           "type": "string",
           "enum": [
+            "Jost",
+            "Manrope",
+            "Plus Jakarta Sans",
+            "Figtree",
+            "Archivo",
+            "Barlow",
             "Instrument Sans",
             "Inter",
             "DM Sans",
@@ -154,6 +164,10 @@
             {
               "type": "string",
               "enum": [
+                "Cormorant Garamond",
+                "Bodoni Moda",
+                "Fraunces",
+                "Newsreader",
                 "Instrument Serif",
                 "Playfair Display",
                 "DM Serif Display"
@@ -1461,6 +1475,67 @@
               }
             ]
           }
+        }
+      }
+    },
+    "vibe": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string"
+        }
+      ],
+      "description": "ONE word sets the look (fonts, buttons, corners, grounds, default colour): soft-luxe, editorial, bold, clean, warm, street, studio. Everyday words work (girly, luxury, rugged, professional, cozy, urban, techy). null = the trade's default. config/vibes.json"
+    },
+    "style": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "description": "Rare: override one piece of the vibe.",
+      "properties": {
+        "grounds": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "buttons": {
+          "enum": [
+            "pill",
+            "soft",
+            "square"
+          ]
+        },
+        "corners": {
+          "enum": [
+            "round",
+            "soft",
+            "sharp"
+          ]
+        },
+        "align": {
+          "enum": [
+            "left",
+            "center"
+          ]
+        },
+        "eyebrow": {
+          "enum": [
+            "rule",
+            "dot",
+            "plain"
+          ]
+        },
+        "paper": {
+          "enum": [
+            "warm",
+            "cool",
+            "neutral"
+          ]
         }
       }
     }

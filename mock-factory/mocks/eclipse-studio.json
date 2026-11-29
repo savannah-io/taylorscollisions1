@@ -4,11 +4,8 @@
   "businessName": "Eclipse Studio",
   "trade": "Nail studio",
   "town": "Statesboro, GA",
-  "theme": "purple",
-  "fonts": {
-    "display": "DM Serif Display",
-    "body": "DM Sans"
-  },
+  "vibe": "soft-luxe",
+  "theme": "lavender",
   "logo": {
     "src": "generated/eclipse-studio-logo.png",
     "alt": "Eclipse Studio"
@@ -260,9 +257,11 @@
     "booking"
   ],
   "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
     "cursorHalo": true,
-    "cursorSparks": true,
-    "ambientField": true,
     "cursor": null
   },
   "model3d": "nail-polish",

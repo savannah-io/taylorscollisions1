@@ -18,23 +18,45 @@ const SECTIONS = { hero: Hero, ctaBand: CtaBand, process: ProcessSection, bookin
 
 export default function SitePage({ m }) {
   const { site } = m
-  const upper = site.fonts.display.upper
+  const F = site.fonts, S = site.style
+  const upper = F.display.upper, serif = F.display.serif
+  const fontOf = (k) => `"${k === 'mono' && F.mono ? F.mono.name : k === 'display' ? F.display.name : F.body.name}"`
+  const PAPER = { warm: '251 248 244', cool: '248 250 252', neutral: '250 250 248' }
+  const RADIUS = { round: ['1.5rem', '1rem'], soft: ['0.85rem', '0.6rem'], sharp: ['2px', '2px'] }
+  const BTN_R = { pill: '999px', soft: '0.6rem', square: '1px' }
+  const sameAccent = F.accent && F.accent.name === F.display.name
   const style = {
     ...site.theme.cssVars,
-    '--font-display': `"${site.fonts.display.name}"`,
-    '--font-display-weight': site.fonts.display.weight || 700,
-    '--font-body': `"${site.fonts.body.name}"`,
-    '--font-accent': `"${site.fonts.accent?.name || site.fonts.display.name}"`,
-    '--font-mono': `"${site.fonts.mono.name}"`,
+    '--ink': 'var(--p-950)',
+    '--paper': PAPER[S.paper] || PAPER.cool,
+    '--font-display': `"${F.display.name}"`,
+    '--display-weight': F.display.weight || 700,
     '--display-case': upper ? 'uppercase' : 'none',
-    '--display-track': upper ? '0.01em' : '-0.035em',
-    '--display-lh': upper ? '0.9' : '0.96',
-    '--accent-scale': upper ? '1.06em' : '1.04em',
+    '--display-track': upper ? '0.01em' : serif ? '-0.012em' : '-0.035em',
+    '--display-lh': upper ? '0.9' : serif ? '0.94' : '0.98',
+    '--display-scale': F.display.scale || 1,
+    '--font-body': `"${F.body.name}"`,
+    '--font-accent': `"${F.accent?.name || F.display.name}"`,
+    '--accent-weight': sameAccent ? F.display.weight || 400 : 400,
+    '--accent-scale': sameAccent ? '1em' : upper ? '1.08em' : '1.05em',
+    '--font-label': fontOf(S.label.font),
+    '--label-size': `${S.label.size || 11}px`,
+    '--label-track': S.label.track || '0.16em',
+    '--label-weight': S.label.weight || 600,
+    '--label-case': S.label.case === 'normal' ? 'none' : 'uppercase',
+    '--font-btn': fontOf(S.buttons.font),
+    '--btn-size': `${S.buttons.size || 12}px`,
+    '--btn-track': S.buttons.track || '0.1em',
+    '--btn-weight': S.buttons.weight || 600,
+    '--btn-case': S.buttons.case === 'normal' ? 'none' : 'uppercase',
+    '--btn-radius': BTN_R[S.buttons.shape] || BTN_R.pill,
+    '--radius': RADIUS[S.corners]?.[0] || RADIUS.soft[0],
+    '--radius-sm': RADIUS[S.corners]?.[1] || RADIUS.soft[1],
     ...(site.cursor?.light ? { '--cursor-light': `url(${site.cursor.light})` } : {}),
     ...(site.cursor ? { '--cursor-dark': `url(${site.cursor.dark || site.cursor.light})` } : {}),
   }
   return (
-    <div style={style} data-mock={m.slug} {...(site.cursor ? { 'data-cursor': '' } : {})} className="font-body antialiased">
+    <div style={style} data-mock={m.slug} data-vibe={S.vibe} data-eyebrow={S.eyebrow} data-align={S.align} {...(site.cursor ? { 'data-cursor': '' } : {})} className="font-body antialiased">
       <style dangerouslySetInnerHTML={{ __html: site.fontCss }} />
       <Chrome m={m} />
       <main className="min-h-screen">

@@ -9,9 +9,17 @@ const scale = (v) => Object.fromEntries(steps.map((s) => [s, `rgb(var(--${v}-${s
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./src/**/*.{js,jsx}'],
+  // Tone classes are built at runtime (sec-${tone}), so Tailwind can't see them in the source.
+  safelist: ['sec-light', 'sec-tint', 'sec-dark', 'sec-brand', 'sec-footer', 'sec-hero', 'tone-light', 'tone-dark'],
   theme: {
     extend: {
-      colors: { primary: scale('p') },
+      colors: {
+        primary: scale('p'),
+        // tone colours: set per section by .sec-* / .tone-* (see globals.css)
+        fg: 'rgb(var(--fg) / <alpha-value>)',
+        hl: 'rgb(var(--hl) / <alpha-value>)',
+        eyebrow: 'rgb(var(--eyebrow) / <alpha-value>)',
+      },
       animation: { blob: 'blob 7s infinite' },
       keyframes: {
         blob: {

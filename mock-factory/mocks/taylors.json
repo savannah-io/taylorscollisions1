@@ -4,6 +4,7 @@
   "businessName": "Taylor's Collision",
   "trade": "Auto body & collision repair",
   "town": "Duluth, GA",
+  "vibe": "bold",
   "theme": "sky",
   "fonts": {
     "display": "Bebas Neue",
@@ -337,12 +338,11 @@
   ],
   "effects": {
     "cursorHalo": true,
-    "cursorSparks": true,
-    "ambientField": true,
     "cursor": {
       "light": "generated/taylors-cursor-light.png",
       "dark": "generated/taylors-cursor-dark.png"
-    }
+    },
+    "waves": true
   },
   "model3d": "auto-sedan",
   "model3dTrade": "auto/auto-repair",

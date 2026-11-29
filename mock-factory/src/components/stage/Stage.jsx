@@ -75,7 +75,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
   }, [count])
 
   const pal = useMemo(() => ({
-    lightA: col(colors.p700), lightB: col(colors.p500), lightAcc: col(colors.p400), lightShade: col(colors.p900),
+    lightA: col(colors.p700), lightB: col(colors.p500), lightAcc: col(colors.p400), lightShade: col(colors.p800),
     darkA: col(colors.p200), darkB: col(colors.p400), darkAcc: col(colors.p300), darkShade: col('#ffffff'),
   }), [colors])
 
@@ -98,6 +98,8 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
         geo.attributes.position.array.set(res.pos); geo.attributes.position.needsUpdate = true
         geo.attributes.aNrm.array.set(res.nrm); geo.attributes.aNrm.needsUpdate = true
         uniforms.uShade.value = 1
+        FORM.hero.w = Math.max(1, res.w * 0.92)
+        FORM.hero.h = Math.max(1, res.h * 1.12)
       }
       setReady(true)
     })
@@ -154,7 +156,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
       if (boxed) {
         cx = r.left + r.width / 2; cy = r.top + r.height / 2; bw = r.width; bh = r.height; dim = Number(S.box.dataset.stageDim || 1) * (mobile && S.form !== 0 && S.form !== 7 ? 0.6 : 1)
       } else if (mobile) {
-        cx = W * (S.side === 'left' ? 0.22 : 0.8); cy = H * 0.2; bw = W * 0.42; bh = H * 0.2; dim = S.dark ? 0.42 : 0.32
+        cx = W * (S.side === 'left' ? 0.2 : 0.82); cy = H * 0.17; bw = W * 0.36; bh = H * 0.16; dim = S.dark ? 0.26 : 0.2
       } else {
         cx = W * (S.side === 'left' ? 0.115 : 0.885); cy = H * 0.52; bw = W * 0.26; bh = H * 0.5; dim = S.dark ? 0.62 : 0.38
       }

@@ -30,6 +30,13 @@ field + a point cloud that morphs per section (`data-stage="<form>" data-tone="d
 each section; `[data-stage-box]` pins a form to a box). Layering contract: section backgrounds
 (z auto) → `.stage` (z 1) → content (`.z-content`, z 2). Never give a section element a
 z-index, transform or opacity, or the canvas ends up above or below the wrong things.
+Looks come from `config/vibes.json` (`"vibe"` in the JSON): fonts, label/button styling, corners,
+paper and grounds. `site.mjs` resolves it into `site.style` (with `style.*` overrides and
+`site.style.tones` per section). `SitePage.jsx` turns it into CSS variables. Every section is
+`.sec-light|tint|dark|brand`, and components colour themselves only with the tone variables
+(`text-fg`, `text-hl`, `.eyebrow`, `.card`, `.btn-cta-*`). Never hard-code white/ink text in a
+section: it must read right on both grounds. Tone classes are built at runtime, so they're
+safelisted in `tailwind.config.js`. Keep MUSE.md 4.4a in sync with vibes.json.
 Logos are cleaned in `scripts/lib/logo.mjs` (background keyed out, luma measured). Data flow:
 mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs` (assets) →
 `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json overrides).

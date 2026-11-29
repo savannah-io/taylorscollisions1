@@ -1,5 +1,5 @@
 {
-  "_howToEdit": "Defaults per trade, used ONLY when a mock's JSON doesn't set that thing itself. An entry matches a mock's \"trade\" text if ANY \"match\" keyword appears as a whole word (plurals count; end with * to match word starts, e.g. \"auto*\" = automotive). FIRST match wins — keep specific trades ABOVE retail (\"shop\" is in many trades). To add a trade: copy an entry, change category + match + the texts. ctaText = main button text. ctaTarget = where buttons scroll: \"schedule\" (the booking form), \"services\", \"contact\" (footer). themePreset = a colour preset from config/themes.json (red, green, purple…). ctaBandTitle = the 2-line headline of the bright band under the hero. bookingTitle = the 2-line heading over the booking form (line 2 is highlighted). extraField = the 4th form field (null = none). notesField = the last form field. serviceIcons = icon per service, in order (names: see MUSE.md Part 4.6).",
+  "_howToEdit": "Defaults per trade, used ONLY when a mock's JSON doesn't set that thing itself. An entry matches a mock's \"trade\" text if ANY \"match\" keyword appears as a whole word (plurals count; end with * to match word starts, e.g. \"auto*\" = automotive). FIRST match wins — keep specific trades ABOVE retail (\"shop\" is in many trades). To add a trade: copy an entry, change category + match + the texts. ctaText = main button text. ctaTarget = where buttons scroll: \"schedule\" (the booking form), \"services\", \"contact\" (footer). themePreset = a colour preset from config/themes.json (red, green, purple…). ctaBandTitle = the 2-line headline of the bright band under the hero. bookingTitle = the 2-line heading over the booking form (line 2 is highlighted). extraField = the 4th form field (null = none). notesField = the last form field. serviceIcons = icon per service, in order (names: see MUSE.md Part 4.6). vibe = the look used when a mock doesn't set \"vibe\" (config/vibes.json).",
   "trades": [
     {
       "category": "auto",
@@ -44,7 +44,8 @@
         "scale",
         "clipboard-check",
         "sparkles"
-      ]
+      ],
+      "vibe": "bold"
     },
     {
       "category": "marine",
@@ -84,7 +85,8 @@
         "cog",
         "currency",
         "check-badge"
-      ]
+      ],
+      "vibe": "bold"
     },
     {
       "category": "salon/beauty",
@@ -107,7 +109,7 @@
       "ctaTarget": "schedule",
       "servicesTitle": "Services",
       "formTitle": "Book Your Appointment",
-      "themePreset": "purple",
+      "themePreset": "mauve",
       "ctaBandTitle": [
         "Ready For",
         "Your Next Look?"
@@ -131,7 +133,8 @@
         "star",
         "scissors",
         "face-smile"
-      ]
+      ],
+      "vibe": "soft-luxe"
     },
     {
       "category": "food",
@@ -164,7 +167,7 @@
       "ctaTarget": "services",
       "servicesTitle": "On the Menu",
       "formTitle": "Reserve or Order",
-      "themePreset": "red",
+      "themePreset": "terracotta",
       "ctaBandTitle": [
         "Hungry?",
         "Come See Us."
@@ -188,7 +191,8 @@
         "star",
         "shopping-bag",
         "user-group"
-      ]
+      ],
+      "vibe": "warm"
     },
     {
       "category": "contractor",
@@ -239,7 +243,8 @@
         "paint-brush",
         "clipboard-check",
         "shield-check"
-      ]
+      ],
+      "vibe": "bold"
     },
     {
       "category": "cleaning",
@@ -278,7 +283,8 @@
         "check-badge",
         "calendar",
         "shield-check"
-      ]
+      ],
+      "vibe": "clean"
     },
     {
       "category": "fitness",
@@ -321,7 +327,8 @@
         "heart",
         "user-group",
         "calendar"
-      ]
+      ],
+      "vibe": "street"
     },
     {
       "category": "retail",
@@ -363,7 +370,8 @@
         "heart",
         "sparkles",
         "map-pin"
-      ]
+      ],
+      "vibe": "editorial"
     }
   ],
   "default": {
@@ -393,6 +401,7 @@
       "heart",
       "bolt",
       "shield-check"
-    ]
+    ],
+    "vibe": "clean"
   }
 }

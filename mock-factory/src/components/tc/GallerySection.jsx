@@ -1,7 +1,7 @@
 'use client'
 /** Their OWN photos (work, premises, products). Hidden without photos. A sheet of dots ripples behind. */
 import { motion } from 'framer-motion'
-import { Title } from './ui'
+import { Title, Section } from './ui'
 
 export default function GallerySection({ m }) {
   const g = m.site.gallery
@@ -25,14 +25,14 @@ export default function GallerySection({ m }) {
     }
   }
   return (
-    <section id="gallery" className="relative overflow-hidden sec-light py-24 sm:py-32" data-stage="sheet" data-tone="light">
+    <Section m={m} area="gallery" id="gallery" form="sheet" className="py-24 sm:py-32">
       <div className="container z-content">
         <div className="grid lg:grid-cols-12 gap-6 items-end mb-12 sm:mb-14">
           <div className="lg:col-span-7">
-            {g.eyebrow && <p className="eyebrow text-primary-700 mb-6">{g.eyebrow}</p>}
-            <Title lines={[g.title]} accent={Boolean(m.site.fonts.accent)} hlClass="text-primary-600" className="font-display text-primary-950 h-section" />
+            {g.eyebrow && <p className="eyebrow mb-6">{g.eyebrow}</p>}
+            <Title lines={[g.title]} accent={Boolean(m.site.fonts.accent)} hlClass="text-hl" className="font-display text-fg h-section" />
           </div>
-          {g.text && <p className="lg:col-span-5 lede text-primary-950/65 lg:pb-3">{g.text}</p>}
+          {g.text && <p className="lg:col-span-5 lede text-fg/65 lg:pb-3">{g.text}</p>}
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
           {g.images.map((img, i) => { const l = layout(i); return (
@@ -42,7 +42,7 @@ export default function GallerySection({ m }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: (i % 3) * 0.08, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-              className={`group relative overflow-hidden rounded-[1.25rem] bg-primary-50 shadow-[0_30px_60px_-40px_rgb(var(--p-900)/0.6)] ${l.fig}`}
+              className={`group relative overflow-hidden rounded-theme bg-primary-50 shadow-[0_30px_60px_-40px_rgb(var(--p-900)/0.6)] ${l.fig}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img.src} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async" className={`h-full w-full object-cover ${l.img} transition-transform duration-[1200ms] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.06]`} />
@@ -52,6 +52,6 @@ export default function GallerySection({ m }) {
           ) })}
         </div>
       </div>
-    </section>
+    </Section>
   )
 }

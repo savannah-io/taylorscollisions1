@@ -104,3 +104,16 @@ export function Logo({ site, name, surface = 'light', className = '' }) {
   const img = <img src={L.src} alt={L.alt} width={L.width} height={L.height} className={mode === 'badge' ? '' : `logo-img ${className}`} />
   return mode === 'badge' ? <span className={`logo-badge ${className}`}>{img}</span> : img
 }
+
+/**
+ * A page section on the ground its vibe gives it (light / tint / dark / brand — site.style.tones),
+ * registered with the 3D stage as `form`.
+ */
+export function Section({ m, tone: forced, area, id, form, side, className = '', children }) {
+  const tone = forced || m.site.style.tones[area] || 'light'
+  return (
+    <section id={id} className={`relative overflow-hidden sec-${tone} ${className}`} data-stage={form} data-tone={tone === 'light' || tone === 'tint' ? 'light' : 'dark'} data-stage-side={side}>
+      {children}
+    </section>
+  )
+}

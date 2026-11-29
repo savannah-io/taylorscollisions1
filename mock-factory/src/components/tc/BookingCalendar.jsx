@@ -87,12 +87,12 @@ export default function BookingCalendar({ booking, phone, businessName }) {
   const stepIndex = { date: 0, time: 1, details: 2, done: 3 }[step]
 
   return (
-    <div className="card-light rounded-[1.6rem] overflow-hidden">
+    <div className="card overflow-hidden">
       {/* Header / progress */}
       <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-primary-900/[0.06]">
         <div className="flex items-center gap-3">
           <span
-            className="inline-flex items-center justify-center w-11 h-11 rounded-xl shrink-0"
+            className="inline-flex items-center justify-center w-11 h-11 rounded-theme-sm shrink-0"
             style={{ background: 'linear-gradient(135deg, rgb(var(--p-500) / 0.18), rgb(var(--p-500) / 0.04))', border: '1px solid rgb(var(--p-500) / 0.28)' }}
           >
             <CalendarDaysIcon className="w-6 h-6 text-primary-500" />
@@ -246,7 +246,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
               >
                 <ArrowLeftIcon className="w-4 h-4" /> Change date / time
               </button>
-              <div className="flex items-center gap-2 mb-5 px-3.5 py-2.5 rounded-xl bg-primary-50 ring-1 ring-primary-100">
+              <div className="flex items-center gap-2 mb-5 px-3.5 py-2.5 rounded-theme-sm bg-primary-50 ring-1 ring-primary-100">
                 <CalendarDaysIcon className="w-4 h-4 text-primary-500 shrink-0" />
                 <span className="text-sm font-semibold text-primary-900">{niceDate(date)} · {time}</span>
               </div>
@@ -261,7 +261,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                   <input
                     id={`${formId}-name`} required value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-theme-sm bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="Jane Doe"
                   />
                 </div>
@@ -272,7 +272,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                   <input
                     id={`${formId}-email`} required type="email" inputMode="email" value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-theme-sm bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="jane@email.com"
                   />
                 </div>
@@ -283,7 +283,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                   <input
                     id={`${formId}-phone`} required inputMode="tel" value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: formatPhone(e.target.value) })}
-                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-theme-sm bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="(555) 123-4567"
                   />
                 </div>
@@ -295,7 +295,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                     <input
                       id={`${formId}-vehicle`} value={form.vehicle}
                       onChange={(e) => setForm({ ...form, vehicle: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                      className="w-full px-4 py-3 rounded-theme-sm bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                       placeholder={booking.extraField.placeholder}
                     />
                   </div>
@@ -307,7 +307,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                   <textarea
                     id={`${formId}-notes`} rows={2} value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 resize-none transition-shadow"
+                    className="w-full px-4 py-3 rounded-theme-sm bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 resize-none transition-shadow"
                     placeholder={booking.notesField.placeholder}
                   />
                 </div>

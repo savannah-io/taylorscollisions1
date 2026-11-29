@@ -22,7 +22,7 @@ export const KNOWN_FIELDS = [
   'heroImage', 'model3d', 'model3dTrade', 'colors', 'ctaText', 'logoUrl', 'imageUrls',
   'lead', '_meta', '$schema', '_comment', '_comments',
   // Taylor's-template fields (v2)
-  'theme', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
+  'theme', 'vibe', 'style', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
   'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery',
 ]
 
@@ -121,7 +121,7 @@ function parsePhone(raw) {
  * @param {object} p.tradeDefaults parsed config/trade-defaults.json
  * @param {object} p.site        parsed config/site.json
  */
-export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site, themesDoc, fontsDoc }) {
+export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, site, themesDoc, fontsDoc, vibesDoc }) {
   const errors = [], warnings = [], tips = []
   const err = (field, message) => errors.push({ field, message })
   const warn = (field, message) => warnings.push({ field, message })
@@ -400,7 +400,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     } : null,
   }
   // Taylor's-template site object (theme, fonts, every section's text, assets).
-  const built = buildSite(j, result.data, { rootDir, td, themesDoc, fontsDoc, warn, tip })
+  const built = buildSite(j, result.data, { rootDir, td, themesDoc, fontsDoc, vibesDoc, warn, tip })
   result.data.site = built.site
   result.data.fontSpecs = built.fontSpecs
   result.data.siteAssets = built.assets
@@ -444,6 +444,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   const tradeDefaults = readJson('config/trade-defaults.json', { trades: [] })
   const themesDoc = readJson('config/themes.json', { presets: {} })
   const fontsDoc = readJson('config/fonts.json', { defaults: {}, display: {}, body: {} })
+  const vibesDoc = readJson('config/vibes.json', { vibes: {} })
   const indexFile = readJson('assets-3d/INDEX.json', { models: [] })
   const index = Array.isArray(indexFile) ? indexFile : indexFile.models ?? []
 
@@ -456,7 +457,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   const seen = new Map()
   for (const f of files) {
     const raw = fs.readFileSync(path.join(mocksDir, f), 'utf8')
-    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc })
+    const r = validateMock({ file: f, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
     if (r.slug && seen.has(r.slug)) {
       r.errors.push({ field: 'slug', message: `The slug "${r.slug}" is already used by ${seen.get(r.slug)}. Each business needs its own slug.` })
       r.ok = false
@@ -473,7 +474,18 @@ export function loadAll(rootDir, { only = null } = {}) {
       const slug = `starter-${preset}`
       if (seen.has(slug)) continue
       const raw = JSON.stringify({ ...base, slug, theme: preset })
-      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc })
+      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
+      r.preview = true
+      if (r.data) r.data.preview = true
+      results.push(r)
+      seen.set(slug, 'starter.json')
+    }
+    // Vibe previews: the starter in each vibe with its own fonts + colour → /starter-<vibe>/.
+    for (const vibe of Object.keys(vibesDoc.vibes || {})) {
+      const slug = `starter-${vibe}`
+      if (seen.has(slug)) continue
+      const raw = JSON.stringify({ ...base, slug, vibe, theme: null, fonts: null, style: null })
+      const r = validateMock({ file: `starter.json → ${slug}`, raw, rootDir, index, tradeDefaults, site, themesDoc, fontsDoc, vibesDoc })
       r.preview = true
       if (r.data) r.data.preview = true
       results.push(r)
@@ -483,7 +495,7 @@ export function loadAll(rootDir, { only = null } = {}) {
   // Non-JSON files dropped in mocks/ by mistake.
   const strays = fs.readdirSync(mocksDir).filter((f) => !f.toLowerCase().endsWith('.json') && !f.startsWith('.') && f !== 'README.md')
   const focus = only ? results.filter((r) => r.file === path.basename(only)) : results
-  return { site, tradeDefaults, themesDoc, fontsDoc, index, results, focus, strays }
+  return { site, tradeDefaults, themesDoc, fontsDoc, vibesDoc, index, results, focus, strays }
 }
 
 /** Human-readable report. Returns { text, counts }. */
@@ -504,6 +516,6 @@ export function formatReport(results, { color = false } = {}) {
     for (const w of r.warnings) lines.push(`    ${c('33', 'warning')} ${w.field}: ${w.message}`)
     for (const t of r.tips) lines.push(`    ${c('36', 'tip')}     ${t.field}: ${t.message}`)
   }
-  if (previews.length) lines.push(`${c('36', '◆')} colour previews of starter.json: ${previews.length} (${previews.filter((r) => r.ok).length} OK) → /starter-<colour>/`)
+  if (previews.length) lines.push(`${c('36', '◆')} colour + vibe previews of starter.json: ${previews.length} (${previews.filter((r) => r.ok).length} OK) → /starter-<colour>/ and /starter-<vibe>/`)
   return { text: lines.join('\n'), counts: { ok, bad, warnings: warnCount, total: results.length } }
 }

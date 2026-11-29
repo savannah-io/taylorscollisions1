@@ -39,10 +39,13 @@ const BLOCK_KEYS = {
   effects: ['particles', 'waves', 'smoothScroll', 'grain', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
   logo: ['src', 'alt', 'style'],
   fonts: ['display', 'body', 'accent'],
+  style: ['grounds', 'buttons', 'corners', 'align', 'eyebrow', 'paper'],
 }
 
 const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v)
 const txt = (v) => (typeof v === 'string' && v.trim() ? v.trim().replace(/\s+/g, ' ') : null)
+/** Button / link label: the template draws its own arrow, so trailing arrows in the JSON are dropped. */
+const lbl = (v) => { const t = txt(v); return t ? t.replace(/\s*[→↓↗↘›»>]+\s*$/u, '').trim() || t : null }
 const lines2 = (v, fallback) => {
   if (Array.isArray(v)) { const a = v.map(txt).filter(Boolean); if (a.length) return [a[0], a.slice(1).join(' ') || null] }
   if (txt(v)) return [txt(v), null]
@@ -96,7 +99,7 @@ function resolveTarget(target, phone) {
 function cta(v, defLabel, defTarget, phone) {
   if (v === false) return null
   if (typeof v === 'string') return { label: v, href: resolveTarget(defTarget, phone) }
-  if (isObj(v)) return { label: txt(v.label) || defLabel, href: resolveTarget(v.target || v.href || defTarget, phone) }
+  if (isObj(v)) return { label: lbl(v.label) || defLabel, href: resolveTarget(v.target || v.href || defTarget, phone) }
   return defLabel ? { label: defLabel, href: resolveTarget(defTarget, phone) } : null
 }
 
@@ -104,7 +107,7 @@ function cta(v, defLabel, defTarget, phone) {
  * @returns site object (paths to source files are under `assets` for prepare.mjs)
  */
 export function buildSite(j, core, ctx) {
-  const { rootDir, td, themesDoc, fontsDoc, warn, tip } = ctx
+  const { rootDir, td, themesDoc, fontsDoc, vibesDoc = { vibes: {} }, warn, tip } = ctx
   for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
   if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
   const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
@@ -119,6 +122,24 @@ export function buildSite(j, core, ctx) {
     return r.abs
   }
 
+  // ---- vibe (one word sets the look) ------------------------------------------
+  const VIBES = vibesDoc.vibes || {}
+  const findVibe = (w) => {
+    if (typeof w !== 'string' || !w.trim()) return null
+    const k = w.toLowerCase().trim().replace(/[\s_]+/g, '-')
+    if (VIBES[k]) return k
+    for (const [name, v] of Object.entries(VIBES)) if ((v.words || []).includes(k)) return name
+    return null
+  }
+  let vibeName = null
+  if (j.vibe != null) {
+    vibeName = findVibe(j.vibe)
+    if (!vibeName) warn('vibe', `"${j.vibe}" isn't a vibe. Use one of: ${Object.keys(VIBES).join(', ')} (everyday words work too: girly, luxury, rugged, professional, cozy, urban, techy). The trade's default was used.`)
+  }
+  const explicitVibe = Boolean(vibeName)
+  vibeName = vibeName || findVibe(td.vibe) || vibesDoc.default || Object.keys(VIBES)[0]
+  const vibe = VIBES[vibeName] || {}
+
   // ---- theme (one setting) ------------------------------------------------
   let themeSpec = j.theme ?? undefined // null = default, same as missing
   if (themeSpec === undefined && isObj(j.colors)) {
@@ -132,21 +153,22 @@ export function buildSite(j, core, ctx) {
       themeSpec = lum(one) < 90 ? { preset: td.themePreset, dark: one } : { preset: td.themePreset, primary: one }
     }
   }
-  if (themeSpec === undefined) themeSpec = td.themePreset
+  if (themeSpec === undefined) themeSpec = explicitVibe && vibe.theme ? vibe.theme : td.themePreset || vibe.theme
   const theme = resolveSiteTheme(themeSpec, themesDoc)
   for (const w of theme.warnings) warn('theme', w)
 
   // ---- fonts ----------------------------------------------------------------
   const fspec = isObj(j.fonts) ? j.fonts : {}
+  const vf = vibe.fonts || {}
   const pickFont = (role) => {
-    const name = txt(fspec[role]) || fontsDoc.defaults[role]
+    const name = txt(fspec[role]) || vf[role] || fontsDoc.defaults[role]
     if (fontsDoc[role][name]) return { name, ...fontsDoc[role][name] }
     warn(`fonts.${role}`, `"${fspec[role]}" isn't an available ${role} font. Options: ${Object.keys(fontsDoc[role]).join(', ')}. ${fontsDoc.defaults[role]} was used.`)
     return { name: fontsDoc.defaults[role], ...fontsDoc[role][fontsDoc.defaults[role]] }
   }
   const fonts = { display: pickFont('display'), body: pickFont('body'), accent: null, mono: { name: fontsDoc.defaults.mono, ...fontsDoc.mono[fontsDoc.defaults.mono] } }
-  if (fspec.accent !== false) {
-    const name = txt(fspec.accent) || fontsDoc.defaults.accent
+  if (fspec.accent !== false && !(fspec.accent == null && vf.accent === false)) {
+    const name = txt(fspec.accent) || vf.accent || fontsDoc.defaults.accent
     if (fontsDoc.accent[name]) fonts.accent = { name, ...fontsDoc.accent[name] }
     else {
       warn('fonts.accent', `"${fspec.accent}" isn't an available accent font. Options: ${Object.keys(fontsDoc.accent).join(', ')} (or false for none). ${fontsDoc.defaults.accent} was used.`)
@@ -184,13 +206,13 @@ export function buildSite(j, core, ctx) {
 
   // ---- nav ---------------------------------------------------------------------
   const hasReviews = core.reviews.length > 0
-  let nav = Array.isArray(j.nav) ? j.nav.filter(isObj).map((n) => ({ label: txt(n.label), href: resolveTarget(n.target || n.href, phone) })).filter((n) => n.label && n.href) : null
+  let nav = Array.isArray(j.nav) ? j.nav.filter(isObj).map((n) => ({ label: lbl(n.label), href: resolveTarget(n.target || n.href, phone) })).filter((n) => n.label && n.href) : null
   if (!nav || !nav.length) nav = [
     { label: 'Home', href: '#top' }, { label: 'Services', href: '#services' },
     ...(hasReviews ? [{ label: 'Reviews', href: '#reviews' }] : []), { label: 'Contact', href: '#contact' },
   ]
   const ctaTarget = { quote: 'schedule', visit: 'contact' }[core.cta.target] || core.cta.target || td.ctaTarget || 'schedule'
-  const primaryLabel = txt(j.ctaText) || td.ctaText
+  const primaryLabel = lbl(j.ctaText) || td.ctaText
   const navCta = cta(j.navCta, primaryLabel, ctaTarget, phone)
 
   // ---- hero ---------------------------------------------------------------------
@@ -220,8 +242,8 @@ export function buildSite(j, core, ctx) {
   const ctaBand = cb && {
     kicker: txt(cb.kicker),
     title: lines2(cb.title, td.ctaBandTitle || ['Ready When', 'You Are.']),
-    callLabel: phone ? (txt(cb.callLabel) || `Call ${phone.display}`) : null,
-    bookLabel: txt(cb.bookLabel) || `${primaryLabel} ↓`,
+    callLabel: phone ? (lbl(cb.callLabel) || `Call ${phone.display}`) : null,
+    bookLabel: lbl(cb.bookLabel) || primaryLabel,
   }
 
   // ---- process ("how it works") — only when provided ------------------------------
@@ -255,7 +277,7 @@ export function buildSite(j, core, ctx) {
     slots,
     extraField: field(bk.extraField, td.extraField),
     notesField: field(bk.notesField, td.notesField) || { label: 'Anything else?', placeholder: '' },
-    submitLabel: txt(bk.submitLabel) || 'Request This Time',
+    submitLabel: lbl(bk.submitLabel) || 'Request This Time',
     footnote: txt(bk.footnote),
   }
 
@@ -283,8 +305,8 @@ export function buildSite(j, core, ctx) {
     eyebrow: txt(ss.eyebrow) || core.businessName,
     title: txt(ss.title) || `${td.servicesTitle || 'What We Do'}.`,
     text: txt(ss.text),
-    featuredLabel: ss.featuredLabel === false ? null : txt(ss.featuredLabel) || `${primaryLabel} →`,
-    button: isObj(ss.button) && txt(ss.button.label) && /^https:\/\//.test(ss.button.href || '') ? { label: txt(ss.button.label), href: ss.button.href } : null,
+    featuredLabel: ss.featuredLabel === false ? null : lbl(ss.featuredLabel) || primaryLabel,
+    button: isObj(ss.button) && txt(ss.button.label) && /^https:\/\//.test(ss.button.href || '') ? { label: lbl(ss.button.label), href: ss.button.href } : null,
   }
 
   // ---- reviews (real only) ----------------------------------------------------------
@@ -295,7 +317,7 @@ export function buildSite(j, core, ctx) {
     google,
     title: lines2(rs.title, ['What Our', 'Customers Say.']),
     text: txt(rs.text),
-    button: isObj(rs.button) && txt(rs.button.label) && /^https:\/\//.test(rs.button.href || '') ? { label: txt(rs.button.label), href: rs.button.href } : null,
+    button: isObj(rs.button) && txt(rs.button.label) && /^https:\/\//.test(rs.button.href || '') ? { label: lbl(rs.button.label), href: rs.button.href } : null,
   }
 
   // ---- footer ------------------------------------------------------------------------
@@ -333,6 +355,33 @@ export function buildSite(j, core, ctx) {
   }
   sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : s === 'gallery' ? gallery : true))
 
+  // ---- style: the vibe's look, with optional single overrides ---------------------------
+  const sty = isObj(j.style) ? j.style : {}
+  const opt = (key, allowed, def) => {
+    const v = sty[key]
+    if (v == null) return def
+    if (allowed.includes(v)) return v
+    warn(`style.${key}`, `"${v}" isn't an option. Use one of: ${allowed.join(', ')}.`)
+    return def
+  }
+  const grounds = opt('grounds', ['light', 'dark'], vibe.grounds || 'dark')
+  const TONES = {
+    light: { hero: 'light', ctaBand: 'brand', services: 'light', gallery: 'tint', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'tint', footer: 'dark' },
+    dark: { hero: 'dark', ctaBand: 'brand', services: 'light', gallery: 'light', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'dark', footer: 'dark' },
+  }
+  const style = {
+    vibe: vibeName,
+    grounds,
+    tones: TONES[grounds],
+    paper: opt('paper', ['warm', 'cool', 'neutral'], vibe.paper || 'cool'),
+    corners: opt('corners', ['round', 'soft', 'sharp'], vibe.corners || 'soft'),
+    buttons: { ...(vibe.buttons || {}), shape: opt('buttons', ['pill', 'soft', 'square'], vibe.buttons?.shape || 'pill') },
+    label: vibe.label || {},
+    eyebrow: opt('eyebrow', ['rule', 'dot', 'plain'], vibe.eyebrow || 'rule'),
+    align: opt('align', ['left', 'center'], vibe.align || 'left'),
+  }
+  if (style.label.font !== 'mono' && style.buttons.font !== 'mono') fonts.mono = null
+
   // ---- effects --------------------------------------------------------------------------
   const ef = isObj(j.effects) ? j.effects : {}
   const cursorSpec = isObj(ef.cursor) ? ef.cursor : {}
@@ -352,11 +401,12 @@ export function buildSite(j, core, ctx) {
     site: {
       theme: { name: theme.name, cssVars: theme.cssVars, colors: theme.colors },
       fonts: {
-        display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor, upper: fonts.display.case === 'upper' },
+        display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor, upper: fonts.display.case === 'upper', scale: fonts.display.scale || 1, serif: !/sans-serif/.test(fonts.display.fallback || '') && /serif/.test(fonts.display.fallback || '') },
         body: { name: fonts.body.name },
         accent: fonts.accent ? { name: fonts.accent.name } : null,
-        mono: { name: fonts.mono.name },
+        mono: fonts.mono ? { name: fonts.mono.name } : null,
       },
+      style,
       logoAlt, logoStyle, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },

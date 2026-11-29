@@ -88,5 +88,11 @@ export async function sampleModel(src, n, view) {
     v.set(out[i * 3], out[i * 3 + 1], out[i * 3 + 2]).applyMatrix4(rot)
     out[i * 3] = v.x; out[i * 3 + 1] = v.y; out[i * 3 + 2] = v.z
   }
-  return { pos, nrm: out }
+  // Real proportions for framing: widest it gets while turning, and its height.
+  let maxR = 0, y0 = Infinity, y1 = -Infinity
+  for (let i = 0; i < n; i++) {
+    maxR = Math.max(maxR, Math.hypot(pos[i * 3], pos[i * 3 + 2]))
+    y0 = Math.min(y0, pos[i * 3 + 1]); y1 = Math.max(y1, pos[i * 3 + 1])
+  }
+  return { pos, nrm: out, w: 2 * maxR, h: y1 - y0 }
 }

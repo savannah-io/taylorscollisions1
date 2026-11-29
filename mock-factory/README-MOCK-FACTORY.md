@@ -211,6 +211,11 @@ top to bottom:
 9. Reviews (if real), star of dots
 10. Footer: closing CTA, their name spelled in dots, details + the mandatory mock line
 
+**One word sets the look:** `"vibe"` (config/vibes.json) picks fonts, buttons, corners, light or
+dark grounds and a default colour: `soft-luxe` (beauty), `editorial` (luxury), `bold` (trades),
+`clean` (professional), `warm` (food), `street` (barbers/gyms), `studio` (tech/creative). Previews:
+`/starter-<vibe>/`. `"theme"` sets the colour (`/starter-<colour>/`).
+
 Behind everything: one fixed WebGL canvas (`src/components/stage/`) with a dotted wave field
 and the point cloud that re-forms per section. Sections can be reordered or hidden with
 `sections`; the dots, waves, smooth scroll, grain and cursor ring are switched with `effects`.

@@ -51,10 +51,10 @@ WHERE. GitHub repo savannah-io/taylorscollisions1, branch main, folder mock-fact
 Pushing a file to main = publishing it. Live: https://boro-mocks.vercel.app/<slug>/.
 Every session starts by reading pinned issue #8 "📋 Mock factory — live status".
 
-LOOK. Every mock is the Taylor's Collision homepage design. I control it only through the
-mock's JSON: theme (one colour word: red, green, purple, gold…), fonts, logo (screenshot),
-hero image/video (desktop + mobile), their photos (gallery), every text, which sections show.
-Never HTML, never code.
+LOOK. Every mock is the Boro template. I control it only through the mock's JSON:
+vibe (one word for the whole look: soft-luxe, editorial, bold, clean, warm, street, studio),
+theme (one colour word: mauve, lavender, red, sage, gold…), logo (screenshot), hero
+image/video, their photos (gallery), every text, which sections show. Never HTML, never code.
 
 START. Every new mock = a copy of mock-factory/mocks/starter.json, filled with what
 RESEARCH-PROMPT.md finds. Placeholders I can't replace (Your Company, (000) 000-0000,
@@ -158,12 +158,14 @@ The business name in lowercase with hyphens, and nothing else: `Mugsy's` → `mu
 1. **Logo:** screenshot it from their website or Instagram profile picture, crop it to just the
    logo, and save it as `mock-factory/generated/<slug>-logo.png` (Part 4.6). No usable logo?
    Skip it; their name becomes a text logo.
-2. **Colours:** pick ONE theme (Part 4.4). Use a preset that matches their brand, or
-   `{ "primary": "<their main brand colour>", "dark": "<navy/black/charcoal>" }` taken from
-   their logo.
-3. **Fonts (optional):** pick a display + body pair that matches their vibe (Part 4.5).
-   Skip this step and you get Bricolage Grotesque + Instrument Sans with the Instrument Serif
-   italic accent (modern, elegant, fits any trade).
+2. **Vibe:** pick ONE word for the whole look (Part 4.4a): `soft-luxe` for nails, lashes,
+   salons, spas, boutiques (girlier, softer); `editorial` for luxury; `bold` for auto and
+   trades; `clean` for medical, legal, pro services; `warm` for food and cafés; `street` for
+   barbers, tattoo, gyms; `studio` for photo, tech, creative. It sets fonts, buttons, corners,
+   light or dark grounds, and a default colour.
+3. **Colours:** pick ONE theme (Part 4.4) that matches their brand (their logo/sign), or
+   `{ "primary": "<their main brand colour>", "dark": "<deep shade>" }`. Leave it `null` to use
+   the vibe's colour.
 4. **3D model:** a stockpile id that reads instantly as their trade (Part 5), or `null` plus a
    Tracker note `stockpile gap: <trade>`.
 
@@ -198,7 +200,7 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 [ ] real facts collected, sources in _meta.builtFrom, gaps in _meta.fieldGaps
 [ ] slug chosen and free
 [ ] logo screenshot → generated/<slug>-logo.png (or none)
-[ ] theme chosen (preset or primary+dark) · fonts (optional)
+[ ] vibe chosen · theme chosen (preset or primary+dark) · fonts/style only if needed
 [ ] 3D model chosen (or null + "stockpile gap" note)
 [ ] hero desktop (+ mobile) image (+ optional video) uploaded to generated/
 [ ] JSON (a copy of starter.json) uploaded to mocks/<slug>.json — no "starter placeholder" errors
@@ -298,8 +300,10 @@ takedowns and renames find the files.
 | `address` | `"104 Rushing Ln, Statesboro, GA 30458"` | The first comma splits it onto 2 footer lines |
 | `hours` | `"Mon–Fri 9–6"` **or** `[{ "days": "Mon – Fri", "time": "8:30a – 6:00p" }, { "days": "Sat – Sun", "time": "Closed", "closed": true }]` | The table form makes Taylor's footer hours card |
 | `about` | `"Family-owned since…"` | Footer brand column |
-| `theme` | `"pink-plum"` or `{ "primary": "#E04529", "dark": "#0E2D46" }` | 4.4 |
-| `fonts` | `{ "display": "Anton", "body": "Poppins" }` | 4.5 |
+| `vibe` | `"soft-luxe"` (or a word like `"girly"`, `"luxury"`, `"rugged"`) | 4.4a |
+| `theme` | `"mauve"` or `{ "primary": "#E04529", "dark": "#0E2D46" }` | 4.4 |
+| `style` | `{ "grounds": "dark", "buttons": "square" }` (rarely: overrides one piece of the vibe) | 4.4a |
+| `fonts` | `{ "display": "Anton", "body": "Archivo" }` (rarely: overrides the vibe's fonts) | 4.5 |
 | `logo` | `"generated/eclipse-studio-logo.png"` | 4.6 |
 | `social` | `{ "instagram": "https://instagram.com/…", "facebook": "https://…" }` | Real profiles only: instagram, facebook, tiktok, youtube, x, linkedin, google, yelp |
 | `ctaText` | `"Book Now"` | Main button text everywhere. `null` = trade default |
@@ -375,11 +379,43 @@ work: `ambientField` = `waves`; `cursorSparks` is retired and ignored.)
 
 **Not shown on the page**: `lead`, `_meta` (`builtFrom`, `fieldGaps`, `doNotSend`), `_comments`.
 
+### 4.4a The vibe: ONE word sets the look (`vibe`)
+`"vibe": "soft-luxe"` restyles the whole page to suit the kind of business: the fonts (headings,
+text, the italic accent, labels), button shape and lettering, corner roundness, light or dark
+grounds, the paper tone, and a default colour family. Pick it from **what the business is and
+how it presents itself**: a nail studio with a pastel Instagram → `soft-luxe`; a body shop →
+`bold`; a cocktail bar → `editorial`. `theme` still sets the colour and wins over the vibe's
+default colour. **See each one live** (links below).
+
+| Vibe (write this) | Look | Best for | What it sets | Words that pick it | Live preview |
+|---|---|---|---|---|---|
+| `soft-luxe` | {'font': 'body', 'size': 10.5, 'track': '0.26em', 'weight': 500, 'case': 'upper'} | nail studios, lashes & brows, hair & beauty salons, spas, med-spas, bridal, boutiques, florists, candles | Cormorant Garamond + Jost + Cormorant Garamond italic · light grounds · pill buttons · `mauve` | girly, girlie, feminine, beauty, soft, pretty, dainty, glam, chic | https://boro-mocks.vercel.app/starter-soft-luxe/ |
+| `editorial` | {'font': 'body', 'size': 10.5, 'track': '0.24em', 'weight': 600, 'case': 'upper'} | fine dining, cocktail & wine bars, jewellers, watches, tailors, luxury real estate, interior design, custom homes, private chefs | Bodoni Moda + Manrope + Bodoni Moda italic · dark grounds · square buttons · `gold` | luxury, luxe, upscale, premium, high-end, elegant, sophisticated, exclusive | https://boro-mocks.vercel.app/starter-editorial/ |
+| `bold` | {'font': 'display', 'size': 13, 'track': '0.14em', 'weight': 600, 'case': 'upper'} | auto body, mechanics, tires, towing, roofing, contractors, construction, HVAC, plumbing, electrical, pressure washing, moving, marine services | Barlow Condensed + Barlow · dark grounds · soft buttons · `blue` | rugged, industrial, trades, tough, strong, masculine, bold, blue-collar | https://boro-mocks.vercel.app/starter-bold/ |
+| `clean` | {'font': 'body', 'size': 11, 'track': '0.16em', 'weight': 600, 'case': 'upper'} | dental, medical, chiropractic, therapy, law, accounting, insurance, financial advisers, IT services, cleaning, home services, tutoring | Plus Jakarta Sans + Plus Jakarta Sans + Newsreader italic · light grounds · soft buttons · `teal` | professional, pro, corporate, medical, trustworthy, minimal, simple, fresh | https://boro-mocks.vercel.app/starter-clean/ |
+| `warm` | {'font': 'body', 'size': 11, 'track': '0.18em', 'weight': 600, 'case': 'upper'} | cafés, coffee shops, bakeries, restaurants, soul food, food trucks, ice cream, pet groomers, daycares, plant shops, farm stands | Fraunces + Figtree + Fraunces italic · light grounds · pill buttons · `terracotta` | cozy, friendly, homey, rustic, inviting, welcoming, local, family | https://boro-mocks.vercel.app/starter-warm/ |
+| `street` | {'font': 'body', 'size': 11, 'track': '0.18em', 'weight': 700, 'case': 'upper'} | barbers, tattoo & piercing, streetwear, gyms, boxing & MMA, sneaker shops, nightlife, car audio & tint, skate shops | Anton + Archivo · dark grounds · square buttons · `red` | urban, edgy, gritty, loud, hype, raw | https://boro-mocks.vercel.app/starter-street/ |
+| `studio` | {'font': 'mono', 'size': 11, 'track': '0.16em', 'weight': 500, 'case': 'upper'} | photographers, videographers, design & marketing agencies, IT & tech, music & podcast studios, drones, gaming, co-working | Bricolage Grotesque + Instrument Sans + Instrument Serif italic · dark grounds · pill buttons · `sky` | techy, tech, creative, futuristic, digital, modern | https://boro-mocks.vercel.app/starter-studio/ |
+
+**Leave `vibe` out** and the trade's default vibe is used (`config/trade-defaults.json`: salons →
+soft-luxe, food → warm, auto/trades/marine → bold, fitness → street, retail → editorial,
+cleaning and anything else → clean).
+
+**Fine-tune one piece** (rarely needed) with `style`, without leaving the vibe:
+`"style": { "grounds": "light" | "dark", "buttons": "pill" | "soft" | "square", "corners": "round" | "soft" | "sharp", "align": "left" | "center", "eyebrow": "rule" | "dot" | "plain", "paper": "warm" | "cool" | "neutral" }`.
+`grounds: light` = cream/white hero and sections with one deep band and a dark footer;
+`dark` = deep hero and bands. Fonts can be overridden with `fonts` (4.5).
+
+**Girlier / softer** = `"vibe": "soft-luxe"` + a soft colour (`mauve`, `blush`, `lavender`,
+`plum`, `sage`). **More masculine / tougher** = `bold` or `street` + `blue`, `navy`,
+`charcoal`, `red`. **More upscale** = `editorial` + `gold`, `charcoal`, `burgundy`.
+
 ### 4.4 Colours: ONE word (`theme`)
 `"theme": "red"` recolours **everything**: buttons, bands, gradients, glows, stripes, the
 calendar, the 3D lighting and the cursor effects. Every preset is tuned to look premium:
 deeper, richer tones (royal not neon, forest not lime, gold not yellow) on a deep
-background. **See each one live** on the starter (the links below).
+background; the softer families (mauve, blush, lavender, plum, sage, terracotta, sand) are dusty
+and deep, never neon. **See each one live** on the starter (the links below).
 
 | Preset (write this) | Look | Best for | Live preview |
 |---|---|---|---|
@@ -397,21 +433,36 @@ background. **See each one live** on the starter (the links below).
 | `purple` | Royal purple + midnight | nail studios, spas, beauty, lounges, creative studios | https://boro-mocks.vercel.app/starter-purple/ |
 | `brown` | Coffee brown + espresso | coffee shops, bakeries, soul food, leather, woodwork | https://boro-mocks.vercel.app/starter-brown/ |
 | `charcoal` | Steel grey + black (monochrome) | black/white/grey brands, luxury, detailing, minimalist | https://boro-mocks.vercel.app/starter-charcoal/ |
+| `mauve` | Dusty mauve + aubergine | nail studios, lashes, salons, bridal, boutiques (soft-luxe) | https://boro-mocks.vercel.app/starter-mauve/ |
+| `blush` | Blush rose + deep wine | beauty, bakeries, florists, baby & kids boutiques | https://boro-mocks.vercel.app/starter-blush/ |
+| `plum` | Plum + black-cherry | spas, lounges, wine bars, beauty | https://boro-mocks.vercel.app/starter-plum/ |
+| `lavender` | Soft lavender + night violet | nail & lash studios, wellness, candles, florists | https://boro-mocks.vercel.app/starter-lavender/ |
+| `sage` | Sage green + deep moss | wellness, yoga, florists, plant shops, organic, skincare | https://boro-mocks.vercel.app/starter-sage/ |
+| `terracotta` | Terracotta + espresso | cafés, bakeries, restaurants, pottery, home goods (warm) | https://boro-mocks.vercel.app/starter-terracotta/ |
+| `sand` | Sand taupe + dark umber | interiors, linen, minimalist boutiques, salons | https://boro-mocks.vercel.app/starter-sand/ |
 
 **Everyday words work too:**
-- `sky` ← baby-blue, cyan, light-blue, taylors
-- `blue` ← cobalt, royal-blue
-- `navy` ← dark-blue, indigo
-- `teal` ← aqua, mint, turquoise
-- `green` ← emerald, forest, lime, olive, sage
-- `gold` ← amber, mustard, yellow
-- `orange` ← copper, rust
-- `red` ← crimson, scarlet
-- `burgundy` ← maroon, oxblood, wine
-- `pink` ← blush, fuchsia, magenta, rose
-- `purple` ← lavender, lilac, plum, violet
-- `brown` ← beige, coffee, espresso, tan
-- `charcoal` ← black, gray, grey, monochrome, silver, white
+- `sky` ← baby-blue, cyan, light-blue, sky-navy, taylors
+- `blue` ← blue-black, cobalt, royal-blue
+- `navy` ← dark-blue, indigo, royal-navy
+- `teal` ← aqua, aqua-deep, mint, teal-navy, turquoise
+- `green` ← emerald, emerald-forest, forest, lime, lime-black
+- `gold` ← amber, amber-charcoal, mustard, yellow
+- `boro` ← gold-navy
+- `orange` ← copper, orange-slate
+- `red` ← crimson, crimson-charcoal, red-black, scarlet
+- `burgundy` ← maroon, oxblood
+- `pink` ← fuchsia, magenta, pink-plum
+- `purple` ← lavender-midnight, purple-black, violet
+- `brown` ← coffee, copper-espresso, espresso
+- `charcoal` ← black, gray, grey, monochrome, silver, slate-black, white
+- `mauve` ← dusty-rose
+- `blush` ← nude, pastel-pink, rose
+- `plum` ← wine
+- `lavender` ← lilac, pastel-purple
+- `sage` ← eucalyptus, olive
+- `terracotta` ← clay, rust
+- `sand` ← beige, cream, tan, taupe
 
 **How to choose:** look at their logo, sign or website, and write the colour family. A black,
 white or grey brand → `charcoal`. Can't tell → `null` (the trade default).
@@ -427,9 +478,8 @@ white or grey brand → `charcoal`. Can't tell → `null` (the trade default).
 `primary` + `dark`. It gets a live preview at `/starter-<name>/` automatically.
 
 ### 4.5 Fonts (`fonts`)
-`"fonts": { "display": "<name>", "body": "<name>", "accent": "<name>" }`. Leave `fonts` out
-for the default: **Bricolage Grotesque + Instrument Sans + Instrument Serif italic** (modern,
-elegant, fits any trade). Only these names work (self-hosted, no Google calls). Condensed
+**Fonts come from the vibe (4.4a)** — normally you don't set them. To override one piece:
+`"fonts": { "display": "<name>", "body": "<name>", "accent": "<name>" | false }`. Only these names work (self-hosted, no Google calls). Condensed
 fonts (Bebas Neue, Anton, Oswald, Barlow Condensed, Archivo Black) show in capitals; the rest
 show as you type them.
 
@@ -440,12 +490,16 @@ coloured).
 
 | Display (big headings) | Style |
 |---|---|
-| `Bricolage Grotesque` | modern grotesk — the default |
-| `Bebas Neue` | tall condensed — Taylor's |
-| `Anton` | heavy condensed — bold, loud |
-| `Oswald` | condensed — clean, sporty |
-| `Barlow Condensed` | condensed — industrial, trades |
-| `Archivo Black` | wide heavy — retail, streetwear |
+| `Cormorant Garamond` | refined high-contrast serif — beauty, bridal, luxury |
+| `Bodoni Moda` | fashion didone — upscale, editorial |
+| `Fraunces` | soft warm serif — cafés, bakeries, food |
+| `Plus Jakarta Sans` | clean geometric sans — professional services |
+| `Bricolage Grotesque` | modern grotesk — the default; elegant and techy, fits any trade |
+| `Bebas Neue` | tall condensed — Taylor's (capitals) |
+| `Anton` | heavy condensed — bold, loud (capitals) |
+| `Oswald` | condensed — clean, sporty (capitals) |
+| `Barlow Condensed` | condensed — industrial, trades (capitals) |
+| `Archivo Black` | wide heavy — retail, streetwear (capitals) |
 | `Montserrat` | geometric bold — modern, friendly |
 | `Poppins` | rounded geometric — salons, cafés |
 | `Righteous` | retro rounded — diners, lounges, fun |
@@ -454,6 +508,12 @@ coloured).
 
 | Body (text, buttons) | Style |
 |---|---|
+| `Jost` | geometric (Futura-like) — beauty, fashion |
+| `Manrope` | refined modern — upscale |
+| `Plus Jakarta Sans` | clean, friendly-professional |
+| `Figtree` | warm, friendly |
+| `Archivo` | sturdy grotesk — street, gyms |
+| `Barlow` | industrial — trades, auto |
 | `Instrument Sans` | clean modern — the default |
 | `Inter` | neutral — Taylor's |
 | `DM Sans` | soft modern |
@@ -466,12 +526,16 @@ coloured).
 
 | Accent (the italic line) | Style |
 |---|---|
-| `Instrument Serif` | editorial italic — the default |
+| `Cormorant Garamond` | refined italic — beauty, luxury |
+| `Bodoni Moda` | fashion italic — editorial |
+| `Fraunces` | soft italic — warm, food |
+| `Newsreader` | calm italic — professional |
+| `Instrument Serif` | editorial italic serif — the default |
 | `Playfair Display` | high-contrast italic — upscale, beauty |
 | `DM Serif Display` | soft classic italic |
 
-Headlines resize themselves to fit phones for every font. Labels, menus and buttons always use
-Geist Mono (fixed).
+Headlines resize themselves to fit phones for every font. Labels, menus and buttons follow the
+vibe (its body or display font; the studio vibe uses Geist Mono).
 
 ### 4.6 Logo (screenshot it)
 1. Find their logo: website header, Instagram or Facebook profile picture, Google Business
@@ -535,8 +599,14 @@ with its `sha`.
 |---|---|
 | "make it blue and black" | `"theme": "blue-black"` |
 | "use their brand colours" | `"theme": { "primary": "<logo colour>", "dark": "<dark>" }` |
-| "make it look more elegant" | `"fonts": { "display": "DM Serif Display", "body": "DM Sans" }` (or `"accent": "Playfair Display"`) |
-| "make it look bolder / more like Taylor's" | `"fonts": { "display": "Bebas Neue", "body": "Inter" }` |
+| "make it girlier / softer" | `"vibe": "soft-luxe"` + `"theme": "mauve"` (or blush, lavender, plum) |
+| "make it more upscale / luxury" | `"vibe": "editorial"` + `"theme": "gold"` (or charcoal, burgundy) |
+| "make it bolder / tougher" | `"vibe": "bold"` (trades) or `"street"` (barbers, gyms) |
+| "make it cleaner / more professional" | `"vibe": "clean"` |
+| "make it warmer / friendlier" | `"vibe": "warm"` |
+| "make it light instead of dark" (or the reverse) | `"style": { "grounds": "light" }` / `"dark"` |
+| "square buttons" / "round buttons" | `"style": { "buttons": "square" }` / `"pill"` |
+| "different heading font" | `"fonts": { "display": "Bodoni Moda" }` (4.5 list) |
 | "show the logo in their colours" | `"logo": { "src": "generated/<slug>-logo.png", "style": "original" }` |
 | "use their logo" | Upload `generated/<slug>-logo.png` → `"logo": "generated/<slug>-logo.png"` |
 | "change the name" | `"businessName": "…"` (the slug and link stay the same) |

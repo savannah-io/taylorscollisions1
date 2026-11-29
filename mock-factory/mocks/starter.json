@@ -4,19 +4,20 @@
     "WHAT THIS IS": "The STARTER — Taylor's Collision's exact design with placeholder info. Live at https://boro-mocks.vercel.app/starter/. For every new prospect: copy this file to mocks/<slug>.json, run the research prompt (mock-factory/RESEARCH-PROMPT.md), and replace what you find.",
     "PLACEHOLDERS": "Anything like Your Company, (000) 000-0000, info@yourcompany.com, 123 Main Street, Your City, 0:00, 00+, 0.0★, [anything in square brackets] or a generated/starter-… image is a placeholder. On a prospect's mock: placeholders in slug / businessName / trade / town / headline / service names STOP the build; placeholders anywhere else are HIDDEN automatically. So: replace what you found, leave the rest — never type fake info.",
     "null / false": "null = use the default for their trade · false = hide it · [] = none.",
-    "theme": "ONE colour word for their brand: sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown, charcoal (yellow → gold, maroon → burgundy, lavender → purple…). Or { \"primary\": \"#hex\", \"dark\": \"#hex\" }.",
-    "fonts": "{ \"display\": …, \"body\": … } from config/fonts.json. Bebas Neue + Inter = Taylor's.",
-    "guide": "Every field explained: mock-factory/MUSE.md Part 4."
+    "theme": "ONE colour word (red, mauve, lavender, sage, gold, navy…) or null = the vibe's colour. config/themes.json",
+    "fonts": "null = the vibe's fonts. Override one: { \"display\": \"…\", \"body\": \"…\", \"accent\": \"…\" | false }",
+    "guide": "Every field explained: mock-factory/MUSE.md Part 4.",
+    "vibe": "ONE word sets the look: soft-luxe (nails, salons, spas, boutiques), editorial (luxury, fine dining, jewellers), bold (auto, trades, contractors), clean (medical, legal, pro services), warm (cafés, bakeries, restaurants), street (barbers, tattoo, gyms), studio (photo, tech, creative). null = the trade's default. config/vibes.json + MUSE.md 4.4a",
+    "style": "null = the vibe's look. Override one: { \"grounds\": \"light|dark\", \"buttons\": \"pill|soft|square\", \"corners\": \"round|soft|sharp\", \"align\": \"left|center\" }"
   },
   "slug": "starter",
   "businessName": "Your Company",
   "trade": "Your trade",
   "town": "Your City, ST",
-  "theme": "sky",
-  "fonts": {
-    "display": "Bebas Neue",
-    "body": "Inter"
-  },
+  "vibe": null,
+  "theme": null,
+  "style": null,
+  "fonts": null,
   "logo": {
     "src": "generated/starter-logo.png",
     "alt": "Your Company logo"
@@ -305,9 +306,11 @@
     "reviews"
   ],
   "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
     "cursorHalo": true,
-    "cursorSparks": true,
-    "ambientField": true,
     "cursor": null
   },
   "model3d": "auto-sedan",

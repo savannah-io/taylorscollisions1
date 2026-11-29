@@ -1,42 +1,218 @@
 {
-  "_howToUse": "ONE setting recolours a whole mock: \"theme\": \"<colour>\". Pick the colour family of their brand (their logo / sign / website) — e.g. \"red\", \"green\", \"purple\", \"gold\". Everyday words work too (\"yellow\" → gold, \"maroon\" → burgundy, \"lavender\" → purple — see aliases). Every preset is a tuned, darker, richer tone (royal not neon, forest not lime, gold not yellow) paired with a deep background. For an exact brand colour use { \"primary\": \"#hex\", \"dark\": \"#hex\" } instead. To add a preset: copy an entry under presets, rename it, change primary + dark.",
+  "_howToUse": "ONE setting recolours a whole mock: \"theme\": \"<colour>\". Pick the colour family of their brand (their logo / sign / website) — e.g. \"red\", \"green\", \"purple\", \"gold\". Everyday words work too (\"yellow\" → gold, \"maroon\" → burgundy, \"lilac\" → lavender — see aliases). Every preset is a tuned, darker, richer tone (royal not neon, forest not lime, gold not yellow) paired with a deep background. For an exact brand colour use { \"primary\": \"#hex\", \"dark\": \"#hex\" } instead. To add a preset: copy an entry under presets, rename it, change primary + dark.",
   "default": "sky",
   "presets": {
     "sky": {
       "label": "Light blue + deep navy — Taylor's Collision exact",
       "bestFor": "the starter template; auto body, mechanics, detailing, anything clean + techy",
-      "primary": "#0ea5e9", "dark": "#0c1830", "deep": "#06121f",
-      "palette": { "50": "#f0f9ff", "100": "#e0f2fe", "200": "#bae6fd", "300": "#7dd3fc", "400": "#38bdf8", "500": "#0ea5e9", "600": "#0284c7", "700": "#0369a1", "800": "#075985", "900": "#0c4a6e", "950": "#082f49" },
-      "beams": ["#22d3ee", "#0ea5e9", "#2dd4bf"]
+      "primary": "#0ea5e9",
+      "dark": "#0c1830",
+      "deep": "#06121f",
+      "palette": {
+        "50": "#f0f9ff",
+        "100": "#e0f2fe",
+        "200": "#bae6fd",
+        "300": "#7dd3fc",
+        "400": "#38bdf8",
+        "500": "#0ea5e9",
+        "600": "#0284c7",
+        "700": "#0369a1",
+        "800": "#075985",
+        "900": "#0c4a6e",
+        "950": "#082f49"
+      },
+      "beams": [
+        "#22d3ee",
+        "#0ea5e9",
+        "#2dd4bf"
+      ]
     },
-    "blue":     { "label": "Royal blue + midnight",      "bestFor": "auto, towing, plumbing, HVAC, insurance, tech",          "primary": "#2152c9", "dark": "#0a1328" },
-    "navy":     { "label": "Navy + deep navy",           "bestFor": "marine, legal, finance, real estate, security",           "primary": "#2e4b9a", "dark": "#070d1f" },
-    "teal":     { "label": "Deep teal + dark ocean",     "bestFor": "pools, cleaning, dental, medical, wellness, marine",      "primary": "#0f766e", "dark": "#05191b" },
-    "green":    { "label": "Forest green + evergreen",   "bestFor": "landscaping, lawn care, outdoors, garden centres, organic", "primary": "#1f7a45", "dark": "#06170d" },
-    "gold":     { "label": "Gold + near-black",          "bestFor": "construction, roofing, premium services, jewellers, barbers", "primary": "#b08a2e", "dark": "#121008" },
-    "boro":     { "label": "Gold + navy (Boro house colours)", "bestFor": "default / premium / anything",                   "primary": "#b9832d", "dark": "#001344" },
-    "orange":   { "label": "Burnt orange + charcoal",    "bestFor": "retail, hardware, BBQ, moving, auto parts",              "primary": "#c2410c", "dark": "#18100b" },
-    "red":      { "label": "Deep red + black",           "bestFor": "restaurants, fitness, towing, fire/safety, pizza",       "primary": "#b91c1c", "dark": "#140808" },
-    "burgundy": { "label": "Burgundy + wine-black",      "bestFor": "lounges, wine bars, steakhouses, salons, boutiques",     "primary": "#9f1d3e", "dark": "#180610" },
-    "pink":     { "label": "Rose + plum-black",          "bestFor": "salons, lashes, nails, bakeries, boutiques",             "primary": "#b8326e", "dark": "#1a0a13" },
-    "purple":   { "label": "Royal purple + midnight",    "bestFor": "nail studios, spas, beauty, lounges, creative studios",  "primary": "#6b3fc4", "dark": "#120b24" },
-    "brown":    { "label": "Coffee brown + espresso",    "bestFor": "coffee shops, bakeries, soul food, leather, woodwork",   "primary": "#8f5a2c", "dark": "#150e08" },
-    "charcoal": { "label": "Steel grey + black (monochrome)", "bestFor": "black/white/grey brands, luxury, detailing, minimalist", "primary": "#56657a", "dark": "#0b0d11" }
+    "blue": {
+      "label": "Royal blue + midnight",
+      "bestFor": "auto, towing, plumbing, HVAC, insurance, tech",
+      "primary": "#2152c9",
+      "dark": "#0a1328"
+    },
+    "navy": {
+      "label": "Navy + deep navy",
+      "bestFor": "marine, legal, finance, real estate, security",
+      "primary": "#2e4b9a",
+      "dark": "#070d1f"
+    },
+    "teal": {
+      "label": "Deep teal + dark ocean",
+      "bestFor": "pools, cleaning, dental, medical, wellness, marine",
+      "primary": "#0f766e",
+      "dark": "#05191b"
+    },
+    "green": {
+      "label": "Forest green + evergreen",
+      "bestFor": "landscaping, lawn care, outdoors, garden centres, organic",
+      "primary": "#1f7a45",
+      "dark": "#06170d"
+    },
+    "gold": {
+      "label": "Gold + near-black",
+      "bestFor": "construction, roofing, premium services, jewellers, barbers",
+      "primary": "#b08a2e",
+      "dark": "#121008"
+    },
+    "boro": {
+      "label": "Gold + navy (Boro house colours)",
+      "bestFor": "default / premium / anything",
+      "primary": "#b9832d",
+      "dark": "#001344"
+    },
+    "orange": {
+      "label": "Burnt orange + charcoal",
+      "bestFor": "retail, hardware, BBQ, moving, auto parts",
+      "primary": "#c2410c",
+      "dark": "#18100b"
+    },
+    "red": {
+      "label": "Deep red + black",
+      "bestFor": "restaurants, fitness, towing, fire/safety, pizza",
+      "primary": "#b91c1c",
+      "dark": "#140808"
+    },
+    "burgundy": {
+      "label": "Burgundy + wine-black",
+      "bestFor": "lounges, wine bars, steakhouses, salons, boutiques",
+      "primary": "#9f1d3e",
+      "dark": "#180610"
+    },
+    "pink": {
+      "label": "Rose + plum-black",
+      "bestFor": "salons, lashes, nails, bakeries, boutiques",
+      "primary": "#b8326e",
+      "dark": "#1a0a13"
+    },
+    "purple": {
+      "label": "Royal purple + midnight",
+      "bestFor": "nail studios, spas, beauty, lounges, creative studios",
+      "primary": "#6b3fc4",
+      "dark": "#120b24"
+    },
+    "brown": {
+      "label": "Coffee brown + espresso",
+      "bestFor": "coffee shops, bakeries, soul food, leather, woodwork",
+      "primary": "#8f5a2c",
+      "dark": "#150e08"
+    },
+    "charcoal": {
+      "label": "Steel grey + black (monochrome)",
+      "bestFor": "black/white/grey brands, luxury, detailing, minimalist",
+      "primary": "#56657a",
+      "dark": "#0b0d11"
+    },
+    "mauve": {
+      "label": "Dusty mauve + aubergine",
+      "bestFor": "nail studios, lashes, salons, bridal, boutiques (soft-luxe)",
+      "primary": "#9a5b7b",
+      "dark": "#1c0e17"
+    },
+    "blush": {
+      "label": "Blush rose + deep wine",
+      "bestFor": "beauty, bakeries, florists, baby & kids boutiques",
+      "primary": "#bf6f86",
+      "dark": "#22101a"
+    },
+    "plum": {
+      "label": "Plum + black-cherry",
+      "bestFor": "spas, lounges, wine bars, beauty",
+      "primary": "#7d3f70",
+      "dark": "#160913"
+    },
+    "lavender": {
+      "label": "Soft lavender + night violet",
+      "bestFor": "nail & lash studios, wellness, candles, florists",
+      "primary": "#7f66b3",
+      "dark": "#15112a"
+    },
+    "sage": {
+      "label": "Sage green + deep moss",
+      "bestFor": "wellness, yoga, florists, plant shops, organic, skincare",
+      "primary": "#5f8569",
+      "dark": "#0e1912"
+    },
+    "terracotta": {
+      "label": "Terracotta + espresso",
+      "bestFor": "cafés, bakeries, restaurants, pottery, home goods (warm)",
+      "primary": "#b5603e",
+      "dark": "#1b0f0a"
+    },
+    "sand": {
+      "label": "Sand taupe + dark umber",
+      "bestFor": "interiors, linen, minimalist boutiques, salons",
+      "primary": "#9c7f60",
+      "dark": "#16110c"
+    }
   },
   "aliases": {
-    "taylors": "sky", "sky-navy": "sky", "light-blue": "sky", "baby-blue": "sky", "cyan": "sky",
-    "royal-blue": "blue", "cobalt": "blue", "blue-black": "blue",
-    "indigo": "navy", "royal-navy": "navy", "dark-blue": "navy",
-    "aqua": "teal", "turquoise": "teal", "mint": "teal", "aqua-deep": "teal", "teal-navy": "teal",
-    "forest": "green", "emerald": "green", "lime": "green", "olive": "green", "sage": "green", "emerald-forest": "green", "lime-black": "green",
-    "yellow": "gold", "amber": "gold", "mustard": "gold", "amber-charcoal": "gold",
+    "taylors": "sky",
+    "sky-navy": "sky",
+    "light-blue": "sky",
+    "baby-blue": "sky",
+    "cyan": "sky",
+    "royal-blue": "blue",
+    "cobalt": "blue",
+    "blue-black": "blue",
+    "indigo": "navy",
+    "royal-navy": "navy",
+    "dark-blue": "navy",
+    "aqua": "teal",
+    "turquoise": "teal",
+    "mint": "teal",
+    "aqua-deep": "teal",
+    "teal-navy": "teal",
+    "forest": "green",
+    "emerald": "green",
+    "lime": "green",
+    "emerald-forest": "green",
+    "lime-black": "green",
+    "yellow": "gold",
+    "amber": "gold",
+    "mustard": "gold",
+    "amber-charcoal": "gold",
     "gold-navy": "boro",
-    "rust": "orange", "copper": "orange", "orange-slate": "orange",
-    "crimson": "red", "scarlet": "red", "red-black": "red", "crimson-charcoal": "red",
-    "maroon": "burgundy", "wine": "burgundy", "oxblood": "burgundy",
-    "rose": "pink", "magenta": "pink", "fuchsia": "pink", "blush": "pink", "pink-plum": "pink",
-    "violet": "purple", "lavender": "purple", "plum": "purple", "lilac": "purple", "lavender-midnight": "purple", "purple-black": "purple",
-    "coffee": "brown", "espresso": "brown", "tan": "brown", "beige": "brown", "copper-espresso": "brown",
-    "black": "charcoal", "grey": "charcoal", "gray": "charcoal", "silver": "charcoal", "white": "charcoal", "monochrome": "charcoal", "slate-black": "charcoal"
+    "rust": "terracotta",
+    "copper": "orange",
+    "orange-slate": "orange",
+    "crimson": "red",
+    "scarlet": "red",
+    "red-black": "red",
+    "crimson-charcoal": "red",
+    "maroon": "burgundy",
+    "oxblood": "burgundy",
+    "magenta": "pink",
+    "fuchsia": "pink",
+    "pink-plum": "pink",
+    "violet": "purple",
+    "lavender-midnight": "purple",
+    "purple-black": "purple",
+    "coffee": "brown",
+    "espresso": "brown",
+    "copper-espresso": "brown",
+    "black": "charcoal",
+    "grey": "charcoal",
+    "gray": "charcoal",
+    "silver": "charcoal",
+    "white": "charcoal",
+    "monochrome": "charcoal",
+    "slate-black": "charcoal",
+    "lilac": "lavender",
+    "pastel-purple": "lavender",
+    "dusty-rose": "mauve",
+    "nude": "blush",
+    "pastel-pink": "blush",
+    "rose": "blush",
+    "olive": "sage",
+    "eucalyptus": "sage",
+    "clay": "terracotta",
+    "tan": "sand",
+    "beige": "sand",
+    "taupe": "sand",
+    "cream": "sand",
+    "wine": "plum"
   }
 }

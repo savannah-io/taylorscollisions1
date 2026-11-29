@@ -61,13 +61,16 @@ tell Ju.
    - CERTIFICATION/AWARD badges they display (BBB, manufacturer certs, "Best of {town}") →
      guarantee.certifications [{ "image", "alt", "href" }]
 
-4. COLOURS: look at their logo / sign / website. Name the colour family → "theme": one of
-   sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown,
-   charcoal (yellow → gold, maroon → burgundy, lavender → purple…). Black/white/grey brand →
-   charcoal. Can't tell → leave null (the trade default). Exact hex wanted → { "primary": "#…",
-   "dark": "#…" } (primary = their main colour, dark = navy/black/charcoal).
-   Fonts (optional): elegant/upscale → Playfair Display or DM Serif Display; bold/trades → keep
-   Bebas Neue, or Anton / Oswald / Barlow Condensed; friendly/beauty/café → Poppins or Montserrat.
+4. LOOK: pick the VIBE from what they are and how they present themselves → "vibe":
+   soft-luxe (nails, lashes, salons, spas, boutiques, bridal — feminine, soft) · editorial
+   (luxury, fine dining, bars, jewellers) · bold (auto, trades, contractors, marine) · clean
+   (medical, dental, legal, financial, cleaning, pro services) · warm (cafés, bakeries,
+   restaurants, food, pets) · street (barbers, tattoo, gyms, streetwear) · studio (photo,
+   video, tech, creative). Then COLOURS from their logo / sign / website → "theme": one of
+   sky, blue, navy, teal, green, gold, boro, orange, red, burgundy, pink, purple, brown, charcoal, mauve, blush, plum, lavender, sage, terracotta, sand.
+   Everyday words work (yellow → gold, lilac → lavender, dusty rose → mauve, maroon →
+   burgundy…). Black/white/grey brand → charcoal. Can't tell → null (the vibe's colour). Exact
+   hex → { "primary": "#…", "dark": "#…" }. Fonts come from the vibe — don't set them.
 
 5. STARTER COPY (short, in THEIR voice, grounded in their own words — no invented facts):
    hero.headline: 3 short lines (≤ 12 letters each), e.g. ["Soul", "Food,", "Elevated."]
@@ -83,7 +86,7 @@ tell Ju.
 ```
 
 ## Quality bar: "done" looks like
-- ✅ Real phone, address, hours, at least 3 real services, and a colour theme.
+- ✅ Real phone, address, hours, at least 3 real services, a vibe and a colour theme.
 - ✅ A logo screenshot, OR a deliberate `null` because they have no usable logo.
 - ✅ At least one image of their own (hero or gallery), OR a generated hero image.
 - ✅ Every claim on the page has a source URL in `_meta.builtFrom`.

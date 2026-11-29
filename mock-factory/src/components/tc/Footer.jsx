@@ -20,7 +20,7 @@ const LinkGlyph = () => <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none"
 
 const Col = ({ title, children, className = '' }) => (
   <div className={className}>
-    <p className="label text-primary-300/90 mb-5">{title}</p>
+    <p className="label text-hl mb-5">{title}</p>
     {children}
   </div>
 )
@@ -28,7 +28,7 @@ const Col = ({ title, children, className = '' }) => (
 export default function Footer({ m }) {
   const { site, phone, email, address } = m
   const f = site.footer
-  const wf = (site.fonts.display.widthFactor || 0.5) * (site.fonts.display.upper ? 1 : 0.86)
+  const wf = (site.fonts.display.widthFactor || 0.5) * (site.fonts.display.scale || 1) * (site.fonts.display.upper ? 1 : 0.9)
   const name = m.businessName
   const markSize = `min(${Math.min(17, 92 / (name.length * wf)).toFixed(2)}vw, ${Math.floor(Math.min(240, 1200 / (name.length * wf)))}px)`
   const links = [...(site.navCta ? [site.navCta] : []), ...site.nav.filter((n) => n.href !== '#top' && n.href !== site.navCta?.href)]
@@ -40,8 +40,8 @@ export default function Footer({ m }) {
         {/* closing call to action */}
         <div className="grid lg:grid-cols-12 gap-8 items-end">
           <div className="lg:col-span-8">
-            {f.kicker && <p className="eyebrow text-primary-200 mb-6">{f.kicker}</p>}
-            <Title lines={[f.title]} accent={Boolean(site.fonts.accent)} hlClass="text-primary-300" className="font-display text-white h-sub" />
+            {f.kicker && <p className="eyebrow mb-6">{f.kicker}</p>}
+            <Title lines={[f.title]} accent={Boolean(site.fonts.accent)} hlClass="text-hl" className="font-display text-white h-sub" />
           </div>
           <motion.div className="lg:col-span-4 flex flex-wrap lg:justify-end gap-3" initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2, duration: 0.8 }}>
             {f.button && <a href={f.button.href} className="btn-cta btn-cta-primary">{f.button.label}<Arrow /></a>}

@@ -88,7 +88,7 @@ void main(){
   float diff = max(dot(nv, normalize(vec3(-0.45, 0.6, 0.7))), 0.0);
   float ink = mix(pow(1.0 - diff, 1.3), pow(diff, 1.05), uDark);
   float facing = step(0.02, nv.z);
-  vLit = (0.18 + 0.82 * ink) * facing;
+  vLit = mix(0.36 + 0.64 * ink, 0.18 + 0.82 * ink, uDark) * facing; // light grounds keep a floor so the lit side still reads
   vShade = shadeW * ga;
 
   vec4 mv = modelViewMatrix * vec4(p, 1.0);
