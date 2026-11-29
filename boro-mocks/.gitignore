@@ -1,0 +1,4 @@
+# Generated mock output is build product, never hand-edited and never the
+# source of truth (the JSON files in mocks/ are). Keep it out of git.
+dist/
+output/
