@@ -30,7 +30,9 @@
       "attributionText": "\"Kiri '86 - Low poly model\" (https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a) by Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/auto-sedan.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 20319
+      "sourceFaceCount": 20319,
+      "fileSizeKB": 1628,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "auto-sedan-classic",
@@ -54,7 +56,9 @@
       "attributionText": "\"Fairheaven LT '80 - Low poly model\" (https://sketchfab.com/3d-models/fairheaven-lt-80-low-poly-model-e2678da920cc4be68dbc193727919ffb) by Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/auto-sedan-classic.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 19709
+      "sourceFaceCount": 19709,
+      "fileSizeKB": 1400,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "marine-bass-boat",
@@ -77,7 +81,9 @@
       "attributionText": "\"Bass Boat\" (https://sketchfab.com/3d-models/bass-boat-147d601e20514b2a877cbf99005c4000) by BoatUS Foundation (https://sketchfab.com/boatusfoundation) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/marine-bass-boat.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 168116
+      "sourceFaceCount": 168116,
+      "fileSizeKB": 1161,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "marine-motorboat",
@@ -99,7 +105,9 @@
       "attributionText": "\"Small Motorboat\" (https://sketchfab.com/3d-models/small-motorboat-b488d632a4804cd783e9ef009976bcd4) by Tijmen Matthys (https://sketchfab.com/tijmenmatthys) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/marine-motorboat.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 1192
+      "sourceFaceCount": 1192,
+      "fileSizeKB": 107,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "marine-yacht",
@@ -121,7 +129,9 @@
       "attributionText": "\"Yacht\" (https://sketchfab.com/3d-models/yacht-0dd451f295d049cea20c17d3ffa87ee3) by Sergei (https://sketchfab.com/sergeif) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/marine-yacht.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 8534
+      "sourceFaceCount": 8534,
+      "fileSizeKB": 254,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "nail-polish",
@@ -143,7 +153,9 @@
       "attributionText": "\"Bottle of red nail polish\" (https://sketchfab.com/3d-models/bottle-of-red-nail-polish-90ec83cc76324f8fa70f4a996eac64e3) by Rylae Shylna (https://sketchfab.com/risteralline) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/nail-polish.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 77824
+      "sourceFaceCount": 77824,
+      "fileSizeKB": 304,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "salon-chair",
@@ -166,7 +178,9 @@
       "attributionText": "\"hairdressing chair\" (https://sketchfab.com/3d-models/hairdressing-chair-58e888e4e6a24cf090119e7ab829112b) by Asier (https://sketchfab.com/asvamu) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/salon-chair.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 31666
+      "sourceFaceCount": 31666,
+      "fileSizeKB": 373,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "barber-chair",
@@ -187,7 +201,9 @@
       "attributionText": "\"Old Barber Chair\" (https://sketchfab.com/3d-models/old-barber-chair-a200eda7c8404d848079d68375425411) by bunnypew (https://sketchfab.com/bunnypew) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/barber-chair.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 6648
+      "sourceFaceCount": 6648,
+      "fileSizeKB": 260,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "espresso-machine",
@@ -209,7 +225,9 @@
       "attributionText": "\"Commercial Coffee Machine\" (https://sketchfab.com/3d-models/commercial-coffee-machine-bab05bc7805d4b0dbc2cdcbb48441956) by M.Reslan (https://sketchfab.com/mreslan) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/espresso-machine.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 29370
+      "sourceFaceCount": 29370,
+      "fileSizeKB": 356,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "coffee-cups",
@@ -231,7 +249,9 @@
       "attributionText": "\"☕coffee cups low poly☕\" (https://sketchfab.com/3d-models/coffee-cups-low-poly-e1ba83d034884251bfb0fa60ba6f54d0) by gulvtaepper (https://sketchfab.com/gulvtaepper) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/coffee-cups.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 2088
+      "sourceFaceCount": 2088,
+      "fileSizeKB": 113,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "fried-chicken",
@@ -253,7 +273,9 @@
       "attributionText": "\"Krispy Fried Chicken\" (https://sketchfab.com/3d-models/krispy-fried-chicken-486c17037e7e41aa95044411bb77887c) by Andrei Alexandrescu (https://sketchfab.com/Andrei_Alexandrescu) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/fried-chicken.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 100000
+      "sourceFaceCount": 100000,
+      "fileSizeKB": 727,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "food-cloche",
@@ -276,7 +298,9 @@
       "attributionText": "\"Food Cover Cloche Plate Platter\" (https://sketchfab.com/3d-models/food-cover-cloche-plate-platter-3ac8550c8f834e3698321f7a3f462e0b) by shtran (https://sketchfab.com/shtran) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/food-cloche.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 2138
+      "sourceFaceCount": 2138,
+      "fileSizeKB": 13,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "gift-box",
@@ -299,7 +323,9 @@
       "attributionText": "\"Wrapped Present\" (https://sketchfab.com/3d-models/wrapped-present-c8b183346ad7497e83e3f88b704312ed) by Skipperino (https://sketchfab.com/skipperino) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/gift-box.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 2400
+      "sourceFaceCount": 2400,
+      "fileSizeKB": 197,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "toolbox",
@@ -322,7 +348,9 @@
       "attributionText": "\"Industrial Toolbox\" (https://sketchfab.com/3d-models/industrial-toolbox-5037b5bea4bf4bd7bf53d581d478bd90) by LuddePudde (https://sketchfab.com/luddepubde) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/toolbox.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 4572
+      "sourceFaceCount": 4572,
+      "fileSizeKB": 218,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "spray-bottle",
@@ -345,7 +373,9 @@
       "attributionText": "\"Spray Bottle\" (https://sketchfab.com/3d-models/spray-bottle-821d73fb6ff2472b813025aa82ddc385) by Pitouch-KUN (https://sketchfab.com/Pitouch-KUN) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/spray-bottle.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 9216
+      "sourceFaceCount": 9216,
+      "fileSizeKB": 84,
+      "downloadedAt": "2026-11-29"
     },
     {
       "id": "kettlebell",
@@ -368,7 +398,9 @@
       "attributionText": "\"Little Gym Stuff - Kettlebell\" (https://sketchfab.com/3d-models/little-gym-stuff-kettlebell-925d98d9ba764e2186980b0d3da65fa2) by AJVFX (https://sketchfab.com/ajvisualeffects) is licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/).",
       "file": "models/kettlebell.glb",
       "licenceCheckedAt": "2026-11-29",
-      "sourceFaceCount": 336
+      "sourceFaceCount": 336,
+      "fileSizeKB": 49,
+      "downloadedAt": "2026-11-29"
     }
   ]
 }
