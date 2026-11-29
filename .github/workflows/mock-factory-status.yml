@@ -1,0 +1,41 @@
+# Mock factory: keeps the pinned issue "📋 Mock factory — live status" up to
+# date — every mock's live link, what's broken and why, deploy state, and the
+# 3D stockpile. After each push it WAITS for Vercel to publish that commit, so
+# its ✓/✗ on the commit means "this is actually live" (or says why not).
+# Read-only on code: it never commits or deploys anything.
+name: Mock factory — live status
+
+on:
+  push:
+    branches: [main]
+    paths: ['mock-factory/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  contents: read
+  issues: write
+  statuses: read
+  checks: read
+
+concurrency:
+  group: mock-factory-status
+  cancel-in-progress: true
+
+jobs:
+  status:
+    name: Live status
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the status board (waits for the deploy after a push)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HAS_SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN != '' }}
+          WAIT_MINUTES: ${{ github.event_name == 'push' && '12' || '0' }}
+        run: node mock-factory/scripts/status-board.mjs --publish --sha "$GITHUB_SHA" --wait "$WAIT_MINUTES"

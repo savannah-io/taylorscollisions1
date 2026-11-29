@@ -10,41 +10,44 @@ it is untouched.
 
 ## 1. Muse: the whole job, start to finish
 
-**GitHub `main` is the live site.** Whatever is in `mock-factory/mocks/` on `main`
-is what's live, a minute or two after it lands. You don't need to run anything.
-Pushing *is* publishing.
+> **Muse — your full operating manual is [`MUSE.md`](MUSE.md).** It covers seeing the status,
+> every kind of change with the exact API call, ops tasks, troubleshooting, and the error → fix
+> table. You can do everything remotely through GitHub; no terminal needed.
+
+**GitHub `main` is the live site.** Whatever is in `mock-factory/mocks/` on `main` is what's
+live, 1–3 minutes after it lands. Pushing *is* publishing.
+
+**See what's going on:** the pinned issue **"📋 Mock factory — live status"** lists every live
+link, anything broken and why, deploy state, and the 3D stockpile. It's rebuilt automatically
+after every change and every 6 hours.
 
 ### Make or update a mock
 
 1. **Copy** `mock-factory/mocks/_TEMPLATE.json` to `mock-factory/mocks/<slug>.json`.
-   `<slug>` is the business name in lowercase with hyphens, e.g. `eclipse-studio`.
-   The file name and the `"slug"` inside must match.
-2. **Fill it in** from the lead's real, public data (see §4). Anything you don't know
-   is `null` (or `[]` for lists). Never invent services, reviews, ratings or photos.
-3. **Optional hero image:** generate it with the §8 formula, save it as
-   `mock-factory/generated/<slug>-hero.webp` and set `"heroImage": "generated/<slug>-hero.webp"`.
-   If you upload files one at a time, push the image **first**, then the JSON.
-4. **Commit and push to `main`.** That's the deploy.
-5. **Check it** (about 20 seconds): the commit gets a GitHub check called
-   **"Mock factory — check mock JSON"**.
-   - ✅ green = the JSON is valid.
-   - ❌ red = open the check. Every problem names the file and field in plain English
-     (e.g. `services: needs at least 3 usable services — found 2`). Fix it and push again.
-6. **Get the link** (1–3 minutes after pushing): open `https://<mocks-domain>/_links.txt`
-   (or `/_report.json` for detail). The link is `https://<mocks-domain>/<slug>/`.
-   It's live once `_report.json` shows `"commit"` equal to your commit and your slug
-   has `"status": "live"`. If it shows `"status": "error"`, its `errors` list says why.
-7. **Log it:** copy the `slug → link` line into the Master Tracker (Outreach Tracker →
-   mock-link column), then give Ju the link and the Step 2 draft (§9).
+   `<slug>` is the business name in lowercase with hyphens, e.g. `eclipse-studio`; it must match
+   the `"slug"` inside.
+2. **Fill it in** from the lead's real, public data (§4). Anything you don't know is `null`
+   (or `[]` for lists). Never invent services, reviews, ratings or photos.
+3. **Optional hero image:** generate it with the §8 formula, push it to
+   `mock-factory/generated/<slug>-hero.webp` **first**, and set
+   `"heroImage": "generated/<slug>-hero.webp"`.
+4. **Push to `main`.** That's the deploy.
+5. **About 30 seconds later**, the commit gets the check **"Validate mock JSON"**. If it's ✗, its
+   annotations name each file, field and fix in plain English. Fix and push again.
+6. **1–3 minutes later**, the check **"Live status"** turns ✓ once your commit is live. The status
+   board and `https://<mocks-domain>/_links.txt` then list `slug → link`.
+7. **Log it:** copy the line into the Master Tracker (Outreach Tracker → mock-link column), and
+   give Ju the link with the Step 2 draft (§9).
 
-One bad JSON never blocks the others: it's skipped and reported, and every other mock
-still goes live.
+One bad JSON never blocks the others: it's skipped and reported, and every other mock still goes
+live.
 
-### Kill a mock ("kill the mock for [business]")
+### One-call operations (no terminal): the "Mock factory — ops" workflow
 
-Delete `mock-factory/mocks/<slug>.json` (and any `mock-factory/generated/<slug>-*` files)
-on `main` and push. About a minute later, `/<slug>/` shows "This mock isn't available".
-See §7.
+Run it from the Actions tab or with one API call (`MUSE.md` §3):
+`status` · `validate` · `remove-mock` (takedown) · `rename-mock` · `stockpile-add` (licence-checked)
+· `stockpile-fetch` (download 3D models). It commits for you, waits until the change is live, and
+refreshes the board.
 
 ### If you have a shell instead
 
@@ -80,9 +83,17 @@ npm run mock:remove -- <slug>             # takedown
    changes.
 5. Keep **Deployment Protection = Standard** (the default). Old per-deployment URLs then
    need a Vercel login, so a taken-down mock can't be reached through an old link.
+6. **3D models:** create a free Sketchfab account → Settings → Password & API → copy the API
+   token → in GitHub, go to **Settings → Secrets and variables → Actions → New repository
+   secret**, named `SKETCHFAB_API_TOKEN`. Then run the ops workflow with task `stockpile-fetch`
+   once.
+7. **Muse's access:** Muse's GitHub App (or token) needs, on this repo: Contents read & write,
+   Actions read & write, Issues read, Checks read, Commit statuses read, Metadata read.
+8. **Point Muse at its manual:** "Your operating manual is `mock-factory/MUSE.md` in
+   savannah-io/taylorscollisions1. Start each session with the pinned issue
+   '📋 Mock factory — live status'."
 
-Optional: download the 3D stockpile once (§8). Until then, mocks show without the 3D
-model, which is not an error.
+Until step 6 is done, mocks show without the 3D model. That's not an error.
 
 ---
 
@@ -92,6 +103,9 @@ model, which is not an error.
 |---|---|
 | `npm run mocks:batch` | Validates every `mocks/*.json` → builds one static page per valid JSON → safety audit → commits **only** `mocks/ generated/ assets-3d/ config/` and pushes to `main` → waits until Vercel serves that commit → prints `slug → link` for each. |
 | `npm run mock -- mocks/<slug>.json` | Same, focused on one file. If that file has errors, it stops before building and publishes nothing. |
+
+Also: `npm run mocks:status` prints the status board (what's in the repo vs what's live) in your
+terminal.
 
 Flags for either command: `--local` (build and audit only, no publish), `--serve` (preview
 at `http://localhost:4173` with the real production headers), `--no-wait`.
@@ -194,6 +208,8 @@ first services, town and hours. It's built only from their JSON.
 | Terminal output of `mocks:batch` / `mock` | `slug → link` list, ready to paste |
 | `https://<mocks-domain>/_links.txt` | The same list, from the live deploy, plus anything not live and why |
 | `https://<mocks-domain>/_report.json` | Per mock: `status` (`live`/`error`), `url`, `errors`, `warnings`, and the `commit` that's live |
+| Pinned GitHub issue **"📋 Mock factory — live status"** | Everything above plus deploy state and the stockpile, rebuilt after every change and every 6 h |
+| Check runs on each commit | **"Validate mock JSON"** (about 30 s) and **"Live status"** (✓ once that commit is live) |
 | **Master Tracker → Outreach Tracker → mock-link column** | Where Muse records each link (the system of record) |
 | Master Tracker → stockpile-gap notes | Write `stockpile gap: <trade>` whenever `model3d` had to be `null` |
 
@@ -203,7 +219,8 @@ The site's root page deliberately lists nothing, so prospects can't browse each 
 
 ## 7. Takedown (Part 4, rule 5)
 
-**By GitHub:** delete `mock-factory/mocks/<slug>.json` plus any `mock-factory/generated/<slug>-*`
+**By GitHub, one call:** run the **Mock factory — ops** workflow with task `remove-mock` and the
+slug. **Or** delete `mock-factory/mocks/<slug>.json` plus any `mock-factory/generated/<slug>-*`
 files on `main` and push. Vercel redeploys and `/<slug>/` returns the "This mock isn't
 available" page.
 
@@ -367,7 +384,8 @@ mock-factory/
   config/site.json       baseUrl, deploy branch, Boro default colours and why-us
   config/trade-defaults.json  CTA defaults by trade (Muse edits this)
   schema/business-schema.json the JSON contract
-  scripts/               check · prepare · finish · batch · remove · serve · stockpile-*
+  scripts/               check · prepare · finish · batch · remove · serve · status-board · ops · stockpile-*
+  MUSE.md                Muse's remote operating manual (start here)
   src/                   the page template (Next.js 14 static export, Tailwind, react-three-fiber)
   vercel.json            build settings + noindex/CSP headers
 ```

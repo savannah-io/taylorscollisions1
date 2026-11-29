@@ -17,7 +17,9 @@ the code.
 - 3D models: Sketchfab CC0 or CC-BY 4.0 free downloads only, attribution kept (footer
   credits). Add models via `npm run stockpile:add`, which enforces this.
 - Don't modify anything outside `mock-factory/` (the live Taylor's site), except
-  `.github/workflows/mock-factory-check.yml`.
+  `.github/workflows/mock-factory-*.yml` (check / live status / ops).
+- Muse operates this remotely, via GitHub only (`MUSE.md`). Any change to commands, file
+  paths, check names or ops tasks must be reflected in `MUSE.md` and the README.
 
 ## Keep it JavaScript
 The repo-root `tsconfig.json` includes `**/*.ts(x)`, so any TypeScript file here would be
@@ -30,6 +32,13 @@ type-checked by Taylor's production build. Write `.js`/`.jsx`/`.mjs` only.
 → `scripts/finish.mjs` (safety audit, `out/_report.json`, `out/_links.txt`).
 Bad JSON is skipped and reported, never fatal. Vercel (Root Directory = `mock-factory`)
 runs the same build on every push to `main`.
+
+## Remote operation (GitHub Actions; scripts need no npm install)
+- `mock-factory-check.yml` → `scripts/check.mjs --ci`: the "Validate mock JSON" check on every push.
+- `mock-factory-status.yml` → `scripts/status-board.mjs --publish`: waits for the pushed commit
+  to be live, then rewrites the pinned "📋 Mock factory — live status" issue ("Live status" check).
+- `mock-factory-ops.yml` → `scripts/ops.mjs`: remove/rename mocks, stockpile add/fetch. Inputs
+  arrive as env vars and are validated in the script; never interpolate them into shell.
 
 ## Verify changes
 - `npm run mocks:check`: validator only.

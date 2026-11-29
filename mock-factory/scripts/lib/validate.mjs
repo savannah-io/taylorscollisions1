@@ -337,7 +337,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     if (!entry) {
       warn('model3d', `"${modelId}" isn't in the 3D stockpile (assets-3d/INDEX.json). Known ids: ${index.map((m) => m.id).join(', ') || 'none yet'}. The hero shows without a 3D model.`)
     } else if (!fs.existsSync(path.join(rootDir, 'assets-3d', entry.file))) {
-      warn('model3d', `"${modelId}" is in the stockpile index but its file (${entry.file}) hasn't been downloaded yet — run "npm run stockpile:fetch". The hero shows without a 3D model until then.`)
+      warn('model3d', `"${modelId}" is in the stockpile index but its file (${entry.file}) hasn't been downloaded yet — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
     } else {
       model = entry
     }
