@@ -1,0 +1,106 @@
+'use client'
+/** Shared pieces: word-reveal titles (with the italic accent), tilt cards, the arrow, the logo. */
+import { motion, useReducedMotion } from 'framer-motion'
+import { useRef } from 'react'
+
+const EASE = [0.16, 1, 0.3, 1]
+
+/** Split "a *b c* d" into [[word, emphasised]]. */
+function tokens(line) {
+  const out = []
+  String(line).split(/(\*[^*]+\*)/).forEach((seg) => {
+    if (!seg) return
+    const em = seg.startsWith('*') && seg.endsWith('*') && seg.length > 2
+    const body = em ? seg.slice(1, -1) : seg
+    body.trim().split(/\s+/).filter(Boolean).forEach((w) => out.push([w, em]))
+  })
+  return out
+}
+
+/**
+ * A heading whose words rise out of masks as it scrolls in. `lines` = array of strings
+ * (falsy skipped). The line at `accentLine` (default: the second) is set in the accent
+ * italic when the mock has an accent font, else in the highlight colour. *word* = accent too.
+ */
+export function Title({ as = 'h2', lines, accent, accentLine = 1, className = '', hlClass = '', lineClass = '', delay = 0, animate = 'inView', style }) {
+  const reduce = useReducedMotion()
+  const list = (Array.isArray(lines) ? lines : [lines]).filter(Boolean)
+  const Tag = motion[as] || motion.h2
+  const container = { hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: delay } } }
+  const word = { hidden: reduce ? { opacity: 0 } : { y: '110%' }, show: { y: 0, opacity: 1, transition: { duration: 0.95, ease: EASE } } }
+  const trigger = animate === 'mount' ? { initial: 'hidden', animate: 'show' } : { initial: 'hidden', whileInView: 'show', viewport: { once: true, margin: '-10% 0px' } }
+  return (
+    <Tag className={className} variants={container} {...trigger} aria-label={list.join(' ').replace(/\*/g, '')} style={style}>
+      {list.map((line, li) => {
+        const isHl = li === accentLine && list.length > 1
+        return (
+          <span key={li} className={`block ${lineClass} ${isHl ? hlClass : ''}`} aria-hidden>
+            {tokens(line).map(([w, em], wi) => {
+              const acc = (em || isHl) && accent
+              return (
+                <span key={wi}>
+                  <span className="w-mask"><motion.span variants={word} className={acc ? 'accent' : em ? hlClass : ''}>{w}</motion.span></span>
+                  {' '}
+                </span>
+              )
+            })}
+          </span>
+        )
+      })}
+    </Tag>
+  )
+}
+
+/** **bold** → <strong>. */
+export function Rich({ text }) {
+  return String(text).split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+    part.startsWith('**') && part.endsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> : <span key={i}>{part}</span>
+  )
+}
+
+export const Arrow = ({ className = '' }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <path d="M5 12h14" /><path d="M13 6l6 6-6 6" />
+  </svg>
+)
+
+/** A card that tilts toward the pointer in 3D with a spotlight under it (pointer devices only). */
+export function TiltCard({ as = 'div', className = '', children, max = 7, ...rest }) {
+  const ref = useRef(null)
+  const reduce = useReducedMotion()
+  const Tag = as
+  const move = (e) => {
+    if (reduce || e.pointerType !== 'mouse' || !ref.current) return
+    const r = ref.current.getBoundingClientRect()
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height
+    ref.current.style.transform = `perspective(900px) rotateX(${((0.5 - y) * max).toFixed(2)}deg) rotateY(${((x - 0.5) * max).toFixed(2)}deg) translateZ(0)`
+    ref.current.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`)
+    ref.current.style.setProperty('--my', `${(y * 100).toFixed(1)}%`)
+  }
+  const leave = () => { if (ref.current) ref.current.style.transform = '' }
+  return (
+    <Tag ref={ref} className={`tilt relative ${className}`} onPointerMove={move} onPointerLeave={leave} {...rest}>
+      <span className="tilt-spot" aria-hidden />
+      {children}
+    </Tag>
+  )
+}
+
+/**
+ * The business logo, made to sit right on any surface:
+ *  original = their colours (when they contrast), mono = one colour (currentColor) cut from the
+ *  logo's shape, badge = their image framed (busy background that couldn't be removed).
+ */
+export function Logo({ site, name, surface = 'light', className = '' }) {
+  const L = site.logo
+  if (!L) return <span className={`font-display block leading-none whitespace-nowrap text-[1.35rem] md:text-[1.6rem] ${className}`}>{name}</span>
+  let mode = site.logoStyle || 'auto'
+  if (L.mode === 'badge' && mode !== 'original') mode = 'badge'
+  if (mode === 'auto') mode = surface === 'light' ? (L.luma > 0.62 ? 'mono' : 'original') : L.luma < 0.45 ? 'mono' : 'original'
+  if (mode === 'mono') {
+    return <span role="img" aria-label={L.alt} className={`logo-mono ${className}`} style={{ WebkitMaskImage: `url(${L.src})`, maskImage: `url(${L.src})`, aspectRatio: `${L.width} / ${L.height}` }} />
+  }
+  // eslint-disable-next-line @next/next/no-img-element
+  const img = <img src={L.src} alt={L.alt} width={L.width} height={L.height} className={mode === 'badge' ? '' : `logo-img ${className}`} />
+  return mode === 'badge' ? <span className={`logo-badge ${className}`}>{img}</span> : img
+}

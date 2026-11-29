@@ -36,9 +36,9 @@ const BLOCK_KEYS = {
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
   announcement: ['hours', 'mobilePill', 'showAddress'],
-  effects: ['cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
-  logo: ['src', 'alt'],
-  fonts: ['display', 'body'],
+  effects: ['particles', 'waves', 'smoothScroll', 'grain', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
+  logo: ['src', 'alt', 'style'],
+  fonts: ['display', 'body', 'accent'],
 }
 
 const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v)
@@ -144,12 +144,26 @@ export function buildSite(j, core, ctx) {
     warn(`fonts.${role}`, `"${fspec[role]}" isn't an available ${role} font. Options: ${Object.keys(fontsDoc[role]).join(', ')}. ${fontsDoc.defaults[role]} was used.`)
     return { name: fontsDoc.defaults[role], ...fontsDoc[role][fontsDoc.defaults[role]] }
   }
-  const fonts = { display: pickFont('display'), body: pickFont('body') }
+  const fonts = { display: pickFont('display'), body: pickFont('body'), accent: null, mono: { name: fontsDoc.defaults.mono, ...fontsDoc.mono[fontsDoc.defaults.mono] } }
+  if (fspec.accent !== false) {
+    const name = txt(fspec.accent) || fontsDoc.defaults.accent
+    if (fontsDoc.accent[name]) fonts.accent = { name, ...fontsDoc.accent[name] }
+    else {
+      warn('fonts.accent', `"${fspec.accent}" isn't an available accent font. Options: ${Object.keys(fontsDoc.accent).join(', ')} (or false for none). ${fontsDoc.defaults.accent} was used.`)
+      fonts.accent = { name: fontsDoc.defaults.accent, ...fontsDoc.accent[fontsDoc.defaults.accent] }
+    }
+  }
 
   // ---- logo -------------------------------------------------------------------
   const logoSpec = isObj(j.logo) ? j.logo : { src: j.logo ?? j.logoUrl }
   assets.logo = asset('logo', logoSpec.src, LOGO_EXT)
   const logoAlt = txt(logoSpec.alt) || core.businessName
+  const LOGO_STYLES = ['auto', 'original', 'mono', 'badge']
+  let logoStyle = 'auto'
+  if (logoSpec.style != null) {
+    if (LOGO_STYLES.includes(logoSpec.style)) logoStyle = logoSpec.style
+    else warn('logo.style', `"${logoSpec.style}" isn't a logo style. Use one of: ${LOGO_STYLES.join(', ')} (auto = picked for you).`)
+  }
 
   // ---- contact ------------------------------------------------------------------
   const phone = core.phone
@@ -324,14 +338,26 @@ export function buildSite(j, core, ctx) {
   const cursorSpec = isObj(ef.cursor) ? ef.cursor : {}
   assets.cursor.light = asset('effects.cursor.light', cursorSpec.light, new Set(['.png']))
   assets.cursor.dark = asset('effects.cursor.dark', cursorSpec.dark, new Set(['.png']))
-  const effects = { cursorHalo: ef.cursorHalo !== false, cursorSparks: ef.cursorSparks !== false, ambientField: ef.ambientField !== false }
+  // Older names still work: ambientField → waves, cursorHalo → the cursor ring. cursorSparks is retired.
+  const effects = {
+    particles: ef.particles !== false,
+    waves: (ef.waves ?? ef.ambientField) !== false,
+    smoothScroll: ef.smoothScroll !== false,
+    grain: ef.grain !== false,
+    cursorRing: ef.cursorHalo !== false,
+  }
 
 
   return {
     site: {
       theme: { name: theme.name, cssVars: theme.cssVars, colors: theme.colors },
-      fonts: { display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor }, body: { name: fonts.body.name } },
-      logoAlt, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      fonts: {
+        display: { name: fonts.display.name, weight: fonts.display.weight, widthFactor: fonts.display.widthFactor, upper: fonts.display.case === 'upper' },
+        body: { name: fonts.body.name },
+        accent: fonts.accent ? { name: fonts.accent.name } : null,
+        mono: { name: fonts.mono.name },
+      },
+      logoAlt, logoStyle, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,

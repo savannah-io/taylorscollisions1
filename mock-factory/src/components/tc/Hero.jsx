@@ -1,181 +1,84 @@
 'use client'
-/** Ported from the hero in Taylor's page.tsx. Every word, image and colour comes from the mock JSON. */
-import dynamic from 'next/dynamic'
-import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowRightIcon } from '@heroicons/react/24/solid'
-import { TextGenerateEffect } from './TextGenerateEffect'
-import { CornerBrackets, DragChip, LazyModel } from './ModelFrame'
+/**
+ * The hero. Layout from Taylor's (headline + subhead + CTAs + stats, model on the right),
+ * with the 3D model drawn by the stage as a cloud of dots in [data-stage-box]. Every word,
+ * image and colour comes from the mock JSON.
+ */
+import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
+import { Title, Rich, Arrow } from './ui'
 
-const AmbientField = dynamic(() => import('./AmbientField'), { ssr: false, loading: () => null })
-
-/** **bold** → <strong>, the way Taylor's mobile sub-headline highlights words. */
-export function Rich({ text }) {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
-    part.startsWith('**') && part.endsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> : <span key={i}>{part}</span>
-  )
-}
-
-/* Size each headline line to fit the column for ANY words + font. With Taylor's
-   words in Bebas Neue these come out exactly as on the live site. */
-const wordVw = (len, wf) => Math.min(20, 88 / Math.max(1, len * (wf + 0.012)))
-function kickerStyle(len, wf) {
-  const ls = len > 14 ? 0.2 : 0.42
-  const avail = len > 16 ? 86 : 64
-  return { vw: Math.min(4.6, avail / Math.max(1, len * (wf + ls))), ls, rules: len <= 16 }
-}
+const EASE = [0.16, 1, 0.3, 1]
+const fade = (delay) => ({ initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.9, delay, ease: EASE } })
 
 export default function Hero({ m }) {
-  const { site, model } = m
+  const { site } = m
   const h = site.hero
-  const reduceMotion = useReducedMotion()
-  const wf = site.fonts.display.widthFactor || 0.4
-  const lines = h.headline.length ? h.headline : [m.businessName]
-  const [l1, l2, l3] = lines.length === 3 ? lines : lines.length === 2 ? [lines[0], null, lines[1]] : [null, null, lines[0]]
-  const longest = Math.max(...lines.map((l) => l.length))
-  const deskCap = 608 / Math.max(1, longest * wf) // .hero-content max-width = 38rem
-  const deskStyle = deskCap < 144 ? { fontSize: `min(clamp(4.5rem, 8.2vw, 9rem), ${Math.floor(deskCap)}px)` } : undefined
-  const k = l2 ? kickerStyle(l2.length, wf) : null
-  const bg = h.background || {}
-
-  const hlContainer = { hidden: {}, visible: { transition: { staggerChildren: 0.13, delayChildren: 0.18 } } }
-  const hlWord = {
-    hidden: reduceMotion ? { opacity: 0 } : { y: '120%' },
-    visible: { y: 0, opacity: 1, transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1] } },
+  const wf = site.fonts.display.widthFactor || 0.5
+  const lines = (h.headline.length ? h.headline : [m.businessName]).slice(0, 3)
+  const longest = Math.max(...lines.map((l) => l.replace(/\*/g, '').length))
+  // Fit the longest line: ~40rem column on desktop, the screen width on phones.
+  const sizes = {
+    '--hl-d': `min(7.6vw, ${Math.floor(Math.min(140, 640 / (longest * wf)))}px)`,
+    '--hl-m': `min(${Math.min(19, 84 / (longest * wf)).toFixed(2)}vw, 6.5rem)`,
   }
+  const bg = h.background || {}
+  const hasBg = Boolean(bg.desktop || bg.mobile || bg.video || bg.videoMobile)
 
   return (
-    <section className="hero-section" id="top">
-      {/* Background — image and/or video, separate desktop + mobile */}
+    <section className="hero-section sec-hero" id="top" data-stage="hero" data-tone="dark">
       {bg.desktop && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={bg.desktop.src} alt="" width={bg.desktop.width} height={bg.desktop.height} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none hidden md:block" />
+        <img src={bg.desktop.src} alt="" width={bg.desktop.width} height={bg.desktop.height} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none hidden md:block opacity-60" />
       )}
       {bg.mobile && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={bg.mobile.src} alt="" width={bg.mobile.width} height={bg.mobile.height} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none select-none md:hidden" />
+        <img src={bg.mobile.src} alt="" width={bg.mobile.width} height={bg.mobile.height} fetchPriority="high" className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none md:hidden opacity-55" />
       )}
       {(bg.video || bg.videoMobile) && <HeroVideo bg={bg} />}
-      {/* Base scene darken */}
-      <div className="absolute inset-0 bg-gradient-to-b from-primary-950/55 via-primary-900/45 to-primary-950/70 pointer-events-none" />
-      {/* Side gradient — heavier on the left so the headline reads cleanly */}
-      <div className="absolute inset-0 bg-gradient-to-r from-primary-950/80 via-primary-950/40 to-transparent pointer-events-none" />
-      {/* Bottom anchor */}
-      <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-primary-950/85 to-transparent pointer-events-none" />
+      {hasBg && <div className="absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(90deg, rgb(var(--hero-bg) / .92) 0%, rgb(var(--hero-bg) / .55) 55%, rgb(var(--hero-bg) / .35) 100%), linear-gradient(0deg, rgb(var(--hero-bg)) 0%, transparent 35%)' }} />}
+      <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(45% 55% at 75% 45%, rgb(var(--p-500) / .2), transparent 70%), radial-gradient(40% 40% at 10% 90%, rgb(var(--p-700) / .25), transparent 70%)' }} />
 
-      {site.effects.ambientField && (
-        <div className="absolute inset-0 pointer-events-none opacity-60">
-          <AmbientField tone="dark" count={60} opacity={0.45} beams={false} colors={site.theme.colors} />
-        </div>
-      )}
-
-      <div className="container relative z-20 w-full">
+      <div className="container z-content w-full">
         <div className="hero-grid">
-          {/* HEADLINE block */}
-          <motion.div className="hero-headline hero-content" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55, ease: [0.2, 0.7, 0.2, 1] }}>
-            {h.eyebrow && (
-              <motion.div initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.12 }} className="hero-eyebrow inline-flex items-center gap-3 mb-2 sm:mb-3">
-                <span className="hero-eyebrow-dash block w-7 h-px bg-primary-300/70" />
-                <span className="stat-label text-primary-200">{h.eyebrow}</span>
-              </motion.div>
-            )}
+          <div className="hero-headline hero-content">
+            {h.eyebrow && <motion.p {...fade(0.1)} className="hero-eyebrow eyebrow text-primary-200 mb-5 lg:mb-7">{h.eyebrow}</motion.p>}
+            <Title as="h1" animate="mount" delay={0.15} lines={lines} accent={Boolean(site.fonts.accent)} accentLine={lines.length - 1}
+              hlClass="text-primary-300" className="hero-h1 font-display text-white" style={sizes} />
+          </div>
 
-            <h1 className="font-display text-white leading-[0.86] tracking-[0.005em] drop-shadow-[0_10px_30px_rgba(0,0,0,0.55)]" aria-label={lines.join(' ')}>
-              {/* Desktop / large screens */}
-              <span className="hidden lg:block" aria-hidden style={deskStyle}>
-                {l1 && <TextGenerateEffect words={l1} className="text-white block hero-line hero-line-tall" duration={0.3} />}
-                {l2 && <span className="block hero-line hero-line-wide">{l2}</span>}
-                {l3 && <span className="block text-primary-300 hero-line hero-line-tall">{l3}</span>}
-              </span>
-
-              {/* Mobile / tablet — sculpted editorial lockup */}
-              <motion.span className="hl-m block lg:hidden" variants={hlContainer} initial="hidden" animate="visible" aria-hidden>
-                <span className="hl-glow" aria-hidden />
-                {l1 && (
-                  <span className="hl-clip">
-                    <motion.span className="hl-word hl-expert" variants={hlWord} style={{ fontSize: `min(6.25rem, ${wordVw(l1.length, wf).toFixed(2)}vw)` }}>{l1}</motion.span>
-                  </span>
-                )}
-                {l2 && (
-                  <span className="hl-clip hl-clip-kicker">
-                    <motion.span className="hl-kicker" variants={hlWord} style={{ fontSize: `clamp(0.8rem, ${k.vw.toFixed(2)}vw, 1.45rem)`, letterSpacing: `${k.ls}em` }}>
-                      {k.rules && <span className="hl-rule" />}
-                      {l2}
-                      {k.rules && <span className="hl-rule" />}
-                    </motion.span>
-                  </span>
-                )}
-                {l3 && (
-                  <span className="hl-clip">
-                    <motion.span className="hl-word hl-repair" variants={hlWord} style={{ fontSize: `min(6.25rem, ${wordVw(l3.length, wf).toFixed(2)}vw)` }}>{l3}</motion.span>
-                  </span>
-                )}
-              </motion.span>
-            </h1>
-          </motion.div>
-
-          {/* 3D MODEL block — DESKTOP ONLY (mobile version lives in the CTA band) */}
-          {model && (
-            <motion.div className="hero-model-wrap hero-model hidden lg:block" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.9, delay: 0.3, ease: 'easeOut' }} aria-hidden>
-              <div className="hero-model-inner">
-                <LazyModel model={model} colors={site.theme.colors} />
-                <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-primary-500/35 via-primary-500/10 to-transparent blur-2xl pointer-events-none z-0" />
-                <CornerBrackets />
-                <motion.div initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.6, duration: 0.4 }} style={{ position: 'absolute', top: '0.85rem', left: '0.85rem' }} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-950/55 backdrop-blur-sm ring-1 ring-primary-300/30 text-primary-50 text-[10px] font-bold tracking-[0.2em] uppercase pointer-events-none z-20">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary-300 animate-pulse" />
-                  Live 3D
-                </motion.div>
-                <motion.div initial={{ opacity: 0, x: 6 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.7, duration: 0.4 }} style={{ position: 'absolute', top: '0.85rem', right: '0.85rem' }} className="text-primary-100/80 text-[10px] font-bold tracking-[0.22em] uppercase pointer-events-none z-20">
-                  · Interactive
-                </motion.div>
-                <div style={{ position: 'absolute', left: '50%', bottom: '1.25rem', transform: 'translateX(-50%)', zIndex: 20, pointerEvents: 'none' }}>
-                  <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.85, duration: 0.5 }}>
-                    <DragChip />
-                  </motion.div>
+          <div className="hero-model-wrap" aria-hidden>
+            <div className="hero-model" data-stage-box>
+              <div className="hero-floor" />
+              {m.model && (
+                <div className="hero-tag hidden lg:grid label text-white/55 !text-[10px]" style={{ left: '2%', top: '10%' }}>
+                  <b className="flex items-center gap-2 text-white font-semibold !tracking-[0.14em]"><i /> Interactive 3D</b>
+                  <span>48,000 points</span>
+                  <span>Follows your cursor</span>
                 </div>
-              </div>
-            </motion.div>
-          )}
+              )}
+            </div>
+          </div>
 
-          {/* CTAs block — subhead + buttons */}
-          <motion.div className="hero-rest hero-content" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55, delay: 0.35, ease: [0.2, 0.7, 0.2, 1] }}>
-            {h.tagline ? (
-              <motion.p className="hidden lg:block font-display text-white/85 text-[clamp(0.78rem,1.7vw,1.15rem)] tracking-[0.16em] mt-3 sm:mt-5 mb-4 sm:mb-6" initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.45 }}>
-                {h.tagline}
-              </motion.p>
-            ) : h.subheadline ? (
-              <motion.p className="hidden lg:block text-white/80 text-lg leading-relaxed max-w-xl mt-4 mb-6 [&_strong]:text-primary-200 [&_strong]:font-semibold" initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.45 }}>
-                <Rich text={h.subheadline} />
-              </motion.p>
-            ) : null}
-
+          <div className="hero-rest hero-content">
             {(h.subheadline || h.tagline) && (
-              <motion.p className="hero-subhead-m lg:hidden" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.95, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}>
+              <motion.p {...fade(0.55)} className="lede text-white/70 max-w-[34rem] mx-auto lg:mx-0 mt-2 lg:mt-7 [&_strong]:text-white [&_strong]:font-medium">
                 <Rich text={h.subheadline || h.tagline} />
               </motion.p>
             )}
-
-            <motion.div className="hero-cta-row flex flex-row gap-2.5 sm:gap-3" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55 }}>
-              {h.primaryCta && (
-                <motion.a href={h.primaryCta.href} className="btn-cta btn-cta-primary" whileTap={{ scale: 0.98 }}>{h.primaryCta.label}</motion.a>
-              )}
-              {h.secondaryCta && (
-                <motion.a href={h.secondaryCta.href} className="btn-cta btn-cta-ghost group" whileTap={{ scale: 0.98 }}>
-                  <span>{h.secondaryCta.label}</span>
-                  <ArrowRightIcon className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                </motion.a>
-              )}
+            <motion.div {...fade(0.7)} className="hero-cta-row flex flex-wrap gap-3 mt-7">
+              {h.primaryCta && <a href={h.primaryCta.href} className="btn-cta btn-cta-primary">{h.primaryCta.label}<Arrow /></a>}
+              {h.secondaryCta && <a href={h.secondaryCta.href} className="btn-cta btn-cta-ghost">{h.secondaryCta.label}</a>}
             </motion.div>
-          </motion.div>
+          </div>
 
-          {/* Stats block — only real numbers from the JSON */}
           {h.stats.length > 0 && (
-            <motion.div className="hero-stats hero-content" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }}>
-              <div className="mt-5 sm:mt-7 pt-4 sm:pt-5 border-t border-white/15 grid gap-x-3 sm:gap-x-5" style={{ gridTemplateColumns: `repeat(${h.stats.length}, minmax(0, 1fr))` }}>
+            <motion.div {...fade(0.85)} className="hero-stats hero-content w-full">
+              <div className="mt-6 lg:mt-10 pt-5 border-t grid gap-x-4" style={{ gridTemplateColumns: `repeat(${h.stats.length}, minmax(0, 1fr))`, borderColor: 'rgb(255 255 255 / .12)' }}>
                 {h.stats.map((stat) => (
-                  <div key={stat.label} className="flex flex-col">
-                    <span className="font-display text-white text-[clamp(1rem,2.8vw,1.85rem)] leading-none">{stat.value}</span>
-                    <span className="stat-label mt-1 text-[0.58rem] sm:text-[0.7rem]">{stat.label}</span>
+                  <div key={stat.label} className="flex flex-col gap-1.5">
+                    <span className="font-display text-white text-[clamp(1.35rem,2.4vw,2.1rem)] leading-none">{stat.value}</span>
+                    <span className="stat-label text-white !text-[9.5px] sm:!text-[10.5px]">{stat.label}</span>
                   </div>
                 ))}
               </div>
@@ -184,18 +87,14 @@ export default function Hero({ m }) {
         </div>
       </div>
 
-      {h.scrollCue && (
-        <a href="#after-hero" aria-label={`${h.scrollCue} — scroll down`} className="hero-scroll-cue lg:hidden">
-          <span className="hero-scroll-label">{h.scrollCue}</span>
-          <span className="hero-scroll-track" aria-hidden><span className="hero-scroll-dot" /></span>
-        </a>
-      )}
+      <a href="#after-hero" className={`scroll-cue label !text-[9.5px] ${h.stats.length ? '!hidden lg:!flex' : ''}`} aria-label={`${h.scrollCue || 'Scroll'} — scroll down`}>
+        <span>{h.scrollCue || 'Scroll'}</span><span aria-hidden />
+      </a>
     </section>
   )
 }
 
-/** Loads ONLY the clip for this screen (desktop or mobile) — phones never
- *  download the desktop video. The poster image shows until it plays. */
+/** Loads ONLY the clip for this screen (desktop or mobile) — phones never download the desktop video. */
 function HeroVideo({ bg }) {
   const [clip, setClip] = useState(null)
   useEffect(() => {
@@ -208,7 +107,7 @@ function HeroVideo({ bg }) {
   }, [bg])
   if (!clip) return null
   return (
-    <video key={clip.src} className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" autoPlay muted loop playsInline preload="auto" aria-hidden>
+    <video key={clip.src} className="absolute inset-0 w-full h-full object-cover pointer-events-none opacity-60" autoPlay muted loop playsInline preload="auto" aria-hidden>
       <source src={clip.src} type={clip.type} />
     </video>
   )

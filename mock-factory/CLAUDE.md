@@ -21,15 +21,18 @@ the code.
 - Muse operates this remotely, via GitHub only (`MUSE.md`). Any change to commands, file
   paths, check names or ops tasks must be reflected in `MUSE.md` and the README.
 
-## The template is Taylor's Collision, ported 1:1
-`src/components/tc/` is the live Taylor's homepage (`../src/app/page.tsx` and its components),
-converted to JSX with every hard-coded value read from the mock JSON. `src/app/globals.css`
-is Taylor's `globals.css` with sky-blue literals swapped for theme variables (`--p-50…950`,
-`--hero-bg`, `--deep-bg`); theme `sky-navy` reproduces it exactly. Keep markup and classes
-faithful to Taylor's — compare against https://www.taylorscollision.com at 390px and 1440px.
-Data flow: mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs`
-(assets) → `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json
-overrides), the same as the live site.
+## The template: Taylor's layout, elevated (Ju's call, 29 Nov 2026)
+`src/components/tc/` keeps the section structure of the live Taylor's homepage, restyled in
+the julienmcclanahan.com language (`/home/julien/apples/portfolio` is the reference): mono
+labels, an italic serif accent, pill buttons, word-mask reveals, tilt cards, Lenis smooth
+scroll, a dot+ring cursor. `src/components/stage/` is one fixed WebGL canvas: a dotted wave
+field + a point cloud that morphs per section (`data-stage="<form>" data-tone="dark|light"` on
+each section; `[data-stage-box]` pins a form to a box). Layering contract: section backgrounds
+(z auto) → `.stage` (z 1) → content (`.z-content`, z 2). Never give a section element a
+z-index, transform or opacity, or the canvas ends up above or below the wrong things.
+Logos are cleaned in `scripts/lib/logo.mjs` (background keyed out, luma measured). Data flow:
+mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs` (assets) →
+`SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json overrides).
 
 ## Starter, presets, placeholders
 `mocks/starter.json` is the template every mock is copied from (placeholders, live at /starter/).

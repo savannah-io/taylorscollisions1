@@ -87,9 +87,9 @@ export default function BookingCalendar({ booking, phone, businessName }) {
   const stepIndex = { date: 0, time: 1, details: 2, done: 3 }[step]
 
   return (
-    <div className="bg-white rounded-2xl shadow-[0_30px_60px_-30px_rgb(var(--p-600)/0.3)] ring-1 ring-primary-200/60 overflow-hidden">
+    <div className="card-light rounded-[1.6rem] overflow-hidden">
       {/* Header / progress */}
-      <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-primary-100/80 bg-gradient-to-br from-primary-50/70 to-white">
+      <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-primary-900/[0.06]">
         <div className="flex items-center gap-3">
           <span
             className="inline-flex items-center justify-center w-11 h-11 rounded-xl shrink-0"
@@ -98,7 +98,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
             <CalendarDaysIcon className="w-6 h-6 text-primary-500" />
           </span>
           <div className="min-w-0">
-            <h3 className="font-display tracking-[0.04em] uppercase text-primary-950 text-xl sm:text-2xl leading-none">
+            <h3 className="font-display text-primary-950 text-[1.5rem] sm:text-[1.7rem] leading-none">
               {booking.cardTitle}
             </h3>
             <p className="text-primary-700/70 text-[0.8rem] sm:text-sm mt-1">
@@ -136,7 +136,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                 >
                   <ArrowLeftIcon className="w-4 h-4" />
                 </button>
-                <span className="font-display tracking-[0.05em] uppercase text-primary-950 text-lg">
+                <span className="font-display text-primary-950 text-[1.3rem]">
                   {MONTHS[viewMonth.getMonth()]} {viewMonth.getFullYear()}
                 </span>
                 <button
@@ -151,7 +151,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
               </div>
               <div className="grid grid-cols-7 gap-1 mb-1.5">
                 {WEEKDAYS.map((d, i) => (
-                  <span key={i} className="text-center text-[0.62rem] font-semibold tracking-[0.12em] text-primary-400 uppercase py-1">
+                  <span key={i} className="text-center label !text-[10px] text-primary-900/40 py-1">
                     {d}
                   </span>
                 ))}
@@ -171,7 +171,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                       aria-pressed={!!selected}
                       onClick={() => { setDate(d); setTime(null); setStep('time') }}
                       className={[
-                        'aspect-square rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500',
+                        'aspect-square rounded-full text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500',
                         selected ? 'bg-primary-500 text-white shadow-[0_8px_20px_-8px_rgb(var(--p-500)/0.7)]'
                           : disabled ? 'text-primary-200 cursor-not-allowed line-through decoration-1'
                           : 'text-primary-900 hover:bg-primary-50',
@@ -205,7 +205,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
               <div className="space-y-5" role="radiogroup" aria-label="Available times">
                 {SLOTS.map((group) => (
                   <div key={group.period}>
-                    <p className="text-[0.68rem] font-semibold tracking-[0.16em] text-primary-400 uppercase mb-2">
+                    <p className="label !text-[10px] text-primary-900/45 mb-2">
                       {group.period}
                     </p>
                     <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
@@ -219,7 +219,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                             aria-checked={selected}
                             onClick={() => { setTime(t); setStep('details') }}
                             className={[
-                              'py-2.5 rounded-lg text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500',
+                              'py-2.5 rounded-full text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500',
                               selected ? 'bg-primary-500 text-white shadow-[0_8px_20px_-8px_rgb(var(--p-500)/0.7)]'
                                 : 'bg-primary-50 text-primary-800 hover:bg-primary-100 ring-1 ring-primary-100',
                             ].join(' ')}
@@ -255,59 +255,59 @@ export default function BookingCalendar({ booking, phone, businessName }) {
                 onSubmit={(e) => { e.preventDefault(); submit() }}
               >
                 <div>
-                  <label htmlFor={`${formId}-name`} className="block text-[0.72rem] font-semibold tracking-[0.1em] uppercase text-primary-500 mb-1.5">
+                  <label htmlFor={`${formId}-name`} className="block label !text-[10px] text-primary-900/55 mb-2">
                     Your name <span className="text-primary-400">*</span>
                   </label>
                   <input
                     id={`${formId}-name`} required value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white ring-1 ring-primary-200 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="Jane Doe"
                   />
                 </div>
                 <div>
-                  <label htmlFor={`${formId}-email`} className="block text-[0.72rem] font-semibold tracking-[0.1em] uppercase text-primary-500 mb-1.5">
+                  <label htmlFor={`${formId}-email`} className="block label !text-[10px] text-primary-900/55 mb-2">
                     Email <span className="text-primary-400">*</span>
                   </label>
                   <input
                     id={`${formId}-email`} required type="email" inputMode="email" value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white ring-1 ring-primary-200 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="jane@email.com"
                   />
                 </div>
                 <div>
-                  <label htmlFor={`${formId}-phone`} className="block text-[0.72rem] font-semibold tracking-[0.1em] uppercase text-primary-500 mb-1.5">
+                  <label htmlFor={`${formId}-phone`} className="block label !text-[10px] text-primary-900/55 mb-2">
                     Phone <span className="text-primary-400">*</span>
                   </label>
                   <input
                     id={`${formId}-phone`} required inputMode="tel" value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: formatPhone(e.target.value) })}
-                    className="w-full px-4 py-3 rounded-xl bg-white ring-1 ring-primary-200 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                     placeholder="(555) 123-4567"
                   />
                 </div>
                 {booking.extraField && (
                   <div>
-                    <label htmlFor={`${formId}-vehicle`} className="block text-[0.72rem] font-semibold tracking-[0.1em] uppercase text-primary-500 mb-1.5">
+                    <label htmlFor={`${formId}-vehicle`} className="block label !text-[10px] text-primary-900/55 mb-2">
                       {booking.extraField.label}
                     </label>
                     <input
                       id={`${formId}-vehicle`} value={form.vehicle}
                       onChange={(e) => setForm({ ...form, vehicle: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-white ring-1 ring-primary-200 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
+                      className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 transition-shadow"
                       placeholder={booking.extraField.placeholder}
                     />
                   </div>
                 )}
                 <div>
-                  <label htmlFor={`${formId}-notes`} className="block text-[0.72rem] font-semibold tracking-[0.1em] uppercase text-primary-500 mb-1.5">
+                  <label htmlFor={`${formId}-notes`} className="block label !text-[10px] text-primary-900/55 mb-2">
                     {booking.notesField.label}
                   </label>
                   <textarea
                     id={`${formId}-notes`} rows={2} value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-white ring-1 ring-primary-200 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 resize-none transition-shadow"
+                    className="w-full px-4 py-3 rounded-xl bg-white/80 ring-1 ring-primary-900/10 focus:ring-2 focus:ring-primary-500 focus:outline-none text-primary-900 placeholder:text-primary-300 resize-none transition-shadow"
                     placeholder={booking.notesField.placeholder}
                   />
                 </div>
@@ -343,7 +343,7 @@ export default function BookingCalendar({ booking, phone, businessName }) {
               >
                 <CheckCircleIcon className="w-9 h-9 text-primary-500" />
               </motion.span>
-              <h3 className="font-display tracking-[0.04em] uppercase text-primary-950 text-2xl mb-2">
+              <h3 className="font-display text-primary-950 text-[1.8rem] mb-3">
                 This is a mock concept
               </h3>
               <p className="text-primary-900/70 text-sm sm:text-base max-w-sm mx-auto mb-1">

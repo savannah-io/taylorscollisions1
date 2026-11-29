@@ -1,26 +1,295 @@
 {
-  "_howToUse": "A mock picks its fonts with \"fonts\": { \"display\": \"<display font>\", \"body\": \"<body font>\" }. display = the big uppercase headings (Taylor's uses Bebas Neue). body = paragraphs, buttons, labels (Taylor's uses Inter). Only the names listed below work (they're self-hosted — no Google Fonts calls). Leaving \"fonts\" out = Bebas Neue + Inter, exactly like Taylor's. widthFactor is technical (how wide the letters are — used to size headlines so they always fit on a phone); don't change it.",
-  "defaults": { "display": "Bebas Neue", "body": "Inter" },
+  "_howToUse": "A mock picks fonts with \"fonts\": { \"display\": \"<display font>\", \"body\": \"<body font>\", \"accent\": \"<accent font>\" }. display = the big headings. body = paragraphs, buttons. accent = the italic serif used for the highlighted line of a heading (hero line 3, the second line of section titles, and any *word* wrapped in asterisks); \"accent\": false turns it off. Leaving \"fonts\" out = Bricolage Grotesque + Instrument Sans + Instrument Serif italic (modern, elegant — fits anything). case: upper = the font is shown in capitals (condensed fonts), normal = shown as typed. Only the names below work (self-hosted, no Google Fonts calls). widthFactor is technical; don't change it.",
+  "defaults": {
+    "display": "Bricolage Grotesque",
+    "body": "Instrument Sans",
+    "accent": "Instrument Serif",
+    "mono": "Geist Mono"
+  },
   "display": {
-    "Bebas Neue":        { "package": "@fontsource/bebas-neue",        "id": "bebas-neue",        "weights": [400], "weight": 400, "fallback": "Impact, ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.40, "style": "tall condensed — Taylor's" },
-    "Anton":             { "package": "@fontsource/anton",             "id": "anton",             "weights": [400], "weight": 400, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.47, "style": "heavy condensed — bold, loud" },
-    "Oswald":            { "package": "@fontsource/oswald",            "id": "oswald",            "weights": [600, 700], "weight": 700, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.50, "style": "condensed — clean, sporty" },
-    "Barlow Condensed":  { "package": "@fontsource/barlow-condensed",  "id": "barlow-condensed",  "weights": [700, 800], "weight": 800, "fallback": "Impact, ui-sans-serif, sans-serif", "widthFactor": 0.46, "style": "condensed — industrial, trades" },
-    "Archivo Black":     { "package": "@fontsource/archivo-black",     "id": "archivo-black",     "weights": [400], "weight": 400, "fallback": "Arial Black, ui-sans-serif, sans-serif", "widthFactor": 0.80, "style": "wide heavy — retail, streetwear" },
-    "Montserrat":        { "package": "@fontsource/montserrat",        "id": "montserrat",        "weights": [800], "weight": 800, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.78, "style": "geometric bold — modern, friendly" },
-    "Poppins":           { "package": "@fontsource/poppins",           "id": "poppins",           "weights": [700], "weight": 700, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.74, "style": "rounded geometric — salons, cafés" },
-    "Righteous":         { "package": "@fontsource/righteous",         "id": "righteous",         "weights": [400], "weight": 400, "fallback": "ui-sans-serif, system-ui, sans-serif", "widthFactor": 0.66, "style": "retro rounded — diners, lounges, fun" },
-    "Playfair Display":  { "package": "@fontsource/playfair-display",  "id": "playfair-display",  "weights": [700, 800], "weight": 700, "fallback": "Georgia, serif", "widthFactor": 0.72, "style": "elegant serif — restaurants, boutiques, beauty" },
-    "DM Serif Display":  { "package": "@fontsource/dm-serif-display",  "id": "dm-serif-display",  "weights": [400], "weight": 400, "fallback": "Georgia, serif", "widthFactor": 0.66, "style": "classic serif — spas, florists, upscale" }
+    "Bricolage Grotesque": {
+      "package": "@fontsource-variable/bricolage-grotesque",
+      "id": "bricolage-grotesque",
+      "variable": true,
+      "weight": 700,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.58,
+      "case": "normal",
+      "style": "modern grotesk — the default; elegant and techy, fits any trade"
+    },
+    "Bebas Neue": {
+      "package": "@fontsource/bebas-neue",
+      "id": "bebas-neue",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "Impact, ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.4,
+      "style": "tall condensed — Taylor's",
+      "case": "upper"
+    },
+    "Anton": {
+      "package": "@fontsource/anton",
+      "id": "anton",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "Impact, ui-sans-serif, sans-serif",
+      "widthFactor": 0.47,
+      "style": "heavy condensed — bold, loud",
+      "case": "upper"
+    },
+    "Oswald": {
+      "package": "@fontsource/oswald",
+      "id": "oswald",
+      "weights": [
+        600,
+        700
+      ],
+      "weight": 700,
+      "fallback": "Impact, ui-sans-serif, sans-serif",
+      "widthFactor": 0.5,
+      "style": "condensed — clean, sporty",
+      "case": "upper"
+    },
+    "Barlow Condensed": {
+      "package": "@fontsource/barlow-condensed",
+      "id": "barlow-condensed",
+      "weights": [
+        700,
+        800
+      ],
+      "weight": 800,
+      "fallback": "Impact, ui-sans-serif, sans-serif",
+      "widthFactor": 0.46,
+      "style": "condensed — industrial, trades",
+      "case": "upper"
+    },
+    "Archivo Black": {
+      "package": "@fontsource/archivo-black",
+      "id": "archivo-black",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "Arial Black, ui-sans-serif, sans-serif",
+      "widthFactor": 0.8,
+      "style": "wide heavy — retail, streetwear",
+      "case": "upper"
+    },
+    "Montserrat": {
+      "package": "@fontsource/montserrat",
+      "id": "montserrat",
+      "weights": [
+        800
+      ],
+      "weight": 800,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.78,
+      "style": "geometric bold — modern, friendly",
+      "case": "normal"
+    },
+    "Poppins": {
+      "package": "@fontsource/poppins",
+      "id": "poppins",
+      "weights": [
+        700
+      ],
+      "weight": 700,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.74,
+      "style": "rounded geometric — salons, cafés",
+      "case": "normal"
+    },
+    "Righteous": {
+      "package": "@fontsource/righteous",
+      "id": "righteous",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.66,
+      "style": "retro rounded — diners, lounges, fun",
+      "case": "normal"
+    },
+    "Playfair Display": {
+      "package": "@fontsource/playfair-display",
+      "id": "playfair-display",
+      "weights": [
+        700,
+        800
+      ],
+      "weight": 700,
+      "fallback": "Georgia, serif",
+      "widthFactor": 0.72,
+      "style": "elegant serif — restaurants, boutiques, beauty",
+      "case": "normal"
+    },
+    "DM Serif Display": {
+      "package": "@fontsource/dm-serif-display",
+      "id": "dm-serif-display",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "Georgia, serif",
+      "widthFactor": 0.66,
+      "style": "classic serif — spas, florists, upscale",
+      "case": "normal"
+    }
   },
   "body": {
-    "Inter":     { "package": "@fontsource-variable/inter", "id": "inter", "variable": true, "fallback": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif", "style": "neutral — Taylor's" },
-    "DM Sans":   { "package": "@fontsource/dm-sans",   "id": "dm-sans",   "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "soft modern" },
-    "Montserrat":{ "package": "@fontsource/montserrat","id": "montserrat","weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "geometric" },
-    "Poppins":   { "package": "@fontsource/poppins",   "id": "poppins",   "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "rounded, friendly" },
-    "Lato":      { "package": "@fontsource/lato",      "id": "lato",      "weights": [400, 700, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "warm classic" },
-    "Nunito":    { "package": "@fontsource/nunito",    "id": "nunito",    "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "round, soft" },
-    "Open Sans": { "package": "@fontsource/open-sans", "id": "open-sans", "weights": [400, 500, 600, 700, 800], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "plain, very readable" },
-    "Roboto":    { "package": "@fontsource/roboto",    "id": "roboto",    "weights": [400, 500, 600, 700, 800, 900], "fallback": "ui-sans-serif, system-ui, sans-serif", "style": "neutral, techy" }
+    "Instrument Sans": {
+      "package": "@fontsource-variable/instrument-sans",
+      "id": "instrument-sans",
+      "variable": true,
+      "fallback": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+      "style": "clean modern — the default"
+    },
+    "Inter": {
+      "package": "@fontsource-variable/inter",
+      "id": "inter",
+      "variable": true,
+      "fallback": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+      "style": "neutral — Taylor's"
+    },
+    "DM Sans": {
+      "package": "@fontsource/dm-sans",
+      "id": "dm-sans",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "soft modern"
+    },
+    "Montserrat": {
+      "package": "@fontsource/montserrat",
+      "id": "montserrat",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "geometric"
+    },
+    "Poppins": {
+      "package": "@fontsource/poppins",
+      "id": "poppins",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "rounded, friendly"
+    },
+    "Lato": {
+      "package": "@fontsource/lato",
+      "id": "lato",
+      "weights": [
+        400,
+        700,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "warm classic"
+    },
+    "Nunito": {
+      "package": "@fontsource/nunito",
+      "id": "nunito",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "round, soft"
+    },
+    "Open Sans": {
+      "package": "@fontsource/open-sans",
+      "id": "open-sans",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "plain, very readable"
+    },
+    "Roboto": {
+      "package": "@fontsource/roboto",
+      "id": "roboto",
+      "weights": [
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "style": "neutral, techy"
+    }
+  },
+  "accent": {
+    "Instrument Serif": {
+      "package": "@fontsource/instrument-serif",
+      "id": "instrument-serif",
+      "weights": [
+        400
+      ],
+      "italic": true,
+      "fallback": "Georgia, serif",
+      "style": "editorial italic serif — the default"
+    },
+    "Playfair Display": {
+      "package": "@fontsource/playfair-display",
+      "id": "playfair-display",
+      "weights": [
+        400
+      ],
+      "italic": true,
+      "fallback": "Georgia, serif",
+      "style": "high-contrast italic — upscale, beauty"
+    },
+    "DM Serif Display": {
+      "package": "@fontsource/dm-serif-display",
+      "id": "dm-serif-display",
+      "weights": [
+        400
+      ],
+      "italic": true,
+      "fallback": "Georgia, serif",
+      "style": "soft classic italic"
+    }
+  },
+  "mono": {
+    "Geist Mono": {
+      "package": "@fontsource-variable/geist-mono",
+      "id": "geist-mono",
+      "variable": true,
+      "fallback": "ui-monospace, SFMono-Regular, Menlo, monospace",
+      "style": "labels, eyebrows, nav (fixed)"
+    }
   }
 }

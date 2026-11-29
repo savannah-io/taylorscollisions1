@@ -1,9 +1,12 @@
 'use client'
-/** Ported from Taylor's Footer.tsx. The mock line replaces Privacy/Terms in the bottom bar. */
-import { MapPinIcon, PhoneIcon, EnvelopeIcon, ClockIcon, ArrowRightIcon, LinkIcon } from '@heroicons/react/24/outline'
+/**
+ * Footer: a closing call to action, the business name spelled in dots by the stage (an outline
+ * sits underneath), then contact details, hours and links. The mock line is hard-coded.
+ */
+import { motion } from 'framer-motion'
 import { MOCK_FOOTER_LINE } from '@/lib/constants'
 import { mapsHref } from '@/lib/format'
-import { Logo } from './Header'
+import { Logo, Title, Arrow } from './ui'
 
 const SOCIAL_ICONS = {
   facebook: <path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.378 14.192 5 15.115 5H18V0h-3.808C10.596 0 9 1.583 9 4.615V8z" />,
@@ -13,146 +16,105 @@ const SOCIAL_ICONS = {
   tiktok: <path d="M19.6 6.7a5 5 0 0 1-3.9-4.4V2h-3.4v13.4a2.9 2.9 0 1 1-2-2.7V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a8.3 8.3 0 0 0 3.9 1.3V6.6z" />,
   youtube: <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />,
 }
+const LinkGlyph = () => <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
 
-const FooterHeading = ({ children }) => (
-  <h3 className="font-display tracking-[0.18em] uppercase text-[0.8rem] text-primary-600 mb-5 flex items-center gap-2">
-    <span className="block w-6 h-px bg-primary-400/70" />
+const Col = ({ title, children, className = '' }) => (
+  <div className={className}>
+    <p className="label text-primary-300/90 mb-5">{title}</p>
     {children}
-  </h3>
+  </div>
 )
-const iconRing = 'inline-flex w-7 h-7 rounded-full bg-primary-50 ring-1 ring-primary-200 items-center justify-center shrink-0 group-hover:bg-primary-500 group-hover:ring-primary-500 group-hover:text-white transition-colors'
 
 export default function Footer({ m }) {
   const { site, phone, email, address } = m
   const f = site.footer
+  const wf = (site.fonts.display.widthFactor || 0.5) * (site.fonts.display.upper ? 1 : 0.86)
+  const name = m.businessName
+  const markSize = `min(${Math.min(17, 92 / (name.length * wf)).toFixed(2)}vw, ${Math.floor(Math.min(240, 1200 / (name.length * wf)))}px)`
+  const links = [...(site.navCta ? [site.navCta] : []), ...site.nav.filter((n) => n.href !== '#top' && n.href !== site.navCta?.href)]
+
   return (
-    <footer id="contact" className="relative w-full bg-white text-primary-950 overflow-hidden">
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute -top-32 -right-32 w-[520px] h-[520px] bg-primary-200/30 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -left-32 w-[520px] h-[520px] bg-primary-100/40 rounded-full blur-3xl" />
-      </div>
-
-      <div className="relative bg-gradient-to-r from-primary-500 via-primary-400 to-primary-500">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-5 py-8">
-            <div className="text-center md:text-left">
-              <p className="font-display tracking-[0.18em] uppercase text-[0.7rem] text-white/85">{f.kicker}</p>
-              <p className="font-display text-white text-[clamp(1.4rem,3vw,2.1rem)] leading-tight tracking-wide mt-1">{f.title}</p>
-            </div>
-            {f.button && (
-              <a href={f.button.href} className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md font-display tracking-[0.14em] uppercase text-[0.92rem] bg-white text-primary-700 hover:bg-primary-50 transition-colors shadow-[0_18px_36px_-12px_rgb(var(--p-600)/0.45)] whitespace-nowrap">
-                {f.button.label}
-                <ArrowRightIcon className="w-4 h-4" />
-              </a>
-            )}
+    <footer id="contact" className="relative w-full overflow-hidden sec-footer" data-stage="text" data-tone="dark">
+      <div className="absolute inset-x-0 top-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgb(var(--p-300) / .45), transparent)' }} />
+      <div className="container z-content pt-24 sm:pt-32">
+        {/* closing call to action */}
+        <div className="grid lg:grid-cols-12 gap-8 items-end">
+          <div className="lg:col-span-8">
+            {f.kicker && <p className="eyebrow text-primary-200 mb-6">{f.kicker}</p>}
+            <Title lines={[f.title]} accent={Boolean(site.fonts.accent)} hlClass="text-primary-300" className="font-display text-white h-sub" />
           </div>
+          <motion.div className="lg:col-span-4 flex flex-wrap lg:justify-end gap-3" initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2, duration: 0.8 }}>
+            {f.button && <a href={f.button.href} className="btn-cta btn-cta-primary">{f.button.label}<Arrow /></a>}
+            {phone && <a href={`tel:${phone.tel}`} className="btn-cta btn-cta-ghost">{phone.display}</a>}
+          </motion.div>
         </div>
-      </div>
 
-      <div className="relative container mx-auto px-4 pt-14 pb-10">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12">
-          <div className="md:col-span-4">
-            <div className="mb-5"><Logo site={site} businessName={m.businessName} className="w-[230px] max-h-20" large /></div>
-            {f.about && <p className="text-primary-900/75 leading-relaxed text-[15px] mb-6 max-w-sm">{f.about}</p>}
+        {/* the name, in dots */}
+        <div className="footer-mark my-14 sm:my-20" aria-hidden style={{ height: `calc(${markSize} * 1.15)` }}>
+          <span className="footer-mark-text font-display inline-block" data-stage-box style={{ fontSize: markSize }}>{name}</span>
+        </div>
+
+        <div className="grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-12 pt-12 border-t border-white/10">
+          <div className="col-span-2 md:col-span-4">
+            <div className="h-10 md:h-11 mb-6 flex items-center max-w-[260px]"><Logo site={site} name={name} surface="dark" className="h-full" /></div>
+            {f.about && <p className="text-white/60 leading-relaxed text-[0.95rem] max-w-sm mb-6">{f.about}</p>}
             {site.social.length > 0 && (
               <div className="flex items-center gap-2">
                 {site.social.map(({ network, href }) => (
-                  <a key={network} href={href} target="_blank" rel="noopener noreferrer" aria-label={network} className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-50 hover:bg-primary-500 text-primary-600 hover:text-white ring-1 ring-primary-200 hover:ring-primary-500 transition-all duration-200">
-                    {SOCIAL_ICONS[network] ? <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">{SOCIAL_ICONS[network]}</svg> : <LinkIcon className="w-4 h-4" />}
+                  <a key={network} href={href} target="_blank" rel="noopener noreferrer" aria-label={network} data-magnetic
+                    className="w-10 h-10 grid place-items-center rounded-full text-white/80 hover:text-primary-950 hover:bg-white transition-colors duration-300" style={{ border: '1px solid rgb(255 255 255 / .16)' }}>
+                    {SOCIAL_ICONS[network] ? <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">{SOCIAL_ICONS[network]}</svg> : <LinkGlyph />}
                   </a>
                 ))}
               </div>
             )}
           </div>
 
-          <div className="md:col-span-2">
-            <FooterHeading>Explore</FooterHeading>
-            <ul className="space-y-2.5">
-              {[...(site.navCta ? [site.navCta] : []), ...site.nav.filter((n) => n.href !== '#top')].map((l) => (
-                <li key={l.label}>
-                  <a href={l.href} className="group inline-flex items-center gap-1.5 text-primary-900/85 hover:text-primary-600 transition-colors text-[15px]">
-                    <span className="block w-0 group-hover:w-2 h-px bg-primary-500 transition-all duration-200" />
-                    {l.label}
-                  </a>
-                </li>
-              ))}
+          <Col title="Explore" className="md:col-span-2">
+            <ul className="space-y-3">
+              {links.map((l) => <li key={l.label}><a href={l.href} className="link-u text-white/75 hover:text-white transition-colors text-[0.95rem]">{l.label}</a></li>)}
             </ul>
-          </div>
+          </Col>
 
-          <div className="md:col-span-3">
-            <FooterHeading>Visit</FooterHeading>
-            <ul className="space-y-3.5">
-              {address && (
-                <li>
-                  <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="group flex items-start gap-3 text-primary-900/85 hover:text-primary-600 transition-colors">
-                    <span className={`mt-0.5 ${iconRing}`}><MapPinIcon className="w-3.5 h-3.5" /></span>
-                    <span className="text-[15px] leading-snug">{site.addressLines[0]}{site.addressLines[1] && (<><br />{site.addressLines[1]}</>)}</span>
-                  </a>
-                </li>
-              )}
-              {!address && (
-                <li className="flex items-start gap-3 text-primary-900/85">
-                  <span className={`mt-0.5 ${iconRing}`}><MapPinIcon className="w-3.5 h-3.5" /></span>
-                  <span className="text-[15px] leading-snug">{m.town}</span>
-                </li>
-              )}
-              {phone && (
-                <li>
-                  <a href={`tel:${phone.tel}`} className="group flex items-center gap-3 text-primary-900/85 hover:text-primary-600 transition-colors">
-                    <span className={iconRing}><PhoneIcon className="w-3.5 h-3.5" /></span>
-                    <span className="font-semibold text-[15px]">{phone.display}</span>
-                  </a>
-                </li>
-              )}
-              {email && (
-                <li>
-                  <a href={`mailto:${email}`} className="group flex items-center gap-3 text-primary-900/85 hover:text-primary-600 transition-colors">
-                    <span className={iconRing}><EnvelopeIcon className="w-3.5 h-3.5" /></span>
-                    <span className="text-[15px] break-all">{email}</span>
-                  </a>
-                </li>
-              )}
+          <Col title="Visit" className="md:col-span-3">
+            <ul className="space-y-3 text-[0.95rem]">
+              <li>
+                {address
+                  ? <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="text-white/75 hover:text-white transition-colors leading-snug block">{site.addressLines[0]}{site.addressLines[1] && (<><br />{site.addressLines[1]}</>)}</a>
+                  : <span className="text-white/75">{m.town}</span>}
+              </li>
+              {phone && <li><a href={`tel:${phone.tel}`} className="link-u text-white font-medium">{phone.display}</a></li>}
+              {email && <li><a href={`mailto:${email}`} className="link-u text-white/75 hover:text-white break-all">{email}</a></li>}
             </ul>
-          </div>
+          </Col>
 
-          <div className="md:col-span-3">
-            <FooterHeading>Hours</FooterHeading>
-            <div className="rounded-xl bg-primary-50/70 ring-1 ring-primary-100 px-4 py-3.5 mb-4">
-              <div className="flex items-center gap-2 mb-2.5">
-                <ClockIcon className="w-4 h-4 text-primary-600" />
-                <span className="text-xs font-semibold tracking-wider uppercase text-primary-700">Schedule</span>
-              </div>
-              <div className="space-y-1.5">
-                {site.hoursRows.length ? site.hoursRows.map((row, i) => (
-                  <div key={i} className={`flex justify-between items-center gap-3 text-[14px] ${i ? 'pt-1.5 border-t border-primary-200/60' : ''}`}>
-                    {row.days && <span className="text-primary-900/80">{row.days}</span>}
-                    <span className={row.closed ? 'text-primary-500 font-medium' : 'text-primary-700 font-semibold'}>{row.time}</span>
+          <Col title="Hours" className="col-span-2 md:col-span-3">
+            {site.hoursRows.length ? (
+              <dl className="text-[0.92rem]">
+                {site.hoursRows.map((row, i) => (
+                  <div key={i} className="flex justify-between gap-4 py-2 border-b border-white/[0.07] last:border-0">
+                    {row.days && <dt className="text-white/60">{row.days}</dt>}
+                    <dd className={row.closed ? 'text-white/40' : 'text-white'}>{row.time}</dd>
                   </div>
-                )) : (
-                  <div className="text-[14px] text-primary-900/70">{phone ? 'Call for hours' : 'Get in touch for hours'}</div>
-                )}
-              </div>
-            </div>
-            {f.extraLink && (
-              <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-primary-50 hover:bg-primary-500 text-primary-700 hover:text-white ring-1 ring-primary-200 hover:ring-primary-500 transition-all duration-200 text-sm font-semibold tracking-wide">
-                {f.extraLink.label}
-              </a>
+                ))}
+              </dl>
+            ) : (
+              <p className="text-white/60 text-[0.95rem]">{phone ? 'Call for hours' : 'Get in touch for hours'}</p>
             )}
-          </div>
+            {f.extraLink && <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex link-u label text-primary-200">{f.extraLink.label}<Arrow className="w-3.5 h-3.5" /></a>}
+          </Col>
         </div>
 
-        <div className="mt-14 pt-7 border-t border-primary-100">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-3">
-            <p className="text-primary-900/55 text-[13px]">© {new Date().getFullYear()} {m.businessName} · All rights reserved</p>
-            <p className="inline-flex items-center gap-2 rounded-full bg-primary-50 ring-1 ring-primary-200 px-3.5 py-1.5 text-[12.5px] font-semibold text-primary-800" data-mock-line>
-              <span className="w-1.5 h-1.5 rounded-full bg-primary-500" aria-hidden />
-              <span>{MOCK_FOOTER_LINE}</span>
-            </p>
-          </div>
-          {m.model?.attributionRequired && (
-            <p className="mt-4 text-center md:text-left text-primary-900/45 text-[11.5px] leading-relaxed" data-credits>3D model: {m.model.attributionText}</p>
-          )}
+        <div className="mt-16 py-7 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="label text-white/40 !text-[10px]">© {new Date().getFullYear()} {name}</p>
+          <p className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[12.5px] text-white/85" style={{ border: '1px solid rgb(255 255 255 / .14)', background: 'rgb(255 255 255 / .04)' }} data-mock-line>
+            <span className="w-1.5 h-1.5 rounded-full bg-primary-300" aria-hidden />
+            <span>{MOCK_FOOTER_LINE}</span>
+          </p>
         </div>
+        {m.model?.attributionRequired && (
+          <p className="pb-8 text-center md:text-left text-white/30 text-[11px] leading-relaxed" data-credits>3D model: {m.model.attributionText}</p>
+        )}
       </div>
     </footer>
   )

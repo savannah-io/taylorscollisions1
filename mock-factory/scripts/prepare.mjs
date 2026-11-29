@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url'
 import { execSync } from 'node:child_process'
 import sharp from 'sharp'
 import { loadAll, formatReport } from './lib/validate.mjs'
+import { processLogo } from './lib/logo.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const PUBLIC = path.join(ROOT, 'public')
@@ -68,10 +69,15 @@ async function processAssets(slug, a, warnings) {
     fs.copyFileSync(src, path.join(d(), name))
     out.hero[key] = { src: `/${slug}/${name}`, type: ext === '.webm' ? 'video/webm' : 'video/mp4' }
   }
-  // Logo — screenshots get their plain border trimmed automatically.
+  // Logo — a screenshot's background is keyed out so it blends in (scripts/lib/logo.mjs);
+  // busy backgrounds are kept and shown as a badge.
   if (a.logo) {
-    if (path.extname(a.logo).toLowerCase() === '.svg') { fs.copyFileSync(a.logo, path.join(d(), 'logo.svg')); out.logo = { src: `/${slug}/logo.svg`, width: 496, height: 111 } }
-    else { const i = await webp(a.logo, path.join(d(), 'logo.webp'), { height: 240, quality: 92, trim: true }); out.logo = { src: `/${slug}/logo.webp`, ...i } }
+    if (path.extname(a.logo).toLowerCase() === '.svg') { fs.copyFileSync(a.logo, path.join(d(), 'logo.svg')); out.logo = { src: `/${slug}/logo.svg`, width: 496, height: 111, mode: 'alpha', luma: 0.4 } }
+    else {
+      const i = await processLogo(a.logo, path.join(d(), 'logo.webp'))
+      out.logo = { src: `/${slug}/logo.webp`, ...i }
+      if (i.mode === 'badge') warnings.push({ field: 'logo', message: 'The logo sits on a busy background that could not be removed cleanly, so it is shown as a framed badge. A version on a plain background (or a transparent PNG) blends in better.' })
+    }
   }
   for (const [n, c] of a.certifications.entries()) {
     const i = await webp(c.abs, path.join(d(), `cert-${n + 1}.webp`), { height: 200, quality: 88 })
@@ -91,19 +97,21 @@ async function processAssets(slug, a, warnings) {
 /** Copy only the font files a mock uses; return its @font-face CSS. */
 function fontFaces(fontSpecs, copied) {
   const css = []
-  const face = (family, file, weight) => `@font-face{font-family:"${family}";font-style:normal;font-display:swap;font-weight:${weight};src:url(/_fonts/${file}) format("woff2");}`
-  for (const role of ['display', 'body']) {
+  const face = (family, file, weight, style) => `@font-face{font-family:"${family}";font-style:${style};font-display:swap;font-weight:${weight};src:url(/_fonts/${file}) format("woff2");}`
+  for (const role of ['display', 'body', 'accent', 'mono']) {
     const f = fontSpecs[role]
+    if (!f) continue
     const pkgDir = path.join(ROOT, 'node_modules', f.package, 'files')
+    const style = f.italic ? 'italic' : 'normal'
     if (f.variable) {
-      const file = `${f.id}-latin-wght-normal.woff2`
+      const file = `${f.id}-latin-wght-${style}.woff2`
       if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
-      css.push(face(f.name, file, '100 900'))
+      css.push(face(f.name, file, '100 900', style))
     } else {
       for (const w of f.weights) {
-        const file = `${f.id}-latin-${w}-normal.woff2`
+        const file = `${f.id}-latin-${w}-${style}.woff2`
         if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
-        css.push(face(f.name, file, w))
+        css.push(face(f.name, file, w, style))
       }
     }
   }

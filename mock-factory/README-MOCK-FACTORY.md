@@ -196,21 +196,24 @@ every build; they're previews, not files.
 
 ## 5. What a mock page contains
 
-Taylor's homepage, top to bottom:
+Taylor's homepage layout, elevated with a 3D stage (the julienmcclanahan.com language),
+top to bottom:
 
-1. Top announcement bar
-2. Header (logo + menu + button)
-3. Hero: image/video background, 3-line headline, buttons, stats, desktop 3D tile
-4. Bright CTA band with the phone 3D tile
-5. Dark "how it works" (if given)
-6. **Demo** booking calendar
-7. Guarantee badges + certifications (if given)
-8. Services bento grid
-9. Reviews (if real)
-10. White footer with the mandatory mock line
+1. Info strip (desktop) + floating glass nav; the logo's background is removed automatically
+2. Hero: 3-line headline (italic accent line), buttons, stats, and the business's 3D model as a
+   cloud of dots (image/video background optional)
+3. CTA band with a ring of dots orbiting the title
+4. Dark "how it works" with a helix (if given)
+5. **Demo** booking calendar beside a calendar drawn in dots
+6. Guarantee badges + certifications (if given)
+7. Services: tilt cards in a bento grid, lattice of dots
+8. Gallery (their own photos), rippling dot sheet
+9. Reviews (if real), star of dots
+10. Footer: closing CTA, their name spelled in dots, details + the mandatory mock line
 
-Sections can be reordered or hidden with `sections`. Cursor halo, sparks and ambient
-particles are switched with `effects`.
+Behind everything: one fixed WebGL canvas (`src/components/stage/`) with a dotted wave field
+and the point cloud that re-forms per section. Sections can be reordered or hidden with
+`sections`; the dots, waves, smooth scroll, grain and cursor ring are switched with `effects`.
 
 ---
 
@@ -315,11 +318,10 @@ SKETCHFAB_API_TOKEN=<token> npm run stockpile:fetch
 `stockpile:add` reads the licence from the Sketchfab API and **refuses** anything that
 isn't a free download under CC0, CC-BY or Free Standard. It writes the attribution text for you.
 
-**The 3D viewer** is the Taylor's homepage viewer (`HeroCarModel.tsx`) reused as-is: same
-camera, drag-to-rotate with touch, auto-rotate that pauses while dragging, float, and
-contact shadow. The one change: lighting uses built-in light panels instead of the
-original's third-party HDR download, so mocks make no outside calls. It loads only when a
-mock has a model, and only once it scrolls near the screen.
+**The 3D model** is drawn by the stage as a point cloud: `src/components/stage/modelPoints.js`
+loads the stockpile GLB (meshopt-compressed, decoded locally) and spreads 48,000 dots (16,000
+on phones) over its surface, with normals for stipple shading. It turns slowly, follows the
+cursor, and flies apart into the next section's form. No model → a nebula orb. No outside calls.
 
 ---
 
@@ -426,7 +428,8 @@ mock-factory/
   schema/site-schema.json the JSON contract (business-schema.json = Muse's original, kept for reference)
   scripts/               check · prepare · finish · batch · remove · serve · status-board · ops · stockpile-*
   MUSE.md                Muse's remote operating manual (start here)
-  src/components/tc/     the template: Taylor's Collision homepage components, ported 1:1
+  src/components/tc/     the template sections (Taylor's layout, elevated)
+  src/components/stage/  the 3D stage: point cloud forms, wave field, GLB → dots
                          (Next.js 14 static export, Tailwind, framer-motion, react-three-fiber)
   vercel.json            build settings + noindex/CSP headers
 ```

@@ -162,7 +162,8 @@ The business name in lowercase with hyphens, and nothing else: `Mugsy's` → `mu
    `{ "primary": "<their main brand colour>", "dark": "<navy/black/charcoal>" }` taken from
    their logo.
 3. **Fonts (optional):** pick a display + body pair that matches their vibe (Part 4.5).
-   Skip this step and you get Taylor's Bebas Neue + Inter.
+   Skip this step and you get Bricolage Grotesque + Instrument Sans with the Instrument Serif
+   italic accent (modern, elegant, fits any trade).
 4. **3D model:** a stockpile id that reads instantly as their trade (Part 5), or `null` plus a
    Tracker note `stockpile gap: <trade>`.
 
@@ -210,9 +211,14 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 
 ## Part 4 — Everything you can change, and exactly how
 
-**Every mock is the Taylor's Collision homepage design, generated from its JSON.** You never
-edit HTML or code. You change the JSON, and the page rebuilds itself in Taylor's design with
-your words, images, colours and fonts. See the design two ways:
+**Every mock is the Boro template, generated from its JSON.** The layout is Taylor's Collision's
+homepage, elevated: a live 3D stage runs behind the whole page. A cloud of dots forms the
+business's 3D model in the hero, then breaks apart and re-forms as you scroll (a ring, a
+lattice, a wave sheet, a helix, a calendar, a star, and finally their name in dots over the
+footer), over a dotted wave field that follows the cursor. Add glass cards that tilt in 3D,
+an italic accent font, mono labels, smooth scrolling and a magnetic cursor. You never edit
+HTML or code. You change the JSON, and the page rebuilds with your words, images, colours and
+fonts. See the design two ways:
 - `https://boro-mocks.vercel.app/starter/` is the **starter template**: every section, with
   placeholders showing what goes where (`mocks/starter.json`).
 - `https://boro-mocks.vercel.app/taylors/` is the same design fully filled in with a real
@@ -233,7 +239,7 @@ the build. Anywhere else, that part is hidden and the board lists it.
 | Path (inside `mock-factory/`) | What it is | You… |
 |---|---|---|
 | `mocks/<slug>.json` | One prospect's whole site. **Your main tool** | Create, edit, delete (Part 7) |
-| `mocks/starter.json` | **The starter template**: Taylor's design with placeholders, live at /starter/. Copy it for every new mock | Read only, copy from it |
+| `mocks/starter.json` | **The starter template**: the full design with placeholders, live at /starter/. Copy it for every new mock | Read only, copy from it |
 | `mocks/taylors.json` | Taylor's Collision fully filled in: the reference for every field | Read only |
 | `generated/<slug>-logo.png` | Their logo screenshot | Upload, replace, delete |
 | `generated/<slug>-hero.webp` / `-hero-mobile.webp` | Hero background images (desktop / phone) | Upload, replace, delete |
@@ -256,19 +262,19 @@ takedowns and renames find the files.
 
 | # | Section (as on Taylor's page) | Controlled by | Hidden when |
 |---|---|---|---|
-| 1 | **Top bar**: phone · address · hours pill (phone: phone + small pill) | `phone`, `address`, `announcement.hours`, `announcement.mobilePill` | Each piece hides if null |
-| 2 | **Header**: logo + menu + button | `logo`, `businessName`, `nav`, `navCta` | Never (logo falls back to the name) |
-| 3 | **Hero**: background, small eyebrow line, 3-line headline, tagline, sub-headline, 2 buttons, stats, desktop 3D tile | `hero.*`, `model3d`, `theme`, `fonts` | Never |
-| 4 | **CTA band**: bright band with a big 2-line title, call + book buttons, and the phone 3D tile | `ctaBand.*`, `phone` | `"ctaBand": false` |
+| 1 | **Top strip** (desktop): phone · address · hours | `phone`, `address`, `announcement.hours` | Each piece hides if null |
+| 2 | **Floating glass nav**: logo + links + button (phones: logo + call button + menu; the menu sheet shows `announcement.mobilePill`) | `logo`, `businessName`, `nav`, `navCta` | Never (logo falls back to the name) |
+| 3 | **Hero**: background, eyebrow, 3-line headline (line 3 in the italic accent), sub-headline, 2 buttons, stats, and their 3D model drawn in dots | `hero.*`, `model3d`, `theme`, `fonts` | Never |
+| 4 | **CTA band**: deep brand band, 2-line title, call + book buttons, a ring of dots orbiting the title | `ctaBand.*`, `phone` | `"ctaBand": false` |
 | 5 | **How it works**: dark band with steps, "by the numbers", promises | `process.*` | `process` is null (the default) |
 | 6 | **Booking**: heading + the DEMO date → time → details calendar | `booking.*` | Taken out of `sections` |
 | 7 | **Guarantee**: badges + certification logos | `guarantee.*` (or real `whyUs` points) | `guarantee` is null |
 | 8 | **Services**: heading + bento grid (the first service is the big card) | `servicesSection.*`, `services[]` | Never (needs 3+ services) |
 | 9 | **Gallery**: their own photos in a grid (the first is big) | `gallery.*` | No photos |
 | 10 | **Reviews**: badge, title, review cards | `reviewsSection.*`, `reviews[]`, `reviewsSource` | `reviews` is `[]` |
-| 11 | **Footer**: bright band + logo/about/social + Explore + Visit + Hours + mock line | `footer.*`, `about`, `social`, `address`, `hours`, `email` | Never (the mock line is mandatory) |
+| 11 | **Footer**: closing title + buttons, their name spelled in dots, logo/about/social + Explore + Visit + Hours + mock line | `footer.*`, `about`, `social`, `address`, `hours`, `email` | Never (the mock line is mandatory) |
 | — | Section order + on/off | `sections` | — |
-| — | Cursor halo, sparks, ambient particles, custom cursor | `effects.*` | `false` each |
+| — | 3D dots, wave field, smooth scroll, film grain, cursor ring, custom cursor | `effects.*` | `false` each |
 
 ### 4.3 Field reference
 
@@ -354,12 +360,16 @@ Never people's faces in focus, never another business's or stock photos.
 `"reviewsSource": "google"` shows the Google badge and "Verified Customer". The section has
 `badge`, `title` (2 lines), `text`, and `button` (`{ "label": "View All Reviews", "href": "https://…" }`).
 
-**Footer** (`footer.*`): `kicker`, `title` (big line in the bright band), `button`, `about`,
+**Footer** (`footer.*`): `kicker`, `title` (the big closing line), `button`, `about`,
 `extraLink` (`{ "label": "Join Our Team", "href": "https://…" }`). The mock line is always added.
 
 **Layout + effects**: `sections` = order and visibility, e.g.
 `["hero", "ctaBand", "services", "gallery", "booking", "reviews"]` (the hero is always first).
-`effects` = `{ "cursorHalo": true, "cursorSparks": true, "ambientField": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
+`effects` = `{ "particles": true, "waves": true, "smoothScroll": true, "grain": true, "cursorHalo": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
+`particles` = the cloud of dots (3D model + section forms + name in dots), `waves` = the dotted
+wave field, `cursorHalo` = the dot-and-ring cursor with magnetic buttons, `cursor` = optional
+custom cursor PNGs instead of the ring. All default to on; leave `effects` out. (Old names still
+work: `ambientField` = `waves`; `cursorSparks` is retired and ignored.)
 
 **3D**: `model3d` (a stockpile id, Part 5), `model3dTrade` (your note).
 
@@ -417,11 +427,20 @@ white or grey brand → `charcoal`. Can't tell → `null` (the trade default).
 `primary` + `dark`. It gets a live preview at `/starter-<name>/` automatically.
 
 ### 4.5 Fonts (`fonts`)
-`"fonts": { "display": "<name>", "body": "<name>" }`. Only these names work (self-hosted,
-no Google calls):
+`"fonts": { "display": "<name>", "body": "<name>", "accent": "<name>" }`. Leave `fonts` out
+for the default: **Bricolage Grotesque + Instrument Sans + Instrument Serif italic** (modern,
+elegant, fits any trade). Only these names work (self-hosted, no Google calls). Condensed
+fonts (Bebas Neue, Anton, Oswald, Barlow Condensed, Archivo Black) show in capitals; the rest
+show as you type them.
+
+**The accent:** the highlighted line of every heading (hero line 3, the second line of
+two-line titles) is set in an italic serif. Wrap any word in asterisks to put it in the accent
+too: `"title": "Recent *sets.*"`. `"accent": false` turns it off (the line is then just
+coloured).
 
 | Display (big headings) | Style |
 |---|---|
+| `Bricolage Grotesque` | modern grotesk — the default |
 | `Bebas Neue` | tall condensed — Taylor's |
 | `Anton` | heavy condensed — bold, loud |
 | `Oswald` | condensed — clean, sporty |
@@ -435,6 +454,7 @@ no Google calls):
 
 | Body (text, buttons) | Style |
 |---|---|
+| `Instrument Sans` | clean modern — the default |
 | `Inter` | neutral — Taylor's |
 | `DM Sans` | soft modern |
 | `Montserrat` | geometric |
@@ -444,17 +464,28 @@ no Google calls):
 | `Open Sans` | plain, very readable |
 | `Roboto` | neutral, techy |
 
-Headlines resize themselves to fit phones for every font, but condensed fonts (Bebas Neue,
-Anton, Oswald, Barlow Condensed) look most like Taylor's.
+| Accent (the italic line) | Style |
+|---|---|
+| `Instrument Serif` | editorial italic — the default |
+| `Playfair Display` | high-contrast italic — upscale, beauty |
+| `DM Serif Display` | soft classic italic |
+
+Headlines resize themselves to fit phones for every font. Labels, menus and buttons always use
+Geist Mono (fixed).
 
 ### 4.6 Logo (screenshot it)
 1. Find their logo: website header, Instagram or Facebook profile picture, Google Business
    Profile, a sign in their own photos.
 2. Screenshot it as large and sharp as possible. Crop tight to just the logo, with no other
-   text or UI. A transparent or white background works best: the header and footer are white.
+   text or UI. Any plain or softly textured background is fine: **it is removed automatically**
+   so the logo blends into the page.
 3. Save as PNG and upload to `mock-factory/generated/<slug>-logo.png` (base64 PUT, Part 7).
-4. Set `"logo": "generated/<slug>-logo.png"`. Plain borders are trimmed automatically, and it's
-   sized to the header (about 250 px wide on desktop, 155 px on phones).
+4. Set `"logo": "generated/<slug>-logo.png"`. The build cuts out the background, trims it, and
+   on each surface shows either their own colours (when they contrast) or a one-colour version
+   (deep ink on light glass, white on dark). A logo on a busy photo can't be cut out cleanly:
+   it's shown as a neat framed badge and the board warns you, so find a cleaner screenshot.
+   To force a look: `"logo": { "src": "generated/<slug>-logo.png", "style": "original" }`
+   (`auto` default · `original` their colours always · `mono` one colour always · `badge` framed).
 - Never use a person's photo as a logo. No logo → `"logo": null`, and their name shows as a
   styled text logo.
 
@@ -504,17 +535,20 @@ with its `sha`.
 |---|---|
 | "make it blue and black" | `"theme": "blue-black"` |
 | "use their brand colours" | `"theme": { "primary": "<logo colour>", "dark": "<dark>" }` |
-| "make it look more elegant" | `"fonts": { "display": "Playfair Display", "body": "Lato" }` |
+| "make it look more elegant" | `"fonts": { "display": "DM Serif Display", "body": "DM Sans" }` (or `"accent": "Playfair Display"`) |
+| "make it look bolder / more like Taylor's" | `"fonts": { "display": "Bebas Neue", "body": "Inter" }` |
+| "show the logo in their colours" | `"logo": { "src": "generated/<slug>-logo.png", "style": "original" }` |
 | "use their logo" | Upload `generated/<slug>-logo.png` → `"logo": "generated/<slug>-logo.png"` |
 | "change the name" | `"businessName": "…"` (the slug and link stay the same) |
 | "put a video in the hero" | Upload the mp4(s) → `hero.background.video` / `videoMobile` |
 | "new hero picture" | Upload → `hero.background.desktop` (+ `mobile`) |
 | "change the headline" | `hero.headline`: `["Line 1", "Line 2", "Line 3"]` |
 | "change the buttons" | `hero.primaryCta` / `secondaryCta` / `navCta` / `ctaText` |
-| "hide the bright band" | `"ctaBand": false` |
+| "hide the CTA band" | `"ctaBand": false` |
 | "add how-it-works" | Fill `process` (real steps only) |
 | "move services above booking" | `"sections": ["hero", "ctaBand", "services", "booking", "reviews"]` |
-| "turn off the cursor sparkles" | `"effects": { "cursorSparks": false }` |
+| "calm the 3D down" / "no moving dots" | `"effects": { "particles": false }` (dots) · `"waves": false` (wave field) |
+| "turn off smooth scrolling" | `"effects": { "smoothScroll": false }` |
 | "different 3D model" | `"model3d": "<id>"` (Part 5) |
 | "change the booking form" | `booking.cardTitle`, `extraField`, `slots`, `closedDays`… |
 | "add their reviews" | `reviews` (real), `reviewsSource: "google"` if from Google |
@@ -641,6 +675,8 @@ POST /actions/workflows/mock-factory-ops.yml/dispatches
 2. The board's Live mocks table shows the id in the **3D** column once it's live.
 3. **Not downloaded yet?** Run ops `{"task":"stockpile-fetch"}` (or add `"model_id":"<id>"`
    for one). This needs Ju's `SKETCHFAB_API_TOKEN` repo secret; the board shows whether it's set.
+   The model is drawn as a cloud of dots in the hero (48,000 on desktop, 16,000 on phones) that
+   turns slowly and follows the cursor, then flies apart into the next section's shape.
 4. **Facing the wrong way, too big or too small?** This is the one hand edit allowed in
    `assets-3d/INDEX.json`: add or change that model's `view`, then PUT the file with its `sha`:
    ```json

@@ -115,11 +115,12 @@
         "object",
         "null"
       ],
-      "description": "null = Bebas Neue + Inter (Taylor's).",
+      "description": "null = Bricolage Grotesque + Instrument Sans + Instrument Serif italic accent.",
       "properties": {
         "display": {
           "type": "string",
           "enum": [
+            "Bricolage Grotesque",
             "Bebas Neue",
             "Anton",
             "Oswald",
@@ -131,11 +132,12 @@
             "Playfair Display",
             "DM Serif Display"
           ],
-          "description": "Big uppercase headings."
+          "description": "Big headings (condensed fonts show in capitals)."
         },
         "body": {
           "type": "string",
           "enum": [
+            "Instrument Sans",
             "Inter",
             "DM Sans",
             "Montserrat",
@@ -146,12 +148,31 @@
             "Roboto"
           ],
           "description": "Paragraphs, buttons, labels."
+        },
+        "accent": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "Instrument Serif",
+                "Playfair Display",
+                "DM Serif Display"
+              ]
+            },
+            {
+              "const": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Italic serif for the highlighted heading line and *words*. false = off."
         }
       },
       "additionalProperties": false
     },
     "logo": {
-      "description": "Their logo (screenshot it, save to generated/<slug>-logo.png — plain borders are trimmed automatically). null = text wordmark.",
+      "description": "Their logo (screenshot it, save to generated/<slug>-logo.png). Its background is removed automatically so it blends in. null = text wordmark.",
       "anyOf": [
         {
           "type": "null"
@@ -167,6 +188,16 @@
             },
             "alt": {
               "type": "string"
+            },
+            "style": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "original",
+                "mono",
+                "badge"
+              ],
+              "description": "auto (default) = their colours where they contrast, else one colour; original; mono; badge (framed)."
             }
           },
           "additionalProperties": false
@@ -1260,14 +1291,33 @@
       ],
       "additionalProperties": false,
       "properties": {
+        "particles": {
+          "type": "boolean",
+          "description": "The 3D cloud of dots: the model in the hero, a form per section, the name in the footer. Default true."
+        },
+        "waves": {
+          "type": "boolean",
+          "description": "The dotted wave field behind the page. Default true."
+        },
+        "smoothScroll": {
+          "type": "boolean",
+          "description": "Lenis smooth scrolling. Default true."
+        },
+        "grain": {
+          "type": "boolean",
+          "description": "Subtle film grain. Default true."
+        },
         "cursorHalo": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "The dot-and-ring cursor with magnetic buttons (desktop). Default true."
         },
         "cursorSparks": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "Retired, ignored."
         },
         "ambientField": {
-          "type": "boolean"
+          "type": "boolean",
+          "description": "Old name for waves."
         },
         "cursor": {
           "type": [
