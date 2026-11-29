@@ -11,10 +11,22 @@
   "headline": "Colorful gifts that make you smile",
   "subHeadline": "Gifts, greeting cards, apparel and Savannah goods — between Columbia and Greene Squares, downtown.",
   "services": [
-    { "name": "Colorful Gifts", "blurb": "Bright, cheerful finds — things that make you smile." },
-    { "name": "Greeting Cards", "blurb": "Cards to go with every gift." },
-    { "name": "Apparel", "blurb": "Wearables from the shop's colorful mix." },
-    { "name": "Savannah Merchandise", "blurb": "Souvenirs and Savannah goods from downtown." }
+    {
+      "name": "Colorful Gifts",
+      "blurb": "Bright, cheerful finds — things that make you smile."
+    },
+    {
+      "name": "Greeting Cards",
+      "blurb": "Cards to go with every gift."
+    },
+    {
+      "name": "Apparel",
+      "blurb": "Wearables from the shop's colorful mix."
+    },
+    {
+      "name": "Savannah Merchandise",
+      "blurb": "Souvenirs and Savannah goods from downtown."
+    }
   ],
   "whyUs": null,
   "about": "Cargo Mercantile is a tiny, colorful gift shop on the ground floor of 425 East President Street, between Columbia and Greene Squares in downtown Savannah. It opened in 2026 and carries gifts, greeting cards, apparel and Savannah merchandise. The shop doesn't sell online yet — so come by.",
@@ -24,7 +36,10 @@
   "heroImage": null,
   "model3d": "gift-box",
   "model3dTrade": "retail/gift",
-  "colors": { "primary": "#0E2D46", "accent": "#E04529" },
+  "colors": {
+    "primary": "#0E2D46",
+    "accent": "#E04529"
+  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -42,6 +57,7 @@
       "They DO have a Wix website (cargomercantile.com) — the pitch angle is 'it doesn't sell online yet', not 'no website'.",
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
-    ]
+    ],
+    "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
   }
 }

@@ -11,9 +11,18 @@
   "headline": "Espresso to go. Baked from scratch.",
   "subHeadline": "A brand-new coffee shop and micro café at Montgomery & Park, on the west side of Savannah's Victorian District.",
   "services": [
-    { "name": "Espresso & Coffee", "blurb": "Espresso and coffee drinks, made to order." },
-    { "name": "Baked from Scratch", "blurb": "A small selection of house-baked treats — like the chocolate chip cookie." },
-    { "name": "Grab-and-Go", "blurb": "Built for a quick stop, with rail seating along the storefront." }
+    {
+      "name": "Espresso & Coffee",
+      "blurb": "Espresso and coffee drinks, made to order."
+    },
+    {
+      "name": "Baked from Scratch",
+      "blurb": "A small selection of house-baked treats — like the chocolate chip cookie."
+    },
+    {
+      "name": "Grab-and-Go",
+      "blurb": "Built for a quick stop, with rail seating along the storefront."
+    }
   ],
   "whyUs": null,
   "about": "Mugsy's is a new coffee shop and micro café, built out from the ground up at Montgomery Street and Park Avenue on the west side of Savannah's Victorian District. It's mostly grab-and-go, with rail seating along the storefront, and opens at 7am every day.",
@@ -41,6 +50,7 @@
       "services: the public menu is only 'espresso and coffee drinks' + 'baked-from-scratch items'; the third entry encodes their grab-and-go format, also from the source.",
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
-    ]
+    ],
+    "doNotSend": "Sample for the acceptance test. Before any send: rename the slug to 'mugsys' (ops rename-mock) and confirm the business name; the lead-list phone was unverifiable."
   }
 }

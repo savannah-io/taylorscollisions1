@@ -36,8 +36,13 @@ after every change and every 6 hours.
    annotations name each file, field and fix in plain English. Fix and push again.
 6. **1–3 minutes later**, the check **"Live status"** turns ✓ once your commit is live. The status
    board and `https://<mocks-domain>/_links.txt` then list `slug → link`.
-7. **Log it:** copy the line into the Master Tracker (Outreach Tracker → mock-link column), and
-   give Ju the link with the Step 2 draft (§9).
+7. **Log it:** copy the line into the Master Tracker (Outreach Tracker → mock-link column).
+8. **Send:** Ju's policy (2026-11-29) is **auto-send after checklist**. Muse sends the Step 2
+   message itself once the mock passes the pre-send checklist in `MUSE.md` Part 6. A mock with
+   `_meta.doNotSend` is never sent.
+
+**Results file to verify before sending:** `https://boro-mocks.vercel.app/_report.json` (per mock:
+`status`, `url`, `doNotSend`, `errors`, `warnings`, and the live `commit`), plus `/_links.txt`.
 
 One bad JSON never blocks the others: it's skipped and reported, and every other mock still goes
 live.
@@ -69,8 +74,10 @@ npm run mock:remove -- <slug>             # takedown
    - **Root Directory: `mock-factory`** ← the important part.
    - Leave framework, build and output settings alone (`vercel.json` sets them).
    - Deploy.
-2. Copy the project's production domain (e.g. `https://boro-mocks.vercel.app`) into
-   `config/site.json` → `"baseUrl"`, and push. The live build detects its own domain
+2. ✅ **Done 2026-11-29:** project `boro-mocks` exists (Root Directory `mock-factory`, Node 22,
+   Standard protection); live at **https://boro-mocks.vercel.app**, and `baseUrl` is set. If you
+   ever recreate it, copy the project's production domain into `config/site.json` → `"baseUrl"`
+   and push. The live build detects its own domain
    anyway; this setting is for local commands and for Muse.
 3. In the **mocks** project, under Settings → Build and Deployment → Root Directory, turn on
    *"Skip deployments when there are no changes to the root directory"*.
@@ -271,9 +278,9 @@ attributionText, file, … }`. Current ids:
 set `"model3d": null` and log `stockpile gap: <trade>` in the Tracker. Never force a
 wrong-trade model. `npm run mocks:check` suggests ids that may fit.
 
-**Licence rules (non-negotiable).** Only free-download Sketchfab models licensed **CC0** or
-**CC-BY 4.0**, both of which allow commercial use. Never a paid, NonCommercial (NC),
-NoDerivatives (ND) or view-only model. Never strip attribution: for CC-BY models the
+**Licence rules (non-negotiable).** Only free-download Sketchfab models licensed **CC0**,
+**CC-BY 4.0** or **Sketchfab Free Standard**, all of which allow commercial use. Never a paid,
+NonCommercial (NC), NoDerivatives (ND), ShareAlike, Editorial or view-only model. Never strip attribution: for CC-BY models the
 page footer automatically shows `attributionText` as a small "3D model:" credit line.
 
 **Downloading the files (once).** You need a free Sketchfab account → Settings → Password
@@ -297,7 +304,7 @@ SKETCHFAB_API_TOKEN=<token> npm run stockpile:fetch
 ```
 
 `stockpile:add` reads the licence from the Sketchfab API and **refuses** anything that
-isn't a free download under CC0 or CC-BY. It writes the attribution text for you.
+isn't a free download under CC0, CC-BY or Free Standard. It writes the attribution text for you.
 
 **The 3D viewer** is the Taylor's homepage viewer (`HeroCarModel.tsx`) reused as-is: same
 camera, drag-to-rotate with touch, auto-rotate that pauses while dragging, float, and
@@ -319,6 +326,10 @@ Muse's loop, per prospect, with no Ju involvement until the sending step:
 
 Phrase mapping for Muse: Ju says "mock [business]" → steps 3–5. Ju says "mock the new leads" → steps 3–5 for every un-contacted pitchable lead in the Tracker's Hourly Leads tab, batch of up to 10. Ju says "kill the mock for [business]" → Part 4 rule 5 takedown.
 
+> **Send policy update (Ju, 2026-11-29):** steps 4–5 now run as **auto-send after checklist**.
+> Muse sends the Step 2 message itself once the mock passes `MUSE.md` Part 6. Mocks marked
+> `_meta.doNotSend` are never sent; all five samples and Tasties are marked.
+>
 > **Step 4 by GitHub push:** "Muse runs npm run mocks:batch" can equally be "Muse pushes
 > the JSON to `main`". It's the same pipeline, and the link comes from `/_links.txt` (§1).
 > For a batch of up to 10, push them all together (one commit is fine); one bad file

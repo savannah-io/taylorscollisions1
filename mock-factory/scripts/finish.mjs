@@ -68,14 +68,14 @@ function main() {
   const broken = report.mocks.filter((r) => r.status !== 'live')
 
   const publicReport = {
-    _readme: 'Live status of every mock JSON in this deploy. status "live" = the url works; "error" = the file was skipped — read errors[] for what to fix. "commit" is the git commit this deploy was built from.',
+    _readme: 'Live status of every mock JSON in this deploy. status "live" = the url works; "error" = the file was skipped — read errors[] for what to fix. doNotSend (when set) = never send this mock to the prospect. "commit" is the git commit this deploy was built from.',
     generatedAt: report.generatedAt,
     commit: report.commit,
     baseUrl: base,
     counts: { live: live.length, error: broken.length },
     mocks: report.mocks.map((r) => ({
       slug: r.slug, file: r.file, businessName: r.businessName, status: r.status,
-      url: r.url ?? null, model3d: r.model3d ?? null, heroImage: r.heroImage ?? false,
+      url: r.url ?? null, model3d: r.model3d ?? null, heroImage: r.heroImage ?? false, doNotSend: r.doNotSend ?? null,
       errors: r.errors.map((e) => `${e.field}: ${e.message}`),
       warnings: r.warnings.map((w) => `${w.field}: ${w.message}`),
     })),

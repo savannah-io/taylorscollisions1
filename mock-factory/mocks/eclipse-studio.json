@@ -11,12 +11,30 @@
   "headline": "Nails that get booked, not just liked",
   "subHeadline": "Custom nail artistry in Statesboro — from everyday manicures to hand-painted sets.",
   "services": [
-    { "name": "Acrylic Sets", "blurb": "Full sets from $45; fill-ins $40." },
-    { "name": "Builder Gel, Tap & GelX", "blurb": "Full sets from $55." },
-    { "name": "Dip / SNS", "blurb": "Full sets from $40." },
-    { "name": "Manicures", "blurb": "Regular $20 · gel $35." },
-    { "name": "Pedicures", "blurb": "Five levels, from the $28 Express to the $68 Supernova." },
-    { "name": "Custom Nail Art", "blurb": "Hand-painted designs and personalised sets built from your inspiration photos." }
+    {
+      "name": "Acrylic Sets",
+      "blurb": "Full sets from $45; fill-ins $40."
+    },
+    {
+      "name": "Builder Gel, Tap & GelX",
+      "blurb": "Full sets from $55."
+    },
+    {
+      "name": "Dip / SNS",
+      "blurb": "Full sets from $40."
+    },
+    {
+      "name": "Manicures",
+      "blurb": "Regular $20 · gel $35."
+    },
+    {
+      "name": "Pedicures",
+      "blurb": "Five levels, from the $28 Express to the $68 Supernova."
+    },
+    {
+      "name": "Custom Nail Art",
+      "blurb": "Hand-painted designs and personalised sets built from your inspiration photos."
+    }
   ],
   "whyUs": null,
   "about": "Eclipse Studio is a new nail studio inside Salon Solstice at 840 Buckhead Drive in Statesboro, offering custom nail artistry at a range of price points — from everyday manicures and pedicures to detailed, hand-painted designs. It held its grand opening on November 21, 2026.",
@@ -26,7 +44,10 @@
   "heroImage": null,
   "model3d": "nail-polish",
   "model3dTrade": "salon/beauty — nails",
-  "colors": { "primary": "#A38EC7", "accent": "#CEA9E3" },
+  "colors": {
+    "primary": "#A38EC7",
+    "accent": "#CEA9E3"
+  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -44,6 +65,7 @@
       "Not Instagram-only as the lead list said — they have a Linktree and a Pinterest portfolio; still no standalone website.",
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
-    ]
+    ],
+    "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
   }
 }

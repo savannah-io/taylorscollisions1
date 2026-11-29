@@ -354,6 +354,10 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     }
   }
 
+  // Send gate: "_meta.doNotSend": "reason" means Muse must never send this mock.
+  const dns = j._meta && typeof j._meta === 'object' ? j._meta.doNotSend : null
+  result.doNotSend = typeof dns === 'string' && dns.trim() ? dns.trim() : null
+
   result.ok = errors.length === 0
   if (!result.ok) return result
 

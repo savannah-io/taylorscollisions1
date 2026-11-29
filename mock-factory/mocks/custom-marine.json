@@ -11,11 +11,26 @@
   "headline": "Find your boat. Keep it running.",
   "subHeadline": "New and used boats, a full service department, repowers and parts — in Statesboro since 1971.",
   "services": [
-    { "name": "New & Used Boats", "blurb": "Bay, center-console, pontoon, bass, skiff, deck and aluminum fishing boats." },
-    { "name": "Service Department", "blurb": "Everything from routine maintenance to complete refits, repairs and customization." },
-    { "name": "Repower Shop", "blurb": "Engine repowers, handled in-house." },
-    { "name": "Parts", "blurb": "Boat and trailer parts." },
-    { "name": "Trade-Ins & Financing", "blurb": "Trade-in valuations, financing, and a boat consignment program." }
+    {
+      "name": "New & Used Boats",
+      "blurb": "Bay, center-console, pontoon, bass, skiff, deck and aluminum fishing boats."
+    },
+    {
+      "name": "Service Department",
+      "blurb": "Everything from routine maintenance to complete refits, repairs and customization."
+    },
+    {
+      "name": "Repower Shop",
+      "blurb": "Engine repowers, handled in-house."
+    },
+    {
+      "name": "Parts",
+      "blurb": "Boat and trailer parts."
+    },
+    {
+      "name": "Trade-Ins & Financing",
+      "blurb": "Trade-in valuations, financing, and a boat consignment program."
+    }
   ],
   "whyUs": null,
   "about": "Custom Marine has been selling and servicing boats in Statesboro since 1971, from a 5-acre site near I-16 and I-95. Its sales and service team brings over 100 years of combined experience, and its service department is a Yamalube Exclusive Service Center.",
@@ -25,7 +40,9 @@
   "heroImage": null,
   "model3d": "marine-bass-boat",
   "model3dTrade": "marine/boat",
-  "colors": { "primary": "#130866" },
+  "colors": {
+    "primary": "#130866"
+  },
   "ctaText": null,
   "logoUrl": null,
   "imageUrls": [],
@@ -44,6 +61,7 @@
       "They HAVE a website (custom-marine.com); the archive copy is from April 2026.",
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
-    ]
+    ],
+    "doNotSend": "Sample for the acceptance test. Before any send: confirm the phone; the lead list said (912) 682-0500 but their own site lists (912) 681-7777."
   }
 }

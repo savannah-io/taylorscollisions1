@@ -143,6 +143,7 @@ async function main() {
       slug: r.slug,
       businessName: r.data?.businessName ?? null,
       status: r.ok ? 'built' : 'error',
+      doNotSend: r.doNotSend ?? null,
       errors: r.errors,
       warnings: r.warnings,
       tips: r.tips,

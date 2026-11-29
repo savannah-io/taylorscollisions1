@@ -11,7 +11,8 @@
     "model3d": "A stockpile id from assets-3d/INDEX.json that reads instantly as their trade, or null. Never force a wrong-trade model.",
     "colors": "Their brand colours as hex, or null for Boro navy + gold.",
     "ctaText": "null = the trade default from config/trade-defaults.json.",
-    "lead / _meta": "Your provenance + gaps. Ignored by the page."
+    "lead / _meta": "Your provenance + gaps. Ignored by the page.",
+    "_meta.doNotSend": "Set to a reason (text) to stop this mock ever being sent to the prospect, e.g. a fact still needs confirming. null = sendable once it passes the pre-send checklist (MUSE.md Part 6)."
   },
   "slug": "REPLACE-business-name",
   "businessName": "REPLACE Business Name",
@@ -24,9 +25,18 @@
   "headline": "REPLACE short headline",
   "subHeadline": null,
   "services": [
-    { "name": "REPLACE service 1", "blurb": "REPLACE one line" },
-    { "name": "REPLACE service 2", "blurb": "REPLACE one line" },
-    { "name": "REPLACE service 3", "blurb": "REPLACE one line" }
+    {
+      "name": "REPLACE service 1",
+      "blurb": "REPLACE one line"
+    },
+    {
+      "name": "REPLACE service 2",
+      "blurb": "REPLACE one line"
+    },
+    {
+      "name": "REPLACE service 3",
+      "blurb": "REPLACE one line"
+    }
   ],
   "whyUs": null,
   "about": null,
@@ -41,5 +51,9 @@
   "logoUrl": null,
   "imageUrls": [],
   "lead": null,
-  "_meta": { "builtFrom": [], "fieldGaps": [] }
+  "_meta": {
+    "builtFrom": [],
+    "fieldGaps": [],
+    "doNotSend": null
+  }
 }

@@ -123,8 +123,8 @@ if (!BASE || live.error === 'no-base-url') {
 
 L.push(`## ✅ Live mocks (${liveMocks.length})`, '')
 if (liveMocks.length) {
-  L.push('| Mock | Business | Link | 3D | Hero image | Notes |', '|---|---|---|---|---|---|')
-  for (const m of liveMocks) L.push(`| \`${m.slug}\` | ${cell(m.businessName)} | ${m.url} | ${m.model3d ? cell(m.model3d) : '—'} | ${m.heroImage ? '✅' : '—'} | ${m.warnings.length ? `⚠️ ${m.warnings.length} warning${m.warnings.length > 1 ? 's' : ''}` : ''} |`)
+  L.push('| Mock | Business | Link | 3D | Hero image | Send? | Notes |', '|---|---|---|---|---|---|---|')
+  for (const m of liveMocks) L.push(`| \`${m.slug}\` | ${cell(m.businessName)} | ${m.url} | ${m.model3d ? cell(m.model3d) : '—'} | ${m.heroImage ? '✅' : '—'} | ${m.doNotSend ? `🚫 ${cell(m.doNotSend)}` : '✅ after checklist'} | ${m.warnings.length ? `⚠️ ${m.warnings.length} warning${m.warnings.length > 1 ? 's' : ''}` : ''} |`)
 } else L.push('_None live yet._')
 L.push('')
 

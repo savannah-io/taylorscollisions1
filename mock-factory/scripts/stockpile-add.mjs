@@ -41,7 +41,7 @@ doc.models.push({
   title: m.name.trim(), sketchfabUid: uid, sketchfabUrl: m.viewerUrl,
   author: m.user?.displayName || m.user?.username, authorUrl: m.user?.profileUrl,
   licence: m.license.label, licenceSlug: v.slug, licenceUrl: m.license.url || (v.slug === 'cc0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : 'http://creativecommons.org/licenses/by/4.0/'),
-  attributionRequired: v.slug !== 'cc0', attributionText: attributionFor(m),
+  attributionRequired: v.slug === 'by', attributionText: attributionFor(m),
   file: `models/${id}.glb`, licenceCheckedAt: new Date().toISOString().slice(0, 10), sourceFaceCount: m.faceCount,
 })
 fs.writeFileSync(INDEX, JSON.stringify(doc, null, 2) + '\n')

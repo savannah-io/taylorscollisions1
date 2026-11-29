@@ -1,8 +1,11 @@
 {
   "_comment": "Site-wide settings for the mock factory. baseUrl = the mocks project's live address on Vercel (no trailing slash). The live build fills it in automatically from Vercel; set it here so local commands print the right links too.",
-  "baseUrl": "",
+  "baseUrl": "https://boro-mocks.vercel.app",
   "deployBranch": "main",
-  "defaultColors": { "primary": "#001344", "accent": "#B9832D" },
+  "defaultColors": {
+    "primary": "#001344",
+    "accent": "#B9832D"
+  },
   "defaultWhyUs": [
     "Mobile-first design",
     "Click-to-call on every screen",

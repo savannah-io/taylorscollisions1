@@ -1,8 +1,9 @@
 {
-  "_readme": "The 3D stockpile. Every model here was licence-checked against the Sketchfab API: free download AND a licence that allows commercial use (CC0 or CC-BY 4.0 only). A mock's \"model3d\" must be one of these ids, or null. Files live in assets-3d/<file>; run \"npm run stockpile:fetch\" to download any that are missing. Add a model with \"npm run stockpile:add -- <sketchfab-url> --id <id> --trade \\\"<trade>\\\" --match \\\"kw1,kw2\\\"\" (it refuses any other licence). CC-BY models are credited automatically in each page's footer — never remove attributionText. 'view' (optional) tunes the hero framing: rotationY in degrees, scale multiplier, yOffset.",
+  "_readme": "The 3D stockpile. Every model here was licence-checked against the Sketchfab API: free download AND a licence that allows commercial use (CC0, CC-BY 4.0, or Sketchfab Free Standard only). A mock's \"model3d\" must be one of these ids, or null. Files live in assets-3d/<file>; run \"npm run stockpile:fetch\" to download any that are missing. Add a model with \"npm run stockpile:add -- <sketchfab-url> --id <id> --trade \\\"<trade>\\\" --match \\\"kw1,kw2\\\"\" (it refuses any other licence). CC-BY models are credited automatically in each page's footer — never remove attributionText. 'view' (optional) tunes the hero framing: rotationY in degrees, scale multiplier, yOffset.",
   "allowedLicences": [
     "cc0",
-    "by"
+    "by",
+    "free-st"
   ],
   "models": [
     {

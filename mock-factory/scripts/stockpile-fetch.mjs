@@ -50,7 +50,7 @@ for (const entry of todo) {
     if (!v.ok) { console.log(`✘ ${label}: SKIPPED — ${v.why}. Remove it from INDEX.json.`); failed++; continue }
     entry.licence = meta.license.label
     entry.licenceSlug = v.slug
-    entry.attributionRequired = v.slug !== 'cc0'
+    entry.attributionRequired = v.slug === 'by'
     entry.attributionText = attributionFor(meta)
     entry.licenceCheckedAt = new Date().toISOString().slice(0, 10)
 
