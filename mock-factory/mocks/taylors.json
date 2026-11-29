@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/business-schema.json",
+  "slug": "taylors",
+  "businessName": "Taylor's Collision",
+  "trade": "Auto body & collision repair",
+  "town": "Duluth, GA",
+  "phone": "(770) 495-0050",
+  "email": "info@taylorscollision.com",
+  "address": "2785 Buford Hwy Ste 101-C, Duluth, GA 30096",
+  "hours": "Mon–Fri 8:30am–5:30pm",
+  "headline": "Expert auto body repair",
+  "subHeadline": "Insurance-approved collision & auto body repair in Duluth, GA — backed by a lifetime warranty and free estimates.",
+  "services": [
+    { "name": "Collision Repair", "blurb": "Expert repair for all types of collision damage, using OEM parts and PPG paint systems — backed by a lifetime warranty." },
+    { "name": "Paint Services", "blurb": "Computerized color matching for a perfect finish." },
+    { "name": "Dent Removal", "blurb": "Paintless dent repair that preserves your original paint." },
+    { "name": "Frame & Alignment", "blurb": "Precision frame straightening and wheel alignment." },
+    { "name": "Insurance Claims", "blurb": "We handle the paperwork with all major insurers." },
+    { "name": "Auto Detailing", "blurb": "Interior and exterior detailing." }
+  ],
+  "whyUs": ["Lifetime warranty", "Free estimates", "Insurance approved"],
+  "about": "A family-owned auto body shop in Duluth, GA since 2010. Insurance-approved collision repair, free estimates, a lifetime workmanship warranty, OEM parts and PPG paint systems — serving Duluth, Suwanee, Johns Creek and Norcross.",
+  "rating": 5.0,
+  "reviewCount": 155,
+  "reviews": [
+    { "text": "Max and the team did an incredible job on my 2020 Mazda CX-30. I'm extremely happy with the results and would recommend them to everyone!", "author": "Jarrett B." },
+    { "text": "The owner Max was AMAZING!! His work is top notch! I think my vehicle actually looks better than it did before I had the accident!", "author": "Jordan P." },
+    { "text": "Had a door out of alignment and Max fixed it in just a few minutes. No appointment. Just rolled in off the street. Great place.", "author": "Rob G." }
+  ],
+  "heroImage": null,
+  "model3d": "auto-sedan",
+  "model3dTrade": "auto/auto-repair",
+  "colors": { "primary": "#082F49", "accent": "#0EA5E9" },
+  "ctaText": "Schedule an estimate",
+  "logoUrl": null,
+  "imageUrls": [],
+  "lead": null,
+  "_meta": {
+    "builtFrom": [
+      "taylorscollision.com — the live site in this repo (src/components/Schema.tsx, ServiceGrid.tsx, page.tsx). Content Ju already publishes.",
+      "Rating 5.0 and 155+ Google reviews: Ju-confirmed 2026-11-28 (build brief Part 7). The ONLY sample allowed a rating.",
+      "Reviews: the three Google reviews published on the taylorscollision.com homepage."
+    ],
+    "fieldGaps": [
+      "heroImage: the live site's hero (public/images/back3.jpg) is NOT used — it shows people's faces in focus and is not a photo of the shop, which breaks the Part 5B hero rules. Generate one with the Part 5B formula.",
+      "model3d: the live site's car (crashed-sedan.glb) has no licence record (its part names match a commercial video-game car), so the mock uses the licence-checked stockpile sedan instead."
+    ]
+  }
+}

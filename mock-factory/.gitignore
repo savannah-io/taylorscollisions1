@@ -1,0 +1,8 @@
+# Generated on every build — never commit these.
+node_modules/
+.next/
+out/
+public/
+.mockdata/
+.vercel/
+*.tsbuildinfo

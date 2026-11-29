@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/business-schema.json",
+  "slug": "custom-marine",
+  "businessName": "Custom Marine",
+  "trade": "Boat dealer & marine service",
+  "town": "Statesboro, GA",
+  "phone": "(912) 681-7777",
+  "email": null,
+  "address": "104 Rushing Ln, Statesboro, GA 30458",
+  "hours": "Mon–Fri 8:30am–5:30pm · Sat 8:30am–1pm",
+  "headline": "Find your boat. Keep it running.",
+  "subHeadline": "New and used boats, a full service department, repowers and parts — in Statesboro since 1971.",
+  "services": [
+    { "name": "New & Used Boats", "blurb": "Bay, center-console, pontoon, bass, skiff, deck and aluminum fishing boats." },
+    { "name": "Service Department", "blurb": "Everything from routine maintenance to complete refits, repairs and customization." },
+    { "name": "Repower Shop", "blurb": "Engine repowers, handled in-house." },
+    { "name": "Parts", "blurb": "Boat and trailer parts." },
+    { "name": "Trade-Ins & Financing", "blurb": "Trade-in valuations, financing, and a boat consignment program." }
+  ],
+  "whyUs": null,
+  "about": "Custom Marine has been selling and servicing boats in Statesboro since 1971, from a 5-acre site near I-16 and I-95. Its sales and service team brings over 100 years of combined experience, and its service department is a Yamalube Exclusive Service Center.",
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "heroImage": null,
+  "model3d": "marine-bass-boat",
+  "model3dTrade": "marine/boat",
+  "colors": { "primary": "#130866" },
+  "ctaText": null,
+  "logoUrl": null,
+  "imageUrls": [],
+  "lead": null,
+  "_meta": {
+    "builtFrom": [
+      "Build brief Part 7 (lead list: boat/marine, Statesboro)",
+      "https://custom-marine.com/ via Wayback Machine copy of 2026-04-12 (live site blocks automated reads): services, address, phone, hours, since 1971, brand colour #130866",
+      "https://www.sportsmanboatsmfg.com/find-a-dealer/55-custom-marine-statesboro-ga"
+    ],
+    "fieldGaps": [
+      "phone: the lead list's (912) 682-0500 appears in NO public source. The business's own site publishes (912) 681-7777 — that is used. Confirm before any send.",
+      "hours: one block of their site's structured data says Saturday ends 1:30pm, another 1pm — 1pm used.",
+      "colors.accent: not found — Boro gold default.",
+      "email: the only published address belongs to a named staff member — not used.",
+      "They HAVE a website (custom-marine.com); the archive copy is from April 2026.",
+      "rating / reviewCount / reviews: not verified — hidden.",
+      "heroImage: not generated yet (Muse, Part 5B formula)."
+    ]
+  }
+}
