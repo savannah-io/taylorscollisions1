@@ -1,0 +1,99 @@
+# Mock factory: one-click / one-API-call operations, so Muse never needs a
+# terminal. Run it from the Actions tab ("Run workflow") or via the API:
+#   POST /repos/savannah-io/taylorscollisions1/actions/workflows/mock-factory-ops.yml/dispatches
+#   {"ref":"main","inputs":{"task":"remove-mock","slug":"tasties"}}
+# Every task that changes files commits them to main (Vercel then deploys),
+# waits until live, and refreshes the status board. Manual: mock-factory/MUSE.md
+name: Mock factory — ops
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'What to do'
+        required: true
+        type: choice
+        options: [status, validate, remove-mock, rename-mock, stockpile-add, stockpile-fetch]
+      slug:
+        description: 'remove-mock / rename-mock: the mock slug, e.g. eclipse-studio'
+        required: false
+      new_slug:
+        description: 'rename-mock: the new slug'
+        required: false
+      sketchfab_url:
+        description: 'stockpile-add: https://sketchfab.com/3d-models/… link'
+        required: false
+      model_id:
+        description: 'stockpile-add: new id (e.g. barber-pole) · stockpile-fetch: optional, only this id'
+        required: false
+      trade:
+        description: 'stockpile-add: trade label, e.g. salon/beauty — barber'
+        required: false
+      match:
+        description: 'stockpile-add: comma-separated trade keywords, e.g. barber,barbershop'
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+  statuses: read
+  checks: read
+
+concurrency:
+  group: mock-factory-ops
+  cancel-in-progress: false
+
+jobs:
+  ops:
+    name: Run ops task
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run task
+        id: ops
+        env:
+          TASK: ${{ inputs.task }}
+          SLUG: ${{ inputs.slug }}
+          NEW_SLUG: ${{ inputs.new_slug }}
+          SKETCHFAB_URL: ${{ inputs.sketchfab_url }}
+          MODEL_ID: ${{ inputs.model_id }}
+          TRADE: ${{ inputs.trade }}
+          MATCH: ${{ inputs.match }}
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+        run: node mock-factory/scripts/ops.mjs
+      - name: Commit and push to main (Vercel deploys it)
+        id: push
+        if: steps.ops.outputs.changed == 'true'
+        env:
+          MSG: ${{ steps.ops.outputs.message }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mock-factory/mocks mock-factory/generated mock-factory/assets-3d
+          if git diff --cached --quiet; then
+            echo "Nothing changed on disk — nothing to commit."
+          else
+            git commit -m "$MSG" -m "Run by the Mock factory — ops workflow (task: ${{ inputs.task }})." \
+              --author "savannah-io <202906442+savannah-io@users.noreply.github.com>"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Wait for the deploy and refresh the status board
+        if: always() && inputs.task != 'validate'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HAS_SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN != '' }}
+          PUSHED_SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          if [ -n "$PUSHED_SHA" ] && [ "$PUSHED_SHA" != "$GITHUB_SHA" ]; then
+            node mock-factory/scripts/status-board.mjs --publish --sha "$PUSHED_SHA" --wait 12
+          else
+            node mock-factory/scripts/status-board.mjs --publish --sha "$(git rev-parse HEAD)" --wait 0
+          fi

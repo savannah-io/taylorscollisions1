@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Visual language ported from the Taylor's Collision homepage: Bebas display
+   type, uppercase tracking, a dark layered hero, gradient CTAs, corner-bracket
+   3D tile, grain. All colours resolve through the per-mock CSS variables. */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    background: rgb(var(--ink-deep));
+  }
+  body {
+    @apply font-body bg-white;
+    color: rgb(var(--p-950));
+    letter-spacing: -0.011em;
+    overflow-x: hidden;
+  }
+  ::selection { background: rgb(var(--accent) / 0.3); }
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-site px-5 sm:px-8; }
+
+  .font-display, .display {
+    font-family: theme('fontFamily.display');
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 0.88;
+    text-transform: uppercase;
+  }
+
+  .eyebrow {
+    font-weight: 650;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  /* ===== Buttons ===== */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md font-semibold uppercase whitespace-nowrap;
+    padding: 0.95rem 1.6rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    transition: transform 220ms cubic-bezier(.2,.7,.2,1), box-shadow 220ms, background-color 220ms, border-color 220ms;
+  }
+  .btn:active { transform: translateY(0) scale(0.98); }
+  .btn-accent {
+    color: rgb(var(--on-accent));
+    background: linear-gradient(180deg, rgb(var(--a-400)) 0%, rgb(var(--accent)) 100%);
+    box-shadow: 0 14px 36px -12px rgb(var(--accent) / 0.65), inset 0 1px 0 rgb(255 255 255 / 0.28);
+  }
+  .btn-accent:hover { transform: translateY(-1px); box-shadow: 0 18px 44px -12px rgb(var(--accent) / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.28); }
+  .btn-ghost {
+    color: #fff;
+    border: 1.5px solid rgb(255 255 255 / 0.5);
+    background: rgb(255 255 255 / 0.05);
+    backdrop-filter: blur(4px);
+  }
+  .btn-ghost:hover { background: rgb(255 255 255 / 0.12); border-color: #fff; transform: translateY(-1px); }
+  .btn-ink {
+    color: #fff;
+    background: linear-gradient(180deg, rgb(var(--p-800)) 0%, rgb(var(--ink)) 100%);
+    box-shadow: 0 14px 32px -14px rgb(var(--ink) / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.12);
+  }
+  .btn-ink:hover { transform: translateY(-1px); box-shadow: 0 18px 40px -14px rgb(var(--ink) / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.12); }
+
+  /* ===== Hero ===== */
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: rgb(var(--ink));
+    padding-top: calc(64px + 2.75rem);
+    padding-bottom: 3.5rem;
+  }
+  @media (min-width: 1024px) {
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(72px + 2rem);
+      padding-bottom: 3rem;
+    }
+  }
+
+  /* Fallback background — no photo needed. Layered radial light, a fine
+     grid fading out from the headline, diagonal stripes, grain. */
+  .hero-fallback {
+    background:
+      radial-gradient(60% 55% at 85% 12%, rgb(var(--accent) / 0.26) 0%, transparent 62%),
+      radial-gradient(55% 60% at 8% 100%, rgb(var(--p-500) / 0.42) 0%, transparent 64%),
+      radial-gradient(40% 35% at 50% 45%, rgb(var(--p-700) / 0.35) 0%, transparent 70%),
+      linear-gradient(165deg, rgb(var(--ink)) 0%, rgb(var(--ink-deep)) 100%);
+  }
+  .hero-grid-lines {
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(70% 70% at 30% 40%, #000 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(70% 70% at 30% 40%, #000 0%, transparent 75%);
+  }
+  .stripes {
+    background-image: repeating-linear-gradient(-45deg, transparent, transparent 40px, rgb(255 255 255 / 0.5) 40px, rgb(255 255 255 / 0.5) 80px);
+  }
+
+  /* Headline sizes chosen by headline length (see Hero.jsx). */
+  .hl { font-size: var(--hl-m); }
+  @media (min-width: 1024px) { .hl { font-size: var(--hl-d); } }
+  .hl-xl { --hl-m: clamp(3.6rem, 17vw, 6.5rem); --hl-d: clamp(5.5rem, 9vw, 9.5rem); }
+  .hl-lg { --hl-m: clamp(3.1rem, 13.5vw, 5.4rem); --hl-d: clamp(4.75rem, 7.6vw, 8.25rem); }
+  .hl-md { --hl-m: clamp(2.7rem, 11vw, 4.4rem); --hl-d: clamp(4rem, 6vw, 6.75rem); }
+  .hl-sm { --hl-m: clamp(2.3rem, 9.4vw, 3.7rem); --hl-d: clamp(3.3rem, 4.9vw, 5.5rem); }
+  @media (min-width: 1024px) {
+    .has-model .hl-xl { --hl-d: clamp(4.75rem, 7.4vw, 8rem); }
+    .has-model .hl-lg { --hl-d: clamp(4rem, 6.2vw, 6.75rem); }
+    .has-model .hl-md { --hl-d: clamp(3.4rem, 5vw, 5.5rem); }
+    .has-model .hl-sm { --hl-d: clamp(2.9rem, 4.1vw, 4.6rem); }
+  }
+
+  /* Hero entrance — pure CSS so the first paint never waits on JavaScript. */
+  .rise { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .rise-1 { animation-delay: 0.08s; }
+  .rise-2 { animation-delay: 0.2s; }
+  .rise-3 { animation-delay: 0.32s; }
+  .rise-4 { animation-delay: 0.44s; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* ===== 3D model tile (Taylor's hero-model) ===== */
+  .model-tile {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 11;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background:
+      radial-gradient(60% 60% at 50% 50%, rgb(var(--accent) / 0.2) 0%, transparent 62%),
+      linear-gradient(160deg, rgb(var(--p-700) / 0.22), rgb(var(--ink-deep) / 0.55));
+    box-shadow:
+      inset 0 0 0 1px rgb(var(--a-300) / 0.22),
+      0 30px 60px -30px rgb(var(--accent) / 0.55);
+    touch-action: none;
+  }
+  @media (min-width: 1024px) {
+    .model-tile { aspect-ratio: 5 / 4; max-height: 64vh; }
+  }
+  .bracket { position: absolute; width: 1.25rem; height: 1.25rem; pointer-events: none; z-index: 10; border-color: rgb(var(--a-300) / 0.75); }
+
+  /* ===== Cards ===== */
+  .card {
+    position: relative;
+    background: #fff;
+    border-radius: 1.25rem;
+    box-shadow:
+      0 0 0 1px rgb(var(--p-100)),
+      0 1px 2px rgb(var(--p-900) / 0.04),
+      0 18px 40px -28px rgb(var(--p-900) / 0.35);
+    transition: transform 280ms cubic-bezier(.2,.7,.2,1), box-shadow 280ms;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow:
+      0 0 0 1px rgb(var(--accent) / 0.55),
+      0 1px 2px rgb(var(--p-900) / 0.04),
+      0 26px 50px -26px rgb(var(--p-900) / 0.45);
+  }
+  .card-bar {
+    position: absolute; left: 1.25rem; right: 1.25rem; bottom: 0; height: 3px;
+    border-radius: 3px 3px 0 0;
+    background: rgb(var(--accent));
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 320ms cubic-bezier(.2,.7,.2,1);
+  }
+  .card:hover .card-bar { transform: scaleX(1); }
+
+  /* Light section wash + grain (Taylor's services/booking backdrop) */
+  .wash {
+    background:
+      radial-gradient(50% 40% at 0% 0%, rgb(var(--p-100) / 0.8) 0%, transparent 70%),
+      radial-gradient(45% 40% at 100% 100%, rgb(var(--a-100) / 0.7) 0%, transparent 70%),
+      #fff;
+  }
+
+  /* ===== Form fields ===== */
+  .field {
+    @apply w-full rounded-xl bg-white px-4 py-3 text-[0.95rem] outline-none;
+    color: rgb(var(--p-950));
+    box-shadow: 0 0 0 1px rgb(var(--p-200));
+    transition: box-shadow 180ms;
+  }
+  .field::placeholder { color: rgb(var(--p-400)); }
+  .field:focus { box-shadow: 0 0 0 2px rgb(var(--accent)); }
+  .label {
+    @apply mb-1.5 block text-[0.7rem] font-semibold uppercase;
+    letter-spacing: 0.12em;
+    color: rgb(var(--primary-on-light));
+  }
+  .choice {
+    @apply flex w-full items-center justify-between gap-3 rounded-xl px-4 py-3.5 text-left text-[0.95rem] font-medium;
+    color: rgb(var(--p-950));
+    box-shadow: 0 0 0 1px rgb(var(--p-200));
+    transition: box-shadow 180ms, background-color 180ms, transform 180ms;
+  }
+  .choice:hover { box-shadow: 0 0 0 1.5px rgb(var(--accent)); background: rgb(var(--a-50)); }
+  .choice:active { transform: scale(0.99); }
+  .choice[aria-checked="true"] { box-shadow: 0 0 0 2px rgb(var(--accent)); background: rgb(var(--a-50)); }
+}
+
+@layer utilities {
+  .grain { position: relative; }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.9'/></svg>");
+  }
+  .grain-light::after { mix-blend-mode: multiply; opacity: 0.035; }
+  .text-balance { text-wrap: balance; }
+  .pb-safe { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+}
+
+/* Scroll reveals — CSS scroll-driven animations, no JavaScript. Browsers
+   without support simply show everything immediately. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

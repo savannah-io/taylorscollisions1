@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/business-schema.json",
+  "slug": "mugsys-coffee-co",
+  "businessName": "Mugsy's",
+  "trade": "Coffee shop & micro café",
+  "town": "Savannah, GA",
+  "phone": null,
+  "email": null,
+  "address": "1102 Montgomery St, Savannah, GA 31401",
+  "hours": "Open daily from 7am",
+  "headline": "Espresso to go. Baked from scratch.",
+  "subHeadline": "A brand-new coffee shop and micro café at Montgomery & Park, on the west side of Savannah's Victorian District.",
+  "services": [
+    { "name": "Espresso & Coffee", "blurb": "Espresso and coffee drinks, made to order." },
+    { "name": "Baked from Scratch", "blurb": "A small selection of house-baked treats — like the chocolate chip cookie." },
+    { "name": "Grab-and-Go", "blurb": "Built for a quick stop, with rail seating along the storefront." }
+  ],
+  "whyUs": null,
+  "about": "Mugsy's is a new coffee shop and micro café, built out from the ground up at Montgomery Street and Park Avenue on the west side of Savannah's Victorian District. It's mostly grab-and-go, with rail seating along the storefront, and opens at 7am every day.",
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "heroImage": null,
+  "model3d": "espresso-machine",
+  "model3dTrade": "food/coffee",
+  "colors": null,
+  "ctaText": null,
+  "logoUrl": null,
+  "imageUrls": [],
+  "lead": null,
+  "_meta": {
+    "builtFrom": [
+      "Build brief Part 7 (lead list: coffee shop, 1102 Montgomery St)",
+      "https://eatitandlikeit.com/mugsys-coffee-shop-and-micro-cafe-now-open-in-savannahs-victorian-district/ (published 2026-11-03: name, location, menu, hours)"
+    ],
+    "fieldGaps": [
+      "businessName: the business is 'Mugsy's' (IG @mugsyscafe). 'Mugsy's Coffee Co' is an UNRELATED roaster in Clarksville, TN. Slug kept as 'mugsys-coffee-co' because the build brief named the sample that way — rename to 'mugsys' before any real send.",
+      "phone: the lead list's (201) 693-6024 appears in no public source (NJ area code, possibly personal) — null, never used.",
+      "hours: only 'open seven days from 7am' is published; closing time unknown.",
+      "colors: no brand colours found — Boro defaults.",
+      "services: the public menu is only 'espresso and coffee drinks' + 'baked-from-scratch items'; the third entry encodes their grab-and-go format, also from the source.",
+      "rating / reviewCount / reviews: not verified — hidden.",
+      "heroImage: not generated yet (Muse, Part 5B formula)."
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "_howToEdit": "Each entry is matched against a mock's \"trade\" text. An entry matches if ANY of its \"match\" keywords appears as a whole word (plurals count; end a keyword with * to match word starts, e.g. \"auto*\" matches \"automotive\"). The FIRST matching entry wins, so keep specific trades ABOVE general ones (retail is near the bottom because \"shop\" appears in many trades). To add a trade: copy an entry, change category + match + texts. ctaText = the button text when a mock's JSON has no ctaText. ctaTarget = where those buttons scroll: \"quote\" (the demo form), \"services\" (the services/menu grid) or \"visit\" (address + hours in the footer). servicesTitle = heading over the services grid. formTitle = heading on the demo form.",
+  "trades": [
+    {
+      "category": "auto",
+      "match": ["auto*", "collision", "body shop", "mechanic", "car", "tire", "tyre", "detailing", "transmission", "brake"],
+      "ctaText": "Get a repair quote",
+      "ctaTarget": "quote",
+      "servicesTitle": "What we fix",
+      "formTitle": "Get a repair quote"
+    },
+    {
+      "category": "marine",
+      "match": ["marine", "boat", "outboard", "yacht", "dock", "pontoon"],
+      "ctaText": "Get a quote",
+      "ctaTarget": "quote",
+      "servicesTitle": "What we do",
+      "formTitle": "Request a quote"
+    },
+    {
+      "category": "salon/beauty",
+      "match": ["nail", "salon", "beauty", "hair", "barber", "lash", "brow", "spa", "esthetic*", "makeup", "wax*", "manicure", "pedicure"],
+      "ctaText": "Book an appointment",
+      "ctaTarget": "quote",
+      "servicesTitle": "Services",
+      "formTitle": "Book an appointment"
+    },
+    {
+      "category": "food",
+      "match": ["restaurant", "food", "coffee", "cafe", "café", "bakery", "kitchen", "grill", "bbq", "barbecue", "catering", "pizza", "diner", "bistro", "eatery", "deli", "juice", "smoothie", "dessert*", "ice cream", "taco*", "lounge", "bar"],
+      "ctaText": "See the menu",
+      "ctaTarget": "services",
+      "servicesTitle": "On the menu",
+      "formTitle": "Ask about an order"
+    },
+    {
+      "category": "contractor",
+      "match": ["contractor", "construction", "remodel*", "roof*", "plumb*", "electric*", "hvac", "landscap*", "lawn", "painting", "painter", "handyman", "concrete", "fence", "fencing", "flooring", "pressure wash*"],
+      "ctaText": "Get a free estimate",
+      "ctaTarget": "quote",
+      "servicesTitle": "What we do",
+      "formTitle": "Get a free estimate"
+    },
+    {
+      "category": "cleaning",
+      "match": ["cleaning", "cleaner", "janitorial", "maid", "housekeeping"],
+      "ctaText": "Get a free estimate",
+      "ctaTarget": "quote",
+      "servicesTitle": "What we clean",
+      "formTitle": "Get a free estimate"
+    },
+    {
+      "category": "fitness",
+      "match": ["fitness", "gym", "personal train*", "trainer", "crossfit", "yoga", "pilates", "boxing", "martial art*"],
+      "ctaText": "Book a session",
+      "ctaTarget": "quote",
+      "servicesTitle": "Train with us",
+      "formTitle": "Book a session"
+    },
+    {
+      "category": "retail",
+      "match": ["gift", "boutique", "store", "mercantile", "retail", "shop", "market", "florist", "jewel*", "thrift", "antique*"],
+      "ctaText": "Visit us today",
+      "ctaTarget": "visit",
+      "servicesTitle": "What you'll find",
+      "formTitle": "Ask us anything"
+    }
+  ],
+  "default": {
+    "category": "default",
+    "ctaText": "Contact us",
+    "ctaTarget": "quote",
+    "servicesTitle": "What we do",
+    "formTitle": "Get in touch"
+  }
+}

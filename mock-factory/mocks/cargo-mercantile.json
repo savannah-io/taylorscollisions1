@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/business-schema.json",
+  "slug": "cargo-mercantile",
+  "businessName": "Cargo Mercantile",
+  "trade": "Gift shop",
+  "town": "Savannah, GA",
+  "phone": "(646) 431-1701",
+  "email": null,
+  "address": "425 E President St, Savannah, GA 31401",
+  "hours": null,
+  "headline": "Colorful gifts that make you smile",
+  "subHeadline": "Gifts, greeting cards, apparel and Savannah goods — between Columbia and Greene Squares, downtown.",
+  "services": [
+    { "name": "Colorful Gifts", "blurb": "Bright, cheerful finds — things that make you smile." },
+    { "name": "Greeting Cards", "blurb": "Cards to go with every gift." },
+    { "name": "Apparel", "blurb": "Wearables from the shop's colorful mix." },
+    { "name": "Savannah Merchandise", "blurb": "Souvenirs and Savannah goods from downtown." }
+  ],
+  "whyUs": null,
+  "about": "Cargo Mercantile is a tiny, colorful gift shop on the ground floor of 425 East President Street, between Columbia and Greene Squares in downtown Savannah. It opened in 2026 and carries gifts, greeting cards, apparel and Savannah merchandise. The shop doesn't sell online yet — so come by.",
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "heroImage": null,
+  "model3d": "gift-box",
+  "model3dTrade": "retail/gift",
+  "colors": { "primary": "#0E2D46", "accent": "#E04529" },
+  "ctaText": null,
+  "logoUrl": null,
+  "imageUrls": [],
+  "lead": null,
+  "_meta": {
+    "builtFrom": [
+      "Build brief Part 7 (lead list: gift shop, 425 E President St, (646) 431-1701)",
+      "https://www.cargomercantile.com/ (goods, 'most colorful little shop in downtown Savannah', no online sales yet, logo colours)",
+      "https://www.savannahchamber.com/news-and-events/news/new-members/new-members-for-the-week-of-november-16-2026/ (address + phone confirmed)",
+      "City of Savannah May 2026 new-business list (licence start 2026-05-06)"
+    ],
+    "fieldGaps": [
+      "hours: only holiday-week hours are posted ('ish') — null until regular hours are published.",
+      "email: not published.",
+      "They DO have a Wix website (cargomercantile.com) — the pitch angle is 'it doesn't sell online yet', not 'no website'.",
+      "rating / reviewCount / reviews: not verified — hidden.",
+      "heroImage: not generated yet (Muse, Part 5B formula)."
+    ]
+  }
+}

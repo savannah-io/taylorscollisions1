@@ -1,0 +1,37 @@
+{
+  "name": "boro-mock-factory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Boro Websites mock factory: one JSON per prospect in mocks/ becomes one static mock homepage at /<slug>/.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "mocks:batch": "node scripts/batch.mjs",
+    "mock": "node scripts/batch.mjs --only",
+    "mocks:check": "node scripts/check.mjs",
+    "mock:remove": "node scripts/remove.mjs",
+    "build": "node scripts/prepare.mjs && next build && node scripts/finish.mjs",
+    "preview": "node scripts/batch.mjs --local --serve",
+    "dev": "node scripts/prepare.mjs && next dev -p 3100",
+    "stockpile:fetch": "node scripts/stockpile-fetch.mjs",
+    "stockpile:add": "node scripts/stockpile-add.mjs",
+    "mocks:status": "node scripts/status-board.mjs",
+    "ops": "node scripts/ops.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource/bebas-neue": "5.3.0",
+    "@react-three/drei": "9.122.0",
+    "@react-three/fiber": "8.18.0",
+    "autoprefixer": "10.4.21",
+    "next": "14.2.35",
+    "postcss": "8.5.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sharp": "0.34.5",
+    "tailwindcss": "3.4.17",
+    "three": "0.165.0"
+  }
+}

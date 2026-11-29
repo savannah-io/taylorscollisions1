@@ -1,0 +1,33 @@
+# Mock factory: validate mock JSON on every push that touches it.
+# Gives Muse a green ✓ / red ✗ on the commit within seconds, with each problem
+# pinned to the JSON file in plain English. Read-only: it never deploys,
+# commits or touches the Taylor's Collision site. Vercel does the deploying.
+name: Mock factory — check mock JSON
+
+on:
+  push:
+    paths:
+      - 'mock-factory/mocks/**'
+      - 'mock-factory/generated/**'
+      - 'mock-factory/assets-3d/INDEX.json'
+      - 'mock-factory/config/**'
+      - 'mock-factory/scripts/lib/**'
+  pull_request:
+    paths:
+      - 'mock-factory/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Validate mock JSON
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate every mock JSON (zero dependencies — no npm install)
+        run: node mock-factory/scripts/check.mjs --ci
