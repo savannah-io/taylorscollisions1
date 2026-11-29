@@ -12,6 +12,9 @@ You never need a terminal, a local copy of the code, or a Vercel login.
 | One-call operations | Workflow **"Mock factory — ops"**: https://github.com/savannah-io/taylorscollisions1/actions/workflows/mock-factory-ops.yml |
 | Live link list / live detail | https://boro-mocks.vercel.app/_links.txt · https://boro-mocks.vercel.app/_report.json |
 | Design | Every mock is the **Taylor's Collision homepage design**, generated from its JSON: see https://boro-mocks.vercel.app/taylors/ |
+| **Starter template** (copy it for every new mock) | `mocks/starter.json`. See it live with placeholders at https://boro-mocks.vercel.app/starter/ |
+| Colour previews (one per colour preset) | `https://boro-mocks.vercel.app/starter-<colour>/`, e.g. /starter-red/, /starter-purple/, /starter-green/ |
+| Research prompt (run it for every lead) | `mock-factory/RESEARCH-PROMPT.md` |
 | This manual | `mock-factory/MUSE.md` (always read the copy on `main`) |
 
 ## Contents
@@ -49,8 +52,13 @@ Pushing a file to main = publishing it. Live: https://boro-mocks.vercel.app/<slu
 Every session starts by reading pinned issue #8 "📋 Mock factory — live status".
 
 LOOK. Every mock is the Taylor's Collision homepage design. I control it only through the
-mock's JSON: theme (one colour setting), fonts, logo (screenshot), hero image/video
-(desktop + mobile), every text, which sections show. Never HTML, never code.
+mock's JSON: theme (one colour word: red, green, purple, gold…), fonts, logo (screenshot),
+hero image/video (desktop + mobile), their photos (gallery), every text, which sections show.
+Never HTML, never code.
+
+START. Every new mock = a copy of mock-factory/mocks/starter.json, filled with what
+RESEARCH-PROMPT.md finds. Placeholders I can't replace (Your Company, (000) 000-0000,
+info@yourcompany.com, [anything in brackets]…) are hidden automatically — I never type fake info.
 
 WHAT I MAY CHANGE. Only mock-factory/mocks/, mock-factory/generated/, mock-factory/config/,
 and the "view" field of a model in mock-factory/assets-3d/INDEX.json. Stockpile additions and
@@ -120,10 +128,11 @@ every other mock stays live.
 - Is it **already mocked**? Look for its business name on the status board (#8) and in the
   Tracker. If a mock exists, update it (Part 4.12) rather than creating a second one.
 
-### Step 1 — Collect their REAL public facts
-Sources, in order: their own website → Google Business Profile → their Instagram/Facebook
-pages → Yelp / local news / chamber listings → the lead post itself. Record each source URL
-in `_meta.builtFrom`.
+### Step 1 — Research: run `RESEARCH-PROMPT.md`
+It's a ready-to-run prompt with the search plan (Google, their Google profile, website, socials,
+directories, the lead post). It tells you exactly which JSON field each fact goes in, plus
+images, colours and starter copy. Find as much as you can. Record each source URL in
+`_meta.builtFrom`.
 
 | Collect | Rule |
 |---|---|
@@ -162,9 +171,14 @@ Generate a wide desktop image, and ideally a tall phone image, with the prompt f
 Optionally add a short muted video. Upload each to `generated/` **before** the JSON.
 
 ### Step 5 — Write the JSON and upload it
-Start from `mock-factory/mocks/_TEMPLATE.json` (every control is there, set to `null` =
-default). Replace every `REPLACE…` value, fill what you know (Part 4.3), and delete the
-`_comments` block. Fill `lead` with the provenance: platform, handle, verbatim ask, post URL,
+**Copy `mock-factory/mocks/starter.json`** to `mocks/<slug>.json`. It has every control,
+filled with placeholders. Replace what you found (Part 4.3) and delete the `_comments` block.
+- Placeholders in `slug`, `businessName`, `trade`, `town`, the headline or service names
+  **stop the build**: those must be real.
+- Any other placeholder you leave (phone, email, claims, badges, reviews, photos, social) is
+  **hidden automatically**, and the board lists them.
+- Set `"theme"` to their colour word and `"model3d"` to a model for THEIR trade. The starter's
+  car only fits auto shops, and you'll get a warning otherwise. Fill `lead` with the provenance: platform, handle, verbatim ask, post URL,
 post date, `tier: 1`. Then `PUT /contents/mock-factory/mocks/<slug>.json` (Part 7).
 
 ### Step 6 — Verify (about 30 s, then 1–3 min)
@@ -186,7 +200,7 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 [ ] theme chosen (preset or primary+dark) · fonts (optional)
 [ ] 3D model chosen (or null + "stockpile gap" note)
 [ ] hero desktop (+ mobile) image (+ optional video) uploaded to generated/
-[ ] JSON uploaded to mocks/<slug>.json
+[ ] JSON (a copy of starter.json) uploaded to mocks/<slug>.json — no "starter placeholder" errors
 [ ] Validate mock JSON ✓   [ ] Live status ✓   [ ] link returns 200
 [ ] logged in Master Tracker
 [ ] Part 6 checklist → sent and logged  /  not sent: reason told to Ju
@@ -198,25 +212,35 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 
 **Every mock is the Taylor's Collision homepage design, generated from its JSON.** You never
 edit HTML or code. You change the JSON, and the page rebuilds itself in Taylor's design with
-your words, images, colours and fonts. Open `https://boro-mocks.vercel.app/taylors/` to see
-the design with every section filled in. Its JSON (`mocks/taylors.json`) is the best example
-of every field.
+your words, images, colours and fonts. See the design two ways:
+- `https://boro-mocks.vercel.app/starter/` is the **starter template**: every section, with
+  placeholders showing what goes where (`mocks/starter.json`).
+- `https://boro-mocks.vercel.app/taylors/` is the same design fully filled in with a real
+  business (`mocks/taylors.json`).
 
 **The one rule for every field:** `null` (or missing) = use the smart default ·
 `false` = hide that thing · `[]` = none. Nothing is ever invented: sections whose data is
 missing are hidden.
+
+**Starter placeholders** count as missing on any real mock: `Your Company`, `Your City`,
+`(000) 000-0000`, `info@yourcompany.com`, `123 Main Street`, `0:00`, `00+`, `0.0★`,
+`Since 0000`, anything in `[square brackets]` and any `generated/starter-…` image. In
+essential fields (`slug`, `businessName`, `trade`, `town`, headline, service names) they stop
+the build. Anywhere else, that part is hidden and the board lists it.
 
 ### 4.1 File map
 
 | Path (inside `mock-factory/`) | What it is | You… |
 |---|---|---|
 | `mocks/<slug>.json` | One prospect's whole site. **Your main tool** | Create, edit, delete (Part 7) |
-| `mocks/_TEMPLATE.json` | The copy-me starter with every control | Read only, copy from it |
+| `mocks/starter.json` | **The starter template**: Taylor's design with placeholders, live at /starter/. Copy it for every new mock | Read only, copy from it |
 | `mocks/taylors.json` | Taylor's Collision fully filled in: the reference for every field | Read only |
 | `generated/<slug>-logo.png` | Their logo screenshot | Upload, replace, delete |
 | `generated/<slug>-hero.webp` / `-hero-mobile.webp` | Hero background images (desktop / phone) | Upload, replace, delete |
 | `generated/<slug>-hero.mp4` / `-hero-mobile.mp4` | Optional hero background videos | Upload, replace, delete |
 | `generated/<slug>-cert-1.png` … | Their real certification or badge images (optional) | Upload, replace, delete |
+| `generated/<slug>-photo-1.webp` … | Their own photos for the gallery (optional, up to 9) | Upload, replace, delete |
+| `RESEARCH-PROMPT.md` | The research prompt to run for every lead | Read only |
 | `config/themes.json` | The colour presets | Add a preset (4.4) |
 | `config/fonts.json` | The available fonts | Read only |
 | `config/trade-defaults.json` | Defaults per trade (button text, theme, form fields, icons) | Edit (4.10) |
@@ -240,8 +264,9 @@ takedowns and renames find the files.
 | 6 | **Booking**: heading + the DEMO date → time → details calendar | `booking.*` | Taken out of `sections` |
 | 7 | **Guarantee**: badges + certification logos | `guarantee.*` (or real `whyUs` points) | `guarantee` is null |
 | 8 | **Services**: heading + bento grid (the first service is the big card) | `servicesSection.*`, `services[]` | Never (needs 3+ services) |
-| 9 | **Reviews**: badge, title, review cards | `reviewsSection.*`, `reviews[]`, `reviewsSource` | `reviews` is `[]` |
-| 10 | **Footer**: bright band + logo/about/social + Explore + Visit + Hours + mock line | `footer.*`, `about`, `social`, `address`, `hours`, `email` | Never (the mock line is mandatory) |
+| 9 | **Gallery**: their own photos in a grid (the first is big) | `gallery.*` | No photos |
+| 10 | **Reviews**: badge, title, review cards | `reviewsSection.*`, `reviews[]`, `reviewsSource` | `reviews` is `[]` |
+| 11 | **Footer**: bright band + logo/about/social + Explore + Visit + Hours + mock line | `footer.*`, `about`, `social`, `address`, `hours`, `email` | Never (the mock line is mandatory) |
 | — | Section order + on/off | `sections` | — |
 | — | Cursor halo, sparks, ambient particles, custom cursor | `effects.*` | `false` each |
 
@@ -320,6 +345,10 @@ only their real certifications).
 `featuredLabel` (link on the big card; `false` = none), `button`
 (`{ "label": "Explore Our Services", "href": "https://their-site.com/services" }`).
 
+**Gallery** (`gallery.*`, **their own photos only**): `eyebrow`, `title` (`"Our Work."`), `text`,
+`images` (`["generated/<slug>-photo-1.webp", …]`, or objects `{ "src", "alt" }`, up to 9).
+Never people's faces in focus, never another business's or stock photos.
+
 **Reviews** (`reviewsSection.*` + `reviews` + `reviewsSource`): `reviews` =
 `[{ "text": "…", "author": "Jordan P.", "rating": 5 }]` (**real only**).
 `"reviewsSource": "google"` shows the Google badge and "Verified Customer". The section has
@@ -329,47 +358,63 @@ only their real certifications).
 `extraLink` (`{ "label": "Join Our Team", "href": "https://…" }`). The mock line is always added.
 
 **Layout + effects**: `sections` = order and visibility, e.g.
-`["hero", "ctaBand", "services", "booking", "reviews"]` (the hero is always first).
+`["hero", "ctaBand", "services", "gallery", "booking", "reviews"]` (the hero is always first).
 `effects` = `{ "cursorHalo": true, "cursorSparks": true, "ambientField": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
 
 **3D**: `model3d` (a stockpile id, Part 5), `model3dTrade` (your note).
 
 **Not shown on the page**: `lead`, `_meta` (`builtFrom`, `fieldGaps`, `doNotSend`), `_comments`.
 
-### 4.4 Colours: ONE setting (`theme`)
-`"theme": "<preset>"` recolours **everything**: buttons, gradients, glows, stripes, the
-calendar, the 3D lighting and the cursor effects.
+### 4.4 Colours: ONE word (`theme`)
+`"theme": "red"` recolours **everything**: buttons, bands, gradients, glows, stripes, the
+calendar, the 3D lighting and the cursor effects. Every preset is tuned to look premium:
+deeper, richer tones (royal not neon, forest not lime, gold not yellow) on a deep
+background. **See each one live** on the starter (the links below).
 
-| Preset | Colours | Best for |
-|---|---|---|
-| `sky-navy` | Light blue + dark navy (Taylor's Collision — exact) | auto body, collision, mechanics, detailing |
-| `blue-black` | Blue + black | auto, towing, tech, anything bold |
-| `royal-navy` | Royal blue + deep navy | professional services, insurance, legal, real estate |
-| `aqua-deep` | Aqua + deep sea | marine, boats, pools, pressure washing |
-| `teal-navy` | Teal + navy | cleaning, medical, dental, wellness |
-| `emerald-forest` | Green + forest | landscaping, lawn care, outdoors, organic food |
-| `lime-black` | Lime + black | fitness, energy, sports |
-| `gold-navy` | Gold + navy (Boro house colours) | default / premium / anything |
-| `amber-charcoal` | Amber + charcoal | contractors, construction, roofing, trucking |
-| `orange-slate` | Orange + slate | retail, gift shops, hardware |
-| `red-black` | Red + black | fitness, barbers, BBQ, towing |
-| `crimson-charcoal` | Crimson + charcoal | restaurants, bars, lounges |
-| `copper-espresso` | Copper + espresso | coffee, bakeries, soul food, BBQ |
-| `pink-plum` | Pink + plum | salons, lashes, boutiques, desserts |
-| `lavender-midnight` | Lavender + midnight | nail studios, spas, beauty |
-| `purple-black` | Purple + black | lounges, nightlife, creative studios |
-| `slate-black` | Silver-slate + black (monochrome) | luxury, detailing, minimalist brands |
+| Preset (write this) | Look | Best for | Live preview |
+|---|---|---|---|
+| `sky` | Light blue + deep navy — Taylor's Collision exact | the starter template; auto body, mechanics, detailing, anything clean + techy | https://boro-mocks.vercel.app/starter-sky/ |
+| `blue` | Royal blue + midnight | auto, towing, plumbing, HVAC, insurance, tech | https://boro-mocks.vercel.app/starter-blue/ |
+| `navy` | Navy + deep navy | marine, legal, finance, real estate, security | https://boro-mocks.vercel.app/starter-navy/ |
+| `teal` | Deep teal + dark ocean | pools, cleaning, dental, medical, wellness, marine | https://boro-mocks.vercel.app/starter-teal/ |
+| `green` | Forest green + evergreen | landscaping, lawn care, outdoors, garden centres, organic | https://boro-mocks.vercel.app/starter-green/ |
+| `gold` | Gold + near-black | construction, roofing, premium services, jewellers, barbers | https://boro-mocks.vercel.app/starter-gold/ |
+| `boro` | Gold + navy (Boro house colours) | default / premium / anything | https://boro-mocks.vercel.app/starter-boro/ |
+| `orange` | Burnt orange + charcoal | retail, hardware, BBQ, moving, auto parts | https://boro-mocks.vercel.app/starter-orange/ |
+| `red` | Deep red + black | restaurants, fitness, towing, fire/safety, pizza | https://boro-mocks.vercel.app/starter-red/ |
+| `burgundy` | Burgundy + wine-black | lounges, wine bars, steakhouses, salons, boutiques | https://boro-mocks.vercel.app/starter-burgundy/ |
+| `pink` | Rose + plum-black | salons, lashes, nails, bakeries, boutiques | https://boro-mocks.vercel.app/starter-pink/ |
+| `purple` | Royal purple + midnight | nail studios, spas, beauty, lounges, creative studios | https://boro-mocks.vercel.app/starter-purple/ |
+| `brown` | Coffee brown + espresso | coffee shops, bakeries, soul food, leather, woodwork | https://boro-mocks.vercel.app/starter-brown/ |
+| `charcoal` | Steel grey + black (monochrome) | black/white/grey brands, luxury, detailing, minimalist | https://boro-mocks.vercel.app/starter-charcoal/ |
 
-**Custom from their logo:** `"theme": { "primary": "#E04529", "dark": "#0E2D46" }`.
-- `primary` = their brightest brand colour (buttons and highlights). Use a medium-to-strong
-  shade: very pale colours make white button text hard to read, and you'll get a warning.
-- `dark` = a navy, black, charcoal or very deep version of their colour (the hero and dark
-  bands). Too light and it's deepened automatically, with a warning.
-- Mix the two: `{ "preset": "pink-plum", "dark": "#000000" }` keeps a preset's primary and
-  swaps the dark.
+**Everyday words work too:**
+- `sky` ← baby-blue, cyan, light-blue, taylors
+- `blue` ← cobalt, royal-blue
+- `navy` ← dark-blue, indigo
+- `teal` ← aqua, mint, turquoise
+- `green` ← emerald, forest, lime, olive, sage
+- `gold` ← amber, mustard, yellow
+- `orange` ← copper, rust
+- `red` ← crimson, scarlet
+- `burgundy` ← maroon, oxblood, wine
+- `pink` ← blush, fuchsia, magenta, rose
+- `purple` ← lavender, lilac, plum, violet
+- `brown` ← beige, coffee, espresso, tan
+- `charcoal` ← black, gray, grey, monochrome, silver, white
 
-**Add a preset:** edit `config/themes.json` → copy any entry under `presets`, rename it, change
-`primary`, `dark`, `label` and `bestFor`. Every mock can then use it by name.
+**How to choose:** look at their logo, sign or website, and write the colour family. A black,
+white or grey brand → `charcoal`. Can't tell → `null` (the trade default).
+
+**Exact brand colour instead:** `"theme": { "primary": "#E04529", "dark": "#0E2D46" }`.
+- `primary` = their main brand colour. Use a medium-to-deep shade; very pale colours get a
+  warning.
+- `dark` = a navy, black, charcoal or very deep shade. If it's too light, it's deepened
+  automatically.
+- `{ "preset": "red", "dark": "#000000" }` keeps a preset but swaps its dark.
+
+**Add a preset:** `config/themes.json` → copy an entry under `presets`, rename it, change
+`primary` + `dark`. It gets a live preview at `/starter-<name>/` automatically.
 
 ### 4.5 Fonts (`fonts`)
 `"fonts": { "display": "<name>", "body": "<name>" }`. Only these names work (self-hosted,
@@ -761,7 +806,9 @@ read issue #8, then this manual. The Tracker is your outreach log.
 | `is required and is missing or empty` | Fill that required field |
 | `isn't a valid slug` / `file is named … but its slug is …` | Lowercase-hyphen slug, matching the file name |
 | `rating must be the real Google rating as a number` | A number like `4.8` without quotes, or `null` |
-| `Still has template placeholder text in: …` | Replace every listed `REPLACE…` value |
+| `These still have starter placeholder text: …` | Those essential fields need the business's real details (name, trade, town, headline, service names) |
+| `Hidden because they still had starter placeholder text: …` | Not an error: those parts are hidden. Fill them with real info if you found it, or set them to null |
+| `"…" is a … model, but this business's trade is …` | Change `model3d` to a model for their trade (Part 5), or null |
 | `contains Taylor's phone number` (address/email/name) | Remove it. Taylor's details belong only in `taylors.json` |
 | `already used by …` | Two files share a slug; change one |
 | `isn't in the 3D stockpile` | Use an id from `INDEX.json`, or `null` |

@@ -31,6 +31,13 @@ Data flow: mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `
 (assets) → `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json
 overrides), the same as the live site.
 
+## Starter, presets, placeholders
+`mocks/starter.json` is the template every mock is copied from (placeholders, live at /starter/).
+`scripts/lib/validate.mjs` PLACEHOLDER_RE: on non-starter mocks, placeholders in essential fields
+are errors; elsewhere they are nulled (hidden) with a warning. `starter-<preset>` previews are
+generated virtually from starter.json for every preset in `config/themes.json` (aliases map colour
+words). Keep RESEARCH-PROMPT.md + MUSE.md in sync with any field change.
+
 ## Keep it JavaScript
 The repo-root `tsconfig.json` includes `**/*.ts(x)`, so any TypeScript file here would be
 type-checked by Taylor's production build. Write `.js`/`.jsx`/`.mjs` only.

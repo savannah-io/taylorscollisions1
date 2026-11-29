@@ -39,7 +39,7 @@
   "ctaText": null,
   "announcement": {
     "hours": "Mon–Fri · 0:00 AM – 0:00 PM",
-    "mobilePill": "[Their offer, e.g. Free Estimates]",
+    "mobilePill": "[Their offer]",
     "showAddress": true
   },
   "nav": [

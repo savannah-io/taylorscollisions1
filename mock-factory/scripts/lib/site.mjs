@@ -90,7 +90,7 @@ function resolveTarget(target, phone) {
   if (/^https:\/\//i.test(t)) return t
   if (t === 'call') return phone ? `tel:${phone.tel}` : '#schedule'
   const id = t.replace(/^#/, '')
-  return ['top', 'schedule', 'services', 'reviews', 'contact', 'process', 'guarantee'].includes(id) ? `#${id}` : '#schedule'
+  return ['top', 'schedule', 'services', 'reviews', 'contact', 'process', 'guarantee', 'gallery'].includes(id) ? `#${id}` : '#schedule'
 }
 // Rule for Muse: null (or missing) = use the default · false = hide it.
 function cta(v, defLabel, defTarget, phone) {

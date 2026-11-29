@@ -23,7 +23,8 @@ after every change and every 6 hours.
 
 ### Make or update a mock
 
-1. **Copy** `mock-factory/mocks/_TEMPLATE.json` to `mock-factory/mocks/<slug>.json`.
+1. **Research** the business with `RESEARCH-PROMPT.md`, then **copy** `mock-factory/mocks/starter.json`
+   (the starter template, live at https://boro-mocks.vercel.app/starter/) to `mock-factory/mocks/<slug>.json`.
    `<slug>` is the business name in lowercase with hyphens, e.g. `eclipse-studio`; it must match
    the `"slug"` inside.
 2. **Fill it in** from the lead's real, public data (§4). Anything you don't know is `null`
@@ -138,7 +139,15 @@ prospect.
   fonts, logo, hero image/video, icons, sections, quick switches).
 - **Every field filled in:** `mocks/taylors.json`, which reproduces taylorscollision.com. Compare it
   with https://boro-mocks.vercel.app/taylors/.
-- **Starter:** `mocks/_TEMPLATE.json`. Every control is present and set to `null` = default.
+- **Starter template:** `mocks/starter.json`, which is Taylor's design with placeholder info (Your Company,
+  (000) 000-0000, info@yourcompany.com…), live at https://boro-mocks.vercel.app/starter/. Copy it for every new
+  mock. Placeholders left in essential fields stop the build; anywhere else they're hidden
+  automatically, so a prospect never sees placeholder info.
+- **Research prompt:** `RESEARCH-PROMPT.md`. Muse runs it per lead to find everything public: contact
+  details, hours, services, starter copy, logo, colours, photos, real reviews and claims.
+- **Colours:** `"theme": "red"`. Colour words: sky, blue, navy, teal, green, gold, boro, orange, red,
+  burgundy, pink, purple, brown, charcoal (yellow → gold, maroon → burgundy…). Each one is previewed
+  live at `https://boro-mocks.vercel.app/starter-<colour>/`.
 - **Editor validation:** `schema/site-schema.json` (each sample points to it with `"$schema"`).
 
 **Rule for every field:** `null`/missing = smart default · `false` = hide · `[]` = none. Claims
@@ -157,7 +166,7 @@ A minimal mock needs only the core fields; everything else defaults from its tra
   "services": [ { "name": "Acrylic Sets", "blurb": "Full sets from $45." }, … 3–6 real ones ],
 
   // optional — the main levers:
-  "theme": "lavender-midnight",             // ONE colour setting: preset or { "primary", "dark" }
+  "theme": "purple",                        // ONE colour word (or { "primary", "dark" })
   "fonts": { "display": "DM Serif Display", "body": "DM Sans" },
   "logo": "generated/eclipse-studio-logo.png",
   "hero": { "background": { "desktop": "generated/eclipse-studio-hero.webp",
@@ -180,7 +189,8 @@ The old flat fields still work: `colors` → `theme`, `heroImage` → `hero.back
 | Misspelled field, including inside blocks (`hero.subHeadline`) | Warning: "did you mean `hero.subheadline`?" |
 | Unknown theme, font or icon; too-light colour; missing image/video file; video over 15 MB | Warning + safe fallback |
 
-Files starting with `_` (like `_TEMPLATE.json`) are never built.
+Files starting with `_` are never built. `starter-<colour>` pages are generated from `starter.json` on
+every build; they're previews, not files.
 
 ---
 
@@ -405,7 +415,8 @@ custom-header support.
 
 ```
 mock-factory/
-  mocks/                 one JSON per prospect (+ _TEMPLATE.json, never built)
+  mocks/                 one JSON per prospect + starter.json (the template every mock is copied from)
+  RESEARCH-PROMPT.md     the research prompt Muse runs for every lead
   generated/             hero images / logos / photos Muse saves (<slug>-hero.webp …)
   assets-3d/INDEX.json   licence-checked 3D stockpile; models/<id>.glb files
   config/themes.json     colour presets (one "theme" setting recolours a whole mock)
