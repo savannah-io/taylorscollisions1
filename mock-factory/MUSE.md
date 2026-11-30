@@ -54,7 +54,9 @@ Every session starts by reading pinned issue #8 "📋 Mock factory — live stat
 LOOK. Every mock is the Boro template. I control it only through the mock's JSON:
 vibe (one word for the whole look: soft-luxe, editorial, bold, clean, warm, street, studio),
 theme (one colour word: mauve, lavender, red, sage, gold…), logo (screenshot), hero
-image/video, their photos (gallery), every text, which sections show. Never HTML, never code.
+image/video, their photos (gallery), prices, press, the map, every text, which sections show.
+The loading screen, 3D dots, floating colour and proof bar come automatically from that data.
+Never HTML, never code.
 
 START. Every new mock = a copy of mock-factory/mocks/starter.json, filled with what
 RESEARCH-PROMPT.md finds. Placeholders I can't replace (Your Company, (000) 000-0000,
@@ -166,8 +168,18 @@ The business name in lowercase with hyphens, and nothing else: `Mugsy's` → `mu
 3. **Colours:** pick ONE theme (Part 4.4) that matches their brand (their logo/sign), or
    `{ "primary": "<their main brand colour>", "dark": "<deep shade>" }`. Leave it `null` to use
    the vibe's colour.
-4. **3D model:** a stockpile id that reads instantly as their trade (Part 5), or `null` plus a
-   Tracker note `stockpile gap: <trade>`.
+4. **3D model:** a stockpile id that reads instantly as their trade (Part 5, 109 figures), or
+   `null` plus a Tracker note `stockpile gap: <trade>`.
+5. **Proof and specifics (each one makes the page stronger; never invent any):**
+   - **Prices:** their published menu or price list → `"price": "From $40"` on each service.
+   - **Press:** a news article, feature or "best of" list ABOUT them → `"press": [{ "name": "<publication>", "href": "<article link>", "quote": "<headline>" }]`.
+   - **Rating:** their Google rating + review count → `rating`, `reviewCount`, `reviewsSource: "google"`, and up to 3 real `reviews`.
+   - **Their photos:** 3–7 of their own work → `gallery.images` (two also float in the hero).
+     A photo that clearly shows one exact service → that service's `"image"`.
+   - **Map:** automatic from `address`. If their Google listing has their name on it, aim it:
+     `"map": { "query": "<Business Name>, <full address>" }`. Check the pin lands on them.
+   - **Intro:** automatic from the vibe. Change only if Ju asks (`"intro": "reveal"` = slower and
+     more luxurious; `"ignite"` / `"slam"` = punchier).
 
 ### Step 4 — Hero background: image and/or video (Part 4.7)
 Generate a wide desktop image, and ideally a tall phone image, with the prompt formula.
@@ -202,6 +214,8 @@ Copy the line from `_links.txt` into the Master Tracker (mock-link column), then
 [ ] logo screenshot → generated/<slug>-logo.png (or none)
 [ ] vibe chosen · theme chosen (preset or primary+dark) · fonts/style only if needed
 [ ] 3D model chosen (or null + "stockpile gap" note)
+[ ] prices on services (their published ones) · press (real coverage) · rating/reviews (real)
+[ ] gallery photos of their work · map pin lands on them (footer)
 [ ] hero desktop (+ mobile) image (+ optional video) uploaded to generated/
 [ ] JSON (a copy of starter.json) uploaded to mocks/<slug>.json — no "starter placeholder" errors
 [ ] Validate mock JSON ✓   [ ] Live status ✓   [ ] link returns 200

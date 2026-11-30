@@ -11,7 +11,11 @@
     "style": "null = the vibe's look. Override one: { \"grounds\": \"light|dark\", \"buttons\": \"pill|soft|square\", \"corners\": \"round|soft|sharp\", \"align\": \"left|center\" }",
     "services[].price": "Optional: the price exactly as THEY publish it (\"From $40\", \"$60\", \"$12–18\"). Shown on the card. null = no price.",
     "press": "REAL coverage only: a local news article, magazine feature or 'best of' list about THEM, with the article link in href. Shown as 'As featured in'. [] or null = hidden.",
-    "services[].image": "Optional: a photo of THEIR work for that exact service (generated/<slug>-…). Shown on the card. Only when you're sure the photo shows that service."
+    "services[].image": "Optional: a photo of THEIR work for that exact service (generated/<slug>-…). Shown on the card. Only when you're sure the photo shows that service.",
+    "intro": "The loading screen (logo fills in two tones, then bursts into the 3D dots). null = the vibe's. Or one of: bloom, reveal, ignite, calm, glow, slam, scan. false = none.",
+    "ribbon": "null = a slow marquee of their service names (with their photos) under the hero. Or your own 2–10 short words: [\"Walk-ins welcome\", \"Gel-X\", …]. false = hide.",
+    "map": "null = a real Google Map of their address in the footer (automatic). { \"query\": \"Business Name, full address\" } = aim it at their Google listing. false = no map.",
+    "effects": "All on by default — leave as is. false turns one off: particles (3D dots), waves, aurora (floating colour), smoothScroll, grain, actionBar (phone Book+Call bar), cursorHalo."
   },
   "slug": "starter",
   "businessName": "Your Company",
@@ -20,6 +24,7 @@
   "vibe": null,
   "theme": null,
   "style": null,
+  "intro": null,
   "fonts": null,
   "logo": {
     "src": "generated/starter-logo.png",
@@ -28,6 +33,7 @@
   "phone": "(000) 000-0000",
   "email": "info@yourcompany.com",
   "address": "123 Main Street, Your City, ST 00000",
+  "map": null,
   "hours": [
     {
       "days": "Mon – Fri",
@@ -222,6 +228,7 @@
     {
       "name": "[Main Service]",
       "price": "[From $00]",
+      "image": null,
       "icon": null,
       "blurb": "[Their #1 service in one or two factual sentences — this card is the big featured one.]"
     },
@@ -267,6 +274,7 @@
       "generated/starter-photo-4.png"
     ]
   },
+  "ribbon": null,
   "rating": null,
   "reviewCount": null,
   "reviewsSource": "google",
@@ -317,8 +325,10 @@
   "effects": {
     "particles": true,
     "waves": true,
+    "aurora": true,
     "smoothScroll": true,
     "grain": true,
+    "actionBar": true,
     "cursorHalo": true,
     "cursor": null
   },
