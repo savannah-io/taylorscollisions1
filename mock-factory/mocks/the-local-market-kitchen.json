@@ -1,0 +1,324 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-11-30T17:10-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-11-30T17:10-05:00 → 17:14-05:00",
+    "stage": "research (their site + Instagram; all facts verified)"
+   },
+   {
+    "at": "2026-11-30T17:14-05:00 → 17:19-05:00",
+    "stage": "assets (real logo file + 8 real site photos pulled; 2 photorealistic gens for drinks + catering; prep)"
+   },
+   {
+    "at": "2026-11-30T17:20-05:00",
+    "stage": "JSON written"
+   },
+   {
+    "stage": "JSON rewritten in the factory's current schema (gallery object form) after the first local build dropped the gallery",
+    "at": "2026-11-30T17:24-05:00"
+   }
+  ],
+  "builtFrom": "Rich-schema rebuild to the Logan round-2 standard (Nov 30, 2026). Facts verified against the business's own site (localmarketlbi.com — address, phone, hours, email, tagline, service list) and Instagram @localmarket_lbi (44.5k followers; bio confirms coffee • bakery • sandwiches • grab + go • catering, open seven days all year). Logo is the business's OWN production logo file as published on their site (1500px transparent PNG) — used as-is, no recreation needed. Photos 1–7 are the business's own professional site photographs; hero is their real storefront. 2 generated photorealistic images cover the two services with no real photo (specialty drinks, catering).",
+  "fieldGaps": [
+   "Prices: their menus are published as separate pages/images, not price lists in the homepage copy — services show no prices rather than inventing any.",
+   "Rating/reviews: not verified from a citable source during this build — left null and the section hidden (no invented reviews).",
+   "Hero resolution: their storefront photo's true original is 959×960 — the factory upscales it for the desktop hero; it is their real building and sign, kept for authenticity.",
+   "Canva finish step: the Canva connector cannot upload local files and its create-design call takes no asset input, so the Canva finish could not run; assets were generated/finished locally per the recipe and the finished hero is saved in the lead's canva/ folder.",
+   "Instagram post thumbnails could not be pulled this run (thumbnail service returned no data) — all real photography came from their own website instead, which is their professional shoot."
+  ],
+  "fonts": {
+   "chosen": "display Montserrat (closest sturdy geometric sans in the factory library to Raleway), body Jost (geometric sans in the Raleway family feel), accent Newsreader (warm serif italic for the Kameron-style accents)",
+   "identified": "Their Squarespace site sets headings in Raleway with Kameron serif accents; the logo's wordmark is a rounded geometric sans ('Market & Kitchen') under chunky hand-drawn block caps ('THE LOCAL') — the hand-drawn character is carried by the logo image itself.",
+   "note": "Fonts set explicitly in the JSON per Role 1.5; the factory library holds neither Raleway nor Kameron."
+  }
+ },
+ "slug": "the-local-market-kitchen",
+ "businessName": "The Local Market & Kitchen",
+ "trade": "Specialty Market & Kitchen",
+ "town": "Ship Bottom, NJ",
+ "headline": "Long Beach Island's one-stop market & kitchen",
+ "phone": "(609) 342-0061",
+ "email": "info@localmarketlbi.com",
+ "address": "604 Central Avenue, Ship Bottom, NJ 08008",
+ "hours": "Mon–Sat 7:00 AM – 5:00 PM · Sun 7:00 AM – 4:00 PM",
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "reviewsSection": {
+  "badge": null,
+  "title": null,
+  "text": null,
+  "button": null
+ },
+ "guarantee": null,
+ "logo": "generated/the-local-market-kitchen-logo.png",
+ "theme": "terracotta",
+ "vibe": "clean",
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Jost",
+  "accent": "Newsreader"
+ },
+ "model3d": null,
+ "model3dTrade": null,
+ "about": "The Local Market & Kitchen is Ship Bottom's one-stop market on Central Avenue, Long Beach Island — specialty drinks, grab-and-go items, gourmet prepared foods, a fully stocked bakery and extraordinary coffee drinks under one white-shingled roof. Locally sourced × crafted with love, and open seven days a week, all year long.",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "Open 7 Days",
+  "showAddress": true
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The Market",
+   "target": "services"
+  },
+  {
+   "label": "From The Counter",
+   "target": "gallery"
+  },
+  {
+   "label": "Why The Local",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Ask About Catering",
+  "target": "schedule"
+ },
+ "ctaText": "Ask About Catering",
+ "hero": {
+  "background": {
+   "desktop": "generated/the-local-market-kitchen-hero.jpg",
+   "mobile": "generated/the-local-market-kitchen-hero.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Ship Bottom · Long Beach Island",
+  "headline": [
+   "Eat *Local.*",
+   "Eat Well."
+  ],
+  "tagline": "Locally Sourced × Crafted with Love",
+  "subheadline": "The island's one-stop market & kitchen — specialty drinks, grab-and-go, gourmet prepared foods, a fully stocked bakery and extraordinary coffee, right on Central Avenue.",
+  "primaryCta": {
+   "label": "See What's Cooking",
+   "target": "services"
+  },
+  "secondaryCta": {
+   "label": "From The Counter",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "value": "7 Days",
+    "label": "Open Every Week"
+   },
+   {
+    "value": "7 AM",
+    "label": "Doors Open Daily"
+   },
+   {
+    "value": "604",
+    "label": "Central Avenue"
+   }
+  ],
+  "scrollCue": "See The Services"
+ },
+ "ctaBand": {
+  "kicker": "Coffee · Bakery · Sandwiches · Grab & Go · Catering",
+  "title": [
+   "Beach Day, Boat Day,",
+   "Or *Dinner Party?*"
+  ],
+  "callLabel": null,
+  "bookLabel": "Ask About Catering ↓"
+ },
+ "servicesSection": {
+  "eyebrow": "The Market",
+  "title": "One Stop. Every Craving.",
+  "text": "Our market is filled with specialty drinks, grab-and-go items, gourmet prepared foods, a fully stocked bakery and extraordinary coffee drinks. We have something for everyone.",
+  "featuredLabel": "Plan Your Catering →",
+  "button": null
+ },
+ "services": [
+  {
+   "blurb": "Extraordinary coffee drinks from the espresso bar — the island's morning ritual, seven days a week.",
+   "icon": "sun",
+   "image": "generated/the-local-market-kitchen-photo-7.jpg",
+   "name": "Coffee & Espresso"
+  },
+  {
+   "blurb": "A fully stocked bakery case — turnovers, pastries and fresh bakes worth crossing the causeway for.",
+   "icon": "cake",
+   "image": "generated/the-local-market-kitchen-photo-6.jpg",
+   "name": "The Bakery"
+  },
+  {
+   "blurb": "Stacked sandwiches made to order — like our fried green tomato BLT — built for the beach chair.",
+   "icon": "fire",
+   "image": "generated/the-local-market-kitchen-photo-1.jpg",
+   "name": "Sandwiches"
+  },
+  {
+   "blurb": "Gourmet prepared foods and grab-and-go favourites, ready when you are — clam rolls, wraps and more.",
+   "icon": "shopping-bag",
+   "image": "generated/the-local-market-kitchen-photo-2.jpg",
+   "name": "Prepared Foods & Grab-and-Go"
+  },
+  {
+   "blurb": "Nitro cold brew, house lemonades and iced teas — cold, fresh and made for an island summer.",
+   "icon": "beaker",
+   "image": "generated/the-local-market-kitchen-gen-1.jpg",
+   "name": "Specialty Drinks"
+  },
+  {
+   "blurb": "Platters, wraps, salads and sandwich spreads for beach-house gatherings and island events.",
+   "icon": "calendar",
+   "image": "generated/the-local-market-kitchen-gen-2.jpg",
+   "name": "Catering"
+  }
+ ],
+ "gallery": {
+  "eyebrow": "The Local Market & Kitchen",
+  "title": "From The Counter.",
+  "text": "Their own kitchen, shot by their own team — the BLT, the clam roll, the bakery case and the espresso bar, exactly as it comes off the counter.",
+  "images": [
+   {
+    "alt": "Fried green tomato BLT at The Local Market & Kitchen",
+    "src": "generated/the-local-market-kitchen-photo-1.jpg"
+   },
+   {
+    "alt": "Fried clam roll with lemon and cherry tomatoes",
+    "src": "generated/the-local-market-kitchen-photo-2.jpg"
+   },
+   {
+    "alt": "Pressed wrap on a metal plate with arugula",
+    "src": "generated/the-local-market-kitchen-photo-3.jpg"
+   },
+   {
+    "alt": "Hand-battered onion rings with dipping sauce",
+    "src": "generated/the-local-market-kitchen-photo-4.jpg"
+   },
+   {
+    "alt": "Empanadas with fresh peppers, carrot and greens",
+    "src": "generated/the-local-market-kitchen-photo-5.jpg"
+   },
+   {
+    "alt": "Apple turnover from the bakery case, broken open",
+    "src": "generated/the-local-market-kitchen-photo-6.jpg"
+   },
+   {
+    "alt": "Steaming milk at the espresso bar",
+    "src": "generated/the-local-market-kitchen-photo-7.jpg"
+   }
+  ]
+ },
+ "process": {
+  "eyebrow": "Why The Local",
+  "title": [
+   "Locally Sourced.",
+   "*Crafted With Love.*"
+  ],
+  "text": "That's not just the tagline — it's how the market runs. One roof on Central Avenue holds the coffee bar, the bakery, the kitchen and the market shelves, in the heart of Ship Bottom.",
+  "steps": [
+   {
+    "icon": "map-pin",
+    "title": "In The Heart of Ship Bottom",
+    "body": "604 Central Avenue — the white-shingled market under the wooden seal sign, minutes from the beach."
+   },
+   {
+    "icon": "clock",
+    "title": "Open Seven Days, All Year",
+    "body": "Monday to Saturday 7 to 5, Sundays 7 to 4 — summer rush and quiet winter mornings alike."
+   },
+   {
+    "icon": "heart",
+    "title": "Made With Love, Daily",
+    "body": "Prepared foods, bakes and sandwiches made in-house every day — locally sourced, crafted with love."
+   }
+  ],
+  "numbersTitle": null,
+  "numbers": [],
+  "promisesTitle": "What you'll find",
+  "promises": [
+   "Open 7 days a week, all year long",
+   "Locally sourced × crafted with love",
+   "Coffee, bakery, kitchen & market under one roof",
+   "Catering for island gatherings big and small"
+  ]
+ },
+ "booking": {
+  "eyebrow": "Catering & Questions",
+  "title": [
+   "Planning Something",
+   "*Delicious?*"
+  ],
+  "text": "Tell us about your gathering — beach-house week, party or event — and we'll put together the platters, wraps and bakes. For anything else, call the market or just stop in.",
+  "cardTitle": "Visit The Market",
+  "cardSubtitle": "604 Central Avenue, Ship Bottom · (609) 342-0061",
+  "closedDays": [],
+  "closedNote": null,
+  "slots": null,
+  "extraField": {
+   "label": "Event Date",
+   "placeholder": "When's the gathering?…"
+  },
+  "notesField": {
+   "label": "What are you planning?",
+   "placeholder": "Headcount, favourites, timing…"
+  },
+  "submitLabel": "Send The Request",
+  "footnote": null
+ },
+ "footer": {
+  "kicker": "Eat local",
+  "title": "See you at The Local.",
+  "button": {
+   "label": "Ask About Catering",
+   "target": "schedule"
+  },
+  "about": "The Local Market & Kitchen — Ship Bottom's one-stop market for coffee, bakery, sandwiches, prepared foods and catering. Locally sourced × crafted with love.",
+  "extraLink": null
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/profile.php?id=100026869585323",
+  "instagram": "https://www.instagram.com/localmarket_lbi/"
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "effects": {
+  "particles": false,
+  "waves": true,
+  "smoothScroll": true,
+  "grain": true,
+  "cursorHalo": false,
+  "cursor": null
+ },
+ "lead": {
+  "askQuote": "IN SEARCH OF A WEB DESIGNER WITH E-COMMERCE KNOWLEDGE SQUARESPACE EXPERIENCE LOCAL TO THE LBI AREA",
+  "askerHandle": "@localmarket_lbi",
+  "askerName": "Local Market LBI",
+  "businessName": "The Local Market Kitchen",
+  "leadId": "J0002",
+  "platform": "Instagram",
+  "postDate": "2026-11-06",
+  "sourcePostUrl": "https://www.instagram.com/p/DfZ5g-rqcvf/",
+  "tier": 1
+ }
+}
