@@ -52,6 +52,20 @@
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
-    "doNotSend": "Sample for the acceptance test. Before any send: rename the slug to 'mugsys' (ops rename-mock) and confirm the business name; the lead-list phone was unverifiable."
+    "doNotSend": "Sample for the acceptance test. Before any send: rename the slug to 'mugsys' (ops rename-mock) and confirm the business name; the lead-list phone was unverifiable.",
+    "fonts": {
+      "identified": "No published brand font found. Branding evidence on file (_meta.builtFrom): Savannah Victorian-district coffee shop & micro café (@mugsyscafe) — friendly, neighbourhood café identity.",
+      "chosen": {
+        "display": "Righteous",
+        "body": "Nunito",
+        "accent": "Instrument Serif"
+      },
+      "why": "Re-matched Nov 30, 2026 under Ju's DISTINCT FONTS rule. Was: no explicit fonts — vibe 'warm' imposed Fraunces/Figtree, IDENTICAL to Tasties and sharing the Fraunces display face with Logan Barnhill. Righteous is a rounded retro display face with a café-signage feel; Nunito is a warm rounded body face; neither is used by any other mock in the review set. Old -> new: Fraunces/Figtree (via vibe) -> Righteous/Nunito."
+    }
+  },
+  "fonts": {
+    "display": "Righteous",
+    "body": "Nunito",
+    "accent": "Instrument Serif"
   }
 }
