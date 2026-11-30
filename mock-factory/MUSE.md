@@ -308,6 +308,7 @@ takedowns and renames find the files.
 | `ribbon` | `null` = a slow marquee of their service names (with their photos) under the hero · `["Walk-ins welcome", "Gel-X", "Custom art"]` = your own short words · `false` = hide | — |
 | `services[].price` | `"From $40"` — exactly as THEY publish it; shown big on the card. null = no price | — |
 | `services[].image` | `"generated/<slug>-photo-2.png"` — THEIR photo of exactly that service; the card becomes a photo card. Only when you're sure the photo shows that service | — |
+| `map` | `null` = a real Google Map of their `address` in the footer (automatic) · `{ "query": "Eclipse Studio, 840 Buckhead Dr, Statesboro, GA" }` = aim it at their Google listing · `false` = no map | — |
 | `press` | `[{ "name": "Grice Connect", "href": "https://…article…", "quote": "headline" }]` — REAL coverage about them (news article, magazine, "best of" list) with its link. Shown as "As featured in" under the hero buttons and in the proof bar | — |
 | `logo` | `"generated/eclipse-studio-logo.png"` | 4.6 |
 | `social` | `{ "instagram": "https://instagram.com/…", "facebook": "https://…" }` | Real profiles only: instagram, facebook, tiktok, youtube, x, linkedin, google, yelp |

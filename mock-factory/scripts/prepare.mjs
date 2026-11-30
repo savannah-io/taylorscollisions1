@@ -100,6 +100,16 @@ async function processAssets(slug, a, warnings) {
   return out
 }
 
+/**
+ * A real Google Map for the footer. With GOOGLE_MAPS_EMBED_KEY (a browser key restricted to the mocks
+ * domain, set in Vercel) it uses the official Maps Embed API; without one, Google's keyless embed.
+ */
+function mapSrc({ query, zoom }) {
+  const q = encodeURIComponent(query)
+  const key = (process.env.GOOGLE_MAPS_EMBED_KEY || '').trim()
+  return key ? `https://www.google.com/maps/embed/v1/place?key=${encodeURIComponent(key)}&q=${q}&zoom=${zoom}` : `https://maps.google.com/maps?q=${q}&z=${zoom}&output=embed`
+}
+
 /** Copy only the font files a mock uses; return its @font-face CSS. */
 function fontFaces(fontSpecs, copied, preload = []) {
   const css = []
@@ -169,6 +179,7 @@ async function main() {
           guarantee: s.guarantee ? { ...s.guarantee, certifications: certs } : null,
           gallery: s.gallery && files.gallery.length ? { ...s.gallery, images: files.gallery } : null,
           services: s.services.map((sv, i) => ({ ...sv, image: files.services?.[i] || null })),
+          map: s.map ? { ...s.map, src: mapSrc(s.map) } : null,
           sections: s.sections.filter((id) => id !== 'gallery' || files.gallery.length),
           cursor: files.cursor.light || files.cursor.dark ? files.cursor : null,
           fontCss,

@@ -21,4 +21,6 @@ export const CSP = [
   "form-action 'none'",
   "base-uri 'none'",
   "object-src 'none'",
+  // A real Google Map (footer "Visit" card) is an iframe — the only third-party content allowed.
+  "frame-src https://www.google.com https://maps.google.com",
 ].join('; ')

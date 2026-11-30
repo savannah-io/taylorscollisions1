@@ -6,7 +6,8 @@ the code.
 
 ## Hard rules (brief Part 4). Never weaken them.
 - Demo forms only. No form `action`, `fetch`, API route, Supabase/email/SMS key or real
-  endpoint, ever. Submitting shows the on-page demo message. The CSP (`form-action 'none'`,
+  endpoint, ever. The one third-party element allowed is the footer's Google Map iframe
+  (CSP `frame-src` Google Maps only, Ju's call); `connect-src` stays `'self'`. Submitting shows the on-page demo message. The CSP (`form-action 'none'`,
   `connect-src 'self'`) in `src/lib/constants.js` and `vercel.json` must stay.
 - Never render invented proof. Rating, reviews and gallery come only from JSON values;
   empty means the section is hidden.

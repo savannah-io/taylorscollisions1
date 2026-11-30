@@ -1634,6 +1634,31 @@
         }
       },
       "description": "REAL coverage about them, with links. Shown as 'As featured in'."
+    },
+    "map": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "const": false
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "query": {
+              "type": "string"
+            },
+            "zoom": {
+              "type": "integer",
+              "minimum": 3,
+              "maximum": 20
+            }
+          }
+        }
+      ],
+      "description": "Real Google Map of the address in the footer. null = automatic, false = off, { query } = aim it."
     }
   }
 }

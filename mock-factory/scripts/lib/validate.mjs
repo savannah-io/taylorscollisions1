@@ -22,7 +22,7 @@ export const KNOWN_FIELDS = [
   'heroImage', 'model3d', 'model3dTrade', 'colors', 'ctaText', 'logoUrl', 'imageUrls',
   'lead', '_meta', '$schema', '_comment', '_comments',
   // Taylor's-template fields (v2)
-  'theme', 'vibe', 'style', 'intro', 'ribbon', 'press', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
+  'theme', 'vibe', 'style', 'intro', 'ribbon', 'press', 'map', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
   'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery',
 ]
 

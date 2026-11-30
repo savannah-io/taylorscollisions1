@@ -5,7 +5,7 @@
  * About + socials — and a bottom bar with the mandatory mock line.
  */
 import { motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { MOCK_FOOTER_LINE } from '@/lib/constants'
 import { mapsHref } from '@/lib/format'
 import { Logo, Title, Arrow } from './ui'
@@ -42,6 +42,29 @@ const Pin = () => (
     <path d="M110 40c-7 0-12 5-12 11.5C98 60 110 70 110 70s12-10 12-18.5C122 45 117 40 110 40z" className="foot-map__pin" /><circle cx="110" cy="51.5" r="4" fill="rgb(var(--deep-bg))" />
   </svg>
 )
+
+/** A real Google Map, mounted only when the footer comes near the screen, tinted to the theme. */
+function MapFrame({ map, name }) {
+  const ref = useRef(null)
+  const [on, setOn] = useState(false)
+  const [loaded, setLoaded] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || typeof IntersectionObserver === 'undefined') { setOn(true); return }
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setOn(true); io.disconnect() } }, { rootMargin: '600px' })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  return (
+    <div ref={ref} className={`foot-mapframe ${loaded ? 'is-loaded' : ''}`}>
+      <Pin />
+      {on && (
+        <iframe title={`Map: ${name}`} src={map.src} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen onLoad={() => setLoaded(true)} />
+      )}
+      <span className="foot-mapframe__tint" aria-hidden />
+    </div>
+  )
+}
 
 export default function Footer({ m }) {
   const { site, phone, email, address } = m
@@ -84,17 +107,17 @@ export default function Footer({ m }) {
           <span className="footer-mark-text font-display inline-block" data-stage-box style={{ fontSize: markSize }}>{name}</span>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-3">
-          <motion.div className="card foot-card" {...rise(0)}>
+        <div className="grid md:grid-cols-2 lg:grid-cols-12 gap-3">
+          <motion.div className={`card foot-card md:col-span-2 ${site.map ? 'lg:col-span-6' : 'lg:col-span-4'}`} {...rise(0)}>
             <p className="label text-hl mb-4">Visit</p>
-            <Pin />
+            {site.map ? <MapFrame map={site.map} name={name} /> : <Pin />}
             {address
               ? <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="block text-white text-[1.08rem] leading-snug mt-4">{site.addressLines[0]}{site.addressLines[1] && (<><br /><span className="text-white/70">{site.addressLines[1]}</span></>)}</a>
               : <p className="text-white text-[1.08rem] mt-4">{m.town}</p>}
             {address && <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex link-u label text-hl">Get directions<Arrow className="w-3.5 h-3.5" /></a>}
           </motion.div>
 
-          <motion.div className="card foot-card" {...rise(0.08)}>
+          <motion.div className={`card foot-card ${site.map ? 'lg:col-span-3' : 'lg:col-span-4'}`} {...rise(0.08)}>
             <p className="label text-hl mb-4">Hours</p>
             {site.hoursRows.length ? (
               <dl className="text-[0.98rem]">
@@ -117,7 +140,7 @@ export default function Footer({ m }) {
             {f.extraLink && <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex link-u label text-hl">{f.extraLink.label}<Arrow className="w-3.5 h-3.5" /></a>}
           </motion.div>
 
-          <motion.div className="card foot-card" {...rise(0.16)}>
+          <motion.div className={`card foot-card ${site.map ? 'lg:col-span-3' : 'lg:col-span-4'}`} {...rise(0.16)}>
             <div className="h-10 mb-5 flex items-center max-w-[240px]"><Logo site={site} name={name} surface="dark" className="h-full" /></div>
             {f.about && <p className="text-white/75 leading-relaxed text-[0.95rem] line-clamp-5 mb-5">{f.about}</p>}
             {site.social.length > 0 && (

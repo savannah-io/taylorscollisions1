@@ -391,6 +391,13 @@ export function buildSite(j, core, ctx) {
   }
   if (style.label.font !== 'mono' && style.buttons.font !== 'mono') fonts.mono = null
 
+  // ---- map: a real Google Map of their address (footer). "map": false hides it; "map": { "query": "…" } aims it.
+  let map = null
+  if (j.map !== false && address) {
+    const mq = isObj(j.map) ? j.map : {}
+    map = { query: txt(mq.query) || address, zoom: Number.isInteger(mq.zoom) && mq.zoom >= 3 && mq.zoom <= 20 ? mq.zoom : 15 }
+  }
+
   // ---- ribbon: a slow marquee under the hero (their services, or their own words) -------------
   let ribbon = null
   if (j.ribbon !== false) {
@@ -436,7 +443,7 @@ export function buildSite(j, core, ctx) {
         mono: fonts.mono ? { name: fonts.mono.name } : null,
       },
       style,
-      logoAlt, logoStyle, intro, ribbon, press, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      logoAlt, logoStyle, intro, ribbon, press, map, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,
