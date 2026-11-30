@@ -52,7 +52,7 @@ live.
 
 Run it from the Actions tab or with one API call (`MUSE.md` §3):
 `status` · `validate` · `remove-mock` (takedown) · `rename-mock` · `stockpile-add` (licence-checked)
-· `stockpile-fetch` (download 3D models). It commits for you, waits until the change is live, and
+· `stockpile-fetch` (bake 3D dot figures). It commits for you, waits until the change is live, and
 refreshes the board.
 
 ### If you have a shell instead
@@ -93,15 +93,15 @@ npm run mock:remove -- <slug>             # takedown
    need a Vercel login, so a taken-down mock can't be reached through an old link.
 6. **3D models:** create a free Sketchfab account → Settings → Password & API → copy the API
    token → in GitHub, go to **Settings → Secrets and variables → Actions → New repository
-   secret**, named `SKETCHFAB_API_TOKEN`. Then run the ops workflow with task `stockpile-fetch`
-   once.
+   secret**, named `SKETCHFAB_API_TOKEN`. The bank's figures are already baked and committed;
+   the secret is only needed to add new ones (ops `stockpile-add` / `stockpile-fetch`).
 7. **Muse's access:** Muse's GitHub App (or token) needs, on this repo: Contents read & write,
    Actions read & write, Issues read, Checks read, Commit statuses read, Metadata read.
 8. **Point Muse at its manual:** "Your operating manual is `mock-factory/MUSE.md` in
    savannah-io/taylorscollisions1. Start each session with the pinned issue
    '📋 Mock factory — live status'."
 
-Until step 6 is done, mocks show without the 3D model. That's not an error.
+Until step 6 is done, Muse can use every figure already in the bank but can't add new ones.
 
 ---
 
@@ -271,62 +271,63 @@ Save the files in `generated/<slug>-…` and reference them from the JSON. Missi
 files fall back to the dark theme-coloured hero, so a mock never blocks on its media. Never
 text in the image, never a fake storefront presented as theirs, never faces in focus.
 
-### 8b. 3D stockpile (`assets-3d/`)
+### 8b. 3D stockpile: the dot figures (`assets-3d/`)
 
-`assets-3d/INDEX.json` lists every model: `{ id, trade, sketchfabUrl, author, licence,
-attributionText, file, … }`. Current ids:
-
-| id | Trade | Model (author) |
-|---|---|---|
-| `auto-sedan`, `auto-sedan-classic` | auto / auto repair | Kiri '86 · Fairheaven LT '80 (Daniel Zhabotinsky) |
-| `marine-bass-boat`, `marine-motorboat`, `marine-yacht` | marine / boat | BoatUS Foundation · Tijmen Matthys · Sergei |
-| `nail-polish` | salon / nails | Rylae Shylna |
-| `salon-chair` | salon / hair | Asier |
-| `barber-chair` | salon / barber | bunnypew |
-| `espresso-machine`, `coffee-cups` | coffee | M.Reslan · gulvtaepper |
-| `fried-chicken` | food / soul food | Andrei Alexandrescu |
-| `food-cloche` | food / restaurant, catering | shtran |
-| `gift-box` | retail / gift | Skipperino |
-| `toolbox` | contractor / tools | LuddePudde |
-| `spray-bottle` | cleaning | Pitouch-KUN |
-| `kettlebell` | fitness | AJVFX |
+The hero draws the business's object as a cloud of dots. Each object is a **dot figure**: a
+small pre-baked file `assets-3d/points/<id>.bin` (40,000 dots, about 350 KB). The page
+downloads only that file, never a 3D model. `assets-3d/INDEX.json` lists every figure with its
+trade, keywords, Sketchfab source, licence and credit line, and a `view` (which side faces the
+visitor). The full table of figures is in `MUSE.md` Part 5.1.
 
 **Picking one.** It must read **instantly** as their trade at phone size. If nothing fits,
 set `"model3d": null` and log `stockpile gap: <trade>` in the Tracker. Never force a
-wrong-trade model. `npm run mocks:check` suggests ids that may fit.
+wrong-trade model. `npm run mocks:check` suggests ids whose `matchKeywords` match the mock's
+`trade`.
 
-**Licence rules (non-negotiable).** Only free-download Sketchfab models licensed **CC0**,
-**CC-BY 4.0** or **Sketchfab Free Standard**, all of which allow commercial use. Never a paid,
-NonCommercial (NC), NoDerivatives (ND), ShareAlike, Editorial or view-only model. Never strip attribution: for CC-BY models the
-page footer automatically shows `attributionText` as a small "3D model:" credit line.
+**Licence rules (non-negotiable).** Only free-download Sketchfab models licensed **CC0** or
+**CC-BY 4.0**, both of which allow commercial use. Never a paid, NonCommercial (NC), NoDerivatives (ND),
+ShareAlike, Editorial or view-only model, and nothing branded (logos, trademarked product shapes,
+game/film characters). Models over 300,000 faces are refused. Never strip attribution: for CC-BY
+models the page footer automatically shows `attributionText` as a small "3D model:" credit line.
 
-**Downloading the files (once).** You need a free Sketchfab account → Settings → Password
-& API → API token:
+**Adding a figure (no terminal):** run the **Mock factory — ops** workflow with task
+`stockpile-add` (`sketchfab_url`, `model_id`, `trade`, `match`). It re-checks the licence,
+downloads the model into a temporary folder, bakes the dots, and commits **only**
+`assets-3d/points/<id>.bin` and the INDEX entry. It needs the `SKETCHFAB_API_TOKEN` repo secret
+(see §2 step 6); without it the entry is added but not baked, and task `stockpile-fetch` bakes
+it later.
 
-```bash
-cd mock-factory
-SKETCHFAB_API_TOKEN=<token> npm run stockpile:fetch
-```
-
-This re-checks each licence, downloads each model, compresses it for phones (meshopt
-geometry + WebP textures, like the Taylor's hero car) and saves it to
-`assets-3d/models/<id>.glb`. Then publish with `npm run mocks:batch`, or commit
-`assets-3d/` and push.
-
-**Adding a model:**
+**Adding one from a shell:**
 
 ```bash
-npm run stockpile:add -- https://sketchfab.com/3d-models/<name>-<uid> --id barber-pole --trade "salon/beauty — barber" --match "barber,barbershop"
-SKETCHFAB_API_TOKEN=<token> npm run stockpile:fetch
+cd mock-factory && npm ci          # the bake tools are devDependencies
+npm run stockpile:add -- https://sketchfab.com/3d-models/<name>-<uid> --id barber-pole --trade "salon/beauty — barber" --match "barber,barbershop" [--rotation-y 35]
+SKETCHFAB_API_TOKEN=<token> npm run stockpile:fetch -- --id barber-pole
+node scripts/render-points.mjs barber-pole --out /tmp/barber-pole.png   # look at it before you commit
 ```
 
-`stockpile:add` reads the licence from the Sketchfab API and **refuses** anything that
-isn't a free download under CC0, CC-BY or Free Standard. It writes the attribution text for you.
+`stockpile:fetch` bakes every figure whose `.bin` is missing (`--id <id> --force` re-bakes one).
+Downloads go to a temp folder and are deleted; no GLB is ever committed for a new figure.
+A few older entries still have a GLB in `assets-3d/models/` (`file`); they are baked from it
+without a download.
 
-**The 3D model** is drawn by the stage as a point cloud: `src/components/stage/modelPoints.js`
-loads the stockpile GLB (meshopt-compressed, decoded locally) and spreads 48,000 dots (16,000
-on phones) over its surface, with normals for stipple shading. It turns slowly, follows the
-cursor, and flies apart into the next section's form. No model → a nebula orb. No outside calls.
+**The tools.**
+- `scripts/bake-points.mjs <model.glb|.gltf|.zip> --id <id>`: the baker. Reads the model
+  (meshopt, Draco and quantized geometry are all decoded), applies every node transform, skips
+  hidden parts, spreads 40,000 dots over the surface by area with their surface normals, centres
+  the figure and scales its largest side to 3.4. The id seeds the random numbers, so a re-bake
+  is byte-identical. `--list` prints every part; `--exclude "<regex>"` drops parts (ground
+  planes, backdrops); `--only "<regex>"` keeps one item of a pack; `--rotate "x,y,z"` stands up a
+  model stored lying down. Put those in the entry's `bake` field so re-bakes repeat them.
+- `scripts/render-points.mjs`: draws figures as dots for checking by eye.
+  `<id>` → one PNG; `--sheet out.png` → a contact sheet (two angles per figure);
+  `--turn out.png --ids a,b` → eight angles each, to choose `view.rotationY`.
+
+**The file format** (`BDP1`, little-endian): `"BDP1"` · uint32 n · float32 w · float32 h ·
+int16 positions[n×3] (value = round(v / 2 × 32767)) · int8 normals[n×3] (round(n × 127)).
+`w` = the widest the figure gets while turning about Y, `h` = its height. Dots are in random
+order, so the first 16,000 are an even sample (phones read only those). The INDEX `view`
+(`rotationY` in degrees, optional `scale`, `yOffset`) is applied by the page, not baked in.
 
 ---
 
@@ -425,13 +426,13 @@ mock-factory/
   mocks/                 one JSON per prospect + starter.json (the template every mock is copied from)
   RESEARCH-PROMPT.md     the research prompt Muse runs for every lead
   generated/             hero images / logos / photos Muse saves (<slug>-hero.webp …)
-  assets-3d/INDEX.json   licence-checked 3D stockpile; models/<id>.glb files
+  assets-3d/INDEX.json   licence-checked 3D stockpile; points/<id>.bin = the baked dot figures
   config/themes.json     colour presets (one "theme" setting recolours a whole mock)
   config/fonts.json      the self-hosted fonts a mock can choose
   config/site.json       baseUrl, deploy branch, Boro defaults
   config/trade-defaults.json  per-trade defaults: buttons, theme, form fields, icons (Muse edits this)
   schema/site-schema.json the JSON contract (business-schema.json = Muse's original, kept for reference)
-  scripts/               check · prepare · finish · batch · remove · serve · status-board · ops · stockpile-*
+  scripts/               check · prepare · finish · batch · remove · serve · status-board · ops · stockpile-* · bake-points · render-points
   MUSE.md                Muse's remote operating manual (start here)
   src/components/tc/     the template sections (Taylor's layout, elevated)
   src/components/stage/  the 3D stage: point cloud forms, wave field, GLB → dots

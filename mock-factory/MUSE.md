@@ -629,99 +629,178 @@ Every edit: GET the file → change → PUT with `sha` → ✓ checks → live i
 
 ## Part 5 — 3D models: find, check, add, use
 
-The hero's drag-to-rotate 3D model comes from the **stockpile**, a list of licence-checked
-Sketchfab models in `assets-3d/INDEX.json`. You **use** a model by putting its `id` in a
-mock's `model3d`. You **add** a model with the ops workflow, which licence-checks it for you.
+The hero draws the business's object as a cloud of dots that turns slowly and follows the cursor.
+Each object is a **dot figure**: a small pre-baked file in the **stockpile** (`assets-3d/INDEX.json`
+lists them; the files are `assets-3d/points/<id>.bin`). You **use** one by putting its `id` in a
+mock's `model3d`. You **add** one with one ops call: it licence-checks the model, downloads it,
+bakes the dots and commits for you. You never handle 3D files yourself.
 
-### 5.1 What's in the stockpile now
+### 5.1 What's in the stockpile now (109 figures)
 
-| id | Trade | Looks like |
-|---|---|---|
-| `auto-sedan` | auto / auto repair, body shop | Red 1980s sedan (fictional brand) |
-| `auto-sedan-classic` | auto / auto repair | Classic sedan (fictional brand) |
-| `marine-bass-boat` | marine / boat dealer, fishing | Bass fishing boat with outboard |
-| `marine-motorboat` | marine / boat | Small motorboat with outboard |
-| `marine-yacht` | marine / yachts, charters | Motor yacht |
-| `nail-polish` | salon / nails | Red nail-polish bottle |
-| `salon-chair` | salon / hair | Hairdressing chair |
-| `barber-chair` | salon / barber | Vintage barber chair |
-| `espresso-machine` | food / coffee | Commercial espresso machine |
-| `coffee-cups` | food / coffee | Latte-art coffee cups |
-| `fried-chicken` | food / soul food, chicken | Fried chicken drumstick |
-| `food-cloche` | food / restaurant, catering | Silver serving cloche on a plate |
-| `gift-box` | retail / gift, boutique | Red present with a gold ribbon |
-| `toolbox` | contractor / handyman, tools | Rolling tool chest |
-| `spray-bottle` | cleaning | Spray bottle |
-| `kettlebell` | fitness / gym, trainer | Kettlebell |
+| id | Trade | Title on Sketchfab | Licence |
+|---|---|---|---|
+| `auto-sedan` | auto/auto repair, body shop, detailing | Generic Sport Coupé Car | CC-BY |
+| `car-concept-ev` | auto/detailing, EV, dealership | Luxury concept car | CC-BY |
+| `wheel-rim-tire` | auto/tires & wheels | Concept car Rim | CC-BY |
+| `motorcycle` | auto/motorcycle shop | SPY-HYPERSPORT | CC-BY |
+| `tow-truck` | auto/towing, roadside | Tow Truck | CC-BY |
+| `camper-van` | auto/RV, camper rental | Motorhome RV | CC-BY |
+| `marine-bass-boat` | marine/fishing boats, boat dealer | Bass Boat | CC-BY |
+| `marine-yacht` | marine/yachts, charters | Yacht IV | CC-BY |
+| `sailboat` | marine/sailing, charters | Sailboat | CC-BY |
+| `outboard-motor` | marine/boat repair, outboard service | Boat Motor | CC-BY |
+| `jet-ski` | marine/watersports rental | Jet-ski | CC-BY |
+| `airliner` | aviation/airline, travel | Commercial Aircraft | CC-BY |
+| `private-jet` | aviation/private jet, charter | Jet Plane | CC-BY |
+| `prop-plane` | aviation/flight school, small aircraft | Plane | CC-BY |
+| `helicopter` | aviation/helicopter tours, charter | SNCASE SE.3130 Alouette II | CC-BY |
+| `nail-polish` | salon/beauty — nails | Bottle of red nail polish | CC-BY |
+| `salon-chair` | salon/beauty — hair | hairdressing chair | CC-BY |
+| `barber-chair` | salon/barber | Barber Chair | CC-BY |
+| `hair-dryer` | salon/hair, blowout bar | Hair Dryer | CC-BY |
+| `hair-scissors` | salon/hair, haircuts | Scissors | CC-BY |
+| `lipstick` | beauty/makeup, cosmetics | Lipstick | CC-BY |
+| `perfume-bottle` | beauty/fragrance boutique | Perfume Bottle | CC-BY |
+| `tattoo-machine` | beauty/tattoo, piercing | Tattoo machine (Homework "details") | CC-BY |
+| `espresso-machine` | food/coffee, cafe | espresso machine(product) | CC-BY |
+| `latte-cup` | food/coffee, tea | Coffee Cup | CC-BY |
+| `fried-chicken` | food/restaurant — soul food, chicken | Krispy Fried Chicken | CC-BY |
+| `food-cloche` | food/restaurant — general, catering | Food Cover Cloche Plate Platter | CC-BY |
+| `burger` | food/burgers, diner | Hamburger | CC-BY |
+| `pizza-slice` | food/pizzeria | Pizza Slice | CC-BY |
+| `taco` | food/mexican, tacos | Taco | CC-BY |
+| `lobster` | food/seafood restaurant | Lobster | CC-BY |
+| `bbq-grill` | food/BBQ, grill | Barbecue Grill | CC-BY |
+| `cupcake` | food/bakery, desserts | Extra Chocolate Marshmallow Cupcake | CC-BY |
+| `birthday-cake` | food/bakery, cakes | Birthday Cake | CC-BY |
+| `donut` | food/donuts, bakery | Donut 2.0 | CC-BY |
+| `ice-cream-cone` | food/ice cream, gelato | Bola de Sorvete | CC-BY |
+| `chef-hat` | food/catering, private chef | Chef Hat | CC-BY |
+| `chef-knife` | food/restaurant, catering, culinary | Clean Chef / Kitchen Knife | CC-BY |
+| `cocktail-martini` | food/bar, lounge | cocktail (Martini) | CC-BY |
+| `wine-bottle-glass` | food/wine bar, winery | Wine Bottle and Glass | CC-BY |
+| `beer-glass` | food/brewery, taproom | Beer | CC-BY |
+| `beer-tap` | food/brewery, bar | Game Ready - Beer Tap | CC-BY |
+| `wedding-cake` | events/weddings, cake design | Wedding Cake | CC-BY |
+| `trophy` | events/awards, engraving, sports leagues | Golden Trophy | CC-BY |
+| `gift-box` | retail/gift | Wrapped Present | CC-BY |
+| `shopping-cart` | retail/grocery, convenience, e-commerce | Shopping Cart | CC-BY |
+| `sneakers` | retail/shoes, apparel | Sneakers - Game Ready - Textured (Mockup) | CC-BY |
+| `dress-form` | retail/fashion, boutique, tailoring | Mannequin (1900s): M size | CC-BY |
+| `sewing-machine` | retail/tailor, alterations, sewing | Vintage sewing machine | CC-BY |
+| `engagement-ring` | retail/jewelry | Trilogy Custom Engagement Ring | CC-BY |
+| `flower-bouquet` | retail/florist | Wrapped Flower Bouquet | CC-BY |
+| `candles` | retail/candles, home decor, spa | Candles | CC-BY |
+| `cordless-drill` | home/handyman, contractor | Cordless Drill | CC-BY |
+| `claw-hammer` | home/handyman, carpentry | Hammer | CC-BY |
+| `pipe-wrench` | home/plumbing | Pipe Wrench | CC-BY |
+| `kitchen-faucet` | home/plumbing, kitchen & bath | kitchen tap | CC-BY |
+| `saw-blade` | home/woodworking, carpentry, sawmill | Circular saw blade | CC-BY |
+| `chainsaw` | home/tree service, arborist | Animated Chainsaw | CC-BY |
+| `step-ladder` | home/painting, gutters, handyman | Fiberglass Step Ladder 6' (New) | CC-BY |
+| `paint-roller` | home/painting | Simple Roller | CC-BY |
+| `light-bulb` | home/electrician, lighting | Incandescent Light Bulb | CC-BY |
+| `ac-units` | home/HVAC | AC Units | CC-BY |
+| `fire-extinguisher` | safety/fire protection | Fire Extinguisher | CC-BY |
+| `lawn-mower` | home/landscaping, lawn care | DZ Детализация 1 | CC-BY |
+| `potted-plant` | garden/plants, florist, nursery | Potted Plant | CC-BY |
+| `spray-bottle` | cleaning/janitorial, maid service | Spray Bottle | CC-BY |
+| `vacuum-cleaner` | cleaning/house cleaning, carpet care | Vacuum cleaner | CC-BY |
+| `washing-machine` | home/laundromat, appliance repair | Washing Machine | CC-BY |
+| `sofa` | home/furniture, upholstery, interior design | Sofa | CC-BY |
+| `house` | home/real estate, home builder | American House | CC-BY |
+| `excavator` | construction/excavation, earthwork | Excavator digger 3d model | CC-BY |
+| `tower-crane` | construction/general contractor | Tower Crane | CC-BY |
+| `hard-hat` | construction/contractor, safety | Safety Helmet | CC-BY |
+| `traffic-cone` | construction/roadwork, paving, traffic control | Traffic Cone | CC-BY |
+| `solar-tracker` | energy/solar | Solar Panel | CC-BY |
+| `wind-turbine` | energy/renewables | Wind Turbine | CC-BY |
+| `box-truck` | logistics/moving, delivery | Box-truck | CC-BY |
+| `cargo-van` | logistics/delivery, courier, mobile service | Van_001 | CC-BY |
+| `semi-truck` | logistics/trucking, freight | Semi Truck | CC-BY |
+| `scales-of-justice` | professional/law | Scales of Justice | CC-BY |
+| `piggy-bank` | professional/finance, tax, savings | Piggy Bank | CC-BY |
+| `umbrella` | professional/insurance | Elegant umbrella | CC-BY |
+| `house-key` | home/real estate, rentals, locksmith | Key with Tag | CC-BY |
+| `graduation-cap` | education/tutoring, school | Graduation Cap | CC-BY |
+| `padlock` | security/locksmith, storage | Padlock & Key | CC-BY |
+| `security-camera` | security/CCTV, alarm systems | Security Camera | CC-BY |
+| `stethoscope` | health/medical clinic | Doctor's stethoscope | CC-BY |
+| `pill-bottle` | health/pharmacy | Pill Bottle | CC-BY |
+| `molar-tooth` | health/dental | Molar Tooth | CC-BY |
+| `eyeglasses` | health/optometry, eyewear | Glasses | CC-BY |
+| `kettlebell` | fitness/gym, trainer | Little Gym Stuff - Kettlebell | CC-BY |
+| `boxing-glove` | fitness/boxing, MMA | boxing gloves💮📷 | CC-BY |
+| `road-bike` | sports/bike shop | Custom Full Carbon Fibre Road Bike | CC-BY |
+| `golf-bag` | sports/golf | Golf Bag | CC-BY |
+| `tennis-racket` | sports/tennis, racket sports | Tennis Racket & Ball | CC-BY |
+| `camping-tent` | outdoors/camping, outdoor gear | Tent_14_MB | CC-BY |
+| `smartphone` | tech/phone repair, mobile | Smartphone | CC-BY |
+| `laptop` | tech/computer repair, IT | Laptop | CC-BY |
+| `drone` | tech/drone, aerial photo | Quadcopter drone | CC-BY |
+| `camera` | media/photography | 1969 Japanese SLR Camera (Free Low-Poly) | CC-BY |
+| `headphones` | tech/audio, music, gaming | Headphones | CC-BY |
+| `studio-microphone` | tech/music, podcast, events | Microphone | CC-BY |
+| `acoustic-guitar` | music/lessons, music store | Acoustic Guitar | CC-BY |
+| `grand-piano` | music/piano lessons, music school | Grand Piano | CC-BY |
+| `paint-palette` | arts/art classes, studio | Color Palette | CC-BY |
+| `dog` | pets/dog grooming, vet, training | Labrador Dog | CC-BY |
+| `horse` | animals/equestrian, stables | Horse | CC-BY |
+| `teddy-bear` | family/childcare, toy store | teddy_bear | CC-BY |
+| `tractor` | farm/agriculture | Tractor | CC-BY |
 
 The live list is always `GET /contents/mock-factory/assets-3d/INDEX.json?ref=main` → `models[]`
-(`id`, `trade`, `title`, `sketchfabUrl`). The board's "3D stockpile" section shows which ids
-are **downloaded**: an id that isn't downloaded yet simply shows no 3D on the page.
+(`id`, `trade`, `matchKeywords`, `title`, `sketchfabUrl`, `points`). Every id in this table is
+already baked and works right away. An id whose `.bin` is missing (a fresh add that wasn't baked)
+shows no 3D on the page; the board lists those under "not baked yet".
 
-### 5.2 Choose: does a stockpile model fit?
-Use it only if **a stranger would recognise their trade from the model in one second on a
-phone.** A gift box for a gift shop: yes. A gift box for a florist: no. A car for a tyre
-shop: yes. A kettlebell for a yoga studio: no. If nothing fits, use `"model3d": null` and
-add a Tracker note `stockpile gap: <trade>`. Never force a wrong-trade model; the page
-looks finished without one.
+### 5.2 Choose: does a stockpile figure fit?
+Use it only if **a stranger would recognise their trade from the figure in one second on a
+phone.** Remember it is drawn in dots, with no colour: shape is all that counts. A wrench for a
+plumber: yes. A gift box for a florist: no (use `flower-bouquet`). A car for a tyre shop: yes, or
+`wheel-rim-tire`. If nothing fits, use `"model3d": null` and add a Tracker note
+`stockpile gap: <trade>`. Never force a wrong-trade figure; the page looks finished without one.
+`npm run mocks:check` (and the "Validate mock JSON" check) suggests ids whose keywords match the
+mock's `trade`, and warns when the chosen figure's keywords don't.
 
 ### 5.3 Find a new model on Sketchfab (no login needed)
 
 **Option A: the website.** These links already filter to *downloadable* and *allowed
-licences* (CC Attribution, CC0, Free Standard), sorted by most-liked. Replace the word after `q=`:
+licences* (CC Attribution, CC0), sorted by most-liked. Replace the word after `q=`:
 ```
-https://sketchfab.com/search?features=downloadable&licenses=322a749bcfa841b29dff1e8a1bb74b0b&licenses=7c23a1ba438d4306920229c12afcb5f9&licenses=72eb2b1960364637901eacce19283624&q=barber%20pole&sort_by=-likeCount&type=models
+https://sketchfab.com/search?features=downloadable&licenses=322a749bcfa841b29dff1e8a1bb74b0b&licenses=7c23a1ba438d4306920229c12afcb5f9&q=barber%20pole&sort_by=-likeCount&type=models
 ```
 
 **Option B: the API (JSON, easier for you).** Run it once with `license=by`, then again with
-`license=cc0`:
+`license=cc0`. Wait at least 1 second between calls; if you get HTTP 429, wait a minute.
 ```
-GET https://api.sketchfab.com/v3/search?type=models&q=barber%20pole&downloadable=true&license=by&sort_by=-likeCount&max_face_count=150000&count=24
+GET https://api.sketchfab.com/v3/search?type=models&q=barber%20pole&downloadable=true&license=by&sort_by=-likeCount&max_face_count=300000&count=24
 ```
 Each `results[]` item gives you: `name`, `uid`, `viewerUrl` (the link you'll add),
 `license.label`, `faceCount`, `likeCount`, `user.displayName`, and
 `thumbnails.images[]` (pick one about 640 px wide and **look at it** before choosing).
 
-**Search words by trade** (try 2–3; singular nouns work best):
-
-| Trade | Try |
-|---|---|
-| Auto repair / body shop | sedan, car, pickup truck, hatchback (prefer fictional brands) |
-| Tyres / wheels | tire, wheel rim |
-| Boat dealer / marine | bass boat, motorboat, pontoon boat, center console boat, outboard motor |
-| Nail salon | nail polish, nail polish bottle |
-| Hair salon | salon chair, hairdressing chair, hair dryer, scissors |
-| Barber | barber chair, barber pole, hair clipper |
-| Coffee shop | espresso machine, coffee cup, latte |
-| Restaurant (general) / catering | food cloche, plate, burger, pizza |
-| Soul food / chicken / brunch | fried chicken, chicken wing, waffle |
-| Bakery | cupcake, croissant, cake, bread loaf |
-| BBQ | bbq grill, smoker grill, ribs |
-| Gift shop / boutique | gift box, wrapped present, shopping bag, candle |
-| Florist | flower bouquet, flower vase |
-| Contractor / handyman | toolbox, power drill, hard hat |
-| Plumbing / electrical / HVAC | pipe wrench, faucet · light bulb · air conditioner unit |
-| Landscaping / lawn care | lawn mower, potted plant |
-| Cleaning | spray bottle, mop bucket, vacuum cleaner |
-| Fitness | kettlebell, dumbbell |
-| Photography | camera |
-| Pet grooming | dog, pet brush |
+**What reads well as dots:** one solid object with a clear outline (a bottle, a tool, a chair, a
+vehicle seen from the side). **What doesn't:** flat things (a phone screen, a pizza seen edge-on),
+things whose look is only paint (a barber pole's stripes, a soccer ball's panels, a solar cell
+grid: they become a plain post, a plain ball, a plain slab), scenes, packs of many items, people.
 
 ### 5.4 Check it before adding (every box must be yes)
 ```text
-[ ] Licence is exactly "CC Attribution", "CC0 Public Domain" or "Free Standard"
+[ ] Licence is exactly "CC Attribution" or "CC0 Public Domain"
     (NOT NonCommercial / NoDerivs / ShareAlike / Standard / Editorial)
 [ ] It is a free download (downloadable = true)
-[ ] It reads instantly as the trade at phone size (one clear object)
-[ ] Generic: no real brand logos or names (Starbucks, BMW, Nike…), no movie/game
-    characters or fan art, no ripped video-game assets
-[ ] One object, not a room, scene, city or "pack" of many items
-[ ] faceCount under ~150,000 (smaller loads faster on phones)
-[ ] Textured and finished-looking (not a grey draft)
+[ ] faceCount is 300,000 or less (the add refuses bigger ones)
+[ ] It reads instantly as the trade by its SHAPE alone (see 5.3: shape, not paint)
+[ ] Generic: no real brand names or logos in the title, tags or description (Fender, Rolex,
+    Canon, Nikon, Cessna, Peterbilt, Sony, Starbucks…), no trademarked product shapes, no
+    movie/game/meme characters or fan art
+[ ] One object, not a room, scene, city or "pack"; no people
 [ ] Not already in INDEX.json (compare sketchfabUid)
 ```
 To double-check one model: `GET https://api.sketchfab.com/v3/models/<uid>` → `license.slug`
-must be `by`, `cc0` or `free-st`, and `isDownloadable` must be `true`.
+must be `by` or `cc0`, `isDownloadable` must be `true`, and read `tags` and `description` for
+brand names.
 
 ### 5.5 Add it (one ops call; it re-checks the licence and refuses bad ones)
 ```
@@ -731,29 +810,33 @@ POST /actions/workflows/mock-factory-ops.yml/dispatches
   "sketchfab_url":"https://sketchfab.com/3d-models/<name>-<uid>",
   "model_id":"barber-pole",
   "trade":"salon/beauty — barber",
-  "match":"barber,barbershop"}}
+  "match":"barber,barbershop,barber shop,haircut"}}
 ```
-- `model_id`: a new short id, lowercase-hyphen, describing the object ("barber-pole", "bbq-grill").
-- `trade`: a readable label. `match`: words that appear in mocks' `trade` text (used for hints).
-- The workflow writes the attribution (shown automatically in the page footer for CC-BY),
-  downloads and compresses the file if the Sketchfab token secret is set, commits to `main`,
-  and refreshes the board. If it refuses, the run says why in plain words; pick another model.
+- `model_id`: a new short id, lowercase-hyphen, naming the object ("barber-pole", "bbq-grill").
+- `trade`: a readable label. `match`: words that appear in mocks' `trade` text, comma-separated
+  (plurals count automatically; end a word with `*` to match word starts, e.g. `tattoo*`).
+- The workflow re-checks the licence, downloads the model into a temporary folder (never into the
+  repo), bakes 40,000 dots, and commits **only** `assets-3d/points/<model_id>.bin` and the INDEX
+  entry to `main`. CC-BY credits are written for you and shown in the page footer. It needs Ju's
+  `SKETCHFAB_API_TOKEN` repo secret (the board shows whether it's set). Without it the entry is
+  added but not baked: run `{"task":"stockpile-fetch","model_id":"<id>"}` once the secret exists.
+- If it refuses, the run says why in plain words; pick another model.
 
 ### 5.6 Use it, check it, tune it
 1. Set `"model3d": "barber-pole"` and `"model3dTrade": "salon/beauty — barber"` in the
    mock and PUT it.
-2. The board's Live mocks table shows the id in the **3D** column once it's live.
-3. **Not downloaded yet?** Run ops `{"task":"stockpile-fetch"}` (or add `"model_id":"<id>"`
-   for one). This needs Ju's `SKETCHFAB_API_TOKEN` repo secret; the board shows whether it's set.
-   The model is drawn as a cloud of dots in the hero (48,000 on desktop, 16,000 on phones) that
-   turns slowly and follows the cursor, then flies apart into the next section's shape.
-4. **Facing the wrong way, too big or too small?** This is the one hand edit allowed in
-   `assets-3d/INDEX.json`: add or change that model's `view`, then PUT the file with its `sha`:
+2. The board's Live mocks table shows the id in the **3D** column once it's live. Open the page
+   and look at the hero on a phone: does it read as their trade in one second?
+3. **Facing the wrong way, too big or too small?** This is the one hand edit allowed in
+   `assets-3d/INDEX.json`: change that figure's `view`, then PUT the file with its `sha`:
    ```json
-   "view": { "rotationY": 90, "scale": 0.9, "yOffset": -0.2 }
+   "view": { "rotationY": 35, "scale": 0.9, "yOffset": -0.2 }
    ```
-   `rotationY` = degrees to turn it (0–359). `scale` = size multiplier (0.6–1.4).
-   `yOffset` = move down (−) or up (+), −1 to 1. Don't change any other field.
+   `rotationY` = degrees to turn it so its best side faces the visitor (0–359; every figure
+   already has a chosen value). `scale` = size multiplier (0.6–1.4). `yOffset` = move down (−) or
+   up (+), −1 to 1. The page applies `view` live; nothing is re-baked. Don't change any other field.
+4. **A figure looks wrong in itself** (a ground plane, lying on its side)? Don't edit it: tell Ju.
+   Re-baking with fixes (`bake` in the INDEX entry) is a job for someone with a shell.
 
 ---
 
