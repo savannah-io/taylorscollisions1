@@ -130,7 +130,11 @@ if (liveMocks.length) {
 } else L.push('_None live yet._')
 L.push('')
 if (previewMocks.length) {
-  L.push(`**Colour presets — see each one live:** ${previewMocks.map((m) => `[${m.slug.replace('starter-', '')}](${m.url})`).join(' · ')}  (the starter template: ${fullUrl('/starter/')})`, '')
+  const vibeNames = Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'vibes.json'), 'utf8')).vibes || {})
+  const isVibe = (m) => vibeNames.includes(m.slug.replace('starter-', ''))
+  const link = (m) => `[${m.slug.replace('starter-', '')}](${m.url})`
+  L.push(`**Looks (\`vibe\`) — see each one live:** ${previewMocks.filter(isVibe).map(link).join(' · ')}`, '')
+  L.push(`**Colours (\`theme\`) — see each one live:** ${previewMocks.filter((m) => !isVibe(m)).map(link).join(' · ')}  (the starter template: ${fullUrl('/starter/')})`, '')
 }
 
 const notLive = [...brokenRepo.map((r) => ({ file: r.file, msgs: r.errors.map((e) => `**${e.field}**: ${e.message}`) }))]
