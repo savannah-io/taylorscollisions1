@@ -3,24 +3,28 @@
  "_meta": {
   "buildLog": [
    {
-    "at": "2026-11-30T17:10-05:00",
-    "stage": "build start"
+    "stage": "build start",
+    "at": "2026-11-30T17:10-05:00"
    },
    {
-    "at": "2026-11-30T17:10-05:00 → 17:14-05:00",
-    "stage": "research (their site + Instagram; all facts verified)"
+    "stage": "research (their Squarespace site — all facts verified; Instagram profile; logo + 8 site photos pulled)",
+    "at": "2026-11-30T17:10-05:00 → 17:12-05:00"
    },
    {
-    "at": "2026-11-30T17:14-05:00 → 17:19-05:00",
-    "stage": "assets (real logo file + 8 real site photos pulled; 2 photorealistic gens for drinks + catering; prep)"
+    "stage": "assets (real logo file shipped as-is; 8 real photos prepped; 2 photorealistic gens — specialty drinks + catering)",
+    "at": "2026-11-30T17:12-05:00 → 17:15-05:00"
    },
    {
-    "at": "2026-11-30T17:20-05:00",
-    "stage": "JSON written"
+    "stage": "JSON written; first local build exposed the older gallery schema — rewritten in the factory's current schema (gallery object), icons fixed to the current set; mocks:check clean, 0 warnings",
+    "at": "2026-11-30T17:15-05:00 → 17:16-05:00"
    },
    {
-    "stage": "JSON rewritten in the factory's current schema (gallery object form) after the first local build dropped the gallery",
-    "at": "2026-11-30T17:24-05:00"
+    "stage": "local build verified (gallery photos emitted; noindex/footer/fonts/phone/address all present; logo QA clean)",
+    "at": "2026-11-30T17:16-05:00 → 17:17-05:00"
+   },
+   {
+    "stage": "published (commit b588227) + live verified: _report.json shows the commit, slug live 0 errors; all 16 assets 200; live logo composited clean",
+    "at": "2026-11-30T17:17-05:00 → 17:19-05:00"
    }
   ],
   "builtFrom": "Rich-schema rebuild to the Logan round-2 standard (Nov 30, 2026). Facts verified against the business's own site (localmarketlbi.com — address, phone, hours, email, tagline, service list) and Instagram @localmarket_lbi (44.5k followers; bio confirms coffee • bakery • sandwiches • grab + go • catering, open seven days all year). Logo is the business's OWN production logo file as published on their site (1500px transparent PNG) — used as-is, no recreation needed. Photos 1–7 are the business's own professional site photographs; hero is their real storefront. 2 generated photorealistic images cover the two services with no real photo (specialty drinks, catering).",
