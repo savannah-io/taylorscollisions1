@@ -6,7 +6,7 @@
  */
 import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
-import { Title, Rich, Arrow } from './ui'
+import { Title, Rich, Arrow, CountUp } from './ui'
 import { useIntroPhase } from './intro'
 
 const EASE = [0.16, 1, 0.3, 1]
@@ -31,6 +31,12 @@ export default function Hero({ m }) {
   const play = phase !== 'loading'
   const base = site.intro ? 0.55 : 0
   const fade = fadeIn(play, base)
+  // their own photos floating beside the 3D figure (desktop), and one line of real proof under the buttons
+  const photos = (site.gallery?.images || []).slice(1, 3)
+  const press = site.press?.[0]
+  const proof = typeof m.rating === 'number' && m.reviewCount
+    ? { stars: true, text: `${m.rating.toFixed(1)} from ${m.reviewCount} ${site.reviewsSection?.google ? 'Google ' : ''}reviews`, href: site.sections.includes('reviews') ? '#reviews' : undefined }
+    : press ? { text: `As featured in ${press.name}`, href: press.href || undefined, ext: Boolean(press.href) } : null
 
   return (
     <section className={`hero-section sec-hero sec-${tone}`} id="top" data-stage="hero" data-tone={tone}>
@@ -57,7 +63,15 @@ export default function Hero({ m }) {
           </div>
 
           <div className="hero-model-wrap" aria-hidden>
-            <div className="hero-model" data-stage-box><div className="hero-floor" /></div>
+            <div className="hero-model" data-stage-box>
+              <div className="hero-floor" />
+              {photos.map((ph, k) => (
+                <motion.figure key={ph.src} className={`hero-photo hero-photo--${k}`} initial={{ opacity: 0, y: 30, rotate: k ? 7 : -8 }} animate={play ? { opacity: 1, y: 0, rotate: k ? 5 : -6 } : {}} transition={{ duration: 1.4, delay: base + 1.1 + k * 0.25, ease: EASE }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} />
+                </motion.figure>
+              ))}
+            </div>
           </div>
 
           <div className="hero-rest hero-content">
@@ -70,6 +84,12 @@ export default function Hero({ m }) {
               {h.primaryCta && <a href={h.primaryCta.href} className="btn-cta btn-cta-primary">{h.primaryCta.label}<Arrow /></a>}
               {h.secondaryCta && <a href={h.secondaryCta.href} className="btn-cta btn-cta-ghost">{h.secondaryCta.label}</a>}
             </motion.div>
+            {proof && (
+              <motion.a {...fade(0.8)} href={proof.href} target={proof.ext ? '_blank' : undefined} rel={proof.ext ? 'noopener noreferrer' : undefined} className="hero-proof">
+                {proof.stars && <span className="inline-flex gap-[2px]" style={{ color: '#e6a93a' }} aria-hidden>{[0, 1, 2, 3, 4].map((i) => <svg key={i} viewBox="0 0 20 20" className="w-3.5 h-3.5" fill="currentColor"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.8z" /></svg>)}</span>}
+                <span>{proof.text}</span>
+              </motion.a>
+            )}
           </div>
 
           {h.stats.length > 0 && (
@@ -77,7 +97,7 @@ export default function Hero({ m }) {
               <div className="mt-9 lg:mt-12 pt-5 border-t border-fg/15 grid gap-x-5" style={{ gridTemplateColumns: `repeat(${h.stats.length}, minmax(0, 1fr))` }}>
                 {h.stats.map((stat) => (
                   <div key={stat.label} className="flex flex-col gap-2">
-                    <span className="font-display text-fg leading-none" style={{ fontSize: 'calc(clamp(1.5rem, 2.4vw, 2.15rem) * var(--display-scale, 1))' }}>{stat.value}</span>
+                    <span className="font-display text-fg leading-none" style={{ fontSize: 'calc(clamp(1.5rem, 2.4vw, 2.15rem) * var(--display-scale, 1))' }}><CountUp value={stat.value} play={play} /></span>
                     <span className="label text-fg/65 !text-[10.5px]">{stat.label}</span>
                   </div>
                 ))}

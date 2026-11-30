@@ -1002,6 +1002,13 @@
             ],
             "maxLength": 24,
             "description": "Their published price, e.g. \"From $40\"."
+          },
+          "image": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Their photo of exactly this service (generated/…)."
           }
         },
         "required": [
@@ -1359,6 +1366,10 @@
         "actionBar": {
           "type": "boolean",
           "description": "Phones: Book + Call bar pinned to the bottom. Default true."
+        },
+        "aurora": {
+          "type": "boolean",
+          "description": "Floating colour behind every section. Default true."
         }
       }
     },
@@ -1591,6 +1602,38 @@
         }
       ],
       "description": "Marquee under the hero. null = their service names; array = your own short words; false = hide."
+    },
+    "press": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "href": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "description": "REAL coverage about them, with links. Shown as 'As featured in'."
     }
   }
 }

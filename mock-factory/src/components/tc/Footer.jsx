@@ -1,9 +1,11 @@
 'use client'
 /**
- * Footer: a closing call to action, the business name spelled in dots by the stage (an outline
- * sits underneath), then contact details, hours and links. The mock line is hard-coded.
+ * Footer: a glowing closing panel (title, buttons, contact chips), the business name spelled in
+ * dots by the stage, then three cards — Visit (with a pulsing pin), Hours (today highlighted),
+ * About + socials — and a bottom bar with the mandatory mock line.
  */
 import { motion } from 'framer-motion'
+import { useEffect, useState } from 'react'
 import { MOCK_FOOTER_LINE } from '@/lib/constants'
 import { mapsHref } from '@/lib/format'
 import { Logo, Title, Arrow } from './ui'
@@ -18,11 +20,27 @@ const SOCIAL_ICONS = {
 }
 const LinkGlyph = () => <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
 
-const Col = ({ title, children, className = '' }) => (
-  <div className={className}>
-    <p className="label text-hl mb-5">{title}</p>
-    {children}
-  </div>
+const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat']
+/** Which weekdays a row like "Mon – Fri", "Sat & Sun", "Daily" covers (null = can't tell). */
+function rowDays(txt) {
+  const t = String(txt || '').toLowerCase()
+  if (/daily|every ?day|7 days/.test(t)) return [0, 1, 2, 3, 4, 5, 6]
+  const idx = (w) => DAYS.findIndex((d) => w.startsWith(d))
+  const out = new Set()
+  for (const part of t.split(/,|&|\band\b|\//)) {
+    const r = part.split(/[–—-]|\bto\b|\bthru\b|\bthrough\b/).map((x) => x.trim()).filter(Boolean)
+    if (r.length === 2 && idx(r[0]) >= 0 && idx(r[1]) >= 0) { for (let d = idx(r[0]); ; d = (d + 1) % 7) { out.add(d); if (d === idx(r[1])) break } }
+    else if (r.length === 1 && idx(r[0]) >= 0) out.add(idx(r[0]))
+  }
+  return out.size ? [...out] : null
+}
+
+const Pin = () => (
+  <svg className="foot-map" viewBox="0 0 220 120" aria-hidden>
+    {Array.from({ length: 11 * 6 }, (_, i) => { const x = 10 + (i % 11) * 20, y = 10 + Math.floor(i / 11) * 20, d = Math.hypot(x - 110, y - 60); return <circle key={i} cx={x} cy={y} r={1.6} fill="currentColor" opacity={Math.max(0.08, 0.5 - d / 220)} /> })}
+    <circle cx="110" cy="60" r="10" className="foot-map__pulse" /><circle cx="110" cy="60" r="10" className="foot-map__pulse foot-map__pulse--2" />
+    <path d="M110 40c-7 0-12 5-12 11.5C98 60 110 70 110 70s12-10 12-18.5C122 45 117 40 110 40z" className="foot-map__pin" /><circle cx="110" cy="51.5" r="4" fill="rgb(var(--deep-bg))" />
+  </svg>
 )
 
 export default function Footer({ m }) {
@@ -32,88 +50,101 @@ export default function Footer({ m }) {
   const name = m.businessName
   const markSize = `min(${Math.min(17, 92 / (name.length * wf)).toFixed(2)}vw, ${Math.floor(Math.min(240, 1200 / (name.length * wf)))}px)`
   const links = [...(site.navCta ? [site.navCta] : []), ...site.nav.filter((n) => n.href !== '#top' && n.href !== site.navCta?.href)]
+  const [today, setToday] = useState(-1)
+  useEffect(() => setToday(new Date().getDay()), [])
+  const ease = [0.16, 1, 0.3, 1]
+  const rise = (d = 0) => ({ initial: { opacity: 0, y: 22 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, margin: '-8% 0px' }, transition: { duration: 1, delay: d, ease } })
 
   return (
     <footer id="contact" className="relative w-full overflow-hidden sec-footer" data-stage="text" data-tone="dark">
-      <div className="absolute inset-x-0 top-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgb(var(--p-300) / .45), transparent)' }} />
-      <div className="container z-content pt-24 sm:pt-32">
-        {/* closing call to action */}
-        <div className="grid lg:grid-cols-12 gap-8 items-end">
-          <div className="lg:col-span-8">
-            {f.kicker && <p className="eyebrow mb-6">{f.kicker}</p>}
-            <Title lines={[f.title]} accent={Boolean(site.fonts.accent)} hlClass="text-hl" className="font-display text-white h-sub" />
+      <div className="container z-content pt-20 sm:pt-28">
+        {/* closing panel */}
+        <motion.div className="cta-panel" {...rise()}>
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 items-end">
+            <div className="lg:col-span-8">
+              {f.kicker && <p className="eyebrow mb-6">{f.kicker}</p>}
+              <Title lines={[f.title]} accent={Boolean(site.fonts.accent)} hlClass="text-hl" className="font-display text-white h-section" />
+            </div>
+            <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+              {f.button && <a href={f.button.href} className="btn-cta btn-cta-light">{f.button.label}<Arrow /></a>}
+              {phone && <a href={`tel:${phone.tel}`} className="btn-cta btn-cta-ghost">Call {phone.display}</a>}
+            </div>
           </div>
-          <motion.div className="lg:col-span-4 flex flex-wrap lg:justify-end gap-3" initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2, duration: 0.8 }}>
-            {f.button && <a href={f.button.href} className="btn-cta btn-cta-primary">{f.button.label}<Arrow /></a>}
-            {phone && <a href={`tel:${phone.tel}`} className="btn-cta btn-cta-ghost">{phone.display}</a>}
-          </motion.div>
-        </div>
+          {(phone || email || address) && (
+            <div className="flex flex-wrap gap-2.5 mt-9 pt-7 border-t border-white/10">
+              {phone && <a href={`tel:${phone.tel}`} className="chip"><span className="chip__dot" />{phone.display}</a>}
+              {email && <a href={`mailto:${email}`} className="chip break-all"><span className="chip__dot" />{email}</a>}
+              {address && <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="chip"><span className="chip__dot" />{address}</a>}
+            </div>
+          )}
+        </motion.div>
 
         {/* the name, in dots */}
         <div className="footer-mark my-14 sm:my-20" aria-hidden style={{ height: `calc(${markSize} * 1.15)` }}>
           <span className="footer-mark-text font-display inline-block" data-stage-box style={{ fontSize: markSize }}>{name}</span>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-12 pt-12 border-t border-white/10">
-          <div className="col-span-2 md:col-span-4">
-            <div className="h-10 md:h-11 mb-6 flex items-center max-w-[260px]"><Logo site={site} name={name} surface="dark" className="h-full" /></div>
-            {f.about && <p className="text-white/75 leading-relaxed text-[0.95rem] max-w-sm mb-6">{f.about}</p>}
+        <div className="grid md:grid-cols-3 gap-3">
+          <motion.div className="card foot-card" {...rise(0)}>
+            <p className="label text-hl mb-4">Visit</p>
+            <Pin />
+            {address
+              ? <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="block text-white text-[1.08rem] leading-snug mt-4">{site.addressLines[0]}{site.addressLines[1] && (<><br /><span className="text-white/70">{site.addressLines[1]}</span></>)}</a>
+              : <p className="text-white text-[1.08rem] mt-4">{m.town}</p>}
+            {address && <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex link-u label text-hl">Get directions<Arrow className="w-3.5 h-3.5" /></a>}
+          </motion.div>
+
+          <motion.div className="card foot-card" {...rise(0.08)}>
+            <p className="label text-hl mb-4">Hours</p>
+            {site.hoursRows.length ? (
+              <dl className="text-[0.98rem]">
+                {site.hoursRows.map((row, i) => {
+                  const on = today >= 0 && (rowDays(row.days) || []).includes(today)
+                  return (
+                    <div key={i} className={`flex justify-between gap-4 py-2.5 border-b border-white/[0.07] last:border-0 ${on ? 'foot-today' : ''}`}>
+                      <dt className={on ? 'text-white' : 'text-white/65'}>{on && <span className="foot-today__dot" />}{row.days}{on && <span className="label text-hl ml-2 !text-[9.5px]">Today</span>}</dt>
+                      <dd className={row.closed ? 'text-white/45' : 'text-white'}>{row.time}</dd>
+                    </div>
+                  )
+                })}
+              </dl>
+            ) : (
+              <>
+                <p className="text-white text-[1.08rem]">{phone ? 'Call for hours' : 'Get in touch for hours'}</p>
+                {phone && <a href={`tel:${phone.tel}`} className="mt-4 inline-flex link-u label text-hl">{phone.display}<Arrow className="w-3.5 h-3.5" /></a>}
+              </>
+            )}
+            {f.extraLink && <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex link-u label text-hl">{f.extraLink.label}<Arrow className="w-3.5 h-3.5" /></a>}
+          </motion.div>
+
+          <motion.div className="card foot-card" {...rise(0.16)}>
+            <div className="h-10 mb-5 flex items-center max-w-[240px]"><Logo site={site} name={name} surface="dark" className="h-full" /></div>
+            {f.about && <p className="text-white/75 leading-relaxed text-[0.95rem] line-clamp-5 mb-5">{f.about}</p>}
             {site.social.length > 0 && (
               <div className="flex items-center gap-2">
                 {site.social.map(({ network, href }) => (
                   <a key={network} href={href} target="_blank" rel="noopener noreferrer" aria-label={network} data-magnetic
-                    className="w-10 h-10 grid place-items-center rounded-full text-white/80 hover:text-primary-950 hover:bg-white transition-colors duration-300" style={{ border: '1px solid rgb(255 255 255 / .16)' }}>
+                    className="w-10 h-10 grid place-items-center rounded-full text-white/85 hover:text-[rgb(var(--ink))] hover:bg-white transition-colors duration-300" style={{ border: '1px solid rgb(255 255 255 / .16)' }}>
                     {SOCIAL_ICONS[network] ? <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">{SOCIAL_ICONS[network]}</svg> : <LinkGlyph />}
                   </a>
                 ))}
               </div>
             )}
-          </div>
-
-          <Col title="Explore" className="md:col-span-2">
-            <ul className="space-y-3">
-              {links.map((l) => <li key={l.label}><a href={l.href} className="link-u text-white/75 hover:text-white transition-colors text-[0.95rem]">{l.label}</a></li>)}
-            </ul>
-          </Col>
-
-          <Col title="Visit" className="md:col-span-3">
-            <ul className="space-y-3 text-[0.95rem]">
-              <li>
-                {address
-                  ? <a href={mapsHref(address)} target="_blank" rel="noopener noreferrer" className="text-white/75 hover:text-white transition-colors leading-snug block">{site.addressLines[0]}{site.addressLines[1] && (<><br />{site.addressLines[1]}</>)}</a>
-                  : <span className="text-white/75">{m.town}</span>}
-              </li>
-              {phone && <li><a href={`tel:${phone.tel}`} className="link-u text-white font-medium">{phone.display}</a></li>}
-              {email && <li><a href={`mailto:${email}`} className="link-u text-white/75 hover:text-white break-all">{email}</a></li>}
-            </ul>
-          </Col>
-
-          <Col title="Hours" className="col-span-2 md:col-span-3">
-            {site.hoursRows.length ? (
-              <dl className="text-[0.92rem]">
-                {site.hoursRows.map((row, i) => (
-                  <div key={i} className="flex justify-between gap-4 py-2 border-b border-white/[0.07] last:border-0">
-                    {row.days && <dt className="text-white/60">{row.days}</dt>}
-                    <dd className={row.closed ? 'text-white/40' : 'text-white'}>{row.time}</dd>
-                  </div>
-                ))}
-              </dl>
-            ) : (
-              <p className="text-white/75 text-[0.95rem]">{phone ? 'Call for hours' : 'Get in touch for hours'}</p>
-            )}
-            {f.extraLink && <a href={f.extraLink.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex link-u label text-primary-200">{f.extraLink.label}<Arrow className="w-3.5 h-3.5" /></a>}
-          </Col>
+          </motion.div>
         </div>
 
-        <div className="mt-16 py-7 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="label text-white/40 !text-[10px]">© {new Date().getFullYear()} {name}</p>
+        <div className="mt-14 py-7 border-t border-white/10 flex flex-col lg:flex-row justify-between items-center gap-5">
+          <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            {links.map((l) => <a key={l.label} href={l.href} className="nav-link !opacity-70 hover:!opacity-100">{l.label}</a>)}
+          </nav>
+          <p className="label text-white/45 !text-[10px] order-last lg:order-none">© {new Date().getFullYear()} {name}</p>
           <p className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[12.5px] text-white/85" style={{ border: '1px solid rgb(255 255 255 / .14)', background: 'rgb(255 255 255 / .04)' }} data-mock-line>
             <span className="w-1.5 h-1.5 rounded-full bg-primary-300" aria-hidden />
             <span>{MOCK_FOOTER_LINE}</span>
           </p>
         </div>
         {m.model?.attributionRequired && (
-          <p className="pb-8 text-center md:text-left text-white/30 text-[11px] leading-relaxed" data-credits>3D model: {m.model.attributionText}</p>
+          <p className="pb-8 text-center lg:text-left text-white/35 text-[11px] leading-relaxed" data-credits>3D model: {m.model.attributionText}</p>
         )}
       </div>
     </footer>

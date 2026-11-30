@@ -1,7 +1,7 @@
 'use client'
 /** Shared pieces: word-reveal titles (with the italic accent), tilt cards, the arrow, the logo. */
 import { motion, useReducedMotion } from 'framer-motion'
-import { useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
 const EASE = [0.16, 1, 0.3, 1]
 
@@ -116,4 +116,35 @@ export function Section({ m, tone: forced, area, id, form, side, className = '',
       {children}
     </section>
   )
+}
+
+/** Counts a number up when it scrolls into view ("11 yrs", "$20", "5.0", "155+"); text without a number stays as is. */
+export function CountUp({ value, play = true, duration = 1.6 }) {
+  const ref = useRef(null)
+  const str = String(value)
+  const mt = str.match(/^(\D*?)(\d[\d,]*(?:\.\d+)?)(.*)$/)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || !mt || !play) return
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const target = Number(mt[2].replace(/,/g, '')), dec = (mt[2].split('.')[1] || '').length
+    const fmt = (v) => `${mt[1]}${dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US')}${mt[3]}`
+    if (reduce) { el.textContent = fmt(target); return }
+    let raf = 0, t0 = 0
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return
+      io.disconnect()
+      const tick = (now) => {
+        if (!t0) t0 = now
+        const k = Math.min(1, (now - t0) / (duration * 1000))
+        el.textContent = fmt(target * (1 - Math.pow(1 - k, 3)))
+        if (k < 1) raf = requestAnimationFrame(tick)
+      }
+      raf = requestAnimationFrame(tick)
+    }, { threshold: 0.4 })
+    el.textContent = fmt(0)
+    io.observe(el)
+    return () => { io.disconnect(); cancelAnimationFrame(raf) }
+  }, [str, play, duration]) // eslint-disable-line react-hooks/exhaustive-deps
+  return <span ref={ref}>{str}</span>
 }

@@ -7,8 +7,11 @@
 import dynamic from 'next/dynamic'
 import { useEffect, useRef, useState } from 'react'
 import { intro } from './intro'
+import Aurora from './Aurora'
 
-const Stage = dynamic(() => import('../stage/Stage'), { ssr: false, loading: () => null })
+// Start downloading the 3D stage as soon as this script runs (not after the first effects).
+const stageChunk = typeof window !== 'undefined' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches ? import('../stage/Stage') : null
+const Stage = dynamic(() => stageChunk || import('../stage/Stage'), { ssr: false, loading: () => null })
 
 function canGL() {
   try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')) } catch { return false }
@@ -40,6 +43,7 @@ export default function Chrome({ m }) {
   if (!env) return null
   return (
     <>
+      {env.gl && fx.aurora && <Aurora colors={site.theme.colors} reduce={env.reduce} />}
       {env.gl && (fx.particles || fx.waves) && (
         <Stage particles={fx.particles} waves={fx.waves} model={m.model} colors={site.theme.colors} font={site.fonts.display} upper={site.fonts.display.upper} name={m.businessName} />
       )}

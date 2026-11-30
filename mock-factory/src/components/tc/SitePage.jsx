@@ -15,6 +15,7 @@ import Footer from './Footer'
 import Chrome from './Chrome'
 import Preloader from './Preloader'
 import Ribbon from './Ribbon'
+import ProofBar from './ProofBar'
 
 const SECTIONS = { hero: Hero, ctaBand: CtaBand, process: ProcessSection, booking: BookingSection, guarantee: GuaranteeSection, services: ServicesSection, gallery: GallerySection, reviews: ReviewsSection }
 
@@ -60,6 +61,8 @@ export default function SitePage({ m }) {
   return (
     <div style={style} data-mock={m.slug} data-vibe={S.vibe} data-eyebrow={S.eyebrow} data-align={S.align} {...(site.cursor ? { 'data-cursor': '' } : {})} className="font-body antialiased">
       <style dangerouslySetInnerHTML={{ __html: site.fontCss }} />
+      {(site.fontPreload || []).map((f) => <link key={f} rel="preload" href={f} as="font" type="font/woff2" crossOrigin="anonymous" />)}
+      {m.model?.src && site.effects.particles && <link rel="preload" href={m.model.src} as="fetch" crossOrigin="anonymous" />}
       {site.intro && <Preloader m={m} />}
       <Chrome m={m} />
       <main className="min-h-screen">
@@ -71,6 +74,7 @@ export default function SitePage({ m }) {
               <S m={m} />
               {i === 0 && <div id="after-hero" />}
               {i === 0 && site.ribbon && <Ribbon m={m} />}
+              {i === 0 && <ProofBar m={m} />}
             </div>
           )
         })}

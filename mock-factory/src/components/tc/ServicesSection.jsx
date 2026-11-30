@@ -12,13 +12,21 @@ function ServiceGrid({ services, featuredLabel, featuredHref, ctaLabel }) {
       {services.map((service, i) => {
         const large = bento && i === 0
         const wideLast = n === 5 && i === 4
+        const photo = service.image
         return (
           <motion.div key={service.name} className={`${large ? 'md:col-span-2 md:row-span-2' : ''} ${wideLast ? 'md:col-span-2' : ''}`}
             initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-8% 0px' }} transition={{ delay: (i % 3) * 0.08, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}>
-            <TiltCard as="a" href={featuredHref} aria-label={`${service.name}${service.price ? ` — ${service.price}` : ''}: book`} className={`group h-full card overflow-hidden flex flex-col ${large ? 'p-7 sm:p-10 justify-between min-h-[300px] md:min-h-[380px]' : 'p-6 sm:p-7'}`} max={large ? 4 : 7}>
-              <div className="relative flex-1">
-                <div className="flex items-start justify-between gap-4 mb-7 sm:mb-9">
-                  <span className={`icon-chip shrink-0 ${large ? 'w-14 h-14' : 'w-11 h-11'}`}><Icon name={service.icon} className={large ? 'w-7 h-7' : 'w-5 h-5'} strokeWidth={1.4} /></span>
+            <TiltCard as="a" href={featuredHref} aria-label={`${service.name}${service.price ? ` — ${service.price}` : ''}: book`} className={`group h-full overflow-hidden flex flex-col ${photo ? 'card-photo tone-dark' : 'card'} ${large ? 'p-7 sm:p-10 justify-between min-h-[340px] md:min-h-[420px]' : photo ? 'p-6 sm:p-7 min-h-[300px] justify-end' : 'p-6 sm:p-7'}`} max={large ? 4 : 7}>
+              {photo && (
+                <>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={photo.src} alt="" width={photo.width} height={photo.height} loading="lazy" className="card-photo__img" />
+                  <span className="card-photo__shade" aria-hidden />
+                </>
+              )}
+              <div className={`relative flex-1 ${photo ? 'flex flex-col justify-end' : ''}`}>
+                <div className={`flex items-start justify-between gap-4 ${photo ? 'absolute top-0 inset-x-0' : 'mb-7 sm:mb-9'}`}>
+                  {photo ? <span /> : <span className={`icon-chip shrink-0 ${large ? 'w-14 h-14' : 'w-11 h-11'}`}><Icon name={service.icon} className={large ? 'w-7 h-7' : 'w-5 h-5'} strokeWidth={1.4} /></span>}
                   {service.price
                     ? <span className="font-display text-hl text-right leading-none pt-1" style={{ fontSize: `calc(${large ? '1.6rem' : '1.3rem'} * var(--display-scale, 1))` }}>{service.price}</span>
                     : <span className="label text-fg/35 pt-1">{String(i + 1).padStart(2, '0')}</span>}

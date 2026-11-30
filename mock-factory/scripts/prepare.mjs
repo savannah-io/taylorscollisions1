@@ -83,6 +83,12 @@ async function processAssets(slug, a, warnings) {
     const i = await webp(c.abs, path.join(d(), `cert-${n + 1}.webp`), { height: 200, quality: 88 })
     out.certifications.push({ src: `/${slug}/cert-${n + 1}.webp`, ...i })
   }
+  out.services = []
+  for (const [n, abs] of (a.services || []).entries()) {
+    if (!abs) { out.services.push(null); continue }
+    const i = await webp(abs, path.join(d(), `service-${n + 1}.webp`), { width: 1100, quality: 76 })
+    out.services.push({ src: `/${slug}/service-${n + 1}.webp`, ...i })
+  }
   for (const [n, g] of a.gallery.entries()) {
     const i = await webp(g.abs, path.join(d(), `photo-${n + 1}.webp`), { width: 1200, quality: 76 })
     out.gallery.push({ src: `/${slug}/photo-${n + 1}.webp`, alt: g.alt, ...i })
@@ -95,7 +101,7 @@ async function processAssets(slug, a, warnings) {
 }
 
 /** Copy only the font files a mock uses; return its @font-face CSS. */
-function fontFaces(fontSpecs, copied) {
+function fontFaces(fontSpecs, copied, preload = []) {
   const css = []
   const face = (family, file, weight, style) => `@font-face{font-family:"${family}";font-style:${style};font-display:swap;font-weight:${weight};src:url(/_fonts/${file}) format("woff2");}`
   for (const role of ['display', 'body', 'accent', 'mono']) {
@@ -107,11 +113,13 @@ function fontFaces(fontSpecs, copied) {
       const file = `${f.id}-latin-wght-${style}.woff2`
       if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
       css.push(face(f.name, file, '100 900', style))
+      if (role === 'display' || role === 'body') preload.push(`/_fonts/${file}`)
     } else {
       for (const w of f.weights) {
         const file = `${f.id}-latin-${w}-${style}.woff2`
         if (!copied.has(file)) { fs.copyFileSync(path.join(pkgDir, file), path.join(PUBLIC, '_fonts', file)); copied.add(file) }
         css.push(face(f.name, file, w, style))
+        if ((role === 'display' && w === f.weight) || (role === 'body' && (w === 400 || w === 500))) preload.push(`/_fonts/${file}`)
       }
     }
   }
@@ -136,7 +144,7 @@ async function main() {
     if (!r.ok) continue
     const d = r.data
     try {
-      let files = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
+      let files = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [] }
       try { files = await processAssets(d.slug, d.siteAssets, r.warnings) }
       catch (e) { r.warnings.push({ field: '(images)', message: `An image couldn't be read (${e.message}) — fallbacks were used.` }) }
       let model = null
@@ -147,7 +155,8 @@ async function main() {
         model = { ...d.model, src: `/_models/${d.model.id}.${pts ? 'bin' : 'glb'}`, format: pts ? 'bin' : 'glb' }
       }
       const { siteAssets, fontSpecs, site: s, ...core } = d
-      const fontCss = fontFaces(fontSpecs, fontsCopied)
+      const fontPreload = []
+      const fontCss = fontFaces(fontSpecs, fontsCopied, fontPreload)
       const certs = (s.guarantee?.certifications || []).map((c, i) => ({ ...c, ...(files.certifications[i] || {}) })).filter((c) => c.src)
       mocks.push({
         ...core,
@@ -158,9 +167,11 @@ async function main() {
           hero: { ...s.hero, background: files.hero },
           guarantee: s.guarantee ? { ...s.guarantee, certifications: certs } : null,
           gallery: s.gallery && files.gallery.length ? { ...s.gallery, images: files.gallery } : null,
+          services: s.services.map((sv, i) => ({ ...sv, image: files.services?.[i] || null })),
           sections: s.sections.filter((id) => id !== 'gallery' || files.gallery.length),
           cursor: files.cursor.light || files.cursor.dark ? files.cursor : null,
           fontCss,
+          fontPreload: [...new Set(fontPreload)].slice(0, 3),
         },
       })
     } catch (e) {

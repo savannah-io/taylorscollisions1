@@ -61,7 +61,7 @@ function despeck(alpha, W, H, min) {
   }
 }
 
-export async function processLogo(src, dest, { height = 240 } = {}) {
+export async function processLogo(src, dest, { height = 160 } = {}) {
   const { data, info } = await sharp(src, { failOn: 'none' }).rotate().ensureAlpha().raw().toBuffer({ resolveWithObject: true })
   const W = info.width, H = info.height, N = W * H
   const px = Buffer.from(data)

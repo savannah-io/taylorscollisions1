@@ -45,6 +45,8 @@ tell Ju.
    social: { instagram, facebook, tiktok, youtube, google, yelp } — their real profile URLs
    rating + reviewCount (Google, exactly as shown) + reviewsSource: "google"
    reviews: up to 3 real reviews, word for word, with first name + last initial and the stars
+   press: news articles / features / 'best of' lists ABOUT them → "press": [{ name, href, quote }]
+   prices: their published menu prices → services[].price ("From $40")
    CLAIMS — only if THEY publish them: years in business ("since 2010" → hero.eyebrow,
          process.numbers), warranties/guarantees, free estimates, licensed/insured, awards,
          certifications → hero.stats, process.numbers, process.promises, guarantee.badges,

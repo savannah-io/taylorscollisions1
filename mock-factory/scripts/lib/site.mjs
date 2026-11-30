@@ -36,7 +36,7 @@ const BLOCK_KEYS = {
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
   announcement: ['hours', 'mobilePill', 'showAddress'],
-  effects: ['particles', 'waves', 'smoothScroll', 'grain', 'actionBar', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
+  effects: ['particles', 'waves', 'aurora', 'smoothScroll', 'grain', 'actionBar', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
   logo: ['src', 'alt', 'style'],
   fonts: ['display', 'body', 'accent'],
   style: ['grounds', 'buttons', 'corners', 'align', 'eyebrow', 'paper'],
@@ -110,7 +110,7 @@ export function buildSite(j, core, ctx) {
   const { rootDir, td, themesDoc, fontsDoc, vibesDoc = { vibes: {} }, introsDoc = { presets: {} }, warn, tip } = ctx
   for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
   if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
-  const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
+  const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [] }
 
   const asset = (field, value, exts, { required = false } = {}) => {
     if (value === undefined || value === null || value === '') return null
@@ -301,6 +301,15 @@ export function buildSite(j, core, ctx) {
   // ---- services --------------------------------------------------------------------
   const ss = isObj(j.servicesSection) ? j.servicesSection : {}
   const services = core.services.map((s, i) => ({ ...s, icon: iconName(s.icon, (td.serviceIcons || [])[i] || 'check-badge', `services[${i + 1}].icon`, warn) }))
+  // optional photo per service (their own work) → shown on that service's card
+  const rawServices = Array.isArray(j.services) ? j.services.filter((x) => isObj(x) && txt(x.name)) : []
+  services.forEach((sv, i) => {
+    const src = rawServices[i]?.image
+    assets.services[i] = src ? asset(`services[${i + 1}].image`, src, IMG_EXT) : null
+  })
+  // press: real coverage only (a news article, a magazine, a "best of" list) with its link
+  const press = Array.isArray(j.press) ? j.press.filter(isObj).map((p) => ({ name: txt(p.name), href: typeof p.href === 'string' && /^https:\/\//.test(p.href) ? p.href : null, quote: txt(p.quote) })).filter((p) => p.name).slice(0, 4) : []
+  if (Array.isArray(j.press) && j.press.length && !press.length) warn('press', 'press entries need at least a "name" (and the article link in "href").')
   const servicesSection = {
     eyebrow: txt(ss.eyebrow) || core.businessName,
     title: txt(ss.title) || `${td.servicesTitle || 'What We Do'}.`,
@@ -413,6 +422,7 @@ export function buildSite(j, core, ctx) {
     grain: ef.grain !== false,
     cursorRing: ef.cursorHalo !== false,
     actionBar: ef.actionBar !== false,
+    aurora: ef.aurora !== false,
   }
 
 
@@ -426,7 +436,7 @@ export function buildSite(j, core, ctx) {
         mono: fonts.mono ? { name: fonts.mono.name } : null,
       },
       style,
-      logoAlt, logoStyle, intro, ribbon, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      logoAlt, logoStyle, intro, ribbon, press, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,

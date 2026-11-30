@@ -9,7 +9,9 @@
     "guide": "Every field explained: mock-factory/MUSE.md Part 4.",
     "vibe": "ONE word sets the look: soft-luxe (nails, salons, spas, boutiques), editorial (luxury, fine dining, jewellers), bold (auto, trades, contractors), clean (medical, legal, pro services), warm (cafés, bakeries, restaurants), street (barbers, tattoo, gyms), studio (photo, tech, creative). null = the trade's default. config/vibes.json + MUSE.md 4.4a",
     "style": "null = the vibe's look. Override one: { \"grounds\": \"light|dark\", \"buttons\": \"pill|soft|square\", \"corners\": \"round|soft|sharp\", \"align\": \"left|center\" }",
-    "services[].price": "Optional: the price exactly as THEY publish it (\"From $40\", \"$60\", \"$12–18\"). Shown on the card. null = no price."
+    "services[].price": "Optional: the price exactly as THEY publish it (\"From $40\", \"$60\", \"$12–18\"). Shown on the card. null = no price.",
+    "press": "REAL coverage only: a local news article, magazine feature or 'best of' list about THEM, with the article link in href. Shown as 'As featured in'. [] or null = hidden.",
+    "services[].image": "Optional: a photo of THEIR work for that exact service (generated/<slug>-…). Shown on the card. Only when you're sure the photo shows that service."
   },
   "slug": "starter",
   "businessName": "Your Company",
@@ -322,6 +324,13 @@
   },
   "model3d": "auto-sedan",
   "model3dTrade": "[their trade — pick a stockpile model that reads instantly as it]",
+  "press": [
+    {
+      "name": "[Publication that covered them]",
+      "href": null,
+      "quote": null
+    }
+  ],
   "lead": null,
   "_meta": {
     "builtFrom": [],

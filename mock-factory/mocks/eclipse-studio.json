@@ -161,7 +161,8 @@
     {
       "name": "Custom Nail Art",
       "icon": "sparkles",
-      "blurb": "Hand-painted designs, intricate details and personalised sets — built from your inspiration photos, or a concept you create together."
+      "blurb": "Hand-painted designs, intricate details and personalised sets — built from your inspiration photos, or a concept you create together.",
+      "image": "generated/eclipse-studio-photo-2.png"
     },
     {
       "name": "Acrylic & Dip",
@@ -272,6 +273,13 @@
   "model3d": "nail-polish",
   "model3dTrade": "salon/beauty — nails",
   "lead": null,
+  "press": [
+    {
+      "name": "Grice Connect",
+      "href": "https://www.griceconnect.com/local-news/salon-solstice-welcomes-maranda-statum-and-eclipse-studio-nails-to-statesboro-13021018",
+      "quote": "Salon Solstice welcomes Maranda Statum and Eclipse Studio Nails to Statesboro"
+    }
+  ],
   "_meta": {
     "builtFrom": [
       "https://www.griceconnect.com/local-news/salon-solstice-welcomes-maranda-statum-and-eclipse-studio-nails-to-statesboro-13021018 (published 2026-11-20): owner, 11 years in the industry, services, inclusive studio, appointments phone + email, address",

@@ -307,6 +307,8 @@ takedowns and renames find the files.
 | `intro` | `"bloom"` · `false` (null = the vibe's loading screen) | 4.4b |
 | `ribbon` | `null` = a slow marquee of their service names (with their photos) under the hero · `["Walk-ins welcome", "Gel-X", "Custom art"]` = your own short words · `false` = hide | — |
 | `services[].price` | `"From $40"` — exactly as THEY publish it; shown big on the card. null = no price | — |
+| `services[].image` | `"generated/<slug>-photo-2.png"` — THEIR photo of exactly that service; the card becomes a photo card. Only when you're sure the photo shows that service | — |
+| `press` | `[{ "name": "Grice Connect", "href": "https://…article…", "quote": "headline" }]` — REAL coverage about them (news article, magazine, "best of" list) with its link. Shown as "As featured in" under the hero buttons and in the proof bar | — |
 | `logo` | `"generated/eclipse-studio-logo.png"` | 4.6 |
 | `social` | `{ "instagram": "https://instagram.com/…", "facebook": "https://…" }` | Real profiles only: instagram, facebook, tiktok, youtube, x, linkedin, google, yelp |
 | `ctaText` | `"Book Now"` | Main button text everywhere. `null` = trade default |
@@ -374,12 +376,19 @@ Never people's faces in focus, never another business's or stock photos.
 `["hero", "ctaBand", "services", "gallery", "booking", "reviews"]` (the hero is always first).
 `effects` = `{ "particles": true, "waves": true, "smoothScroll": true, "grain": true, "cursorHalo": true, "cursor": { "light": "generated/<slug>-cursor.png", "dark": "…" } }`.
 `actionBar` = on phones, a Book + Call bar pinned to the bottom after the hero (default on).
+`aurora` = the soft floating colour drifting behind every section in three hues of their theme
+(default on).
 `particles` = the cloud of dots (3D model + section forms + name in dots), `waves` = the dotted
 wave field, `cursorHalo` = the dot-and-ring cursor with magnetic buttons, `cursor` = optional
 custom cursor PNGs instead of the ring. All default to on; leave `effects` out. (Old names still
 work: `ambientField` = `waves`; `cursorSparks` is retired and ignored.)
 
 **3D**: `model3d` (a stockpile id, Part 5), `model3dTrade` (your note).
+
+**Proof (automatic, real data only):** their Google `rating` + `reviewCount`, `press`, and
+`guarantee.certifications` appear in a proof bar under the hero, and the strongest one sits under
+the hero buttons. Their own `gallery` photos also float beside the 3D figure on desktop. The more
+real proof you find, the stronger the page — never invent any.
 
 **Not shown on the page**: `lead`, `_meta` (`builtFrom`, `fieldGaps`, `doNotSend`), `_comments`.
 
