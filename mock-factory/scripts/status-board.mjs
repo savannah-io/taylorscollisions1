@@ -17,7 +17,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
-import { loadAll } from './lib/validate.mjs'
+import { loadAll, hasFigure } from './lib/validate.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const args = process.argv.slice(2)
@@ -40,7 +40,7 @@ const BASE = (process.env.MOCKS_BASE_URL || site.baseUrl || '').replace(/\/+$/, 
 const repoState = loadAll(ROOT) // what the repo (this checkout) contains
 const indexDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets-3d', 'INDEX.json'), 'utf8'))
 const models = indexDoc.models || []
-const downloaded = models.filter((m) => fs.existsSync(path.join(ROOT, 'assets-3d', m.file)))
+const downloaded = models.filter((m) => hasFigure(ROOT, m))
 
 async function fetchLive() {
   if (!BASE) return { error: 'no-base-url' }
@@ -169,10 +169,10 @@ L.push('')
 
 const missing = models.filter((m) => !downloaded.includes(m))
 L.push('## 🧊 3D stockpile', '')
-L.push(`${models.length} licence-checked models indexed · **${downloaded.length} downloaded**${missing.length ? ` · not downloaded yet: ${missing.map((m) => `\`${m.id}\``).join(', ')}` : ''}.`)
+L.push(`${models.length} licence-checked dot figures indexed · **${downloaded.length} baked**${missing.length ? ` · not baked yet: ${missing.map((m) => `\`${m.id}\``).join(', ')}` : ''}.`)
 if (missing.length) {
   const tokenSet = process.env.HAS_SKETCHFAB_TOKEN
-  L.push('', `To download them: run the **Mock factory — ops** workflow with task \`stockpile-fetch\`. Repo secret \`SKETCHFAB_API_TOKEN\`: ${tokenSet === 'true' ? '✅ set' : tokenSet === 'false' ? '❌ **not set** — Ju adds it once (Settings → Secrets and variables → Actions)' : 'unknown here'}. Until downloaded, mocks simply show no 3D model.`)
+  L.push('', `To bake them: run the **Mock factory — ops** workflow with task \`stockpile-fetch\`. Repo secret \`SKETCHFAB_API_TOKEN\`: ${tokenSet === 'true' ? '✅ set' : tokenSet === 'false' ? '❌ **not set** — Ju adds it once (Settings → Secrets and variables → Actions)' : 'unknown here'}. Until baked, mocks simply show no 3D model.`)
 }
 L.push('')
 

@@ -341,8 +341,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
     const entry = index.find((m) => m.id === modelId)
     if (!entry) {
       warn('model3d', `"${modelId}" isn't in the 3D stockpile (assets-3d/INDEX.json). Known ids: ${index.map((m) => m.id).join(', ') || 'none yet'}. The hero shows without a 3D model.`)
-    } else if (!fs.existsSync(path.join(rootDir, 'assets-3d', entry.file))) {
-      warn('model3d', `"${modelId}" is in the stockpile index but its file (${entry.file}) hasn't been downloaded yet — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
+    } else if (!hasFigure(rootDir, entry)) {
+      warn('model3d', `"${modelId}" is in the stockpile index but hasn't been downloaded yet (its dot figure ${entry.points || entry.file} isn't baked) — run the "Mock factory — ops" workflow with task stockpile-fetch (or npm run stockpile:fetch). The hero shows without a 3D model until then.`)
     } else {
       model = entry
       const t = ` ${String(j.trade || '').toLowerCase()} `
@@ -350,7 +350,7 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       if (!isStarter(j.slug) && !fits) warn('model3d', `"${modelId}" is a ${entry.trade} model, but this business's trade is "${str(j.trade)}". Use a model that reads instantly as THEIR trade (Part 5), or null.`)
     }
   } else if (trade) {
-    const fits = suggestModels(trade, index).filter((m) => fs.existsSync(path.join(rootDir, 'assets-3d', m.file)))
+    const fits = suggestModels(trade, index).filter((m) => hasFigure(rootDir, m))
     if (fits.length) tip('model3d', `model3d is null. Stockpile models that may fit "${trade}": ${fits.map((m) => `${m.id} (${m.title})`).join('; ')}. Only use one if it reads instantly as their trade.`)
   }
 
@@ -397,6 +397,8 @@ export function validateMock({ file, raw, rootDir, index = [], tradeDefaults, si
       licence: model.licence, attributionRequired: model.attributionRequired !== false,
       attributionText: model.attributionText, sketchfabUrl: model.sketchfabUrl,
       view: model.view || null,
+      // the baked dot figure (assets-3d/points/<id>.bin) and its real proportions, for framing
+      points: model.points || null, pointsCount: model.pointsCount || null, w: model.w ?? null, h: model.h ?? null,
     } : null,
   }
   // Taylor's-template site object (theme, fonts, every section's text, assets).
@@ -426,6 +428,12 @@ function keywordMatches(paddedText, kw) {
   const core = k.replace(/\*$/, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   const re = new RegExp(`(^|[^a-z0-9])${core}${prefix ? '' : '(s|es)?(?=[^a-z0-9]|$)'}`)
   return re.test(paddedText)
+}
+
+/** A stockpile entry is usable once its baked dot figure (points/<id>.bin) exists; older entries without one fall back to their GLB. */
+export function hasFigure(rootDir, m) {
+  const f = typeof m.points === 'string' && m.points ? m.points : typeof m.file === 'string' && m.file ? m.file : null
+  return Boolean(f) && fs.existsSync(path.join(rootDir, 'assets-3d', f))
 }
 
 export function suggestModels(trade, index) {

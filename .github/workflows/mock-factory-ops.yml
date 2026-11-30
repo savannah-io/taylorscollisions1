@@ -24,7 +24,7 @@ on:
         description: 'stockpile-add: https://sketchfab.com/3d-models/… link'
         required: false
       model_id:
-        description: 'stockpile-add: new id (e.g. barber-pole) · stockpile-fetch: optional, only this id'
+        description: 'stockpile-add: new id (e.g. barber-pole) · stockpile-fetch: optional, only this id (bakes its dots)'
         required: false
       trade:
         description: 'stockpile-add: trade label, e.g. salon/beauty — barber'
@@ -55,6 +55,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: mock-factory/package-lock.json
+      # Only the stockpile tasks need packages (the 3D bake tools); the rest run on plain Node.
+      - name: Install the 3D bake tools
+        if: inputs.task == 'stockpile-add' || inputs.task == 'stockpile-fetch'
+        working-directory: mock-factory
+        run: npm ci --no-audit --no-fund
       - name: Run task
         id: ops
         env:
@@ -72,14 +79,20 @@ jobs:
         if: steps.ops.outputs.changed == 'true'
         env:
           MSG: ${{ steps.ops.outputs.message }}
+          TASK: ${{ inputs.task }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A mock-factory/mocks mock-factory/generated mock-factory/assets-3d
+          if [ "$TASK" = "stockpile-add" ] || [ "$TASK" = "stockpile-fetch" ]; then
+            # Only the baked dot figures and the index. Downloads live in a temp folder, never here.
+            git add mock-factory/assets-3d/INDEX.json mock-factory/assets-3d/points
+          else
+            git add -A mock-factory/mocks mock-factory/generated mock-factory/assets-3d
+          fi
           if git diff --cached --quiet; then
             echo "Nothing changed on disk — nothing to commit."
           else
-            git commit -m "$MSG" -m "Run by the Mock factory — ops workflow (task: ${{ inputs.task }})." \
+            git commit -m "$MSG" -m "Run by the Mock factory — ops workflow (task: $TASK)." \
               --author "savannah-io <202906442+savannah-io@users.noreply.github.com>"
             git pull --rebase origin main
             git push origin HEAD:main

@@ -8,7 +8,7 @@
  *            .mockdata/report.json  (every file's status, for finish.mjs)
  *            public/<slug>/…         (hero image/video, logo, badges, cursor)
  *            public/_fonts/…         (only the fonts the mocks use)
- *            public/_models/<id>.glb (only the 3D models the mocks use)
+ *            public/_points/<id>.bin (only the dot figures the mocks use)
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -129,7 +129,7 @@ async function main() {
   fs.cpSync(path.join(ROOT, 'static'), path.join(PUBLIC, '_static'), { recursive: true })
 
   const mocks = []
-  const modelsUsed = new Map()
+  const pointsUsed = new Map()
   const fontsCopied = new Set()
 
   for (const r of results) {
@@ -140,7 +140,13 @@ async function main() {
       try { files = await processAssets(d.slug, d.siteAssets, r.warnings) }
       catch (e) { r.warnings.push({ field: '(images)', message: `An image couldn't be read (${e.message}) — fallbacks were used.` }) }
       let model = null
-      if (d.model) { modelsUsed.set(d.model.id, d.model.file); model = { ...d.model, src: `/_models/${d.model.id}.glb` } }
+      if (d.model) {
+        // The stage draws the baked dot figure (/_points/<id>.bin). GLBs never ship to visitors.
+        const has = (f) => typeof f === 'string' && f && fs.existsSync(path.join(ROOT, 'assets-3d', f))
+        if (has(d.model.points)) pointsUsed.set(d.model.id, d.model.points)
+        const { file, ...rest } = d.model
+        model = { ...rest, points: has(d.model.points) ? `/_points/${d.model.id}.bin` : null }
+      }
       const { siteAssets, fontSpecs, site: s, ...core } = d
       const fontCss = fontFaces(fontSpecs, fontsCopied)
       const certs = (s.guarantee?.certifications || []).map((c, i) => ({ ...c, ...(files.certifications[i] || {}) })).filter((c) => c.src)
@@ -164,9 +170,9 @@ async function main() {
     }
   }
 
-  if (modelsUsed.size) {
-    fs.mkdirSync(path.join(PUBLIC, '_models'), { recursive: true })
-    for (const [id, file] of modelsUsed) fs.copyFileSync(path.join(ROOT, 'assets-3d', file), path.join(PUBLIC, '_models', `${id}.glb`))
+  if (pointsUsed.size) {
+    fs.mkdirSync(path.join(PUBLIC, '_points'), { recursive: true })
+    for (const [id, file] of pointsUsed) fs.copyFileSync(path.join(ROOT, 'assets-3d', file), path.join(PUBLIC, '_points', `${id}.bin`))
   }
 
   const report = {
