@@ -38,8 +38,8 @@
     "tier": 1
   },
   "logoUrl": null,
-  "model3d": null,
-  "model3dTrade": null,
+  "model3d": "food-cloche",
+  "model3dTrade": "restaurant — serving cloche",
   "phone": null,
   "rating": null,
   "reviewCount": null,

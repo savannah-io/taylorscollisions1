@@ -60,12 +60,16 @@ type-checked by Taylor's production build. Write `.js`/`.jsx`/`.mjs` only.
 Bad JSON is skipped and reported, never fatal. Vercel (Root Directory = `mock-factory`)
 runs the same build on every push to `main`.
 
-## Remote operation (GitHub Actions; scripts need no npm install)
+## Remote operation (GitHub Actions; scripts need no npm install, except the 3D bake)
 - `mock-factory-check.yml` → `scripts/check.mjs --ci`: the "Validate mock JSON" check on every push.
 - `mock-factory-status.yml` → `scripts/status-board.mjs --publish`: waits for the pushed commit
   to be live, then rewrites the pinned "📋 Mock factory — live status" issue ("Live status" check).
 - `mock-factory-ops.yml` → `scripts/ops.mjs`: remove/rename mocks, stockpile add/fetch. Inputs
-  arrive as env vars and are validated in the script; never interpolate them into shell.
+  arrive as env vars and are validated in the script; never interpolate them into shell. The
+  stockpile tasks run `npm ci` first: `scripts/bake-points.mjs` (devDependencies @gltf-transform,
+  meshoptimizer, draco3dgltf, fflate) turns a Sketchfab download into `assets-3d/points/<id>.bin`
+  (BDP1 dot figure; format in that file and README §8b), and they commit only that .bin + INDEX.
+  `scripts/render-points.mjs` draws figures as dots for QA. No GLB ships to visitors.
 
 ## Verify changes
 - `npm run mocks:check`: validator only.

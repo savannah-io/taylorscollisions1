@@ -11,6 +11,11 @@
  *   SKETCHFAB_URL   stockpile-add
  *   MODEL_ID        stockpile-add (new id) / stockpile-fetch (optional: only this id)
  *   TRADE, MATCH    stockpile-add
+ *   SKETCHFAB_API_TOKEN  stockpile-add / stockpile-fetch (repo secret; never printed)
+ *
+ * Stockpile tasks: the model is downloaded to a temp folder outside the repo and baked into a
+ * dot figure (assets-3d/points/<id>.bin, see bake-points.mjs). Only that .bin and the INDEX
+ * entry change; the workflow commits nothing else for these tasks.
  *
  * Changes files only. The workflow then commits + pushes them to main and
  * rebuilds the status board. Writes `changed` and `message` to $GITHUB_OUTPUT.
@@ -84,10 +89,12 @@ switch (TASK) {
     if (!trade || trade.length > 80) fail('"trade" is required (e.g. "salon/beauty — barber").')
     if (match && !/^[\w\s,&*/'-]{1,200}$/.test(match)) fail('"match" must be comma-separated keywords, e.g. "barber,barbershop".')
     if (run('stockpile-add.mjs', [url, '--id', id, '--trade', trade, ...(match ? ['--match', match] : [])]) !== 0) fail('The model was not added (see the reason above — usually its licence).')
+    let baked = false
     if (env('SKETCHFAB_API_TOKEN')) {
-      if (run('stockpile-fetch.mjs', ['--id', id]) !== 0) console.log('Added to the index, but the download failed — run task stockpile-fetch again later.')
-    } else console.log('Added to the index. No SKETCHFAB_API_TOKEN secret, so the file was not downloaded yet.')
-    output(true, `stockpile: add ${id}`)
+      baked = run('stockpile-fetch.mjs', ['--id', id]) === 0
+      if (!baked) console.log('Added to the index, but the download or bake failed (reason above). Run task stockpile-fetch with this model_id later.')
+    } else console.log('Added to the index. No SKETCHFAB_API_TOKEN secret, so its dots were not baked yet.')
+    output(true, `stockpile: add ${id}${baked ? ' (dot figure baked)' : ' (not baked yet)'}`)
     break
   }
   case 'stockpile-fetch': {
@@ -95,8 +102,8 @@ switch (TASK) {
     const id = env('MODEL_ID')
     if (id && !SLUG_RE.test(id)) fail(`"model_id" "${id}" isn't a valid id.`)
     const code = run('stockpile-fetch.mjs', id ? ['--id', id] : [])
-    output(true, `stockpile: download models${id ? ` (${id})` : ''}`)
-    if (code !== 0) console.log('Some downloads failed (listed above); any that succeeded will still be committed.')
+    output(true, `stockpile: bake dot figures${id ? ` (${id})` : ''}`)
+    if (code !== 0) console.log('Some figures failed (listed above); any that succeeded will still be committed.')
     break
   }
   default:

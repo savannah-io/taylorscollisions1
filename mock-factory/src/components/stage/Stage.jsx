@@ -126,9 +126,9 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
   // The hero's 3D model as dots (falls back to the orb), and the business name for the footer.
   useEffect(() => {
     let on = true
-    const modelJob = model
-      ? Promise.race([(model.format === 'bin' ? loadPoints(model.src, count, model.view) : sampleModel(model.src, count, model.view)).catch(() => null), new Promise((r) => setTimeout(() => r(null), 7000))])
-      : Promise.resolve(null)
+    // the baked dot figure (/_points/<id>.bin); a GLB (if one is ever given) is sampled here instead
+    const job = model?.points ? loadPoints(model.points, count, model.view) : model?.src ? sampleModel(model.src, count, model.view) : null
+    const modelJob = job ? Promise.race([job.catch(() => null), new Promise((r) => setTimeout(() => r(null), 7000))]) : Promise.resolve(null)
     modelJob.then((res) => {
       if (!on) return
       if (res) {
