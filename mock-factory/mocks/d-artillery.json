@@ -1,1 +1,321 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-11-30T18:48-05:00","stage":"build start"},{"at":"2026-11-30T18:48-05:00 → 18:56-05:00","stage":"research (public web: dartillery.org/about — founder, address, phone, email, hours, impact numbers; Ralph C. Wilson Jr. Foundation + Global Detroit profiles — 12-week Earn & Learn, master tailor, women-only space, sliding scale; their own site photos pulled)"},{"at":"2026-11-30T18:51-05:00 → 18:57-05:00","stage":"assets (hero + 4 photorealistic thematic stills generated and realism-inspected — natural hands/fingers in gen-1, no AI tells; wordmark generated in bold grotesque caps with bright terracotta needle, hand-matted locally per Round 2 recipe, QA composited on white/dark/cream — clean, needle intact)"},{"at":"2026-11-30T18:57-05:00","stage":"JSON written"}],"builtFrom":"Lead #54 (hunt log): Instagram Nov 10, 2026 — D Artillery (@d_artillery313), Metro Detroit, MI: 'We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.' URGENT — RFP deadline Nov 30, 2026 (today); contact was RFP via dartillery.org/rfp, not DM. Facts verified from dartillery.org/about (mission, founder Gracie Xavier, founded 2023, address 9528 Joseph Campau Ave, Hamtramck, MI 48212, phone (313) 502-5460, hours Mon–Thu 10–3 / Sat 10–12, impact infographic: 13 sewing classes, 150 students, 30 local vendors, 7 events, 800 attendees, 6 team members, 10 Earn & Learn participants, 11 small businesses expanded), their site structured data (contactus@dartillery.org), and foundation profiles (12-week Earn & Learn sewing course in production/alteration/upcycling, sliding scale; beginning & advanced sewing classes; ESL classes; retail shop where graduates sell aprons, pillowcases and bags; women-only space in Banglatown/Hamtramck).","fieldGaps":["prices: none published for classes or production — the Earn & Learn course is offered on a sliding scale (stated as such, no figures invented); services carry no prices.","hours: as published on their own site (Mon–Thu 10:00–15:00, Sat 10:00–12:00); Friday and Sunday are not listed on their site and are not claimed here.","logo: no clean standalone logo file pullable from their site/socials. A typography wordmark was created — bold grotesque caps in cream with a bright terracotta needle-and-thread motif — hand-matted locally per the Round 2 recipe and QA'd on white, dark and cream: no box, halo or fringe; needle intact; spelling verified (D'ARTILLERY). On a pure-white surface the cream lettering is low-contrast by design (their warm palette); it reads fully on the site's dark/warm surfaces and the factory picks the surface variant.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.","motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.","rating / reviewCount / reviews: none verified — hidden (no invented reviews).","CAVEAT: the ask's RFP deadline is Nov 30, 2026 — today. The mock is built and published; whether/how to respond to the RFP is Ju's call. Nothing sent to anyone."],"fonts":{"chosen":{"accent":"Newsreader","body":"Manrope","display":"Bricolage Grotesque"},"identified":"Their Squarespace site and social graphics use clean modern sans headlines with warm editorial accents; their Instagram presents as a contemporary design-led studio ('SEWING & APPAREL PRODUCTION' in spaced caps).","why":"Bricolage Grotesque is a modern grotesk with real character — it fits a design-led social-impact studio and is visibly distinct from every other mock in the review set (Logan Fraunces, StarAngel Cormorant, Tasties Playfair, Local Market Montserrat, CarWasHero DM Serif, Lucky Break Anton, Mugsy's Righteous). Manrope carries the body cleanly; Newsreader gives the italic accent a warm editorial note against the grotesk. Set EXPLICITLY in the JSON per Role 1.5."}},"about":"D'Artillery is a Detroit sewing center and apparel manufacturing hub in Hamtramck, founded in 2023 by Gracie Xavier. It helps immigrant and refugee women turn creative skills into income — through sewing education, small-batch manufacturing training, resources and support — strengthening both the community and Southeast Michigan's creative economy.","address":"9528 Joseph Campau Ave, Hamtramck, MI 48212","announcement":{"hours":null,"mobilePill":"Call: (313) 502-5460","showAddress":true},"booking":{"cardSubtitle":"Hamtramck, MI · (313) 502-5460","cardTitle":"D'Artillery","closedDays":[],"closedNote":null,"extraField":{"label":"What are you interested in?","placeholder":"Earn & Learn / sewing classes / production for my brand / the shop…"},"eyebrow":"Classes, Production & The Shop","footnote":null,"notesField":{"label":"Anything else?","placeholder":"Your experience level, your brand, your timeline…"},"slots":null,"submitLabel":"Send The Message","text":"Want a seat in a class, production for your line, or a visit to the shop? Send a note here, or call (313) 502-5460 — the studio is at 9528 Joseph Campau Ave in Hamtramck.","title":["Start Sewing —","*Or Start Producing.*"]},"businessName":"D'Artillery","ctaBand":{"bookLabel":"Get In Touch ↓","callLabel":"Call The Studio ↓","kicker":"Sewing Education · Small-Batch Manufacturing · Retail","title":["Skills That Sew","*A Living.*"]},"ctaText":"Get In Touch","effects":{"cursor":null,"cursorHalo":false,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"contactus@dartillery.org","fonts":{"accent":"Newsreader","body":"Manrope","display":"Bricolage Grotesque"},"footer":{"about":"D'Artillery — a women-centered sewing center and apparel manufacturing hub in Hamtramck, MI, providing economic opportunities through sewing education for immigrant and refugee women across metro Detroit. Founded by Gracie Xavier, 2023.","button":{"label":"Get In Touch","target":"schedule"},"extraLink":null,"kicker":"Creativity. Community. Commerce.","title":"Made here. Worn everywhere."},"gallery":{"eyebrow":"D'Artillery — Hamtramck","images":[{"alt":"The D'Artillery workshop — cutting tables stacked with rust, mustard and denim fabrics under tall windows","src":"generated/d-artillery-hero.webp"},{"alt":"At the machine in the D'Artillery workshop — their own photo from dartillery.org","src":"generated/d-artillery-photo-1.jpg"},{"alt":"Handmade garments and a floral purse on the shop wall — their own photo from dartillery.org","src":"generated/d-artillery-photo-2.jpg"},{"alt":"Hands guiding patterned fabric under an industrial sewing machine needle","src":"generated/d-artillery-gen-1.jpg"},{"alt":"Patchwork pillows, tote bags and aprons made in the studio, on the shop shelves","src":"generated/d-artillery-gen-3.jpg"}],"text":"Inside the studio on Joseph Campau — machines humming, fabric on every table, and a shop shelf of pieces made by the women who learned here.","title":"The Studio."},"guarantee":null,"headline":"Economic opportunities through sewing education.","hero":{"background":{"desktop":"generated/d-artillery-hero.webp","mobile":"generated/d-artillery-hero.webp","video":null,"videoMobile":null},"eyebrow":"Hamtramck, MI · Sewing Center & Apparel Manufacturing","headline":["Sewing Skills.","*Real Income.*"],"primaryCta":{"label":"See What We Do","target":"services"},"scrollCue":"See What We Do","secondaryCta":{"label":"Visit The Studio","target":"gallery"},"stats":[{"label":"Students Served","value":"150"},{"label":"Sewing Classes","value":"13"},{"label":"Small Businesses Expanded","value":"11"}],"subheadline":"D'Artillery helps immigrant and refugee women turn creative skills into income — training, resources and a women-centered studio in the heart of Hamtramck, serving metro Detroit.","tagline":"We provide economic opportunities through sewing education."},"hours":"Mon–Thu 10 AM – 3 PM · Sat 10 AM – 12 PM","lead":{"askQuote":"We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.","askType":"direct","askerName":"D Artillery (@d_artillery313)","notes":"URGENT — RFP deadline Nov 30, 2026. Contact: RFP via link in bio (dartillery.org/rfp), not DM. Hunt log #54.","platform":"Instagram","postDate":"2026-11-10","sourcePostUrl":"https://www.instagram.com/p/DfkelKHTNhd/","tier":1},"logo":"generated/d-artillery-logo.png","model3d":"sewing-machine","model3dTrade":"tailor / sewing","nav":[{"label":"Home","target":"top"},{"label":"What We Do","target":"services"},{"label":"The Studio","target":"gallery"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Get In Touch","target":"schedule"},"phone":"(313) 502-5460","process":{"eyebrow":"Our Story","numbers":[],"numbersTitle":null,"promises":["A women-only, women-centered space — culturally welcoming by design","12-week Earn & Learn course, offered on a sliding scale","Every purchase supports women right here in metro Detroit","Deadstock and donated textiles upcycled — nothing wasted"],"promisesTitle":"What you'll find","steps":[{"body":"An immigrant herself, Gracie Xavier built D'Artillery out of her work at Global Detroit, where women in textile-art classes asked for exactly this: a way to turn sewing skills into a job, a business, or a next step. In 2023, D'Artillery was born.","icon":"heart","title":"Founded by Gracie Xavier"},{"body":"Students train in production, alteration and upcycling with master tailor Denise Reed, who brings more than 40 years of experience — and graduates go on to work, sell in the shop, and launch businesses of their own.","icon":"sparkles","title":"Learn From A Master Tailor"},{"body":"Rooted in Banglatown and Hamtramck and open to women across Detroit and Highland Park — students come from Bangladesh, Haiti, Honduras, Bosnia & Herzegovina, Yemen and Gambia, most living within 10 miles of the shop.","icon":"user-group","title":"Rooted In The Neighborhood"}],"text":"D'Artillery works at the intersection of creativity, community and commerce. Its 2025 numbers tell the story: 13 sewing classes, 150 students, 30 local vendors, 7 events and 800 attendees — and 11 small businesses expanded along the way.","title":["Creativity, Community,","*Commerce.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"button":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The 12-week earn-and-learn sewing course: training in production, alteration and upcycling of clothing, geared to women who want a job or a business of their own. Offered on a sliding scale.","icon":"sparkles","image":"generated/d-artillery-gen-1.jpg","name":"Earn & Learn Sewing Course","price":"Sliding scale"},{"blurb":"Beginning and advanced sewing classes for women learning for work — or for the joy of it — taught in a women-centered studio.","icon":"paint-brush","image":"generated/d-artillery-gen-2.jpg","name":"Sewing Classes"},{"blurb":"Local small-batch production, made in-house in Detroit: ethical manufacturing services for independent designers and brands, sewn by trained hands.","icon":"building","image":"generated/d-artillery-photo-1.jpg","name":"Small-Batch Manufacturing"},{"blurb":"The studio shop, where program graduates sell bespoke handmade pieces — aprons, pillowcases, bags and more. Every purchase supports women right here in metro Detroit.","icon":"shopping-bag","image":"generated/d-artillery-photo-2.jpg","name":"The Shop"},{"blurb":"Deadstock fabrics and donated clothes, saved from landfill and upcycled into unique, wearable pieces — planet-conscious by practice, not by slogan.","icon":"sun","image":"generated/d-artillery-gen-4.jpg","name":"Upcycling & Sustainable Making"},{"blurb":"English as a Second Language classes serving the multicultural neighborhood — part of the support that helps students grow, succeed and build better futures.","icon":"user-group","image":"generated/d-artillery-gen-3.jpg","name":"ESL Classes & Community Support"}],"servicesSection":{"button":null,"eyebrow":"What We Do","featuredLabel":"Ask About The Next Course →","text":"Training, production and a shop floor — three ways D'Artillery turns textile skills into economic self-sufficiency.","title":"Learn. Make. Earn."},"slug":"d-artillery","social":{"instagram":"https://www.instagram.com/d_artillery313/"},"theme":"terracotta","town":"Hamtramck, MI","trade":"Sewing Center & Apparel Manufacturing","vibe":"warm"}
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-11-30T18:48-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-11-30T18:48-05:00 → 18:56-05:00",
+    "stage": "research (public web: dartillery.org/about — founder, address, phone, email, hours, impact numbers; Ralph C. Wilson Jr. Foundation + Global Detroit profiles — 12-week Earn & Learn, master tailor, women-only space, sliding scale; their own site photos pulled)"
+   },
+   {
+    "at": "2026-11-30T18:51-05:00 → 18:57-05:00",
+    "stage": "assets (hero + 4 photorealistic thematic stills generated and realism-inspected — natural hands/fingers in gen-1, no AI tells; wordmark generated in bold grotesque caps with bright terracotta needle, hand-matted locally per Round 2 recipe, QA composited on white/dark/cream — clean, needle intact)"
+   },
+   {
+    "at": "2026-11-30T18:57-05:00",
+    "stage": "JSON written"
+   },
+   {
+    "at": "2026-11-30T19:00-05:00",
+    "stage": "published (taylorscollisions1 commit 8cc1b9a; boro-websites a72d270) + live verified: _report.json at 8cc1b9a, 44 live 0 errors, slug live 0 warnings; live page HTTP 200 114,082 B (identical to local build) ~0.96s; all checked asset URLs 200; live logo.webp composited clean on dark"
+   }
+  ],
+  "builtFrom": "Lead #54 (hunt log): Instagram Nov 10, 2026 — D Artillery (@d_artillery313), Metro Detroit, MI: 'We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.' URGENT — RFP deadline Nov 30, 2026 (today); contact was RFP via dartillery.org/rfp, not DM. Facts verified from dartillery.org/about (mission, founder Gracie Xavier, founded 2023, address 9528 Joseph Campau Ave, Hamtramck, MI 48212, phone (313) 502-5460, hours Mon–Thu 10–3 / Sat 10–12, impact infographic: 13 sewing classes, 150 students, 30 local vendors, 7 events, 800 attendees, 6 team members, 10 Earn & Learn participants, 11 small businesses expanded), their site structured data (contactus@dartillery.org), and foundation profiles (12-week Earn & Learn sewing course in production/alteration/upcycling, sliding scale; beginning & advanced sewing classes; ESL classes; retail shop where graduates sell aprons, pillowcases and bags; women-only space in Banglatown/Hamtramck).",
+  "fieldGaps": [
+   "prices: none published for classes or production — the Earn & Learn course is offered on a sliding scale (stated as such, no figures invented); services carry no prices.",
+   "hours: as published on their own site (Mon–Thu 10:00–15:00, Sat 10:00–12:00); Friday and Sunday are not listed on their site and are not claimed here.",
+   "logo: no clean standalone logo file pullable from their site/socials. A typography wordmark was created — bold grotesque caps in cream with a bright terracotta needle-and-thread motif — hand-matted locally per the Round 2 recipe and QA'd on white, dark and cream: no box, halo or fringe; needle intact; spelling verified (D'ARTILLERY). On a pure-white surface the cream lettering is low-contrast by design (their warm palette); it reads fully on the site's dark/warm surfaces and the factory picks the surface variant.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.",
+   "motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.",
+   "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
+   "CAVEAT: the ask's RFP deadline is Nov 30, 2026 — today. The mock is built and published; whether/how to respond to the RFP is Ju's call. Nothing sent to anyone."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Manrope",
+    "display": "Bricolage Grotesque"
+   },
+   "identified": "Their Squarespace site and social graphics use clean modern sans headlines with warm editorial accents; their Instagram presents as a contemporary design-led studio ('SEWING & APPAREL PRODUCTION' in spaced caps).",
+   "why": "Bricolage Grotesque is a modern grotesk with real character — it fits a design-led social-impact studio and is visibly distinct from every other mock in the review set (Logan Fraunces, StarAngel Cormorant, Tasties Playfair, Local Market Montserrat, CarWasHero DM Serif, Lucky Break Anton, Mugsy's Righteous). Manrope carries the body cleanly; Newsreader gives the italic accent a warm editorial note against the grotesk. Set EXPLICITLY in the JSON per Role 1.5."
+  }
+ },
+ "about": "D'Artillery is a Detroit sewing center and apparel manufacturing hub in Hamtramck, founded in 2023 by Gracie Xavier. It helps immigrant and refugee women turn creative skills into income — through sewing education, small-batch manufacturing training, resources and support — strengthening both the community and Southeast Michigan's creative economy.",
+ "address": "9528 Joseph Campau Ave, Hamtramck, MI 48212",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "Call: (313) 502-5460",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Hamtramck, MI · (313) 502-5460",
+  "cardTitle": "D'Artillery",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you interested in?",
+   "placeholder": "Earn & Learn / sewing classes / production for my brand / the shop…"
+  },
+  "eyebrow": "Classes, Production & The Shop",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else?",
+   "placeholder": "Your experience level, your brand, your timeline…"
+  },
+  "slots": null,
+  "submitLabel": "Send The Message",
+  "text": "Want a seat in a class, production for your line, or a visit to the shop? Send a note here, or call (313) 502-5460 — the studio is at 9528 Joseph Campau Ave in Hamtramck.",
+  "title": [
+   "Start Sewing —",
+   "*Or Start Producing.*"
+  ]
+ },
+ "businessName": "D'Artillery",
+ "ctaBand": {
+  "bookLabel": "Get In Touch ↓",
+  "callLabel": "Call The Studio ↓",
+  "kicker": "Sewing Education · Small-Batch Manufacturing · Retail",
+  "title": [
+   "Skills That Sew",
+   "*A Living.*"
+  ]
+ },
+ "ctaText": "Get In Touch",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": false,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "contactus@dartillery.org",
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Manrope",
+  "display": "Bricolage Grotesque"
+ },
+ "footer": {
+  "about": "D'Artillery — a women-centered sewing center and apparel manufacturing hub in Hamtramck, MI, providing economic opportunities through sewing education for immigrant and refugee women across metro Detroit. Founded by Gracie Xavier, 2023.",
+  "button": {
+   "label": "Get In Touch",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Creativity. Community. Commerce.",
+  "title": "Made here. Worn everywhere."
+ },
+ "gallery": {
+  "eyebrow": "D'Artillery — Hamtramck",
+  "images": [
+   {
+    "alt": "The D'Artillery workshop — cutting tables stacked with rust, mustard and denim fabrics under tall windows",
+    "src": "generated/d-artillery-hero.webp"
+   },
+   {
+    "alt": "At the machine in the D'Artillery workshop — their own photo from dartillery.org",
+    "src": "generated/d-artillery-photo-1.jpg"
+   },
+   {
+    "alt": "Handmade garments and a floral purse on the shop wall — their own photo from dartillery.org",
+    "src": "generated/d-artillery-photo-2.jpg"
+   },
+   {
+    "alt": "Hands guiding patterned fabric under an industrial sewing machine needle",
+    "src": "generated/d-artillery-gen-1.jpg"
+   },
+   {
+    "alt": "Patchwork pillows, tote bags and aprons made in the studio, on the shop shelves",
+    "src": "generated/d-artillery-gen-3.jpg"
+   }
+  ],
+  "text": "Inside the studio on Joseph Campau — machines humming, fabric on every table, and a shop shelf of pieces made by the women who learned here.",
+  "title": "The Studio."
+ },
+ "guarantee": null,
+ "headline": "Economic opportunities through sewing education.",
+ "hero": {
+  "background": {
+   "desktop": "generated/d-artillery-hero.webp",
+   "mobile": "generated/d-artillery-hero.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Hamtramck, MI · Sewing Center & Apparel Manufacturing",
+  "headline": [
+   "Sewing Skills.",
+   "*Real Income.*"
+  ],
+  "primaryCta": {
+   "label": "See What We Do",
+   "target": "services"
+  },
+  "scrollCue": "See What We Do",
+  "secondaryCta": {
+   "label": "Visit The Studio",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Students Served",
+    "value": "150"
+   },
+   {
+    "label": "Sewing Classes",
+    "value": "13"
+   },
+   {
+    "label": "Small Businesses Expanded",
+    "value": "11"
+   }
+  ],
+  "subheadline": "D'Artillery helps immigrant and refugee women turn creative skills into income — training, resources and a women-centered studio in the heart of Hamtramck, serving metro Detroit.",
+  "tagline": "We provide economic opportunities through sewing education."
+ },
+ "hours": "Mon–Thu 10 AM – 3 PM · Sat 10 AM – 12 PM",
+ "lead": {
+  "askQuote": "We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.",
+  "askType": "direct",
+  "askerName": "D Artillery (@d_artillery313)",
+  "notes": "URGENT — RFP deadline Nov 30, 2026. Contact: RFP via link in bio (dartillery.org/rfp), not DM. Hunt log #54.",
+  "platform": "Instagram",
+  "postDate": "2026-11-10",
+  "sourcePostUrl": "https://www.instagram.com/p/DfkelKHTNhd/",
+  "tier": 1
+ },
+ "logo": "generated/d-artillery-logo.png",
+ "model3d": "sewing-machine",
+ "model3dTrade": "tailor / sewing",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Do",
+   "target": "services"
+  },
+  {
+   "label": "The Studio",
+   "target": "gallery"
+  },
+  {
+   "label": "Our Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Get In Touch",
+  "target": "schedule"
+ },
+ "phone": "(313) 502-5460",
+ "process": {
+  "eyebrow": "Our Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "A women-only, women-centered space — culturally welcoming by design",
+   "12-week Earn & Learn course, offered on a sliding scale",
+   "Every purchase supports women right here in metro Detroit",
+   "Deadstock and donated textiles upcycled — nothing wasted"
+  ],
+  "promisesTitle": "What you'll find",
+  "steps": [
+   {
+    "body": "An immigrant herself, Gracie Xavier built D'Artillery out of her work at Global Detroit, where women in textile-art classes asked for exactly this: a way to turn sewing skills into a job, a business, or a next step. In 2023, D'Artillery was born.",
+    "icon": "heart",
+    "title": "Founded by Gracie Xavier"
+   },
+   {
+    "body": "Students train in production, alteration and upcycling with master tailor Denise Reed, who brings more than 40 years of experience — and graduates go on to work, sell in the shop, and launch businesses of their own.",
+    "icon": "sparkles",
+    "title": "Learn From A Master Tailor"
+   },
+   {
+    "body": "Rooted in Banglatown and Hamtramck and open to women across Detroit and Highland Park — students come from Bangladesh, Haiti, Honduras, Bosnia & Herzegovina, Yemen and Gambia, most living within 10 miles of the shop.",
+    "icon": "user-group",
+    "title": "Rooted In The Neighborhood"
+   }
+  ],
+  "text": "D'Artillery works at the intersection of creativity, community and commerce. Its 2025 numbers tell the story: 13 sewing classes, 150 students, 30 local vendors, 7 events and 800 attendees — and 11 small businesses expanded along the way.",
+  "title": [
+   "Creativity, Community,",
+   "*Commerce.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The 12-week earn-and-learn sewing course: training in production, alteration and upcycling of clothing, geared to women who want a job or a business of their own. Offered on a sliding scale.",
+   "icon": "sparkles",
+   "image": "generated/d-artillery-gen-1.jpg",
+   "name": "Earn & Learn Sewing Course",
+   "price": "Sliding scale"
+  },
+  {
+   "blurb": "Beginning and advanced sewing classes for women learning for work — or for the joy of it — taught in a women-centered studio.",
+   "icon": "paint-brush",
+   "image": "generated/d-artillery-gen-2.jpg",
+   "name": "Sewing Classes"
+  },
+  {
+   "blurb": "Local small-batch production, made in-house in Detroit: ethical manufacturing services for independent designers and brands, sewn by trained hands.",
+   "icon": "building",
+   "image": "generated/d-artillery-photo-1.jpg",
+   "name": "Small-Batch Manufacturing"
+  },
+  {
+   "blurb": "The studio shop, where program graduates sell bespoke handmade pieces — aprons, pillowcases, bags and more. Every purchase supports women right here in metro Detroit.",
+   "icon": "shopping-bag",
+   "image": "generated/d-artillery-photo-2.jpg",
+   "name": "The Shop"
+  },
+  {
+   "blurb": "Deadstock fabrics and donated clothes, saved from landfill and upcycled into unique, wearable pieces — planet-conscious by practice, not by slogan.",
+   "icon": "sun",
+   "image": "generated/d-artillery-gen-4.jpg",
+   "name": "Upcycling & Sustainable Making"
+  },
+  {
+   "blurb": "English as a Second Language classes serving the multicultural neighborhood — part of the support that helps students grow, succeed and build better futures.",
+   "icon": "user-group",
+   "image": "generated/d-artillery-gen-3.jpg",
+   "name": "ESL Classes & Community Support"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Do",
+  "featuredLabel": "Ask About The Next Course →",
+  "text": "Training, production and a shop floor — three ways D'Artillery turns textile skills into economic self-sufficiency.",
+  "title": "Learn. Make. Earn."
+ },
+ "slug": "d-artillery",
+ "social": {
+  "instagram": "https://www.instagram.com/d_artillery313/"
+ },
+ "theme": "terracotta",
+ "town": "Hamtramck, MI",
+ "trade": "Sewing Center & Apparel Manufacturing",
+ "vibe": "warm"
+}
