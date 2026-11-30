@@ -1,0 +1,330 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "slug": "lucky-break-grill",
+  "businessName": "Lucky Break Grill & Billiards",
+  "trade": "Bar & grill and billiards hall",
+  "town": "Albany, GA",
+  "vibe": "warm",
+  "theme": "green",
+  "fonts": {
+    "display": "Anton",
+    "body": "Lato",
+    "accent": "Newsreader"
+  },
+  "logo": {
+    "src": "generated/lucky-break-grill-logo.png",
+    "alt": "Lucky Break"
+  },
+  "phone": "(229) 436-7773",
+  "email": null,
+  "address": "2207 E Oglethorpe Blvd, Albany, GA 31705",
+  "hours": "Mon–Sat 11 AM – 12 AM · Sun 12 – 10 PM",
+  "about": "Lucky Break Grill & Billiards is Albany's full restaurant and billiard hall in one — a family-oriented spot on East Oglethorpe Boulevard with Brunswick Gold Crown tournament tables, a full menu from wings and burgers to ribs and Brunswick stew, a full liquor bar, cornhole, keno, and an enclosed outdoor seating area. Non-smoking inside, with designated areas outside.",
+  "ctaText": "Book A Party",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "$1 Wings Sundays",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Menu & Play",
+      "target": "services"
+    },
+    {
+      "label": "The Room",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Party",
+    "target": "schedule"
+  },
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/lucky-break-grill-hero.webp",
+      "mobile": "generated/lucky-break-grill-hero.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Albany, GA · Grill · Billiards · Full Bar",
+    "headline": [
+      "Good Food.",
+      "Lucky *Breaks.*"
+    ],
+    "tagline": "Full restaurant · Brunswick Gold Crown tables · Full liquor bar · Open 7 days",
+    "subheadline": "A full restaurant and a billiard hall in one family-oriented room — wings, burgers and ribs off the grill, tournament tables waiting, and parties hosted free.",
+    "primaryCta": {
+      "label": "Book A Party",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Call Now",
+      "target": "call"
+    },
+    "stats": [
+      {
+        "value": "4.7★",
+        "label": "Google rating"
+      },
+      {
+        "value": "221",
+        "label": "Google reviews"
+      },
+      {
+        "value": "$1",
+        "label": "Wings every Sunday"
+      }
+    ],
+    "scrollCue": "See The Menu"
+  },
+  "ctaBand": {
+    "kicker": "Brunch · Lunch · Dinner · Dine in · Take out",
+    "title": [
+      "Rack 'Em",
+      "Up."
+    ],
+    "callLabel": null,
+    "bookLabel": "Book A Party ↓"
+  },
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "More Than",
+      "A Pool Hall."
+    ],
+    "text": "Lucky Break started with a simple idea: one room where Albany can eat well and play well. A real kitchen, real tournament tables, and a family-oriented room where everybody's welcome — that's the whole recipe.",
+    "steps": [
+      {
+        "icon": "fire",
+        "title": "Eat",
+        "body": "A full menu that has regulars doing the happy dance — wings, the Original Willeg Burger, Philly cheesesteak, Lucky's fish sandwich, ribs, rib tips and Brunswick stew."
+      },
+      {
+        "icon": "trophy",
+        "title": "Play",
+        "body": "Brunswick Gold Crown tournament tables and bar box tables, cornhole, keno and the lottery — spacious and clean, so a game never feels crowded."
+      },
+      {
+        "icon": "user-group",
+        "title": "Gather",
+        "body": "Host your next family event, birthday or corporate happy hour with us free, by reservation — parties are welcome, all ages, in a non-smoking room with an enclosed outdoor seating area."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "What you can expect",
+    "promises": [
+      "A full restaurant, not bar snacks",
+      "Well-kept Brunswick Gold Crown tables",
+      "Family oriented — all ages welcome",
+      "Parties hosted free, by reservation"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book Your Party",
+    "title": [
+      "Book A",
+      "Party"
+    ],
+    "text": "Tell us about your event — we'll confirm it with you directly.",
+    "cardTitle": "Reserve Your Party",
+    "cardSubtitle": "Free to host · By reservation · Albany, GA",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "Event type",
+      "placeholder": "Birthday, corporate happy hour, family night…"
+    },
+    "notesField": {
+      "label": "About your event",
+      "placeholder": "Date, group size, and anything you're celebrating…"
+    },
+    "submitLabel": "Request This Party",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "The Menu & The Tables",
+    "title": "Eat. Play.",
+    "text": "The grill is hot, the food is amazing, and the tables are waiting — here's what's on at Lucky Break.",
+    "featuredLabel": "Book A Party →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Wings",
+      "price": "$1 Sundays",
+      "icon": "fire",
+      "blurb": "Mango-habanero and smoked wings reviewers call the best in town — and on Cheap Chicken Sunday they're a dollar each.",
+      "image": "generated/lucky-break-grill-gen-1.jpg"
+    },
+    {
+      "name": "Billiards",
+      "icon": "trophy",
+      "blurb": "Brunswick Gold Crown tournament tables plus bar box tables — $2 quarter tables and $7.50/hr per-person tables, in a spacious, well-kept hall.",
+      "image": "generated/lucky-break-grill-gen-2.jpg"
+    },
+    {
+      "name": "Burgers & Grill",
+      "icon": "star",
+      "blurb": "The Original Willeg Burger, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries, catfish, steak, ribs and Brunswick stew.",
+      "image": "generated/lucky-break-grill-gen-3.jpg"
+    },
+    {
+      "name": "Parties & Events",
+      "icon": "user-group",
+      "blurb": "Host your next family event, birthday or corporate night out with us for free — parties welcome by reservation, all ages.",
+      "image": "generated/lucky-break-grill-gen-4.jpg"
+    },
+    {
+      "name": "Full Bar, Keno & Cornhole",
+      "icon": "sparkles",
+      "blurb": "A full liquor bar, keno and lottery, cornhole, music — and an enclosed outdoor seating area when you want air with your game."
+    }
+  ],
+  "gallery": {
+    "eyebrow": "Lucky Break",
+    "title": "The Room.",
+    "text": "Green felt, a hot grill and a laid-back room — good times and great vibes on East Oglethorpe.",
+    "images": [
+      {
+        "src": "generated/lucky-break-grill-hero.webp",
+        "alt": "Inside Lucky Break — green-felt tournament tables and the grill counter"
+      },
+      {
+        "src": "generated/lucky-break-grill-gen-2.jpg",
+        "alt": "Racked balls ready to break on a green-felt tournament table"
+      },
+      {
+        "src": "generated/lucky-break-grill-gen-1.jpg",
+        "alt": "A heaped plate of sauced wings with celery and ranch"
+      },
+      {
+        "src": "generated/lucky-break-grill-gen-3.jpg",
+        "alt": "A towering cheeseburger with sweet potato fries"
+      },
+      {
+        "src": "generated/lucky-break-grill-gen-4.jpg",
+        "alt": "Party tables set up inside the grill, cornhole ready"
+      }
+    ]
+  },
+  "rating": 4.7,
+  "reviewCount": 221,
+  "reviewsSource": "Google",
+  "reviews": [
+    {
+      "name": "Stephanie Green",
+      "text": "Food is good drinks are on point. Good atmosphere. Y'all check them out"
+    },
+    {
+      "name": "Debbie Parker",
+      "text": "I love EVERYTHING about this place. The food, the music they play during the day, the atmosphere, the laid back vibe.. Best hamburgers in town, I haven't tried anything else yet!"
+    }
+  ],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Come get your lucky break.",
+    "button": {
+      "label": "Book A Party",
+      "target": "schedule"
+    },
+    "about": "Full restaurant and billiard hall in one — family oriented, open 7 days at 2207 E Oglethorpe Blvd, Albany, GA.",
+    "extraLink": null
+  },
+  "social": {
+    "instagram": null,
+    "facebook": "https://www.facebook.com/LuckyBreak2020/"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "reviews",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "burger",
+  "model3dTrade": "bar & grill — burgers and wings",
+  "lead": {
+    "askQuote": "Who can design a Business Web Page?? Full Detail Lay out, Order App and ALL.. Pm me ASAP!",
+    "askType": "direct",
+    "askerName": "William Goodwin",
+    "notes": "Site is for Lucky Break Grill n'Billiards; per his in-thread replies he wants customer food ordering and billiard-supply ordering with card processing. 29 comments. Hunt log #138, Run 33.",
+    "platform": "Facebook",
+    "postDate": "2026-10-24",
+    "sourcePostUrl": "https://facebook.com/100001328442026/posts/pfbid02gfWt8b9QNmqvG6mwmCQ1qS2fryg2KQSBpq8zp73QPTV5VKDf58W3ctbCrnVJADBal/",
+    "tier": 1
+  },
+  "press": [],
+  "_meta": {
+    "builtFrom": [
+      "Hourly lead hunt log #138 (Run 33, Nov 29, 2026) — Facebook ask by William Goodwin, re-verified via facebook-cli post read this run (Oct 24, 2026, 29 comments)",
+      "https://restaurantjump.com/lucky-break-grill-billiards-31705/ — Google listing data: 4.7 stars / 221 reviews, address 2207 E Oglethorpe Blvd Albany GA 31705, phone (229) 436-7773, hours Mon–Sat 11 AM–12 AM / Sun 12–10 PM, their own description (full restaurant + billiard hall, cornhole, enclosed outdoor seating, non-smoking, family oriented, parties free), named Google reviews",
+      "https://www.foodbevg.com/US/Albany/111939703605389/Lucky-Break-Grill-n%27Billiards — their own Facebook posts: $1.00 wings on Cheap Chicken Sunday, kitchen hours Mon–Thu 11–11 / Fri–Sat 11–12 / Sun 12–9, Brunswick Gold Crown tournament tables, full liquor bar, keno, parties by reservation",
+      "Google reviewer detail (via RestaurantJump): $2 quarter tables and $7.50/hour per-person tables; menu items mango-habanero wings, smoked wings, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries"
+    ],
+    "fonts": {
+      "identified": "No formal brand font published. Their Facebook branding is casual bold pool-hall signage with shamrock-green accents (🍀 throughout their posts).",
+      "chosen": {
+        "display": "Anton",
+        "body": "Lato",
+        "accent": "Newsreader"
+      },
+      "why": "Anton is the factory library's tall condensed display face — the closest match to vintage pool-hall sign lettering, and the same condensed character as the created wordmark. Set EXPLICITLY, not inherited from the warm vibe default. Lato for warm, readable body text."
+    },
+    "fieldGaps": [
+      "email: no publicly published business email found — left null; the booking form + click-to-call carry the contact block.",
+      "hours: venue hours use the Google listing (Sun 12–10 PM); their own posts list kitchen hours ending Sun 9 PM — confirm which to publish before any send.",
+      "rating: Google 4.7 / 221 reviews used (via RestaurantJump); a second aggregator shows 4.8 / 102 — conflict recorded, Google figure chosen.",
+      "real photos: their Google listing photo could not be downloaded (blocked, returned HTML) — the image set is Muse-generated in their palette instead; swap in real photos when pullable.",
+      "Canva finish: the Canva connector cannot upload local files / has no asset input (documented standing gap) — heroes were generated and finished locally (PIL prep + local logo keying per the Round 2 recipe) instead; recorded, not skipped silently.",
+      "motion: no video/GIF element this mock — still-image version shipped per run instructions step 6; food/bar trade suits motion, add when the factory renders it.",
+      "ordering: the ask wants food + billiard-supply ordering with card processing — the mock's booking form is a demo only (no live ordering), as on every mock; the real build is where ordering gets wired."
+    ],
+    "buildLog": [
+      {
+        "stage": "build start",
+        "at": "2026-11-30T16:51-05:00"
+      },
+      {
+        "stage": "research (ask re-verified via facebook-cli; Google listing + their FB posts via aggregators; identity confirmed Albany, GA)",
+        "at": "2026-11-30T16:51-05:00 → 16:53-05:00"
+      },
+      {
+        "stage": "assets (hero + wordmark + 4 thematic stills generated; logo pre-keyed locally; PIL prep)",
+        "at": "2026-11-30T16:53-05:00 → 16:56-05:00"
+      },
+      {
+        "stage": "JSON written",
+        "at": "2026-11-30T16:56-05:00"
+      }
+    ]
+  }
+}
