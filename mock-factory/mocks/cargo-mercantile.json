@@ -34,6 +34,9 @@
   "reviewCount": null,
   "reviews": [],
   "heroImage": null,
+  "effects": {
+    "particles": true
+  },
   "model3d": "gift-box",
   "model3dTrade": "retail/gift",
   "ctaText": null,

@@ -50,6 +50,9 @@
     "tier": 1
   },
   "logoUrl": null,
+  "effects": {
+    "particles": true
+  },
   "model3d": "food-cloche",
   "model3dTrade": "restaurant — serving cloche",
   "phone": "(302) 482-2584",

@@ -31,6 +31,9 @@
   "reviewCount": null,
   "reviews": [],
   "heroImage": null,
+  "effects": {
+    "particles": true
+  },
   "model3d": "espresso-machine",
   "model3dTrade": "food/coffee",
   "colors": null,

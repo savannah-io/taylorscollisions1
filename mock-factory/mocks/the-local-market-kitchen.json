@@ -23,6 +23,10 @@
     "at": "2026-11-30T17:16-05:00 → 17:17-05:00"
    },
    {
+    "stage": "DOT PATTERN FIX (Nov 30, 2026): model3d was null and particles false — assigned shopping-cart (assets-3d library: trade retail/grocery, matchKeyword 'market' — the business is a specialty market & kitchen) and set effects.particles=true per the DOT PATTERN / 3D MODEL RULE; rebuilt + republished + live verified",
+    "at": "2026-11-30T18:29-05:00"
+   },
+   {
     "stage": "published (commit b588227) + live verified: _report.json shows the commit, slug live 0 errors; all 16 assets 200; live logo composited clean",
     "at": "2026-11-30T17:17-05:00 → 17:19-05:00"
    }
@@ -69,8 +73,8 @@
   "body": "Jost",
   "accent": "Newsreader"
  },
- "model3d": null,
- "model3dTrade": null,
+ "model3d": "shopping-cart",
+ "model3dTrade": "retail/grocery — specialty market & kitchen",
  "about": "The Local Market & Kitchen is Ship Bottom's one-stop market on Central Avenue, Long Beach Island — specialty drinks, grab-and-go items, gourmet prepared foods, a fully stocked bakery and extraordinary coffee drinks under one white-shingled roof. Locally sourced × crafted with love, and open seven days a week, all year long.",
  "announcement": {
   "hours": null,
@@ -307,7 +311,7 @@
   "booking"
  ],
  "effects": {
-  "particles": false,
+  "particles": true,
   "waves": true,
   "smoothScroll": true,
   "grain": true,

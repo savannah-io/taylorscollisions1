@@ -39,6 +39,9 @@
   "reviewCount": null,
   "reviews": [],
   "heroImage": null,
+  "effects": {
+    "particles": true
+  },
   "model3d": "marine-bass-boat",
   "model3dTrade": "marine/boat",
   "ctaText": null,

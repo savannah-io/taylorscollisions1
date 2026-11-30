@@ -90,7 +90,7 @@
     "cursor": null,
     "cursorHalo": false,
     "grain": true,
-    "particles": false,
+    "particles": true,
     "smoothScroll": true,
     "waves": true
   },
