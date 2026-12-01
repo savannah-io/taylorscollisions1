@@ -45,6 +45,10 @@
       {
         "at": "2026-12-01T08:24-05:00",
         "stage": "DEC 1 UPGRADE publish: mocks:check clean for the slug (0 errors, 0 warnings); local build verified — map embed (104 Rushing Ln z15) in payload, structured hours rows + announcement.hours present, Fredoka/Barlow served, footer label + noindex present, zero Taylors data, phone only (912) 681-7777, 8 gallery + 5 service images built. Two earlier local builds failed on shared-tree races with parallel upgrade agents; the solo re-run built clean. Scoped push of the JSON + 4 new generated files follows."
+      },
+      {
+        "at": "2026-12-01T08:31-05:00",
+        "stage": "DEC 1 UPGRADE live verification: commit f1288d9 live in _report.json — custom-marine live, doNotSend now carries the corrected note. Live page HTTP 200, 113,486 B in 0.86 s (byte-size identical to local build); live markup carries the Google Maps embed (104 Rushing Ln, z15), the structured hours rows and the announcement.hours line, Fredoka/Barlow, the exact footer label, noindex; phone appears only as (912) 681-7777. Live hero-desktop/hero-mobile/logo/photo-7/photo-8/service-2 all MD5-identical to the local build; _points/marine-bass-boat.bin 200 (360,016 B); live logo.webp composited on white + navy — clean on white, navy elements low-contrast on navy exactly as in their original artwork (unchanged file, same as the passed Nov 30 gate). Method: built + live markup, asset fetches, MD5 and composites — no headless render available to this agent; the formal separate-agent browser pass remains the pre-outreach gate."
       }
     ],
     "builtFrom": [
