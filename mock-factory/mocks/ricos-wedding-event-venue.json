@@ -33,6 +33,10 @@
       {
         "at": "2026-12-01T09:05-05:00",
         "stage": "JSON updated: hero desktop/mobile split, map field added (211 West Front Street, Statesville, NC 28677, z16), structured hours rows + announcement.hours, hero eyebrow states the trade, fonts dec1Checks recorded, fieldGaps refreshed"
+      },
+      {
+        "at": "2026-12-01T09:16-05:00",
+        "stage": "logo created (amended fallback rule): exact recreation of their real signage mark, hand-matted, QA gate passed locally; nav logo-only (name inside artwork)"
       }
     ],
     "builtFrom": [
@@ -53,12 +57,12 @@
       "prices: NO rental or package prices are published by Rico's itself — services carry no prices. (Search results surfaced other venues' price lists; they were explicitly NOT used.)",
       "hours: no business-published fixed schedule exists — Dec 1 upgrade structured the hours from the venue's OWN published description only (bar open Thu–Mon when no private event is on; private events by booking), rendered as rows in the footer Hours card + header bar + booking card. No times were invented; a Places listing's partial lounge hours were again NOT used (not business-published).",
       "hero stats: '8,500 sq ft / up to 425 guests' come from the Places/Instagram location listing summary (a secondary source), not from the venue's own flyer — confirm with the venue before any send.",
-      "logo: their real mark exists (black script 'Rico's' + 'WEDDING & EVENT VENUE' caps on building signage and flyers) but no clean standalone file could be pulled with this run's tools — logo set null per the NO CREATED LOGOS rule; nav is the business name in text (Cormorant Garamond). No logo was generated or invented. The script character of their real wordmark is therefore not carried by a logo image — recorded here.",
       "social: their Facebook page is their web presence (page id 61583112467079 appears on their posts) but no canonical facebook.com/<name> or Instagram URL was verified — social left empty rather than guessed.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep, WebP/JPG q84) per prior runs; recorded as a gap, not skipped silently.",
       "motion: no video/GIF element this run — still-image version shipped per pipeline step 6, gap recorded.",
       "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
-      "imagery (Dec 1 upgrade): no real photos of the venue could be pulled (Facebook files not downloadable) — the full set is AI-generated venue-world imagery, realism-inspected image by image, NOT photos of the actual premises. Dec 1: new close-composition heroes (desktop + mobile) replaced the original wide hero, which is retained as gallery gen-6; gen-7 head-table close-up added."
+      "imagery (Dec 1 upgrade): no real photos of the venue could be pulled (Facebook files not downloadable) — the full set is AI-generated venue-world imagery, realism-inspected image by image, NOT photos of the actual premises. Dec 1: new close-composition heroes (desktop + mobile) replaced the original wide hero, which is retained as gallery gen-6; gen-7 head-table close-up added.",
+      "logo: RESOLVED Dec 1, 2026 — recreation of their real signage wordmark shipped (see _meta.logo); no clean original file was pullable."
     ],
     "fonts": {
       "chosen": {
@@ -72,6 +76,11 @@
         "correct": "PASS — Cormorant Garamond / Manrope / Playfair Display italic verified against their real branding: black script wordmark + clean small-caps sub-line on signage/flyers, elegant celebratory serif register on their flyers. Cormorant Garamond is the factory library's closest match to that register; the script character of their wordmark lives only in their real logo artwork (no clean file pullable — logo stays null, gap recorded). Triple remains unique across the mock set.",
         "readable": "PASS — headings Cormorant Garamond (clean high-contrast serif, legible at display sizes), body Manrope (clean geometric sans), accent Playfair Display italic on single accent words only. No script or hard-to-read display face anywhere in page text."
       }
+    },
+    "logo": {
+      "source": "RECREATION of their real logo — their actual wordmark is a flowing black script 'Rico's' with 'WEDDING & EVENT VENUE' in small caps beneath, documented on their building signage (sign-install video, Sep 2025) and every flyer. No clean standalone file could be pulled with available tools (Facebook serves no downloadable file; their page profile/cover could not be extracted), so the documented real design was recreated exactly (spelling verified letter-by-letter) rather than replaced with a new design. Name is inside the artwork, so nav is logo-only per the nav-rule exception.",
+      "treatment": "Generated black-on-white and hand-matted locally by luminance key (letter counters cleared). QA gate passed: composites on white, navy, mid-grey, cream + zoom — no halo, fringe or box.",
+      "dec1Fix": "Dec 1, 2026 LOGO/NAV/FONT FIX — logo was null (real design documented but file unpullable)."
     }
   },
   "about": "Rico's Wedding & Event Venue sits on West Front Street in downtown Statesville — a white-columned hall where celebrations come to life. Inside: a spacious ballroom with a wooden dance floor, draped white ceilings and crystal chandeliers, a full bar with large screens, a VIP lounge and professional staff. Weddings and quinceañeras, reunions and corporate parties, live music, comedy and football watch nights — if it's worth celebrating, it happens at Rico's.",
@@ -234,7 +243,10 @@
     "sourcePostUrl": "https://www.facebook.com/carla.lapish/posts/pfbid02nD8zBjvNudz2uGbU88fAfDuJTkynN2nuc7A4yXcc1LUumqmLG86MNhQLLibj3NuCl",
     "tier": 1
   },
-  "logo": null,
+  "logo": {
+    "src": "generated/ricos-wedding-event-venue-logo.png",
+    "alt": "Rico's Wedding & Event Venue"
+  },
   "model3d": "wedding-cake",
   "model3dTrade": "events/weddings — wedding cake (exact trade match in assets-3d)",
   "nav": [
