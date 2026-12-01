@@ -4,22 +4,26 @@
     "builtFrom": [
       "Hourly lead hunt log #59 — Instagram ask by @lovingpawsabilitiesinc, Nov 23, 2026: 'WEB DESIGNER NEEDED FOR OUR RESCUE!' — nonprofit asking discounted/pro bono; contact email Lovingpawsabilitiesinc@gmail.com and phone (858) 888-9736 given in the post",
       "https://www.petfinder.com/member/us/ca/palm-desert/loving-pawsabilities-ca2961/ — mission, adoption policy and process, adoption fees $350–$450, Palm Desert, CA; fully vetted dogs (vaccinations, spay/neuter, microchip, health screenings); 100% volunteer-run nonprofit; donations via Venmo @LovingPAWSabilitiesINC / Zelle & PayPal Lovingpawsabilitiesinc@gmail.com",
-      "https://www.chewy.com/g/loving-pawsabilitiesinc_b127929153 — Southern California dog rescue rehabilitating and rehoming neglected, sick and mistreated dogs, most intake from Mexico and regional high-kill shelters; hours Mon–Sat 10am–6pm, Sun closed; Palm Desert, CA"
+      "https://www.chewy.com/g/loving-pawsabilitiesinc_b127929153 — Southern California dog rescue rehabilitating and rehoming neglected, sick and mistreated dogs, most intake from Mexico and regional high-kill shelters; hours Mon–Sat 10am–6pm, Sun closed; Palm Desert, CA",
+      "REDO #4 (Dec 1, 2026): Instagram re-read via connector — @lovingpawsabilitiesinc profile (352 posts, 385 followers; bio: 501c3, rescues from overcrowded Southern California shelters + streets of Mexico; links to Petfinder CA2961, Chewy, Venmo @LovingPAWSabilitiesINC, PayPal) and 30 recent posts read",
+      "REDO #4: 14 posts pulled via zeitgeist thumbnails and viewed one by one — 12 real photos selected (Ollie hero; Cesar, couch pair, Paco services; Marley, Maya, Cash, Pete, Sombra, Padme/Ren, Oatley, Penelope gallery). The OBOL donation post photo was NOT used: volunteers' faces in focus (personal-photo rule). Sombra's baked-in caption band and Paco's 'before rescued' text band were cropped off their frames",
+      "REDO #4: logo verified against the CURRENT Instagram profile picture (downloaded Dec 1, 2026) — same mark as shipped: yellow LOVING with heart-cutout O, purple PAWSabilities, 'Animal Rescue' flanked by paw prints. No change needed",
+      "REDO #4: their website lovingpawsabilities.org returned a bot-challenge screen on fetch this run — no facts taken from it; all facts carried from Instagram/Petfinder/Chewy records"
     ],
     "fieldGaps": [
-      "phone: the lead post itself published (858) 888-9736, but a Petfinder business listing shows a different number, (858) 888-3155 — conflicting public numbers, so phone left null rather than guessing; confirm with the rescue before any send.",
-      "address: only Palm Desert, CA is publicly listed (no street address published) — null.",
-      "logo: the rescue has branding on its own site/socials but no cleanly clippable logo file was pulled this run — text wordmark used (never a generic generated icon).",
-      "colors: no published brand colour palette found — factory warm theme used as a fit, not claimed as their brand colour.",
-      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on this generated hero this run — recorded as a gap, not skipped silently (same gap as Run 1).",
-      "motion: no hero video generated this run — gap recorded in mock-builder log; still-image version shipped.",
+      "phone: the lead post itself published (858) 888-9736, but a Petfinder business listing shows a different number, (858) 888-3155 — conflicting public numbers, so phone left null rather than guessing (the factory validator also hides placeholder numbers by design); the contact block is carried by the real email, town line, hours line and the demo form. Confirm with the rescue before any send.",
+      "address: only Palm Desert, CA is publicly listed (no street address published) — null; announcement showAddress=false.",
+      "website: lovingpawsabilities.org is bot-challenged on fetch (checked again Dec 1, 2026) — branding and facts verified from Instagram + Petfinder + Chewy instead.",
+      "Canva finish: exactly ONE generated image ships (the Donate & Support supplies still — no usable real photo exists for that slot: their donation post photo has volunteers' faces in focus). The Canva connector cannot upload local files, so the Canva finish could not run on it — recorded as a gap, same standing connector gap as before. Every other image is their real photo or their real logo.",
+      "motion: no hero video — the hero is their real photo of Ollie; still-image hero ships.",
       "rating / reviewCount / reviews: none verified — hidden.",
       "CAVEAT: discounted/pro bono ask — the mock is built, but any outreach terms are Ju's call; nothing sent."
     ],
     "colors": {
       "primary": "#9751A7",
       "dark": "#480868",
-      "source": "Sampled from their REAL logo (Instagram/Facebook profile image — research pull Nov 30, 2026): primary #9751A7 = modal purple of the 'PAWSabilities' lettering; dark #480868 = the deepest purple cluster sampled from their own flyer image (dominant cluster #580878; research pass also read #620B7E as the flyer bar median — same purple system). Supporting: golden yellow #F3CE42 (the 'LOVING' lettering). Replaces the 'orange' preset #C2410C, which had no basis in their branding."
+      "source": "Sampled from their REAL logo (Instagram/Facebook profile image — research pull Nov 30, 2026): primary #9751A7 = modal purple of the 'PAWSabilities' lettering; dark #480868 = the deepest purple cluster sampled from their own flyer image (dominant cluster #580878; research pass also read #620B7E as the flyer bar median — same purple system). Supporting: golden yellow #F3CE42 (the 'LOVING' lettering). Replaces the 'orange' preset #C2410C, which had no basis in their branding.",
+      "redoNote": "REDO #4 (Dec 1, 2026): cross-checked against the current IG profile logo — same yellow #F3CE42 / purple system; sampled values unchanged."
     },
     "fonts": {
       "identified": "Their real logo lettering: chunky ROUNDED display sans, playful bouncy baseline — 'LOVING' in yellow caps with a white heart cut out of the O, 'PAWSabilities' in purple mixed case, 'Animal Rescue' in plain black sans flanked by paw prints. Flyer headlines use the same rounded bold sans.",
@@ -28,24 +32,173 @@
         "body": "Nunito",
         "accent": false
       },
-      "why": "Comfortaa (added to the factory library from Google Fonts for this match) is the chunky rounded geometric face — the closest match to their wordmark. Moves this mock OFF the warm-vibe Fraunces/Figtree default it was silently riding. Nunito body keeps the rounded warmth at text sizes."
+      "why": "Comfortaa (added to the factory library from Google Fonts for this match) is the chunky rounded geometric face — the closest match to their wordmark. Moves this mock OFF the warm-vibe Fraunces/Figtree default it was silently riding. Nunito body keeps the rounded warmth at text sizes.",
+      "redoNote": "REDO #4 (Dec 1, 2026): re-verified against their current IG profile logo — the chunky rounded lettering is unchanged, Comfortaa/Nunito remain the match and remain distinct in the review set."
     },
     "buildLog": [
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): REAL LOGO ADDED — their actual profile-image logo, white ground keyed to transparency locally (heart cutout preserved); previously logo was null. Palette set explicitly from the logo/flyer samples (was 'orange' preset). Fonts matched (Comfortaa). NOTE: the earlier 'no brand colours found' record was WRONG — colours and logo were on their public profiles all along."
+      },
+      {
+        "at": "2026-11-30T21:43-05:00",
+        "stage": "REDO #4 research: IG profile + 30 posts re-read via connector; 14 post photos pulled via zeitgeist and viewed; logo verified against current IG profile picture (same mark — no change); website bot-challenged, no facts taken"
+      },
+      {
+        "at": "2026-11-30T21:45-05:00",
+        "stage": "REDO #4 assets: 12 real photos prepped (hero = Ollie, subject right, wide crop; Sombra caption band + Paco text band cropped); 1 generated still for the Donate slot (supplies, no people/text) — realism-inspected, no AI tells. Old generated hero (generated/loving-pawsabilities-hero.webp) retired and deleted. Before: 1 image instance (1 generated / 0 real). After: 13 instances (12 real / 1 generated) + their real logo"
+      },
+      {
+        "at": "2026-11-30T21:47-05:00",
+        "stage": "REDO #4 JSON: flat legacy schema rewritten to the rich Eclipse/Logan schema — hero, ctaBand, services with images+prices, 8-image gallery, process rewritten as their rescue story (shelters & streets -> full vetting & rehab -> foster & forever homes), booking form, footer, social"
       }
     ]
   },
   "about": "Loving PAWsabilities is a Southern California dog rescue based in Palm Desert, CA — a 100% volunteer-run nonprofit dedicated to rescuing, rehabilitating and rehoming neglected, sick and mistreated dogs. Most of its rescues come from high-kill shelters and the streets of Mexico, where their chances of survival are slim — and every dog is fully vetted, spayed or neutered, microchipped and up to date on vaccinations before adoption.",
   "address": null,
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Foster Homes Needed",
+    "showAddress": false
+  },
+  "booking": {
+    "eyebrow": "Adopt · Foster · Volunteer",
+    "title": [
+      "Start With",
+      "A Conversation"
+    ],
+    "text": "Tell the rescue what you have in mind — a dog you fell for, a spare room for a foster, or time to volunteer — and they will take it from there.",
+    "cardTitle": "Reach The Rescue",
+    "cardSubtitle": "Loving PAWsabilities · Palm Desert, CA · Lovingpawsabilitiesinc@gmail.com",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "I'm interested in",
+      "placeholder": "Adopting, fostering, volunteering, donating…"
+    },
+    "notesField": {
+      "label": "Tell us about you",
+      "placeholder": "Your home, your experience with dogs, the dog you have in mind…"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
   "businessName": "Loving PAWsabilities",
+  "ctaBand": {
+    "kicker": "Adopt · Foster · Donate · Share",
+    "title": [
+      "Every Dog Deserves",
+      "A Chance To Be Loved."
+    ],
+    "callLabel": null,
+    "bookLabel": "Start With The Form ↓"
+  },
   "ctaText": "Adopt or Foster",
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
   "email": "Lovingpawsabilitiesinc@gmail.com",
+  "fonts": {
+    "display": "Comfortaa",
+    "body": "Nunito",
+    "accent": false
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "A rescued dog is waiting to meet you.",
+    "button": {
+      "label": "Adopt or Foster",
+      "target": "schedule"
+    },
+    "about": "Loving PAWsabilities (Loving Paws Abilities Inc) — a 501(c)(3), 100% volunteer-run dog rescue based in Palm Desert, CA, saving dogs from high-kill shelters and the streets of Mexico.",
+    "extraLink": null
+  },
+  "gallery": {
+    "eyebrow": "LOVING PAWSABILITIES",
+    "title": "Faces Of The Rescue.",
+    "text": "Real dogs from the rescue's own Instagram — waiting, healing, and home at last.",
+    "images": [
+      {
+        "src": "generated/loving-pawsabilities-photo-1.jpg",
+        "alt": "Marley, a cream shepherd mix with tall ears, ready for her forever home"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-2.jpg",
+        "alt": "Maya (adopted as Xochil) in her new home"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-3.jpg",
+        "alt": "Two rescued labs cuddled together on the couch at home"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-4.jpg",
+        "alt": "Pete and a friend out on the pier, leashes on and tongues out"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-5.jpg",
+        "alt": "Sombra, a black rescue pup in a pink collar, looking up"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-6.jpg",
+        "alt": "Padme, now Ren, settled on the couch with her toy hedgehog"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-7.jpg",
+        "alt": "Oatley, a happy tan pit mix, still waiting for his person"
+      },
+      {
+        "src": "generated/loving-pawsabilities-photo-8.jpg",
+        "alt": "Penelope, a gray pit bull smiling up from the yard"
+      }
+    ]
+  },
+  "guarantee": null,
   "headline": "Every dog deserves a chance to be loved.",
-  "heroImage": "generated/loving-pawsabilities-hero.webp",
+  "hero": {
+    "background": {
+      "desktop": "generated/loving-pawsabilities-hero-real.jpg",
+      "mobile": "generated/loving-pawsabilities-hero-real.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Palm Desert, CA · Dog Rescue Nonprofit",
+    "headline": [
+      "Every dog deserves",
+      "a chance to be *loved.*"
+    ],
+    "tagline": "Rescue · Rehabilitation · Adoption · Foster",
+    "subheadline": "A volunteer-run Southern California dog rescue saving vulnerable dogs through rescue, rehabilitation and love — and matching them with forever homes.",
+    "primaryCta": {
+      "label": "Adopt or Foster",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Our Story",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "value": "501(c)(3)",
+        "label": "Registered nonprofit rescue"
+      },
+      {
+        "value": "100%",
+        "label": "Volunteer-run — no paid staff"
+      },
+      {
+        "value": "Palm Desert, CA",
+        "label": "Serving Southern California"
+      }
+    ],
+    "scrollCue": "Meet The Dogs"
+  },
   "hours": "Mon–Sat 10am–6pm · Sun Closed",
-  "imageUrls": [],
   "lead": {
     "askQuote": "WEB DESIGNER NEEDED FOR OUR RESCUE!",
     "askType": "direct",
@@ -57,38 +210,117 @@
     "sourcePostUrl": "https://www.instagram.com/p/DgF7ucuGJyk/",
     "tier": 1
   },
-  "logoUrl": "generated/loving-pawsabilities-logo.png",
-  "effects": {
-    "particles": true
+  "logo": {
+    "src": "generated/loving-pawsabilities-logo.png",
+    "alt": "Loving PAWsabilities — Animal Rescue"
   },
   "model3d": "dog",
   "model3dTrade": "pets — dog rescue",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "How To Help",
+      "target": "services"
+    },
+    {
+      "label": "Faces Of The Rescue",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Adopt or Foster",
+    "target": "schedule"
+  },
   "phone": null,
-  "press": [],
+  "press": null,
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "From The Streets",
+      "To A Sofa."
+    ],
+    "text": "Loving PAWsabilities is a small, 100% volunteer-run 501(c)(3) rescue. Most of its dogs come from overcrowded Southern California shelters facing euthanasia and from the streets of Mexico — and every single one is loved back to health before going home.",
+    "steps": [
+      {
+        "icon": "map-pin",
+        "title": "Rescued From Shelters & Streets",
+        "body": "The rescue pulls vulnerable dogs from high-kill Southern California shelters and from the streets of Mexico, where their chances of survival are slim."
+      },
+      {
+        "icon": "shield-check",
+        "title": "Rehabilitated & Fully Vetted",
+        "body": "Every dog is vaccinated, spayed or neutered, microchipped and health-screened, with flea and tick prevention — and given the time and care recovery takes."
+      },
+      {
+        "icon": "home",
+        "title": "Fostered, Then Forever Home",
+        "body": "Dogs heal in volunteer foster homes — including Foster-to-Adopt — until the right lasting match is found. Adoption fees run $350–$450 by age and health."
+      }
+    ]
+  },
   "rating": null,
   "reviewCount": null,
   "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
   "services": [
     {
-      "blurb": "Lasting, loving matches between people and pets — every dog fully vetted, spayed/neutered, microchipped and vaccinated before adoption.",
       "name": "Adopt a Rescued Dog",
-      "price": "$350–$450 adoption fee"
+      "icon": "heart",
+      "blurb": "Lasting, loving matches between people and pets — every dog fully vetted, spayed/neutered, microchipped and vaccinated before adoption.",
+      "price": "$350–$450 adoption fee",
+      "image": "generated/loving-pawsabilities-photo-9.jpg"
     },
     {
+      "name": "Foster a Dog",
+      "icon": "home",
       "blurb": "Provide a temporary, loving home while a rescue waits for adoption — including the rescue's Foster-to-Adopt program.",
-      "name": "Foster a Dog"
+      "image": "generated/loving-pawsabilities-photo-10.jpg"
     },
     {
+      "name": "Rescue & Rehabilitation",
+      "icon": "shield-check",
       "blurb": "Rehabilitating neglected, sick and mistreated dogs, most pulled from high-kill shelters and the streets of Mexico.",
-      "name": "Rescue & Rehabilitation"
+      "image": "generated/loving-pawsabilities-photo-11.jpg"
     },
     {
+      "name": "Donate & Support",
+      "icon": "gift",
       "blurb": "Every dollar helps provide food, medical care and transportation — donations via Venmo @LovingPAWSabilitiesINC, Zelle and PayPal.",
-      "name": "Donate & Support"
+      "image": "generated/loving-pawsabilities-gen-1.jpg"
     }
   ],
+  "servicesSection": {
+    "eyebrow": "How To Help",
+    "title": "Four Ways In.",
+    "text": "Adopt, foster, or give — every door leads to the same place: a dog with a real chance.",
+    "featuredLabel": "Start Here →",
+    "button": null
+  },
   "slug": "loving-pawsabilities",
-  "subHeadline": "A volunteer-run Southern California dog rescue saving vulnerable dogs through rescue, rehabilitation and love — and matching them with forever homes.",
+  "social": {
+    "instagram": "https://instagram.com/lovingpawsabilitiesinc"
+  },
   "theme": {
     "primary": "#9751A7",
     "dark": "#480868"
@@ -96,11 +328,5 @@
   "town": "Palm Desert, CA",
   "trade": "Dog rescue nonprofit",
   "vibe": "warm",
-  "whyUs": null,
-  "logo": "generated/loving-pawsabilities-logo.png",
-  "fonts": {
-    "display": "Comfortaa",
-    "body": "Nunito",
-    "accent": false
-  }
+  "whyUs": null
 }
