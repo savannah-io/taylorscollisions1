@@ -1,347 +1,366 @@
 {
-  "$schema": "../schema/site-schema.json",
-  "slug": "quincys-stop-the-violence-foundation",
-  "businessName": "Quincy's Stop The Violence Foundation",
-  "trade": "Community violence-prevention foundation",
-  "town": "Waukegan, IL",
-  "vibe": "bold",
-  "theme": {
-    "primary": "#5D0996",
-    "dark": "#1D1030"
+ "$schema": "../schema/site-schema.json",
+ "slug": "quincys-stop-the-violence-foundation",
+ "businessName": "Quincy's Stop The Violence Foundation",
+ "trade": "Community violence-prevention foundation",
+ "town": "Waukegan, IL",
+ "vibe": "bold",
+ "theme": {
+  "primary": "#5D0996",
+  "dark": "#1D1030"
+ },
+ "fonts": {
+  "display": "Barlow Condensed",
+  "body": "Roboto",
+  "accent": false
+ },
+ "logo": {
+  "src": "generated/quincys-stop-the-violence-foundation-logo.png",
+  "alt": "Quincy Ferguson Initiative emblem — I Will Not Die To Gun Violence",
+  "withName": true
+ },
+ "phone": null,
+ "email": null,
+ "address": "Waukegan, IL — community events hosted with Waukegan Baptist Bible Church & local partners",
+ "map": {
+  "query": "Waukegan, IL",
+  "zoom": 12
+ },
+ "hours": "Year-round community events — the big day is August 1st: I Will Not Die To Gun Violence Day",
+ "about": "Quincy's Stop The Violence Foundation is a Waukegan, Illinois community foundation built on three words: Unity, Peace, Love. Through the Quincy Ferguson Initiative — whose pledge is 'I Will Not Die To Gun Violence' — the foundation brings Lake County families together for unity days, holiday community lunches, youth giveaways and faith-rooted fellowship, and its Illinois Division is already growing a Wisconsin chapter. Every event is free, family-first, and run by neighbours for neighbours.",
+ "ctaText": "Get Involved",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "Unity · Peace · Love",
+  "showAddress": true
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
   },
+  {
+   "label": "What We Do",
+   "target": "services"
+  },
+  {
+   "label": "The Movement",
+   "target": "gallery"
+  },
+  {
+   "label": "Our Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Get Involved",
+  "target": "schedule"
+ },
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/quincys-stop-the-violence-foundation-hero-gen.jpg",
+   "mobile": "generated/quincys-stop-the-violence-foundation-hero-gen-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Waukegan, IL · Quincy Ferguson Initiative",
+  "headline": [
+   "Unity. Peace.",
+   "*Love.*"
+  ],
+  "tagline": "I Will Not Die To Gun Violence · Aug 1st · Till Forever",
+  "subheadline": "Quincy's Stop The Violence Foundation brings Waukegan families together — unity days, community lunches, youth giveaways and a pledge that no life here is lost to gun violence.",
+  "primaryCta": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "secondaryCta": {
+   "label": "See The Movement",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "value": "Aug 1st",
+    "label": "I Will Not Die To Gun Violence Day"
+   },
+   {
+    "value": "2nd",
+    "label": "Annual Thanksgiving Lunch held in 2026"
+   },
+   {
+    "value": "IL + WI",
+    "label": "Illinois Division, Wisconsin chapter growing"
+   }
+  ],
+  "scrollCue": "See What We Do"
+ },
+ "ctaBand": {
+  "kicker": "Families · Youth · Neighbours · Faith",
+  "title": [
+   "One Community.",
+   "*Standing Together.*"
+  ],
+  "callLabel": null,
+  "bookLabel": "Get Involved ↓"
+ },
+ "process": {
+  "eyebrow": "Our Story",
+  "title": [
+   "Born From",
+   "A Pledge."
+  ],
+  "text": "The foundation carries the name and the pledge of the Quincy Ferguson Initiative: 'I Will Not Die To Gun Violence — Aug 1st till forever.' What started as one family's stand in Waukegan has become a movement with an Illinois Division, a growing Wisconsin chapter, and a calendar of days where the whole community shows up for each other.",
+  "steps": [
+   {
+    "icon": "heart",
+    "title": "The Pledge",
+    "body": "The purple-and-gold QF emblem says it plainly: I Will Not Die To Gun Violence. Aug 1st is the movement's day — and the pledge runs all year."
+   },
+   {
+    "icon": "user-group",
+    "title": "Unity In The Community",
+    "body": "The foundation's events put families, churches, crisis partners and sheriff's deputies at the same table — like the 2nd Thanksgiving Lunch at Waukegan Baptist Bible Church."
+   },
+   {
+    "icon": "globe",
+    "title": "Growing Chapters",
+    "body": "The Illinois Division is home base, and the movement is already expanding — Illinois visited Wisconsin in 2026 and another chapter began."
+   }
+  ],
+  "numbersTitle": null,
+  "numbers": [],
+  "promisesTitle": "What you can expect",
+  "promises": [
+   "Free, family-first community events",
+   "Unity, Peace, Love — the motto on every shirt",
+   "Local partners who show up: churches, crisis centers, neighbours",
+   "A seat at the table for every family"
+  ]
+ },
+ "booking": {
+  "eyebrow": "Get Involved",
+  "title": [
+   "Join The",
+   "Movement"
+  ],
+  "text": "Want to volunteer, partner, donate supplies, or bring the movement to your block? Tell the foundation here — they'll come back to you directly.",
+  "cardTitle": "Get Involved",
+  "cardSubtitle": "Waukegan, IL · Lake County & beyond",
+  "closedDays": [],
+  "closedNote": null,
+  "slots": null,
+  "extraField": {
+   "label": "I'd like to…",
+   "placeholder": "Volunteer, partner, donate supplies, host an event…"
+  },
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "Tell us how you'd like to help…"
+  },
+  "submitLabel": "Send It In",
+  "footnote": null
+ },
+ "guarantee": null,
+ "servicesSection": {
+  "eyebrow": "What We Do",
+  "title": "The Work.",
+  "text": "Everything the foundation does is free for families — days of unity, full tables, and support that shows up before it's asked for.",
+  "featuredLabel": "Join The Next Event →",
+  "button": null
+ },
+ "services": [
+  {
+   "name": "Aug 1st Unity Day",
+   "icon": "calendar",
+   "blurb": "The movement's big day — I Will Not Die To Gun Violence Day in Waukegan: free food, face painting, a bounce house, book bag giveaways and prizes, held with the Latroy V. Harris Initiative.",
+   "image": "generated/quincys-stop-the-violence-foundation-hero-gen.jpg"
+  },
+  {
+   "name": "Thanksgiving Lunch",
+   "icon": "cake",
+   "blurb": "An annual community Thanksgiving lunch — the 2nd was held in November 2026 at Waukegan Baptist Bible Church, with partners like A Safe Place / Lake County Crisis Center at the table.",
+   "image": "generated/quincys-stop-the-violence-foundation-gen-5.jpg"
+  },
+  {
+   "name": "Youth & Book Bag Giveaways",
+   "icon": "gift",
+   "blurb": "Book bags stuffed with notebooks, pencils and supplies, handed to Waukegan kids at foundation events — because a ready kid is a hopeful kid.",
+   "image": "generated/quincys-stop-the-violence-foundation-gen-2.jpg"
+  },
+  {
+   "name": "Vigils & Remembrance",
+   "icon": "sparkles",
+   "blurb": "Candlelight moments for the lives behind the pledge — the foundation holds space for families to grieve, remember, and stand together.",
+   "image": "generated/quincys-stop-the-violence-foundation-gen-3.jpg"
+  },
+  {
+   "name": "Peace Walks & Unity Days",
+   "icon": "user-group",
+   "blurb": "Purple shirts, gold balloons, one direction: the foundation walks its message through the community it serves, families hand in hand.",
+   "image": "generated/quincys-stop-the-violence-foundation-gen-4.jpg"
+  },
+  {
+   "name": "Family Support & Partners",
+   "icon": "shield-check",
+   "blurb": "The foundation works alongside A Safe Place / Lake County Crisis Center, Waukegan Baptist Bible Church and local partners so families in crisis are never standing alone.",
+   "image": "generated/quincys-stop-the-violence-foundation-gen-6.jpg"
+  }
+ ],
+ "gallery": {
+  "eyebrow": "Quincy's Stop The Violence Foundation",
+  "title": "The Movement.",
+  "text": "Unity days, full tables, purple and gold as far as the eye can see. (Concept imagery for this mock — the foundation's own event photos drop in here on the live site.)",
+  "images": [
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-hero-gen.jpg",
+    "alt": "Unity day in the park, close — a volunteer in a purple shirt handing a book bag full of notebooks to a child under a purple-and-gold balloon arch"
+   },
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-gen-5.jpg",
+    "alt": "Thanksgiving lunch being served — turkey, sides and a decorated sheet cake on fellowship-hall tables, volunteers in purple"
+   },
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-gen-2.jpg",
+    "alt": "Rows of purple and gold book bags filled with notebooks and pencils, a volunteer's hands tying a ribbon"
+   },
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-gen-3.jpg",
+    "alt": "Candlelight vigil at dusk — hands holding purple and white candles beside a white dove"
+   },
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-gen-4.jpg",
+    "alt": "Peace walk at golden hour — a crowd in purple shirts walking together, purple and gold balloons overhead"
+   },
+   {
+    "src": "generated/quincys-stop-the-violence-foundation-gen-7.jpg",
+    "alt": "Hands releasing a white dove into the golden-hour sky above purple and gold balloons — the movement's dove-and-hands mark, in life"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviewsSource": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "title": null,
+  "text": null,
+  "button": null
+ },
+ "footer": {
+  "kicker": "Unity · Peace · Love",
+  "title": "No life lost to gun violence.",
+  "button": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "about": "Community violence-prevention foundation in Waukegan, IL — home of the Quincy Ferguson Initiative and Aug 1st, I Will Not Die To Gun Violence Day.",
+  "extraLink": null
+ },
+ "social": {
+  "instagram": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61588014906868"
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "effects": {
+  "particles": true,
+  "waves": true,
+  "smoothScroll": true,
+  "grain": true,
+  "cursorHalo": true,
+  "cursor": null
+ },
+ "model3d": "gift-box",
+ "model3dTrade": "Community foundation — giveaway events (book bags, food, prizes); gift-box is the closest library match (no dove/peace model exists — gap recorded in _meta.fieldGaps)",
+ "lead": {
+  "askQuote": "Looking for recommendations to make Quincystop Theviolence Ferguson a website. Any suggestions please tag them. And a reasonable price.",
+  "askType": "recommendation",
+  "askerHandle": "@veronica.johnson.927758",
+  "askerName": "Veronica Johnson",
+  "contactMethod": "Facebook — her personal profile post tagging the foundation's Page (Quincystop Theviolence Ferguson, page id 61588014906868)",
+  "platform": "Facebook",
+  "postDate": "2026-11-02",
+  "sourcePostUrl": "https://facebook.com/100002397767891/posts/pfbid02Qqw5F1W648Q6kkuoDRa4Z52Jm5gy4YcT4cPynazBWKk8VM6AdDuXRd8dtzP26gv8l/",
+  "tier": 1
+ },
+ "_meta": {
+  "builtFrom": [
+   "Lead #218 (hourly hunt log, Run 58): Veronica Johnson, Facebook, Nov 2, 2026 — recommendation ask for a website for 'Quincystop Theviolence Ferguson' at a reasonable price, 15 comments; post read via facebook-cli (post_id 28934856996177508) — her post TAGS the foundation's own Page (page id 61588014906868).",
+   "IDENTITY VERIFICATION: the asker's own Nov 21-22, 2026 post (post_id 29202227856107086) thanks attendees of the foundation's 2nd Thanksgiving Lunch in the foundation's name, names its partners (A Safe Place/Lake County Crisis Center, Waukegan Baptist Bible Church, Beauty and Ashes) and its team — she posts AS the foundation's organiser. Her shirt in that post's photos carries the foundation's own logo: 'Quincy's Stop The Violence Unity Peace Love Foundation' around a dove-and-hands mark.",
+   "Movement facts from public posts by Voice Ofmany / Voice of the Fatherless Child and Monay Harris (search-verified summaries): Quincy Ferguson Initiative (QF), Illinois Division, expanding into Wisconsin (Sep 27, 2026 outreach visit); 'I Will Not Die To Gun Violence — Aug 1st QF Till ∞' emblem (purple & gold, Illinois outline with heart); Aug 1, 2026 Waukegan event with the Latroy V. Harris Initiative — free food, face painting, bounce house, book bag giveaways, TV prize; foundation motto Unity • Peace • Love; 2nd Thanksgiving Lunch at Waukegan Baptist Bible Church (Nov 2026).",
+   "Real emblem pulled via hatch-zeitgeist thumbnail of the QF emblem post (Jun 15-16, 2026): circular purple-and-gold badge on black. Hand-matted locally with a circular alpha mask (the badge IS a circle), QA'd composited on white, dark, mid-tone and site purple — clean, no box/halo/fringe. logo.withName=true set (badge artwork carries the initiative's name, not the foundation's, so the nav also shows the foundation name in text)."
+  ],
   "fonts": {
+   "identified": "The QF emblem's lettering: tall condensed block caps ('I WILL NOT DIE / TO GUN VIOLENCE') in white with gold outlining, over a purple shield — poster/block typography, no serif anywhere in their graphics. Foundation shirts use the same bold block style.",
+   "chosen": {
     "display": "Barlow Condensed",
     "body": "Roboto",
-    "accent": "Playfair Display"
+    "accent": false
+   },
+   "why": "Barlow Condensed is the factory library's tall condensed industrial face — the closest match to the emblem's block-cap lettering (bold vibe default, set EXPLICITLY here). Roboto is a neutral community body face used by NO other mock in the review set. Playfair Display italic is used only as the accent for the *Love.* headline word — a soft counterpoint for the motto; as a triple (Barlow Condensed/Roboto/Playfair Display) this pairing is distinct from every other mock (Cargo Mercantile is Oswald/Archivo/Instrument Serif; CarWasHero is DM Serif/Barlow; Rico's is Cormorant/Manrope/Playfair).",
+   "dec1Checks": "DEC 1 UPGRADE (Dec 1, 2026) — Ju's both-checks rule: (a) BRANDING CHECK — re-verified against their actual materials: the QF emblem's lettering and the foundation's shirt graphics are 100% tall condensed block caps (white with gold outlining over purple) — no serif anywhere in their branding. Barlow Condensed matches that block-cap voice. The previous accent (Playfair Display italic) was a designer's flourish with NO basis in their branding and is REMOVED this pass (accent: false, the CarWasHero precedent) — the *Love.* headline word now renders in Barlow Condensed with the gold highlight treatment. (b) READABILITY CHECK — Barlow Condensed (headlines, large sizes) + Roboto (body) are clean, highly legible Google Fonts; with the accent gone there is no script or display-serif anywhere in page text. PASS both checks."
   },
-  "logo": {
-    "src": "generated/quincys-stop-the-violence-foundation-logo.png",
-    "alt": "Quincy Ferguson Initiative emblem — I Will Not Die To Gun Violence",
-    "withName": true
+  "colors": {
+   "primary": "#5D0996",
+   "dark": "#1D1030",
+   "source": "Own palette set in JSON, sampled from their real QF emblem file: primary #5D0996 = median of the emblem's saturated purple pixels (RGB 93,9,150); gold median #E5B330 recorded as the supporting accent tone (carried in imagery and the emblem itself); dark #1D1030 = the emblem's deep purple-black ground family."
   },
-  "phone": null,
-  "email": null,
-  "address": "Waukegan, IL — community events hosted with Waukegan Baptist Bible Church & local partners",
-  "hours": "Year-round community events — the big day is August 1st: I Will Not Die To Gun Violence Day",
-  "about": "Quincy's Stop The Violence Foundation is a Waukegan, Illinois community foundation built on three words: Unity, Peace, Love. Through the Quincy Ferguson Initiative — whose pledge is 'I Will Not Die To Gun Violence' — the foundation brings Lake County families together for unity days, holiday community lunches, youth giveaways and faith-rooted fellowship, and its Illinois Division is already growing a Wisconsin chapter. Every event is free, family-first, and run by neighbours for neighbours.",
-  "ctaText": "Get Involved",
-  "announcement": {
-    "hours": null,
-    "mobilePill": "Unity · Peace · Love",
-    "showAddress": true
-  },
-  "nav": [
-    {
-      "label": "Home",
-      "target": "top"
-    },
-    {
-      "label": "What We Do",
-      "target": "services"
-    },
-    {
-      "label": "The Movement",
-      "target": "gallery"
-    },
-    {
-      "label": "Our Story",
-      "target": "process"
-    }
+  "buildLog": [
+   {
+    "stage": "build start",
+    "at": "2026-11-30T23:54-05:00"
+   },
+   {
+    "stage": "research (hunt log #218; facebook-cli post reads of the ask + her Thanksgiving post; web search on the Quincy Ferguson Initiative / foundation; real emblem pulled via hatch-zeitgeist)",
+    "at": "2026-11-30T23:54-05:00 → 23:56-05:00"
+   },
+   {
+    "stage": "assets (real emblem circular-matted locally + QA composites on white/dark/mid/site purple; hero + 4 thematic stills generated photorealistic and realism-inspected — all passed first generation, no AI tells; PIL prep hero WebP q86 / stills JPG q84 max 1400w)",
+    "at": "2026-11-30T23:56-05:00 → 23:59-05:00"
+   },
+   {
+    "stage": "JSON written (rich Eclipse schema)",
+    "at": "2026-11-30T23:59-05:00"
+   },
+   {
+    "stage": "publish (taylorscollisions1 commit 59176ef, SSH push; only this slug's files staged)",
+    "at": "2026-12-01T00:02-05:00"
+   },
+   {
+    "stage": "verify live (_report.json at 59176ef — slug live, 0 errors, 1 expected gift-box loose-match warning; page 118,228 B, 0.81s; all 13 assets 200; live logo.webp composited clean on white/dark/mid/site purple; footer label exact, noindex, fonts, gift-box points preload present, 0 Taylor's data)",
+    "at": "2026-12-01T00:04-05:00"
+   },
+   {
+    "stage": "DEC 1 UPGRADE assets (new generated hero pair — desktop 1920w + mobile 1080w compositions, close large-subject book-bag handoff under the purple/gold arch, realism PASS first generation, 0 regenerations; render-size check on built webps via object-cover sims: desktop slot 1440x640 subject group ~65-70% width x ~100% height, mobile slot 390x620 subjects ~100% width x ~75% height — PASS both; gen-5 Thanksgiving lunch REPLACES gen-1 (whose room read dilapidated — peeling walls/ceiling), gen-6 partners handshake NEW for the previously imageless Family Support service, gen-7 dove release NEW for the gallery; gen-2/gen-3/gen-4 kept — strong; all 5 new images realism-inspected first generation; PIL finish JPG q84 per the recipe — Canva connector finish remains impossible, standing gap)",
+    "at": "2026-12-01T09:30-05:00"
+   },
+   {
+    "stage": "DEC 1 UPGRADE JSON (hero pair wired; fonts.accent Playfair Display -> false with dec1Checks recorded; map {query: Waukegan, IL, zoom: 12} added — real locality on record, no street address published or invented; services 1/2/6 images updated; gallery 5 -> 6 images; image instances 11 -> 13)",
+    "at": "2026-12-01T09:32-05:00"
+   }
   ],
-  "navCta": {
-    "label": "Get Involved",
-    "target": "schedule"
-  },
-  "headline": null,
-  "hero": {
-    "background": {
-      "desktop": "generated/quincys-stop-the-violence-foundation-hero.webp",
-      "mobile": "generated/quincys-stop-the-violence-foundation-hero.webp",
-      "video": null,
-      "videoMobile": null
-    },
-    "eyebrow": "Waukegan, IL · Quincy Ferguson Initiative",
-    "headline": [
-      "Unity. Peace.",
-      "*Love.*"
-    ],
-    "tagline": "I Will Not Die To Gun Violence · Aug 1st · Till Forever",
-    "subheadline": "Quincy's Stop The Violence Foundation brings Waukegan families together — unity days, community lunches, youth giveaways and a pledge that no life here is lost to gun violence.",
-    "primaryCta": {
-      "label": "Get Involved",
-      "target": "schedule"
-    },
-    "secondaryCta": {
-      "label": "See The Movement",
-      "target": "gallery"
-    },
-    "stats": [
-      {
-        "value": "Aug 1st",
-        "label": "I Will Not Die To Gun Violence Day"
-      },
-      {
-        "value": "2nd",
-        "label": "Annual Thanksgiving Lunch held in 2026"
-      },
-      {
-        "value": "IL + WI",
-        "label": "Illinois Division, Wisconsin chapter growing"
-      }
-    ],
-    "scrollCue": "See What We Do"
-  },
-  "ctaBand": {
-    "kicker": "Families · Youth · Neighbours · Faith",
-    "title": [
-      "One Community.",
-      "*Standing Together.*"
-    ],
-    "callLabel": null,
-    "bookLabel": "Get Involved ↓"
-  },
-  "process": {
-    "eyebrow": "Our Story",
-    "title": [
-      "Born From",
-      "A Pledge."
-    ],
-    "text": "The foundation carries the name and the pledge of the Quincy Ferguson Initiative: 'I Will Not Die To Gun Violence — Aug 1st till forever.' What started as one family's stand in Waukegan has become a movement with an Illinois Division, a growing Wisconsin chapter, and a calendar of days where the whole community shows up for each other.",
-    "steps": [
-      {
-        "icon": "heart",
-        "title": "The Pledge",
-        "body": "The purple-and-gold QF emblem says it plainly: I Will Not Die To Gun Violence. Aug 1st is the movement's day — and the pledge runs all year."
-      },
-      {
-        "icon": "user-group",
-        "title": "Unity In The Community",
-        "body": "The foundation's events put families, churches, crisis partners and sheriff's deputies at the same table — like the 2nd Thanksgiving Lunch at Waukegan Baptist Bible Church."
-      },
-      {
-        "icon": "globe",
-        "title": "Growing Chapters",
-        "body": "The Illinois Division is home base, and the movement is already expanding — Illinois visited Wisconsin in 2026 and another chapter began."
-      }
-    ],
-    "numbersTitle": null,
-    "numbers": [],
-    "promisesTitle": "What you can expect",
-    "promises": [
-      "Free, family-first community events",
-      "Unity, Peace, Love — the motto on every shirt",
-      "Local partners who show up: churches, crisis centers, neighbours",
-      "A seat at the table for every family"
-    ]
-  },
-  "booking": {
-    "eyebrow": "Get Involved",
-    "title": [
-      "Join The",
-      "Movement"
-    ],
-    "text": "Want to volunteer, partner, donate supplies, or bring the movement to your block? Tell the foundation here — they'll come back to you directly.",
-    "cardTitle": "Get Involved",
-    "cardSubtitle": "Waukegan, IL · Lake County & beyond",
-    "closedDays": [],
-    "closedNote": null,
-    "slots": null,
-    "extraField": {
-      "label": "I'd like to…",
-      "placeholder": "Volunteer, partner, donate supplies, host an event…"
-    },
-    "notesField": {
-      "label": "Your message",
-      "placeholder": "Tell us how you'd like to help…"
-    },
-    "submitLabel": "Send It In",
-    "footnote": null
-  },
-  "guarantee": null,
-  "servicesSection": {
-    "eyebrow": "What We Do",
-    "title": "The Work.",
-    "text": "Everything the foundation does is free for families — days of unity, full tables, and support that shows up before it's asked for.",
-    "featuredLabel": "Join The Next Event →",
-    "button": null
-  },
-  "services": [
-    {
-      "name": "Aug 1st Unity Day",
-      "icon": "calendar",
-      "blurb": "The movement's big day — I Will Not Die To Gun Violence Day in Waukegan: free food, face painting, a bounce house, book bag giveaways and prizes, held with the Latroy V. Harris Initiative.",
-      "image": "generated/quincys-stop-the-violence-foundation-hero.webp"
-    },
-    {
-      "name": "Thanksgiving Lunch",
-      "icon": "cake",
-      "blurb": "An annual community Thanksgiving lunch — the 2nd was held in November 2026 at Waukegan Baptist Bible Church, with partners like A Safe Place / Lake County Crisis Center at the table.",
-      "image": "generated/quincys-stop-the-violence-foundation-gen-1.jpg"
-    },
-    {
-      "name": "Youth & Book Bag Giveaways",
-      "icon": "gift",
-      "blurb": "Book bags stuffed with notebooks, pencils and supplies, handed to Waukegan kids at foundation events — because a ready kid is a hopeful kid.",
-      "image": "generated/quincys-stop-the-violence-foundation-gen-2.jpg"
-    },
-    {
-      "name": "Vigils & Remembrance",
-      "icon": "sparkles",
-      "blurb": "Candlelight moments for the lives behind the pledge — the foundation holds space for families to grieve, remember, and stand together.",
-      "image": "generated/quincys-stop-the-violence-foundation-gen-3.jpg"
-    },
-    {
-      "name": "Peace Walks & Unity Days",
-      "icon": "user-group",
-      "blurb": "Purple shirts, gold balloons, one direction: the foundation walks its message through the community it serves, families hand in hand.",
-      "image": "generated/quincys-stop-the-violence-foundation-gen-4.jpg"
-    },
-    {
-      "name": "Family Support & Partners",
-      "icon": "shield-check",
-      "blurb": "The foundation works alongside A Safe Place / Lake County Crisis Center, Waukegan Baptist Bible Church and local partners so families in crisis are never standing alone."
-    }
+  "fieldGaps": [
+   "phone: none published on the ask, her posts, the foundation Page references, or anywhere found — null. The factory validator hides placeholder numbers by design, so the contact block is carried by the Waukegan location line, the events/hours line, the Facebook Page link and the involvement form. PLACEHOLDER-SWAP REQUIRED before any send.",
+   "email: none published anywhere found — null (same placeholder note as phone).",
+   "address: no street address published — the address field carries a descriptive line ('Waukegan, IL — community events hosted with Waukegan Baptist Bible Church & local partners'), listed here as a placeholder, never presented as a premises address.",
+   "hours: no office hours published (an events-based foundation) — the hours field carries a descriptive placeholder line ('Year-round community events — the big day is August 1st…'), listed here as a placeholder.",
+   "logo: the foundation's own shirt logo (dove-and-hands roundel) exists only inside event photos — no clean standalone file pullable. The mock therefore uses the movement's REAL QF emblem (Quincy Ferguson Initiative badge, pulled from their own public post, circular-matted locally) with withName=true; swap in the dove-and-hands file if the foundation supplies it.",
+   "model3d: no dove/peace/hands model exists in the assets-3d library. gift-box assigned as the closest match — the foundation's signature work is giveaway events (book bags, food, prizes). Checker may flag a loose trade match; recorded here deliberately, particles explicitly true.",
+   "photos: the foundation's real event photos are community/family photos (adults and children at their events) — NOT used as mock assets per the no-personal-photos rule. All site imagery is AI-GENERATED concept imagery, realism-inspected, and the gallery text says so on the page; swap in cleared event photos on the live site.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
+   "rating / reviewCount / reviews: none verified — hidden.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+   "Facebook profile/timeline reads return 403 for non-friends (connector reads friends only) — research worked from her public posts via facebook-cli post read, hatch-zeitgeist and public web search instead.",
+   "hero (Dec 1 upgrade): the original hero was one wide panorama file serving both viewports — the crowd read small at render size (the StarAngel failure mode). Replaced with a generated close-composition hero pair (desktop + mobile) with a measured render-size check recorded in verify.md. Illustrative scene, not their event or their people — same disclosure as all imagery on this mock."
   ],
-  "gallery": {
-    "eyebrow": "Quincy's Stop The Violence Foundation",
-    "title": "The Movement.",
-    "text": "Unity days, full tables, purple and gold as far as the eye can see. (Concept imagery for this mock — the foundation's own event photos drop in here on the live site.)",
-    "images": [
-      {
-        "src": "generated/quincys-stop-the-violence-foundation-hero.webp",
-        "alt": "Unity day in the park — purple-and-gold balloon arch, volunteers in purple shirts handing out book bags, bounce house behind"
-      },
-      {
-        "src": "generated/quincys-stop-the-violence-foundation-gen-1.jpg",
-        "alt": "Thanksgiving lunch being served — turkey, sides and a decorated sheet cake on fellowship-hall tables"
-      },
-      {
-        "src": "generated/quincys-stop-the-violence-foundation-gen-2.jpg",
-        "alt": "Rows of purple and gold book bags filled with notebooks and pencils, a volunteer's hands tying a ribbon"
-      },
-      {
-        "src": "generated/quincys-stop-the-violence-foundation-gen-3.jpg",
-        "alt": "Candlelight vigil at dusk — hands holding purple and white candles beside a white dove"
-      },
-      {
-        "src": "generated/quincys-stop-the-violence-foundation-gen-4.jpg",
-        "alt": "Peace walk at golden hour — a crowd in purple shirts walking together, purple and gold balloons overhead"
-      }
-    ]
-  },
-  "rating": null,
-  "reviewCount": null,
-  "reviewsSource": null,
-  "reviews": [],
-  "reviewsSection": {
-    "badge": null,
-    "title": null,
-    "text": null,
-    "button": null
-  },
-  "footer": {
-    "kicker": "Unity · Peace · Love",
-    "title": "No life lost to gun violence.",
-    "button": {
-      "label": "Get Involved",
-      "target": "schedule"
-    },
-    "about": "Community violence-prevention foundation in Waukegan, IL — home of the Quincy Ferguson Initiative and Aug 1st, I Will Not Die To Gun Violence Day.",
-    "extraLink": null
-  },
-  "social": {
-    "instagram": null,
-    "facebook": "https://www.facebook.com/profile.php?id=61588014906868"
-  },
-  "sections": [
-    "hero",
-    "ctaBand",
-    "services",
-    "gallery",
-    "process",
-    "booking"
-  ],
-  "effects": {
-    "particles": true,
-    "waves": true,
-    "smoothScroll": true,
-    "grain": true,
-    "cursorHalo": true,
-    "cursor": null
-  },
-  "model3d": "gift-box",
-  "model3dTrade": "Community foundation — giveaway events (book bags, food, prizes); gift-box is the closest library match (no dove/peace model exists — gap recorded in _meta.fieldGaps)",
-  "lead": {
-    "askQuote": "Looking for recommendations to make Quincystop Theviolence Ferguson a website. Any suggestions please tag them. And a reasonable price.",
-    "askType": "recommendation",
-    "askerHandle": "@veronica.johnson.927758",
-    "askerName": "Veronica Johnson",
-    "contactMethod": "Facebook — her personal profile post tagging the foundation's Page (Quincystop Theviolence Ferguson, page id 61588014906868)",
-    "platform": "Facebook",
-    "postDate": "2026-11-02",
-    "sourcePostUrl": "https://facebook.com/100002397767891/posts/pfbid02Qqw5F1W648Q6kkuoDRa4Z52Jm5gy4YcT4cPynazBWKk8VM6AdDuXRd8dtzP26gv8l/",
-    "tier": 1
-  },
-  "_meta": {
-    "builtFrom": [
-      "Lead #218 (hourly hunt log, Run 58): Veronica Johnson, Facebook, Nov 2, 2026 — recommendation ask for a website for 'Quincystop Theviolence Ferguson' at a reasonable price, 15 comments; post read via facebook-cli (post_id 28934856996177508) — her post TAGS the foundation's own Page (page id 61588014906868).",
-      "IDENTITY VERIFICATION: the asker's own Nov 21-22, 2026 post (post_id 29202227856107086) thanks attendees of the foundation's 2nd Thanksgiving Lunch in the foundation's name, names its partners (A Safe Place/Lake County Crisis Center, Waukegan Baptist Bible Church, Beauty and Ashes) and its team — she posts AS the foundation's organiser. Her shirt in that post's photos carries the foundation's own logo: 'Quincy's Stop The Violence Unity Peace Love Foundation' around a dove-and-hands mark.",
-      "Movement facts from public posts by Voice Ofmany / Voice of the Fatherless Child and Monay Harris (search-verified summaries): Quincy Ferguson Initiative (QF), Illinois Division, expanding into Wisconsin (Sep 27, 2026 outreach visit); 'I Will Not Die To Gun Violence — Aug 1st QF Till ∞' emblem (purple & gold, Illinois outline with heart); Aug 1, 2026 Waukegan event with the Latroy V. Harris Initiative — free food, face painting, bounce house, book bag giveaways, TV prize; foundation motto Unity • Peace • Love; 2nd Thanksgiving Lunch at Waukegan Baptist Bible Church (Nov 2026).",
-      "Real emblem pulled via hatch-zeitgeist thumbnail of the QF emblem post (Jun 15-16, 2026): circular purple-and-gold badge on black. Hand-matted locally with a circular alpha mask (the badge IS a circle), QA'd composited on white, dark, mid-tone and site purple — clean, no box/halo/fringe. logo.withName=true set (badge artwork carries the initiative's name, not the foundation's, so the nav also shows the foundation name in text)."
-    ],
-    "fonts": {
-      "identified": "The QF emblem's lettering: tall condensed block caps ('I WILL NOT DIE / TO GUN VIOLENCE') in white with gold outlining, over a purple shield — poster/block typography, no serif anywhere in their graphics. Foundation shirts use the same bold block style.",
-      "chosen": {
-        "display": "Barlow Condensed",
-        "body": "Roboto",
-        "accent": "Playfair Display"
-      },
-      "why": "Barlow Condensed is the factory library's tall condensed industrial face — the closest match to the emblem's block-cap lettering (bold vibe default, set EXPLICITLY here). Roboto is a neutral community body face used by NO other mock in the review set. Playfair Display italic is used only as the accent for the *Love.* headline word — a soft counterpoint for the motto; as a triple (Barlow Condensed/Roboto/Playfair Display) this pairing is distinct from every other mock (Cargo Mercantile is Oswald/Archivo/Instrument Serif; CarWasHero is DM Serif/Barlow; Rico's is Cormorant/Manrope/Playfair)."
-    },
-    "colors": {
-      "primary": "#5D0996",
-      "dark": "#1D1030",
-      "source": "Own palette set in JSON, sampled from their real QF emblem file: primary #5D0996 = median of the emblem's saturated purple pixels (RGB 93,9,150); gold median #E5B330 recorded as the supporting accent tone (carried in imagery and the emblem itself); dark #1D1030 = the emblem's deep purple-black ground family."
-    },
-    "buildLog": [
-      {
-        "stage": "build start",
-        "at": "2026-11-30T23:54-05:00"
-      },
-      {
-        "stage": "research (hunt log #218; facebook-cli post reads of the ask + her Thanksgiving post; web search on the Quincy Ferguson Initiative / foundation; real emblem pulled via hatch-zeitgeist)",
-        "at": "2026-11-30T23:54-05:00 → 23:56-05:00"
-      },
-      {
-        "stage": "assets (real emblem circular-matted locally + QA composites on white/dark/mid/site purple; hero + 4 thematic stills generated photorealistic and realism-inspected — all passed first generation, no AI tells; PIL prep hero WebP q86 / stills JPG q84 max 1400w)",
-        "at": "2026-11-30T23:56-05:00 → 23:59-05:00"
-      },
-      {
-        "stage": "JSON written (rich Eclipse schema)",
-        "at": "2026-11-30T23:59-05:00"
-      },
-      {
-        "stage": "publish (taylorscollisions1 commit 59176ef, SSH push; only this slug's files staged)",
-        "at": "2026-12-01T00:02-05:00"
-      },
-      {
-        "stage": "verify live (_report.json at 59176ef — slug live, 0 errors, 1 expected gift-box loose-match warning; page 118,228 B, 0.81s; all 13 assets 200; live logo.webp composited clean on white/dark/mid/site purple; footer label exact, noindex, fonts, gift-box points preload present, 0 Taylor's data)",
-        "at": "2026-12-01T00:04-05:00"
-      }
-    ],
-    "fieldGaps": [
-      "phone: none published on the ask, her posts, the foundation Page references, or anywhere found — null. The factory validator hides placeholder numbers by design, so the contact block is carried by the Waukegan location line, the events/hours line, the Facebook Page link and the involvement form. PLACEHOLDER-SWAP REQUIRED before any send.",
-      "email: none published anywhere found — null (same placeholder note as phone).",
-      "address: no street address published — the address field carries a descriptive line ('Waukegan, IL — community events hosted with Waukegan Baptist Bible Church & local partners'), listed here as a placeholder, never presented as a premises address.",
-      "hours: no office hours published (an events-based foundation) — the hours field carries a descriptive placeholder line ('Year-round community events — the big day is August 1st…'), listed here as a placeholder.",
-      "logo: the foundation's own shirt logo (dove-and-hands roundel) exists only inside event photos — no clean standalone file pullable. The mock therefore uses the movement's REAL QF emblem (Quincy Ferguson Initiative badge, pulled from their own public post, circular-matted locally) with withName=true; swap in the dove-and-hands file if the foundation supplies it.",
-      "model3d: no dove/peace/hands model exists in the assets-3d library. gift-box assigned as the closest match — the foundation's signature work is giveaway events (book bags, food, prizes). Checker may flag a loose trade match; recorded here deliberately, particles explicitly true.",
-      "photos: the foundation's real event photos are community/family photos (adults and children at their events) — NOT used as mock assets per the no-personal-photos rule. All site imagery is AI-GENERATED concept imagery, realism-inspected, and the gallery text says so on the page; swap in cleared event photos on the live site.",
-      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
-      "rating / reviewCount / reviews: none verified — hidden.",
-      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
-      "Facebook profile/timeline reads return 403 for non-friends (connector reads friends only) — research worked from her public posts via facebook-cli post read, hatch-zeitgeist and public web search instead."
-    ],
-    "logoFixDec1": "Dec 1, 2026 LOGO/NAV/FONT FIX: their real seal emblem (QF / Quincy Ferguson Initiative) does not carry the business name 'Quincy's Stop The Violence Foundation' legibly at nav size, so withName set true per the small-logo nav rule — nav now renders seal + name in Barlow Condensed beside it. Logo artwork itself untouched (found emblem, QA clean on white/navy/mid/cream composites of the live file)."
-  }
+  "logoFixDec1": "Dec 1, 2026 LOGO/NAV/FONT FIX: their real seal emblem (QF / Quincy Ferguson Initiative) does not carry the business name 'Quincy's Stop The Violence Foundation' legibly at nav size, so withName set true per the small-logo nav rule — nav now renders seal + name in Barlow Condensed beside it. Logo artwork itself untouched (found emblem, QA clean on white/navy/mid/cream composites of the live file)."
+ }
 }
