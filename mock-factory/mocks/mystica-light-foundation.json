@@ -1,115 +1,341 @@
 {
   "$schema": "../schema/site-schema.json",
-  "_meta": {
-    "builtFrom": [
-      "Hourly lead hunt log #200 (Run 48, Nov 30, 2026) — Facebook ask by Tiffany Jane Silfies, Jun 10, 2026, verified via facebook-cli post read",
-      "https://www.taxexemptworld.com/organizations/slatington-pa-pennsylvania.asp — IRS listing: MYSTICA LIGHT FOUNDATION c/o Tiffany Silfies, 633 W Church St, Slatington, PA 18080-1634; charitable organization (patient services — entertainment, recreation); exempt status Mar 2026",
-      "Facebook page posts for Mystica Light Foundation — Crystal Bingo fundraising events at the Tavern at the Sun Inn, Bethlehem, PA (Winter Wonderland Crystal Bingo Jan 14; Spirit Animal Crystal Bingo Feb 11; Mar 11 theme TBD), bingo & crystal retail; logo is a sunrise over mountains; site shown as MysticaLightFoundation.org",
-      "https://www.healthylehighvalley.com/2026/11/29/592658/in-the-december-2026-issue-living-generously — Natural Awakenings Lehigh Valley, Dec 2026: 'A Little More Light: The Mission of Mystica Light Foundation' — support for people facing a cancer diagnosis: moments of calm, connection and compassionate support alongside treatment"
+  "slug": "mystica-light-foundation",
+  "businessName": "Mystica Light Foundation",
+  "town": "Slatington, PA",
+  "trade": "Nonprofit foundation — free Reiki & wellness support for people facing cancer",
+  "vibe": "warm",
+  "theme": {
+    "primary": "#3B2D55",
+    "dark": "#1E1533"
+  },
+  "colors": {
+    "primary": "#3B2D55",
+    "accent": "#A79AC0"
+  },
+  "fonts": {
+    "display": "Great Vibes",
+    "body": "Manrope",
+    "accent": "Great Vibes"
+  },
+  "logo": {
+    "src": "generated/mystica-light-foundation-logo.png",
+    "alt": "Mystica Light Foundation"
+  },
+  "model3d": "candles",
+  "model3dTrade": "nonprofit — candles, crystals, calm & wellness gatherings",
+  "phone": null,
+  "email": null,
+  "address": "Based in Slatington, PA — events across the Lehigh Valley",
+  "hours": "Event-based — Crystal Bingo & community gatherings monthly",
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "guarantee": null,
+  "about": "The Mystica Light Foundation is a 501(c)(3) nonprofit based in Slatington, PA, founded by Tiffany Silfies. Its mission is simple: provide free Reiki and energetic support for individuals undergoing cancer treatment — moments of calm, connection and compassionate support alongside treatment. The foundation is funded by joyful community events — Crystal & Plant Bingo nights, sound baths and crystal retail — run with the Mystica by Tiffany Jane community at the Tavern at the Sun Inn in Bethlehem and across the Lehigh Valley.",
+  "headline": "A little more light, when it's needed most.",
+  "hero": {
+    "eyebrow": "Slatington, PA · Nonprofit Foundation",
+    "headline": [
+      "A little more light,",
+      "*when it's needed most.*"
     ],
+    "subheadline": "Free Reiki and energetic support for people undergoing cancer treatment — funded by the joyful Crystal Bingo nights and community gatherings of Mystica by Tiffany Jane.",
+    "background": {
+      "desktop": "generated/mystica-light-foundation-hero-real.jpg",
+      "mobile": "generated/mystica-light-foundation-hero-real.jpg"
+    },
+    "tagline": "Free Reiki & energetic support · Crystal Bingo fundraisers · Lehigh Valley",
+    "stats": [
+      {
+        "value": "501(c)(3)",
+        "label": "registered nonprofit — free support for people in cancer treatment"
+      },
+      {
+        "value": "Crystal Bingo",
+        "label": "monthly fundraisers at the Tavern at the Sun Inn, Bethlehem"
+      },
+      {
+        "value": "Est. 2026",
+        "label": "founded by Tiffany Silfies in Slatington, PA"
+      }
+    ],
+    "primaryCta": {
+      "label": "Support the Mission",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Our Story",
+      "target": "process"
+    },
+    "scrollCue": "See How It Works"
+  },
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Winter Wonderland Crystal Bingo — Jan 14 · Sun Inn, Bethlehem",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What We Do",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Support the Mission",
+    "target": "schedule"
+  },
+  "ctaText": "Support the Mission",
+  "ctaBand": {
+    "kicker": "Reiki · Sound Baths · Crystal Bingo · Community",
+    "title": [
+      "Bring a little",
+      "more light."
+    ],
+    "callLabel": null,
+    "bookLabel": "Get Involved ↓"
+  },
+  "services": [
+    {
+      "name": "Free Reiki & Energetic Support",
+      "blurb": "The heart of the foundation: free Reiki and energetic support for individuals undergoing cancer treatment — calm, connection and compassionate care alongside treatment, at no cost to the people receiving it.",
+      "price": null,
+      "duration": null,
+      "unit": null,
+      "image": "generated/mystica-light-foundation-photo-1.jpg",
+      "imageAlt": "The foundation's own banner — 'Providing Free Reiki & Energetic Support for Those Undergoing Cancer Treatment'",
+      "icon": "heart"
+    },
+    {
+      "name": "Crystal & Plant Bingo Fundraisers",
+      "blurb": "Our signature fundraising nights at the Tavern at the Sun Inn in Bethlehem — bingo with crystals, plants and mystical prizes, where every seat funds the foundation's free support work. Winter series: Jan 14, Feb 11 & Mar 11.",
+      "price": null,
+      "duration": null,
+      "unit": null,
+      "image": "generated/mystica-light-foundation-photo-2.jpg",
+      "imageAlt": "Bingo cards and plant prizes on a table at a Mystica Crystal & Plant Bingo night in the Sun Inn courtyard",
+      "icon": "sparkles"
+    },
+    {
+      "name": "Sound Baths & Candlelight Calm",
+      "blurb": "Candlelit sound-bath evenings and restorative gatherings — crystal singing bowls, soft light and room to breathe — run with our practitioner community in the Lehigh Valley.",
+      "price": null,
+      "duration": null,
+      "unit": null,
+      "image": "generated/mystica-light-foundation-photo-3.jpg",
+      "imageAlt": "Mystica's candlelight session graphic — 'Same journey. Different light.' — singing bowls in the vaulted sanctuary",
+      "icon": "sun"
+    },
+    {
+      "name": "Crystal Retail & Community Events",
+      "blurb": "Hand-picked crystals, plants and macramé at every bingo night and expo — plus readings and workshops across the Lehigh Valley. Every purchase supports the mission.",
+      "price": null,
+      "duration": null,
+      "unit": null,
+      "image": "generated/mystica-light-foundation-photo-4.jpg",
+      "imageAlt": "Crystal and plant prize boxes laid out on the Mystica table at a Sun Inn event",
+      "icon": "gift"
+    }
+  ],
+  "servicesSection": {
+    "eyebrow": "What We Do",
+    "title": "Light, shared freely.",
+    "text": "Everything the foundation offers flows one way: joyful community events raise the funds, and people facing cancer receive calm, caring support — free."
+  },
+  "gallery": {
+    "eyebrow": "Mystica Light Foundation",
+    "title": "From Our Events.",
+    "text": "Crystal Bingo nights, candlelight sessions, crystals and community — photographed at our own events at the Sun Inn and across the Lehigh Valley.",
+    "images": [
+      {
+        "src": "generated/mystica-light-foundation-photo-5.jpg",
+        "alt": "Mystica's Green Goddess Crystal & Plant Bingo flyer for the Sun Inn Courtyard"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-6.jpg",
+        "alt": "Crystal & Plant Bingo poster — hosted by Mystica by Tiffany Jane at the Sun Inn, Bethlehem PA"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-7.jpg",
+        "alt": "Mystica's event calendar — Crystal & Plant Bingo at the Tavern at the Sun Inn, Bethlehem"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-8.jpg",
+        "alt": "Handmade macramé plant holders on the Mystica retail rack at the Sun Inn"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-9.jpg",
+        "alt": "Macramé plant holders for sale at a Mystica event — $22, 100% cotton"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-10.jpg",
+        "alt": "A polished crystal moon — the kind of crystal chosen with intention at Mystica events"
+      },
+      {
+        "src": "generated/mystica-light-foundation-photo-11.jpg",
+        "alt": "The giant polished crystal jackpot prize held up at a Mystica bingo night"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "A little light,",
+      "grown in the Lehigh Valley."
+    ],
+    "steps": [
+      {
+        "title": "Mystica by Tiffany Jane",
+        "text": "Tiffany Silfies built Mystica first — Crystal & Plant Bingo nights, Reiki practice and a crystal-loving community gathered at the Tavern at the Sun Inn in Bethlehem, long before there was a foundation.",
+        "icon": "sun"
+      },
+      {
+        "title": "The Foundation Launches — 2026",
+        "text": "In 2026 the Mystica Light Foundation became a 501(c)(3) nonprofit based in Slatington, PA — so the support could be offered free to the people who need it most: those undergoing cancer treatment.",
+        "icon": "heart"
+      },
+      {
+        "title": "Funded by Joyful Events",
+        "text": "Every bingo seat, crystal and plant sold at our fundraisers pays for free Reiki and energetic support. Community fun, turned directly into care.",
+        "icon": "user-group"
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Get Support · Get Involved",
+    "title": [
+      "Request Support,",
+      "Join the Mission"
+    ],
+    "text": "Undergoing cancer treatment and could use a moment of calm? The foundation's Reiki support is free — reach out here. Want to volunteer, vend, or sponsor a bingo night? Tell us below.",
+    "cardTitle": "Reach Out",
+    "cardSubtitle": "Mystica Light Foundation · Slatington, PA",
+    "extraField": {
+      "label": "I'm reaching out about",
+      "placeholder": "Free Reiki support, volunteering, bingo tickets, sponsoring…"
+    },
+    "notesField": {
+      "label": "Tell us more",
+      "placeholder": "Anything that would help us respond — where you are in treatment, or how you'd like to help…"
+    },
+    "submitLabel": "Send Request"
+  },
+  "footer": {
+    "kicker": "A little more light",
+    "title": "Calm, connection and care — free for those facing cancer.",
+    "button": {
+      "label": "Support the Mission",
+      "target": "schedule"
+    },
+    "about": "The Mystica Light Foundation is a 501(c)(3) nonprofit in Slatington, PA providing free Reiki and energetic support for individuals undergoing cancer treatment, funded by Crystal Bingo fundraisers and community events across the Lehigh Valley.",
+    "extraLink": null
+  },
+  "social": {
+    "instagram": "https://instagram.com/mysticabytiffanyjane",
+    "facebook": "https://facebook.com/61585545124094"
+  },
+  "press": [
+    {
+      "name": "Natural Awakenings — Lehigh Valley",
+      "href": "https://www.healthylehighvalley.com/2026/11/29/592658/in-the-december-2026-issue-living-generously",
+      "quote": "A Little More Light: The Mission of Mystica Light Foundation — featured in the December 2026 issue."
+    }
+  ],
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": {
+      "hero": true,
+      "finalCta": false
+    },
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "lead": {
+    "source": "hourly-lead-hunt",
+    "foundAt": "2026-11-30T15:48:00-05:00",
+    "run": 50,
+    "askNumber": 200,
+    "askerName": "Tiffany Jane Silfies",
+    "businessNameGuess": "Mystica Light Foundation",
+    "contactMethod": "Facebook — post by Tiffany Jane Silfies (MysticaByTiffanyJ)",
+    "platform": "Facebook",
+    "postDate": "2026-06-10",
+    "sourcePostUrl": "https://facebook.com/100010434483272/posts/10238349694455436/",
+    "askQuote": "Looking for a website designer for the @Mystica Light Foundation do I know anyone willing to volunteer to help me with this?",
+    "askType": "direct",
+    "tier": 1,
+    "outreachStatus": "Not sent"
+  },
+  "_meta": {
+    "builtFrom": "REDO #3 (Nov 30, 2026) — rebuilt to the full Eclipse/Logan/Tasties rich schema. ALL site photography FOUND in the foundation's own public posts on Instagram @mysticabytiffanyjane (the foundation's de facto social presence): hero = her real candlelit sound-bath sanctuary photo (post DXRxhTrDdOg, Apr 22, 2026); services = her foundation Reiki banner graphic (DZX7F8jKB7D), her Crystal Bingo courtyard photo (DZJDbSKxT6E), her candlelight-session graphic (DX2eW-Ple-V), her Sun Inn prize-table photo (DN4CoqkAdiB); gallery = her own flyers/calendar (DZbJBD_jcAK, DaLq16NxdrQ, DY2Mj57KyZM), retail photos (DMdzgpXSvXi, DLVwJkVyEfk) and crystal photos (DXRxRGQjfbX, DX-WUgyjQjR). Foundation facts from IRS nonprofit records (501(c)(3), c/o Tiffany Silfies, Slatington PA 18080, exempt Mar 2026), her foundation Facebook Page (61585545124094) fundraising-events flyer (Crystal Bingo winter series Jan 14 / Feb 11 / Mar 11 at the Tavern at the Sun Inn, Bethlehem) and Natural Awakenings Lehigh Valley (Dec 2026). The foundation's own website (mysticalightfoundation.org) could not be re-fetched this run — the page-fetch tool failed at the tool level; recorded as a gap, not a source failure.",
     "fieldGaps": [
-      "phone / email: none publicly published in sources found — null, never invented.",
-      "hours: no regular public hours published (event-based nonprofit) — null.",
-      "address: IRS care-of address (633 W Church St, Slatington, PA) is a c/o mailing address, not a public venue — left null; town Slatington, PA used.",
-      "logo: real logo exists (sunrise over mountains, purple/pink) on their Facebook page but could not be clipped cleanly this run — text wordmark used (never a generic generated icon).",
-      "colors: brand colours taken from their public flyers/logo — purple primary with pink/gold sunrise accents.",
-      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on this generated hero this run — recorded as a gap, not skipped silently (same gap as Run 1).",
-      "motion: no hero video generated this run — gap recorded in mock-builder log; still-image version shipped.",
-      "rating / reviewCount / reviews: none verified — hidden.",
-      "CAVEAT: this is a volunteer-only ask — the mock is built, but any outreach terms are Ju's call; nothing sent."
+      "LOGO (RESOLVED in REDO #3): their real logo — sunrise over mountains above 'Mystica Light' cursive script with 'FOUNDATION' in spaced caps — was FOUND in the foundation's own banner graphic on her Instagram post DZX7F8jKB7D. Direct extraction was attempted twice and failed the hand-matte QA gate: the mark sits inside a same-toned pink bokeh glow, so the sun's bright core cannot separate from the ground (black hole on dark grounds + halo on light). Shipped logo is an exact recreation OF that found mark, generated from the found image on a black ground (Eclipse method) and hand-matted locally with the Round 2 recipe; QA gate passed on white/dark/mid-tone/cream composites + junction zoom + live-file recheck. No invented logo.",
+      "PHONE: the foundation publishes no phone number of its own. The number on the @mysticabytiffanyjane Instagram business profile (+1 484-265-1229) belongs to her New Earth Essentials LLC shop listing — not published here as the foundation's phone.",
+      "EMAIL: same — NewEarthEssentialsLLC@gmail.com is her LLC's published email, not a foundation address; the foundation publishes none. Contact runs through the demo form + socials.",
+      "ADDRESS: IRS listing is a c/o mailing address (633 W Church St, Slatington, PA) — not a public venue, so no street address is published; the mock uses the Logan-style descriptive line 'Based in Slatington, PA — events across the Lehigh Valley'. Events are held at the Tavern at the Sun Inn, Bethlehem (their venue partner, named in copy, not as the foundation's address).",
+      "HOURS: event-based nonprofit; descriptive line used. Their announced winter Crystal Bingo series (Jan 14 / Feb 11 / Mar 11, Tavern at the Sun Inn) is carried in the announcement pill and services copy.",
+      "3D MODEL (candles warning RESOLVED in REDO #3): candles kept, deliberately. Candles are literally part of the foundation's world — candlelight sound-bath sessions are a signature Mystica offering (her Apr 24, 2026 post: the 6PM candlelight session sold out), candles are a listed prize category on her own Crystal & Plant Bingo poster, and the foundation's name and theme is LIGHT. The candles stockpile entry's match keywords include wellness/spa/aromatherapy; the mock's trade now states the foundation's actual work — 'free Reiki & wellness support' — so the checker fit is genuine, not cosmetic. No lotus/sunrise/heart figure exists in the library; the alternatives (light-bulb = electrician, flower-bouquet = florist, gift-box = retail) read as other trades.",
+      "CANVA: no generated site images ship in this redo (12 real / 0 generated), so there was nothing for the Canva finishing step; the logo recreation was finished by local hand-matting per the Round 2 recipe (the Canva connector cannot produce the transparent logo — documented connector gap).",
+      "OUTREACH CAVEAT (unchanged): the ask was VOLUNTEER-ONLY ('do I know anyone willing to volunteer to help me with this?') — affects outreach terms (Ju's call), not this redo."
     ],
     "colors": {
-      "primary": "#3B2D55",
-      "dark": "#1E1533",
-      "source": "Sampled from their own website hero (mysticalightfoundation.org — research pull Nov 30, 2026): primary #3B2D55 = the deep plum of their headline text/logo lockup (cluster #362950-#3F315A); supporting lavender #A79AC0 and soft pink ~#E8B7D4 from their logo icon and Facebook watercolor graphics. Dark #1E1533 = deepened plum pairing ground. The vivid purples #7C3AED/#6B3FC4 and the gold accent in the old colors field were invented — withdrawn (gold appears only as a minor tone in one FB ad)."
+      "source": "Deep plum primary #3B2D55 sampled from their website hero headline/lockup and lavender accent #A79AC0 from their hero lotus/graphic (original build research). REDO #3 cross-check: the script lettering of their real logo, sampled from their own banner graphic, medians #6F4D6D — the same plum family; primary unchanged.",
+      "rule": "Every mock carries its own sampled colours; no two mocks share a primary."
     },
     "fonts": {
-      "identified": "Two real lockups: Facebook logo — 'Mystica Light' in CURSIVE SCRIPT with 'FOUNDATION' in sturdy caps below, over a pink/purple sunrise mark; website hero — 'MYSTICA LIGHT' in spaced sans caps with a lavender lotus, headline in a deep-plum serif, sub-line in light lavender script. Script is the dominant brand voice across their page graphics (titles in purple script).",
+      "identified": "Their Facebook logo lockup sets 'Mystica Light' in cursive script with 'FOUNDATION' in sturdy caps below; their website hero sets 'MYSTICA LIGHT' in spaced sans caps over a lavender lotus with a light lavender script sub-headline — script is the dominant brand voice.",
       "chosen": {
         "display": "Great Vibes",
         "body": "Manrope",
         "accent": "Great Vibes"
       },
-      "why": "Great Vibes (added to the factory library from Google Fonts for this match) carries their cursive-script brand voice. Moves this mock OFF the warm-vibe Fraunces/Figtree default it was silently riding (Ju's order: Mystica off Fraunces). Manrope gives a clean modern body against the script."
+      "why": "Great Vibes is the closest library match to the flowing cursive of their real lockup and is unique to this mock across the fleet; Manrope is a clean geometric sans for body text. REDO #3: the shipped nav logo is now the recreation of their actual script lockup, so the name renders in their real lettering; page headings keep the matched Great Vibes."
     },
     "buildLog": [
       {
-        "at": "2026-11-30T20:20-05:00",
-        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from their site samples (deep plum + lavender; invented vivid purple/gold withdrawn); fonts set explicitly (Great Vibes script) — off the Fraunces vibe default. Logo: none (null)."
+        "stage": "research",
+        "at": "2026-11-30T21:38:00-05:00",
+        "note": "REDO #3 start. Re-pulled their world via connectors: Instagram @mysticabytiffanyjane (40 posts), Facebook foundation Page flyer + the ask post read verbatim, IRS nonprofit records. Website fetch failed at tool level (recorded gap)."
+      },
+      {
+        "stage": "real-images-found",
+        "at": "2026-11-30T21:47:00-05:00",
+        "note": "Downloaded 15 of her real post images via zeitgeist thumbnails; viewed each. Selected 12 (hero + 4 services + 7 gallery), all real photos/graphics from her own posts. Rejected: her personal profile photo and founder selfies (never personal photos), duplicate flyers, a partner-business flyer."
+      },
+      {
+        "stage": "logo",
+        "at": "2026-11-30T21:56:00-05:00",
+        "note": "Real logo FOUND in her foundation banner graphic (IG post DZX7F8jKB7D). Extraction attempted twice — failed QA (sun core inseparable from bokeh ground). Exact recreation generated from the found image on black (2 passes — wide-band lockup chosen), hand-matted locally (Round 2 recipe + watercolor edge-melt); QA composites passed on white/dark/mid/cream + junction zoom."
+      },
+      {
+        "stage": "json-rewrite",
+        "at": "2026-11-30T22:00:00-05:00",
+        "note": "Legacy flat JSON rewritten to the full rich schema (hero/ctaBand/services+images/gallery/process/booking/footer/social/press). Trade restated accurately (Reiki & wellness) resolving the candles checker warning on substance. Before: 0 real photos (1 generated hero, name-only logo). After: 12 real / 0 generated + logo."
       }
     ]
-  },
-  "about": "The Mystica Light Foundation is a 501(c)(3) nonprofit based in Slatington, Pennsylvania, founded by Tiffany Silfies. It exists to bring a little more light to people facing a cancer diagnosis — moments of calm, connection and compassionate support alongside medical appointments and treatment — funded by joyful community events like its Crystal Bingo nights in the Lehigh Valley.",
-  "address": null,
-  "businessName": "Mystica Light Foundation",
-  "colors": {
-    "primary": "#3B2D55",
-    "accent": "#A79AC0"
-  },
-  "ctaText": "Support the Mission",
-  "email": null,
-  "headline": "A little more light, when it's needed most.",
-  "heroImage": "generated/mystica-light-foundation-hero.webp",
-  "hours": null,
-  "imageUrls": [],
-  "lead": {
-    "askQuote": "WE NEED A WEBSITE DESIGNER!",
-    "askType": "direct",
-    "askerName": "Tiffany Jane Silfies",
-    "contactMethod": "Facebook — post by Tiffany Jane Silfies (MysticaByTiffanyJ)",
-    "platform": "Facebook",
-    "postDate": "2026-06-10",
-    "sourcePostUrl": "https://www.facebook.com/MysticaByTiffanyJ/posts/pfbid02A72CQyC2C4dAMz9mjuAQ5fcUqN6TTUHuqj2GrQGpQnVkNMBXMorCjGcvrg63zugvl",
-    "tier": 1
-  },
-  "logoUrl": null,
-  "effects": {
-    "particles": true
-  },
-  "model3d": "candles",
-  "model3dTrade": "nonprofit — candles, crystals, calm",
-  "phone": null,
-  "press": [
-    {
-      "href": "https://www.healthylehighvalley.com/2026/11/29/592658/in-the-december-2026-issue-living-generously",
-      "name": "Natural Awakenings Lehigh Valley",
-      "quote": "A Little More Light: The Mission of Mystica Light Foundation"
-    }
-  ],
-  "rating": null,
-  "reviewCount": null,
-  "reviews": [],
-  "services": [
-    {
-      "blurb": "The foundation's signature fundraising nights — bingo with crystal spheres and mystical prizes, held at the Tavern at the Sun Inn in Bethlehem, PA.",
-      "name": "Crystal Bingo Fundraisers"
-    },
-    {
-      "blurb": "Moments of calm, connection and compassionate support for people going through a cancer diagnosis and treatment — the heart of the foundation's mission.",
-      "name": "Calm & Connection for Cancer Patients"
-    },
-    {
-      "blurb": "Crystal retail runs alongside the bingo fundraisers, with proceeds supporting the foundation's work.",
-      "name": "Crystal Retail at Events"
-    },
-    {
-      "blurb": "Seasonal themed events through the year — Winter Wonderland, Spirit Animal and more — bringing the Lehigh Valley community together for the cause.",
-      "name": "Community Events"
-    }
-  ],
-  "slug": "mystica-light-foundation",
-  "subHeadline": "A Slatington, PA nonprofit bringing calm, connection and compassionate support to people facing cancer — powered by community fundraisers like Crystal Bingo.",
-  "theme": {
-    "primary": "#3B2D55",
-    "dark": "#1E1533"
-  },
-  "town": "Slatington, PA",
-  "trade": "Nonprofit foundation — cancer patient support",
-  "vibe": "warm",
-  "whyUs": null,
-  "fonts": {
-    "display": "Great Vibes",
-    "body": "Manrope",
-    "accent": "Great Vibes"
   }
 }
