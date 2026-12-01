@@ -29,6 +29,10 @@
       {
         "at": "2026-12-01T03:12-05:00",
         "stage": "verify live (_report.json at 9476f77 — 53 live, 0 errors; slug live, 0 warnings; page HTTP 200, 109,199 B, 1.26s fetch; footer label exact, noindex, map embed live, semi-truck points preload live; all 11 asset URLs 200, points file 200 at 360 KB; logo is null by rule so no logo QA applies — nav is name text in Oswald. Formal separate-agent mobile/desktop viewport screenshot pass still owed before any outreach, same as prior runs)"
+      },
+      {
+        "at": "2026-12-01T09:50-05:00",
+        "stage": "DEC 1 UPGRADE PASS (⭐⭐ ruleset + ⭐⭐⭐ Rules A–C): full image audit — desktop hero kept-generated (photorealistic, subject ≈70% W × ≈85% H in the 1440×640 slot sim); NEW dedicated mobile hero composition generated (steel-blue conventional semi + dry van filling the frame, realism PASS first generation, 0 regenerations; mobile slot sim 390×620 subject ≈95% W × ≈87% H — replaces the old single-file-both-viewports setup); gen-1..gen-4 all re-inspected and kept-generated (photorealistic, on-subject); gen-5 (cab POV at dawn), gen-6 (red-rock desert interstate), gen-7 (fuel island at night) generated, realism PASS first generation each, added to the gallery — image instances 10 → 13. Logo: step-3 created badge from the Dec 1 logo fix carried in this push (QA gate passed there; live logo.webp rechecked after deploy). Fonts both checks re-confirmed (no published branding exists to match — recorded; Oswald/Barlow/Newsreader readable, no script in page text). Map: United States zoom 4 = his real published service area (no locality published, none invented). Hours: structured descriptive operating-pattern rows (documented gap — no published schedule). Canva finish impossible via connector — PIL finish, standing gap."
       }
     ],
     "builtFrom": [
@@ -49,6 +53,7 @@
       "services: his posts publish no freight types, trailer/equipment specifics or rates — the service list is a concept menu built only from his own stated facts (coast-to-coast authority, owner-operator, portfolio for contract/government work he affirmed interest in), with NO prices, and the services section text discloses it is a starting menu to confirm with Eric.",
       "logo: CREATED Dec 1, 2026 — none exists in his materials after a genuine search; created badge matched to palette/trade, see _meta.logo.",
       "photos: no real business photos pullable (his posts are text posts) — all imagery is AI-GENERATED concept imagery, realism-inspected, and the gallery text says so on the page.",
+      "hero: Dec 1 upgrade — the desktop hero is the original generated golden-hour interstate scene (an illustrative steel-blue semi, NOT a photo of Eric's own truck; his posts carry no truck photos). A dedicated mobile composition was generated Dec 1, 2026 so the truck reads large in the phone hero slot; render-size checked on both viewports (desktop slot ≈70% W × ≈85% H subject share; mobile slot ≈95% W × ≈87% H).",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
       "rating / reviewCount / reviews: none verified — hidden.",
       "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
@@ -155,6 +160,18 @@
       {
         "alt": "A semi truck parked at a highway rest stop at twilight, cab lights glowing",
         "src": "generated/eric-case-sr-trucking-gen-4.jpg"
+      },
+      {
+        "alt": "The view from the driver's seat at dawn — steering wheel, coffee on the dash, and an empty interstate running into the sunrise",
+        "src": "generated/eric-case-sr-trucking-gen-5.jpg"
+      },
+      {
+        "alt": "A steel-blue semi truck and dry-van trailer crossing red-rock desert country on an interstate at golden hour",
+        "src": "generated/eric-case-sr-trucking-gen-6.jpg"
+      },
+      {
+        "alt": "A steel-blue semi truck at a truck-stop fuel island at night, marker lights reflecting on wet pavement",
+        "src": "generated/eric-case-sr-trucking-gen-7.jpg"
       }
     ],
     "text": "Life on the road with Eric Case Sr Trucking — long-haul runs, dock work, inspections and rest stops. (Concept imagery for this mock — Eric's own road photos drop in here on the live site.)",
@@ -165,7 +182,7 @@
   "hero": {
     "background": {
       "desktop": "generated/eric-case-sr-trucking-hero.webp",
-      "mobile": "generated/eric-case-sr-trucking-hero.webp",
+      "mobile": "generated/eric-case-sr-trucking-hero-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
