@@ -1,0 +1,338 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-01T02:55-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-01T02:48-05:00 → 02:54-05:00",
+    "stage": "research (candidates in mandated order checked first: #223 Wesley Lasher REJECTED — ask + 38 comments name no business, profile 403; #176 Colena Cyrus REJECTED — ask + comments name no business, her own follow-up says her vision was never explained; #219 Nicolas Cappellano REJECTED — ask is an unnamed 'idea', no business; #220 Joe Shonuff REJECTED — page-cleanup ask, no business/page named; #217 Tanya Battle / SweetFaces HELD — business name only, no verifiable services/location/contact anywhere found, timeline 403; #216 Eric Case VERIFIED — ask post + his Jul 1 2026 authority post read via facebook-cli, same owner_id 100002746488537; namesake Eric's Transport Service LLC / Eric Rodriguez FMCSA record explicitly excluded)"
+   },
+   {
+    "at": "2026-12-01T02:54-05:00 → 03:02-05:00",
+    "stage": "assets (no real logo exists — logo null per NO CREATED LOGOS rule; hero + 4 thematic stills generated photorealistic in a steel-blue/amber trucking palette and realism-inspected — all pass, no text/logos/faces in focus; PIL prep hero WebP q86 1600w / stills JPG q84 1400w; Canva finish impossible via connector, PIL finish recorded as gap)"
+   },
+   {
+    "at": "2026-12-01T02:55-05:00",
+    "stage": "JSON written (rich Eclipse schema)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #216 (hourly hunt log): Eric Case, Facebook, Nov 9, 2026 — 'I'm working on one hell of a trucking portfolio — I need a web site', 0 comments, verified via facebook-cli post read (post_id 28348083808199790, owner_id 100002746488537).",
+   "IDENTITY VERIFICATION: the same owner_id's Jul 1, 2026 post (post_id 26709055015436019): 'Eric Case Sr Trucking is now officially official — Got all the authorities active, can run coast to coast now… took me 4 months… rolling on my own.' In that thread a commenter noted government contracts become easier once authority is in place and pay well, and Eric affirmed. His Sep 22, 2026 post records his trucking focus. Namesakes excluded: Eric's Transport Service LLC (USDOT 3551520, Simpsonville SC, rep. Eric Rodriguez) — a different Eric and company; none of its data is used."
+  ],
+  "colors": {
+   "primary": "#1E5A8A",
+   "dark": "#0B1C2C",
+   "source": "CHOSEN, disclosed: Eric Case Sr Trucking publishes no brand colours anywhere found (no logo, no site, text-only Facebook posts). Steel blue #1E5A8A / deep navy #0B1C2C is a deliberate highway-trucking fit, sampled to sit with the generated hero's steel-blue cab and amber marker lights. The pair matches no other mock."
+  },
+  "fieldGaps": [
+   "town/base: Eric publishes no hometown or base anywhere found (Facebook profile 403 via connector; zeitgeist bio/location null) — town and address carry his real published service area, 'Coast to Coast, USA', and the map aims at the United States at zoom 4. No town was invented. Swap in his real base before any send.",
+   "phone: none published anywhere found — phone is null; the validator hides fake numbers, so the contact block is carried by the booking form, service-area line and hours rows.",
+   "email: none published — email is null.",
+   "address: no street address published — address is the descriptive service-area line 'Coast-to-Coast Freight — United States', listed here as a placeholder-style line, never a real premises address.",
+   "hours: no published business hours — the structured rows describe his real operating pattern (coast-to-coast runs; load enquiries by appointment through the form). Descriptive, not a published schedule; swap for real hours before any send.",
+   "services: his posts publish no freight types, trailer/equipment specifics or rates — the service list is a concept menu built only from his own stated facts (coast-to-coast authority, owner-operator, portfolio for contract/government work he affirmed interest in), with NO prices, and the services section text discloses it is a starting menu to confirm with Eric.",
+   "logo: no logo exists in his materials — logo is null per the NO CREATED LOGOS rule; nav is the business name in text only, in the matched Oswald display font.",
+   "photos: no real business photos pullable (his posts are text posts) — all imagery is AI-GENERATED concept imagery, realism-inspected, and the gallery text says so on the page.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
+   "rating / reviewCount / reviews: none verified — hidden.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+  ],
+  "fonts": {
+   "chosen": {
+    "display": "Oswald",
+    "body": "Barlow",
+    "accent": "Newsreader"
+   },
+   "identified": "No published branding found: no logo, no website, no signage or graphics — his Facebook posts are plain text in the platform default. Font check (a) CORRECT therefore records 'no published branding to match'; the pairing is a deliberate trade fit. Font check (b) READABLE: Oswald and Barlow are clean, highly legible condensed/grotesque faces — no script or hard-to-read display face in page text.",
+   "why": "Oswald's condensed industrial caps are the classic American trucking/door-lettering register and stay highly readable at headline size; Barlow is its matching clean grotesque for body text; Newsreader italic carries only the single accent word. The triple (Oswald/Barlow/Newsreader) is distinct from every other mock: cargo-mercantile pairs Oswald with Archivo/Instrument Serif, custom-marine pairs Barlow body with Fredoka display and no accent."
+  }
+ },
+ "about": "Eric Case Sr Trucking is an owner-operator trucking business run by Eric Case himself. After a four-month process, Eric got all of his operating authorities active in July 2026 — and now runs coast to coast, on his own. This site is the portfolio he asked for: one place where shippers, brokers and contract customers can see the operation, what it hauls capacity for, and how to get a load moving.",
+ "address": "Coast-to-Coast Freight — United States",
+ "announcement": {
+  "hours": "Coast-to-coast runs · Load enquiries by appointment",
+  "mobilePill": "Owner-Operator · Coast to Coast",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Eric Case Sr Trucking · Coast to Coast, USA",
+  "cardTitle": "Request Capacity",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you shipping?",
+   "placeholder": "Freight type, pickup and drop-off points, timing…"
+  },
+  "eyebrow": "Book A Load",
+  "footnote": null,
+  "notesField": {
+   "label": "Load details",
+   "placeholder": "Tell Eric about the load — lanes, weight, dates, anything that matters…"
+  },
+  "slots": null,
+  "submitLabel": "Send Load Enquiry",
+  "text": "Need an owner-operator who answers for his own truck? Send the load details here — Eric reads every enquiry himself and comes back to you directly.",
+  "title": [
+   "Get Your Freight",
+   "Moving"
+  ]
+ },
+ "businessName": "Eric Case Sr Trucking",
+ "ctaBand": {
+  "bookLabel": "Book A Load ↓",
+  "callLabel": null,
+  "kicker": "Shippers · Brokers · Contract Freight",
+  "title": [
+   "Authorized. Rolling.",
+   "*Coast To Coast.*"
+  ]
+ },
+ "ctaText": "Book A Load",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": false,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Oswald",
+  "body": "Barlow",
+  "accent": "Newsreader"
+ },
+ "footer": {
+  "about": "Owner-operator trucking, authorized for coast-to-coast freight since July 2026. One truck, one name on the door — Eric Case Sr Trucking.",
+  "button": {
+   "label": "Book A Load",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Owner-Operator · Coast to Coast",
+  "title": "Rolling On His Own."
+ },
+ "gallery": {
+  "eyebrow": "Eric Case Sr Trucking",
+  "images": [
+   {
+    "alt": "A steel-blue semi truck and dry-van trailer on an open interstate at golden hour",
+    "src": "generated/eric-case-sr-trucking-hero.webp"
+   },
+   {
+    "alt": "A semi truck crossing open plains at dawn on a long-haul run",
+    "src": "generated/eric-case-sr-trucking-gen-1.jpg"
+   },
+   {
+    "alt": "Strapped, shrink-wrapped pallet freight being loaded into a dry-van trailer at a warehouse dock",
+    "src": "generated/eric-case-sr-trucking-gen-2.jpg"
+   },
+   {
+    "alt": "A pre-trip inspection at dusk — clipboard walk-around checking tires and lights",
+    "src": "generated/eric-case-sr-trucking-gen-3.jpg"
+   },
+   {
+    "alt": "A semi truck parked at a highway rest stop at twilight, cab lights glowing",
+    "src": "generated/eric-case-sr-trucking-gen-4.jpg"
+   }
+  ],
+  "text": "Life on the road with Eric Case Sr Trucking — long-haul runs, dock work, inspections and rest stops. (Concept imagery for this mock — Eric's own road photos drop in here on the live site.)",
+  "title": "On The Road."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/eric-case-sr-trucking-hero.webp",
+   "mobile": "generated/eric-case-sr-trucking-hero.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Owner-Operator Trucking · Coast to Coast, USA",
+  "headline": [
+   "Freight Hauling,",
+   "*Coast To Coast.*"
+  ],
+  "primaryCta": {
+   "label": "Book A Load",
+   "target": "schedule"
+  },
+  "scrollCue": "See What We Haul",
+  "secondaryCta": {
+   "label": "See What We Haul",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Operating authorities active",
+    "value": "Jul 2026"
+   },
+   {
+    "label": "Coast-to-coast interstate runs",
+    "value": "USA-Wide"
+   },
+   {
+    "label": "The owner drives the truck",
+    "value": "1 Name"
+   }
+  ],
+  "subheadline": "Eric Case Sr Trucking is an owner-operator freight business with its operating authorities active since July 2026 — running coast to coast, with the owner himself behind the wheel on every load.",
+  "tagline": "Owner-Operator · Authorities Active · Coast to Coast"
+ },
+ "hours": [
+  {
+   "days": "Coast-to-Coast Freight Runs",
+   "time": "Running — interstate, nationwide"
+  },
+  {
+   "days": "Load Enquiries",
+   "time": "By appointment — send the form"
+  },
+  {
+   "days": "Contract & Government Freight",
+   "time": "By agreement — get in touch"
+  }
+ ],
+ "lead": {
+  "askQuote": "I'm working on one hell of a trucking portfolio — I need a web site",
+  "askType": "direct",
+  "askerHandle": "@eric.case.9",
+  "askerName": "Eric Case",
+  "contactMethod": "Facebook — his personal profile post (0 comments)",
+  "platform": "Facebook",
+  "postDate": "2026-11-09",
+  "sourcePostUrl": "https://facebook.com/100002746488537/posts/pfbid0evHBBB3b3kdeGjnWWxJeyZeYGfwQbP3wRBc43yeCdYRm6NUUgCu518UyVjsQ5FR3l/",
+  "tier": 1
+ },
+ "logo": null,
+ "map": {
+  "query": "United States",
+  "zoom": 4
+ },
+ "model3d": "semi-truck",
+ "model3dTrade": "Trucking/freight — the assets-3d library's exact trade match for an owner-operator semi operation.",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Haul",
+   "target": "services"
+  },
+  {
+   "label": "On The Road",
+   "target": "gallery"
+  },
+  {
+   "label": "Eric's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book A Load",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "Eric's Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "You deal with the owner — Eric answers for every load himself",
+   "Authorities active and official since July 2026",
+   "Coast-to-coast reach from a one-truck operation",
+   "Straight answers on timing and capacity — no dispatch runaround"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "Eric spent four months working through the operating-authority process with no guide and no help — 'a pain in the ass process', in his words — because running on his own was the whole point.",
+    "icon": "clipboard-check",
+    "title": "Four Months Of Paperwork"
+   },
+   {
+    "body": "On July 1, 2026 he announced it himself: 'Eric Case Sr Trucking is now officially official — got all the authorities active, can run coast to coast now if I want to.' Decals next, then rolling on his own.",
+    "icon": "shield-check",
+    "title": "Officially Official — Jul 2026"
+   },
+   {
+    "body": "By November 2026 he was building the portfolio to match the operation — a website where shippers, brokers and contract customers can see the truck, the reach and the man behind the wheel, and book capacity directly.",
+    "icon": "globe",
+    "title": "The Portfolio — Nov 2026"
+   }
+  ],
+  "text": "Eric Case Sr Trucking started the hard way: one driver, a four-month authority process he had to figure out alone, and a name he put 'Sr' on because the operation is his. No fleet, no dispatch office — just an authorized owner-operator who did the paperwork, got the decals coming, and started rolling coast to coast on his own.",
+  "title": [
+   "Built By The",
+   "Driver."
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Interstate freight hauling with operating authorities active since July 2026 — Eric runs coast to coast, so a load that needs to cross the country rides with one driver who answers for it end to end.",
+   "icon": "truck",
+   "image": "generated/eric-case-sr-trucking-gen-1.jpg",
+   "name": "Coast-to-Coast Freight Hauling"
+  },
+  {
+   "blurb": "One truck, one owner. Shippers and brokers deal directly with Eric — no dispatch layer, no hand-offs — for capacity you can plan around and a driver who treats the load like his own name is on it. Because it is.",
+   "icon": "user-group",
+   "image": "generated/eric-case-sr-trucking-gen-4.jpg",
+   "name": "Owner-Operator Capacity"
+  },
+  {
+   "blurb": "Palletised freight loaded, strapped and secured properly at the dock — the unglamorous work that decides whether a load arrives the way it left.",
+   "icon": "clipboard-check",
+   "image": "generated/eric-case-sr-trucking-gen-2.jpg",
+   "name": "Pallet Freight — Loaded & Secured"
+  },
+  {
+   "blurb": "With his authorities active, contract and government freight is squarely in Eric's sights — the work his own network pointed him at the day the authority came through, and the work this portfolio is built to win.",
+   "icon": "shield-check",
+   "image": "generated/eric-case-sr-trucking-gen-3.jpg",
+   "name": "Contract & Government Freight"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Haul",
+  "featuredLabel": null,
+  "text": "A starting menu built from Eric's own stated facts — coast-to-coast authority, owner-operator capacity, contract freight — to be confirmed and sharpened with Eric on the live site. No rates are published; every load is quoted on its lane and timing.",
+  "title": "Freight, Handled Personally."
+ },
+ "slug": "eric-case-sr-trucking",
+ "social": {
+  "facebook": "https://facebook.com/eric.case.9",
+  "instagram": null
+ },
+ "theme": {
+  "primary": "#1E5A8A",
+  "dark": "#0B1C2C"
+ },
+ "town": "Coast to Coast, USA",
+ "trade": "Owner-operator trucking & freight hauling",
+ "vibe": "bold"
+}
