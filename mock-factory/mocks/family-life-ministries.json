@@ -33,6 +33,10 @@
       {
         "at": "2026-12-01T13:26-05:00",
         "stage": "DEC 1 UPGRADE JSON: hero.background now the generated pair; gallery rebuilt to 7 images (new hero leads; gen-5 + gen-6 added); Parent Training service image -> gen-6, Volunteer & Donate -> gen-5; map field added {query: '2611 Parsons Avenue, Columbus, OH', zoom: 15} (their published gathering address); hours converted from null to structured not-published rows + announcement.hours set so all three placements render; _meta.fonts.dec1Checks recorded (branding PASS, readability PASS — pairing unchanged: DM Serif Display / Open Sans); fieldGaps updated (hours, Dec 1 imagery honesty note, 3D re-scan). Image instances: 12 -> 14 (hero 1 + services 6 + gallery 7)."
+      },
+      {
+        "at": "2026-12-01T13:40-05:00",
+        "stage": "DEC 1 UPGRADE — FULL IMAGE AUDIT (Ju scope expansion, Dec 1 8:39 AM: 'Everything need updated img'). Every slot audited against the Dec 1 hyper-real bar. This mock carries NO real photos (none were pullable — documented), so all slots are generated imagery. KEPT (already at standard): hero pair (new this pass), gen-1 Life 101 after-school table (strong, warm, natural hands), gen-2 dawn prayer walk (strong, atmospheric), gen-3 cookout grill foreground (strong, unmistakable), gen-5 shuttle bus + gen-6 family session (both new this pass). REPLACED: gen-4 — the Nov 30 empty gathering-room still read dilapidated (peeling walls) and empty; wrong energy for its Youth Mentorship service slot and the gallery. New gen-4: a mentor mid-conversation with a teenager over a notebook and two mugs at a worn wooden table in golden window light — realism-inspected PASS, 0 regenerations (natural hands, no faces in focus, notebook pages indistinct, no text/logos). Same file path, so both slots (service + gallery) updated; gallery alt rewritten to match. Final image count unchanged: 14 instances (hero 1 + services 6 + gallery 7), 7 unique images, every one at the Dec 1 standard."
       }
     ],
     "builtFrom": "Lead #109 (hunt log): Facebook Jun 16, 2026 video/reel by Brian Humphrey (Pastor Brian) — looking for someone to build/rebuild the Family Life Ministries website and maintain it; explicitly PAID, not volunteer; 9 likes, 2 comments (very low competition). Proof: https://www.facebook.com/reel/2205779786850880/ . Facts verified from the ministry's own public posts and its live website: a Christ-Centered organization in Columbus, OH — 'Standing With and For the Family'; mission 'Reaching the Youth, Restoring Families and Transforming Communities'; vision 'Restoring the Family Through the Gospel of Jesus Christ'; slogan 'Together Changing Lives One Family at a Time'; motto 'NO FAMILY LEFT BEHIND'; Psalm 127. Founder/Executive Director: Pastor Brian Humphrey (Brian E. Humphrey). Programs (their site): Life 101 free after-school program, youth mentorship, parent training, family sessions, coaching support, life skills classes, community events, volunteer programs; youth prayer walks, community cookouts, shuttle-bus transport for children, LifeWise Academy partnership effort; long-term vision of a residential program for at-risk youth.",
@@ -161,7 +165,7 @@
         "src": "generated/family-life-ministries-gen-2.jpg"
       },
       {
-        "alt": "Rows of wooden chairs in a sunlit gathering room, an open Bible resting on one chair",
+        "alt": "A mentor talking with a teenager over an open notebook and two mugs at a worn wooden table in warm window light",
         "src": "generated/family-life-ministries-gen-4.jpg"
       }
     ],
