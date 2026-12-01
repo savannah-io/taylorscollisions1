@@ -9,6 +9,10 @@
       {
         "at": "2026-11-30T23:10-05:00",
         "stage": "REDO #13: real-business check (no real Copper Comb Barber Co. exists — see builtFrom); legacy flat JSON rewritten to the full rich schema (hero object, 6 services with images, 6-image gallery, bespoke 'The Craft' process section, booking); 12 new realism-inspected generated images (copper-comb-photo-1..12.jpg) + proof-test hero kept; phone/email nulled (555/demo contacts removed honestly); invented logo FILE deleted from generated/ (it was unreferenced since the Nov 30 fix — now gone entirely); logo stays null, nav name-only in Anton."
+      },
+      {
+        "at": "2026-11-30T23:35-05:00",
+        "stage": "REDO #13 PUBLISH + VERIFY: commit ea28aff pushed (fast-forward on 598cfa4). Live _report.json at ea28aff: copper-comb-barber live, 0 errors / 0 warnings (the legacy 555-phone warning is gone); 49 live / 0 errors total. Live page HTTP 200, 103,777 B in 0.87s — byte-size identical to local build; hero-desktop/service-1/photo-1 MD5-identical live vs build; live logo.webp 404 (name-only nav confirmed); /_points/barber-chair.bin 200 at 360,016 B. Verified from built + live markup (no headless browser this run — stated honestly in verify.md)."
       }
     ],
     "builtFrom": [
