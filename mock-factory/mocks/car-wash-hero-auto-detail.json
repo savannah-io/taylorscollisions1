@@ -10,9 +10,9 @@
   "dark": "#0F0D0A"
  },
  "fonts": {
-  "display": "DM Serif Display",
+  "display": "Anton",
   "body": "Barlow",
-  "accent": "DM Serif Display"
+  "accent": false
  },
  "logo": {
   "src": "generated/car-wash-hero-auto-detail-logo.png",
@@ -22,12 +22,19 @@
  "phone": "(915) 765-9030",
  "email": "Carwasheroautodetail@gmail.com",
  "address": "Mobile service — we come to you across El Paso, TX",
- "map": { "query": "El Paso, TX" },
- "hours": "By appointment — message or call to book your slot",
+ "map": {
+  "query": "El Paso, TX"
+ },
+ "hours": [
+  {
+   "days": "Mon – Sun",
+   "time": "By appointment — call or message to book your slot"
+  }
+ ],
  "about": "CarWasHero Auto Detail is El Paso's mobile detailing service, run by Carlos and on the road since 2020. Carlos is a trained member certified by IDA and System X, and the whole shop comes to you — full interior details, paint correction and ceramic coating at your home or work, on everything from daily drivers and lifted trucks to motorcycles, UTVs and farm equipment.",
  "ctaText": "Book A Detail",
  "announcement": {
-  "hours": null,
+  "hours": "By Appointment — Book Your Slot",
   "mobilePill": "We Come To You",
   "showAddress": true
  },
@@ -56,15 +63,15 @@
  "headline": null,
  "hero": {
   "background": {
-   "desktop": "generated/car-wash-hero-auto-detail-hero-real.jpg",
-   "mobile": "generated/car-wash-hero-auto-detail-hero-real.jpg",
+   "desktop": "generated/car-wash-hero-auto-detail-hero-ai.jpg",
+   "mobile": "generated/car-wash-hero-auto-detail-hero-ai-mobile.jpg",
    "video": null,
    "videoMobile": null
   },
   "eyebrow": "El Paso, TX · Mobile Auto Detailing",
   "headline": [
-   "Detailed At",
-   "Your *Driveway.*"
+   "Mobile Detailing,",
+   "At Your *Driveway.*"
   ],
   "tagline": "Interior · Paint Correction · Ceramic Coating — we go to you",
   "subheadline": "CarWasHero Auto Detail is El Paso's mobile detail shop — certified, fully equipped, and at your curb since 2020.",
@@ -207,8 +214,12 @@
  "gallery": {
   "eyebrow": "CarWasHero Auto Detail",
   "title": "Recent Work.",
-  "text": "Every photo here is a real job from his own Instagram — a BMW interior brought back, a John Deere cab detailed like a show car, an engine bay, a Slingshot and a Cadillac at dusk — and Carlos picking up his IDA certificate.",
+  "text": "Every photo here is a real job from his own Instagram — his white Corvette C8, a BMW interior brought back, a John Deere cab detailed like a show car, an engine bay, a Slingshot and a Cadillac at dusk — and Carlos picking up his IDA certificate.",
   "images": [
+   {
+    "src": "generated/car-wash-hero-auto-detail-hero-real.jpg",
+    "alt": "His white Corvette C8 after a full detail — CarWasHero Auto Detail"
+   },
    {
     "src": "generated/car-wash-hero-auto-detail-photo-1.jpg",
     "alt": "BMW interior after a full interior detail — CarWasHero Auto Detail"
@@ -301,13 +312,13 @@
    "REDO #6 2026-11-30T22:09-05:00 — Instagram @carwashero_auto_detail re-pulled via instagram-cli (profile verified current: same bio/email, 656 posts, 1,208 followers; profile badge byte-identical MD5 to the build source — logo recreation still exact) + hatch-zeitgeist thumbnails for his 30 most recent posts, all downloaded full-res and visually inspected; 10 new real photos selected (white Corvette C8 hero, red-leather interior, F-150 exterior, red Corvette ceramic, Harley motorcycle, John Deere cab, F-150 engine bay, Camaro wheel, Polaris Slingshot, Cadillac at dusk, IDA certificate photo)"
   ],
   "fonts": {
-   "identified": "His logo lettering is a gold-to-orange gradient flared display serif in all caps (Trajan/Copperplate family feel) inside a black circular badge with white mountain silhouettes; his social graphics use bold condensed type. Palette: black, gold/amber gradient, white.",
+   "identified": "His badge lettering is gold-to-orange gradient flared serif caps (Trajan/Copperplate feel) in a black circular badge; his social graphics and ask post use BOLD CONDENSED automotive type. Palette: black, gold/amber, white. (Recorded at build + Redo #6, badge MD5-verified unchanged.)",
    "chosen": {
-    "display": "DM Serif Display",
+    "display": "Anton",
     "body": "Barlow",
-    "accent": "DM Serif Display"
+    "accent": false
    },
-   "why": "DM Serif Display is the factory library's closest match to the logo's flared gold serif caps and is set EXPLICITLY (vibe 'bold' would otherwise impose Anton/Archivo). Barlow is the library's automotive-adjacent body face. Theme 'gold' (gold + near-black) matches his badge palette. The badge itself is carried as the logo image."
+   "why": "DEC 1 UPGRADE (Ju readability ruling, Dec 1 2026 — Ju flagged this mock's serif ('new Roman') and cursive-feel accent as hard to read). (a) CORRECT for his branding: Anton is the library's heavy condensed automotive display — the same bold-condensed voice as his own social graphics and ask post — and Barlow is the library's automotive body face; the badge's serif character stays where it belongs, inside his real logo artwork. (b) READABLE: Anton's sturdy uniform strokes stay legible at heading sizes; Barlow is a clean grotesque at body sizes; accent set to FALSE so the highlighted headline word renders in Anton rather than any serif/script accent face — no script or display-serif remains in page text. Distinctness: Anton/Barlow is used by no other real mock in the review set (Archivo Black belongs to Ron Miller's Auto Detailing; the only other Anton pairing is the fictional Copper Comb demo, not a lead mock)."
   },
   "buildLog": [
    {
@@ -337,6 +348,10 @@
    {
     "stage": "REDO #6 research + assets prepared: image set rebuilt from his real Instagram photos (see verify.md REDO #6); JSON updated (hero + 4 services + gallery now real); publish pending — see verify.md",
     "at": "2026-11-30T22:09-05:00"
+   },
+   {
+    "at": "2026-12-01T07:40-05:00",
+    "stage": "DEC 1 UPGRADE (Ju Dec 1, 2026 7:32 AM — mocks focus + his review-doc font note on this mock): hero replaced with generated hyper-realistic desktop+mobile images (realism-inspected, passed first generation, 0 regenerations); his real C8 photo moved to gallery lead (gallery 7→8; total image instances 14→15); fonts DM Serif Display/Barlow/DM Serif accent → Anton/Barlow/accent false (both checks recorded in _meta.fonts); headline clarified to 'Mobile Detailing, At Your Driveway.'; hours converted to a structured by-appointment row + announcement.hours set (footer card + header bar + booking card); map query already 'El Paso, TX' (Dec 1 audit) — re-verified live after publish."
    }
   ],
   "fieldGaps": [
@@ -347,7 +362,9 @@
    "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero/logo this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
    "Facebook: his bio links a Facebook Page but the link URL returned empty via the connector, so no Facebook photos were pulled; every real photo came from his public Instagram.",
    "rating / reviewCount / reviews: none verified — hidden.",
-   "REDO #6 — paint correction service image stays GENERATED (gen-2, realism-inspected: polisher on a 50/50 corrected panel, no text/faces/tells): no real correction-action photo is findable in his 30 most recent posts or in targeted searches; his one real hood close-up (black Audi post) is a damaged 'before' frame that does not serve the slot. First slot to upgrade if a real correction photo surfaces."
+   "REDO #6 — paint correction service image stays GENERATED (gen-2, realism-inspected: polisher on a 50/50 corrected panel, no text/faces/tells): no real correction-action photo is findable in his 30 most recent posts or in targeted searches; his one real hood close-up (black Audi post) is a damaged 'before' frame that does not serve the slot. First slot to upgrade if a real correction photo surfaces.",
+   "hours: no clock hours are published anywhere — he is a mobile, by-appointment service. DEC 1 UPGRADE: hours now supplied as a STRUCTURED by-appointment row (Mon – Sun · By appointment — call or message to book your slot) so they render in the footer Hours card, the header announcement bar, and the booking card — the by-appointment model is the real data; no times were invented.",
+   "hero image: DEC 1 UPGRADE — the hero is a hyper-realistic GENERATED scene (a detailer polishing a black coupe in an El Paso driveway at golden hour), per Ju's Dec 1 hero rule; it is an illustrative scene, not a photo of Carlos or a specific customer's car. His real white Corvette C8 photo (former hero) now leads the gallery. Canva finish remains impossible via the connector (documented gap) — the generated hero shipped after local prep (resize/quality) and full realism inspection."
   ],
   "colors": {
    "primary": "#EA8627",
