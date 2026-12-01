@@ -45,6 +45,10 @@
    {
     "at": "2026-11-30T23:44-05:00",
     "stage": "REDO #9 mobile hero: hero.background.mobile now points to a dedicated portrait crop of the same real Bimini & Tayce photo (Bimini's face centred) — desktop hero unchanged. New-image rule check (Ju, Nov 30 10:36 PM): all 12 real photos assessed — none bland/dull/weak, no generated swaps; the two softest (Tyson, soft-focus senior portrait; Ginger, motion-soft but carrying real medical evidence — recovery vest + IV bandage) kept as good reals on content strength; zero generated images ship, so no regeneration was needed."
+   },
+   {
+    "at": "2026-11-30T23:52-05:00",
+    "stage": "REDO #9 stat fix: live render showed the hero stat 'Nov 2020' split across lines with the year comma-formatted ('Nov / 2,020') by the template's number formatter — value changed to 'Nov ’20' (same fact, Nov 2020 founding per their Instagram) so no bare 4-digit token reaches the formatter."
    }
   ],
   "builtFrom": "Lead #106 (hunt log): Facebook Jun 3, 2026 — Orange Twins Rescue, a 501(c)(3) cat & dog rescue in Los Angeles, CA, posted 'WEBSITE DESIGNER/TECH NEEDED' to help update website info (donate time / paid option stated); public email in the post: orangetwinsrescue@gmail.com; 1 comment. Proof: https://www.facebook.com/reel/990238096697017/ . Facts verified from public sources: founded/launched November 2020 by Ariana Grande with twin brothers Brian & Scott Nicholson (CommuniKitty credits Grande & Scott Nicholson); saves cats and dogs from shelters and emergencies and funds medical care, with a focus on senior, stray, neglected, abused and special-needs animals; programs Adopt / Foster / Donate / Volunteer; CommuniKitty lists the adoption process (application, interview, virtual home check) and a $150 cat adoption fee including full vetting, a foster network (short-term fosters for kittens and medical dogs, supplies provided, email updates every 48h) and volunteer roles (transport drivers, graphic designers, fundraising ambassadors). Instagram @orangetwinsrescue.",
@@ -198,7 +202,7 @@
   "stats": [
    {
     "label": "Founded In Los Angeles",
-    "value": "Nov 2020"
+    "value": "Nov ’20"
    },
    {
     "label": "Nonprofit",
