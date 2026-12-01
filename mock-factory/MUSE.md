@@ -623,7 +623,10 @@ vibe (its body or display font; the studio vibe uses Geist Mono).
   "clean space in the top half for headline text".
 - Their OWN real photo of their premises or work may be used instead, but never a stock photo
   presented as theirs, never text in the image, and never faces in focus.
-- A dark overlay is always applied, so the headline stays readable on any image.
+- A dimmed ground-gradient overlay is always applied (Hero image rule, Ju Nov 30 2026): near-full
+  ground at the left/text edge, opening up fast toward the image side so the photo stays clearly
+  visible where its subject sits. Never a flat wash over the whole image — the headline stays
+  readable AND the background image can still be seen.
 
 ### 4.8 Icons (for `services[].icon` and `process.steps[].icon`)
 `wrench-screwdriver` `wrench` `paint-brush` `scale` `clipboard-check` `sparkles` `truck` `bolt`

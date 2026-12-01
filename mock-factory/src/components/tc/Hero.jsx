@@ -42,14 +42,17 @@ export default function Hero({ m }) {
     <section className={`hero-section sec-hero sec-${tone}`} id="top" data-stage="hero" data-tone={tone}>
       {bg.desktop && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={bg.desktop.src} alt="" width={bg.desktop.width} height={bg.desktop.height} fetchPriority="high" className={`absolute inset-0 w-full h-full object-cover pointer-events-none select-none hidden md:block ${tone === 'dark' ? 'opacity-60' : 'opacity-35'}`} />
+        <img src={bg.desktop.src} alt="" width={bg.desktop.width} height={bg.desktop.height} fetchPriority="high" className={`absolute inset-0 w-full h-full object-cover pointer-events-none select-none hidden md:block ${tone === 'dark' ? 'opacity-85' : 'opacity-80'}`} />
       )}
       {bg.mobile && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={bg.mobile.src} alt="" width={bg.mobile.width} height={bg.mobile.height} fetchPriority="high" className={`absolute inset-0 w-full h-full object-cover pointer-events-none select-none md:hidden ${tone === 'dark' ? 'opacity-50' : 'opacity-25'}`} />
+        <img src={bg.mobile.src} alt="" width={bg.mobile.width} height={bg.mobile.height} fetchPriority="high" className={`absolute inset-0 w-full h-full object-cover pointer-events-none select-none md:hidden ${tone === 'dark' ? 'opacity-75' : 'opacity-65'}`} />
       )}
-      {(bg.video || bg.videoMobile) && <HeroVideo bg={bg} dim={tone === 'dark' ? 0.6 : 0.3} />}
-      {hasBg && <div className="absolute inset-0 pointer-events-none" style={{ background: `linear-gradient(90deg, rgb(${ground} / .94) 0%, rgb(${ground} / .6) 55%, rgb(${ground} / .35) 100%), linear-gradient(0deg, rgb(${ground}) 0%, transparent 40%)` }} />}
+      {(bg.video || bg.videoMobile) && <HeroVideo bg={bg} dim={tone === 'dark' ? 0.8 : 0.6} />}
+      {/* Hero image rule (Ju, Nov 30 2026): the ground overlay is a DIMMED gradient — near-full
+          ground only at the text edge (left), opening up fast so the hero photo stays clearly
+          visible where its subject sits (right). Never a flat wash over the whole image. */}
+      {hasBg && <div className="absolute inset-0 pointer-events-none" style={{ background: `linear-gradient(90deg, rgb(${ground} / .95) 0%, rgb(${ground} / .88) 30%, rgb(${ground} / .45) 55%, rgb(${ground} / .08) 100%), linear-gradient(0deg, rgb(${ground}) 0%, transparent 40%)` }} />}
       <div className="absolute inset-0 pointer-events-none" style={{ background: tone === 'dark'
         ? 'radial-gradient(45% 55% at 75% 45%, rgb(var(--p-500) / .18), transparent 70%), radial-gradient(40% 40% at 10% 90%, rgb(var(--p-700) / .22), transparent 70%)'
         : 'radial-gradient(50% 60% at 78% 42%, rgb(var(--p-200) / .55), transparent 70%), radial-gradient(45% 45% at 0% 100%, rgb(var(--p-100) / .8), transparent 70%)' }} />
