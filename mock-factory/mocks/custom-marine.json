@@ -21,6 +21,14 @@
       {
         "at": "2026-11-30T23:08-05:00",
         "stage": "REDO #11 JSON: flat legacy schema rewritten to the rich Eclipse/Logan/Tasties schema — hero, ctaBand, 5 services with images, 6-image gallery, process as their since-1971 story, booking, footer, social. mocks:check + local build + publish follow."
+      },
+      {
+        "at": "2026-11-30T23:01-05:00",
+        "stage": "REDO #11 publish: commit 5208b08 pushed to main (13 scoped files); live _report.json confirms 5208b08 — custom-marine live, 0 errors, 0 warnings (48 live total)."
+      },
+      {
+        "at": "2026-11-30T23:03-05:00",
+        "stage": "REDO #11 live verification: page HTTP 200, 110,414 B in 0.74 s (byte-size identical to local build); 14/14 live assets MD5-identical to the local build; live _points/marine-bass-boat.bin 200 (360,016 B); live logo.webp fetched and composited on white + navy — clean, QA gate closed. Method: built + live markup, asset fetches and composites (both hero variants confirmed live); no headless render available to this agent — the formal separate-agent browser pass remains the pre-outreach gate. Total page weight ≈1.35 MB including the points file."
       }
     ],
     "builtFrom": [
