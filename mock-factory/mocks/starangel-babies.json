@@ -53,6 +53,10 @@
       {
         "at": "2026-12-01T07:56-05:00",
         "stage": "DEC 1 UPGRADE JSON: hero swapped to the generated pair; clarity headline ('Free Baby Essentials for Bakersfield Families.' + plain-language subhead; top-level headline rewritten the same way; third hero stat now 'Free — Diapers, Wipes, Formula & Clothing'); hours converted to a structured 2-row table from real published facts only (Bible study Fridays 10 AM / by-appointment) + announcement.hours set; map zoom 15 added (published address query unchanged); NAV FIX for Ju's review-doc note — logo.withName false (name lives inside their real logo artwork = the Rule 1 exception; typeset name removed from nav/footer lockup); fonts both-checks recorded in _meta.fonts.dec1Checks (pairing unchanged — Cormorant Garamond / Nunito passed both)"
+      },
+      {
+        "at": "2026-12-01T07:56-05:00 → 08:14-05:00",
+        "stage": "DEC 1 UPGRADE publish + live verification (commit 1347756; _report.json at 1347756: starangel-babies live, 0 errors / 0 warnings; live page HTTP 200, 120,435 B, 0.55 s; all 14 assets + teddy-bear points 200; live hero-desktop/hero-mobile webp MD5-identical to the local build; live markup carries the map embed (1520 Niles St, z=15), both structured hours rows, the announcement hours line, the clarity headline, Cormorant/Nunito, email + phone, logoWithName:false with NO typeset name span beside the header logo; LIVE logo.webp composited on cream + dark — clean, star solid. Full record in files/mock-assets/starangel-babies/verify.md)"
       }
     ],
     "builtFrom": "Lead #206 (hunt log): Facebook Jun 27, 2026 — StarAngel Babies Foundation seeking a volunteer website designer (domain via Canva, no funds). Facts verified from the foundation's own public posts/flyers: founder Trina Johnson, public phone (661) 703-0089, tagline 'Serving Families. Sharing Hope. Showing Love.', 15–20 family requests/week, diapers/wipes/formula most needed, Mothers in the Word Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306, new Collection & Distribution Center. CAVEAT: volunteer-only ask — terms are Ju's call.",
