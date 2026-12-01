@@ -21,11 +21,16 @@
  "phone": null,
  "email": null,
  "address": "Serving the West Side of the Portland metro \u2014 Lake Oswego & surrounding cities",
- "hours": "By appointment \u2014 message Ron on Facebook to book your detail",
+ "hours": [
+  {
+   "days": "Detail Appointments",
+   "time": "By appointment \u2014 message Ron on Facebook to book your detail"
+  }
+ ],
  "about": "Ron Miller's Auto Detailing is Ron Miller's own detailing service for the West Side of the Portland metro. A Lake Oswego resident for several decades and a native Oregonian, Ron launched the service in 2025 and built it the old-fashioned way \u2014 word of mouth. His promise, in his own words on his Page, is exceptional service with a personal touch: whether you're prepping for a weekend getaway, protecting your car's resale value, or keeping a pristine vehicle image, he'll bring the shine back to your ride.",
  "ctaText": "Book A Detail",
  "announcement": {
-  "hours": null,
+  "hours": "By Appointment \u2014 Message Ron on Facebook",
   "mobilePill": "West Side Portland Metro",
   "showAddress": true
  },
@@ -54,8 +59,8 @@
  "headline": null,
  "hero": {
   "background": {
-   "desktop": "generated/ron-millers-auto-detailing-hero.webp",
-   "mobile": "generated/ron-millers-auto-detailing-hero.webp",
+   "desktop": "generated/ron-millers-auto-detailing-hero-dec1.jpg",
+   "mobile": "generated/ron-millers-auto-detailing-hero-dec1-mobile.jpg",
    "video": null,
    "videoMobile": null
   },
@@ -198,7 +203,8 @@
   {
    "name": "Wheels, Tires & Trim",
    "icon": "cog",
-   "blurb": "The finishing touches that make a detail read finished: deep-cleaned wheels, dressed tires, and trim brought back to black."
+   "blurb": "The finishing touches that make a detail read finished: deep-cleaned wheels, dressed tires, and trim brought back to black.",
+   "image": "generated/ron-millers-auto-detailing-gen-5.jpg"
   }
  ],
  "gallery": {
@@ -225,6 +231,10 @@
    {
     "src": "generated/ron-millers-auto-detailing-gen-4.jpg",
     "alt": "A freshly detailed SUV on a wet Lake Oswego driveway at dusk, evergreens behind"
+   },
+   {
+    "src": "generated/ron-millers-auto-detailing-gen-5.jpg",
+    "alt": "Wheel and tire detail \u2014 gloved hands working a soft brush and foam through the spokes"
    }
   ]
  },
@@ -270,6 +280,10 @@
  },
  "model3d": "auto-sedan",
  "model3dTrade": "auto detailing \u2014 sedan",
+ "map": {
+  "query": "Lake Oswego, OR",
+  "zoom": 12
+ },
  "lead": {
   "askQuote": "Paraphrased from his post: he asked for individuals with website and marketing skills to build a website for his automotive detailing service, and thanked respondents (verbatim text held in the hunt log / post read, not reproduced here).",
   "askType": "direct",
@@ -295,7 +309,8 @@
     "body": "Figtree",
     "accent": false
    },
-   "why": "Archivo Black is the library's wide heavy caps face \u2014 the closest match to the logo's heavy italic caps weight (the library has no italic heavy sans; the logo image itself carries the italic character in the nav). Figtree is a warm, friendly body face not used by any other mock in the review set. Accent false mirrors the bold vibe (no serif italic anywhere near this brand). Set EXPLICITLY. Distinct from CarWasHero (DM Serif/Barlow), Copper Comb (Anton/Archivo) and Custom Marine (Fredoka/Barlow)."
+   "why": "Archivo Black is the library's wide heavy caps face \u2014 the closest match to the logo's heavy italic caps weight (the library has no italic heavy sans; the logo image itself carries the italic character in the nav). Figtree is a warm, friendly body face not used by any other mock in the review set. Accent false mirrors the bold vibe (no serif italic anywhere near this brand). Set EXPLICITLY. Distinct from CarWasHero (DM Serif/Barlow), Copper Comb (Anton/Archivo) and Custom Marine (Fredoka/Barlow).",
+   "dec1Checks": "DEC 1 UPGRADE (Dec 1, 2026) \u2014 Ju's both-checks rule: (a) CORRECT \u2014 re-verified against his actual branding: the only brand typography Ron publishes is his real Page logo (heavy italic blue-gradient caps, shipped as the nav logo image itself); Archivo Black remains the factory library's closest match to that heavy caps weight, and the italic character is carried by the logo artwork, exactly as recorded at build. Pairing unchanged. (b) READABLE \u2014 Archivo Black headings + Figtree body are clean, highly legible sans faces; no script or hard-to-read display face appears anywhere in page text (the logo's lettering lives only inside the logo artwork, which the rule allows). Pairing still distinct across the fleet. BOTH CHECKS PASS."
   },
   "colors": {
    "primary": "#0383C6",
@@ -318,15 +333,27 @@
    {
     "stage": "JSON written (rich Eclipse schema)",
     "at": "2026-11-30T22:58-05:00"
+   },
+   {
+    "stage": "DEC 1 UPGRADE start (full Dec 1 ruleset + every-image audit; existing logo/fonts/colors audited in place)",
+    "at": "2026-12-01T09:26-05:00"
+   },
+   {
+    "stage": "DEC 1 assets (new hero pair + gen-5 wheel close-up generated hyper-realistic, all realism-PASS on first generation, 0 regenerations; PIL prep 1920w/1080w/1400w JPG q84; finished copies in lead canva/ \u2014 Canva connector finish remains impossible, recorded)",
+    "at": "2026-12-01T09:27-05:00 \u2192 09:31-05:00"
+   },
+   {
+    "stage": "DEC 1 JSON updated (hero pair, map {query: Lake Oswego, OR, zoom 12} from his published locality, structured not-published hours row + announcement.hours, gen-5 into Wheels service + gallery, fonts dec1Checks recorded, fieldGaps updated)",
+    "at": "2026-12-01T09:31-05:00"
    }
   ],
   "fieldGaps": [
    "phone: not published on his Page, posts or anywhere found \u2014 null. The factory validator hides placeholder numbers by design, so the contact block is carried by the service-area line, the hours line, the Facebook Page link and the booking form. PLACEHOLDER-SWAP REQUIRED before any send.",
    "email: not published anywhere found \u2014 null (same contact-block treatment as phone).",
    "address: no premises address published \u2014 the address line is a descriptive placeholder taken from his own launch post ('Serving the West Side of the Portland metro \u2014 Lake Oswego & surrounding cities'), not a premises address.",
-   "hours: PLACEHOLDER line ('By appointment \u2014 message Ron on Facebook to book your detail') \u2014 no hours published anywhere found.",
+   "hours: no hours published anywhere found \u2014 never invented. DEC 1 UPGRADE: the hours field now carries ONE structured row ('Detail Appointments' / 'By appointment \u2014 message Ron on Facebook to book your detail', his own booking path from the record) so it renders in the footer Hours card and the booking card Hours row, and announcement.hours carries the same line into the header bar \u2014 the D'Artillery/StarAngel not-published treatment. Still a placeholder: swap for real hours before any send.",
    "services/prices: Ron has published NO menu or prices anywhere found (Page, posts, web search). The six services on this mock are a proposed concept menu in standard detailing categories, with NO prices anywhere; the services section text says so on the page. Confirm his real menu before any send.",
-   "photos: his Page's only pullable images are his logo and a 200px profile photo (a wheel close-up with his name \u2014 a personal-profile-style graphic, not used as a site photo). All site imagery is therefore AI-GENERATED and realism-inspected (hero + 4 stills), and the gallery text says so on the page; swap in his real job photos on the live site.",
+   "photos: his Page's only pullable images are his logo and a 200px profile photo (a wheel close-up with his name \u2014 a personal-profile-style graphic, not used as a site photo). All site imagery is therefore AI-GENERATED and realism-inspected, and the gallery text says so on the page; swap in his real job photos on the live site. DEC 1 UPGRADE: hero REPLACED with a new generated pair (desktop 1920w + mobile 1080w portrait composition) \u2014 gloved hands buffing a glossy deep-blue hood at golden hour, PNW evergreens behind; realism PASS on first generation (hands/fingers plausible in gloves, no garbled badges/text, no faces); the Nov 30 foam-bath hero stays on the page as the Exterior Wash & Shine service image and gallery lead. Render-size check MEASURED from the finished files (object-cover sims, viewed): desktop hero slot 1440\u00d7640 \u2014 subject (glossy hood panel + buffing hands) \u2248 90% of width \u00d7 ~100% of height, hands/cloth large at the right; mobile slot 390\u00d7620 from the portrait file \u2014 subject \u2248 95% of width \u00d7 ~82% of height (calm dark band at top). Subject large and unmistakable in both viewports. Full Dec 1 image audit: hero REPLACED (pair); gen-1 interior wipe-down KEPT (strong, realistic); gen-2 polisher KEPT (near-photographic); gen-3 beading macro KEPT; gen-4 driveway SUV KEPT; gen-5 wheel-and-tire brush close-up NEW (fills the previously imageless Wheels, Tires & Trim service; realism PASS first generation). No real photos exist to keep \u2014 kept-real count is 0 by the record, not by choice. Image instances 11 \u2192 13 (hero 1 + 6 service images + 6 gallery).",
    "logo: his real logo is a 917\u00d7480 JPEG banner (the largest version his Page serves). It was hand-matted locally (border-connected white flood key, soft edge, un-premultiply, faint-alpha kill) and QA'd composited on white, navy, mid-tone and site blue plus a 3x lettering-junction zoom \u2014 clean, no box/halo/fringe. Source resolution is the ceiling: at nav size it is sharp; a vector/original file from Ron would raise it further.",
    "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run \u2014 finished locally per the recipe instead; recorded as a gap, not skipped silently.",
    "Facebook profile/timeline reads return 403 (connector reads friends only) \u2014 research worked from his public posts via facebook-cli post read, hatch-zeitgeist and public web search instead.",
