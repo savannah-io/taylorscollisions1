@@ -1,0 +1,362 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "slug": "eve-rifkah",
+  "businessName": "Eve Rifkah",
+  "trade": "Poet & author \u2014 books, readings, workshops, editing",
+  "town": "Worcester, MA",
+  "vibe": "editorial",
+  "theme": {
+    "primary": "#8A8BB9",
+    "dark": "#262B4A"
+  },
+  "logo": {
+    "src": "generated/eve-rifkah-logo.png",
+    "alt": "Eve Rifkah"
+  },
+  "phone": null,
+  "email": "Erifkah48@gmail.com",
+  "address": "Worcester, MA",
+  "hours": [
+    {
+      "days": "Writing Workshop",
+      "time": "Ongoing workshop, running 15 years \u2014 enquire for the current schedule"
+    },
+    {
+      "days": "Readings & Performances",
+      "time": "By booking \u2014 contact Eve to schedule"
+    },
+    {
+      "days": "Private Editing",
+      "time": "By appointment \u2014 manuscripts and compilations"
+    }
+  ],
+  "about": "Eve Rifkah is a Worcester, MA poet of history and myth. She was co-founder of Poetry Oasis, Inc. (1998-2012), a non-profit dedicated to poetry education and promoting local poets, and founder and editor of DINER, a literary magazine with a 7-year run. She is the 2021 recipient of the Stanley Kunitz Medal and holds an MFA in Writing from Vermont College of Fine Arts. She has run an ongoing writing workshop for 15 years and teaches at WISE, the Worcester Institute for Senior Education.",
+  "ctaText": null,
+  "announcement": {
+    "hours": "Workshops ongoing \u00b7 Readings by booking \u00b7 Worcester, MA",
+    "mobilePill": "Poet & Author",
+    "showAddress": false
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Books & Services",
+      "target": "services"
+    },
+    {
+      "label": "The Books",
+      "target": "gallery"
+    },
+    {
+      "label": "Her Story",
+      "target": "process"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Contact Eve",
+    "target": "schedule"
+  },
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/eve-rifkah-hero.webp",
+      "mobile": "generated/eve-rifkah-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Worcester, MA \u00b7 Poet & Author",
+    "headline": [
+      "Poetry of",
+      "History",
+      "& *Myth.*"
+    ],
+    "tagline": "Books \u00b7 Readings & Performances \u00b7 Writing Workshops \u00b7 Private Editing",
+    "subheadline": "Eve Rifkah is a Worcester poet and the 2021 Stanley Kunitz Medal recipient \u2014 author of **five books**, co-founder of Poetry Oasis, and a teacher who has run a writing workshop for 15 years.",
+    "primaryCta": {
+      "label": "Contact Eve",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See The Books",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "value": "5",
+        "label": "Books published"
+      },
+      {
+        "value": "2021",
+        "label": "Stanley Kunitz Medal"
+      },
+      {
+        "value": "15 yrs",
+        "label": "Running her writing workshop"
+      }
+    ],
+    "scrollCue": "Explore Her Work"
+  },
+  "ctaBand": {
+    "kicker": "Readings, workshops and editing \u2014 by booking",
+    "title": [
+      "Bring Eve's Poetry",
+      "To Your *Room.*"
+    ],
+    "callLabel": null,
+    "bookLabel": "Contact Eve \u2193"
+  },
+  "process": {
+    "eyebrow": "Her Story",
+    "title": [
+      "A Life Built",
+      "Around *Poetry.*"
+    ],
+    "text": "Eve Rifkah earned her MFA in Writing from Vermont College of Fine Arts and built Worcester's poetry community for decades \u2014 founding institutions, editing a literary magazine, and teaching poets of every age.",
+    "steps": [
+      {
+        "icon": "sparkles",
+        "title": "Poetry Oasis & DINER",
+        "body": "Co-founder and Artistic Director of Poetry Oasis, Inc. (1998-2012), a non-profit dedicated to poetry education and promoting local poets \u2014 and founder and editor of DINER, a literary magazine with a 7-year run."
+      },
+      {
+        "icon": "trophy",
+        "title": "The Kunitz Medal",
+        "body": "In 2021 Eve received the Stanley Kunitz Medal, awarded to a person with a strong Worcester County connection who best exemplifies Kunitz's lifelong commitment to poetry and poets \u2014 teaching, mentoring, speaking, publishing and supporting the organisations that nurture poetry."
+      },
+      {
+        "icon": "user-group",
+        "title": "Teacher & Mentor",
+        "body": "She has run an ongoing writing workshop for 15 years and teaches workshops and classes at WISE (Worcester Institute for Senior Education). She also facilitates workshops for all ages and does private editing and manuscript work."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "The work",
+    "promises": [
+      "Five full-length books \u2014 Outcasts, Dear Suzanne, Lost in Sight, One Kid a Telling and Sustenance \u2014 plus the Scar Tissue chapbook",
+      "A play, Outcasts: The Lepers of Penikese Island, based on her first book, performed at the American Academy of Dramatic Arts (NY)",
+      "Performances with PowerPoint \u2014 Penikese Island photographs for Outcasts, Valadon's art for Dear Suzanne",
+      "Readings done in two voices, with Josette Kaplan performing the role of Valadon"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Bookings & Enquiries",
+    "title": [
+      "Contact",
+      "Eve Rifkah"
+    ],
+    "text": "Schedule a performance, join a workshop, or ask about private editing \u2014 write to Eve at Erifkah48@gmail.com or send a note here.",
+    "cardTitle": "Contact Eve",
+    "cardSubtitle": "Eve Rifkah \u00b7 Poet & Author \u00b7 Worcester, MA",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "I'm interested in",
+      "placeholder": "A reading or performance, a workshop, private editing, a book order\u2026"
+    },
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Your venue or group, the dates you have in mind, the manuscript you're working on\u2026"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "What Eve Offers",
+    "title": "Books, Readings, Workshops, Editing.",
+    "text": "Everything Eve does is on her own site today \u2014 books to order, performances to book, workshops to join, and private editing for your manuscript.",
+    "featuredLabel": "Order A Book \u2192",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Books & Chapbooks",
+      "icon": "shopping-bag",
+      "price": "$13\u2013$20",
+      "blurb": "Five books and chapbooks, ordered direct: Outcasts, the Penikese Island Leper Hospital 1905-1921 (documentary in verse); Dear Suzanne, a novel in verse on artist Suzanne Valadon ($18.00); Lost in Sight ($20.00); One Kid, A Telling, an early-childhood memoir ($13.00); Sustenance, poems of food and memory ($13.00); and the Scar Tissue chapbook ($15.00). Each plus $5.00 shipping.",
+      "image": "generated/eve-rifkah-gen-1.jpg"
+    },
+    {
+      "name": "Readings & Performances",
+      "icon": "musical-note",
+      "blurb": "Contact Eve to schedule a performance. Outcasts performances come with a PowerPoint of Penikese Island photographs and scenes; Dear Suzanne performances show Valadon's art and photographs, and the reading is done in two voices with Josette Kaplan as Valadon.",
+      "image": "generated/eve-rifkah-gen-2.jpg"
+    },
+    {
+      "name": "Writing Workshops & Classes",
+      "icon": "user-group",
+      "blurb": "Eve has run an ongoing writing workshop for 15 years and teaches workshops and classes at WISE, the Worcester Institute for Senior Education. She is available to facilitate workshops for all ages.",
+      "image": "generated/eve-rifkah-gen-3.jpg"
+    },
+    {
+      "name": "Private Editing & Manuscripts",
+      "icon": "clipboard-check",
+      "blurb": "Private editing and aid with compiling manuscripts \u2014 from the editor who founded DINER magazine and edited the Gertrude Halstead manuscripts into two published books.",
+      "image": "generated/eve-rifkah-gen-4.jpg"
+    }
+  ],
+  "gallery": {
+    "eyebrow": "EVE RIFKAH",
+    "title": "The Books.",
+    "text": "Her real book covers, from her own site \u2014 Outcasts to Sustenance. (Hero and service imagery on this concept are generated stills in her world; the covers are hers.)",
+    "images": [
+      {
+        "src": "generated/eve-rifkah-photo-1.jpg",
+        "alt": "Outcasts \u2014 the Penikese Island Leper Hospital 1905-1921, book cover"
+      },
+      {
+        "src": "generated/eve-rifkah-photo-5.jpg",
+        "alt": "Dear Suzanne \u2014 a novel in verse on Suzanne Valadon, book cover"
+      },
+      {
+        "src": "generated/eve-rifkah-photo-4.jpg",
+        "alt": "Lost in Sight \u2014 poems, book cover"
+      },
+      {
+        "src": "generated/eve-rifkah-photo-2.jpg",
+        "alt": "One Kid, A Telling \u2014 an early childhood memoir, book cover"
+      },
+      {
+        "src": "generated/eve-rifkah-photo-3.jpg",
+        "alt": "Scar Tissue \u2014 chapbook cover"
+      },
+      {
+        "src": "generated/eve-rifkah-photo-6.jpg",
+        "alt": "Sustenance \u2014 poems with food as a major ingredient, book cover"
+      },
+      {
+        "src": "generated/eve-rifkah-hero.webp",
+        "alt": "An open poetry book and fountain pen on a writing desk"
+      },
+      {
+        "src": "generated/eve-rifkah-gen-3.jpg",
+        "alt": "A writing workshop table \u2014 notebooks, pens and coffee"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Poetry, brought to your room.",
+    "button": {
+      "label": "Contact Eve",
+      "target": "schedule"
+    },
+    "about": null,
+    "extraLink": null
+  },
+  "social": {
+    "instagram": null,
+    "facebook": "https://facebook.com/eve.rifkah"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "studio-microphone",
+  "model3dTrade": "arts/performances \u2014 poetry readings & performances (no book/quill model exists in the assets-3d library; the microphone is the closest trade match for a poet whose core services include live readings)",
+  "map": {
+    "query": "Worcester, MA",
+    "zoom": 12
+  },
+  "lead": {
+    "askQuote": "I am looking for someone who can update my website.",
+    "askType": "owner",
+    "askerHandle": "@eve.rifkah",
+    "askerName": "Eve Rifkah",
+    "contactMethod": "Facebook (eve.rifkah) / email Erifkah48@gmail.com",
+    "platform": "Facebook",
+    "postDate": "2026-08-15",
+    "sourcePostUrl": "https://facebook.com/100001741506609/posts/pfbid078GSX8M1Xg5cfcCrVwdAmNGdWnjW1ZTpphCJbPkASVg2dw3vW7ZWHDWp3uTLHkmyl/",
+    "tier": 1
+  },
+  "press": [
+    {
+      "name": "Manship Artists Residency",
+      "href": "https://manshipartists.org/artist/eve-rifkah",
+      "quote": "Eve Rifkah is a poet of history and myth. She earned her MFA writing from Vermont College of Fine Arts."
+    }
+  ],
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Manrope",
+    "accent": "Playfair Display"
+  },
+  "_meta": {
+    "builtFrom": [
+      "Lead #236, Facebook, Aug 15, 2026 \u2014 Eve Rifkah (facebook.com/eve.rifkah, owner_id 100001741506609) posted: 'I am looking for someone who can update my website.' \u2014 37 comments. Post read and verified via facebook-cli this run. Proof: https://facebook.com/100001741506609/posts/pfbid078GSX8M1Xg5cfcCrVwdAmNGdWnjW1ZTpphCJbPkASVg2dw3vW7ZWHDWp3uTLHkmyl/",
+      "Identity verification: the name Eve Rifkah is unique \u2014 the only public person of that name is the Worcester, MA poet. Independent bios (Manship Artists Residency; The Worcester Review) name her and link www.eve-rifkah.com as her website; her own site hosts her resume PDF headed 'Eve Rifkah \u2014 Worcester, MA \u2014 Erifkah48@gmail.com'. Asker \u2194 business tie is documented \u2014 no namesake guessing. facebook-cli profile info returns 403 (not a friend) \u2014 recorded, same connector limit as prior builds.",
+      "eve-rifkah.com (fetched Dec 1, 2026 \u2014 home, books, poems, contact pages + site files): bio (Poetry Oasis co-founder 1998-2012, DINER founder/editor 7-year run, 2021 Stanley Kunitz Medal, ongoing workshop 15 years, WISE teaching, Worcester MA), services (performances with PowerPoint, two-voice Dear Suzanne reading with Josette Kaplan, workshops for all ages, private editing/manuscript help), books + published prices (each + $5 shipping), email from her resume PDF. Research packet: hidden_files/mock-assets/eve-rifkah/research-packet.md"
+    ],
+    "fieldGaps": [
+      "phone: none published anywhere found \u2014 null (the factory validator hides fake/non-10-digit numbers, so no placeholder can render; email + Facebook + booking form carry the contact block).",
+      "address: no street address published \u2014 the address field carries her real published locality 'Worcester, MA' only (the Dec 1 audit remedy: the template gates the Google Map on a non-null address, so the locality line is what makes the real Worcester map render); map query Worcester, MA, zoom 12. No street address invented.",
+      "hours: no clock hours published. The structured rows are her real published patterns (ongoing 15-year workshop \u2014 enquire for schedule; readings/performances by booking; private editing by appointment) \u2014 no time invented.",
+      "logo: her real logo was FOUND on her own site (everifkahlogo6b.jpg \u2014 white elegant serif 'Eve Rifkah' with navy outline on periwinkle) but only at 220x58 px, unusable at nav size. Step 2 of the sourcing order: an EXACT RECREATION of that same wordmark was generated from her file (spelling verified letter-by-letter), hand-matted locally per the Logan Round 2 recipe (alpha ramp + un-premultiply + dark-band zeroing), and passed the full QA gate on white/navy/mid-tone/cream + junction zoom. Never a redesign \u2014 same lettering, same colours.",
+      "photos: her site's portrait/banner photos are personal headshots \u2014 never mock assets per the standing rule. Her six real book covers ARE used (gallery). All other imagery is AI-generated hyper-realistic concept imagery, realism-inspected, disclosed in the gallery copy.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress/matte) instead \u2014 recorded as a gap, as on prior mocks.",
+      "motion: no video/GIF element \u2014 still-image hero ships; recorded per the media standard.",
+      "rating / reviewCount / reviews: no verified star rating exists \u2014 hidden. The Manship line is presented as press, not a customer review.",
+      "model3d: no book/quill/pen model exists in the assets-3d library \u2014 studio-microphone assigned as the closest trade match (live poetry readings/performances) with particles explicitly true; gap recorded per the dot-pattern rule."
+    ],
+    "colors": {
+      "primary": "#8A8BB9",
+      "dark": "#262B4A",
+      "source": "Sampled from her REAL logo file on her own site (everifkahlogo6b.jpg): dominant periwinkle (138,139,185) = #8A8BB9. Dark #262B4A = the deep slate-navy of her lettering outline, deepened to a pairing ground."
+    },
+    "fonts": {
+      "identified": "Her real branding \u2014 logo file and site banner \u2014 is one elegant high-contrast serif ('Eve Rifkah' in white serif lettering with a navy outline) over periwinkle. No sans or script face appears in her branding.",
+      "chosen": {
+        "display": "Playfair Display",
+        "body": "Manrope",
+        "accent": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT \u2014 Playfair Display is the library's high-contrast elegant serif, the direct match for her logo/banner lettering register. (b) READABLE \u2014 Playfair at heading sizes + Manrope body are both highly legible; no script or hard-to-read display face in any page text (the serif character lives in the logo artwork and headings only). Pairing is distinct from the other Dec 1 builds (KaynDee DM Serif Display/Open Sans; Charles Lee Jackson II differs; Misfit Playfair/Lato/Newsreader differs on body + accent).",
+      "why": "Playfair Display carries her branding's elegant serif voice in a web-legible form; Manrope gives readers a clean modern sans for the dense book copy. Set EXPLICITLY in the JSON."
+    },
+    "buildLog": [
+      {
+        "at": "2026-12-01T10:30-05:00",
+        "stage": "build start \u2014 research: lead #236 post read via facebook-cli (verbatim ask, 37 comments, Aug 15 2026); identity verified asker\u2194site (unique name, third-party bios link eve-rifkah.com, her resume PDF on her own site); site fetched in full (home/books/poems/contact); logo found at 220x58 (unusable) \u2192 step-2 exact recreation; brand periwinkle sampled from the logo file; research packet saved"
+      },
+      {
+        "at": "2026-12-01T10:33-05:00",
+        "stage": "assets: logo recreation generated from her real logo file (spelling verified), hand-matted (Logan recipe), QA gate passed on white/navy/periwinkle/cream + junction zoom. Hero pair + 4 service stills generated hyper-realistic \u2014 all PASS realism inspection on first generation (open poetry book + fountain pen, periwinkle study; books stack; microphone + lectern reading room; workshop table; manuscript + editing pencil \u2014 no text, no people/faces, no AI tells). PIL prep: heroes WebP (2048w desktop / 1408w mobile), stills JPG 1400w q84. Her 6 real book covers pulled for the gallery. Canva finish impossible via connector \u2014 PIL finish recorded as gap."
+      },
+      {
+        "at": "2026-12-01T10:38-05:00",
+        "stage": "JSON fix: address set to her real locality 'Worcester, MA' \u2014 template map derivation (site.mjs) gates on a non-null address; same remedy as the Dec 1 map/hours audit (Palm Desert / Los Angeles precedents). Rebuild + re-verify follow."
+      }
+    ]
+  }
+}

@@ -12,7 +12,7 @@
       "address: only the locality is published — Lone Rock, WI 53556 (Petfinder). No street address exists in any source found; address carries the locality line and the map aims at Lone Rock, WI 53556.",
       "logo: RESOLVED Dec 1, 2026 — real branding graphic sourced from their Instagram profile and shipped as an exact recreation (see _meta.logo).",
       "instagram: two candidate handles were supplied (@themistfithomesteadrescue / @misfithomesteadrescue) but neither could be verified as the rescue's account this run — social.instagram is null rather than guessing; Facebook Page link is set from the Petfinder-published share link / page id.",
-      "photos: no real business photos were pullable this run (Facebook/Instagram image pulls need the logged-in browser) — all imagery is AI-GENERATED hyper-realistic concept imagery, realism-inspected, and the gallery text discloses that on the page. Their real adoptables (Stella, Benny, Louie, Billy, Taki) are named in copy from Petfinder, never pictured with generated stand-ins labelled as them.",
+      "photos: no real business photos were pullable (Facebook/Instagram image pulls need the logged-in browser) — all imagery is AI-GENERATED hyper-realistic concept imagery, realism-inspected, and the gallery text discloses that on the page. Dec 1 upgrade: dedicated mobile hero composition added and 3 new gallery stills (rabbits + duck, barn cat on hay, sheep + lamb) — 8 unique images across the 13 instances; generated scenes never claim to be specific real animals. Their real adoptables (Stella, Benny, Louie, Billy, Taki) are named in copy from Petfinder, never pictured with generated stand-ins labelled as them.",
       "Canva finish: the Canva connector cannot upload local files (standing documented gap), so the generated hero + stills were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks.",
       "rating / reviewCount / reviews: none verified — hidden.",
       "motion: no video/GIF element — still-image hero ships; recorded per the media standard instead of faked.",
@@ -31,7 +31,7 @@
         "accent": "Newsreader"
       },
       "why": "Playfair Display is the closest highly-readable Google Fonts analogue to their elegant script branding — a high-contrast serif with the same graceful, editorial register, without using an actual script face in page text. Lato is a clean, warm humanist body face. Newsreader italic carries the single accent word.",
-      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against their actual branding: elegant script wordmark on their own graphic; Playfair Display matches that elegant high-contrast serif voice in a readable form, and the script character stays inside logo artwork only (logo is null this build, so no script appears anywhere on the page). (b) READABLE — Playfair Display at heading sizes and Lato body text are both highly legible; no script/display-hard-to-read face is used in any page text. Pairing (Playfair Display / Lato / Newsreader) is distinct from every other mock in the set (Logan Fraunces/Lato differs on display+accent; Loving Comfortaa/Nunito; Eric Oswald/Barlow)."
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against their actual branding: elegant script wordmark on their own graphic; Playfair Display matches that elegant high-contrast serif voice in a readable form, and the script character stays inside logo artwork only (the script lettering lives only inside their real logo artwork, shipped Dec 1 as an exact recreation; no script appears in any page text). (b) READABLE — Playfair Display at heading sizes and Lato body text are both highly legible; no script/display-hard-to-read face is used in any page text. Pairing (Playfair Display / Lato / Newsreader) is distinct from every other mock in the set (Logan Fraunces/Lato differs on display+accent; Loving Comfortaa/Nunito; Eric Oswald/Barlow)."
     },
     "buildLog": [
       {
@@ -45,6 +45,10 @@
       {
         "at": "2026-12-01T08:00-05:00",
         "stage": "JSON written (rich Eclipse schema): Playfair Display/Lato fonts, sage palette, model3d=dog + particles explicitly true, map Lone Rock WI 53556, structured descriptive hours, 13 image instances (1 hero + 4 service images + 8 gallery instances)"
+      },
+      {
+        "at": "2026-12-01T10:35-05:00",
+        "stage": "DEC 1 UPGRADE (post-cron, by Muse after Ju stopped the builder cron): dedicated mobile hero composition generated (portrait — dog, tabby cat, piglet and goat close at the fence, red barn behind; realism PASS first generation, 0 regenerations) replacing the shared landscape file that served both viewports and centre-cropped the cat out of the phone frame; desktop hero kept-generated (realism re-inspected PASS; render-size sims: desktop 1440x640 subject ~55-60% W x ~75% H, new mobile 390x620 subject ~100% W x ~85% H). Full image audit: gen-1..4 kept-generated (all re-inspected photorealistic); 3 new stills generated (gen-5 rabbits + duck in the barn pen, gen-6 barn cat on hay bales, gen-7 sheep + lamb in pasture — all PASS first generation) so the gallery now runs 8 unique images instead of 5 across its 8 slots; generated scenes are generic concept imagery, never labelled as specific real animals (Loving PAWsabilities precedent), and the gallery text still discloses that. Image instances 13 before -> 13 after (1 hero + 4 services + 8 gallery), unique images 5 -> 8. Logo re-verified only (exact recreation from the Dec 1 logo audit, untouched): built logo.webp composites clean on navy and cream, no box/halo/fringe. Fonts both checks re-confirmed (Playfair Display / Lato / Newsreader; stale 'logo is null' note in dec1Checks corrected). Map (Lone Rock, WI 53556, z12) and structured appointment-only hours unchanged — both already at standard."
       }
     ],
     "logo": {
@@ -132,8 +136,8 @@
         "alt": "Rescued cats and kittens resting on a quilt in the homestead cat room"
       },
       {
-        "src": "generated/misfit-homestead-rescue-gen-2.jpg",
-        "alt": "Three rescued piglets asleep in fresh straw in the barn"
+        "src": "generated/misfit-homestead-rescue-gen-5.jpg",
+        "alt": "Rescued rabbits and a duck resting together on fresh straw in the barn pen"
       },
       {
         "src": "generated/misfit-homestead-rescue-gen-3.jpg",
@@ -144,16 +148,16 @@
         "alt": "A rescued dog and tabby cat curled up together on a foster-home sofa"
       },
       {
-        "src": "generated/misfit-homestead-rescue-gen-1.jpg",
-        "alt": "A grey kitten playing with a string toy while the other cats nap"
-      },
-      {
-        "src": "generated/misfit-homestead-rescue-gen-3.jpg",
-        "alt": "Pasture life at the homestead — the farm animals get a second chance too"
+        "src": "generated/misfit-homestead-rescue-gen-6.jpg",
+        "alt": "A barn cat lounging on hay bales in the barn doorway at golden hour"
       },
       {
         "src": "generated/misfit-homestead-rescue-gen-2.jpg",
-        "alt": "Piglets safe, warm and sleeping it off in the straw"
+        "alt": "Three rescued piglets asleep in fresh straw in the barn"
+      },
+      {
+        "src": "generated/misfit-homestead-rescue-gen-7.jpg",
+        "alt": "A rescued sheep and her lamb standing in the homestead pasture"
       }
     ]
   },
@@ -162,7 +166,7 @@
   "hero": {
     "background": {
       "desktop": "generated/misfit-homestead-rescue-hero.webp",
-      "mobile": "generated/misfit-homestead-rescue-hero.webp",
+      "mobile": "generated/misfit-homestead-rescue-hero-mobile.webp",
       "video": null,
       "videoMobile": null
     },
