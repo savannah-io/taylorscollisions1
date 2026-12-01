@@ -12,8 +12,8 @@
       "email: none published anywhere found — null.",
       "rating / reviewCount / reviews: no verified rating exists yet (brand-new shop; Places shows none) — hidden, never invented.",
       "slug: business is 'Mugsy's' (brand line 'Mugsy's Coffee Co.' inside their own logo). Slug kept as 'mugsys-coffee-co' per the original build brief — rename to 'mugsys' before any real send. NOTE: 'Mugsy's Coffee Co' is also an unrelated roaster in Clarksville, TN — not this business.",
-      "Canva finish: not applicable this redo — zero generated images ship; every image is their real photo or their real extracted logo, so there is no generated asset for the Canva step to finish.",
-      "hero composition: the desktop hero is their real strawberry-matcha photo composed onto a blurred extension of itself (subject right, per the hero rule) — the photograph is 100% theirs; the mobile hero is a straight crop of the same photo."
+      "DEC 1 UPGRADE hero: the hero is now a hyper-realistic AI-generated illustrative scene (barista pouring latte art against a deep-green café wall, matched to their sampled wall green) — it is NOT a photograph of Mugsy's actual counter or staff. Their real strawberry-matcha photo remains on the page in the gallery (photo-8) and the composed real-photo hero file is retained in the factory as mugsys-hero-real.jpg, now unused by the JSON. Generated-hero honesty note, per the Dec 1 ruleset.",
+      "Canva finish: the generated hero was finished locally (crop/polish per the recipe) — the Canva connector cannot upload local files (standing documented gap, same as every Dec 1 pass); raw generation is in the lead folder generated/, finished webp in canva/."
     ],
     "fonts": {
       "identified": "Their real logo wordmark (extracted this redo): 'Mugsy's' in an elegant HIGH-CONTRAST SERIF (Didone/Playfair family), mixed case, dark green ink, over small letter-spaced sans caps 'COFFEE CO. • EST. 2026 • SAVANNAH, GA'. Flyer headlines are bold sans caps; in-store menus are chalkboard handwriting.",
@@ -22,7 +22,11 @@
         "body": "Nunito",
         "accent": "Instrument Serif"
       },
-      "why": "Playfair Display is the library's classic high-contrast serif and matches the extracted logo's lettering — re-verified against the real mark this redo (the earlier Righteous pick did not match and was already replaced Nov 30). Distinct from Eclipse's Bodoni Moda (extreme Didone contrast) and StarAngel's Cormorant Garamond (garalde). Nunito body + Instrument Serif accent kept."
+      "why": "Playfair Display is the library's classic high-contrast serif and matches the extracted logo's lettering — re-verified against the real mark this redo (the earlier Righteous pick did not match and was already replaced Nov 30). Distinct from Eclipse's Bodoni Moda (extreme Didone contrast) and StarAngel's Cormorant Garamond (garalde). Nunito body + Instrument Serif accent kept.",
+      "dec1Checks": {
+        "branding": "PASS — verified against their actual branding: the extracted real logo wordmark is an elegant high-contrast Didone serif ('Mugsy's', dark green ink) over letter-spaced sans caps; Playfair Display is the library's matching high-contrast serif, Nunito carries the warm rounded café body voice. Script/handwriting lives only in their in-store chalkboard menus and inside no page text — the only lettering artwork on the page is their real logo itself.",
+        "readability": "PASS — Playfair Display headings at display sizes + Nunito body are clean, highly legible Google Fonts; no script or hard-to-read display face appears in page text anywhere (accent Instrument Serif is a plain italic serif used sparingly)."
+      }
     },
     "colors": {
       "primary": "#2E4936",
@@ -49,13 +53,21 @@
       {
         "at": "2026-12-01T00:47-05:00",
         "stage": "REDO #12 publish: commit c50ae64 pushed to main (15 files: rich JSON + 13 assets, scoped). Live _report.json at c50ae64: 49 live, mugsys-coffee-co live, 0 errors / 0 warnings. Live verification (desktop 1440 + mobile 390, headless renders of the LIVE page): 25 images, 0 broken; live hero/logo/photos MD5-identical to the local build; espresso-machine points file live (200, 360,016 B); live logo.webp re-composited on white/dark — clean (dark surfaces render the factory mono mask, same as Tasties); nav = badge + name in Playfair; page 110,256 B in 0.87 s, page weight ~823 KB + shared points file. First local build collided with two parallel builds sharing the tree (.mockdata race) — rebuilt solo, clean. Nothing sent to the lead."
+      },
+      {
+        "at": "2026-12-01T08:24-05:00",
+        "stage": "DEC 1 UPGRADE start: ruleset read; record state 12 real / 0 generated, real keychain-disc logo, hours string-only, no map field."
+      },
+      {
+        "at": "2026-12-01T08:27-05:00",
+        "stage": "DEC 1 UPGRADE hero: 2 hyper-realistic generations (desktop 2048x1152 + mobile 1408x1760), BOTH passed realism inspection on first generation (plausible pour/hands, clean rosetta, no text/logos/faces) — 0 regenerations. Prepped 1920x1080 + 1080x1350, subject right and large, green wall = their sampled brand green. JSON: hero swapped to generated pair; hours -> structured rows (Mon–Sun 7:00 AM–3:00 PM) + announcement.hours set; map field added (real address, zoom 16); fonts dec1Checks recorded (Playfair Display/Nunito — both PASS, unchanged pairing)."
       }
     ]
   },
   "about": "Mugsy's is a brand-new coffee shop and micro café at Montgomery Street and Park Avenue, on the west side of Savannah's Victorian District. The space was built out from the ground up — 'a vision born from scratch; a coffee shop built from the heart' — and it's already known for two things: serious espresso drinks, and the viral fruit pastries that sell out in limited drops. Beans come from Origin Coffee, the drinks are made to order, and everything is built for a quick, easy stop: mostly grab-and-go, with rail seating along the storefront and courtyard seating on the way.",
   "address": "1102 Montgomery St, Savannah, GA 31401",
   "announcement": {
-    "hours": null,
+    "hours": "Open Daily · 7 AM – 3 PM",
     "mobilePill": "Now Open — Montgomery & Park",
     "showAddress": true
   },
@@ -156,8 +168,8 @@
   "headline": "Espresso to go. Baked from scratch.",
   "hero": {
     "background": {
-      "desktop": "generated/mugsys-hero-real.jpg",
-      "mobile": "generated/mugsys-hero-mobile.jpg",
+      "desktop": "generated/mugsys-hero-ai.jpg",
+      "mobile": "generated/mugsys-hero-ai-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -192,7 +204,12 @@
     ],
     "scrollCue": "See What's Brewing"
   },
-  "hours": "Open Daily 7am–3pm",
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "7:00 AM – 3:00 PM"
+    }
+  ],
   "lead": null,
   "logo": {
     "src": "generated/mugsys-logo.png",
@@ -311,5 +328,9 @@
   "town": "Savannah, GA",
   "trade": "Coffee shop & micro café",
   "vibe": "warm",
-  "whyUs": null
+  "whyUs": null,
+  "map": {
+    "query": "1102 Montgomery St, Savannah, GA 31401",
+    "zoom": 16
+  }
 }
