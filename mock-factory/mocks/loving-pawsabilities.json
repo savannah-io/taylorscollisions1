@@ -14,8 +14,9 @@
       "phone: the lead post itself published (858) 888-9736, but a Petfinder business listing shows a different number, (858) 888-3155 — conflicting public numbers, so phone left null rather than guessing (the factory validator also hides placeholder numbers by design); the contact block is carried by the real email, town line, hours line and the demo form. Confirm with the rescue before any send.",
       "address: only Palm Desert, CA is publicly listed (no street address published) — null; announcement showAddress=false.",
       "website: lovingpawsabilities.org is bot-challenged on fetch (checked again Dec 1, 2026) — branding and facts verified from Instagram + Petfinder + Chewy instead.",
-      "Canva finish: exactly ONE generated image ships (the Donate & Support supplies still — no usable real photo exists for that slot: their donation post photo has volunteers' faces in focus). The Canva connector cannot upload local files, so the Canva finish could not run on it — recorded as a gap, same standing connector gap as before. Every other image is their real photo or their real logo.",
-      "motion: no hero video — the hero is their real photo of Ollie; still-image hero ships.",
+      "Canva finish: THREE generated images ship (the Dec 1 generated heroes, desktop + mobile, and the Donate & Support supplies still — no usable real photo exists for the Donate slot: their donation post photo has volunteers' faces in focus). The Canva connector cannot upload local files, so the Canva finish could not run on them — recorded as a gap, same standing connector gap as Mystica and the other Dec 1 redos. Every other image is their real photo or their real logo.",
+      "generated-hero honesty note (Dec 1 upgrade): the hero images are illustrative AI-generated scenes of rescue work (a volunteer working with a rescue dog in a Palm Desert backyard), NOT photographs of the rescue's actual volunteers, dogs, or premises — generated per Ju's Dec 1 hero rule. Their real photos carry the services and gallery, and their real dog Ollie's photo (the previous hero) now leads the gallery's second row.",
+      "motion: no hero video — still-image heroes ship.",
       "rating / reviewCount / reviews: none verified — hidden.",
       "CAVEAT: discounted/pro bono ask — the mock is built, but any outreach terms are Ju's call; nothing sent."
     ],
@@ -33,7 +34,8 @@
         "accent": false
       },
       "why": "Comfortaa (added to the factory library from Google Fonts for this match) is the chunky rounded geometric face — the closest match to their wordmark. Moves this mock OFF the warm-vibe Fraunces/Figtree default it was silently riding. Nunito body keeps the rounded warmth at text sizes.",
-      "redoNote": "REDO #4 (Dec 1, 2026): re-verified against their current IG profile logo — the chunky rounded lettering is unchanged, Comfortaa/Nunito remain the match and remain distinct in the review set."
+      "redoNote": "REDO #4 (Dec 1, 2026): re-verified against their current IG profile logo — the chunky rounded lettering is unchanged, Comfortaa/Nunito remain the match and remain distinct in the review set.",
+      "dec1Checks": "DEC 1 UPGRADE (Dec 1, 2026) — Ju's both-checks rule: (a) BRANDING CHECK — re-verified against their actual materials: the real logo lettering is a chunky rounded display sans (yellow 'LOVING', purple 'PAWSabilities') and their flyer headlines use the same rounded bold sans; Comfortaa is the closest Google Fonts match to that rounded voice and Nunito carries the same rounded warmth at text sizes — the pairing belongs to their brand world. (b) READABILITY CHECK — no script or hard-to-read display face anywhere in page text: Comfortaa's simple geometric letterforms stay legible at heading sizes and Nunito is a highly legible humanist body face; the only script-adjacent lettering on the page lives inside their real logo artwork, which is permitted. Pairing unchanged — it already passed both checks; both checks now recorded explicitly."
     },
     "buildLog": [
       {
@@ -55,13 +57,25 @@
       {
         "at": "2026-11-30T22:03-05:00",
         "stage": "REDO #4 publish: commit 3932229 pushed to main (own clone redo-clones/loving-pawsabilities, pull --rebase first, push scoped to this slug only); live _report.json confirms 3932229 — loving-pawsabilities live, 0 errors, 0 warnings. Live verification: HTML 106,409 B in 0.71 s; 15/15 live assets byte-identical (MD5) to the local build; dog points file live at /_points/dog.bin (360,016 B); theme #9751A7 served (RGB 151 81 167); live logo.webp composited on white/purple/dark/cream + heart zoom — clean"
+      },
+      {
+        "at": "2026-12-01T07:36-05:00",
+        "stage": "DEC 1 UPGRADE research: ASSET-PIPELINE ⭐⭐ Dec 1 ruleset + this slug's verify.md re-read; live page audited (map embed present via address derivation, hours rendering as one string in 3 placements, 13 image instances 12 real / 1 generated); existing generated Donate still realism-re-inspected — passes (photographic supplies still, no text/people/tells), kept"
+      },
+      {
+        "at": "2026-12-01T07:40-05:00",
+        "stage": "DEC 1 UPGRADE assets: hyper-realistic generated heroes produced (desktop 1920x1280 + mobile 1080x1620) — rescue volunteer (face away, out of focus) working with a happy tan pit mix in a purple collar, Palm Desert golden-hour backyard, subject right, clean left third; BOTH passed realism inspection on the FIRST generation (no waxy/melted tells, no garbled text, hands and dog anatomy correct, no faces in focus) — 0 regenerations. PIL-prepped JPG q84 (238 KB / 193 KB) into factory generated/ as loving-pawsabilities-hero-gen.jpg / -mobile.jpg; raws kept in the lead folder. Ollie's real photo (previous hero) moved into the gallery so no good real photo was lost"
+      },
+      {
+        "at": "2026-12-01T07:44-05:00",
+        "stage": "DEC 1 UPGRADE JSON: hero.background -> generated heroes; clarity pass — hero headline now states the work plainly ('We rescue, heal & rehome dogs.'), their line 'Every dog deserves a chance to be loved.' kept as the hero tagline, top-level headline made explicit ('Dog rescue, rehabilitation & adoption — Palm Desert, CA'); hours converted from one string to a structured 3-row table (Mon–Fri / Sat 10:00 AM–6:00 PM, Sun Closed — the recorded Chewy hours) + announcement.hours set so all three placements (footer Hours card, header bar, booking card) carry it; explicit map field added {query: Palm Desert, CA, zoom: 12} on top of the audit's address fix; fonts both-checks recorded in _meta.fonts.dec1Checks (pairing unchanged — already passed); image count 13 -> 14 instances (12 real / 2 generated slots, hero now generated)"
       }
     ]
   },
   "about": "Loving PAWsabilities is a Southern California dog rescue based in Palm Desert, CA — a 100% volunteer-run nonprofit dedicated to rescuing, rehabilitating and rehoming neglected, sick and mistreated dogs. Most of its rescues come from high-kill shelters and the streets of Mexico, where their chances of survival are slim — and every dog is fully vetted, spayed or neutered, microchipped and up to date on vaccinations before adoption.",
   "address": "Palm Desert, CA",
   "announcement": {
-    "hours": null,
+    "hours": "Open Mon–Sat 10am–6pm · Sun Closed",
     "mobilePill": "Foster Homes Needed",
     "showAddress": false
   },
@@ -159,24 +173,28 @@
       {
         "src": "generated/loving-pawsabilities-photo-8.jpg",
         "alt": "Penelope, a gray pit bull smiling up from the yard"
+      },
+      {
+        "src": "generated/loving-pawsabilities-hero-real.jpg",
+        "alt": "Ollie, ready for adoption, soaking up the sun in the backyard"
       }
     ]
   },
   "guarantee": null,
-  "headline": "Every dog deserves a chance to be loved.",
+  "headline": "Dog rescue, rehabilitation & adoption — Palm Desert, CA",
   "hero": {
     "background": {
-      "desktop": "generated/loving-pawsabilities-hero-real.jpg",
-      "mobile": "generated/loving-pawsabilities-hero-real.jpg",
+      "desktop": "generated/loving-pawsabilities-hero-gen.jpg",
+      "mobile": "generated/loving-pawsabilities-hero-gen-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
     "eyebrow": "Palm Desert, CA · Dog Rescue Nonprofit",
     "headline": [
-      "Every dog deserves",
-      "a chance to be *loved.*"
+      "We rescue, heal",
+      "& rehome *dogs.*"
     ],
-    "tagline": "Rescue · Rehabilitation · Adoption · Foster",
+    "tagline": "Every dog deserves a chance to be loved.",
     "subheadline": "A volunteer-run Southern California dog rescue saving vulnerable dogs through rescue, rehabilitation and love — and matching them with forever homes.",
     "primaryCta": {
       "label": "Adopt or Foster",
@@ -202,7 +220,24 @@
     ],
     "scrollCue": "Meet The Dogs"
   },
-  "hours": "Mon–Sat 10am–6pm · Sun Closed",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "10:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "10:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "map": {
+    "query": "Palm Desert, CA",
+    "zoom": 12
+  },
   "lead": {
     "askQuote": "WEB DESIGNER NEEDED FOR OUR RESCUE!",
     "askType": "direct",
