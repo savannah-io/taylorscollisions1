@@ -21,11 +21,24 @@
   "phone": "(229) 436-7773",
   "email": null,
   "address": "2207 E Oglethorpe Blvd, Albany, GA 31705",
-  "hours": "Mon–Sat 11 AM – 12 AM · Sun 12 – 10 PM",
+  "map": {
+    "query": "2207 E Oglethorpe Blvd, Albany, GA 31705",
+    "zoom": 15
+  },
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "11:00 AM – 12:00 AM"
+    },
+    {
+      "days": "Sunday",
+      "time": "12:00 PM – 10:00 PM"
+    }
+  ],
   "about": "Lucky Break Grill & Billiards is Albany's full restaurant and billiard hall in one — a family-oriented spot on East Oglethorpe Boulevard with Brunswick Gold Crown tournament tables, a full menu from wings and burgers to ribs and Brunswick stew, a full liquor bar, cornhole, keno, and an enclosed outdoor seating area. Non-smoking inside, with designated areas outside.",
   "ctaText": "Book A Party",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Sat 11 AM – 12 AM · Sun 12 – 10 PM",
     "mobilePill": "$1 Wings Sundays",
     "showAddress": true
   },
@@ -54,8 +67,8 @@
   "headline": null,
   "hero": {
     "background": {
-      "desktop": "generated/lucky-break-grill-hero-real.jpg",
-      "mobile": "generated/lucky-break-grill-hero-real.jpg",
+      "desktop": "generated/lucky-break-grill-hero-dec1.jpg",
+      "mobile": "generated/lucky-break-grill-hero-dec1-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -176,7 +189,7 @@
       "name": "Billiards",
       "icon": "trophy",
       "blurb": "Brunswick Gold Crown tournament tables plus bar box tables — $2 quarter tables and $7.50/hr per-person tables, in a spacious, well-kept hall.",
-      "image": "generated/lucky-break-grill-photo-2.jpg"
+      "image": "generated/lucky-break-grill-gen-1.jpg"
     },
     {
       "name": "Burgers & Grill",
@@ -188,7 +201,7 @@
       "name": "Parties & Events",
       "icon": "user-group",
       "blurb": "Host your next family event, birthday or corporate night out with us for free — parties welcome by reservation, all ages.",
-      "image": "generated/lucky-break-grill-photo-4.jpg"
+      "image": "generated/lucky-break-grill-gen-2.jpg"
     },
     {
       "name": "Full Bar, Keno & Cornhole",
@@ -211,7 +224,7 @@
         "alt": "The Lucky Break storefront and its sign on East Oglethorpe Boulevard"
       },
       {
-        "src": "generated/lucky-break-grill-photo-8.jpg",
+        "src": "generated/lucky-break-grill-gen-3.jpg",
         "alt": "Philly cheesesteak with au jus at Lucky Break"
       },
       {
@@ -219,15 +232,15 @@
         "alt": "Loaded hot dogs and a pile of onion rings, fresh from the kitchen"
       },
       {
-        "src": "generated/lucky-break-grill-photo-10.jpg",
-        "alt": "Philly cheesesteak and fries, served up in the hall"
+        "src": "generated/lucky-break-grill-gen-4.jpg",
+        "alt": "Glazed ribs with crinkle fries and slaw, fresh off the grill"
       },
       {
-        "src": "generated/lucky-break-grill-photo-11.jpg",
+        "src": "generated/lucky-break-grill-gen-5.jpg",
         "alt": "Signature cocktails lined up at the Lucky Break bar"
       },
       {
-        "src": "generated/lucky-break-grill-photo-12.jpg",
+        "src": "generated/lucky-break-grill-gen-6.jpg",
         "alt": "Fresh wraps, cut and ready in the Lucky Break kitchen"
       }
     ]
@@ -312,7 +325,11 @@
         "body": "Lato",
         "accent": "Pacifico"
       },
-      "why": "Anton (bold condensed sans) was the WRONG type style entirely — withdrawn. Pacifico (added to the factory library from Google Fonts for this match) is the casual retro script — the closest available match to their sign script, and it now carries the nav wordmark since the invented logo image was removed. Lato body kept for readability."
+      "why": "Anton (bold condensed sans) was the WRONG type style entirely — withdrawn. Pacifico (added to the factory library from Google Fonts for this match) is the casual retro script — the closest available match to their sign script, and it now carries the nav wordmark since the invented logo image was removed. Lato body kept for readability.",
+      "dec1Checks": {
+        "correct": "PASS (Dec 1, 2026) — re-verified against their actual branding: their real wordmark is green script lettering with a red script sub-line (storefront sign photo + Facebook flyers), and the FOUND logo lockup shipped on this page carries that exact script. Pacifico is the factory library's casual retro script and matches the sign voice; this is also the pairing Ju approved on this mock as a model design (Dec 1, 2026, 1:47 AM). No bold sans appears anywhere in their branding, and none is used.",
+        "readability": "PASS (Dec 1, 2026) — Pacifico is a heavy-weight display script with open, unambiguous letterforms, used only at headline sizes; body text is Lato, a clean, highly legible sans at every size. No thin or swashy hard-to-read script (the Mystica Great Vibes failure mode) appears in page text; the business's own script lettering lives inside the found logo artwork, per the Dec 1 exception."
+      }
     },
     "fieldGaps": [
       "email: no publicly published business email found — left null; the booking form + click-to-call carry the contact block.",
@@ -321,7 +338,9 @@
       "Canva finish: the Canva connector cannot upload local files / has no asset input (documented standing gap) — heroes were generated and finished locally (PIL prep + local logo keying per the Round 2 recipe) instead; recorded, not skipped silently.",
       "motion: no video/GIF element this mock — still-image version shipped per run instructions step 6; food/bar trade suits motion, add when the factory renders it.",
       "ordering: the ask wants food + billiard-supply ordering with card processing — the mock's booking form is a demo only (no live ordering), as on every mock; the real build is where ordering gets wired.",
-      "real photos: RESOLVED by REDO #5 (Nov 30, 2026) — the earlier Google-photo block no longer applies; 13 real-photo instances now ship (hero + 5 services + 7 gallery), all pulled from their own Instagram/Facebook photos. Zero generated images remain on this mock.",
+      "real photos: RESOLVED by REDO #5 (Nov 30, 2026) — the earlier Google-photo block no longer applies; 13 real-photo instances now ship (hero + 5 services + 7 gallery), all pulled from their own Instagram/Facebook photos. Zero generated images remain on this mock. SUPERSEDED in part by the DEC 1 UPGRADE (Dec 1, 2026): the hero is now a generated hyper-realistic scene per the Dec 1 ruleset, and the full image audit (below) replaced 6 weak slots with generated images. Final mix: 13 instances = 6 real / 7 generated. Kept real: wings photo-1, grill photo-3, logo-glass cocktail photo-5, mural photo-6, storefront photo-7, hot dogs + onion rings photo-9.",
+      "hero (DEC 1 UPGRADE, Dec 1, 2026): the hero image is a hyper-realistic AI-generated illustrative scene of a grill & billiards hall (green-felt table, racked balls, cheeseburger + fries on a rail-side table, warm pendant light) — NOT a photo of Lucky Break's actual room, and it is not presented as one. Desktop passed realism inspection on the first generation; mobile passed on the third (gen 1 rejected: duplicate ball numbers 10 and 12; gen 2 rejected: two black balls). Canva finish: connector cannot upload local files (standing gap above) — heroes finished locally instead (PIL crop/resize/colour polish), recorded honestly, not skipped silently.",
+      "image audit (DEC 1 UPGRADE scope expansion, Ju Dec 1, 2026 8:39 AM — 'Everything need updated img'): every service + gallery slot audited against the Dec 1 hyper-real standard. REPLACED with generated images (gen-1..gen-6, all realism-inspected, first generation each): Billiards service (was photo-2 — dark, low-res, cluttered real room shot with a TV broadcast visible), Parties & Events service (was photo-4 — flash photo of a plastic skeleton DJ prop in a bare corner; did not sell parties), gallery cheesesteak (was photo-8 — harsh-flash foil takeout shot), gallery slot 2 (was photo-10 — a second foil cheesesteak shot; replaced with a generated ribs platter, ribs being a recorded menu item, for subject variety), gallery cocktails (was photo-11 — heavy dated orange filter cast), gallery wraps (was photo-12 — low-res, washed out). KEPT REAL as genuinely strong: photo-1 wings, photo-3 burgers on the grill, photo-5 cocktail in their own logo glass, photo-6 hand-painted mural room, photo-7 storefront + sign, photo-9 hot dogs + onion rings. The replaced real photos remain in the factory generated/ folder as record; they are unreferenced and do not ship. Known nit, accepted: the gen-1 billiards rack prints '12' on a red-striped ball (12 is properly blue-striped) — numbers are legible, distinct, no duplicates; noted rather than hidden. All generated food/room images are illustrative scenes, not photos of Lucky Break's actual dishes or room.",
       "model3d: the assets-3d library has no billiards/pool model; 'burger' (grill side of the business) is the assigned best trade match. Adding a billiards figure is a shared-factory stockpile ops task, outside this redo's scoped push."
     ],
     "buildLog": [
@@ -364,6 +383,22 @@
       {
         "stage": "REDO #5 verify — live page 200 (114,607 B; content-identical to local build, only Next.js chunk hashes differ); all 15 live assets 200; /_points/burger.bin 200 (360,016 B); live logo.webp byte-identical to the QA-passed build (md5 match) + composite re-check clean; headless-Chrome desktop (1440) + mobile (390) probe + scrolled full-page captures: nav logo visible both, Pacifico H1, locked dimmed gradient (0.95/0.88/0.45/0.08) + hero opacity .8 desktop / .65 mobile, all 5 services + 7 gallery images render, footer label exact",
         "at": "2026-11-30T22:04-05:00 → 22:10-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE start — pulled forward by Ju's direct order (Dec 1, 2026, 8:34 AM: 'Lucky break doesn't have a good ai image'); approved model design, upgrade changes only what the Dec 1 ruleset requires",
+        "at": "2026-12-01T08:35-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE assets — generated hyper-real hero pair: desktop passed realism on generation 1 (racked balls, legible correct 8-ball, cue on rail, burger + fries rail-side, clean dark left third); mobile passed on generation 3 (gen 1 rejected — duplicate 10 and 12 balls; gen 2 rejected — two black balls; gen 3 — single black ball, visible numbers 9/12/15 all distinct and colour-correct). PIL finish (centre-crop, resize 2048×1152 / 1080×1350, JPG q84, mild contrast/colour) into factory generated/ as lucky-break-grill-hero-dec1.jpg + -mobile.jpg; Canva connector upload impossible (standing gap) — local finish recorded",
+        "at": "2026-12-01T08:37-05:00 → 08:47-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE JSON — hero swapped real -> generated pair; map field added (real published address, zoom 15); hours converted string -> structured 2-row table + announcement.hours set (all three placements); _meta.fonts.dec1Checks recorded (correct + readability, pairing unchanged — Ju-approved); fieldGaps updated (hero honesty note; real-photos line superseded in part)",
+        "at": "2026-12-01T08:47-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE image audit (scope expansion per Ju, Dec 1, 2026 8:39 AM) — all 12 service/gallery slots viewed and judged: 6 kept real (photo-1 wings, photo-3 grill, photo-5 logo-glass cocktail, photo-6 mural, photo-7 storefront, photo-9 hot dogs/rings); 6 replaced with generated gen-1..gen-6 (billiards hall, party table, cheesesteak board, ribs platter, bar cocktails, wraps), each realism-inspected and passed on its first generation; JSON pointers swapped, ribs slot alt text updated; final mix 13 instances = 6 real / 7 generated",
+        "at": "2026-12-01T08:52-05:00 → 09:05-05:00"
       }
     ],
     "colors": {
