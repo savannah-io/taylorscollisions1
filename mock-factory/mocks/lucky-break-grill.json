@@ -398,7 +398,15 @@
       },
       {
         "stage": "DEC 1 UPGRADE image audit (scope expansion per Ju, Dec 1, 2026 8:39 AM) — all 12 service/gallery slots viewed and judged: 6 kept real (photo-1 wings, photo-3 grill, photo-5 logo-glass cocktail, photo-6 mural, photo-7 storefront, photo-9 hot dogs/rings); 6 replaced with generated gen-1..gen-6 (billiards hall, party table, cheesesteak board, ribs platter, bar cocktails, wraps), each realism-inspected and passed on its first generation; JSON pointers swapped, ribs slot alt text updated; final mix 13 instances = 6 real / 7 generated",
-        "at": "2026-12-01T08:52-05:00 → 09:05-05:00"
+        "at": "2026-12-01T08:41-05:00 → 08:46-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE publish — commit f5cae1f pushed to main (08:46 ET). Vercel queue then ran ~45 min behind the Dec 1 burst of parallel pushes (serving deploy stayed at 42d93ff); a full local fleet build at HEAD in a scratch clone (4604b27) completed clean (55 live, 0 not built; this slug live, 0 errors) proving the delay was queue-side, not a broken build",
+        "at": "2026-12-01T08:46-05:00"
+      },
+      {
+        "stage": "DEC 1 UPGRADE live verify — deploy 0dbf38e (descendant containing f5cae1f): _report.json slug live, 0 errors / 0 warnings, doNotSend null; page HTTP 200, 114,880 B, 0.68 s; footer label exact; noindex; map embed for 2207 E Oglethorpe Blvd in live markup; structured hours rows in 3 placements + announcement.hours in header bar; phone (229) 436-7773 present; ALL 15 live assets (hero-desktop, hero-mobile, logo, service-1..5, photo-1..7) MD5-identical to the local build; /_points/burger.bin 200 (360,016 B). Render-size check (from built webps, object-cover simulation): desktop 1440x640 slot — table ~77% of width x ~85% of height; mobile 390x620 slot — rack ~100% of width x ~55% of height, burger+fries visible above. Logo (FOUND real extraction, unchanged) composited clean on white/dark from the built logo.webp",
+        "at": "2026-12-01T09:29-05:00"
       }
     ],
     "colors": {
