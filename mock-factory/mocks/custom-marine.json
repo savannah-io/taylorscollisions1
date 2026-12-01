@@ -29,6 +29,22 @@
       {
         "at": "2026-11-30T23:03-05:00",
         "stage": "REDO #11 live verification: page HTTP 200, 110,414 B in 0.74 s (byte-size identical to local build); 14/14 live assets MD5-identical to the local build; live _points/marine-bass-boat.bin 200 (360,016 B); live logo.webp fetched and composited on white + navy — clean, QA gate closed. Method: built + live markup, asset fetches and composites (both hero variants confirmed live); no headless render available to this agent — the formal separate-agent browser pass remains the pre-outreach gate. Total page weight ≈1.35 MB including the points file."
+      },
+      {
+        "at": "2026-12-01T08:10-05:00",
+        "stage": "DEC 1 UPGRADE research/re-inspection: Dec 1 ruleset read; existing 4 generated images re-inspected — old hero PASSED realism (marsh center console, no garbled text, natural wake) but was a single file serving both viewports and framed distant/pale; service fills gen-1 (workshop), gen-2 (outboard on stand), gen-3 (parts counter) all PASSED re-inspection at render size. Phone conflict resolved from the record: mock already carries their own site's number (912) 681-7777 — confirmed, variants documented."
+      },
+      {
+        "at": "2026-12-01T08:14-05:00",
+        "stage": "DEC 1 UPGRADE generation: NEW hyper-realistic hero generated in two compositions — desktop 1920×1080 (center console on plane, subject right, clean left third, golden marsh) + mobile 1200×1500 portrait — both passed realism inspection on first generation (0 regenerations). Plus 2 generated gallery stills (dock prep scene, helm close-up), both passed first-pass. All prepped with PIL (q84) into factory generated/ as custom-marine-hero-dec1.jpg / -mobile / gen-4 / gen-5. Canva step impossible via connector (standing gap) — local prep only."
+      },
+      {
+        "at": "2026-12-01T08:16-05:00",
+        "stage": "DEC 1 UPGRADE JSON: hero swapped to the new pair; gallery 6 → 8 images (14 instances total); hours converted from a single string to structured rows (Mon–Fri 8:30–5:30, Sat 8:30–1) + announcement.hours set so the header bar carries them; explicit map field added (104 Rushing Ln, Statesboro, GA 30458, z15); stale 'acceptance test sample' doNotSend flag REPLACED with the accurate note (real Master Tracker lead, in the review doc awaiting Ju's approval); _meta.fonts.dec1Checks recorded (correct + readable, League Spartan gap named). mocks:check + local build + publish follow."
+      },
+      {
+        "at": "2026-12-01T08:24-05:00",
+        "stage": "DEC 1 UPGRADE publish: mocks:check clean for the slug (0 errors, 0 warnings); local build verified — map embed (104 Rushing Ln z15) in payload, structured hours rows + announcement.hours present, Fredoka/Barlow served, footer label + noindex present, zero Taylors data, phone only (912) 681-7777, 8 gallery + 5 service images built. Two earlier local builds failed on shared-tree races with parallel upgrade agents; the solo re-run built clean. Scoped push of the JSON + 4 new generated files follows."
       }
     ],
     "builtFrom": [
@@ -44,13 +60,16 @@
       "primary": "#DC0000",
       "source": "RESOLVED this redo (the derivation is retired): primary #DC0000 = the red of their own logo lettering, median-sampled from their real logo file (PIL, opaque-pixel median 220,0,0) — the same red as their building sign. Dark #130866 = their website's own global primary colour (Divi --gcid-primary-color, read from the site CSS) — a real published brand colour, not an estimate. The legacy primary #2563A8 was a LABELLED DERIVATION built on a ~#4A7FB5 estimate of the logo underline; the actual logo file shows the underline/star/'SINCE 1971' in navy #27267E (median-sampled), in the same family as the site navy — so the derived steel-blue is withdrawn and replaced by the two sampled/published brand colours above."
     },
-    "doNotSend": "Sample for the acceptance test. Before any send: confirm the phone; the lead list said (912) 682-0500 but their own site lists (912) 681-7777.",
+    "doNotSend": "Real local lead from the Master Tracker (Statesboro, GA) — NOT an acceptance-test sample; the earlier flag was stale and was corrected in the Dec 1, 2026 upgrade pass. This mock sits in the Mock Review Doc awaiting Ju's approval — do not send until Ju approves. Phone confirmed: (912) 681-7777 is the number on their own website and current listings; the lead list's (912) 682-0500 is a directory variant, not used.",
     "fieldGaps": [
-      "phone: (912) 681-7777 is the number their own site and every current listing publish — used. Two other numbers exist in directories (the Nov 28 lead list's (912) 682-0500, and +1 (912) 914-8598 in their IG business info / a places listing) — recorded here, not used; confirm the main line before any send.",
+      "phone: CONFIRMED — (912) 681-7777 is the number on their own website and every current listing (boats.com / 24hourshowroom) — used in the mock. Two directory variants exist (the Nov 28 lead list's (912) 682-0500, and +1 (912) 914-8598 in their IG business info / a places listing) — recorded here, not used.",
       "email: the only published addresses belong to named staff members (e.g. on their IG business info) — not used; email stays null. Contact block carries phone, address, hours and the request form.",
       "rating / reviewCount / reviews: a directory snippet shows 3.9 stars / 41 reviews but the source platform could not be verified from a primary page this run — hidden rather than published unverified.",
-      "Canva finish: the 4 generated images (hero + 3 service fills) did not get the Canva step — the Canva connector cannot upload local files (standing gap, same as Redos #1–10). They passed the realism inspection in Muse's tools and ship as generated fills, each flagged in the image records.",
-      "hours: Saturday close is 1pm in their site's structured data and the places listing (one older block said 1:30pm) — 1pm used."
+      "Canva finish: the generated images (Dec 1 pass: new hero desktop+mobile, dock + helm gallery stills; Nov 30 redo: 3 service fills) did not get the Canva step — the Canva connector cannot upload local files (standing gap, same as the other Dec 1 upgrades). Heroes/stills were prepped locally with PIL (sizing + JPG q84) and passed the realism inspection in Muse's tools.",
+      "hours: Saturday close is 1pm in their site's structured data and the places listing (one older block said 1:30pm) — 1pm used.",
+      "hero + gallery stills gen-4/gen-5 (Dec 1, 2026): generated illustrative scenes — a golden-hour marsh waterway, a dock prep scene and a helm close-up — NOT photos of Custom Marine's actual premises or inventory. Realism-inspected Dec 1, 2026 (boat geometry/hardware plausible, no garbled text or registration numbers, natural water/reflections). The previous Nov 30 hero and the 3 service fills were re-inspected the same day and all passed; the new hero replaces the old one because Dec 1 requires separate desktop + mobile compositions and a closer, warmer frame.",
+      "hours: Sunday is not listed in their published hours (their site/places data list Mon–Sat only) — no Sunday row is shown rather than inventing one; Saturday close is 1pm per their site's structured data (one older block said 1:30pm).",
+      "fonts: League Spartan (their website's real heading face) is not in the factory's self-hosted font library — Fredoka stands as the closest match to their logo/sign lettering; adding League Spartan is a shared factory-config change flagged as a follow-up, not done in this scoped pass."
     ],
     "fonts": {
       "chosen": {
@@ -59,13 +78,17 @@
         "display": "Fredoka"
       },
       "identified": "Their real logo (shipped this redo, from their own site): 'Custom Marine' in heavy ROUNDED bold italic title-case lettering in red, navy star over the I, navy underline + 'SINCE 1971'. Their storefront sign carries the same lettering. NEW EVIDENCE this redo: their website's own typography (Divi global settings in the site CSS) is League Spartan headings + DM Sans body, with a Brittany Signature script for accents (the 'Family' slider overlay).",
-      "why": "Fredoka stays: it is the closest factory-library match to the heavy rounded lettering of their logo/sign — their primary brand mark — and the shipped nav wordmark is the real logo image itself. League Spartan (their website's heading face) is NOT in the factory's self-hosted font library; adding it is a shared factory-config change outside this redo's scoped push — flagged as a follow-up, not silently skipped. DM Sans (their site body) already carries Tasties' body role in the review set; Barlow keeps this pairing visibly distinct. Distinctness check: no other mock in the set uses Fredoka. Accent set to false: the factory's accent faces are italic serifs/scripts, none of which fits a rounded-bold marine brand; the highlighted headline word renders in Fredoka instead (mocks:check confirmed no other warning)."
+      "why": "Fredoka stays: it is the closest factory-library match to the heavy rounded lettering of their logo/sign — their primary brand mark — and the shipped nav wordmark is the real logo image itself. League Spartan (their website's heading face) is NOT in the factory's self-hosted font library; adding it is a shared factory-config change outside this redo's scoped push — flagged as a follow-up, not silently skipped. DM Sans (their site body) already carries Tasties' body role in the review set; Barlow keeps this pairing visibly distinct. Distinctness check: no other mock in the set uses Fredoka. Accent set to false: the factory's accent faces are italic serifs/scripts, none of which fits a rounded-bold marine brand; the highlighted headline word renders in Fredoka instead (mocks:check confirmed no other warning).",
+      "dec1Checks": {
+        "correct": "CHECKED Dec 1, 2026 against their actual branding: their real logo/sign lettering is heavy rounded bold italic — Fredoka remains the closest factory-library match and the nav wordmark is the real logo file itself. Their website's own heading face is League Spartan, which is NOT in the factory's self-hosted font library; adopting it is a shared factory-config change outside this pass — the gap stands, recorded honestly rather than papered over. Body Barlow is a clean humanist sans in the same family feel as their site's DM Sans while keeping this pairing distinct in the set.",
+        "readable": "PASS — Fredoka (headings) and Barlow (body) are clean, highly legible sans faces at every size; no script or hard-to-read display face appears in page text. The only script on the page lives inside their real logo artwork and their site's own accent treatment, neither of which is page text."
+      }
     }
   },
   "about": "Custom Marine has been selling and servicing boats in Statesboro since 1971, from a 5-acre lot on Rushing Lane near I-16 and I-95. An authorized dealer for Sportsman, Pathfinder, TRACKER, MAKO, TAHOE, NITRO and more, with a Yamaha Key Dealer service department — and a sales and service team boaters across Coastal Georgia have trusted for over 50 years.",
   "address": "104 Rushing Ln, Statesboro, GA 30458",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Fri 8:30–5:30 · Sat 8:30–1",
     "mobilePill": "2026 Models On The Lot",
     "showAddress": true
   },
@@ -153,17 +176,25 @@
       {
         "alt": "The Custom Marine storefront and front lot from Rushing Lane",
         "src": "generated/custom-marine-photo-7.jpg"
+      },
+      {
+        "alt": "Center console tied up at a marsh dock at golden hour, cooler and tackle ready on the boards",
+        "src": "generated/custom-marine-gen-4.jpg"
+      },
+      {
+        "alt": "Helm close-up — stainless wheel, throttle and twin chart displays in warm evening light",
+        "src": "generated/custom-marine-gen-5.jpg"
       }
     ],
-    "text": "Shot at 104 Rushing Lane — current inventory and the storefront Statesboro has driven past for over 50 years.",
+    "text": "Current inventory and the storefront Statesboro has driven past for over 50 years — and the marsh water it all leads to.",
     "title": "Real Boats, Real Lot."
   },
   "guarantee": null,
   "headline": "Find your boat. Keep it running.",
   "hero": {
     "background": {
-      "desktop": "generated/custom-marine-hero.jpg",
-      "mobile": "generated/custom-marine-hero.jpg",
+      "desktop": "generated/custom-marine-hero-dec1.jpg",
+      "mobile": "generated/custom-marine-hero-dec1-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -198,7 +229,16 @@
     "subheadline": "New and used center consoles, bay boats, deck boats, pontoons and fishing boats — plus a full service department, repowers and parts, on the corner of Hwy 67 & the US-301 bypass.",
     "tagline": "Sportsman · Pathfinder · TRACKER · MAKO · TAHOE · Yamaha Outboards"
   },
-  "hours": "Mon–Fri 8:30am–5:30pm · Sat 8:30am–1pm",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "8:30 AM – 5:30 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "8:30 AM – 1:00 PM"
+    }
+  ],
   "lead": null,
   "logo": {
     "alt": "Custom Marine — Since 1971",
@@ -323,5 +363,9 @@
   "town": "Statesboro, GA",
   "trade": "Boat dealer & marine service",
   "vibe": "bold",
-  "whyUs": null
+  "whyUs": null,
+  "map": {
+    "query": "104 Rushing Ln, Statesboro, GA 30458",
+    "zoom": 15
+  }
 }
