@@ -13,7 +13,8 @@
       "rating / reviewCount / reviews: no verified rating exists yet (brand-new shop; Places shows none) — hidden, never invented.",
       "slug: business is 'Mugsy's' (brand line 'Mugsy's Coffee Co.' inside their own logo). Slug kept as 'mugsys-coffee-co' per the original build brief — rename to 'mugsys' before any real send. NOTE: 'Mugsy's Coffee Co' is also an unrelated roaster in Clarksville, TN — not this business.",
       "DEC 1 UPGRADE hero: the hero is now a hyper-realistic AI-generated illustrative scene (barista pouring latte art against a deep-green café wall, matched to their sampled wall green) — it is NOT a photograph of Mugsy's actual counter or staff. Their real strawberry-matcha photo remains on the page in the gallery (photo-8) and the composed real-photo hero file is retained in the factory as mugsys-hero-real.jpg, now unused by the JSON. Generated-hero honesty note, per the Dec 1 ruleset.",
-      "Canva finish: the generated hero was finished locally (crop/polish per the recipe) — the Canva connector cannot upload local files (standing documented gap, same as every Dec 1 pass); raw generation is in the lead folder generated/, finished webp in canva/."
+      "Canva finish: the generated hero was finished locally (crop/polish per the recipe) — the Canva connector cannot upload local files (standing documented gap, same as every Dec 1 pass); raw generation is in the lead folder generated/, finished webp in canva/.",
+      "DEC 1 SCOPE EXPANSION (Ju, 8:39 AM — 'Everything need updated img'): full image audit of all 11 service/gallery slots. KEPT REAL (strong): service photo-1 (iced latte/green wall), photo-2 (their viral apple pastry), photo-3 (iced latte + logo keychain), photo-4 (chocolate chip cookie); gallery photo-5 (banana pastry + latte), photo-6 (Origin Coffee counter), photo-8 (strawberry matcha), photo-9 (iced latte + keychain). REPLACED with generated hyper-real images (realism-inspected, illustrative scenes — not their actual products/premises): gallery photo-7 (real lemon stack read dull/washed) -> mugsys-gen-7.jpg glossy lemon pastries; gallery photo-10 (was a near-duplicate crop of service photo-1) -> mugsys-gen-10.jpg espresso bar scene; gallery photo-11 (weak frame dominated by a 'NEW JERSEY' sign + crystals — wrong-state décor, drink tiny in corner) -> mugsys-gen-11.jpg fall latte table scene. Final mix: hero generated pair + 8 real + 3 generated across 12 page image instances."
     ],
     "fonts": {
       "identified": "Their real logo wordmark (extracted this redo): 'Mugsy's' in an elegant HIGH-CONTRAST SERIF (Didone/Playfair family), mixed case, dark green ink, over small letter-spaced sans caps 'COFFEE CO. • EST. 2026 • SAVANNAH, GA'. Flyer headlines are bold sans caps; in-store menus are chalkboard handwriting.",
@@ -61,6 +62,10 @@
       {
         "at": "2026-12-01T08:27-05:00",
         "stage": "DEC 1 UPGRADE hero: 2 hyper-realistic generations (desktop 2048x1152 + mobile 1408x1760), BOTH passed realism inspection on first generation (plausible pour/hands, clean rosetta, no text/logos/faces) — 0 regenerations. Prepped 1920x1080 + 1080x1350, subject right and large, green wall = their sampled brand green. JSON: hero swapped to generated pair; hours -> structured rows (Mon–Sun 7:00 AM–3:00 PM) + announcement.hours set; map field added (real address, zoom 16); fonts dec1Checks recorded (Playfair Display/Nunito — both PASS, unchanged pairing)."
+      },
+      {
+        "at": "2026-12-01T08:42-05:00",
+        "stage": "DEC 1 UPGRADE scope expansion: all-slot image audit — 8 kept real, 3 gallery slots replaced with generated hyper-real images (lemon pastries / espresso bar / fall latte), each realism-inspected on first generation, 0 regenerations. Gallery text adjusted so it no longer claims every shot is a real feed photo."
       }
     ]
   },
@@ -132,7 +137,7 @@
   "gallery": {
     "eyebrow": "MUGSY'S",
     "title": "From The Counter.",
-    "text": "Real shots from the Mugsy's counter and the @mugsyscafe feed — the drinks, the drops and the little green room itself.",
+    "text": "From the counter and the @mugsyscafe feed — the drinks, the drops and the little green room itself.",
     "images": [
       {
         "src": "generated/mugsys-photo-5.jpg",
@@ -143,8 +148,8 @@
         "alt": "Origin Coffee beans, a layered latte and Mugsy's keychains on the wooden counter"
       },
       {
-        "src": "generated/mugsys-photo-7.jpg",
-        "alt": "A stack of lemon fruit pastries on the counter at Mugsy's"
+        "src": "generated/mugsys-gen-7.jpg",
+        "alt": "Glossy lemon fruit pastries on a wooden board, one cut open to show the cream layers"
       },
       {
         "src": "generated/mugsys-photo-8.jpg",
@@ -155,12 +160,12 @@
         "alt": "An iced latte with cold foam and the Mugsy's logo keychain"
       },
       {
-        "src": "generated/mugsys-photo-10.jpg",
-        "alt": "Iced latte against the deep-green wall at Mugsy's"
+        "src": "generated/mugsys-gen-10.jpg",
+        "alt": "Espresso pulling into a ceramic cup at the bar, steam rising against the green wall"
       },
       {
-        "src": "generated/mugsys-photo-11.jpg",
-        "alt": "A fall latte on the wooden table inside Mugsy's"
+        "src": "generated/mugsys-gen-11.jpg",
+        "alt": "A fall iced latte with cold foam and cinnamon on the wooden table at Mugsy's"
       }
     ]
   },
