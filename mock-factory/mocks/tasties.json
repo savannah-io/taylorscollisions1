@@ -49,6 +49,10 @@
       {
         "at": "2026-11-30T21:40-05:00",
         "stage": "REDO #2 JSON: flat schema rewritten to the rich Eclipse/Logan schema; hero = her real plated salmon dinner photo (subject right); all 4 services + 7 gallery slots filled with her real photos; zero generated images ship."
+      },
+      {
+        "at": "2026-11-30T21:52-05:00",
+        "stage": "REDO #2 publish: commit bcf958b pushed to main; live _report.json confirms bcf958b — tasties live, 0 errors, 0 warnings (47 live total). Live verification: HTML 105,433 B in 0.79 s; 14/14 live assets byte-identical (MD5) to the local build; food-cloche points file live (360,016 B); live logo.webp composited on white/dark/mid/cream + junction zoom — clean (factory mode 'alpha', luma 0.12; dark surfaces render the factory mono mask)."
       }
     ]
   },
