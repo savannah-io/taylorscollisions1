@@ -1,0 +1,349 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-11-30T21:40-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-11-30T21:40-05:00 → 21:44-05:00",
+        "stage": "research (public web re-verified: Cierra Joyel's own posts/store walkthrough — Kash.Odeur at kashodeur.bigcartel.com; categories Powdery/Date Night/Floral/Masculine/Sweet each roll-on $3 / spray $10; clearance roll-ons $1.50, The Scent Clearance $1.50, The Last Chance Collection $7; free delivery/shipping on $50+; pickup + next-day delivery; Cash App / Apple Pay / Zelle; black/hot pink/gold graphics with crown motif and gold-capped bottles; HAUS OF KASH 6-year anniversary Sep 2026; business card in a public product video lists email hausofkash@gmail.com, IG @Kash.Odeur and the Big Cartel site. No city, phone or hours publicly verified — gaps, not guesses)"
+      },
+      {
+        "at": "2026-11-30T21:44-05:00 → 21:52-05:00",
+        "stage": "assets (hero + 6 photorealistic thematic stills generated and realism-inspected one by one — hero: gold-cap spray + roll-on bottles on black gloss with hot pink silk, subject right / clean dark left; gen-1 roll-ons on black marble with pink petals; gen-2 date-night spray at pink sunset; gen-3 floral spray with peonies; gen-4 masculine black cologne on wet slate; gen-5 sweet gourmand sprays with vanilla/caramel/pink macarons; gen-6 powdery pastel trays at a pop-up display. No text, no logos, no faces; all passed. Prepped with PIL max width 1400–1600, hero WebP q84, stills JPG q80–84)"
+      },
+      {
+        "at": "2026-11-30T21:53-05:00",
+        "stage": "JSON written"
+      }
+    ],
+    "builtFrom": [
+      "Hourly lead hunt log #212 — Facebook ask by Cierra Joyel, Nov 29, 2026: 'I need somebody to revamp my website' (proof link in lead.sourcePostUrl); 162 comments at hunt time",
+      "Cierra Joyel's own Facebook post (Nov 28, 2026): black/pink/gold Kash Odeur graphic under a crown — '$1.50 CLEARANCE ROLL ONS', '$3.00 OTHER ROLL ONS', '$10 Sprays!', 'LONG LASTING SCENTS', 'PREMIUM QUALITY' — plus a screen walkthrough of kashodeur.bigcartel.com showing The Last Chance Collection ($7), The Scent Clearance ($1.50), and Powdery / Date Night / Floral / Masculine / Sweet each as roll-on $3 and spray $10",
+      "Cierra Joyel's own posts: free delivery/shipping on orders $50+; pickup and next-day delivery available; payment by Cash App, Apple Pay and Zelle; one post lists 'Sweet rollers $4.50 Spray $10' as a daily-goal special — the store's standing $3 roll-on price from her Nov 28 walkthrough is used, the $4.50 special is NOT carried as the standing price",
+      "HAUS OF KASH 6-year anniversary posts, Sep 1–4, 2026 (Cierra Joyel / Cierra Janae): 'we're celebrating 6 YEARS of HAUS OF KASH' — black and hot-pink glitter graphics, pink perfume bottle, anniversary deals (3 rollers for $15, 2 sprays for $25, 3 fragrances for $30 during the anniversary sale — sale bundles, not standing prices, so not carried as prices)",
+      "Public product video (Oct 25, 2026) showing her business card close-up: 'BIG CEE | FOUNDER', 'Luxury fragrances made to be remembered', 'HAUS OF KASH LUXURY FRAGRANCE & BEAUTY', Instagram @Kash.Odeur, website kashodeur.bigcartel.com, email hausofkash@gmail.com — the email used in this JSON comes from that card",
+      "Her pop-up/vendor posts (Aug–Sep 2026): Haus of Kash table displays of roll-on and spray trays, 'Luxury Fragrance Oils — Smell Good. Feel Confident.', Cash App and Zelle accepted at the table"
+    ],
+    "colors": {
+      "dark": "#120A0E",
+      "primary": "#C21875",
+      "source": "Her own graphics (Nov 28, 2026 clearance graphic, Sep 2026 anniversary graphics, ambassador graphic): black grounds, hot pink type/bottles and gold accents/caps throughout. Primary #C21875 = a deep hot pink in her graphics' register that stays readable as a site accent; dark #120A0E = the near-black of her graphic grounds warmed with her pink. Gold is carried by the imagery (gold caps) rather than a theme slot (the schema has primary + dark only). No digital palette is published — matched-to-register, disclosed."
+    },
+    "fieldGaps": [
+      "location/town: NO city is publicly verified for Kash.Odeur — a pop-up caption names a venue address for one event, which is not a business address and was NOT used. address is null and town carries the honest descriptive value Online (the schema requires a town string; it is NOT a guessed city). The eyebrow and contact lines say Online — pickup & delivery. Swap in her real base before any send.",
+      "phone: none publicly verified — null per the factory validator rule (a fake/placeholder number cannot render); the contact block carries her real email (from her business card) + the online-ordering line + hours line + demo form.",
+      "email: hausofkash@gmail.com IS used — it is printed on her own business card shown in a public product video (Oct 25, 2026). It was not in the hunt brief's verified list, so it is flagged here for a pre-send double-check.",
+      "hours: no published hours — the hours line is a descriptive placeholder built from her own posts ('Shop online anytime — pickup & next-day delivery by arrangement'), listed here as a placeholder, never a fixed schedule.",
+      "logo: her real mark exists (crown over the Kash Odeur / Haus of Kash name in her graphics) but no clean standalone file could be pulled with this run's tools — logo set null per the NO CREATED LOGOS rule; nav is the business name in text (Bodoni Moda). No logo was generated or invented.",
+      "real photos: none pulled this run — Facebook image files were not downloadable via this run's tools, so the full image set is AI-generated thematic imagery in her documented world (gold-cap bottles, black/pink/gold), realism-inspected image by image. Generated images are brand-world imagery, not photos of her actual products.",
+      "social: Instagram @kash.odeur / @Kash.Odeur is verified across her own posts and business card — used. Her Facebook presence is the LuxuryByKash page under her own name, but no canonical facebook.com/<name> URL was verified — Facebook left out rather than guessed. Her store kashodeur.bigcartel.com is linked in the bespoke ordering section copy, not as a social field.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep, WebP/JPG q80–84) per prior runs; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element this run — still-image version shipped per pipeline step 6, gap recorded.",
+      "rating / reviewCount / reviews: none verified — hidden (no invented reviews)."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Great Vibes",
+        "body": "Montserrat",
+        "display": "Bodoni Moda"
+      },
+      "identified": "Her graphics set the brand name under a gold crown in bold high-impact display type over black, with hot-pink and gold accents; her business card uses clean caps for 'HAUS OF KASH LUXURY FRAGRANCE & BEAUTY' and a script-flavoured tagline line ('Luxury fragrances made to be remembered'). No published digital font found.",
+      "why": "Bodoni Moda is the library's fashion Didone ('fashion didone — upscale, editorial') — the deliberate match for a luxury fragrance brand's high-contrast editorial register. Montserrat body = the clean geometric caps feel of her card/graphics text. Great Vibes accent carries the script flavour of her card's tagline for the *words*. This exact triple is used by NO other mock: Eclipse pairs Bodoni with Jost body + Bodoni accent; Mugsy's uses Playfair/Nunito/Instrument Serif; Rico's uses Cormorant/Manrope/Playfair. Set EXPLICITLY, never inherited."
+    }
+  },
+  "about": "Kash.Odeur — the Haus of Kash — is Cierra Joyel's fragrance house for luxury-inspired scents without the luxury price tag. Six years in, her roll-ons and sprays come in five scent families — Powdery, Date Night, Floral, Masculine and Sweet — with roll-ons at $3 and sprays at $10, long-lasting premium-quality fragrance oils you can wear every day. Shop the store, grab the clearance shelf before it's gone, and get free delivery on orders $50 and up.",
+  "address": null,
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Roll-ons $3 · Sprays $10",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Kash.Odeur · Online store · Pickup & next-day delivery",
+    "cardTitle": "Ask About A Scent",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Scent family",
+      "placeholder": "Powdery, Date Night, Floral, Masculine, Sweet…"
+    },
+    "eyebrow": "Order Kash.Odeur",
+    "footnote": null,
+    "notesField": {
+      "label": "What are you looking for?",
+      "placeholder": "A scent you love, a gift, a bundle — tell Kash here…"
+    },
+    "slots": null,
+    "submitLabel": "Send This Request",
+    "text": "Tell Kash what you're hunting for — or shop the full store at kashodeur.bigcartel.com. Orders are confirmed with you directly; Cash App, Apple Pay and Zelle accepted.",
+    "title": [
+      "Find Your",
+      "Scent"
+    ]
+  },
+  "businessName": "Kash.Odeur",
+  "ctaBand": {
+    "bookLabel": "Ask About A Scent ↓",
+    "callLabel": null,
+    "kicker": "Roll-ons $3 · Sprays $10 · Free delivery $50+",
+    "title": [
+      "Luxury Smell.",
+      "*Tiny Price.*"
+    ]
+  },
+  "ctaText": "Shop Scents",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "hausofkash@gmail.com",
+  "fonts": {
+    "accent": "Great Vibes",
+    "body": "Montserrat",
+    "display": "Bodoni Moda"
+  },
+  "footer": {
+    "about": "Kash.Odeur (Haus of Kash) — luxury-inspired roll-ons and sprays by Cierra Joyel. Roll-ons $3, sprays $10, free delivery on orders $50+. Shop at kashodeur.bigcartel.com.",
+    "button": {
+      "label": "Ask About A Scent",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Smell good. Feel confident.",
+    "title": "Your next signature scent is $3 away."
+  },
+  "gallery": {
+    "eyebrow": "Kash.Odeur",
+    "images": [
+      {
+        "alt": "Gold-cap spray bottles and roll-ons on black gloss with hot pink silk and gold sparkle",
+        "src": "generated/kash-odeur-hero.webp"
+      },
+      {
+        "alt": "Clear roll-on bottles with gold caps on black marble with hot pink rose petals",
+        "src": "generated/kash-odeur-gen-1.jpg"
+      },
+      {
+        "alt": "A gold-cap spray bottle against a pink sunset — the Date Night mood",
+        "src": "generated/kash-odeur-gen-2.jpg"
+      },
+      {
+        "alt": "A gold-cap spray bottle beside pink peonies and white ranunculus",
+        "src": "generated/kash-odeur-gen-3.jpg"
+      },
+      {
+        "alt": "A black and gold cologne bottle on wet slate with a wisp of smoke — the Masculine mood",
+        "src": "generated/kash-odeur-gen-4.jpg"
+      },
+      {
+        "alt": "Golden sweet sprays with vanilla pods, caramel and pink macarons",
+        "src": "generated/kash-odeur-gen-5.jpg"
+      },
+      {
+        "alt": "Pastel roll-on and spray trays on a black pop-up table with hot pink cloth",
+        "src": "generated/kash-odeur-gen-6.jpg"
+      }
+    ],
+    "text": "Gold caps, black and hot pink, five scent families — the Kash.Odeur world, from the pop-up table to your everyday rotation.",
+    "title": "The Haus Of Kash."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/kash-odeur-hero.webp",
+      "mobile": "generated/kash-odeur-hero.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Kash.Odeur · Haus of Kash · Luxury-Inspired Fragrance",
+    "headline": [
+      "Luxury Scents,",
+      "*Kash Prices.*"
+    ],
+    "primaryCta": {
+      "label": "Shop The Scents",
+      "target": "services"
+    },
+    "scrollCue": "See The Families",
+    "secondaryCta": {
+      "label": "Ask About A Scent",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Roll-ons, from",
+        "value": "$3"
+      },
+      {
+        "label": "Sprays, every family",
+        "value": "$10"
+      },
+      {
+        "label": "Of Haus of Kash",
+        "value": "6 yrs"
+      }
+    ],
+    "subheadline": "Luxury-inspired perfume and cologne roll-ons and sprays by Cierra Joyel — five scent families, long-lasting premium quality, and free delivery on orders $50 and up.",
+    "tagline": "Powdery · Date Night · Floral · Masculine · Sweet"
+  },
+  "hours": "Shop online anytime — pickup & next-day delivery by arrangement",
+  "lead": {
+    "askQuote": "I need somebody to revamp my website",
+    "askType": "direct",
+    "askerName": "Cierra Joyel",
+    "notes": "Facebook Nov 29, 2026: Cierra Joyel asked for somebody to revamp her website for her Kash.Odeur site; 162 comments at hunt time. Tone: confident, mock-led. Hunt log #212.",
+    "platform": "Facebook",
+    "postDate": "2026-11-29",
+    "sourcePostUrl": "https://facebook.com/100014886394318/posts/pfbid02GphSVeLBCY6eHtrCrhAGCdBZimnboBgbqBrirFfaTtXRNdnQ9n5grDpUgpzRkyakl",
+    "tier": 1
+  },
+  "logo": null,
+  "model3d": "perfume-bottle",
+  "model3dTrade": "beauty/fragrance boutique — perfume bottle (exact trade match in assets-3d)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Scents",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "How Ordering Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About A Scent",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "How Ordering Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Roll-ons $3 and sprays $10 in every scent family",
+      "Free delivery / shipping on orders $50 and up",
+      "Pickup and next-day delivery options",
+      "Cash App, Apple Pay and Zelle accepted"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Start at the store — kashodeur.bigcartel.com — and pick your family: Powdery, Date Night, Floral, Masculine or Sweet. Every family comes as a $3 roll-on or a $10 spray.",
+        "icon": "shopping-bag",
+        "title": "Pick Your Family"
+      },
+      {
+        "body": "Roll-ons are the everyday carry — small, gold-capped and made to live in your bag. Sprays are the full statement. On a budget run? The Scent Clearance shelf starts at $1.50 and the Last Chance Collection is $7 while it lasts.",
+        "icon": "sparkles",
+        "title": "Roll-On Or Spray"
+      },
+      {
+        "body": "Pay by Cash App, Apple Pay or Zelle. Orders $50 and up get free delivery/shipping, and pickup and next-day delivery are on the table — Kash confirms every order with you directly.",
+        "icon": "truck",
+        "title": "Pay & Get It Fast"
+      }
+    ],
+    "text": "Kash.Odeur started as Haus of Kash — six years of luxury-inspired fragrance oils, sold straight from Cierra to her customers. The promise never changed: smell like money, spend like Kash. This is exactly how an order works today.",
+    "title": [
+      "Six Years Of",
+      "*Haus Of Kash.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Soft, clean and cosy — the powdery family in a $3 roll-on for every day or a $10 spray when you want it to linger.",
+      "icon": "sparkles",
+      "image": "generated/kash-odeur-gen-6.jpg",
+      "name": "Powdery",
+      "price": "$3 roll-on · $10 spray"
+    },
+    {
+      "blurb": "The after-dark family — richer, warmer, made to be remembered. Roll-on $3, spray $10.",
+      "icon": "heart",
+      "image": "generated/kash-odeur-gen-2.jpg",
+      "name": "Date Night",
+      "price": "$3 roll-on · $10 spray"
+    },
+    {
+      "blurb": "Blooms in a bottle — the floral family, fresh and pretty, as a $3 roll-on or a $10 spray.",
+      "icon": "sun",
+      "image": "generated/kash-odeur-gen-3.jpg",
+      "name": "Floral",
+      "price": "$3 roll-on · $10 spray"
+    },
+    {
+      "blurb": "The bold family — cologne-inspired depth for him, in a $3 roll-on or a $10 spray.",
+      "icon": "bolt",
+      "image": "generated/kash-odeur-gen-4.jpg",
+      "name": "Masculine",
+      "price": "$3 roll-on · $10 spray"
+    },
+    {
+      "blurb": "Vanilla-kissed and delicious — the sweet family, $3 as a roll-on and $10 as a spray.",
+      "icon": "cake",
+      "image": "generated/kash-odeur-gen-5.jpg",
+      "name": "Sweet",
+      "price": "$3 roll-on · $10 spray"
+    },
+    {
+      "blurb": "The Scent Clearance roll-ons at $1.50 and the Last Chance Collection at $7 — when they're gone, they're gone.",
+      "icon": "tag",
+      "image": "generated/kash-odeur-gen-1.jpg",
+      "name": "Clearance & Last Chance",
+      "price": "From $1.50"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Scent Families",
+    "featuredLabel": "Ask About A Scent →",
+    "text": "Five families, two ways to wear each — every roll-on is $3, every spray is $10, and the clearance shelf starts at $1.50.",
+    "title": "Pick Your Scent."
+  },
+  "slug": "kash-odeur",
+  "social": {
+    "instagram": "https://instagram.com/kash.odeur"
+  },
+  "theme": {
+    "dark": "#120A0E",
+    "primary": "#C21875"
+  },
+  "town": "Online",
+  "trade": "Fragrance brand — perfume & cologne roll-ons and sprays",
+  "vibe": "editorial"
+}
