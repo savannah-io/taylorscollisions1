@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "slug": "ron-millers-auto-detailing",
+ "businessName": "Ron Miller's Auto Detailing",
+ "trade": "Auto detailing",
+ "town": "Lake Oswego, OR",
+ "vibe": "bold",
+ "theme": {
+  "primary": "#0383C6",
+  "dark": "#032540"
+ },
+ "fonts": {
+  "display": "Archivo Black",
+  "body": "Figtree",
+  "accent": false
+ },
+ "logo": {
+  "src": "generated/ron-millers-auto-detailing-logo.png",
+  "alt": "Ron Miller's Auto Detailing"
+ },
+ "phone": null,
+ "email": null,
+ "address": "Serving the West Side of the Portland metro \u2014 Lake Oswego & surrounding cities",
+ "hours": "By appointment \u2014 message Ron on Facebook to book your detail",
+ "about": "Ron Miller's Auto Detailing is Ron Miller's own detailing service for the West Side of the Portland metro. A Lake Oswego resident for several decades and a native Oregonian, Ron launched the service in 2025 and built it the old-fashioned way \u2014 word of mouth. His promise, in his own words on his Page, is exceptional service with a personal touch: whether you're prepping for a weekend getaway, protecting your car's resale value, or keeping a pristine vehicle image, he'll bring the shine back to your ride.",
+ "ctaText": "Book A Detail",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "West Side Portland Metro",
+  "showAddress": true
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "Ron's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book A Detail",
+  "target": "schedule"
+ },
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/ron-millers-auto-detailing-hero.webp",
+   "mobile": "generated/ron-millers-auto-detailing-hero.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Lake Oswego, OR \u00b7 West Side Portland Metro",
+  "headline": [
+   "Bring The *Shine*",
+   "Back."
+  ],
+  "tagline": "Full Details \u00b7 Interiors \u00b7 Paint Correction \u00b7 Ceramic Protection",
+  "subheadline": "Ron Miller's Auto Detailing serves the West Side of the Portland metro \u2014 exceptional detailing with a personal touch, from a Lake Oswego native who built his business on word of mouth.",
+  "primaryCta": {
+   "label": "Book A Detail",
+   "target": "schedule"
+  },
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "value": "2025",
+    "label": "Launched in Lake Oswego"
+   },
+   {
+    "value": "West Side",
+    "label": "Portland metro & surrounding cities"
+   },
+   {
+    "value": "Personal",
+    "label": "One owner-detailer, every car"
+   }
+  ],
+  "scrollCue": "See The Services"
+ },
+ "ctaBand": {
+  "kicker": "Cars \u00b7 Trucks \u00b7 SUVs \u00b7 Weekend Cars",
+  "title": [
+   "Your Ride,",
+   "*Shining.*"
+  ],
+  "callLabel": null,
+  "bookLabel": "Book A Detail \u2193"
+ },
+ "process": {
+  "eyebrow": "Ron's Story",
+  "title": [
+   "Local Hands.",
+   "Word Of Mouth."
+  ],
+  "text": "Ron started his detailing service in 2025 on the West Side of the Portland metro, and said it plainly in his launch post: in this business, word of mouth is the best advertisement \u2014 for a startup and for an established service alike. So he asked his friends, family and fellow automotive enthusiasts to spread the word, and set out to earn every referral.",
+  "steps": [
+   {
+    "icon": "map-pin",
+    "title": "Native Oregonian",
+    "body": "Ron has lived in Lake Oswego for several decades and is a native of Oregon \u2014 this is his home turf, and his customers are his neighbours."
+   },
+   {
+    "icon": "chat",
+    "title": "Built On Word Of Mouth",
+    "body": "No big ad machine behind this shop. Ron's launch post asked his own network to get the word out to friends, family and automotive enthusiasts \u2014 and that's still how the work comes in."
+   },
+   {
+    "icon": "heart",
+    "title": "A Personal Touch",
+    "body": "His Page says it directly: exceptional service with a personal touch. Weekend getaways, resale value, or a pristine daily image \u2014 every car gets the same care."
+   }
+  ],
+  "numbersTitle": null,
+  "numbers": [],
+  "promisesTitle": "What you can expect",
+  "promises": [
+   "An owner-detailer who does the work himself",
+   "Service across the West Side Portland metro & surrounding cities",
+   "Care for resale value and daily-driver pride alike",
+   "Booking direct with Ron \u2014 no middleman"
+  ]
+ },
+ "booking": {
+  "eyebrow": "Book A Detail",
+  "title": [
+   "Book Your",
+   "Detail"
+  ],
+  "text": "Tell Ron what you drive and what it needs \u2014 he'll confirm your slot directly.",
+  "cardTitle": "Request A Detail",
+  "cardSubtitle": "West Side Portland Metro \u00b7 Lake Oswego, OR",
+  "closedDays": [],
+  "closedNote": null,
+  "slots": null,
+  "extraField": {
+   "label": "Vehicle",
+   "placeholder": "Year, make & model\u2026"
+  },
+  "notesField": {
+   "label": "What does it need?",
+   "placeholder": "Full detail, interior reset, paint correction\u2026"
+  },
+  "submitLabel": "Request This Detail",
+  "footnote": null
+ },
+ "guarantee": null,
+ "servicesSection": {
+  "eyebrow": "The Services",
+  "title": "Detail Menu.",
+  "text": "From a full inside-and-out detail to paint correction and ceramic protection \u2014 the menu this concept site proposes for Ron's service. (His published menu wasn't posted yet \u2014 see the gaps note in the build record.)",
+  "featuredLabel": "Book The Full Detail \u2192",
+  "button": null
+ },
+ "services": [
+  {
+   "name": "Full Detail",
+   "icon": "sparkles",
+   "blurb": "The complete reset, inside and out \u2014 hand wash and foam bath, wheels and tires, glass, and a full interior deep clean until the car feels new again.",
+   "image": "generated/ron-millers-auto-detailing-gen-4.jpg"
+  },
+  {
+   "name": "Interior Detail",
+   "icon": "hand-thumb-up",
+   "blurb": "Vacuum and extraction, every nook and cranny wiped down, leather and trim cleaned and conditioned, glass crystal clear \u2014 the cabin brought back properly.",
+   "image": "generated/ron-millers-auto-detailing-gen-1.jpg"
+  },
+  {
+   "name": "Exterior Wash & Shine",
+   "icon": "sun",
+   "blurb": "Foam pre-soak, careful hand wash, wheels, tires and trim dressed, and a finish that stands up to Oregon rain.",
+   "image": "generated/ron-millers-auto-detailing-hero.webp"
+  },
+  {
+   "name": "Paint Correction",
+   "icon": "paint-brush",
+   "blurb": "Machine polishing that chases down swirls, haze and wash marks \u2014 one panel at a time until the paint reads mirror-clear under the light.",
+   "image": "generated/ron-millers-auto-detailing-gen-2.jpg"
+  },
+  {
+   "name": "Ceramic Protection",
+   "icon": "shield-check",
+   "blurb": "Long-lasting paint protection so water beads and sheets off and the shine Ron leaves behind stays there \u2014 protection for resale value and daily pride alike.",
+   "image": "generated/ron-millers-auto-detailing-gen-3.jpg"
+  },
+  {
+   "name": "Wheels, Tires & Trim",
+   "icon": "cog",
+   "blurb": "The finishing touches that make a detail read finished: deep-cleaned wheels, dressed tires, and trim brought back to black."
+  }
+ ],
+ "gallery": {
+  "eyebrow": "Ron Miller's Auto Detailing",
+  "title": "The Work.",
+  "text": "The shine, up close \u2014 foam baths, interiors brought back, paint under the correction light, and protection beading up the way it should. (Concept imagery for this mock \u2014 Ron's own job photos drop in here on the live site.)",
+  "images": [
+   {
+    "src": "generated/ron-millers-auto-detailing-hero.webp",
+    "alt": "Deep-blue coupe under a thick foam bath during a detail \u2014 Ron Miller's Auto Detailing concept imagery"
+   },
+   {
+    "src": "generated/ron-millers-auto-detailing-gen-1.jpg",
+    "alt": "Interior detail in progress \u2014 gloved hands wiping down a leather dash"
+   },
+   {
+    "src": "generated/ron-millers-auto-detailing-gen-2.jpg",
+    "alt": "Paint correction \u2014 a dual-action polisher working a dark panel under an inspection light"
+   },
+   {
+    "src": "generated/ron-millers-auto-detailing-gen-3.jpg",
+    "alt": "Water beading on protected paint at golden hour"
+   },
+   {
+    "src": "generated/ron-millers-auto-detailing-gen-4.jpg",
+    "alt": "A freshly detailed SUV on a wet Lake Oswego driveway at dusk, evergreens behind"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviewsSource": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "title": null,
+  "text": null,
+  "button": null
+ },
+ "footer": {
+  "kicker": "Ready when you are",
+  "title": "Let's bring the shine back.",
+  "button": {
+   "label": "Book A Detail",
+   "target": "schedule"
+  },
+  "about": "Auto detailing for the West Side Portland metro \u2014 Lake Oswego & surrounding cities. Launched 2025, built on word of mouth.",
+  "extraLink": null
+ },
+ "social": {
+  "instagram": null,
+  "facebook": "https://facebook.com/RonMillersAutoDetailing"
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "effects": {
+  "particles": true,
+  "waves": true,
+  "smoothScroll": true,
+  "grain": true,
+  "cursorHalo": true,
+  "cursor": null
+ },
+ "model3d": "auto-sedan",
+ "model3dTrade": "auto detailing \u2014 sedan",
+ "lead": {
+  "askQuote": "Paraphrased from his post: he asked for individuals with website and marketing skills to build a website for his automotive detailing service, and thanked respondents (verbatim text held in the hunt log / post read, not reproduced here).",
+  "askType": "direct",
+  "askerHandle": "@cassanovablacklab",
+  "askerName": "Ron Miller",
+  "contactMethod": "Facebook \u2014 his personal profile post / his business Page @RonMillersAutoDetailing",
+  "platform": "Facebook",
+  "postDate": "2026-04-04",
+  "sourcePostUrl": "https://facebook.com/100007650348314/posts/pfbid0dt71pGYfgJqVQ72WLNPsorpWdwic8X6PXq8TBn1fZH59fSJrCuKDYSDLAwGVAXEKl/",
+  "tier": 1
+ },
+ "_meta": {
+  "builtFrom": [
+   "Lead #142 (hourly hunt log): Ron Miller, Facebook, Apr 4, 2026 \u2014 website + marketing help for an automotive detailing service, 9 comments; post read via facebook-cli (post_id 4225213397743630, owner_id 100007650348314, @cassanovablacklab) + comments read (sellers pitching; no business facts in comments).",
+   "IDENTITY VERIFICATION: the same owner's launch post (Jul 28, 2025, post_id 3988234314774874, same owner_id) announces his automotive detailing service on the West Side of the Portland metro, says he is a Lake Oswego resident of several decades and a native Oregonian, and embeds a Facebook share link that facebook-cli link-sharing decode-url resolves to https://www.facebook.com/RonMillersAutoDetailing \u2014 tying the asker to the business Page 'Ron Miller's Auto Detailing' (110 followers).",
+   "Business Page via hatch-zeitgeist on its logo post (Aug 22, 2025): author_bio \u2014 service for weekend-getaway prep, resale value and pristine vehicle image, 'exceptional service with a personal touch', 'bring the shine back to your ride' (themes paraphrased into copy, not reproduced verbatim).",
+   "His REAL logo pulled from that same Page post's image (917\u00d7480): metallic silver swoosh banner, blue coupe outline with sparkles, 'RON MILLER'S / AUTO DETAILING' in bold italic blue-gradient caps with black/white outline."
+  ],
+  "fonts": {
+   "identified": "His real logo lettering: 'RON MILLER'S' in very heavy italic all-caps sans with a blue gradient fill and black/white outline, over 'AUTO DETAILING' in the same style smaller; the swoosh banner and coupe outline are blue/silver. No other published brand typography found (no website; Page graphics are the logo itself).",
+   "chosen": {
+    "display": "Archivo Black",
+    "body": "Figtree",
+    "accent": false
+   },
+   "why": "Archivo Black is the library's wide heavy caps face \u2014 the closest match to the logo's heavy italic caps weight (the library has no italic heavy sans; the logo image itself carries the italic character in the nav). Figtree is a warm, friendly body face not used by any other mock in the review set. Accent false mirrors the bold vibe (no serif italic anywhere near this brand). Set EXPLICITLY. Distinct from CarWasHero (DM Serif/Barlow), Copper Comb (Anton/Archivo) and Custom Marine (Fredoka/Barlow)."
+  },
+  "colors": {
+   "primary": "#0383C6",
+   "dark": "#032540",
+   "source": "Own palette set in JSON: primary #0383C6 = median of the saturated-blue lettering pixels sampled from his real logo file (RGB 3,131,198); dark #032540 = deep navy shade of the logo's own blue-gradient family (band blues sampled to #00529A at the 10th percentile, deepened to a controlled ground after mocks:check flagged #04345E as auto-deepened). Silver median #C1C3C5 recorded as the supporting tone."
+  },
+  "buildLog": [
+   {
+    "stage": "build start",
+    "at": "2026-11-30T22:49-05:00"
+   },
+   {
+    "stage": "research (hunt log #142; facebook-cli post + comments read; identity verified via his Jul 2025 launch post + share-link decode to his business Page; Page bio + real logo pulled via hatch-zeitgeist; profile/timeline reads 403 non-friend \u2014 recorded)",
+    "at": "2026-11-30T22:49-05:00 \u2192 22:53-05:00"
+   },
+   {
+    "stage": "assets (real logo hand-matted locally \u2014 border-connected white flood key + un-premultiply + QA composites; hero + 4 thematic stills generated photorealistic and realism-inspected, all passed first generation; PIL prep max 1400w JPG q84 / hero WebP)",
+    "at": "2026-11-30T22:53-05:00 \u2192 22:58-05:00"
+   },
+   {
+    "stage": "JSON written (rich Eclipse schema)",
+    "at": "2026-11-30T22:58-05:00"
+   }
+  ],
+  "fieldGaps": [
+   "phone: not published on his Page, posts or anywhere found \u2014 null. The factory validator hides placeholder numbers by design, so the contact block is carried by the service-area line, the hours line, the Facebook Page link and the booking form. PLACEHOLDER-SWAP REQUIRED before any send.",
+   "email: not published anywhere found \u2014 null (same contact-block treatment as phone).",
+   "address: no premises address published \u2014 the address line is a descriptive placeholder taken from his own launch post ('Serving the West Side of the Portland metro \u2014 Lake Oswego & surrounding cities'), not a premises address.",
+   "hours: PLACEHOLDER line ('By appointment \u2014 message Ron on Facebook to book your detail') \u2014 no hours published anywhere found.",
+   "services/prices: Ron has published NO menu or prices anywhere found (Page, posts, web search). The six services on this mock are a proposed concept menu in standard detailing categories, with NO prices anywhere; the services section text says so on the page. Confirm his real menu before any send.",
+   "photos: his Page's only pullable images are his logo and a 200px profile photo (a wheel close-up with his name \u2014 a personal-profile-style graphic, not used as a site photo). All site imagery is therefore AI-GENERATED and realism-inspected (hero + 4 stills), and the gallery text says so on the page; swap in his real job photos on the live site.",
+   "logo: his real logo is a 917\u00d7480 JPEG banner (the largest version his Page serves). It was hand-matted locally (border-connected white flood key, soft edge, un-premultiply, faint-alpha kill) and QA'd composited on white, navy, mid-tone and site blue plus a 3x lettering-junction zoom \u2014 clean, no box/halo/fringe. Source resolution is the ceiling: at nav size it is sharp; a vector/original file from Ron would raise it further.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run \u2014 finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+   "Facebook profile/timeline reads return 403 (connector reads friends only) \u2014 research worked from his public posts via facebook-cli post read, hatch-zeitgeist and public web search instead.",
+   "rating / reviewCount / reviews: none verified \u2014 hidden.",
+   "motion: no video/GIF element \u2014 the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+  ]
+ }
+}
