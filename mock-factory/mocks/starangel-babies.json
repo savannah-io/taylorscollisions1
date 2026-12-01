@@ -25,17 +25,28 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly in JSON sampled from their wordmark/flyer treatment (was 'blush' preset). Logo audited: RECREATION of their real flyer name treatment (pink script + purple serif caps) — kept. Fonts kept: Cormorant Garamond is their recorded flyer match; the collision was Eclipse's unmatched default, which has been re-matched to Bodoni Moda."
+      },
+      {
+        "at": "2026-11-30T22:10-05:00 → 22:20-05:00",
+        "stage": "REDO #7 research: re-read their Instagram (@starangelbabies, 84 posts) via the connector + zeitgeist thumbnails — all 40 recent posts viewed. FOUND their current real logo (the @starangelbabies profile artwork: black script 'Star Angel Babies', yellow star, pale wings, rainbow — the same black-script/star treatment their current flyers carry), their published email on their own Mothers in the Word flyers, and a compliant set of their real photos (items/venue/drive shots; no identifiable children's faces — see fieldGaps)."
+      },
+      {
+        "at": "2026-11-30T22:20-05:00 → 22:33-05:00",
+        "stage": "REDO #7 assets: FOUND real logo hand-matted locally (white-key matte per Round 2 recipe, star interior restored by segmentation, QA composites on white/dark/mid/cream + junction zoom — clean); image set rebuilt from their real photos (hero = their real donation-spread photo, IG post DSFqfRPDZbN; services/gallery from their own posts + two of their own flyers); generated hero + 4 generated stills retired and deleted."
+      },
+      {
+        "at": "2026-11-30T22:33-05:00",
+        "stage": "REDO #7 JSON written (real images in every slot, found logo with withName, palette re-sampled from their found graphics, email filled from their flyer)"
       }
     ],
     "builtFrom": "Lead #206 (hunt log): Facebook Jun 27, 2026 — StarAngel Babies Foundation seeking a volunteer website designer (domain via Canva, no funds). Facts verified from the foundation's own public posts/flyers: founder Trina Johnson, public phone (661) 703-0089, tagline 'Serving Families. Sharing Hope. Showing Love.', 15–20 family requests/week, diapers/wipes/formula most needed, Mothers in the Word Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306, new Collection & Distribution Center. CAVEAT: volunteer-only ask — terms are Ju's call.",
     "fieldGaps": [
       "address: the Collection & Distribution Center's own street address is not published in the posts reviewed — the address line is a descriptive placeholder ('Collection & Distribution Center — Bakersfield, CA · Bible study Fridays 10 AM at 1520 Niles Street'), not a premises address. 1520 Niles Street is their published Bible-study meeting location.",
       "hours: PLACEHOLDER line ('By appointment — text Trina to arrange a visit or a donation drop-off') — the center publishes no regular open hours; the Friday 10 AM Bible study is a real published time.",
-      "email: none publicly published — null.",
       "prices: none — a nonprofit; services carry no prices (never invented).",
-      "logo: no clean standalone logo file pullable (their logo lives on flyers with the tagline). A wordmark was created in their own style — pink script name, purple FOUNDATION caps, bright gold angel wing — hand-matted locally per the Round 2 recipe and QA'd on white, dark and blush: no box, halo or fringe; wing intact; spelling verified. On a blush-pink surface the pink script is low-contrast by design (it is their colour); it reads fully on the site's cream/dark surfaces.",
+      "logo: RESOLVED in REDO #7 — their real current logo was FOUND (the @starangelbabies Instagram profile artwork, 879×879: black script 'Star Angel Babies', yellow star, pale angel wings, rainbow swoosh — the same black-script/star treatment their current flyers carry). The earlier generated recreation (pink script + purple caps, matched to an older flyer treatment) was retired. The found artwork's script runs off the square canvas edges by design (it is drawn oversized for the circular profile crop), so the logo ships with withName: the name also renders in text beside it. Hand-matted locally (white-key matte, star interior restored by segmentation); QA composites on white/dark/mid-tone/cream + junction zoom clean — no box, halo or fringe.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.",
-      "real photos: their Facebook/Instagram photos are personal/client photos — NOT used per the no-personal-photo rule. The image set is generated, photorealistic, realism-inspected.",
+      "real photos: USED as of REDO #7, selected under the personal-photo rule — no identifiable children's faces anywhere in the set. Chosen: items/venue/drive photos (donation spread, stacked donation bags, the Center hallway, a night delivery with the volunteer's face covered by her clipboard, Trina cropped out of the hero at the neck) plus two of the foundation's own published flyers (Donations, Volunteer slots). Rejected: their selfies and face-in-focus photos of unidentified women/children. The generated hero + 4 generated stills from the first build were retired and deleted.",
       "motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.",
       "rating / reviewCount / reviews: none verified — hidden (no invented reviews)."
     ],
@@ -45,13 +56,13 @@
         "body": "Nunito",
         "display": "Cormorant Garamond"
       },
-      "identified": "Their flyers use a soft pink script for the name with purple serif capitals and pink floral corners on cream grounds; tagline in caps.",
-      "why": "Cormorant Garamond is the factory library's closest refined serif to their purple-caps flyer lettering and is visibly distinct from every other mock in the review set (Logan Fraunces, Tasties Playfair, Mugsy's Righteous, Local Market Montserrat, CarWasHero DM Serif, Lucky Break Anton). Nunito's rounded softness fits a babies ministry. The script character of their branding is carried by the logo image. Set EXPLICITLY in the JSON per Role 1.5."
+      "identified": "Their current branding (verified REDO #7 from their Instagram): the logo is a black brush script with a yellow star; their recurring Mothers in the Word flyers set elegant high-contrast serif headlines ('Mothers in the Word') with pink floral corners on cream grounds; their Center graphics use purple headers with clean caps.",
+      "why": "Cormorant Garamond is the factory library's closest refined serif to their flyers' serif headline lettering and is visibly distinct from every other mock in the review set (Logan Fraunces, Tasties Yellowtail, Local Market Montserrat, CarWasHero DM Serif, Lucky Break Pacifico, Mystica Great Vibes; Eclipse moved to Bodoni Moda, so no Cormorant collision remains). Nunito's rounded softness fits a babies ministry. The script character of their branding is carried by their real logo image itself. Set EXPLICITLY in the JSON per Role 1.5."
     },
     "colors": {
-      "primary": "#C48BEA",
-      "dark": "#2A1538",
-      "source": "Sampled from their recreated wordmark file (generated/starangel-babies-logo.png — recreated from their own flyers' name treatment): primary #C48BEA = median of the saturated purple serif-cap pixels; their pink script samples pastel (#F6C5D8 mean) and is on record as the supporting tone. Dark #2A1538 = deep violet pairing ground derived from the caps purple. Replaces the generic 'blush' preset #BF6F86."
+      "primary": "#AD3A65",
+      "dark": "#56356E",
+      "source": "Re-sampled in REDO #7 from their FOUND graphics (the previous values were sampled from the retired recreation): primary #AD3A65 = the raspberry-mauve of the 'EVERY FRIDAY at 10 AM' pill on their recurring Mothers in the Word flyer (their most-repeated graphic, IG post DfpfuJ9GG3x — modal sampled value #AD3A65); dark #342042 = their own 'StarAngel Babies CENTER' header purple #56356E (IG post DfioW4PmJag — dominant sampled value), deepened ×0.6 for the dark ground so white text stays readable (the factory checker deepens it automatically otherwise — set explicitly here to control it exactly, recorded as a derivation of their sampled colour). Supporting tone on record: the logo's star yellow. Both values come from their own published brand graphics, set explicitly in the JSON."
     }
   },
   "about": "StarAngel Babies Foundation is a faith-based ministry in Bakersfield serving families with babies — with compassion, dignity, hope, and the love of Jesus Christ. Through its Collection & Distribution Center, community events and referrals, the foundation meets about 15 to 20 family requests every week, led by Founder & Executive Director Trina Johnson.",
@@ -103,7 +114,7 @@
     "smoothScroll": true,
     "waves": true
   },
-  "email": null,
+  "email": "starangelbabiesfoundation@gmail.com",
   "fonts": {
     "accent": "Cormorant Garamond",
     "body": "Nunito",
@@ -123,24 +134,24 @@
     "eyebrow": "StarAngel Babies Foundation",
     "images": [
       {
-        "alt": "Shelves of folded baby clothes, diapers and wipes at the Collection & Distribution Center",
-        "src": "generated/starangel-babies-hero.webp"
+        "alt": "A wall of donated diapers, wipes and baby essentials ready for families at the Collection & Distribution Center — the foundation's own photo",
+        "src": "generated/starangel-babies-hero.jpg"
       },
       {
-        "alt": "Folded baby clothes, diapers and wipes arranged on a distribution table",
-        "src": "generated/starangel-babies-gen-1.jpg"
+        "alt": "Bags of donated baby essentials stacked and ready at the Center — the foundation's own photo",
+        "src": "generated/starangel-babies-photo-1.jpg"
       },
       {
-        "alt": "An open Bible, coffee and pink flowers on the Mothers in the Word study table",
-        "src": "generated/starangel-babies-gen-2.jpg"
+        "alt": "The Mothers in the Word Bible study table — Bibles, notebooks and coffee at the Friday gathering — the foundation's own photo",
+        "src": "generated/starangel-babies-photo-3.jpg"
       },
       {
-        "alt": "Donation boxes of diapers, formula and baby clothes being organized at the Center",
-        "src": "generated/starangel-babies-gen-3.jpg"
+        "alt": "Baby clothing, strollers and gear lined up along the Center hallway for families — the foundation's own photo",
+        "src": "generated/starangel-babies-photo-2.jpg"
       },
       {
-        "alt": "A welcome basket of baby essentials with a teddy bear for a new mother",
-        "src": "generated/starangel-babies-gen-4.jpg"
+        "alt": "A nighttime delivery — a bag of essentials carried to a family, the volunteer's face turned away — the foundation's own photo",
+        "src": "generated/starangel-babies-photo-4.jpg"
       }
     ],
     "text": "Inside the Collection & Distribution Center — shelves of essentials, tables of folded baby clothes, and a Friday-morning Bible study around the table.",
@@ -150,8 +161,8 @@
   "headline": "Serving families. Sharing hope. Showing love.",
   "hero": {
     "background": {
-      "desktop": "generated/starangel-babies-hero.webp",
-      "mobile": "generated/starangel-babies-hero.webp",
+      "desktop": "generated/starangel-babies-hero.jpg",
+      "mobile": "generated/starangel-babies-hero.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -197,7 +208,11 @@
     "sourcePostUrl": "https://facebook.com/61563844864274/posts/pfbid0hLqGr1PXroeE1ZTaJy31HNjjMMEoYdcuj8kWeEMkSCqhnk8Bj7y7MUVyW39rgpmVl/",
     "tier": 1
   },
-  "logo": "generated/starangel-babies-logo.png",
+  "logo": {
+    "src": "generated/starangel-babies-logo.png",
+    "alt": "StarAngel Babies Foundation",
+    "withName": true
+  },
   "model3d": "teddy-bear",
   "model3dTrade": "family/childcare",
   "nav": [
@@ -279,37 +294,37 @@
     {
       "blurb": "Diapers, baby wipes and infant formula — the three most-needed items, ready for families through the Collection & Distribution Center.",
       "icon": "gift",
-      "image": "generated/starangel-babies-gen-1.jpg",
+      "image": "generated/starangel-babies-photo-1.jpg",
       "name": "Baby Essentials"
     },
     {
       "blurb": "Gently gathered baby clothing and supplies, sorted with care and given freely to families who need them.",
       "icon": "shopping-bag",
-      "image": "generated/starangel-babies-gen-4.jpg",
+      "image": "generated/starangel-babies-photo-2.jpg",
       "name": "Baby Clothing & Supplies"
     },
     {
       "blurb": "Every Friday at 10 AM at 1520 Niles Street, Bakersfield — all women welcome for faith, fellowship and a warm welcome. Water, coffee and tea freely offered; just text Trina to RSVP.",
       "icon": "heart",
-      "image": "generated/starangel-babies-gen-2.jpg",
+      "image": "generated/starangel-babies-photo-3.jpg",
       "name": "Mothers in the Word Bible Study"
     },
     {
       "blurb": "Families are served through community events and referrals — reach out and the foundation will connect you to the help that fits.",
       "icon": "user-group",
-      "image": "generated/starangel-babies-gen-3.jpg",
+      "image": "generated/starangel-babies-photo-4.jpg",
       "name": "Client Services & Referrals"
     },
     {
       "blurb": "In-kind gifts of diapers, wipes, formula and baby clothing, and monetary donations, keep the shelves stocked for the next family.",
       "icon": "sparkles",
-      "image": null,
+      "image": "generated/starangel-babies-flyer-1.jpg",
       "name": "Donations"
     },
     {
       "blurb": "Volunteers and community partners power the Center — from sorting donations to serving at events. Come be part of it.",
       "icon": "hand-thumb-up",
-      "image": null,
+      "image": "generated/starangel-babies-flyer-2.jpg",
       "name": "Volunteer & Partner With Us"
     }
   ],
@@ -326,8 +341,8 @@
     "instagram": "https://www.instagram.com/starangelbabies/"
   },
   "theme": {
-    "primary": "#C48BEA",
-    "dark": "#2A1538"
+    "primary": "#AD3A65",
+    "dark": "#342042"
   },
   "town": "Bakersfield, CA",
   "trade": "Nonprofit Baby & Family Ministry",
