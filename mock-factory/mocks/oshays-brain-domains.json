@@ -1,0 +1,331 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-01T01:52-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-01T01:52-05:00 → 01:58-05:00",
+    "stage": "research (candidates #224 Ziomara Scott and #222 Jasmine Freeman checked first and rejected — no verifiable business tied to either asker; #221 verified: ask post + flyer read via facebook-cli/hatch-zeitgeist, identity chain closed via the asker's own FB bio + her Instagram @oshays_brain_domains + Scottish Parliament Official Report 23 Sep 2021 + Companies House SC622804; oshays.org home/what-we-do/brain-domains/drawing-and-talking/contact pages read for services, address, phones, hours, theme colours)"
+   },
+   {
+    "at": "2026-12-01T01:58-05:00 → 02:00-05:00",
+    "stage": "assets (REAL logo pulled from oshays.org and hand-matted locally — border-connected white flood key + lettering-zone counter keying + edge-band un-premultiply; QA composites on white/dark/mid/site-lilac + pixel zoom all pass; hero + 4 thematic stills generated photorealistic in their purple/gold palette and realism-inspected — gen-2 laptop composition regenerated once for a distorted lid, replacement passed; PIL prep hero WebP q86 1600w / stills JPG q84 1400w)"
+   },
+   {
+    "at": "2026-12-01T02:00-05:00",
+    "stage": "JSON written (rich Eclipse schema)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #221 (hourly hunt log): Maryelen McPhail, Facebook, Oct 9, 2026 — image-flyer ask 'LOOKING FOR SOMEONE TO HELP UPDATE MY WEBSITE — I ALREADY HAVE ALL THE TOOLS!…' with caption 'I am looking for a little help….'; post read via facebook-cli (post_id 2701409850302816, 4 comments, all seller pitches).",
+   "IDENTITY VERIFICATION: the asker's own Facebook bio (via hatch-zeitgeist on her post): 'Maryelen McPhail – FASD advocate, foster carer. Raising awareness, changing lives — The Oshays Way 💜', post location-tagged Ayr. Her Instagram @oshays_brain_domains is registered to 'Maryelen Mcphail' with bio 'Founder @ Oshay's Brain Domains' and links www.oshays.org. Scottish Parliament Official Report (23 Sep 2021): 'Oshay's was founded by Maryellen and Billy McPhail… an organisation in my constituency of Ayr that provides support, advice and guidance for parents and carers of children who are affected by FASD.' Companies House: OSHAY'S BRAIN DOMAIN'S CIC, SC622804 — the number printed under their own logo. Namesakes excluded: none found — the name, town and organisation match across every source.",
+   "Organisation facts: oshays.org (home + What We Do + Oshay's Brain Domains pages, crawled Dec 1, 2026): 'Oshay's Brain Domains CIC, is based in Ayr, Scotland… a community interest company dedicated to supporting individuals with neurodivergent conditions, particularly Fetal Alcohol Spectrum Disorder (FASD). Founded in February 2019 by Maryelen and Paula McPhail.' Services, assessment structure, training courses, support groups, therapies and contact centre all from those pages. Site header gives address (Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr), phones 01292 261094 / 07796135659, email info@oshays.org, hours Mon–Fri 10:00–16:00. Their Mind Mapping leaflet (oshays.org PDF): 'Oshay's Brain Domain CIC, known previously as Oshay's FASD, is a not-for-profit community interest company within South Ayrshire that was formed in 2019… support service for biological parents, foster carers, kinship adoptive parents, carers and step-parents across the whole of the UK'. FASD Success Show #105: Maryelen & Paula co-founders; the McPhails fostered 50+ children; centre classes include sensory, fussy eating, messy play. Scottish Parliament: their son Taylor, diagnosed with FASD as a baby, wrote a book at nine about an octopus called Oshay — the logo mascot."
+  ],
+  "colors": {
+   "dark": "#2E0A52",
+   "primary": "#7B1FA2",
+   "source": "Their OWN website theme: oshays.org's CSS sets heading colour #7b1fa2 and body text #4a148c, with theme accents #8f0789, yellows #efd94a/#fed13e and lilac #f1e4fa — the purple/gold of their logo (purple octopus, gold BRAIN DOMAINS CIC lettering). Primary #7B1FA2 is their exact heading purple; dark #2E0A52 is a deepened shade of the same purple family for the hero ground (the factory deepens #4A148C automatically — set explicitly here to control it). The pair matches no other mock."
+  },
+  "fieldGaps": [
+   "prices: Oshay's publishes no prices for the Mind Mapping Assessment, training or therapies anywhere found — no price fields are shown. Add real prices if the organisation supplies them.",
+   "address postcode: the current site header gives 'Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr' with no postcode — none is shown in the mock. An older Oshay's leaflet gives a previous address (Glenmuir Place, Ayr KA8 9RP), recorded as superseded and NOT used.",
+   "phone: 01292 261094 is the published landline (site header + tel: link) and is the mock's phone. Two mobiles are also published (07796135659 in the site header; 07752 150615 as a site tel: link and on Maryelen's volunteer flyer) — not shown; confirm which lines she wants public before any send.",
+   "photos: Oshay's public photos are personal/family and event photos of identifiable children and carers — NOT used per the no-personal-photos rule. All site imagery is AI-GENERATED concept imagery, realism-inspected, and the gallery text says so on the page; swap in cleared centre photos on the live site.",
+   "logo: their REAL logo, pulled from oshays.org and hand-matted locally (white ground keyed by border-connected flood fill; letter counters keyed; eyes preserved). The lockup's fine tagline line is small at nav size — the factory's original/mono surface logic applies. QA passed on white, dark, mid-tone and site lilac, plus a pixel zoom at the head/lettering junction.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
+   "rating / reviewCount / reviews: none verified — hidden.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Pacifico",
+    "body": "Nunito",
+    "display": "Fredoka"
+   },
+   "identified": "Their logo lettering ('Oshay's' wordmark) is a chunky rounded hand-style display face in purple, with rounded gold caps beneath; their flyers use the same rounded, friendly register throughout. Their website body text is a plain builder-site Roboto/Arial — not a brand choice, so the logo/flyer register governs.",
+   "why": "Fredoka is the factory library's heavy rounded bold — the direct match for the logo's chunky rounded lettering — set EXPLICITLY as display. The accent (the italic *Families Connect.* word) uses Pacifico, the library's casual hand-lettered script, echoing the hand-drawn register of their logo and flyers (Fredoka is not available as an accent font). Nunito is the library's round, soft body face, matching the warmth of their family-facing tone. The triple (Fredoka/Nunito/Pacifico) is distinct from every other mock: custom-marine pairs Fredoka with Barlow and no accent; loving-pawsabilities uses Comfortaa/Nunito; lucky-break-grill uses Pacifico as display with Lato body."
+  }
+ },
+ "about": "Oshay's Brain Domains CIC is a not-for-profit community interest company based in Ayr, Scotland, dedicated to supporting individuals with neurodivergent conditions — particularly Fetal Alcohol Spectrum Disorder (FASD). Founded in February 2019 by Maryelen and Paula McPhail, it offers a Mind Mapping Assessment, specialist training, support groups, gentle therapies and a child contact centre — for families, carers and professionals across the whole of the UK.",
+ "address": "Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "FASD · Neurodiversity · Families",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Ayr, Scotland · Support across the UK",
+  "cardTitle": "Get In Touch",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "I'm interested in…",
+   "placeholder": "Mind Mapping Assessment, training, support groups, therapies…"
+  },
+  "eyebrow": "Get In Touch",
+  "footnote": null,
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "Tell us a little about what you need…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Thinking about a Mind Mapping Assessment, a training course, a support group or the contact centre? Send Oshay's a message here — they'll come back to you directly.",
+  "title": [
+   "Talk To",
+   "Us"
+  ]
+ },
+ "businessName": "Oshay's Brain Domains",
+ "ctaBand": {
+  "bookLabel": "Get In Touch ↓",
+  "callLabel": "Call 01292 261094",
+  "kicker": "Parents · Carers · Professionals · Families",
+  "title": [
+   "From Surviving.",
+   "*To Thriving.*"
+  ]
+ },
+ "ctaText": "Get In Touch",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "info@oshays.org",
+ "fonts": {
+  "accent": "Pacifico",
+  "body": "Nunito",
+  "display": "Fredoka"
+ },
+ "footer": {
+  "about": "Not-for-profit CIC in Ayr, Scotland — home of the Mind Mapping Assessment, supporting everyone affected by FASD and neurodivergent conditions. Helping brains, hearts & families connect.",
+  "button": {
+   "label": "Get In Touch",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "FASD · Neurodiversity · Families",
+  "title": "The Oshay's Way."
+ },
+ "gallery": {
+  "eyebrow": "Oshay's Brain Domains",
+  "images": [
+   {
+    "alt": "Inside the Oshay's centre — a cosy purple-walled room with picture books, wooden sensory toys and a knitted octopus with mismatched sock tentacles on the table",
+    "src": "generated/oshays-brain-domains-hero.webp"
+   },
+   {
+    "alt": "A calm one-to-one support corner — two armchairs, a notebook and a mug of tea on a small wooden table",
+    "src": "generated/oshays-brain-domains-gen-1.jpg"
+   },
+   {
+    "alt": "Joining an online support group from home — laptop, headphones, tea and a notebook on a kitchen table",
+    "src": "generated/oshays-brain-domains-gen-2.jpg"
+   },
+   {
+    "alt": "A sand play therapy tray with miniature animals, trees and a small rake in smooth pale sand",
+    "src": "generated/oshays-brain-domains-gen-3.jpg"
+   },
+   {
+    "alt": "Drawing and talking therapy — children's crayon drawings, a pot of crayons and a small sand timer on a wooden table",
+    "src": "generated/oshays-brain-domains-gen-4.jpg"
+   }
+  ],
+  "text": "A calm centre in Ayr, and support that reaches families at home, wherever they are. (Concept imagery for this mock — Oshay's own centre photos drop in here on the live site.)",
+  "title": "At The Centre."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/oshays-brain-domains-hero.webp",
+   "mobile": "generated/oshays-brain-domains-hero.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Ayr, Scotland · FASD & Neurodiversity Support",
+  "headline": [
+   "Helping Brains, Hearts",
+   "& *Families Connect.*"
+  ],
+  "primaryCta": {
+   "label": "Get In Touch",
+   "target": "schedule"
+  },
+  "scrollCue": "See What We Do",
+  "secondaryCta": {
+   "label": "See What We Do",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Founded in Ayr by the McPhail family",
+    "value": "2019"
+   },
+   {
+    "label": "Children fostered by founders Maryelen & Billy",
+    "value": "50+"
+   },
+   {
+    "label": "Online support, training & aftercare",
+    "value": "UK-wide"
+   }
+  ],
+  "subheadline": "Oshay's Brain Domains CIC supports everyone affected by FASD and other neurodivergent conditions — with a specialist Mind Mapping Assessment, training, support groups and gentle therapies, from our centre in Ayr to families across the UK.",
+  "tagline": "Mind Mapping · Training · Support Groups · The Oshay's Way"
+ },
+ "hours": "Monday to Friday, 10am–4pm",
+ "lead": {
+  "askQuote": "Looking for someone to help update my website — I already have all the tools! I just need someone with the skills to make updates and keep it looking great. (Ask posted as an image flyer; post caption: 'I am looking for a little help….')",
+  "askType": "direct",
+  "askerHandle": "@MaryelenMcphailmckelvie",
+  "askerName": "Maryelen McPhail",
+  "contactMethod": "Facebook — her personal profile post (4 comments, all seller pitches)",
+  "platform": "Facebook",
+  "postDate": "2026-10-09",
+  "sourcePostUrl": "https://www.facebook.com/MaryelenMcphailmckelvie/posts/pfbid0wZ81EC8i4dCZaSPG4nhLFoRUz6Q8RtoidzwYN3baibMoEfGkMJFtNfu4Bz2puqKnl",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Oshay's Brain Domains CIC",
+  "src": "generated/oshays-brain-domains-logo.png"
+ },
+ "model3d": "teddy-bear",
+ "model3dTrade": "Family/childcare support — the assets-3d library's family model; Oshay's is a children's and families centre (its own volunteer flyer illustrates the children's space with a teddy bear), and no brain/octopus figure exists in the library. Best available trade match, flagged here per the dot-pattern rule.",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Do",
+   "target": "services"
+  },
+  {
+   "label": "At The Centre",
+   "target": "gallery"
+  },
+  {
+   "label": "Our Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Get In Touch",
+  "target": "schedule"
+ },
+ "phone": "01292 261094",
+ "process": {
+  "eyebrow": "Our Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "A blame-free, non-judgmental space for every family",
+   "Support built on lived experience of FASD and fostering",
+   "Kindness, patience and reliability — the Oshay's Way",
+   "Practical strategies you can use at home and at school"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "Maryelen and Billy McPhail fostered for more than 20 years and cared for over 50 children — and as parents to children with FASD, they lived the lack of support they now provide.",
+    "icon": "heart",
+    "title": "Foster Carers First"
+   },
+   {
+    "body": "Their son Taylor, diagnosed with FASD as a baby after clinicians said he would never walk, talk or sit up, surpassed every milestone — and at nine years old wrote a book about an octopus called Oshay. He's the smiling octopus in the logo, mismatched socks and all.",
+    "icon": "star",
+    "title": "Taylor's Octopus"
+   },
+   {
+    "body": "Founded in February 2019, Oshay's has grown from family advocacy into a recognised hub — praised in the Scottish Parliament on FASD Awareness Day, providing training, research and consultations, and supporting families across the whole of the UK.",
+    "icon": "globe",
+    "title": "A Hub For Families"
+   }
+  ],
+  "text": "Oshay's began at the McPhails' own kitchen table — two foster carers who had looked after more than 50 children and were raising children with FASD, shocked at how little support existed for families like theirs. So they built it: a charity, then a centre, then a UK-wide service — all named for a little octopus their son dreamed up.",
+  "title": [
+   "Built By A",
+   "Family."
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Oshay's comprehensive assessment of how a person's brain-based condition shapes their behaviour: a questionnaire for parents or guardians, a detailed report on strengths, weaknesses and coping strategies, recommendations for school accommodations — plus a 10-week aftercare programme with one-to-one support for caregivers.",
+   "icon": "clipboard-check",
+   "name": "Mind Mapping Assessment"
+  },
+  {
+   "blurb": "Specialist courses led by qualified facilitators — including one of the UK's first qualified facilitators of the FASCETS Neurobehavioral Model. '10 Brain Domains Training' explores prenatal alcohol exposure and trauma over five weeks; 'Parenting to the Brain' equips parents and caregivers over five weeks.",
+   "icon": "user-group",
+   "name": "Training Courses"
+  },
+  {
+   "blurb": "A 10-week personalised online coaching group for caregivers, led by the founder — and a weekly online group for neurodivergent individuals, hosted by co-founder Paula. Ongoing online support groups, a monthly group and weekly one-to-one support run through the aftercare package too.",
+   "icon": "chat",
+   "image": "generated/oshays-brain-domains-gen-2.jpg",
+   "name": "Support Groups"
+  },
+  {
+   "blurb": "One-to-one counselling sessions with Oshay's in-house counsellor — face to face at the centre, or online via Teams/Zoom — as part of the Mind Mapping aftercare package.",
+   "icon": "heart",
+   "image": "generated/oshays-brain-domains-gen-1.jpg",
+   "name": "Counselling & Aftercare"
+  },
+  {
+   "name": "Creative Therapies — Sand Play & Drawing and Talking",
+   "icon": "paint-brush",
+   "image": "generated/oshays-brain-domains-gen-3.jpg",
+   "blurb": "Gentle, child-led therapies that help children express what words can't: Sand Play Therapy, a non-intrusive method of expressing themselves through play, and Drawing and Talking Therapy, which lets children process emotions and experiences through creative expression."
+  },
+  {
+   "blurb": "Oshay's Contact Centre offers supervised and supported contact sessions in a neutral, child-centred environment — a safe space for children to maintain relationships with non-resident parents and family members.",
+   "icon": "home",
+   "name": "Child Contact Centre"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Do",
+  "featuredLabel": "About The Assessment →",
+  "text": "Assessment, training, support and therapy for everyone affected by FASD and other neurodivergent conditions — biological parents, foster carers, kinship and adoptive parents, and the professionals who work with them.",
+  "title": "How We Help."
+ },
+ "slug": "oshays-brain-domains",
+ "social": {
+  "facebook": "https://facebook.com/oshayscentre",
+  "instagram": "https://instagram.com/oshays_brain_domains"
+ },
+ "theme": {
+  "dark": "#2E0A52",
+  "primary": "#7B1FA2"
+ },
+ "town": "Ayr, Scotland",
+ "trade": "FASD & neurodiversity support — community interest company",
+ "vibe": "warm"
+}
