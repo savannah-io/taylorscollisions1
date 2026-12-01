@@ -45,6 +45,10 @@
       {
         "at": "2026-12-01T00:25-05:00",
         "stage": "REDO #12 JSON: flat legacy schema rewritten to the rich Eclipse/Logan/Tasties schema; hero = their real strawberry-matcha photo (subject right); all 4 services + 7 gallery slots filled with their real photos; zero generated images ship."
+      },
+      {
+        "at": "2026-12-01T00:47-05:00",
+        "stage": "REDO #12 publish: commit c50ae64 pushed to main (15 files: rich JSON + 13 assets, scoped). Live _report.json at c50ae64: 49 live, mugsys-coffee-co live, 0 errors / 0 warnings. Live verification (desktop 1440 + mobile 390, headless renders of the LIVE page): 25 images, 0 broken; live hero/logo/photos MD5-identical to the local build; espresso-machine points file live (200, 360,016 B); live logo.webp re-composited on white/dark — clean (dark surfaces render the factory mono mask, same as Tasties); nav = badge + name in Playfair; page 110,256 B in 0.87 s, page weight ~823 KB + shared points file. First local build collided with two parallel builds sharing the tree (.mockdata race) — rebuilt solo, clean. Nothing sent to the lead."
       }
     ]
   },
