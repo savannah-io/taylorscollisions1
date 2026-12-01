@@ -21,6 +21,7 @@
   "phone": null,
   "email": "loganbarnhillmusic@gmail.com",
   "address": "Based in Granite City, IL — performing across the Midwest & South",
+  "map": { "query": "Granite City, IL" },
   "hours": "Now booking — performance dates by request",
   "about": "Logan Barnhill is a singer-songwriter originally from Cape Girardeau, Missouri. His sound blends folk, country and Americana influences in a stripped-down style, and his music has been featured on 103.5 FM's Heartland Sessions. He was profiled by Nashville Voyager magazine, and his 'Goin' Home' EP is out now.",
   "ctaText": "Book Logan",

@@ -22,6 +22,7 @@
  "phone": "(915) 765-9030",
  "email": "Carwasheroautodetail@gmail.com",
  "address": "Mobile service — we come to you across El Paso, TX",
+ "map": { "query": "El Paso, TX" },
  "hours": "By appointment — message or call to book your slot",
  "about": "CarWasHero Auto Detail is El Paso's mobile detailing service, run by Carlos and on the road since 2020. Carlos is a trained member certified by IDA and System X, and the whole shop comes to you — full interior details, paint correction and ceramic coating at your home or work, on everything from daily drivers and lifted trucks to motorcycles, UTVs and farm equipment.",
  "ctaText": "Book A Detail",

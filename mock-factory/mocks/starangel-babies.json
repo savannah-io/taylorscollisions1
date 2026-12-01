@@ -71,6 +71,7 @@
   },
   "about": "StarAngel Babies Foundation is a faith-based ministry in Bakersfield serving families with babies — with compassion, dignity, hope, and the love of Jesus Christ. Through its Collection & Distribution Center, community events and referrals, the foundation meets about 15 to 20 family requests every week, led by Founder & Executive Director Trina Johnson.",
   "address": "Collection & Distribution Center — Bakersfield, CA · Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306",
+  "map": { "query": "1520 Niles Street, Bakersfield, CA 93306" },
   "announcement": {
     "hours": null,
     "mobilePill": "Text Trina: (661) 703-0089",
