@@ -49,7 +49,7 @@
   "headline": null,
   "hero": {
     "background": {
-      "desktop": null,
+      "desktop": "generated/eclipse-studio-hero.jpg",
       "mobile": null,
       "video": null,
       "videoMobile": null
@@ -295,7 +295,7 @@
       "hours: not published (Salon Solstice publishes hours for the host salon only).",
       "phone: (912) 288-1411 is the number the article gives for appointments, listed with the owner's name — confirm it's the line she wants on a site.",
       "rating / reviews: none verified yet (new studio, opened Nov 21, 2026) — sections hidden.",
-      "hero image: none of her photos is large enough for a full-width hero — the theme hero + 3D model carry it; generate one with the MUSE.md Part 4.7 formula."
+      "hero image: RESOLVED Dec 1, 2026 — hero.background.desktop now set to generated/eclipse-studio-hero.jpg, a 1920×1080 derivative of her REAL photo-1 (lilac French tips, 626×319 article crop): Lanczos cover-scale, right-aligned crop so the detailed nails sit on the image (right) side, mild unsharp. Mobile falls back to the same file. Before this, background was all-null, so the hero rendered NO image and NO dimmed-gradient overlay at all (Hero.jsx gates both on hasBg)."
     ],
     "doNotSend": "Demo built to show the system end to end. Ju decides whether to pitch Eclipse Studio; confirm the phone line first.",
     "colors": {
@@ -316,6 +316,10 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from her real logo (pastel lavender, was dark preset); fonts re-matched from her real branding (Bodoni Moda) — also resolves the StarAngel font collision. Logo audited: RECREATION of her real logo (the Eclipse method) — kept."
+      },
+      {
+        "at": "2026-11-30T21:40-05:00",
+        "stage": "HERO SHADING FIX (Ju, Nov 30, 2026 9:26 PM): Eclipse was the one mock the dimmed-gradient hero rule (template commit 8c766fa) could not reach — hero.background was all null, so hasBg=false and Hero.jsx rendered neither a hero image nor the gradient overlay; the hero was flat paper + radial tints + the 3D dot model. FIX (data-only): hero.background.desktop = generated/eclipse-studio-hero.jpg (1920×1080 derivative of her real photo-1, subject composed right). Now serves the standard rule: img opacity .80 desktop / .65 mobile (light tone) under the dimmed gradient .95@0% → .88@30% → .45@55% → .08@100%. Measured (PIL composite of the actual hero file through the template math): image-side visibility 0% → 59% desktop / 48% mobile; text-zone worst-case contrast 11.8:1 desktop / 12.2:1 mobile (floor 7.9:1). Logo, palette (#B89FC7), fonts (Bodoni Moda/Jost) and nav untouched."
       }
     ]
   },
