@@ -41,6 +41,10 @@
       {
         "at": "2026-12-01T09:55-05:00",
         "stage": "DEC 1 publish — local build inspected (map embed q=Rantoul, footer label, noindex, Righteous, structured hours + announcement line all present in built HTML; built logo.webp matting QA clean on white/navy/mid/cream composites + junction zoom); pushing this slug only (JSON + hero pair + gen-2/5/6 + created logo)"
+      },
+      {
+        "at": "2026-12-01T10:05-05:00 → 10:40-05:00",
+        "stage": "DEC 1 live verification — QUEUED, not yet serving: _report.json polled 40x over ~30 min; serving deploy advanced 0dbf38e → aad624d (the commit immediately before this upgrade) and held there; live page still serves the pre-upgrade build (107,689 B, live hero-desktop.webp MD5 differs from the new local build). Upgrade commit f9ac6af is next in the Vercel queue and will serve when it clears; re-check _report.json for commit >= f9ac6af, then confirm live hero pair + logo.webp + Rantoul map embed. Local build fully inspected in place of the live pass (map embed, footer label, noindex, fonts, structured hours all present in built HTML)."
       }
     ],
     "builtFrom": [
