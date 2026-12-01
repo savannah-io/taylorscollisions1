@@ -96,7 +96,7 @@ export default function CityPage({
               <StarIcon key={i} className="w-5 h-5 text-yellow-400" />
             ))}
             <span className="text-white font-semibold ml-1">5.0</span>
-            <span className="text-primary-200">· 155+ Google reviews</span>
+            <span className="text-primary-200">· 140+ Google reviews</span>
           </div>
           <div className="flex flex-wrap items-center gap-3 mt-6">
             <a href="tel:+17704950050" className="btn-cta btn-cta-primary">
