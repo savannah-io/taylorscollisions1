@@ -41,7 +41,7 @@
       "phone: none publicly verified — null per the factory validator rule (a fake/placeholder number cannot render); the contact block carries her real email (from her business card) + the online-ordering line + hours line + demo form.",
       "email: hausofkash@gmail.com IS used — it is printed on her own business card shown in a public product video (Oct 25, 2026). It was not in the hunt brief's verified list, so it is flagged here for a pre-send double-check.",
       "hours: no published hours — the hours line is a descriptive placeholder built from her own posts ('Shop online anytime — pickup & next-day delivery by arrangement'), listed here as a placeholder, never a fixed schedule.",
-      "logo: her real mark exists (crown over the Kash Odeur / Haus of Kash name in her graphics) but no clean standalone file could be pulled with this run's tools — logo set null per the NO CREATED LOGOS rule; nav is the business name in text (Bodoni Moda). No logo was generated or invented.",
+      "logo: RESOLVED Dec 1, 2026 — real logo sourced from her Instagram profile graphic and shipped as an exact recreation (see _meta.logo).",
       "real photos: none pulled this run — Facebook image files were not downloadable via this run's tools, so the full image set is AI-generated thematic imagery in her documented world (gold-cap bottles, black/pink/gold), realism-inspected image by image. Generated images are brand-world imagery, not photos of her actual products.",
       "social: Instagram @kash.odeur / @Kash.Odeur is verified across her own posts and business card — used. Her Facebook presence is the LuxuryByKash page under her own name, but no canonical facebook.com/<name> URL was verified — Facebook left out rather than guessed. Her store kashodeur.bigcartel.com is linked in the bespoke ordering section copy, not as a social field.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep, WebP/JPG q80–84) per prior runs; recorded as a gap, not skipped silently.",
@@ -50,12 +50,21 @@
     ],
     "fonts": {
       "chosen": {
-        "accent": "Great Vibes",
+        "accent": "Bodoni Moda",
         "body": "Montserrat",
         "display": "Bodoni Moda"
       },
       "identified": "Her graphics set the brand name under a gold crown in bold high-impact display type over black, with hot-pink and gold accents; her business card uses clean caps for 'HAUS OF KASH LUXURY FRAGRANCE & BEAUTY' and a script-flavoured tagline line ('Luxury fragrances made to be remembered'). No published digital font found.",
-      "why": "Bodoni Moda is the library's fashion Didone ('fashion didone — upscale, editorial') — the deliberate match for a luxury fragrance brand's high-contrast editorial register. Montserrat body = the clean geometric caps feel of her card/graphics text. Great Vibes accent carries the script flavour of her card's tagline for the *words*. This exact triple is used by NO other mock: Eclipse pairs Bodoni with Jost body + Bodoni accent; Mugsy's uses Playfair/Nunito/Instrument Serif; Rico's uses Cormorant/Manrope/Playfair. Set EXPLICITLY, never inherited."
+      "why": "Bodoni Moda is the library's fashion Didone ('fashion didone — upscale, editorial') — the deliberate match for a luxury fragrance brand's high-contrast editorial register. Montserrat body = the clean geometric caps feel of her card/graphics text. Great Vibes accent carries the script flavour of her card's tagline for the *words*. This exact triple is used by NO other mock: Eclipse pairs Bodoni with Jost body + Bodoni accent; Mugsy's uses Playfair/Nunito/Instrument Serif; Rico's uses Cormorant/Manrope/Playfair. Set EXPLICITLY, never inherited. DEC 1 FIX: accent changed from Great Vibes to Bodoni Moda — the Dec 1 font rule bars script faces from page text; her real logo lettering (now shipped, see _meta.logo) is gold serif caps, so a Bodoni italic accent matches her actual branding better than the script did.",
+      "dec1Checks": {
+        "correct": "Display Bodoni Moda matches the gold serif caps of her real logo wordmark; body Montserrat matches her card's clean caps; accent now Bodoni Moda (was Great Vibes script — removed per Dec 1 rule).",
+        "readable": "PASS — no script/display face remains in page text; all three faces are clean, highly legible Google Fonts."
+      }
+    },
+    "logo": {
+      "source": "FOUND — her real logo (gold perfume-bottle mark with crown/filigree stopper and pink droplet over 'KASH.ODEUR' in gold serif caps on black), her Instagram profile graphic (@kash.odeur, verified Dec 1, 2026); the same mark appears on her business card/product graphics.",
+      "treatment": "Only a 150x150 profile-size copy was pullable, so per the Eclipse precedent an EXACT RECREATION was generated from that real logo as reference (spelling verified) and hand-matted locally with the Logan black-ground recipe (alpha ramp + un-premultiply). QA gate passed: composites on white, navy, mid-grey, cream — clean gold on every surface, no halo or fringe. Name is inside the artwork, so nav is logo-only per the nav-rule exception.",
+      "dec1Fix": "Dec 1, 2026 LOGO/NAV/FONT FIX — logo was null; also fixed the script accent font (see _meta.fonts)."
     }
   },
   "about": "Kash.Odeur — the Haus of Kash — is Cierra Joyel's fragrance house for luxury-inspired scents without the luxury price tag. Six years in, her roll-ons and sprays come in five scent families — Powdery, Date Night, Floral, Masculine and Sweet — with roll-ons at $3 and sprays at $10, long-lasting premium-quality fragrance oils you can wear every day. Shop the store, grab the clearance shelf before it's gone, and get free delivery on orders $50 and up.",
@@ -109,7 +118,7 @@
   },
   "email": "hausofkash@gmail.com",
   "fonts": {
-    "accent": "Great Vibes",
+    "accent": "Bodoni Moda",
     "body": "Montserrat",
     "display": "Bodoni Moda"
   },
@@ -209,7 +218,10 @@
     "sourcePostUrl": "https://facebook.com/100014886394318/posts/pfbid02GphSVeLBCY6eHtrCrhAGCdBZimnboBgbqBrirFfaTtXRNdnQ9n5grDpUgpzRkyakl",
     "tier": 1
   },
-  "logo": null,
+  "logo": {
+    "src": "generated/kash-odeur-logo.png",
+    "alt": "Kash.Odeur"
+  },
   "model3d": "perfume-bottle",
   "model3dTrade": "beauty/fragrance boutique — perfume bottle (exact trade match in assets-3d)",
   "nav": [
