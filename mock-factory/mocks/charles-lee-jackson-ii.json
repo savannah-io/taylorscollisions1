@@ -1,0 +1,385 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T09:50-05:00",
+        "stage": "research start — candidates screened in order; #239 Jenni Golden, #235 Jeff Burley, #238 Tuesday Thomas rejected as unverifiable (recorded in research packet); #240 Charles Lee Jackson II verified from his own Facebook posts + Amazon author bio + File 770"
+      },
+      {
+        "at": "2026-12-01T09:53-05:00",
+        "stage": "assets generated — hyper-realistic hero (desktop + mobile), 5 thematic stills, created-to-fit wordmark logo (step 3: no logo exists in his materials); all realism-inspected, no fakes shipped"
+      },
+      {
+        "at": "2026-12-01T09:56-05:00",
+        "stage": "PIL finish (Canva connector cannot upload local files — standing gap): heroes JPG 1920w/1080w q86, stills JPG 1400w q84; logo hand-matted per Round 2 recipe (smoothstep alpha, un-premultiply, <0.34 cut) and QA-composited on white/navy/mid-tone/site-dark + junction zoom — clean, no halo or box"
+      },
+      {
+        "at": "2026-12-01T09:58-05:00",
+        "stage": "JSON written (rich Eclipse schema): Barlow Condensed/Barlow/Instrument Serif, crimson-gold palette from his cover art, model3d=camera + particles explicitly true, map = Hollywood, Los Angeles, CA, structured descriptive hours, 13 image instances, render-size shares measured (26.7% desktop / 36.5% mobile colour-mask)"
+      }
+    ],
+    "builtFrom": [
+      "Ask post + the asker's own follow-up comment, read via the Facebook connector (Dec 1, 2026): website-update ask, site art/copy ready, webmaster passed away",
+      "Amazon author pages for THE BAT STRIKES / SHADOW OF THE BAT / The Emperor's Gambit (author bio: Hollywood-based film scholar, cartoonist and author; writing since 1966; indie-publishing pioneer; Brontosaurus and the Toad; serials-history project; series descriptions)",
+      "File 770 tag page (file770.com/tag/charles-lee-jackson-ii/): LASFS fixture, 2015 Forry Award (tie with Spider Robinson), editor of Ad Astra and Beyond: The Forry Award Anthology, CLJII Empire of Entertainment, Star Service titles Planet Patrol and Dreadnought of Space",
+      "OverDrive listing for The Emperor Marked For Death (Emperorverse background: The Emperor doubles as head of a minor Hollywood movie studio; four decades of privately published comics and pulp magazines)",
+      "The asker's own Facebook posts (via search index): current series rankings (The Bat trilogy, Your Best Entertainment, The Emperor Decks the Halls, The Story of the Spider) and the in-progress Secret Files / Dracula adaptation project"
+    ],
+    "colors": {
+      "dark": "#17110D",
+      "primary": "#C9A24B",
+      "source": "His own branding: the Your Best Entertainment cover (described in his own post) uses a rich red stage curtain, a gold marquee frame with bulbs, and cream/gold serif lettering. Primary = antique marquee gold #C9A24B; dark = warm near-black #17110D (projection-booth ground). Crimson curtain red is carried in the imagery."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "pass — headline names his three series (Pulp Heroes / Secret Agents / Starships); services are his actual book series and subjects",
+      "fontsBothChecks": "pass — verified against his cover/marquee branding AND highly readable (see _meta.fonts)",
+      "heroGeneratedHyperReal": "pass — generated cinema-marquee hero, desktop + mobile compositions, realism-inspected (no waxy surfaces, no garbled text, no faces)",
+      "heroRenderSize": "measured — colour-mask subject share 26.7% desktop / 36.5% mobile; the lit marquee + curtain subject spans the right ~55% of the desktop frame and ~95% of the mobile frame; subject unmistakable at render size in both",
+      "hoursProminent": "pass — complete structured descriptive hours rows (releases / catalogue / conventions) feeding header bar, footer Hours card and booking card",
+      "imageCount": "13 instances — hero desktop + hero mobile + 5 service images + 7 gallery images (2 hero files repeat in gallery by design)",
+      "mapSet": "pass — map.query = Hollywood, Los Angeles, CA (real locality from his published bio; no street address published)",
+      "pop": "pass — crimson/gold noir palette, 13 image instances, bespoke Empire of Entertainment story section"
+    },
+    "fieldGaps": [
+      "phone: none published anywhere found — null (the factory validator hides any placeholder phone regardless).",
+      "email: none published anywhere found — null; contact runs through the demo form + his Facebook profile.",
+      "address: no street address published — the address field carries his published locality only (Hollywood, Los Angeles, CA, from his Amazon author bio), the factory's locality pattern; the map aims at that locality, never an invented street address.",
+      "existing website URL: the ask states he HAS a website with art and copy ready, but its URL appears in none of the post, comments, Amazon author page, or File 770 coverage — this mock is a fresh concept design; swap in his real URL/branding if he shares it before any send.",
+      "hours: an author has no business hours — descriptive rows used instead (new releases announced on Facebook; back catalogue on Amazon; conventions by schedule), each honest and none invented.",
+      "book prices: not listed — Amazon prices vary by format and region; services carry no price rather than a guessed one.",
+      "rating/reviews: none verified as a single citable figure — sections hidden.",
+      "instagram: no Instagram account found — null.",
+      "logo: STEP 3 of the sourcing order — created because none exists. Genuine search of his books' covers, Amazon author presence, File 770 coverage and his Facebook footprint found title lettering on covers but no standalone business logo anywhere. Created wordmark matched to his own cover art (classic gold serif caps + thin gold rule, as on the Your Best Entertainment cover), hand-matted locally per the Round 2 recipe, QA gate passed (see verify record).",
+      "canva finish: the Canva connector cannot upload local files — heroes and stills finished with PIL instead (resize/WebP-JPG prep, contrast as generated). Standing gap, recorded as on prior runs.",
+      "motion: no video/GIF element — the factory hero for this mock ships stills; recorded per the media-standard gap rule."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Barlow",
+        "display": "Barlow Condensed"
+      },
+      "identified": "His book covers use classic high-contrast serif capitals (Your Best Entertainment: cream serif caps in a gold marquee frame); no sans branding anywhere in his materials. Identified style: vintage literary serif caps + clean text face.",
+      "why": "Dec 1 BOTH checks — (a) CORRECT: Barlow Condensed's tall condensed caps echo vintage movie-poster and pulp-cover billing type, the closest library match to his marquee/poster lettering; the serif character of his covers is carried by the gold serif wordmark logo itself and the Instrument Serif italic accent. (b) READABLE: Barlow Condensed and Barlow are clean, highly legible faces — no script or display face in page text. Distinct from every other mock's pairing (no other mock pairs Barlow Condensed display with Barlow body; Quincy's uses Barlow Condensed with Roboto and no accent)."
+    }
+  },
+  "about": "Charles Lee Jackson II is a Hollywood-based film scholar, cartoonist, and author who has been recording his own Amazing Adventures — and those of his fellow Swashbucklers — since 1966. A pioneer of independent publishing, he was producing indie comics and pulp narratives in the 1960s, long before anyone else. Today his cliffhanging pulp novels — The Bat, The Emperor of the Secret Files, and the Star Service space operas — sit alongside his film histories of Hollywood's golden age. In 2015 the Los Angeles Science Fantasy Society honoured him with its Forry Award for lifetime achievement.",
+  "address": "Hollywood, Los Angeles, CA",
+  "announcement": {
+    "hours": "New books announced on Facebook · Back catalogue on Amazon",
+    "mobilePill": "Pulp Fiction & Film History",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Los Angeles, CA · Replies via Facebook",
+    "cardTitle": "Contact Charles Lee Jackson II",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Subject",
+      "placeholder": "The Bat, the Secret Files, film history…"
+    },
+    "eyebrow": "Get In Touch",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "What would you like to ask about?"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "Questions about the books, a convention invitation, or the cliffhanger-serials history project — send a message and it will reach the Empire of Entertainment.",
+    "title": [
+      "Write To",
+      "The Emperor"
+    ]
+  },
+  "businessName": "Charles Lee Jackson II",
+  "ctaBand": {
+    "bookLabel": "Start With Book One ↓",
+    "callLabel": null,
+    "kicker": "New reader? Start at the beginning",
+    "title": [
+      "The Bat",
+      "Strikes."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Barlow",
+    "display": "Barlow Condensed"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Browse The Books",
+      "target": "services"
+    },
+    "extraLink": null,
+    "kicker": "Continued next chapter…",
+    "title": "The adventure never ends."
+  },
+  "gallery": {
+    "eyebrow": "Charles Lee Jackson II",
+    "images": [
+      {
+        "alt": "A golden-age Hollywood movie palace marquee glowing over red velvet curtains at night",
+        "src": "generated/charles-lee-jackson-ii-hero-ai.jpg"
+      },
+      {
+        "alt": "A cloaked pulp avenger on a rain-slick rooftop under twin searchlights",
+        "src": "generated/charles-lee-jackson-ii-gen-2.jpg"
+      },
+      {
+        "alt": "A riveted retro patrol starship passing a ringed planet",
+        "src": "generated/charles-lee-jackson-ii-gen-3.jpg"
+      },
+      {
+        "alt": "A vintage 35mm projector and film reels in an old projection booth",
+        "src": "generated/charles-lee-jackson-ii-gen-4.jpg"
+      },
+      {
+        "alt": "Hand-inked comic panels on a drawing board with ink bottles and brushes",
+        "src": "generated/charles-lee-jackson-ii-gen-5.jpg"
+      },
+      {
+        "alt": "A vintage typewriter beside a fanned stack of aged pulp pages under a brass lamp",
+        "src": "generated/charles-lee-jackson-ii-gen-1.jpg"
+      },
+      {
+        "alt": "A projector beam cutting through haze above a red cinema curtain",
+        "src": "generated/charles-lee-jackson-ii-hero-ai-mobile.jpg"
+      }
+    ],
+    "text": "Movie palaces, masked avengers, starships and the drawing board — the worlds his books live in.",
+    "title": "The World Of The Empire."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/charles-lee-jackson-ii-hero-ai.jpg",
+      "mobile": "generated/charles-lee-jackson-ii-hero-ai-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Los Angeles, CA · Pulp Fiction · Film History · Comics",
+    "headline": [
+      "Pulp Heroes.",
+      "Secret Agents.",
+      "*Starships.*"
+    ],
+    "primaryCta": {
+      "label": "Browse The Books",
+      "target": "services"
+    },
+    "scrollCue": "Browse The Books",
+    "secondaryCta": {
+      "label": "The Story So Far",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "label": "Writing & drawing since",
+        "value": "1966"
+      },
+      {
+        "label": "Ongoing adventure series",
+        "value": "3"
+      },
+      {
+        "label": "Forry Award winner",
+        "value": "2015"
+      }
+    ],
+    "subheadline": "Cliffhanging **pulp adventure novels** and golden-age film history from Charles Lee Jackson II — writing and drawing it since 1966.",
+    "tagline": "The Bat · The Emperor · The Star Service"
+  },
+  "hours": [
+    {
+      "days": "New Releases",
+      "time": "Announced on Facebook as each book is finished"
+    },
+    {
+      "days": "Back Catalogue",
+      "time": "On Amazon around the clock"
+    },
+    {
+      "days": "Conventions",
+      "time": "Loscon & LASFS events, Los Angeles — by schedule"
+    }
+  ],
+  "lead": {
+    "askQuote": "I gotta find someone to help me with updating my website. It's an unconventional structure, but it should work. (I actually need to tinker with some of the pages yet, but I've got the site art and copy ready to go for the most part.) — follow-up comment by the asker: (Since my webmaster passed away, I just don't have the technical acumen to proceed.)",
+    "askType": "direct",
+    "askerHandle": "charles.l.jacksonii",
+    "askerName": "Charles Lee Jackson II",
+    "contactMethod": "Facebook (charles.l.jacksonii)",
+    "platform": "Facebook",
+    "postDate": "2026-07-29",
+    "sourcePostUrl": "https://facebook.com/100000832160399/posts/pfbid02x7avux2RL6Jcv6MjCFsNU1FmKMwLxRDPnviu1f38ssZpE7hu6V1MJ6E83Bj9Krkol/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Charles Lee Jackson II",
+    "src": "generated/charles-lee-jackson-ii-logo.png"
+  },
+  "map": {
+    "query": "Hollywood, Los Angeles, CA",
+    "zoom": 12
+  },
+  "model3d": "camera",
+  "model3dTrade": "media/film history — vintage cinema camera; the library holds no book or typewriter figure, and the camera is the recorded best trade match for a film scholar/historian",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Books",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "The Story",
+      "target": "process"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Get In Touch",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [
+    {
+      "href": "https://file770.com/tag/charles-lee-jackson-ii/",
+      "name": "File 770",
+      "quote": "Forry Award winner Charles Lee Jackson II"
+    }
+  ],
+  "process": {
+    "eyebrow": "The Empire of Entertainment",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "13 cliffhanging chapters a book — peril at every chapter's end",
+      "Complete adventures, written in a terse, visual, whirlwind style",
+      "New books announced first on Facebook",
+      "Film history from a scholar who collected it first-hand"
+    ],
+    "promisesTitle": "What every book delivers",
+    "steps": [
+      {
+        "body": "Producing independent comics and pulp narratives in the 1960s — indie publishing before it had a name, including The Emperor, born in an underground comic.",
+        "icon": "sparkles",
+        "title": "It Starts In 1966"
+      },
+      {
+        "body": "A fixture of the Los Angeles Science Fantasy Society for decades — running films at Loscon, chairing Loscon Eleven, and putting on EmpireCon, his cliffhanger-serials convention, since 1972.",
+        "icon": "user-group",
+        "title": "LASFS & EmpireCon"
+      },
+      {
+        "body": "LASFS presented him its lifetime-achievement Forry Award (a tie with Spider Robinson) — and he later edited Ad Astra and Beyond, the anthology of Forry laureates.",
+        "icon": "trophy",
+        "title": "The Forry Award, 2015"
+      }
+    ],
+    "text": "One man, one typewriter, and a cottage-industry entertainment empire — the CLJII Empire of Entertainment has been running since the 1960s.",
+    "title": [
+      "Sixty Years",
+      "Of Adventure."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "A cloaked avenger in black mask and cape, wielding twin automatics, battles The Leader's minions while outwitting the police — 13 cliffhanging chapters per book: The Bat Strikes, Shadow of the Bat, and Mark of the Bat.",
+      "icon": "bolt",
+      "image": "generated/charles-lee-jackson-ii-gen-2.jpg",
+      "name": "The Amazing Adventures of The Bat"
+    },
+    {
+      "blurb": "The world's first non-costumed superhero: The Emperor and his able corps of agents fight international criminals, terrorists and stranger things, beginning with The Emperor's Gambit and The Emperor Marked For Death.",
+      "icon": "shield-check",
+      "image": "generated/charles-lee-jackson-ii-gen-1.jpg",
+      "name": "The Secret Files — The Emperor"
+    },
+    {
+      "blurb": "Justice at lightspeed: Planet Patrol follows a Space Princess dispensing justice across the Solar System; Dreadnought of Space takes the Star Service to the stars, centuries later.",
+      "icon": "rocket",
+      "image": "generated/charles-lee-jackson-ii-gen-3.jpg",
+      "name": "Star Service — Space Opera"
+    },
+    {
+      "blurb": "Your Best Entertainment is his guide to the films of Hollywood's golden age — how they were made and the people who made them — alongside The Story of the Spider, The Story of Batman, and The Story of Superman.",
+      "icon": "camera",
+      "image": "generated/charles-lee-jackson-ii-gen-4.jpg",
+      "name": "Film History & Commentary"
+    },
+    {
+      "blurb": "Cartooning since the 1960s: adventure strips and books, plus his popular funny-animal feature, The Brontosaurus and the Toad.",
+      "icon": "paint-brush",
+      "image": "generated/charles-lee-jackson-ii-gen-5.jpg",
+      "name": "Comics & Cartooning"
+    },
+    {
+      "blurb": "Editor of Ad Astra and Beyond: The Forry Award Anthology — fiction, non-fiction, art and even a filk song from the talents honoured with LASFS's Forry Award.",
+      "icon": "clipboard-check",
+      "name": "Editing & Anthologies"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Books",
+    "featuredLabel": "Start With The Bat →",
+    "text": "Three ongoing adventure series, a shelf of film history, and sixty years of comics — all of it on Amazon.",
+    "title": "Series & Subjects."
+  },
+  "slug": "charles-lee-jackson-ii",
+  "social": {
+    "facebook": "https://facebook.com/charles.l.jacksonii",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#17110D",
+    "primary": "#C9A24B"
+  },
+  "town": "Los Angeles, CA",
+  "trade": "Pulp fiction author & film historian",
+  "vibe": "editorial"
+}
