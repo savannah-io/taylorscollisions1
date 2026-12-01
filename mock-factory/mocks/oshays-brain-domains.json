@@ -29,6 +29,18 @@
       {
         "at": "2026-12-01T02:10-05:00",
         "stage": "verify live (_report.json at edef418 — slug live, 0 errors; page HTTP 200, 123,083 B, content identical to local build apart from JS chunk hashes, 0.74s fetch; footer label exact, noindex, fonts live; all 11 asset URLs 200; teddy-bear points file 200 (360 KB); total page weight incl. points ≈995 KB; LIVE logo.webp fetched and composited on white and dark — clean, no box/halo/fringe, lettering intact)"
+      },
+      {
+        "at": "2026-12-01T09:30-05:00 → 09:45-05:00",
+        "stage": "DEC 1 UPGRADE (assets): new generated hyper-realistic hero in separate desktop (2048×1152→1920w) + mobile (1280×1920→1080w) compositions — the knitted purple Oshay octopus with mismatched-sock tentacles LARGE on the centre table (old hero's mascot read ~7% of frame width; new subject ≈50% of width × ≈69% of height desktop raw, ≈95% × ≈65% mobile raw); realism PASS on first generation for both, 0 regenerations. Four new stills generated + realism-passed first try: gen-5 Mind Mapping Assessment table (abstract overlapping-domains diagram, no text), gen-6 training session from behind (flipchart shapes only, no face in focus), gen-7 contact-centre hands playing with wooden blocks/train, gen-8 resource library. Services Mind Mapping / Training / Contact Centre gained images; gallery 5 → 9; total image instances 9 → 16. PIL finish (Canva connector cannot upload local files — standing gap)."
+      },
+      {
+        "at": "2026-12-01T09:45-05:00",
+        "stage": "DEC 1 UPGRADE (JSON): map field set to their real published address (Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr, zoom 16 — was missing entirely); hours converted from a single string to structured rows (Mon–Fri 10:00 AM–4:00 PM, Sat–Sun Closed — their published site-header hours) + announcement.hours set + booking.closedDays [0,6]; fonts re-verified (Fredoka/Nunito/Fredoka, dec1Checks already recorded — no script in page text); logo unchanged (their REAL matted logo, logo-only nav correct — name inside the artwork)."
+      },
+      {
+        "at": "2026-12-01T09:47-05:00",
+        "stage": "DEC 1 UPGRADE (fonts): accent Fredoka -> false after mocks:check exposed the silent Newsreader serif fallback (Fredoka is not an accent-library face); emphasis word now renders in Fredoka display. Both Dec 1 font checks PASS and recorded in _meta.fonts.dec1Checks."
       }
     ],
     "builtFrom": [
@@ -49,18 +61,19 @@
       "logo: their REAL logo, pulled from oshays.org and hand-matted locally (white ground keyed by border-connected flood fill; letter counters keyed; eyes preserved). The lockup's fine tagline line is small at nav size — the factory's original/mono surface logic applies. QA passed on white, dark, mid-tone and site lilac, plus a pixel zoom at the head/lettering junction.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
       "rating / reviewCount / reviews: none verified — hidden.",
-      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "hero (Dec 1 upgrade): the hero and all stills are illustrative AI-generated concept scenes of a family support centre (the knitted octopus is their mascot, recreated as a concept prop — NOT a photo of their actual centre or their actual toy); disclosed on the page in the gallery text. Render-size check on the finished files: desktop subject (octopus) ≈50% of frame width / ≈69% of height with the left ~31% a clean purple wall for the headline; mobile ≈95% of width / ≈65% of height."
     ],
     "fonts": {
       "chosen": {
-        "accent": "Fredoka",
+        "accent": false,
         "body": "Nunito",
         "display": "Fredoka"
       },
       "identified": "Their logo lettering ('Oshay's' wordmark) is a chunky rounded hand-style display face in purple, with rounded gold caps beneath; their flyers use the same rounded, friendly register throughout. Their website body text is a plain builder-site Roboto/Arial — not a brand choice, so the logo/flyer register governs.",
-      "why": "Fredoka is the factory library's heavy rounded bold — the direct match for the logo's chunky rounded lettering — set EXPLICITLY as display. The accent (the italic *Families Connect.* word) uses Pacifico, the library's casual hand-lettered script, echoing the hand-drawn register of their logo and flyers (Fredoka is not available as an accent font). Nunito is the library's round, soft body face, matching the warmth of their family-facing tone. The triple (Fredoka/Nunito/Pacifico) is distinct from every other mock: custom-marine pairs Fredoka with Barlow and no accent; loving-pawsabilities uses Comfortaa/Nunito; lucky-break-grill uses Pacifico as display with Lato body.",
+      "why": "Fredoka is the factory library's heavy rounded bold — the direct match for the logo's chunky rounded lettering — set EXPLICITLY as display. The accent is set to false: the headline emphasis word renders in Fredoka itself (the library's accent faces are all serif or script; script is barred from page text by the Dec 1 rules and a serif would clash with the rounded register). Nunito is the library's round, soft body face, matching the warmth of their family-facing tone. The pairing (Fredoka/Nunito, accent none) is distinct from every other mock: custom-marine pairs Fredoka with Barlow; loving-pawsabilities uses Comfortaa/Nunito.",
       "dec1Checks": {
-        "correct": "Display Fredoka + body Nunito kept (playful rounded register matches their octopus mascot branding); accent changed Pacifico -> Fredoka Dec 1, 2026: Pacifico is a script face and the Dec 1 rule bars script from page text — their script character lives in the real logo artwork only.",
+        "correct": "Display Fredoka + body Nunito kept (playful rounded register matches their octopus mascot branding). Accent history: Pacifico (script — Dec 1 violation) was changed to Fredoka in the Dec 1 logo/nav/font fix, but Fredoka is not in the factory's accent-font library and the build silently fell back to Newsreader (a serif — wrong register). In the Dec 1 upgrade pass the accent was set to false, so the headline emphasis word renders in the Fredoka display face itself — matching the logo's chunky rounded lettering; no script and no serif mismatch in page text.",
         "readable": "PASS after fix — no script/display face in page text."
       }
     }
@@ -68,14 +81,17 @@
   "about": "Oshay's Brain Domains CIC is a not-for-profit community interest company based in Ayr, Scotland, dedicated to supporting individuals with neurodivergent conditions — particularly Fetal Alcohol Spectrum Disorder (FASD). Founded in February 2019 by Maryelen and Paula McPhail, it offers a Mind Mapping Assessment, specialist training, support groups, gentle therapies and a child contact centre — for families, carers and professionals across the whole of the UK.",
   "address": "Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Fri 10am–4pm · Sat–Sun Closed",
     "mobilePill": "FASD · Neurodiversity · Families",
     "showAddress": true
   },
   "booking": {
     "cardSubtitle": "Ayr, Scotland · Support across the UK",
     "cardTitle": "Get In Touch",
-    "closedDays": [],
+    "closedDays": [
+      0,
+      6
+    ],
     "closedNote": null,
     "extraField": {
       "label": "I'm interested in…",
@@ -116,7 +132,7 @@
   },
   "email": "info@oshays.org",
   "fonts": {
-    "accent": "Fredoka",
+    "accent": false,
     "body": "Nunito",
     "display": "Fredoka"
   },
@@ -134,24 +150,40 @@
     "eyebrow": "Oshay's Brain Domains",
     "images": [
       {
-        "alt": "Inside the Oshay's centre — a cosy purple-walled room with picture books, wooden sensory toys and a knitted octopus with mismatched sock tentacles on the table",
-        "src": "generated/oshays-brain-domains-hero.webp"
+        "alt": "Oshay the knitted octopus — the charity's mascot, with a different mismatched sock on every tentacle — on the centre's table beside picture books and wooden sensory toys",
+        "src": "generated/oshays-brain-domains-hero-dec1.jpg"
+      },
+      {
+        "alt": "A Mind Mapping Assessment laid out on the table — a colourful diagram of overlapping brain domains, a blank notepad, pen and a mug of tea",
+        "src": "generated/oshays-brain-domains-gen-5.jpg"
       },
       {
         "alt": "A calm one-to-one support corner — two armchairs, a notebook and a mug of tea on a small wooden table",
         "src": "generated/oshays-brain-domains-gen-1.jpg"
       },
       {
-        "alt": "Joining an online support group from home — laptop, headphones, tea and a notebook on a kitchen table",
-        "src": "generated/oshays-brain-domains-gen-2.jpg"
+        "alt": "A training session at the centre — parents and carers around a table with workbooks and pens, a flipchart of rainbow and brain-domain circles at the front",
+        "src": "generated/oshays-brain-domains-gen-6.jpg"
       },
       {
         "alt": "A sand play therapy tray with miniature animals, trees and a small rake in smooth pale sand",
         "src": "generated/oshays-brain-domains-gen-3.jpg"
       },
       {
+        "alt": "Playing together at the contact centre — a parent's and a child's hands with wooden blocks and a toy train on a low table",
+        "src": "generated/oshays-brain-domains-gen-7.jpg"
+      },
+      {
         "alt": "Drawing and talking therapy — children's crayon drawings, a pot of crayons and a small sand timer on a wooden table",
         "src": "generated/oshays-brain-domains-gen-4.jpg"
+      },
+      {
+        "alt": "The centre's resource library — shelves of picture books, sensory toys and a knitted octopus, with a reading chair and lamp",
+        "src": "generated/oshays-brain-domains-gen-8.jpg"
+      },
+      {
+        "alt": "Joining an online support group from home — laptop, headphones, tea and a notebook on a kitchen table",
+        "src": "generated/oshays-brain-domains-gen-2.jpg"
       }
     ],
     "text": "A calm centre in Ayr, and support that reaches families at home, wherever they are. (Concept imagery for this mock — Oshay's own centre photos drop in here on the live site.)",
@@ -161,8 +193,8 @@
   "headline": null,
   "hero": {
     "background": {
-      "desktop": "generated/oshays-brain-domains-hero.webp",
-      "mobile": "generated/oshays-brain-domains-hero.webp",
+      "desktop": "generated/oshays-brain-domains-hero-dec1.jpg",
+      "mobile": "generated/oshays-brain-domains-hero-dec1-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -197,7 +229,16 @@
     "subheadline": "Oshay's Brain Domains CIC supports everyone affected by FASD and other neurodivergent conditions — with a specialist Mind Mapping Assessment, training, support groups and gentle therapies, from our centre in Ayr to families across the UK.",
     "tagline": "Mind Mapping · Training · Support Groups · The Oshay's Way"
   },
-  "hours": "Monday to Friday, 10am–4pm",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "10:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Closed"
+    }
+  ],
   "lead": {
     "askQuote": "Looking for someone to help update my website — I already have all the tools! I just need someone with the skills to make updates and keep it looking great. (Ask posted as an image flyer; post caption: 'I am looking for a little help….')",
     "askType": "direct",
@@ -294,12 +335,14 @@
     {
       "blurb": "Oshay's comprehensive assessment of how a person's brain-based condition shapes their behaviour: a questionnaire for parents or guardians, a detailed report on strengths, weaknesses and coping strategies, recommendations for school accommodations — plus a 10-week aftercare programme with one-to-one support for caregivers.",
       "icon": "clipboard-check",
-      "name": "Mind Mapping Assessment"
+      "name": "Mind Mapping Assessment",
+      "image": "generated/oshays-brain-domains-gen-5.jpg"
     },
     {
       "blurb": "Specialist courses led by qualified facilitators — including one of the UK's first qualified facilitators of the FASCETS Neurobehavioral Model. '10 Brain Domains Training' explores prenatal alcohol exposure and trauma over five weeks; 'Parenting to the Brain' equips parents and caregivers over five weeks.",
       "icon": "user-group",
-      "name": "Training Courses"
+      "name": "Training Courses",
+      "image": "generated/oshays-brain-domains-gen-6.jpg"
     },
     {
       "blurb": "A 10-week personalised online coaching group for caregivers, led by the founder — and a weekly online group for neurodivergent individuals, hosted by co-founder Paula. Ongoing online support groups, a monthly group and weekly one-to-one support run through the aftercare package too.",
@@ -322,7 +365,8 @@
     {
       "blurb": "Oshay's Contact Centre offers supervised and supported contact sessions in a neutral, child-centred environment — a safe space for children to maintain relationships with non-resident parents and family members.",
       "icon": "home",
-      "name": "Child Contact Centre"
+      "name": "Child Contact Centre",
+      "image": "generated/oshays-brain-domains-gen-7.jpg"
     }
   ],
   "servicesSection": {
@@ -343,5 +387,9 @@
   },
   "town": "Ayr, Scotland",
   "trade": "FASD & neurodiversity support — community interest company",
-  "vibe": "warm"
+  "vibe": "warm",
+  "map": {
+    "query": "Unit 1.6, Ayr Business Centre, 2 Beresford Terrace, Ayr",
+    "zoom": 16
+  }
 }
