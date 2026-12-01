@@ -49,6 +49,14 @@
       {
         "at": "2026-11-30T22:40-05:00",
         "stage": "IMAGE RULE UPDATE (Ju, Nov 30, 2026 10:36 PM — good real > near-photorealistic generated > bland real): all 11 D'Artillery images re-audited after the Redo #8 publish (3f783ca). ONE SWAP: services[1] Sewing Classes — the found real photo-4 (a 412px-wide pale-blue fabric crop from inside their RFP graphic) judged BLAND (flat washed-out fabric fills the frame, subject cropped at the edges) and replaced with a generated near-photorealistic image (hands guiding rust/teal/gold African-print fabric at a white industrial machine, thread spools + shears beside; realism-inspected: natural hands/fingers, coherent machine, no text/faces/AI tells — passed on the FIRST generation, no regeneration needed). The bland found original is preserved in the lead research folder. Borderline reviews kept as real: photo-2 (shop garment wall) and photo-7 (community session) — authentic, slot-specific documentary photos. Counts now: 12 instances = 11 real / 1 generated."
+      },
+      {
+        "at": "2026-12-01T07:52-05:00",
+        "stage": "DEC 1 UPGRADE start (Ju's Dec 1, 2026 ruleset pass over all mocks, in order): generated hyper-real hero (desktop + mobile), fonts both-checks, map field, structured hours"
+      },
+      {
+        "at": "2026-12-01T07:54-05:00",
+        "stage": "DEC 1 UPGRADE assets: hero generated via Muse media tools (embroidery machine stitching a floral motif into teal fabric, hands guiding, vivid thread-spool rack incl. the brand's bright pink, finished garments behind, slate-blue accent garment; subject right, clean left third) — realism inspection PASSED on the FIRST generation for both compositions, 0 regenerations (plausible multi-needle machine head, natural hands/fingers, no text/logos/faces). Finished locally (cover-crop, contrast/colour polish, JPG q84: desktop 1920x1080, mobile 1080x1350) — Canva finish impossible via connector, standing gap. Old real-photo hero retired from the hero slot; photo-1 remains as gallery lead. JSON updated: map {query: real published address, zoom 15}; hours converted from a single string to structured rows (Mon-Thu 10-3, Sat 10-12, Fri & Sun honestly 'not published'); announcement.hours set; _meta.fonts dec1Checks recorded (branding PASS, readability PASS — pairing unchanged). Counts: 12 instances = 10 real / 2 generated."
       }
     ],
     "builtFrom": "Lead #54 (hunt log): Instagram Nov 10, 2026 — D Artillery (@d_artillery313), Metro Detroit, MI: 'We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.' URGENT — RFP deadline Nov 30, 2026 (today); contact was RFP via dartillery.org/rfp, not DM. Facts verified from dartillery.org/about (mission, founder Gracie Xavier, founded 2023, address 9528 Joseph Campau Ave, Hamtramck, MI 48212, phone (313) 502-5460, hours Mon–Thu 10–3 / Sat 10–12, impact infographic: 13 sewing classes, 150 students, 30 local vendors, 7 events, 800 attendees, 6 team members, 10 Earn & Learn participants, 11 small businesses expanded), their site structured data (contactus@dartillery.org), and foundation profiles (12-week Earn & Learn sewing course in production/alteration/upcycling, sliding scale; beginning & advanced sewing classes; ESL classes; retail shop where graduates sell aprons, pillowcases and bags; women-only space in Banglatown/Hamtramck).",
@@ -60,7 +68,8 @@
       "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
       "CAVEAT: the ask's RFP deadline is Nov 30, 2026 — today. The mock is built and published; whether/how to respond to the RFP is Ju's call. Nothing sent to anyone.",
       "logo: RESOLVED in Redo #8 (Dec 1, 2026) — their REAL lockup (mixed-weight caps, needle-as-I with bright pink thread) extracted from their own RFP graphic on Instagram (post DfkelKHTNhd, the Nov 10, 2026 ask post itself) and hand-matted locally; QA gate passed on white/dark/mid-tone/cream + needle-junction zoom. The same lockup is on their storefront glass (photo-9). No created logo anywhere on the page.",
-      "images: ONE generated image ships — services[1] (Sewing Classes), swapped in under Ju's Nov 30, 2026 image-preference rule (bland real ranks last) because the only found real photo for the slot was a bland 412px pale-fabric crop; the generated replacement passed the near-photographic realism inspection on its first generation. Every other image on the page is the business's own real photo."
+      "images: TWO generated instances ship — the hero (Dec 1, 2026 upgrade, see hero gap) and services[1] (Sewing Classes), the latter swapped in under Ju's Nov 30, 2026 image-preference rule (bland real ranks last) because the only found real photo for the slot was a bland 412px pale-fabric crop; both generated images passed the near-photographic realism inspection on their first generation. Every other image on the page (10 of 12 instances) is the business's own real photo.",
+      "hero (Dec 1, 2026 upgrade): the hero image is a GENERATED hyper-realistic illustration of an embroidery studio scene (industrial machine stitching a floral motif, thread spools, garments) — it is an illustrative scene, NOT a photo of D'Artillery's actual workshop; their real workshop photo (photo-1) leads the gallery instead. Generated per Ju's Dec 1, 2026 hero rule; realism-inspected, passed on first generation for both desktop and mobile compositions, 0 regenerations."
     ],
     "fonts": {
       "identified": "Their real logo: all-caps neo-grotesque wordmark, mixed weight (D' and LLERY light, ART extra-bold), the I replaced by a needle with bright pink thread; white on navy-slate. Their site/social headlines are clean modern sans caps.",
@@ -69,7 +78,11 @@
         "body": "Manrope",
         "accent": "Newsreader"
       },
-      "why": "Bricolage Grotesque kept — it is the library's characterful grotesk and matches their grotesque caps wordmark family (the factory sets one weight; the mixed-weight detail and needle motif live in the shipped logo image — their real lockup, extracted in Redo #8). Palette correction does not change the font match."
+      "why": "Bricolage Grotesque kept — it is the library's characterful grotesk and matches their grotesque caps wordmark family (the factory sets one weight; the mixed-weight detail and needle motif live in the shipped logo image — their real lockup, extracted in Redo #8). Palette correction does not change the font match.",
+      "dec1Checks": {
+        "branding": "PASS — verified against their real branding: their lockup is all-caps neo-grotesque (mixed weight, needle-as-I) and their site/social headlines are clean modern sans caps; Bricolage Grotesque is the matching grotesque family, Manrope the matching clean sans. The mixed-weight detail + needle motif live in the shipped logo artwork (their real extracted lockup), not page text.",
+        "readability": "PASS — headings (Bricolage Grotesque) and body (Manrope) are clean, highly legible sans faces at every size; the Newsreader accent is a plain readable serif italic used only for single accent words in headlines, never body copy; no script or hard-to-read display face appears in page text — script character exists only inside their real logo artwork (which itself is grotesque caps)."
+      }
     },
     "colors": {
       "primary": "#6177B1",
@@ -80,7 +93,7 @@
   "about": "D'Artillery is a Detroit sewing center and apparel manufacturing hub in Hamtramck, founded in 2023 by Gracie Xavier. It helps immigrant and refugee women turn creative skills into income — through sewing education, small-batch manufacturing training, resources and support — strengthening both the community and Southeast Michigan's creative economy.",
   "address": "9528 Joseph Campau Ave, Hamtramck, MI 48212",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Thu · 10 AM – 3 PM · Sat · 10 AM – 12 PM",
     "mobilePill": "Call: (313) 502-5460",
     "showAddress": true
   },
@@ -173,8 +186,8 @@
   "headline": "Economic opportunities through sewing education.",
   "hero": {
     "background": {
-      "desktop": "generated/d-artillery-hero.webp",
-      "mobile": "generated/d-artillery-hero.webp",
+      "desktop": "generated/d-artillery-hero-ai.jpg",
+      "mobile": "generated/d-artillery-hero-ai-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -209,7 +222,20 @@
     "subheadline": "D'Artillery helps immigrant and refugee women turn creative skills into income — training, resources and a women-centered studio in the heart of Hamtramck, serving metro Detroit.",
     "tagline": "We provide economic opportunities through sewing education."
   },
-  "hours": "Mon–Thu 10 AM – 3 PM · Sat 10 AM – 12 PM",
+  "hours": [
+    {
+      "days": "Mon – Thu",
+      "time": "10:00 AM – 3:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "10:00 AM – 12:00 PM"
+    },
+    {
+      "days": "Fri & Sun",
+      "time": "Not published — call (313) 502-5460"
+    }
+  ],
   "lead": {
     "askQuote": "We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.",
     "askType": "direct",
@@ -357,5 +383,9 @@
   },
   "town": "Hamtramck, MI",
   "trade": "Sewing Center & Apparel Manufacturing",
-  "vibe": "warm"
+  "vibe": "warm",
+  "map": {
+    "query": "9528 Joseph Campau Ave, Hamtramck, MI 48212",
+    "zoom": 15
+  }
 }
