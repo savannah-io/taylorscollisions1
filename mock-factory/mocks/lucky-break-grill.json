@@ -356,6 +356,14 @@
       {
         "stage": "REDO #5 JSON written — rich schema kept; logo set (found extraction), hero + all service/gallery images swapped generated -> real, Instagram link added, fieldGaps updated",
         "at": "2026-11-30T22:05-05:00"
+      },
+      {
+        "stage": "REDO #5 publish — pushed to main (commit 05ede59, rebased onto the parallel REDO #4 commit); _report.json shows lucky-break-grill live, 0 errors / 0 warnings (48 live, 0 errors at report commit c11fbc3, which includes 05ede59)",
+        "at": "2026-11-30T22:26-05:00"
+      },
+      {
+        "stage": "REDO #5 verify — live page 200 (114,607 B; content-identical to local build, only Next.js chunk hashes differ); all 15 live assets 200; /_points/burger.bin 200 (360,016 B); live logo.webp byte-identical to the QA-passed build (md5 match) + composite re-check clean; headless-Chrome desktop (1440) + mobile (390) probe + scrolled full-page captures: nav logo visible both, Pacifico H1, locked dimmed gradient (0.95/0.88/0.45/0.08) + hero opacity .8 desktop / .65 mobile, all 5 services + 7 gallery images render, footer label exact",
+        "at": "2026-11-30T22:31-05:00 → 22:47-05:00"
       }
     ],
     "colors": {
