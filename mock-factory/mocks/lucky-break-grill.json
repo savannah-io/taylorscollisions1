@@ -14,7 +14,10 @@
     "body": "Lato",
     "accent": "Pacifico"
   },
-  "logo": null,
+  "logo": {
+    "src": "generated/lucky-break-grill-logo.png",
+    "alt": "Lucky Break Grill & Billiards"
+  },
   "phone": "(229) 436-7773",
   "email": null,
   "address": "2207 E Oglethorpe Blvd, Albany, GA 31705",
@@ -51,8 +54,8 @@
   "headline": null,
   "hero": {
     "background": {
-      "desktop": "generated/lucky-break-grill-hero.webp",
-      "mobile": "generated/lucky-break-grill-hero.webp",
+      "desktop": "generated/lucky-break-grill-hero-real.jpg",
+      "mobile": "generated/lucky-break-grill-hero-real.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -167,30 +170,31 @@
       "price": "$1 Sundays",
       "icon": "fire",
       "blurb": "Mango-habanero and smoked wings reviewers call the best in town — and on Cheap Chicken Sunday they're a dollar each.",
-      "image": "generated/lucky-break-grill-gen-1.jpg"
+      "image": "generated/lucky-break-grill-photo-1.jpg"
     },
     {
       "name": "Billiards",
       "icon": "trophy",
       "blurb": "Brunswick Gold Crown tournament tables plus bar box tables — $2 quarter tables and $7.50/hr per-person tables, in a spacious, well-kept hall.",
-      "image": "generated/lucky-break-grill-gen-2.jpg"
+      "image": "generated/lucky-break-grill-photo-2.jpg"
     },
     {
       "name": "Burgers & Grill",
       "icon": "star",
       "blurb": "The Original Willeg Burger, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries, catfish, steak, ribs and Brunswick stew.",
-      "image": "generated/lucky-break-grill-gen-3.jpg"
+      "image": "generated/lucky-break-grill-photo-3.jpg"
     },
     {
       "name": "Parties & Events",
       "icon": "user-group",
       "blurb": "Host your next family event, birthday or corporate night out with us for free — parties welcome by reservation, all ages.",
-      "image": "generated/lucky-break-grill-gen-4.jpg"
+      "image": "generated/lucky-break-grill-photo-4.jpg"
     },
     {
       "name": "Full Bar, Keno & Cornhole",
       "icon": "sparkles",
-      "blurb": "A full liquor bar, keno and lottery, cornhole, music — and an enclosed outdoor seating area when you want air with your game."
+      "blurb": "A full liquor bar, keno and lottery, cornhole, music — and an enclosed outdoor seating area when you want air with your game.",
+      "image": "generated/lucky-break-grill-photo-5.jpg"
     }
   ],
   "gallery": {
@@ -199,24 +203,32 @@
     "text": "Green felt, a hot grill and a laid-back room — good times and great vibes on East Oglethorpe.",
     "images": [
       {
-        "src": "generated/lucky-break-grill-hero.webp",
-        "alt": "Inside Lucky Break — green-felt tournament tables and the grill counter"
+        "src": "generated/lucky-break-grill-photo-6.jpg",
+        "alt": "The hand-painted night-city mural wall inside Lucky Break's dining room"
       },
       {
-        "src": "generated/lucky-break-grill-gen-2.jpg",
-        "alt": "Racked balls ready to break on a green-felt tournament table"
+        "src": "generated/lucky-break-grill-photo-7.jpg",
+        "alt": "The Lucky Break storefront and its sign on East Oglethorpe Boulevard"
       },
       {
-        "src": "generated/lucky-break-grill-gen-1.jpg",
-        "alt": "A heaped plate of sauced wings with celery and ranch"
+        "src": "generated/lucky-break-grill-photo-8.jpg",
+        "alt": "Philly cheesesteak with au jus at Lucky Break"
       },
       {
-        "src": "generated/lucky-break-grill-gen-3.jpg",
-        "alt": "A towering cheeseburger with sweet potato fries"
+        "src": "generated/lucky-break-grill-photo-9.jpg",
+        "alt": "Loaded hot dogs and a pile of onion rings, fresh from the kitchen"
       },
       {
-        "src": "generated/lucky-break-grill-gen-4.jpg",
-        "alt": "Party tables set up inside the grill, cornhole ready"
+        "src": "generated/lucky-break-grill-photo-10.jpg",
+        "alt": "Philly cheesesteak and fries, served up in the hall"
+      },
+      {
+        "src": "generated/lucky-break-grill-photo-11.jpg",
+        "alt": "Signature cocktails lined up at the Lucky Break bar"
+      },
+      {
+        "src": "generated/lucky-break-grill-photo-12.jpg",
+        "alt": "Fresh wraps, cut and ready in the Lucky Break kitchen"
       }
     ]
   },
@@ -250,7 +262,7 @@
     "extraLink": null
   },
   "social": {
-    "instagram": null,
+    "instagram": "https://www.instagram.com/luckybreakgrillnbilliards",
     "facebook": "https://www.facebook.com/LuckyBreak2020/"
   },
   "sections": [
@@ -288,7 +300,10 @@
       "Hourly lead hunt log #138 (Run 33, Nov 29, 2026) — Facebook ask by William Goodwin, re-verified via facebook-cli post read this run (Oct 24, 2026, 29 comments)",
       "https://restaurantjump.com/lucky-break-grill-billiards-31705/ — Google listing data: 4.7 stars / 221 reviews, address 2207 E Oglethorpe Blvd Albany GA 31705, phone (229) 436-7773, hours Mon–Sat 11 AM–12 AM / Sun 12–10 PM, their own description (full restaurant + billiard hall, cornhole, enclosed outdoor seating, non-smoking, family oriented, parties free), named Google reviews",
       "https://www.foodbevg.com/US/Albany/111939703605389/Lucky-Break-Grill-n%27Billiards — their own Facebook posts: $1.00 wings on Cheap Chicken Sunday, kitchen hours Mon–Thu 11–11 / Fri–Sat 11–12 / Sun 12–9, Brunswick Gold Crown tournament tables, full liquor bar, keno, parties by reservation",
-      "Google reviewer detail (via RestaurantJump): $2 quarter tables and $7.50/hour per-person tables; menu items mango-habanero wings, smoked wings, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries"
+      "Google reviewer detail (via RestaurantJump): $2 quarter tables and $7.50/hour per-person tables; menu items mango-habanero wings, smoked wings, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries",
+      "REDO #5 (Nov 30, 2026): Instagram @luckybreakgrillnbilliards (their real account, 170 posts) via instagram-cli + hatch-zeitgeist thumbnails — real photos pulled for grill, wraps, cheesesteak, hot dogs, mural room and DJ booth",
+      "REDO #5: Places gallery for place_id 731635958134804 (their Facebook/Instagram photos) — real interior (bar + Brunswick Tournament Edition table), wings, cocktails in their logo glass, and the STOREFRONT SIGN photo the logo wordmark was extracted from",
+      "REDO #5 logo sources, both FOUND in their own materials: wordmark extracted from their real storefront sign (green script + underline swoosh + red 'Grill & Billiard's', Places gallery photo gal-7) and the gold four-leaf clover extracted from their own business-card graphic (Facebook post, Jun 22, 2026, first carousel slide) — elements hand-matted locally per the Round 2 recipe and composed into a wide lockup; no generated pixels in the logo"
     ],
     "fonts": {
       "identified": "Their real wordmark is GREEN SCRIPT / cursive lettering with an underline swoosh on a black sign, flanked by cream four-leaf clovers, with 'Grill & Billiard's' in smaller red script below (signage photos + Facebook flyers). No bold sans anywhere in their branding.",
@@ -303,10 +318,11 @@
       "email: no publicly published business email found — left null; the booking form + click-to-call carry the contact block.",
       "hours: venue hours use the Google listing (Sun 12–10 PM); their own posts list kitchen hours ending Sun 9 PM — confirm which to publish before any send.",
       "rating: Google 4.7 / 221 reviews used (via RestaurantJump); a second aggregator shows 4.8 / 102 — conflict recorded, Google figure chosen.",
-      "real photos: their Google listing photo could not be downloaded (blocked, returned HTML) — the image set is Muse-generated in their palette instead; swap in real photos when pullable.",
       "Canva finish: the Canva connector cannot upload local files / has no asset input (documented standing gap) — heroes were generated and finished locally (PIL prep + local logo keying per the Round 2 recipe) instead; recorded, not skipped silently.",
       "motion: no video/GIF element this mock — still-image version shipped per run instructions step 6; food/bar trade suits motion, add when the factory renders it.",
-      "ordering: the ask wants food + billiard-supply ordering with card processing — the mock's booking form is a demo only (no live ordering), as on every mock; the real build is where ordering gets wired."
+      "ordering: the ask wants food + billiard-supply ordering with card processing — the mock's booking form is a demo only (no live ordering), as on every mock; the real build is where ordering gets wired.",
+      "real photos: RESOLVED by REDO #5 (Nov 30, 2026) — the earlier Google-photo block no longer applies; 13 real-photo instances now ship (hero + 5 services + 7 gallery), all pulled from their own Instagram/Facebook photos. Zero generated images remain on this mock.",
+      "model3d: the assets-3d library has no billiards/pool model; 'burger' (grill side of the business) is the assigned best trade match. Adding a billiards figure is a shared-factory stockpile ops task, outside this redo's scoped push."
     ],
     "buildLog": [
       {
@@ -328,6 +344,18 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): GENERATED WORDMARK REMOVED — invented (real wordmark is green script on black with cream clovers + red script sub-line; the mock's was a green-accented Anton-style mark). Logo set null. Palette set explicitly from sign samples. Fonts re-matched: Anton -> Pacifico script."
+      },
+      {
+        "stage": "REDO #5 research — real Instagram found (@luckybreakgrillnbilliards, not the @lucky.break.grill cross-post tag), 22 post images pulled + viewed; Places gallery pulled (13 images incl. storefront sign photo); FB reels checked (no hall wide shot)",
+        "at": "2026-11-30T21:42-05:00 → 21:53-05:00"
+      },
+      {
+        "stage": "REDO #5 assets — logo FOUND + extracted (sign wordmark black-key hand-matte per Round 2 recipe + gold clover from their own card graphic, composed wide lockup, QA gate passed on white/dark/green/cream + 3x zoom); 13 real photos prepped (hero crop subject-right: bar + Tournament Edition table)",
+        "at": "2026-11-30T21:53-05:00 → 22:05-05:00"
+      },
+      {
+        "stage": "REDO #5 JSON written — rich schema kept; logo set (found extraction), hero + all service/gallery images swapped generated -> real, Instagram link added, fieldGaps updated",
+        "at": "2026-11-30T22:05-05:00"
       }
     ],
     "colors": {
