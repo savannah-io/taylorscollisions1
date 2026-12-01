@@ -17,6 +17,10 @@
       {
         "at": "2026-12-01T09:58-05:00",
         "stage": "JSON written (rich Eclipse schema): Barlow Condensed/Barlow/Instrument Serif, crimson-gold palette from his cover art, model3d=camera + particles explicitly true, map = Hollywood, Los Angeles, CA, structured descriptive hours, 13 image instances, render-size shares measured (26.7% desktop / 36.5% mobile colour-mask)"
+      },
+      {
+        "at": "2026-12-01T10:35-05:00",
+        "stage": "DEC 1 UPGRADE — MAIN LINE: hero REGENERATED (builder-cron hero failed Ju's render-size bar at 26.7% desktop / 36.5% mobile colour-mask). New v2 heroes: extreme close-up lit marquee + red curtain + fanned blank-cover pulp books, desktop 1920w + dedicated mobile portrait, realism PASS first generation both (no text, no faces). Render-size check (object-cover sims from built webps): desktop 1440x640 subject span 71% width x 99% height; mobile 390x620 subject span 99% x 99%. Editing & Anthologies service was imageless — new gen-6 editor's-desk still generated (realism PASS first gen) and wired in. All other slots re-audited and kept."
       }
     ],
     "builtFrom": [
@@ -34,10 +38,10 @@
     "dec1Checks": {
       "clarityAtAGlance": "pass — headline names his three series (Pulp Heroes / Secret Agents / Starships); services are his actual book series and subjects",
       "fontsBothChecks": "pass — verified against his cover/marquee branding AND highly readable (see _meta.fonts)",
-      "heroGeneratedHyperReal": "pass — generated cinema-marquee hero, desktop + mobile compositions, realism-inspected (no waxy surfaces, no garbled text, no faces)",
-      "heroRenderSize": "measured — colour-mask subject share 26.7% desktop / 36.5% mobile; the lit marquee + curtain subject spans the right ~55% of the desktop frame and ~95% of the mobile frame; subject unmistakable at render size in both",
+      "heroGeneratedHyperReal": "pass — v2 generated close-up marquee/curtain/pulp-books hero, desktop + mobile compositions, realism PASS first generation (no garbled text — marquee panels blank, book covers blank; no faces)",
+      "heroRenderSize": "PASS after Dec 1 main-line regeneration — object-cover sims from built webps: desktop 1440x640 subject span 71% width x 99% height; mobile 390x620 subject span 99% x 99% (was 26.7% / 36.5% colour-mask on the cron-built hero — FAIL, replaced)",
       "hoursProminent": "pass — complete structured descriptive hours rows (releases / catalogue / conventions) feeding header bar, footer Hours card and booking card",
-      "imageCount": "13 instances — hero desktop + hero mobile + 5 service images + 7 gallery images (2 hero files repeat in gallery by design)",
+      "imageCount": "15 instances — hero desktop + hero mobile + 6 service images (all six services now imaged) + 7 gallery images (2 hero files repeat in gallery by design)",
       "mapSet": "pass — map.query = Hollywood, Los Angeles, CA (real locality from his published bio; no street address published)",
       "pop": "pass — crimson/gold noir palette, 13 image instances, bespoke Empire of Entertainment story section"
     },
@@ -133,7 +137,7 @@
     "eyebrow": "Charles Lee Jackson II",
     "images": [
       {
-        "alt": "A golden-age Hollywood movie palace marquee glowing over red velvet curtains at night",
+        "alt": "A golden-age Hollywood movie palace marquee in extreme close-up — glowing bulbs, red velvet curtain and a fan of aged pulp paperbacks",
         "src": "generated/charles-lee-jackson-ii-hero-ai.jpg"
       },
       {
@@ -360,7 +364,8 @@
     {
       "blurb": "Editor of Ad Astra and Beyond: The Forry Award Anthology — fiction, non-fiction, art and even a filk song from the talents honoured with LASFS's Forry Award.",
       "icon": "clipboard-check",
-      "name": "Editing & Anthologies"
+      "name": "Editing & Anthologies",
+      "image": "generated/charles-lee-jackson-ii-gen-6.jpg"
     }
   ],
   "servicesSection": {
