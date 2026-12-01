@@ -17,6 +17,18 @@
    {
     "at": "2026-12-01T02:55-05:00",
     "stage": "JSON written (rich Eclipse schema)"
+   },
+   {
+    "at": "2026-12-01T03:05-05:00",
+    "stage": "validate + local build (mocks:check clean for this slug — 25 OK, 0 errors; npm run mock --local built out/eric-case-sr-trucking/: footer label exact, noindex, Oswald/Barlow fonts, map embed maps.google.com/maps?q=United%20States&z=4 present in markup, zero Taylor's Collision data, 1.1 MB local output)"
+   },
+   {
+    "at": "2026-12-01T03:07-05:00",
+    "stage": "publish (taylorscollisions1 commit 9476f77, SSH push; only this slug's JSON + hero + 4 stills staged; boro-websites commit b42bc08 via fresh clone /tmp/boro-u10 — JSON copy + tracker snapshot row for lead 216)"
+   },
+   {
+    "at": "2026-12-01T03:12-05:00",
+    "stage": "verify live (_report.json at 9476f77 — 53 live, 0 errors; slug live, 0 warnings; page HTTP 200, 109,199 B, 1.26s fetch; footer label exact, noindex, map embed live, semi-truck points preload live; all 11 asset URLs 200, points file 200 at 360 KB; logo is null by rule so no logo QA applies — nav is name text in Oswald. Formal separate-agent mobile/desktop viewport screenshot pass still owed before any outreach, same as prior runs)"
    }
   ],
   "builtFrom": [
