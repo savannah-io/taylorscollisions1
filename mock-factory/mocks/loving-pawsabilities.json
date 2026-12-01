@@ -51,6 +51,10 @@
       {
         "at": "2026-11-30T21:47-05:00",
         "stage": "REDO #4 JSON: flat legacy schema rewritten to the rich Eclipse/Logan schema — hero, ctaBand, services with images+prices, 8-image gallery, process rewritten as their rescue story (shelters & streets -> full vetting & rehab -> foster & forever homes), booking form, footer, social"
+      },
+      {
+        "at": "2026-11-30T22:03-05:00",
+        "stage": "REDO #4 publish: commit 3932229 pushed to main (own clone redo-clones/loving-pawsabilities, pull --rebase first, push scoped to this slug only); live _report.json confirms 3932229 — loving-pawsabilities live, 0 errors, 0 warnings. Live verification: HTML 106,409 B in 0.71 s; 15/15 live assets byte-identical (MD5) to the local build; dog points file live at /_points/dog.bin (360,016 B); theme #9751A7 served (RGB 151 81 167); live logo.webp composited on white/purple/dark/cream + heart zoom — clean"
       }
     ]
   },
