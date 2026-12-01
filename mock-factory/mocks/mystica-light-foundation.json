@@ -377,6 +377,16 @@
         "stage": "map-hours-fontsbothchecks",
         "at": "2026-12-01T01:52:00-05:00",
         "note": "Ju's additional Dec 1 rules applied: (1) fonts both-checks documented in _meta.fonts (branding fit vs their flyers/site/socials + readability basis); (2) map field set {query: 'Slatington, PA', zoom: 12} so the footer's real Google Map embed shows their area; (3) hours converted to a structured 3-row table for the footer Hours card + announcement.hours set for the header bar and booking card; (4) image count kept high — 13 instances (hero bg + 4 services + 8 gallery), up from 12."
+      },
+      {
+        "stage": "publish",
+        "at": "2026-12-01T01:56:00-05:00",
+        "note": "Committed f386be8 (fonts + clarity copy + 4 generated images + accent) and a204580 (map + structured hours + fonts both-checks docs), pushed to taylorscollisions1 main, scoped to mystica files only. Live _report.json at a204580: mystica-light-foundation live, 0 errors, 0 warnings."
+      },
+      {
+        "stage": "verify",
+        "at": "2026-12-01T02:05:00-05:00",
+        "note": "Live page 200 (116,147 B in 0.59s). Live markup: Fraunces x16 + Open Sans x28, ZERO Great Vibes/Manrope; new headline present; primary #3B2D55 / --p-500 59 45 85 and accent #C080B0 served. MAP: live HTML carries the real Google embed src maps.google.com/maps?q=Slatington, PA&z=12&output=embed (footer Visit card iframe, lazy-mounted by template design). HOURS: all 3 structured rows + announcement.hours present in live markup (header bar, booking card, footer Hours card). All 15 live assets HTTP 200 with byte sizes identical to the local build (hero-desktop 59,184 / hero-mobile 33,874 / logo 29,562 / services 38,668-146,820 / photos 20,098-343,134); live hero-desktop.webp sha256 identical to the local build file; live logo.webp MD5 4d4b3afd... — byte-identical to the Redo #3 QA-passed logo, composited clean on dark plum post-publish. /_points/candles.bin live at 360,016 B. Desktop + mobile verified via built + live markup, asset fetches and composites (no headless browser in this environment — stated honestly); the formal separate browser pass remains the pre-outreach gate."
       }
     ]
   }
