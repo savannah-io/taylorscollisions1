@@ -345,6 +345,10 @@
    {
     "stage": "DEC 1 UPGRADE JSON (hero pair wired; fonts.accent Playfair Display -> false with dec1Checks recorded; map {query: Waukegan, IL, zoom: 12} added — real locality on record, no street address published or invented; services 1/2/6 images updated; gallery 5 -> 6 images; image instances 11 -> 13)",
     "at": "2026-12-01T09:32-05:00"
+   },
+   {
+    "stage": "DEC 1 UPGRADE publish + live verify (commit aad624d; Vercel deploy confirmed AT aad624d via _report.json — slug live, 0 errors, gift-box advisory warning only; live hero-desktop.webp fetched and visually confirmed as the new close-composition hero; live markup carries the Waukegan IL map embed, Barlow Condensed + Roboto only (Playfair count 0), footer label, noindex, gift-box points; live logo.webp re-composited on white/navy — clean; local --only build attempted twice and failed both times on shared-tree contention (prepare EPIPE, then next-build ENOENT rename while 4+ parallel agent builds ran) — verification rests on mocks:check clean + the live deploy built from this exact commit)",
+    "at": "2026-12-01T09:45-05:00"
    }
   ],
   "fieldGaps": [
