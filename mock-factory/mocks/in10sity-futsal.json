@@ -1,0 +1,372 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "slug": "in10sity-futsal",
+  "businessName": "IN10SITY Futsal",
+  "trade": "Youth futsal club & academy — club teams, technical training, camps, league play and tournaments",
+  "town": "La Plata, MD",
+  "vibe": "street",
+  "theme": {
+    "primary": "#BFA30A",
+    "dark": "#0A0A0B"
+  },
+  "logo": {
+    "src": "generated/in10sity-futsal-logo.png",
+    "alt": "IN10SITY Futsal badge — the club's real logo, pulled from their own website and upscaled",
+    "withName": false
+  },
+  "phone": "301-266-6168",
+  "email": "in10sityfutsal@gmail.com",
+  "address": "9010 Frank Tippett Road, Upper Marlboro, MD 20772",
+  "hours": [
+    {
+      "days": "Club Teams & Training",
+      "time": "By program schedule"
+    },
+    {
+      "days": "Tryouts & Registration",
+      "time": "Seasonal — see programs"
+    },
+    {
+      "days": "Office & Admin",
+      "time": "Call 301-266-6168"
+    }
+  ],
+  "about": "IN10SITY Futsal is the DMV's elite club-neutral youth futsal club, based in Southern Maryland. It was founded by U.S. Men's National Futsal Team players Jon Orlando, Brandon Catena and Ryan Russell, and its teams have won 6 USFF national championships and 34 regional championships. The club runs youth club teams, technical training, camps and clinics, the Potomac Futsal League and the Futsal Supercup from the In10sity Futsal Center in La Plata and its newest location in Upper Marlboro.",
+  "ctaText": null,
+  "announcement": {
+    "hours": "La Plata & Upper Marlboro, MD · Call 301-266-6168",
+    "mobilePill": "Youth Futsal",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Programs",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    },
+    {
+      "label": "Join",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Join the Club",
+    "target": "schedule"
+  },
+  "headline": "Elite youth futsal in Southern Maryland",
+  "hero": {
+    "background": {
+      "desktop": "generated/in10sity-futsal-hero.webp",
+      "mobile": "generated/in10sity-futsal-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "La Plata & Upper Marlboro, MD · Youth Futsal Club",
+    "headline": [
+      "Youth futsal, coached by",
+      "*national team* players."
+    ],
+    "tagline": "Club Teams · Technical Training · Camps · League Play",
+    "subheadline": "IN10SITY Futsal is the DMV's elite club-neutral futsal club — founded by U.S. Men's National Futsal Team players, with 6 national championships and 34 regional titles, developing boys and girls across Southern Maryland.",
+    "primaryCta": {
+      "label": "Join the Club",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See the Club",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "value": "6×",
+        "label": "USFF National Championships"
+      },
+      {
+        "value": "34×",
+        "label": "Regional Championships"
+      },
+      {
+        "value": "500",
+        "label": "Tryout registrations"
+      }
+    ],
+    "scrollCue": "See the Programs"
+  },
+  "ctaBand": {
+    "kicker": "Home court: In10sity Futsal Center — La Plata, MD · Now also at 9010 Frank Tippett Rd, Upper Marlboro",
+    "title": [
+      "The Future",
+      "Is *Now.*"
+    ],
+    "callLabel": null,
+    "bookLabel": "Join the Club ↓"
+  },
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "Built by pros.",
+      "Run like *family.*"
+    ],
+    "text": "IN10SITY was founded by three U.S. Men's National Futsal Team players — Jon Orlando, Brandon Catena and Ryan Russell — who built the club they wanted to play for: club-neutral, technical, and relentless about development. Jon Orlando played professionally for the Baltimore Blast and North Carolina FC and co-captained the U.S. Men's National Futsal Team. The results show on the court — and in the players: In10sity kids have gone on to U.S. youth national team places and professional debuts. As Jonny puts it, In10sity is a family, not just a program.",
+    "steps": [
+      {
+        "icon": "trophy",
+        "title": "6× National Champions",
+        "body": "Six USFF national championships and 34 regional titles — the club's own record, earned across its youth teams."
+      },
+      {
+        "icon": "star",
+        "title": "Coached by National Team Players",
+        "body": "Every program is led by coaches who have played the game at its highest level, including current and former U.S. Men's National Futsal Team players."
+      },
+      {
+        "icon": "rocket",
+        "title": "Players Reach the Next Level",
+        "body": "In10sity players have earned U.S. youth national team places — and one who started here at age eight made his professional debut with D.C. United."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "How we train",
+    "promises": [
+      "Technical first — footwork, passing & receiving, patterns and finishing (the club's own session curriculum)",
+      "Club-neutral — players from any club can train and compete here",
+      "Boys & girls programs, from first futsal seasons to national-level teams",
+      "Two Southern Maryland homes — La Plata and Upper Marlboro"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Join IN10SITY",
+    "title": [
+      "Start with a",
+      "*tryout.*"
+    ],
+    "text": "Tell us about your player and what you're looking for — a club team, training, a camp or league play. The club office will point you to the right program and the next tryout or session.",
+    "cardTitle": "Player Interest Form",
+    "cardSubtitle": "IN10SITY Futsal · Youth Futsal Club · Southern Maryland",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "Player's age group",
+      "placeholder": "e.g. 2014 boys, 2012 girls…"
+    },
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Your player's experience, the program you're eyeing, your home location…"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "Programs",
+    "title": "Teams. Training. *Titles.*",
+    "text": "Everything the club runs, in one place — seasonal club teams, year-round technical training, camps and clinics, the Potomac Futsal League, the Futsal Supercup, and tryouts for the next season's rosters.",
+    "featuredLabel": "Register Interest →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Club Teams",
+      "icon": "user-group",
+      "price": null,
+      "blurb": "Seasonal youth club teams for boys and girls, competing across the region and the country — club-neutral, so players from any club belong here.",
+      "image": "generated/in10sity-futsal-gen-1.jpg"
+    },
+    {
+      "name": "Technical Training",
+      "icon": "bolt",
+      "price": null,
+      "blurb": "Focused sessions built on the club's own curriculum — footwork, passing and receiving, passing patterns and finishing, in intense 90-minute blocks.",
+      "image": "generated/in10sity-futsal-gen-2.jpg"
+    },
+    {
+      "name": "Camps & Clinics",
+      "icon": "sun",
+      "price": null,
+      "blurb": "The Summer Training Series, Nationals Prep and holiday clinics — open training blocks that sharpen players between seasons.",
+      "image": "generated/in10sity-futsal-gen-3.jpg"
+    },
+    {
+      "name": "Potomac Futsal League",
+      "icon": "trophy",
+      "price": null,
+      "blurb": "The club's own league — organized futsal competition for youth teams across the DMV, run out of IN10SITY's Maryland homes.",
+      "image": "generated/in10sity-futsal-gen-4.jpg"
+    },
+    {
+      "name": "Futsal Supercup",
+      "icon": "fire",
+      "price": null,
+      "blurb": "IN10SITY's tournament stage — high-intensity futsal weekends where the club's teams test themselves against top competition.",
+      "image": "generated/in10sity-futsal-photo-2.jpg"
+    },
+    {
+      "name": "Tryouts",
+      "icon": "clipboard-check",
+      "price": null,
+      "blurb": "Seasonal tryouts for club team rosters — the last round drew 500 registrations. Watch the club's programs page for the next window.",
+      "image": "generated/in10sity-futsal-photo-1.jpg"
+    }
+  ],
+  "gallery": {
+    "eyebrow": "IN10SITY FUTSAL",
+    "title": "The Work & The *Proof.*",
+    "text": "On the court in black & volt — real match photos from the club's own posts, with concept imagery in the club's colours. (This concept page's imagery is illustrative; the club's channels carry the full archive.)",
+    "images": [
+      {
+        "src": "generated/in10sity-futsal-photo-1.jpg",
+        "alt": "IN10SITY players training at the club's Thanksgiving ScrimmageFest (club photo)"
+      },
+      {
+        "src": "generated/in10sity-futsal-photo-2.jpg",
+        "alt": "An IN10SITY player on the ball in a match in the black and volt kit (club photo)"
+      },
+      {
+        "src": "generated/in10sity-futsal-gen-6.jpg",
+        "alt": "A goalkeeper diving to save a futsal ball under arena lights"
+      },
+      {
+        "src": "generated/in10sity-futsal-gen-5.jpg",
+        "alt": "Gold championship trophies and a worn futsal ball on a dark court"
+      },
+      {
+        "src": "generated/in10sity-futsal-gen-3.jpg",
+        "alt": "Rows of young players with balls at their feet watching a coach demonstrate"
+      },
+      {
+        "src": "generated/in10sity-futsal-gen-4.jpg",
+        "alt": "Two youth teams shaking hands at center court before a league match"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "The Future Is Now",
+    "title": "Come *train* with us.",
+    "button": {
+      "label": "Join the Club",
+      "target": "schedule"
+    },
+    "about": null,
+    "extraLink": null
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/in10sityfutsal",
+    "facebook": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "trophy",
+  "model3dTrade": "sports leagues / youth academy — the library has NO soccer or futsal ball figure (gap logged in _meta.fieldGaps); the trophy is the library's sports-leagues figure and matches the club's championship identity (6x national, 34x regional titles).",
+  "map": {
+    "query": "9010 Frank Tippett Road, Upper Marlboro, MD 20772",
+    "zoom": 14
+  },
+  "lead": {
+    "askQuote": null,
+    "askType": "recommendation",
+    "askerHandle": "@jonliveson",
+    "askerName": "Jonny Orlando",
+    "contactMethod": "DM (Threads)",
+    "platform": "Threads",
+    "postDate": "2026-12-01",
+    "sourcePostUrl": "https://www.threads.com/@jonliveson/post/DgaM_ysDbJn",
+    "tier": 1
+  },
+  "press": [],
+  "fonts": {
+    "display": "Archivo Black",
+    "body": "Archivo",
+    "accent": "Instrument Serif"
+  },
+  "_meta": {
+    "builtFrom": [
+      "hunt Run 68 filing (#242) + Master Tracker Hourly Leads row 218",
+      "in10sityfutsal.com — Our Staff / Contact Info / Available Programs pages (read live Dec 1, 2026)",
+      "@in10sityfutsal Instagram bio + posts (via instagram-cli / zeitgeist thumbnails)",
+      "@jonliveson Threads bio (via threads-cli) + his AD11 coach-spotlight post",
+      "research packet: hidden_files/mock-assets/in10sity-futsal/research-packet.md"
+    ],
+    "fieldGaps": [
+      "HOURS NOT PUBLISHED: the club publishes no weekly hours anywhere found — hours rows are structured 'by program schedule / call 301-266-6168' rows (Family Life precedent), never invented times.",
+      "PRICES NOT PUBLISHED: no program pricing is published — every service price is null rather than invented.",
+      "STREET ADDRESS: the only published street address is the newest location, 9010 Frank Tippett Road, Upper Marlboro, MD 20772 (their own announcement graphic); the La Plata center's street address is not published — La Plata is carried as the home locality in copy.",
+      "ASK VERBATIM QUOTE: not captured at filing and the Threads thread could not be re-loaded with available tools (threads-cli media-entity error; browser fetch blocked) — askQuote is null, never reconstructed. The filing's summary is the record.",
+      "RESOLVED-STALE: comment-level check could not be completed for the same tool reason; the ask is same-day fresh, the hunt read it in full this morning and filed it open, and no acceptance/hire announcement exists anywhere — recorded here for the formal verify pass.",
+      "FACEBOOK: the club's Facebook page URL could not be verified (site embeds it without a readable URL) — social.facebook is null.",
+      "3D MODEL: no soccer/futsal ball figure exists in the assets-3d library — 'trophy' assigned as the sports-leagues match; a ball figure is the add when the stockpile grows.",
+      "CANVA FINISH: the Canva connector cannot upload local files (standing documented gap) — generated heroes were finished locally per the pipeline recipe (crop/grade/export) instead. The both-steps intent is recorded; the Canva step itself remains the standing gap.",
+      "RATINGS/REVIEWS: none verified — rating/reviewCount null, reviews empty; no fake social proof."
+    ],
+    "colors": {
+      "primary": "#BFA30A (UI shade) — brand volt sampled at #F1EA1A",
+      "dark": "#0A0A0B",
+      "source": "SAMPLED from the club's real badge (ring/lettering yellow mean RGB 241/234/26 = #F1EA1A) and their black kits/graphics. The UI primary is a deepened shade of that same volt (#BFA30A) because the factory legibility check flags the raw volt as too light for white button text; the badge, kits and imagery carry the true volt. Red #F31617 exists in the wordmark's '10' but is a micro-accent in their art, so the system runs black + volt like their kits and posters."
+    },
+    "fonts": {
+      "identified": "The club's own graphics (tryouts/PG County posters, staff cards) use a heavy athletic grotesque in caps — wordmark-weight black lettering on black grounds — with a clean grotesque body. No script anywhere in their branding.",
+      "chosen": {
+        "display": "Archivo Black",
+        "body": "Archivo",
+        "accent": "Instrument Serif"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Archivo Black is the factory library's closest match to the heavy grotesque caps in the club's own poster/wordmark art; body Archivo is the same family at text weight, as in their graphics. (b) READABLE — clean grotesques at both roles; no script/display faces in page text; the badge's own lettering lives only inside the real logo artwork.",
+      "why": "Set EXPLICITLY in the JSON. Pairing differs from the other Archivo Black mock (Tasties: Archivo Black / DM Sans / Fraunces, food palette) in body face, accent treatment and the black + volt sports system."
+    },
+    "dec1Checks": {
+      "heroHyperReal": "PASS — generated hyper-real hero pair, realism-inspected on first generation (0 regenerations across all 8 generated images: no waxy surfaces, no garbled text, no extra limbs, worn balls/courts throughout).",
+      "heroRenderSize": "PASS both viewports — desktop hero: player + ball subject cluster spans the right ~45% of frame width x ~95% of height, ball alone ~28% W x ~38% H, clean dark left third for text. Mobile hero: player + ball fill ~75% W x ~62% H. Subjects large and unmistakable at render size.",
+      "clarityAtAGlance": "PASS — eyebrow states town + 'Youth Futsal Club'; headline says youth futsal coached by national team players; service names are the club's real programs (Club Teams, Technical Training, Camps & Clinics, Potomac Futsal League, Futsal Supercup, Tryouts).",
+      "pop": "PASS — black + volt street system, sharp corners, trophy 3D point figure with particles, cinematic arena imagery, real club photos in the gallery.",
+      "mapRealGoogleEmbed": "SET — map {query: '9010 Frank Tippett Road, Upper Marlboro, MD 20772', zoom: 14} (their published street address) + address line set so the footer Visit card renders the embed; live-markup confirmation written into verify.md.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — real published-hours gap documented, no invented times.",
+      "imageCount": "14 instances (hero pair + 6 service images + 6 gallery images); 10 unique files (2 heroes + 6 generated stills + 2 real club photos)."
+    },
+    "buildLog": [
+      {
+        "at": "2026-12-01T11:57-05:00",
+        "stage": "build start — research: Run 68 filing read; Threads profile + ask-post checks; IN10SITY site/IG research; Rule 31 + identification decided (see research packet)"
+      },
+      {
+        "at": "2026-12-01T12:05-05:00",
+        "stage": "assets: real logo pulled from their site + upscaled (step 2), QA composites pass; 2 real club photos pulled; 8 images generated, all realism-PASS first generation"
+      }
+    ]
+  }
+}
