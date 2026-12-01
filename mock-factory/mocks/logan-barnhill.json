@@ -54,8 +54,8 @@
   "headline": null,
   "hero": {
     "background": {
-      "desktop": "generated/logan-barnhill-hero.webp",
-      "mobile": "generated/logan-barnhill-hero.webp",
+      "desktop": "generated/logan-barnhill-hero-real.jpg",
+      "mobile": "generated/logan-barnhill-hero-real.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -170,7 +170,7 @@
       "price": "$100/hr",
       "icon": "musical-note",
       "blurb": "Just Logan and his guitar — original songs and heartfelt storytelling, solo.",
-      "image": "generated/logan-barnhill-photo-1.jpg"
+      "image": "generated/logan-barnhill-photo-10.jpg"
     },
     {
       "name": "Woolsey — Roots Revival Trio",
@@ -183,13 +183,13 @@
       "name": "Logan & Sunny — Duo",
       "icon": "heart",
       "blurb": "Logan with Sunny Barnhill — harmonies and a vintage microphone, the pairing on his posters from The Gramophone to Eckert's Cider Shed.",
-      "image": "generated/logan-barnhill-gen-2.jpg"
+      "image": "generated/logan-barnhill-photo-8.jpg"
     },
     {
       "name": "Songwriting & Original Music",
       "icon": "sparkles",
       "blurb": "Songwriting is his biggest passion — original material featured on 103.5 FM's Heartland Sessions, and the 'Goin' Home' EP, out now.",
-      "image": "generated/logan-barnhill-theme-3.jpg"
+      "image": "generated/logan-barnhill-photo-9.jpg"
     },
     {
       "name": "Weekly Open Jam Hosting",
@@ -346,6 +346,10 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly in JSON, sampled from his wordmark/poster tones (was 'brown' preset). Logo audited: RECREATION of his real poster wordmark — kept. Fonts kept: Fraunces/Lato (his match; he keeps Fraunces under Ju's order)."
+      },
+      {
+        "at": "2026-11-30T21:13-05:00 → 21:20-05:00",
+        "stage": "REDO #1 (Ju's redo queue, Nov 30, 2026): REAL IMAGES pass. Instagram re-read via connector (profile @loganbarnhillmusic: 482 posts, bio unchanged; profile picture byte-identical to the build's copy — MD5 match — still the B&W performance photo, NO logo on his profile). HERO is now his real performance photo (James Shipman, Rude Dog Pub — the 2048x1536 original of gallery photo-1) replacing the generated hero. Service images: Solo = real portrait of Logan cropped from his own Buddy's poster (photo-10); Logan & Sunny duo = tighter real crop of the Shipman photo (photo-8); Songwriting = real photo of Logan over his guitar cropped from his own July booking poster (photo-9). Woolsey trio + Open Jam keep their round-2 generated stills — no real photo exists for those slots (Woolsey is a brand-new project with no published photos; no El Gatos jam photo is pullable). Gallery unchanged (7 real images). LOGO vs INSTAGRAM: compared side by side with his Johnny B's poster wordmark from his Instagram — same script lettering, cream fill, brown outline, crescent moon tucked at the B; his IG profile carries no separate logo (profile pic is a photo). MATCH — recreation kept as-is. Standing rules re-verified: colors #8D523F/#1C0F08 in JSON (his poster tones), Fraunces/Lato, model3d=acoustic-guitar, particles=true, dimmed hero gradient is template-level (commit 8c766fa)."
       }
     ],
     "fieldGaps": [
@@ -359,7 +363,8 @@
       "Facebook: his profile is not accessible via the facebook-cli connector (HTTP 403 Profile Not Accessible — connector reads friends only), so no Facebook photos could be pulled this run; every gallery image came from his public Instagram.",
       "Linktree: linktr.ee fetch was blocked this run; the previous build's Linktree facts (handle loganbarnhillmusic) stand as recorded there.",
       "motion: no hero video generated this run — still-image hero shipped.",
-      "rating / reviewCount / reviews: none verified — hidden."
+      "rating / reviewCount / reviews: none verified — hidden.",
+      "REDO (Nov 30, 2026): the James Shipman Rude Dog carousel on his Instagram (post DfviTYTDGCd, 'More photos from last night taken by James Shipman') holds more real performance photos, but only slide 1 is in hand (the 2048x1536 original used as the new hero) — the Instagram connector returns post records without media URLs or carousel children, and a direct page fetch failed, so slides 2+ could not be pulled this run. If they become pullable, the two remaining generated service stills (Woolsey trio, Open Jam) are the first slots to upgrade."
     ],
     "colors": {
       "primary": "#8D523F",
