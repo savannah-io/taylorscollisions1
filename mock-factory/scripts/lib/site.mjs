@@ -37,7 +37,7 @@ const BLOCK_KEYS = {
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
   announcement: ['hours', 'mobilePill', 'showAddress'],
   effects: ['particles', 'waves', 'aurora', 'smoothScroll', 'grain', 'actionBar', 'cursorHalo', 'cursorSparks', 'ambientField', 'cursor'],
-  logo: ['src', 'alt', 'style'],
+  logo: ['src', 'alt', 'style', 'withName'],
   fonts: ['display', 'body', 'accent'],
   style: ['grounds', 'buttons', 'corners', 'align', 'eyebrow', 'paper'],
 }
@@ -185,6 +185,11 @@ export function buildSite(j, core, ctx) {
   if (logoSpec.style != null) {
     if (LOGO_STYLES.includes(logoSpec.style)) logoStyle = logoSpec.style
     else warn('logo.style', `"${logoSpec.style}" isn't a logo style. Use one of: ${LOGO_STYLES.join(', ')} (auto = picked for you).`)
+  }
+  let logoWithName = false
+  if (logoSpec.withName != null) {
+    if (typeof logoSpec.withName === 'boolean') logoWithName = logoSpec.withName
+    else warn('logo.withName', `"${logoSpec.withName}" isn't true/false — the name-beside-logo flag was ignored.`)
   }
 
   // ---- contact ------------------------------------------------------------------
@@ -443,7 +448,7 @@ export function buildSite(j, core, ctx) {
         mono: fonts.mono ? { name: fonts.mono.name } : null,
       },
       style,
-      logoAlt, logoStyle, intro, ribbon, press, map, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
+      logoAlt, logoStyle, logoWithName, intro, ribbon, press, map, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
       services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,

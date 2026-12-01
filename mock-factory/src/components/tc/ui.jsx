@@ -97,12 +97,25 @@ export function Logo({ site, name, surface = 'light', className = '' }) {
   let mode = site.logoStyle || 'auto'
   if (L.mode === 'badge' && mode !== 'original') mode = 'badge'
   if (mode === 'auto') mode = surface === 'light' ? (L.luma > 0.62 ? 'mono' : 'original') : L.luma < 0.45 ? 'mono' : 'original'
-  if (mode === 'mono') {
-    return <span role="img" aria-label={L.alt} className={`logo-mono ${className}`} style={{ WebkitMaskImage: `url(${L.src})`, maskImage: `url(${L.src})`, aspectRatio: `${L.width} / ${L.height}` }} />
+  const mark = (cls) => {
+    if (mode === 'mono') {
+      return <span role="img" aria-label={L.alt} className={`logo-mono ${cls}`} style={{ WebkitMaskImage: `url(${L.src})`, maskImage: `url(${L.src})`, aspectRatio: `${L.width} / ${L.height}` }} />
+    }
+    // eslint-disable-next-line @next/next/no-img-element
+    const img = <img src={L.src} alt={L.alt} width={L.width} height={L.height} className={mode === 'badge' ? '' : `logo-img ${cls}`} />
+    return mode === 'badge' ? <span className={`logo-badge ${cls}`}>{img}</span> : img
   }
-  // eslint-disable-next-line @next/next/no-img-element
-  const img = <img src={L.src} alt={L.alt} width={L.width} height={L.height} className={mode === 'badge' ? '' : `logo-img ${className}`} />
-  return mode === 'badge' ? <span className={`logo-badge ${className}`}>{img}</span> : img
+  // Badge/seal/icon logos don't carry the name in their artwork — Ju's nav rule (Nov 30, 2026):
+  // when the JSON sets logo.withName, the name rides beside the mark in the display font.
+  if (site.logoWithName) {
+    return (
+      <span className={`inline-flex items-center gap-2.5 md:gap-3 min-w-0 ${className}`}>
+        {mark('h-full shrink-0')}
+        <span className="font-display leading-none whitespace-nowrap text-[0.95rem] md:text-[1.15rem]">{name}</span>
+      </span>
+    )
+  }
+  return mark(className)
 }
 
 /**

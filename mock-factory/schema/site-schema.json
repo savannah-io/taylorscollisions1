@@ -212,6 +212,10 @@
                 "badge"
               ],
               "description": "auto (default) = their colours where they contrast, else one colour; original; mono; badge (framed)."
+            },
+            "withName": {
+              "type": "boolean",
+              "description": "true = the business name ALSO shows as text beside the logo image in the nav and footer, set in the display font. For badge/seal/icon logos whose artwork doesn't contain the name. Leave unset (false) when the name is already inside the logo artwork (wide wordmarks)."
             }
           },
           "additionalProperties": false

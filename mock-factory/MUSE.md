@@ -601,6 +601,11 @@ vibe (its body or display font; the studio vibe uses Geist Mono).
    (`auto` default · `original` their colours always · `mono` one colour always · `badge` framed).
 - Never use a person's photo as a logo. No logo → `"logo": null`, and their name shows as a
   styled text logo.
+- **Name beside the logo (Ju's nav rule, Nov 30, 2026):** if the logo is a badge/seal/icon
+  whose artwork doesn't carry the business name, set
+  `"logo": { "src": "generated/<slug>-logo.png", "withName": true }` — the nav and footer
+  then show the business name as text beside the mark, set in the mock's display font.
+  Leave `withName` unset when the name is already inside the logo artwork (wide wordmarks).
 
 ### 4.7 Hero background: image and/or video, desktop and mobile
 | Slot | Spec | If missing |

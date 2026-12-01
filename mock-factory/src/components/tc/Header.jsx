@@ -61,7 +61,7 @@ export default function Header({ m }) {
 
       <div className="nav-bar">
         <nav className="container nav-row">
-          <a href="#top" className="shrink-0 h-[30px] md:h-[34px] flex items-center max-w-[58vw] md:max-w-[250px]" aria-label={`${m.businessName} — home`}>
+          <a href="#top" className={`shrink-0 h-[30px] md:h-[34px] flex items-center ${site.logoWithName ? 'max-w-[80vw] md:max-w-[400px]' : 'max-w-[58vw] md:max-w-[250px]'}`} aria-label={`${m.businessName} — home`}>
             <Logo site={site} name={m.businessName} surface={tone} className="h-full" />
           </a>
           <div className="hidden md:flex items-center gap-8 ml-auto">
@@ -79,7 +79,7 @@ export default function Header({ m }) {
         {open && (
           <motion.div className={`fixed inset-0 z-[70] md:hidden flex flex-col sec-${sheetTone === 'light' ? 'light' : 'dark'}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}>
             <div className="container nav-row">
-              <span className="h-[30px] flex items-center max-w-[58vw]"><Logo site={site} name={m.businessName} surface={sheetTone} className="h-full" /></span>
+              <span className={`h-[30px] flex items-center ${site.logoWithName ? 'max-w-[80vw]' : 'max-w-[58vw]'}`}><Logo site={site} name={m.businessName} surface={sheetTone} className="h-full" /></span>
               <button onClick={() => setOpen(false)} aria-label="Close menu" className="icon-btn ml-auto">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
               </button>

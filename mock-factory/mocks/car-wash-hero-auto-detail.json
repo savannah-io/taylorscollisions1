@@ -13,7 +13,8 @@
  },
  "logo": {
   "src": "generated/car-wash-hero-auto-detail-logo.png",
-  "alt": "CarWasHero Auto Detail"
+  "alt": "CarWasHero Auto Detail",
+  "withName": true
  },
  "phone": "(915) 765-9030",
  "email": "Carwasheroautodetail@gmail.com",

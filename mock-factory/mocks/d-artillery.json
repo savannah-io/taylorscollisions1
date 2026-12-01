@@ -21,6 +21,10 @@
    {
     "at": "2026-11-30T19:00-05:00",
     "stage": "published (taylorscollisions1 commit 8cc1b9a; boro-websites a72d270) + live verified: _report.json at 8cc1b9a, 44 live 0 errors, slug live 0 warnings; live page HTTP 200 114,082 B (identical to local build) ~0.96s; all checked asset URLs 200; live logo.webp composited clean on dark"
+   },
+   {
+    "at": "2026-11-30T19:55-05:00",
+    "stage": "COLOURS FIX (Ju, Nov 30, 2026): theme changed from the shared 'terracotta' preset (#B5603E — byte-identical on 3 mocks) to their own explicit palette: primary #E25B31 (the bright terracotta of their needle-and-thread motif, sampled from their wordmark file generated/d-artillery-logo.png — average of the motif's red-orange pixels) + dark #1A0F0A (deep warm espresso-near-black)."
    }
   ],
   "builtFrom": "Lead #54 (hunt log): Instagram Nov 10, 2026 — D Artillery (@d_artillery313), Metro Detroit, MI: 'We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.' URGENT — RFP deadline Nov 30, 2026 (today); contact was RFP via dartillery.org/rfp, not DM. Facts verified from dartillery.org/about (mission, founder Gracie Xavier, founded 2023, address 9528 Joseph Campau Ave, Hamtramck, MI 48212, phone (313) 502-5460, hours Mon–Thu 10–3 / Sat 10–12, impact infographic: 13 sewing classes, 150 students, 30 local vendors, 7 events, 800 attendees, 6 team members, 10 Earn & Learn participants, 11 small businesses expanded), their site structured data (contactus@dartillery.org), and foundation profiles (12-week Earn & Learn sewing course in production/alteration/upcycling, sliding scale; beginning & advanced sewing classes; ESL classes; retail shop where graduates sell aprons, pillowcases and bags; women-only space in Banglatown/Hamtramck).",
@@ -314,7 +318,10 @@
  "social": {
   "instagram": "https://www.instagram.com/d_artillery313/"
  },
- "theme": "terracotta",
+ "theme": {
+  "primary": "#E25B31",
+  "dark": "#1A0F0A"
+ },
  "town": "Hamtramck, MI",
  "trade": "Sewing Center & Apparel Manufacturing",
  "vibe": "warm"
