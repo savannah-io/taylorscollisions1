@@ -69,6 +69,10 @@
       {
         "at": "2026-12-01T07:44-05:00",
         "stage": "DEC 1 UPGRADE JSON: hero.background -> generated heroes; clarity pass — hero headline now states the work plainly ('We rescue, heal & rehome dogs.'), their line 'Every dog deserves a chance to be loved.' kept as the hero tagline, top-level headline made explicit ('Dog rescue, rehabilitation & adoption — Palm Desert, CA'); hours converted from one string to a structured 3-row table (Mon–Fri / Sat 10:00 AM–6:00 PM, Sun Closed — the recorded Chewy hours) + announcement.hours set so all three placements (footer Hours card, header bar, booking card) carry it; explicit map field added {query: Palm Desert, CA, zoom: 12} on top of the audit's address fix; fonts both-checks recorded in _meta.fonts.dec1Checks (pairing unchanged — already passed); image count 13 -> 14 instances (12 real / 2 generated slots, hero now generated)"
+      },
+      {
+        "at": "2026-12-01T08:05-05:00",
+        "stage": "DEC 1 UPGRADE publish: commit 6911cfc pushed to main from taylors-work (pull --rebase first; scoped to this slug's JSON + 2 hero files only; first local build attempt collided with parallel Dec 1 upgrade builds sharing the tree — ENOTEMPTY on public/ — rebuilt solo clean). mocks:check clean for this slug (0 errors, 0 warnings). Live _report.json at 6911cfc: slug live, 0 errors, 0 warnings (53 mocks, none in error). Live verification: page HTTP 200, 109,821 B in 0.77 s — byte-size identical to the local build; hero-desktop / hero-mobile / logo / photo-9 / service-4 live files MD5-identical to the local build; map embed live (maps.google.com q=Palm Desert, CA, z=12, output=embed, both viewports' data); structured hours rows + announcement line in live markup; dog points file live (360,016 B); live logo.webp re-composited on white / brand purple / dark / cream — clean, heart cutout intact, no box/halo/fringe"
       }
     ]
   },
