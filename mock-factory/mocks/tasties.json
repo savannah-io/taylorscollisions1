@@ -17,16 +17,22 @@
       "prices: her prices appear only inside her printed-menu photo (in the gallery as her own photo); no price was transcribed or invented for the services.",
       "rating / reviewCount / reviews: no verified numbers in sources used — hidden.",
       "website: tastiessoulfood.com is linked from her IG bio; a fetch of it failed this run (browser tool error, not retried per tool guidance) — branding and facts were verified from Instagram instead.",
-      "Canva finish: not applicable this redo — zero generated images ship; every image is her real photo or her real logo, so there is no generated asset for the Canva step to finish. The previous generated hero (generated/tasties-hero.webp) is retired and deleted from the factory."
+      "DEC 1 hero: GENERATED hyper-realistic soul-food spread (fried chicken, five-cheese mac, candied yams, collard greens, BBQ short ribs — her recorded signature dishes), desktop + mobile compositions, realism-inspected, 0 regenerations. It is an illustrative scene in her menu's world, not a photo of her kitchen; her real grilled-salmon hero photo from REDO #2 moved into the gallery so no real photography was lost.",
+      "Canva finish (DEC 1): the Canva connector cannot upload local files (standing documented gap, same as every Dec 1 pass) — the generated heroes were finished locally with the same recipe (crop to slot, resize, colour/contrast/sharpness polish): raws in mock-assets/tasties/generated/, finished files in mock-assets/tasties/canva/, shipped as generated/tasties-hero-dec1.jpg + tasties-hero-dec1-mobile.jpg.",
+      "DEC 1 map/hours: map field set to her published address (825 N Market St, Wilmington, DE 19801, zoom 16); hours converted from a single string to structured per-day rows from her own IG bio, plus the announcement-bar hours line — no hours invented."
     ],
     "fonts": {
       "identified": "Her primary logo (shipped this redo, extracted from her own truck flyer): 'Tasties' in a heavy black flowing BRUSH SCRIPT with an orange chef-hat outline and orange swoosh underline; 'SOULFOOD' in spaced bold sans caps beneath. The truck side also uses white distressed condensed caps; the @tasties302 profile mark is bold gradient block letters (location mark).",
       "chosen": {
-        "display": "Yellowtail",
+        "display": "Archivo Black",
         "body": "DM Sans",
-        "accent": "Yellowtail"
+        "accent": "Fraunces"
       },
-      "why": "Yellowtail (Google Fonts, in the factory library) is the closest free match to her brush script and carries her script brand voice in headlines; the nav wordmark is now her REAL logo image itself. DM Sans body kept (neutral, hers alone in the review set). Playfair Display was an unevidenced 'classic restaurant' pick — withdrawn in the Nov 30 fix."
+      "why": "DEC 1 UPGRADE: Yellowtail withdrawn from page text — Dec 1 rule 1 bars script/display faces in page text; her brush script now lives ONLY inside her real logo artwork (unchanged, shipped in REDO #2). Archivo Black matches the other pole of her branding — the bold block letters of her @tasties302 location mark ('TASTIES 302 / FLAVOR FOR YOUR SOUL') and the truck's bold condensed caps — and is highly legible at headline size. Fraunces italic carries the warm food-serif accent for the highlighted headline word. DM Sans body kept (neutral, hers alone in the set). Pairing (Archivo Black / DM Sans / Fraunces) is distinct across the mock fleet.",
+      "dec1Checks": {
+        "correct": "PASS — verified against her actual branding: bold block lettering is her location mark and truck lettering; the script pole of her brand is carried by her real logo image itself, exactly as the Dec 1 ruleset prescribes.",
+        "readable": "PASS — Archivo Black / DM Sans / Fraunces are clean, highly legible Google Fonts; no script or hard-to-read display face appears in page text."
+      }
     },
     "colors": {
       "primary": "#FE5202",
@@ -53,13 +59,17 @@
       {
         "at": "2026-11-30T21:52-05:00",
         "stage": "REDO #2 publish: commit bcf958b pushed to main; live _report.json confirms bcf958b — tasties live, 0 errors, 0 warnings (47 live total). Live verification: HTML 105,433 B in 0.79 s; 14/14 live assets byte-identical (MD5) to the local build; food-cloche points file live (360,016 B); live logo.webp composited on white/dark/mid/cream + junction zoom — clean (factory mode 'alpha', luma 0.12; dark surfaces render the factory mono mask)."
+      },
+      {
+        "at": "2026-12-01T09:06-05:00",
+        "stage": "DEC 1 UPGRADE (Ju's order Dec 1, 9:03 AM — even approved mocks get new AI images): generated hyper-real hero pair (desktop 1920x1080 + mobile 1200x1500, realism PASS first generation, 0 regenerations), locally finished (Canva connector upload gap documented); full image audit — all 4 service + 7 gallery real photos viewed and KEPT (strong), her real salmon hero photo moved to gallery (12 real / 1 generated hero, 13 instances); fonts Yellowtail -> Archivo Black / DM Sans / Fraunces (Dec 1 both checks recorded); hours structured + announcement.hours set; map field added (825 N Market St, zoom 16). Logo UNTOUCHED."
       }
     ]
   },
   "about": "Tasties is Barbara Devan's soul food restaurant brand. She has run Tasties restaurants in Philadelphia since 2013, and brought the concept home to Delaware in 2020 with Tasties 302 on Market Street in downtown Wilmington — homey, satisfying cooking passed down through generations.",
   "address": "825 N Market St, Wilmington, DE 19801",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Thu 11–10 · Fri–Sat 11–11 · Sun 11–9",
     "mobilePill": "Now Booking Holiday Catering",
     "showAddress": true
   },
@@ -107,9 +117,9 @@
   },
   "email": null,
   "fonts": {
-    "display": "Yellowtail",
+    "display": "Archivo Black",
     "body": "DM Sans",
-    "accent": "Yellowtail"
+    "accent": "Fraunces"
   },
   "footer": {
     "kicker": "Hungry?",
@@ -152,7 +162,11 @@
       },
       {
         "src": "generated/tasties-photo-7.jpg",
-        "alt": "The Tasties menu at 825 N Market St, Wilmington"
+        "alt": "Her printed Tasties menu — soulfood platters, wings, pasta & sides"
+      },
+      {
+        "src": "generated/tasties-hero-real.jpg",
+        "alt": "Grilled salmon dinner with seasoned rice and broccoli — Tasties 302"
       }
     ]
   },
@@ -160,8 +174,8 @@
   "headline": "Soul food, elevated.",
   "hero": {
     "background": {
-      "desktop": "generated/tasties-hero-real.jpg",
-      "mobile": "generated/tasties-hero-real.jpg",
+      "desktop": "generated/tasties-hero-dec1.jpg",
+      "mobile": "generated/tasties-hero-dec1-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -196,7 +210,20 @@
     ],
     "scrollCue": "Taste What's Cooking"
   },
-  "hours": "Mon–Thu 11am–10pm · Fri–Sat 11am–11pm · Sun 11am–9pm",
+  "hours": [
+    {
+      "days": "Monday – Thursday",
+      "time": "11:00 AM – 10:00 PM"
+    },
+    {
+      "days": "Friday – Saturday",
+      "time": "11:00 AM – 11:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "11:00 AM – 9:00 PM"
+    }
+  ],
   "lead": {
     "askQuote": "LOOKING FOR A WEBSITE DESIGNER/DEVELOPER! I'm ready to revamp & elevate a few of my business websites… I need CREATIVE — not basic… DM me your portfolio, pricing & turnaround time.",
     "askType": "direct",
@@ -324,5 +351,9 @@
   "town": "Wilmington, DE",
   "trade": "Soul food restaurant",
   "vibe": "warm",
-  "whyUs": null
+  "whyUs": null,
+  "map": {
+    "query": "825 N Market St, Wilmington, DE 19801",
+    "zoom": 16
+  }
 }
