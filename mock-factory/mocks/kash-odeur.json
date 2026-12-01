@@ -21,6 +21,10 @@
       {
         "at": "2026-11-30T21:58-05:00",
         "stage": "published (taylorscollisions1 commit 671ef60) + live verified: _report.json shows commit 671ef60, slug live, 0 errors, 0 warnings, counts 48 live / 0 error; live page HTTP 200, 113,066 B (identical to local build), 0.86s complete fetch; all 16 asset URLs 200 (hero desktop/mobile, photo-1..7, service-1..6, perfume-bottle points 360,016 B); footer label exact, noindex, Bodoni Moda/Montserrat/Great Vibes, email present, phone n/a (null), theme #C21875/#120A0E, zero Taylor's data. Total page weight ≈1.46 MB incl. 3D points. Post-first-batch build #13 (first batch closed at 10)."
+      },
+      {
+        "at": "2026-12-01T09:25-05:00 → Dec 1 upgrade pass",
+        "stage": "DEC 1 UPGRADE (⭐⭐ ruleset + ⭐⭐⭐ every-image rules): FONTS — script accent Great Vibes REMOVED (was in page text, Dec 1 readability FAIL); pairing now Bodoni Moda display / Montserrat body / Bodoni Moda accent, both checks recorded in _meta.fonts.dec1Checks (correct: Bodoni matches the gold serif caps of her real logo wordmark; readable: no script in page text). LOGO — step-2 exact recreation of her real IG profile mark shipped (see _meta.logo; was null), name inside artwork so nav is logo-only per the exception. HERO — desktop composition KEPT (gold-cap sprays + roll-ons on black gloss, hot pink silk; realism re-inspected PASS); NEW dedicated mobile composition generated (portrait, bottle group filling the frame, realism PASS first generation, 0 regenerations) — previously one landscape file served both viewports. RENDER-SIZE CHECK on built files: desktop slot sim 1440x810 — bottle group ≈47% of width x ≈75% of height, right side, clean dark left third; mobile slot sim 390x620 — bottles ≈95% of width x ≈90% of height. PASS both. FULL IMAGE AUDIT: gen-1 (roll-ons/petals) kept-generated, gen-2 (Date Night sunset spray) kept-generated, gen-3 (Floral peonies) kept-generated, gen-4 (Masculine slate) kept-generated, gen-5 (Sweet vanilla/caramel) kept-generated, gen-6 (Powdery pop-up trays) kept-generated — all six re-inspected at Dec 1 standard, photorealistic, no text/faces/tells; 0 replaced. No real photos exist for this business (none pullable — documented gap), so kept-real = 0. Image instances 14 before → 14 after (hero slot now has distinct desktop+mobile files). MAP — standing gap, online-only (see fieldGaps). HOURS — no published hours (documented gap); the honest recorded line 'Shop online anytime — pickup & next-day delivery by arrangement' now also set in announcement.hours so it renders in the header bar as well as the footer/booking placements. CLARITY — headline 'Luxury Scents, Kash Prices.' + subhead naming perfume/cologne roll-ons and sprays and the five families: PASS, unchanged."
       }
     ],
     "builtFrom": [
@@ -46,7 +50,8 @@
       "social: Instagram @kash.odeur / @Kash.Odeur is verified across her own posts and business card — used. Her Facebook presence is the LuxuryByKash page under her own name, but no canonical facebook.com/<name> URL was verified — Facebook left out rather than guessed. Her store kashodeur.bigcartel.com is linked in the bespoke ordering section copy, not as a social field.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep, WebP/JPG q80–84) per prior runs; recorded as a gap, not skipped silently.",
       "motion: no video/GIF element this run — still-image version shipped per pipeline step 6, gap recorded.",
-      "rating / reviewCount / reviews: none verified — hidden (no invented reviews)."
+      "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
+      "map: STANDING GAP — online-only business. Kash.Odeur has NO verified town, address, or locality anywhere in her public materials (research packet, Nov 30, 2026), so the Dec 1 real-Google-Map rule cannot be satisfied without inventing a locality, which is barred. No map field is set; the mock carries the honest town value 'Online'. Add a real map the moment her real base is confirmed — pre-send fix."
     ],
     "fonts": {
       "chosen": {
@@ -70,7 +75,7 @@
   "about": "Kash.Odeur — the Haus of Kash — is Cierra Joyel's fragrance house for luxury-inspired scents without the luxury price tag. Six years in, her roll-ons and sprays come in five scent families — Powdery, Date Night, Floral, Masculine and Sweet — with roll-ons at $3 and sprays at $10, long-lasting premium-quality fragrance oils you can wear every day. Shop the store, grab the clearance shelf before it's gone, and get free delivery on orders $50 and up.",
   "address": null,
   "announcement": {
-    "hours": null,
+    "hours": "Shop online anytime — pickup & next-day delivery by arrangement",
     "mobilePill": "Roll-ons $3 · Sprays $10",
     "showAddress": false
   },
@@ -172,7 +177,7 @@
   "hero": {
     "background": {
       "desktop": "generated/kash-odeur-hero.webp",
-      "mobile": "generated/kash-odeur-hero.webp",
+      "mobile": "generated/kash-odeur-hero-mobile.webp",
       "video": null,
       "videoMobile": null
     },
