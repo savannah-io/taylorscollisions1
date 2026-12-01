@@ -37,6 +37,10 @@
       {
         "at": "2026-11-30T22:33-05:00",
         "stage": "REDO #7 JSON written (real images in every slot, found logo with withName, palette re-sampled from their found graphics, email filled from their flyer)"
+      },
+      {
+        "at": "2026-11-30T22:29-05:00 → 22:36-05:00",
+        "stage": "REDO #7 publish + live verification (commit e77368c; _report.json at e77368c: starangel-babies live, 0 errors / 0 warnings, 48 live 0 problems; live page 200 at 120,465 B, byte-size identical to local build; all 14 page assets + /_points/teddy-bear.bin 200, MD5 spot-checks identical to build; LIVE logo.webp composited on cream/dark + junction zoom — clean, star solid; dimmed gradient served exactly .95/.88/.45/.08; logoWithName true in header+footer markup; full record in files/mock-assets/starangel-babies/verify.md)"
       }
     ],
     "builtFrom": "Lead #206 (hunt log): Facebook Jun 27, 2026 — StarAngel Babies Foundation seeking a volunteer website designer (domain via Canva, no funds). Facts verified from the foundation's own public posts/flyers: founder Trina Johnson, public phone (661) 703-0089, tagline 'Serving Families. Sharing Hope. Showing Love.', 15–20 family requests/week, diapers/wipes/formula most needed, Mothers in the Word Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306, new Collection & Distribution Center. CAVEAT: volunteer-only ask — terms are Ju's call.",
