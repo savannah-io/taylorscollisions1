@@ -1,1 +1,106 @@
-{"$schema":"../schema/site-schema.json","_meta":{"builtFrom":["Hourly lead hunt log #59 — Instagram ask by @lovingpawsabilitiesinc, Nov 23, 2026: 'WEB DESIGNER NEEDED FOR OUR RESCUE!' — nonprofit asking discounted/pro bono; contact email Lovingpawsabilitiesinc@gmail.com and phone (858) 888-9736 given in the post","https://www.petfinder.com/member/us/ca/palm-desert/loving-pawsabilities-ca2961/ — mission, adoption policy and process, adoption fees $350–$450, Palm Desert, CA; fully vetted dogs (vaccinations, spay/neuter, microchip, health screenings); 100% volunteer-run nonprofit; donations via Venmo @LovingPAWSabilitiesINC / Zelle & PayPal Lovingpawsabilitiesinc@gmail.com","https://www.chewy.com/g/loving-pawsabilitiesinc_b127929153 — Southern California dog rescue rehabilitating and rehoming neglected, sick and mistreated dogs, most intake from Mexico and regional high-kill shelters; hours Mon–Sat 10am–6pm, Sun closed; Palm Desert, CA"],"fieldGaps":["phone: the lead post itself published (858) 888-9736, but a Petfinder business listing shows a different number, (858) 888-3155 — conflicting public numbers, so phone left null rather than guessing; confirm with the rescue before any send.","address: only Palm Desert, CA is publicly listed (no street address published) — null.","logo: the rescue has branding on its own site/socials but no cleanly clippable logo file was pulled this run — text wordmark used (never a generic generated icon).","colors: no published brand colour palette found — factory warm theme used as a fit, not claimed as their brand colour.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on this generated hero this run — recorded as a gap, not skipped silently (same gap as Run 1).","motion: no hero video generated this run — gap recorded in mock-builder log; still-image version shipped.","rating / reviewCount / reviews: none verified — hidden.","CAVEAT: discounted/pro bono ask — the mock is built, but any outreach terms are Ju's call; nothing sent."]},"about":"Loving PAWsabilities is a Southern California dog rescue based in Palm Desert, CA — a 100% volunteer-run nonprofit dedicated to rescuing, rehabilitating and rehoming neglected, sick and mistreated dogs. Most of its rescues come from high-kill shelters and the streets of Mexico, where their chances of survival are slim — and every dog is fully vetted, spayed or neutered, microchipped and up to date on vaccinations before adoption.","address":null,"businessName":"Loving PAWsabilities","ctaText":"Adopt or Foster","email":"Lovingpawsabilitiesinc@gmail.com","headline":"Every dog deserves a chance to be loved.","heroImage":"generated/loving-pawsabilities-hero.webp","hours":"Mon–Sat 10am–6pm · Sun Closed","imageUrls":[],"lead":{"askQuote":"WEB DESIGNER NEEDED FOR OUR RESCUE!","askType":"direct","askerHandle":"@lovingpawsabilitiesinc","askerName":"Loving Paws Abilities Inc","contactMethod":"Instagram DM to @lovingpawsabilitiesinc / email Lovingpawsabilitiesinc@gmail.com","platform":"Instagram","postDate":"2026-11-23","sourcePostUrl":"https://www.instagram.com/p/DgF7ucuGJyk/","tier":1},"logoUrl":null,"effects":{"particles":true},"model3d":"dog","model3dTrade":"pets — dog rescue","phone":null,"press":[],"rating":null,"reviewCount":null,"reviews":[],"services":[{"blurb":"Lasting, loving matches between people and pets — every dog fully vetted, spayed/neutered, microchipped and vaccinated before adoption.","name":"Adopt a Rescued Dog","price":"$350–$450 adoption fee"},{"blurb":"Provide a temporary, loving home while a rescue waits for adoption — including the rescue's Foster-to-Adopt program.","name":"Foster a Dog"},{"blurb":"Rehabilitating neglected, sick and mistreated dogs, most pulled from high-kill shelters and the streets of Mexico.","name":"Rescue & Rehabilitation"},{"blurb":"Every dollar helps provide food, medical care and transportation — donations via Venmo @LovingPAWSabilitiesINC, Zelle and PayPal.","name":"Donate & Support"}],"slug":"loving-pawsabilities","subHeadline":"A volunteer-run Southern California dog rescue saving vulnerable dogs through rescue, rehabilitation and love — and matching them with forever homes.","theme":"orange","town":"Palm Desert, CA","trade":"Dog rescue nonprofit","vibe":"warm","whyUs":null}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "builtFrom": [
+      "Hourly lead hunt log #59 — Instagram ask by @lovingpawsabilitiesinc, Nov 23, 2026: 'WEB DESIGNER NEEDED FOR OUR RESCUE!' — nonprofit asking discounted/pro bono; contact email Lovingpawsabilitiesinc@gmail.com and phone (858) 888-9736 given in the post",
+      "https://www.petfinder.com/member/us/ca/palm-desert/loving-pawsabilities-ca2961/ — mission, adoption policy and process, adoption fees $350–$450, Palm Desert, CA; fully vetted dogs (vaccinations, spay/neuter, microchip, health screenings); 100% volunteer-run nonprofit; donations via Venmo @LovingPAWSabilitiesINC / Zelle & PayPal Lovingpawsabilitiesinc@gmail.com",
+      "https://www.chewy.com/g/loving-pawsabilitiesinc_b127929153 — Southern California dog rescue rehabilitating and rehoming neglected, sick and mistreated dogs, most intake from Mexico and regional high-kill shelters; hours Mon–Sat 10am–6pm, Sun closed; Palm Desert, CA"
+    ],
+    "fieldGaps": [
+      "phone: the lead post itself published (858) 888-9736, but a Petfinder business listing shows a different number, (858) 888-3155 — conflicting public numbers, so phone left null rather than guessing; confirm with the rescue before any send.",
+      "address: only Palm Desert, CA is publicly listed (no street address published) — null.",
+      "logo: the rescue has branding on its own site/socials but no cleanly clippable logo file was pulled this run — text wordmark used (never a generic generated icon).",
+      "colors: no published brand colour palette found — factory warm theme used as a fit, not claimed as their brand colour.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on this generated hero this run — recorded as a gap, not skipped silently (same gap as Run 1).",
+      "motion: no hero video generated this run — gap recorded in mock-builder log; still-image version shipped.",
+      "rating / reviewCount / reviews: none verified — hidden.",
+      "CAVEAT: discounted/pro bono ask — the mock is built, but any outreach terms are Ju's call; nothing sent."
+    ],
+    "colors": {
+      "primary": "#9751A7",
+      "dark": "#480868",
+      "source": "Sampled from their REAL logo (Instagram/Facebook profile image — research pull Nov 30, 2026): primary #9751A7 = modal purple of the 'PAWSabilities' lettering; dark #480868 = the deepest purple cluster sampled from their own flyer image (dominant cluster #580878; research pass also read #620B7E as the flyer bar median — same purple system). Supporting: golden yellow #F3CE42 (the 'LOVING' lettering). Replaces the 'orange' preset #C2410C, which had no basis in their branding."
+    },
+    "fonts": {
+      "identified": "Their real logo lettering: chunky ROUNDED display sans, playful bouncy baseline — 'LOVING' in yellow caps with a white heart cut out of the O, 'PAWSabilities' in purple mixed case, 'Animal Rescue' in plain black sans flanked by paw prints. Flyer headlines use the same rounded bold sans.",
+      "chosen": {
+        "display": "Comfortaa",
+        "body": "Nunito",
+        "accent": false
+      },
+      "why": "Comfortaa (added to the factory library from Google Fonts for this match) is the chunky rounded geometric face — the closest match to their wordmark. Moves this mock OFF the warm-vibe Fraunces/Figtree default it was silently riding. Nunito body keeps the rounded warmth at text sizes."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): REAL LOGO ADDED — their actual profile-image logo, white ground keyed to transparency locally (heart cutout preserved); previously logo was null. Palette set explicitly from the logo/flyer samples (was 'orange' preset). Fonts matched (Comfortaa). NOTE: the earlier 'no brand colours found' record was WRONG — colours and logo were on their public profiles all along."
+      }
+    ]
+  },
+  "about": "Loving PAWsabilities is a Southern California dog rescue based in Palm Desert, CA — a 100% volunteer-run nonprofit dedicated to rescuing, rehabilitating and rehoming neglected, sick and mistreated dogs. Most of its rescues come from high-kill shelters and the streets of Mexico, where their chances of survival are slim — and every dog is fully vetted, spayed or neutered, microchipped and up to date on vaccinations before adoption.",
+  "address": null,
+  "businessName": "Loving PAWsabilities",
+  "ctaText": "Adopt or Foster",
+  "email": "Lovingpawsabilitiesinc@gmail.com",
+  "headline": "Every dog deserves a chance to be loved.",
+  "heroImage": "generated/loving-pawsabilities-hero.webp",
+  "hours": "Mon–Sat 10am–6pm · Sun Closed",
+  "imageUrls": [],
+  "lead": {
+    "askQuote": "WEB DESIGNER NEEDED FOR OUR RESCUE!",
+    "askType": "direct",
+    "askerHandle": "@lovingpawsabilitiesinc",
+    "askerName": "Loving Paws Abilities Inc",
+    "contactMethod": "Instagram DM to @lovingpawsabilitiesinc / email Lovingpawsabilitiesinc@gmail.com",
+    "platform": "Instagram",
+    "postDate": "2026-11-23",
+    "sourcePostUrl": "https://www.instagram.com/p/DgF7ucuGJyk/",
+    "tier": 1
+  },
+  "logoUrl": "generated/loving-pawsabilities-logo.png",
+  "effects": {
+    "particles": true
+  },
+  "model3d": "dog",
+  "model3dTrade": "pets — dog rescue",
+  "phone": null,
+  "press": [],
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "services": [
+    {
+      "blurb": "Lasting, loving matches between people and pets — every dog fully vetted, spayed/neutered, microchipped and vaccinated before adoption.",
+      "name": "Adopt a Rescued Dog",
+      "price": "$350–$450 adoption fee"
+    },
+    {
+      "blurb": "Provide a temporary, loving home while a rescue waits for adoption — including the rescue's Foster-to-Adopt program.",
+      "name": "Foster a Dog"
+    },
+    {
+      "blurb": "Rehabilitating neglected, sick and mistreated dogs, most pulled from high-kill shelters and the streets of Mexico.",
+      "name": "Rescue & Rehabilitation"
+    },
+    {
+      "blurb": "Every dollar helps provide food, medical care and transportation — donations via Venmo @LovingPAWSabilitiesINC, Zelle and PayPal.",
+      "name": "Donate & Support"
+    }
+  ],
+  "slug": "loving-pawsabilities",
+  "subHeadline": "A volunteer-run Southern California dog rescue saving vulnerable dogs through rescue, rehabilitation and love — and matching them with forever homes.",
+  "theme": {
+    "primary": "#9751A7",
+    "dark": "#480868"
+  },
+  "town": "Palm Desert, CA",
+  "trade": "Dog rescue nonprofit",
+  "vibe": "warm",
+  "whyUs": null,
+  "logo": "generated/loving-pawsabilities-logo.png",
+  "fonts": {
+    "display": "Comfortaa",
+    "body": "Nunito",
+    "accent": false
+  }
+}

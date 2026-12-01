@@ -1,358 +1,370 @@
 {
- "$schema": "../schema/site-schema.json",
- "slug": "logan-barnhill",
- "businessName": "Logan Barnhill Music",
- "trade": "Singer-songwriter & live musician",
- "town": "Granite City, IL",
- "vibe": "warm",
- "theme": "brown",
- "fonts": {
-  "display": "Fraunces",
-  "body": "Lato",
-  "accent": "Fraunces"
- },
- "logo": {
-  "src": "generated/logan-barnhill-logo.png",
-  "alt": "Logan Barnhill"
- },
- "phone": null,
- "email": "loganbarnhillmusic@gmail.com",
- "address": "Based in Granite City, IL — performing across the Midwest & South",
- "hours": "Now booking — performance dates by request",
- "about": "Logan Barnhill is a singer-songwriter originally from Cape Girardeau, Missouri. His sound blends folk, country and Americana influences in a stripped-down style, and his music has been featured on 103.5 FM's Heartland Sessions. He was profiled by Nashville Voyager magazine, and his 'Goin' Home' EP is out now.",
- "ctaText": "Book Logan",
- "announcement": {
-  "hours": null,
-  "mobilePill": "Now Booking",
-  "showAddress": true
- },
- "nav": [
-  {
-   "label": "Home",
-   "target": "top"
+  "$schema": "../schema/site-schema.json",
+  "slug": "logan-barnhill",
+  "businessName": "Logan Barnhill Music",
+  "trade": "Singer-songwriter & live musician",
+  "town": "Granite City, IL",
+  "vibe": "warm",
+  "theme": {
+    "primary": "#8D523F",
+    "dark": "#1C0F08"
   },
-  {
-   "label": "Live Music",
-   "target": "services"
-  },
-  {
-   "label": "Posters & Stages",
-   "target": "gallery"
-  },
-  {
-   "label": "His Story",
-   "target": "process"
-  }
- ],
- "navCta": {
-  "label": "Book Logan",
-  "target": "schedule"
- },
- "headline": null,
- "hero": {
-  "background": {
-   "desktop": "generated/logan-barnhill-hero.webp",
-   "mobile": "generated/logan-barnhill-hero.webp",
-   "video": null,
-   "videoMobile": null
-  },
-  "eyebrow": "Granite City, IL · Folk · Country · Americana",
-  "headline": [
-   "Songs Written",
-   "To Be *Lived In.*"
-  ],
-  "tagline": "Solo sets · Logan & Sunny · The Woolsey trio · Thursday open jam at El Gatos Tavern",
-  "subheadline": "Original folk, country and Americana from singer-songwriter Logan Barnhill — solo sets, and Woolsey, his original roots revival trio.",
-  "primaryCta": {
-   "label": "Book Logan",
-   "target": "schedule"
-  },
-  "secondaryCta": {
-   "label": "His Story",
-   "target": "process"
-  },
-  "stats": [
-   {
-    "value": "$100/hr",
-    "label": "Solo sets"
-   },
-   {
-    "value": "103.5 FM",
-    "label": "Heartland Sessions"
-   },
-   {
-    "value": "Thu nights",
-    "label": "Open jam — El Gatos Tavern"
-   }
-  ],
-  "scrollCue": "See The Music"
- },
- "ctaBand": {
-  "kicker": "Bars · Wineries · Markets · Listening rooms · Private events",
-  "title": [
-   "Book The",
-   "Music."
-  ],
-  "callLabel": null,
-  "bookLabel": "Check A Date ↓"
- },
- "process": {
-  "eyebrow": "His Story",
-  "title": [
-   "Cape Girardeau",
-   "To The Road."
-  ],
-  "text": "Logan Barnhill writes songs the way he lives — out of small towns, front porches and long drives between gigs. Originally from Cape Girardeau, Missouri, he now works out of the Granite City / St. Louis area, playing bars, wineries, markets and listening rooms across the Midwest and South.",
-  "steps": [
-   {
-    "icon": "musical-note",
-    "title": "Missouri Roots",
-    "body": "Raised around Cape Girardeau, Missouri — his stripped-down folk, country and Americana starts there, in the river towns along the Mississippi."
-   },
-   {
-    "icon": "star",
-    "title": "Heartland Sessions",
-    "body": "His original songwriting — his biggest passion — has been featured on 103.5 FM's Heartland Sessions, and profiled by Nashville Voyager magazine."
-   },
-   {
-    "icon": "calendar",
-    "title": "Woolsey & The Open Jam",
-    "body": "His newest project, Woolsey, is a roots revival three-piece of solely original material with Abe Calixto on bass and Lori Cummins on mandolin and harmonica. On Thursdays he hosts the open jam at El Gatos Tavern in Granite City."
-   }
-  ],
-  "numbersTitle": null,
-  "numbers": [],
-  "promisesTitle": "What you can expect",
-  "promises": [
-   "Original songs, every set — no cover-band filler",
-   "Solo, as a duo with Sunny, or the full Woolsey trio",
-   "His own hand-lettered posters for your date",
-   "Booking direct — no agency middleman"
-  ]
- },
- "booking": {
-  "eyebrow": "Book Logan",
-  "title": [
-   "Book A",
-   "Date"
-  ],
-  "text": "Tell Logan about your venue or event — he'll confirm the date with you directly.",
-  "cardTitle": "Request A Date",
-  "cardSubtitle": "Solo · Logan & Sunny · Woolsey — based in Granite City, IL",
-  "closedDays": [],
-  "closedNote": null,
-  "slots": null,
-  "extraField": {
-   "label": "Event type",
-   "placeholder": "Bar set, winery evening, private party…"
-  },
-  "notesField": {
-   "label": "About your event",
-   "placeholder": "Venue, town, and the date you're hoping for…"
-  },
-  "submitLabel": "Request This Date",
-  "footnote": null
- },
- "guarantee": null,
- "servicesSection": {
-  "eyebrow": "The Music",
-  "title": "Ways To Book.",
-  "text": "One songwriter, three ways to put him on your stage — plus the Thursday night jam he hosts every week.",
-  "featuredLabel": "Book Solo →",
-  "button": null
- },
- "services": [
-  {
-   "name": "Solo Live Performance",
-   "price": "$100/hr",
-   "icon": "musical-note",
-   "blurb": "Just Logan and his guitar — original songs and heartfelt storytelling, solo.",
-   "image": "generated/logan-barnhill-photo-1.jpg"
-  },
-  {
-   "name": "Woolsey — Roots Revival Trio",
-   "price": "$300 first hr / $100 each additional hr",
-   "icon": "user-group",
-   "blurb": "His newest project: a roots revival three-piece of solely original material, with Abe Calixto on bass and Lori Cummins on mandolin and harmonica.",
-   "image": "generated/logan-barnhill-theme-1.jpg"
-  },
-  {
-   "name": "Logan & Sunny — Duo",
-   "icon": "heart",
-   "blurb": "Logan with Sunny Barnhill — harmonies and a vintage microphone, the pairing on his posters from The Gramophone to Eckert's Cider Shed.",
-   "image": "generated/logan-barnhill-gen-2.jpg"
-  },
-  {
-   "name": "Songwriting & Original Music",
-   "icon": "sparkles",
-   "blurb": "Songwriting is his biggest passion — original material featured on 103.5 FM's Heartland Sessions, and the 'Goin' Home' EP, out now.",
-   "image": "generated/logan-barnhill-theme-3.jpg"
-  },
-  {
-   "name": "Weekly Open Jam Hosting",
-   "icon": "calendar",
-   "blurb": "Hosts a weekly open jam at El Gatos Tavern in Granite City, Illinois — Thursdays from 8 PM until the music dies.",
-   "image": "generated/logan-barnhill-theme-2.jpg"
-  }
- ],
- "gallery": {
-  "eyebrow": "Logan Barnhill",
-  "title": "Posters & Stages.",
-  "text": "A night at the Rude Dog Pub in Cape Girardeau, shot by James Shipman — plus Logan's own hand-lettered posters and the 'Goin' Home' EP.",
-  "images": [
-   {
-    "src": "generated/logan-barnhill-photo-1.jpg",
-    "alt": "Logan and Sunny performing at the Rude Dog Pub, Cape Girardeau — photo by James Shipman"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-6.jpg",
-    "alt": "'Goin' Home' EP cover art — Logan Barnhill"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-2.jpg",
-    "alt": "Logan Barnhill July tour poster — his own hand-lettered design"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-3.jpg",
-    "alt": "Johnny B's Front Porch poster — Logan Barnhill featuring Sunny Barnhill, Lillian, AL"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-7.jpg",
-    "alt": "Logan & Sunny poster — The Gramophone, The Conservatory, Eckert's"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-4.jpg",
-    "alt": "Hand-drawn poster — Logan & Sunny Barnhill live at The Conservatory, Alton, IL"
-   },
-   {
-    "src": "generated/logan-barnhill-photo-5.jpg",
-    "alt": "Buddy's Local Grill & Bar poster — Logan Barnhill, St. Louis"
-   }
-  ]
- },
- "rating": null,
- "reviewCount": null,
- "reviewsSource": null,
- "reviews": [],
- "reviewsSection": {
-  "badge": null,
-  "title": null,
-  "text": null,
-  "button": null
- },
- "footer": {
-  "kicker": "Ready when you are",
-  "title": "Let's put a date on the calendar.",
-  "button": {
-   "label": "Book Logan",
-   "target": "schedule"
-  },
-  "about": "Folk, country and Americana from Cape Girardeau roots — based in Granite City, IL, playing across the Midwest & South.",
-  "extraLink": null
- },
- "social": {
-  "instagram": "https://instagram.com/loganbarnhillmusic",
-  "facebook": "https://facebook.com/100086475265770"
- },
- "sections": [
-  "hero",
-  "ctaBand",
-  "services",
-  "gallery",
-  "process",
-  "booking"
- ],
- "effects": {
-  "particles": true,
-  "waves": true,
-  "smoothScroll": true,
-  "grain": true,
-  "cursorHalo": true,
-  "cursor": null
- },
- "model3d": "acoustic-guitar",
- "model3dTrade": "musician — acoustic guitar",
- "lead": {
-  "askQuote": "Are there any talented web designers that would like to work with me on a solid site",
-  "askType": "direct",
-  "askerName": "Logan Barnhill",
-  "notes": "Multi-page musician hub wanted; willing to pay stated; 3 comments — very low competition. Hunt log #180, Run 46.",
-  "platform": "Facebook",
-  "postDate": "2026-06-13",
-  "sourcePostUrl": "https://facebook.com/100086475265770/posts/pfbid05VN2s1Urn4VwSs45wDCLMgDyZhVESEXigyzn3GcXG4NaaU2TyjAroswxaiUu1AFCl/",
-  "tier": 1
- },
- "press": [
-  {
-   "name": "Nashville Voyager",
-   "href": "https://nashvillevoyager.com/interview/check-out-logan-barnhills-story/",
-   "quote": "Check Out Logan Barnhill's Story"
-  },
-  {
-   "name": "HappeningNext",
-   "href": "https://happeningnext.com/event/logan-barnhill-live-on-the-patio-eid3a0cq54q39",
-   "quote": "Logan Barnhill Live on the Patio"
-  }
- ],
- "_meta": {
-  "builtFrom": [
-   "Hourly lead hunt log #180 (Run 46, Nov 30, 2026) — Facebook ask, verified via facebook-cli post read",
-   "https://nashvillevoyager.com/interview/check-out-logan-barnhills-story/ — his story, Woolsey lineup, published pricing ($100/hr solo; $300 first hr / $100 additional for Woolsey), El Gatos Tavern Thursday open jam in Granite City, IL, Instagram @loganbarnhillmusic, Linktree loganbarnhillmusic",
-   "https://happeningnext.com/event/logan-barnhill-live-on-the-patio-eid3a0cq54q39 — bio: singer-songwriter originally from Cape Girardeau, Missouri; folk/country/Americana; featured on 103.5 FM Heartland Sessions",
-   "REBUILD Nov 30, 2026 — Instagram @loganbarnhillmusic via instagram-cli (profile + posts): bio 'Musician. Performer. Noisemaker.', 482 posts; gallery photos/posters pulled from his own posts (Rude Dog Pub performance photo by James Shipman; July booking poster; Johnny B's, Conservatory, Gramophone and Buddy's posters; 'Goin' Home' EP cover cropped from the Buddy's poster)",
-   "REBUILD Nov 30, 2026 — booking email loganbarnhillmusic@gmail.com read directly off his own July booking poster (printed at the poster's foot, alongside linktr.ee/loganbarnhillmusic)"
-  ],
   "fonts": {
-   "identified": "No single published brand font. His own posters use (a) hand-lettered script wordmarks (Johnny B's and Conservatory posters), (b) ornate vintage western display caps for 'LOGAN BARNHILL' on his July booking poster, (c) tall condensed poster caps on the Gramophone poster. Palette across posters: burgundy/brown, gold, cream, olive.",
-   "chosen": {
     "display": "Fraunces",
     "body": "Lato",
     "accent": "Fraunces"
-   },
-   "why": "The factory font library has no script or wood-type face. Fraunces (soft, warm, vintage serif) is the closest available match to his ornate Americana poster serif and is set EXPLICITLY here — not silently inherited from the 'warm' vibe default. Lato (warm classic) for body. The script wordmark itself is carried by the logo image, recreated from his own poster lettering."
   },
-  "buildLog": [
-   {
-    "stage": "build start",
-    "at": "2026-11-30T16:12:29-05:00"
-   },
-   {
-    "stage": "research (Instagram profile + posts, posters, email; Facebook attempt)",
-    "at": "2026-11-30T16:12:36-05:00 → 16:15-05:00"
-   },
-   {
-    "stage": "assets (wordmark generation, photo prep + EP crop)",
-    "at": "2026-11-30T16:15-05:00 → 16:17-05:00"
-   },
-   {
-    "stage": "JSON written",
-    "at": "2026-11-30T16:18-05:00"
-   },
-   {
-    "stage": "round 2 (Ju live review fixes): logo matte rebuilt by hand (un-premultiplied distance key, generated soft shadow fully removed, crescent moon restored as antique-gold gradient fill under the wordmark) + 4 AI thematic service images generated and placed (trio/duo/songwriting/open jam)",
-    "at": "2026-11-30T21:40-05:00"
-   },
-   {
-    "stage": "ROUND 2 (Ju live review): logo background removal fixed completely — wordmark regenerated with the crescent moon in bright gold (was near-black, keyed out with the ground), keyed to true transparency locally with PIL and shipped pre-keyed so the factory keeps alpha as-is; composites verified on dark, light and grey, zoomed edges clean",
-    "at": "2026-11-30T16:31-05:00 → 16:37-05:00"
-   },
-   {
-    "stage": "ROUND 2: generated thematic imagery added to services (Woolsey = guitar/mandolin/upright-bass still life; Open Jam = vintage ribbon mic + guitar; Songwriting = guitar + blank notebook) in his burgundy/gold/cream palette",
-    "at": "2026-11-30T16:33-05:00 → 16:37-05:00"
-   }
+  "logo": {
+    "src": "generated/logan-barnhill-logo.png",
+    "alt": "Logan Barnhill"
+  },
+  "phone": null,
+  "email": "loganbarnhillmusic@gmail.com",
+  "address": "Based in Granite City, IL — performing across the Midwest & South",
+  "hours": "Now booking — performance dates by request",
+  "about": "Logan Barnhill is a singer-songwriter originally from Cape Girardeau, Missouri. His sound blends folk, country and Americana influences in a stripped-down style, and his music has been featured on 103.5 FM's Heartland Sessions. He was profiled by Nashville Voyager magazine, and his 'Goin' Home' EP is out now.",
+  "ctaText": "Book Logan",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Now Booking",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Live Music",
+      "target": "services"
+    },
+    {
+      "label": "Posters & Stages",
+      "target": "gallery"
+    },
+    {
+      "label": "His Story",
+      "target": "process"
+    }
   ],
-  "fieldGaps": [
-   "phone: NO PHONE SHOWN — no public number found on his Instagram profile, his posters, or the sources in builtFrom. Ju's placeholder rule asked for (000) 000-0000, but the factory's validator (PLACEHOLDER_RE in scripts/lib/validate.mjs) deliberately hides any all-zeros/555-style number and any non-10-digit phone at build time — a fake number can never render on a mock. So the phone line is absent BY FACTORY DESIGN (the no-fake-data guard wins inside the renderer); the contact block still renders his real email, the location line, the hours line and the booking form. Swap in his real number the moment one is published.",
-   "address: no street address exists (touring musician) — the address line is a descriptive placeholder ('Based in Granite City, IL — performing across the Midwest & South'), not a premises address.",
-   "hours: PLACEHOLDER line ('Now booking — performance dates by request') — a musician has no fixed hours; the booking form is the contact route.",
-   "town: he is originally from Cape Girardeau, MO and his current weekly base in sources is Granite City, IL (El Gatos Tavern open jam, Collinsville, IL shows). Granite City, IL used as town; confirm with him before any send.",
-   "logo: no standalone logo artwork is published anywhere found — the wordmark was RECREATED from his own poster script lettering. ROUND 2 FIX (Nov 30): the first recreation's crescent moon was near-black and the factory keyer removed it with the black ground (Ju flagged the background removal as incomplete on live review). Regenerated with the moon in bright metallic gold (his poster palette), keyed to true transparency locally (PIL, distance-from-black alpha + decontamination) and shipped pre-keyed; verified composited on dark, light and grey backgrounds with clean zoomed edges — no box, no fringe, moon intact.",
-   "colors: no single published brand palette (his posters vary: burgundy+gold, olive, dusty rose, blue) — factory 'brown' theme preset (coffee/espresso) used as the closest constant to his gold/brown poster palette, not claimed as his brand colour.",
-   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero/wordmark this run — recorded as a gap, not skipped silently.",
-   "Facebook: his profile is not accessible via the facebook-cli connector (HTTP 403 Profile Not Accessible — connector reads friends only), so no Facebook photos could be pulled this run; every gallery image came from his public Instagram.",
-   "Linktree: linktr.ee fetch was blocked this run; the previous build's Linktree facts (handle loganbarnhillmusic) stand as recorded there.",
-   "motion: no hero video generated this run — still-image hero shipped.",
-   "rating / reviewCount / reviews: none verified — hidden."
-  ]
- }
+  "navCta": {
+    "label": "Book Logan",
+    "target": "schedule"
+  },
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/logan-barnhill-hero.webp",
+      "mobile": "generated/logan-barnhill-hero.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Granite City, IL · Folk · Country · Americana",
+    "headline": [
+      "Songs Written",
+      "To Be *Lived In.*"
+    ],
+    "tagline": "Solo sets · Logan & Sunny · The Woolsey trio · Thursday open jam at El Gatos Tavern",
+    "subheadline": "Original folk, country and Americana from singer-songwriter Logan Barnhill — solo sets, and Woolsey, his original roots revival trio.",
+    "primaryCta": {
+      "label": "Book Logan",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "His Story",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "value": "$100/hr",
+        "label": "Solo sets"
+      },
+      {
+        "value": "103.5 FM",
+        "label": "Heartland Sessions"
+      },
+      {
+        "value": "Thu nights",
+        "label": "Open jam — El Gatos Tavern"
+      }
+    ],
+    "scrollCue": "See The Music"
+  },
+  "ctaBand": {
+    "kicker": "Bars · Wineries · Markets · Listening rooms · Private events",
+    "title": [
+      "Book The",
+      "Music."
+    ],
+    "callLabel": null,
+    "bookLabel": "Check A Date ↓"
+  },
+  "process": {
+    "eyebrow": "His Story",
+    "title": [
+      "Cape Girardeau",
+      "To The Road."
+    ],
+    "text": "Logan Barnhill writes songs the way he lives — out of small towns, front porches and long drives between gigs. Originally from Cape Girardeau, Missouri, he now works out of the Granite City / St. Louis area, playing bars, wineries, markets and listening rooms across the Midwest and South.",
+    "steps": [
+      {
+        "icon": "musical-note",
+        "title": "Missouri Roots",
+        "body": "Raised around Cape Girardeau, Missouri — his stripped-down folk, country and Americana starts there, in the river towns along the Mississippi."
+      },
+      {
+        "icon": "star",
+        "title": "Heartland Sessions",
+        "body": "His original songwriting — his biggest passion — has been featured on 103.5 FM's Heartland Sessions, and profiled by Nashville Voyager magazine."
+      },
+      {
+        "icon": "calendar",
+        "title": "Woolsey & The Open Jam",
+        "body": "His newest project, Woolsey, is a roots revival three-piece of solely original material with Abe Calixto on bass and Lori Cummins on mandolin and harmonica. On Thursdays he hosts the open jam at El Gatos Tavern in Granite City."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "What you can expect",
+    "promises": [
+      "Original songs, every set — no cover-band filler",
+      "Solo, as a duo with Sunny, or the full Woolsey trio",
+      "His own hand-lettered posters for your date",
+      "Booking direct — no agency middleman"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book Logan",
+    "title": [
+      "Book A",
+      "Date"
+    ],
+    "text": "Tell Logan about your venue or event — he'll confirm the date with you directly.",
+    "cardTitle": "Request A Date",
+    "cardSubtitle": "Solo · Logan & Sunny · Woolsey — based in Granite City, IL",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "Event type",
+      "placeholder": "Bar set, winery evening, private party…"
+    },
+    "notesField": {
+      "label": "About your event",
+      "placeholder": "Venue, town, and the date you're hoping for…"
+    },
+    "submitLabel": "Request This Date",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "The Music",
+    "title": "Ways To Book.",
+    "text": "One songwriter, three ways to put him on your stage — plus the Thursday night jam he hosts every week.",
+    "featuredLabel": "Book Solo →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Solo Live Performance",
+      "price": "$100/hr",
+      "icon": "musical-note",
+      "blurb": "Just Logan and his guitar — original songs and heartfelt storytelling, solo.",
+      "image": "generated/logan-barnhill-photo-1.jpg"
+    },
+    {
+      "name": "Woolsey — Roots Revival Trio",
+      "price": "$300 first hr / $100 each additional hr",
+      "icon": "user-group",
+      "blurb": "His newest project: a roots revival three-piece of solely original material, with Abe Calixto on bass and Lori Cummins on mandolin and harmonica.",
+      "image": "generated/logan-barnhill-theme-1.jpg"
+    },
+    {
+      "name": "Logan & Sunny — Duo",
+      "icon": "heart",
+      "blurb": "Logan with Sunny Barnhill — harmonies and a vintage microphone, the pairing on his posters from The Gramophone to Eckert's Cider Shed.",
+      "image": "generated/logan-barnhill-gen-2.jpg"
+    },
+    {
+      "name": "Songwriting & Original Music",
+      "icon": "sparkles",
+      "blurb": "Songwriting is his biggest passion — original material featured on 103.5 FM's Heartland Sessions, and the 'Goin' Home' EP, out now.",
+      "image": "generated/logan-barnhill-theme-3.jpg"
+    },
+    {
+      "name": "Weekly Open Jam Hosting",
+      "icon": "calendar",
+      "blurb": "Hosts a weekly open jam at El Gatos Tavern in Granite City, Illinois — Thursdays from 8 PM until the music dies.",
+      "image": "generated/logan-barnhill-theme-2.jpg"
+    }
+  ],
+  "gallery": {
+    "eyebrow": "Logan Barnhill",
+    "title": "Posters & Stages.",
+    "text": "A night at the Rude Dog Pub in Cape Girardeau, shot by James Shipman — plus Logan's own hand-lettered posters and the 'Goin' Home' EP.",
+    "images": [
+      {
+        "src": "generated/logan-barnhill-photo-1.jpg",
+        "alt": "Logan and Sunny performing at the Rude Dog Pub, Cape Girardeau — photo by James Shipman"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-6.jpg",
+        "alt": "'Goin' Home' EP cover art — Logan Barnhill"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-2.jpg",
+        "alt": "Logan Barnhill July tour poster — his own hand-lettered design"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-3.jpg",
+        "alt": "Johnny B's Front Porch poster — Logan Barnhill featuring Sunny Barnhill, Lillian, AL"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-7.jpg",
+        "alt": "Logan & Sunny poster — The Gramophone, The Conservatory, Eckert's"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-4.jpg",
+        "alt": "Hand-drawn poster — Logan & Sunny Barnhill live at The Conservatory, Alton, IL"
+      },
+      {
+        "src": "generated/logan-barnhill-photo-5.jpg",
+        "alt": "Buddy's Local Grill & Bar poster — Logan Barnhill, St. Louis"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Let's put a date on the calendar.",
+    "button": {
+      "label": "Book Logan",
+      "target": "schedule"
+    },
+    "about": "Folk, country and Americana from Cape Girardeau roots — based in Granite City, IL, playing across the Midwest & South.",
+    "extraLink": null
+  },
+  "social": {
+    "instagram": "https://instagram.com/loganbarnhillmusic",
+    "facebook": "https://facebook.com/100086475265770"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "acoustic-guitar",
+  "model3dTrade": "musician — acoustic guitar",
+  "lead": {
+    "askQuote": "Are there any talented web designers that would like to work with me on a solid site",
+    "askType": "direct",
+    "askerName": "Logan Barnhill",
+    "notes": "Multi-page musician hub wanted; willing to pay stated; 3 comments — very low competition. Hunt log #180, Run 46.",
+    "platform": "Facebook",
+    "postDate": "2026-06-13",
+    "sourcePostUrl": "https://facebook.com/100086475265770/posts/pfbid05VN2s1Urn4VwSs45wDCLMgDyZhVESEXigyzn3GcXG4NaaU2TyjAroswxaiUu1AFCl/",
+    "tier": 1
+  },
+  "press": [
+    {
+      "name": "Nashville Voyager",
+      "href": "https://nashvillevoyager.com/interview/check-out-logan-barnhills-story/",
+      "quote": "Check Out Logan Barnhill's Story"
+    },
+    {
+      "name": "HappeningNext",
+      "href": "https://happeningnext.com/event/logan-barnhill-live-on-the-patio-eid3a0cq54q39",
+      "quote": "Logan Barnhill Live on the Patio"
+    }
+  ],
+  "_meta": {
+    "builtFrom": [
+      "Hourly lead hunt log #180 (Run 46, Nov 30, 2026) — Facebook ask, verified via facebook-cli post read",
+      "https://nashvillevoyager.com/interview/check-out-logan-barnhills-story/ — his story, Woolsey lineup, published pricing ($100/hr solo; $300 first hr / $100 additional for Woolsey), El Gatos Tavern Thursday open jam in Granite City, IL, Instagram @loganbarnhillmusic, Linktree loganbarnhillmusic",
+      "https://happeningnext.com/event/logan-barnhill-live-on-the-patio-eid3a0cq54q39 — bio: singer-songwriter originally from Cape Girardeau, Missouri; folk/country/Americana; featured on 103.5 FM Heartland Sessions",
+      "REBUILD Nov 30, 2026 — Instagram @loganbarnhillmusic via instagram-cli (profile + posts): bio 'Musician. Performer. Noisemaker.', 482 posts; gallery photos/posters pulled from his own posts (Rude Dog Pub performance photo by James Shipman; July booking poster; Johnny B's, Conservatory, Gramophone and Buddy's posters; 'Goin' Home' EP cover cropped from the Buddy's poster)",
+      "REBUILD Nov 30, 2026 — booking email loganbarnhillmusic@gmail.com read directly off his own July booking poster (printed at the poster's foot, alongside linktr.ee/loganbarnhillmusic)"
+    ],
+    "fonts": {
+      "identified": "No single published brand font. His own posters use (a) hand-lettered script wordmarks (Johnny B's and Conservatory posters), (b) ornate vintage western display caps for 'LOGAN BARNHILL' on his July booking poster, (c) tall condensed poster caps on the Gramophone poster. Palette across posters: burgundy/brown, gold, cream, olive.",
+      "chosen": {
+        "display": "Fraunces",
+        "body": "Lato",
+        "accent": "Fraunces"
+      },
+      "why": "The factory font library has no script or wood-type face. Fraunces (soft, warm, vintage serif) is the closest available match to his ornate Americana poster serif and is set EXPLICITLY here — not silently inherited from the 'warm' vibe default. Lato (warm classic) for body. The script wordmark itself is carried by the logo image, recreated from his own poster lettering."
+    },
+    "buildLog": [
+      {
+        "stage": "build start",
+        "at": "2026-11-30T16:12:29-05:00"
+      },
+      {
+        "stage": "research (Instagram profile + posts, posters, email; Facebook attempt)",
+        "at": "2026-11-30T16:12:36-05:00 → 16:15-05:00"
+      },
+      {
+        "stage": "assets (wordmark generation, photo prep + EP crop)",
+        "at": "2026-11-30T16:15-05:00 → 16:17-05:00"
+      },
+      {
+        "stage": "JSON written",
+        "at": "2026-11-30T16:18-05:00"
+      },
+      {
+        "stage": "round 2 (Ju live review fixes): logo matte rebuilt by hand (un-premultiplied distance key, generated soft shadow fully removed, crescent moon restored as antique-gold gradient fill under the wordmark) + 4 AI thematic service images generated and placed (trio/duo/songwriting/open jam)",
+        "at": "2026-11-30T21:40-05:00"
+      },
+      {
+        "stage": "ROUND 2 (Ju live review): logo background removal fixed completely — wordmark regenerated with the crescent moon in bright gold (was near-black, keyed out with the ground), keyed to true transparency locally with PIL and shipped pre-keyed so the factory keeps alpha as-is; composites verified on dark, light and grey, zoomed edges clean",
+        "at": "2026-11-30T16:31-05:00 → 16:37-05:00"
+      },
+      {
+        "stage": "ROUND 2: generated thematic imagery added to services (Woolsey = guitar/mandolin/upright-bass still life; Open Jam = vintage ribbon mic + guitar; Songwriting = guitar + blank notebook) in his burgundy/gold/cream palette",
+        "at": "2026-11-30T16:33-05:00 → 16:37-05:00"
+      },
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly in JSON, sampled from his wordmark/poster tones (was 'brown' preset). Logo audited: RECREATION of his real poster wordmark — kept. Fonts kept: Fraunces/Lato (his match; he keeps Fraunces under Ju's order)."
+      }
+    ],
+    "fieldGaps": [
+      "phone: NO PHONE SHOWN — no public number found on his Instagram profile, his posters, or the sources in builtFrom. Ju's placeholder rule asked for (000) 000-0000, but the factory's validator (PLACEHOLDER_RE in scripts/lib/validate.mjs) deliberately hides any all-zeros/555-style number and any non-10-digit phone at build time — a fake number can never render on a mock. So the phone line is absent BY FACTORY DESIGN (the no-fake-data guard wins inside the renderer); the contact block still renders his real email, the location line, the hours line and the booking form. Swap in his real number the moment one is published.",
+      "address: no street address exists (touring musician) — the address line is a descriptive placeholder ('Based in Granite City, IL — performing across the Midwest & South'), not a premises address.",
+      "hours: PLACEHOLDER line ('Now booking — performance dates by request') — a musician has no fixed hours; the booking form is the contact route.",
+      "town: he is originally from Cape Girardeau, MO and his current weekly base in sources is Granite City, IL (El Gatos Tavern open jam, Collinsville, IL shows). Granite City, IL used as town; confirm with him before any send.",
+      "logo: no standalone logo artwork is published anywhere found — the wordmark was RECREATED from his own poster script lettering. ROUND 2 FIX (Nov 30): the first recreation's crescent moon was near-black and the factory keyer removed it with the black ground (Ju flagged the background removal as incomplete on live review). Regenerated with the moon in bright metallic gold (his poster palette), keyed to true transparency locally (PIL, distance-from-black alpha + decontamination) and shipped pre-keyed; verified composited on dark, light and grey backgrounds with clean zoomed edges — no box, no fringe, moon intact.",
+      "colors: no single published brand palette (his posters vary: burgundy+gold, olive, dusty rose, blue) — factory 'brown' theme preset (coffee/espresso) used as the closest constant to his gold/brown poster palette, not claimed as his brand colour.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero/wordmark this run — recorded as a gap, not skipped silently.",
+      "Facebook: his profile is not accessible via the facebook-cli connector (HTTP 403 Profile Not Accessible — connector reads friends only), so no Facebook photos could be pulled this run; every gallery image came from his public Instagram.",
+      "Linktree: linktr.ee fetch was blocked this run; the previous build's Linktree facts (handle loganbarnhillmusic) stand as recorded there.",
+      "motion: no hero video generated this run — still-image hero shipped.",
+      "rating / reviewCount / reviews: none verified — hidden."
+    ],
+    "colors": {
+      "primary": "#8D523F",
+      "dark": "#1C0F08",
+      "source": "Sampled from his own recreated wordmark file (generated/logan-barnhill-logo.png — itself recreated from his poster lettering): primary #8D523F = median of the saturated burgundy-brown lettering pixels; dark #1C0F08 = the deep espresso ground of his posters. Matches his recorded poster palette (burgundy/brown, gold, cream, olive). Replaces the generic 'brown' preset (#8F5A2C)."
+    }
+  }
 }

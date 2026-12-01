@@ -57,10 +57,35 @@
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
-    "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch."
+    "doNotSend": "Sample built by Claude Code for the factory acceptance test, not from Muse's lead pipeline (no lead record). Ju decides whether to pitch.",
+    "colors": {
+      "primary": "#D74227",
+      "dark": "#0E2D46",
+      "source": "Sampled from their own homepage logo PNG (research pull Nov 30, 2026): primary #D74227 = the C-panel rust-red (corrects the earlier #E04529 approximation); dark #0E2D46 = the G-panel / MERCANTILE navy, pixel-exact. Other logo colours on record: mustard #E49525, olive #6F794D, coral-pink #F48884."
+    },
+    "fonts": {
+      "identified": "Their logo: 'CARGO' in tall narrow condensed sans caps, one letter per shipping-container panel; 'MERCANTILE' in bold slab-serif caps flanked by gold rules (viewed/sampled from cargomercantile.com logo + @cargomercantile posts).",
+      "chosen": {
+        "display": "Oswald",
+        "body": "Archivo",
+        "accent": "Instrument Serif"
+      },
+      "why": "Oswald is the library's condensed caps sans — the direct match for the CARGO panel lettering. No slab serif exists in the library body set, so the MERCANTILE slab character is carried by the Instrument Serif accent; Archivo is a neutral grotesque body. Set EXPLICITLY (was null = factory default)."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): explicit own palette sampled from their logo; fonts set explicitly (Oswald/Archivo/Instrument Serif) matched to their logo lettering. Logo: none (null) — no real logo file in the mock; nav is text wordmark."
+      }
+    ]
   },
   "theme": {
-    "primary": "#E04529",
+    "primary": "#D74227",
     "dark": "#0E2D46"
+  },
+  "fonts": {
+    "display": "Oswald",
+    "body": "Archivo",
+    "accent": "Instrument Serif"
   }
 }

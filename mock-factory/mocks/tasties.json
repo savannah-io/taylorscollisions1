@@ -20,14 +20,25 @@
       "rating / reviewCount / reviews: no verified numbers in sources used — hidden."
     ],
     "fonts": {
-      "identified": "No published brand font found. Branding evidence on file (_meta.builtFrom): décor gray/black/white with bright orange pops; classic soul-food restaurant identity; the ask itself demands 'CREATIVE — not basic'.",
+      "identified": "Their primary logo: 'Tasties' in a heavy black flowing BRUSH SCRIPT with an orange chef-hat outline and orange swoosh underline; 'SOULFOOD' in spaced bold sans caps beneath (flyer + truck branding). The truck side also uses white distressed condensed caps.",
       "chosen": {
-        "display": "Playfair Display",
+        "display": "Yellowtail",
         "body": "DM Sans",
-        "accent": "Playfair Display"
+        "accent": "Yellowtail"
       },
-      "why": "Re-matched Nov 30, 2026 under Ju's DISTINCT FONTS rule. Was: no explicit fonts — vibe 'warm' imposed Fraunces/Figtree, IDENTICAL to Mugsy's Coffee and sharing the Fraunces display face with Logan Barnhill. Playfair Display's high-contrast serif is the classic established-restaurant face and suits the orange/charcoal palette; DM Sans is a neutral, readable body used by no other mock in the review set. Old -> new: Fraunces/Figtree (via vibe) -> Playfair Display/DM Sans."
-    }
+      "why": "Yellowtail (added to the factory library from Google Fonts for this match; the research pull named it the closest free match to their brush script) now carries their script brand voice. Playfair Display was an unevidenced 'classic restaurant' pick — withdrawn. DM Sans body kept (neutral, theirs alone)."
+    },
+    "colors": {
+      "primary": "#FE5202",
+      "dark": "#100F0E",
+      "source": "Sampled from their own current brand flyer (@ms.tasties_, Nov 4, 2026 — research pull Nov 30, 2026): primary #FE5202 = the flat logo-swoosh/frame orange (same orange as the Tasties Express truck body); dark #100F0E = the flyer's black ground (their system is black/white/orange throughout, matching the gray/black/white + orange-pops decor). Replaces the 'orange' preset #C2410C."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from sampled brand orange (was 'orange' preset); fonts re-matched Playfair -> Yellowtail per their real brush-script logo. Logo: none (null)."
+      }
+    ]
   },
   "about": "Tasties is Barbara Devan's soul food restaurant brand. She has run Tasties restaurants in Philadelphia since 2013, and brought the concept home to Delaware in 2020 with Tasties 302 on Market Street in downtown Wilmington — homey, satisfying cooking passed down through generations.",
   "address": "825 N Market St, Wilmington, DE 19801",
@@ -79,14 +90,17 @@
   ],
   "slug": "tasties",
   "subHeadline": "A new home online for TASTIES' soul food restaurants — and the sister businesses alongside them.",
-  "theme": "orange",
+  "theme": {
+    "primary": "#FE5202",
+    "dark": "#100F0E"
+  },
   "town": "Wilmington, DE",
   "trade": "Soul food restaurant",
   "vibe": "warm",
   "whyUs": null,
   "fonts": {
-    "display": "Playfair Display",
+    "display": "Yellowtail",
     "body": "DM Sans",
-    "accent": "Playfair Display"
+    "accent": "Yellowtail"
   }
 }

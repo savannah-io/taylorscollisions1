@@ -194,6 +194,69 @@
       "style": "classic serif — spas, florists, upscale",
       "case": "normal",
       "scale": 1.0
+    },
+    "Yellowtail": {
+      "package": "@fontsource/yellowtail",
+      "id": "yellowtail",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "'Brush Script MT', cursive",
+      "widthFactor": 0.5,
+      "style": "bold brush script — logo script match",
+      "case": "normal",
+      "scale": 1.1
+    },
+    "Comfortaa": {
+      "package": "@fontsource/comfortaa",
+      "id": "comfortaa",
+      "weights": [
+        700
+      ],
+      "weight": 700,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.62,
+      "style": "chunky rounded geometric — playful wordmark match",
+      "case": "normal",
+      "scale": 1.0
+    },
+    "Great Vibes": {
+      "package": "@fontsource/great-vibes",
+      "id": "great-vibes",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "'Snell Roundhand', cursive",
+      "widthFactor": 0.45,
+      "style": "elegant cursive script — lockup script match",
+      "case": "normal",
+      "scale": 1.15
+    },
+    "Pacifico": {
+      "package": "@fontsource/pacifico",
+      "id": "pacifico",
+      "weights": [
+        400
+      ],
+      "weight": 400,
+      "fallback": "'Brush Script MT', cursive",
+      "widthFactor": 0.55,
+      "style": "casual retro script — signage script match",
+      "case": "normal",
+      "scale": 1.05
+    },
+    "Fredoka": {
+      "package": "@fontsource-variable/fredoka",
+      "id": "fredoka",
+      "variable": true,
+      "weight": 600,
+      "fallback": "ui-sans-serif, system-ui, sans-serif",
+      "widthFactor": 0.58,
+      "style": "heavy rounded bold — sign lettering match",
+      "case": "normal",
+      "scale": 1.0
     }
   },
   "body": {
@@ -351,6 +414,23 @@
       ],
       "fallback": "ui-sans-serif, system-ui, sans-serif",
       "style": "neutral, techy"
+    },
+    "Comfortaa": {
+      "package": "@fontsource/comfortaa",
+      "id": "comfortaa",
+      "weights": [
+        400,
+        700
+      ],
+      "weight": 400,
+      "fallback": "ui-sans-serif, system-ui, sans-serif"
+    },
+    "Fredoka": {
+      "package": "@fontsource-variable/fredoka",
+      "id": "fredoka",
+      "variable": true,
+      "weight": 400,
+      "fallback": "ui-sans-serif, system-ui, sans-serif"
     }
   },
   "accent": {
@@ -415,6 +495,33 @@
       "italic": true,
       "fallback": "Georgia, serif",
       "style": "soft classic italic"
+    },
+    "Yellowtail": {
+      "package": "@fontsource/yellowtail",
+      "id": "yellowtail",
+      "weights": [
+        400
+      ],
+      "fallback": "cursive",
+      "style": "script accent"
+    },
+    "Great Vibes": {
+      "package": "@fontsource/great-vibes",
+      "id": "great-vibes",
+      "weights": [
+        400
+      ],
+      "fallback": "cursive",
+      "style": "script accent"
+    },
+    "Pacifico": {
+      "package": "@fontsource/pacifico",
+      "id": "pacifico",
+      "weights": [
+        400
+      ],
+      "fallback": "cursive",
+      "style": "script accent"
     }
   },
   "mono": {

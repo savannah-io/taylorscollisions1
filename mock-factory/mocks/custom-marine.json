@@ -63,10 +63,35 @@
       "rating / reviewCount / reviews: not verified — hidden.",
       "heroImage: not generated yet (Muse, Part 5B formula)."
     ],
-    "doNotSend": "Sample for the acceptance test. Before any send: confirm the phone; the lead list said (912) 682-0500 but their own site lists (912) 681-7777."
+    "doNotSend": "Sample for the acceptance test. Before any send: confirm the phone; the lead list said (912) 682-0500 but their own site lists (912) 681-7777.",
+    "colors": {
+      "primary": "#2563A8",
+      "dark": "#130866",
+      "source": "Dark #130866 = their own website brand colour (on record from custom-marine.com). Primary #2563A8 is a DERIVED pairing, labelled as such: research pull (Nov 30, 2026) found NO official/published brand blue anywhere on their site or socials — their actual logo/sign is RED rounded lettering with a steel-blue underline (~#4A7FB5, estimate from their FB profile photo); #2563A8 sits in that steel-blue family between the underline and the #130866 site navy. Not presented as their official blue — none is published."
+    },
+    "fonts": {
+      "identified": "Their storefront sign / FB profile: 'Custom Marine' in heavy ROUNDED bold title-case lettering with a slight forward slant, in red, over a light-blue rule with a navy star mark. NOT condensed caps — the condensed look is the generic Dealer Spike site template, not their branding.",
+      "chosen": {
+        "display": "Fredoka",
+        "body": "Barlow",
+        "accent": false
+      },
+      "why": "Fredoka (added to the factory library from Google Fonts for this match) is the heavy rounded bold display face — the closest match to their sign lettering. Was: null = 'bold' vibe default (Barlow Condensed), which matched the template, not the business. Barlow body kept."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): explicit palette (site navy + derived steel-blue primary, derivation recorded); fonts re-matched to their real sign lettering (Fredoka). Logo: none (null)."
+      }
+    ]
   },
   "theme": {
-    "primary": "#1d4ed8",
+    "primary": "#2563A8",
     "dark": "#130866"
+  },
+  "fonts": {
+    "display": "Fredoka",
+    "body": "Barlow",
+    "accent": false
   }
 }

@@ -21,6 +21,10 @@
       {
         "stage": "published (commit 10f475b) + live verified: _report.json at 10f475b, 43 live 0 errors, slug live 0 warnings; live page HTTP 200 120,826 B 0.71s; all assets 200; live logo.webp composited clean on dark",
         "at": "2026-11-30T18:03-05:00 → 18:12-05:00"
+      },
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly in JSON sampled from their wordmark/flyer treatment (was 'blush' preset). Logo audited: RECREATION of their real flyer name treatment (pink script + purple serif caps) — kept. Fonts kept: Cormorant Garamond is their recorded flyer match; the collision was Eclipse's unmatched default, which has been re-matched to Bodoni Moda."
       }
     ],
     "builtFrom": "Lead #206 (hunt log): Facebook Jun 27, 2026 — StarAngel Babies Foundation seeking a volunteer website designer (domain via Canva, no funds). Facts verified from the foundation's own public posts/flyers: founder Trina Johnson, public phone (661) 703-0089, tagline 'Serving Families. Sharing Hope. Showing Love.', 15–20 family requests/week, diapers/wipes/formula most needed, Mothers in the Word Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306, new Collection & Distribution Center. CAVEAT: volunteer-only ask — terms are Ju's call.",
@@ -43,6 +47,11 @@
       },
       "identified": "Their flyers use a soft pink script for the name with purple serif capitals and pink floral corners on cream grounds; tagline in caps.",
       "why": "Cormorant Garamond is the factory library's closest refined serif to their purple-caps flyer lettering and is visibly distinct from every other mock in the review set (Logan Fraunces, Tasties Playfair, Mugsy's Righteous, Local Market Montserrat, CarWasHero DM Serif, Lucky Break Anton). Nunito's rounded softness fits a babies ministry. The script character of their branding is carried by the logo image. Set EXPLICITLY in the JSON per Role 1.5."
+    },
+    "colors": {
+      "primary": "#C48BEA",
+      "dark": "#2A1538",
+      "source": "Sampled from their recreated wordmark file (generated/starangel-babies-logo.png — recreated from their own flyers' name treatment): primary #C48BEA = median of the saturated purple serif-cap pixels; their pink script samples pastel (#F6C5D8 mean) and is on record as the supporting tone. Dark #2A1538 = deep violet pairing ground derived from the caps purple. Replaces the generic 'blush' preset #BF6F86."
     }
   },
   "about": "StarAngel Babies Foundation is a faith-based ministry in Bakersfield serving families with babies — with compassion, dignity, hope, and the love of Jesus Christ. Through its Collection & Distribution Center, community events and referrals, the foundation meets about 15 to 20 family requests every week, led by Founder & Executive Director Trina Johnson.",
@@ -316,7 +325,10 @@
     "facebook": "https://www.facebook.com/starangel.babies.2025",
     "instagram": "https://www.instagram.com/starangelbabies/"
   },
-  "theme": "blush",
+  "theme": {
+    "primary": "#C48BEA",
+    "dark": "#2A1538"
+  },
   "town": "Bakersfield, CA",
   "trade": "Nonprofit Baby & Family Ministry",
   "vibe": "soft-luxe"

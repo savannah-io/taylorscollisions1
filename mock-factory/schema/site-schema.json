@@ -134,7 +134,12 @@
             "Poppins",
             "Righteous",
             "Playfair Display",
-            "DM Serif Display"
+            "DM Serif Display",
+            "Yellowtail",
+            "Comfortaa",
+            "Great Vibes",
+            "Pacifico",
+            "Fredoka"
           ],
           "description": "Big headings (condensed fonts show in capitals)."
         },
@@ -155,7 +160,9 @@
             "Lato",
             "Nunito",
             "Open Sans",
-            "Roboto"
+            "Roboto",
+            "Comfortaa",
+            "Fredoka"
           ],
           "description": "Paragraphs, buttons, labels."
         },
@@ -170,7 +177,10 @@
                 "Newsreader",
                 "Instrument Serif",
                 "Playfair Display",
-                "DM Serif Display"
+                "DM Serif Display",
+                "Yellowtail",
+                "Great Vibes",
+                "Pacifico"
               ]
             },
             {

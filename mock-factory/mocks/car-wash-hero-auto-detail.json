@@ -1,339 +1,351 @@
 {
- "$schema": "../schema/site-schema.json",
- "slug": "car-wash-hero-auto-detail",
- "businessName": "CarWasHero Auto Detail",
- "trade": "Mobile auto detailing",
- "town": "El Paso, TX",
- "vibe": "bold",
- "theme": "gold",
- "fonts": {
-  "display": "DM Serif Display",
-  "body": "Barlow",
-  "accent": "DM Serif Display"
- },
- "logo": {
-  "src": "generated/car-wash-hero-auto-detail-logo.png",
-  "alt": "CarWasHero Auto Detail",
-  "withName": true
- },
- "phone": "(915) 765-9030",
- "email": "Carwasheroautodetail@gmail.com",
- "address": "Mobile service — we come to you across El Paso, TX",
- "hours": "By appointment — message or call to book your slot",
- "about": "CarWasHero Auto Detail is El Paso's mobile detailing service, run by Carlos and on the road since 2020. Carlos is a trained member certified by IDA and System X, and the whole shop comes to you — full interior details, paint correction and ceramic coating at your home or work, on everything from daily drivers and lifted trucks to motorcycles, UTVs and farm equipment.",
- "ctaText": "Book A Detail",
- "announcement": {
-  "hours": null,
-  "mobilePill": "We Come To You",
-  "showAddress": true
- },
- "nav": [
-  {
-   "label": "Home",
-   "target": "top"
+  "$schema": "../schema/site-schema.json",
+  "slug": "car-wash-hero-auto-detail",
+  "businessName": "CarWasHero Auto Detail",
+  "trade": "Mobile auto detailing",
+  "town": "El Paso, TX",
+  "vibe": "bold",
+  "theme": {
+    "primary": "#EA8627",
+    "dark": "#0F0D0A"
   },
-  {
-   "label": "Services",
-   "target": "services"
-  },
-  {
-   "label": "Recent Work",
-   "target": "gallery"
-  },
-  {
-   "label": "Why CarWasHero",
-   "target": "process"
-  }
- ],
- "navCta": {
-  "label": "Book A Detail",
-  "target": "schedule"
- },
- "headline": null,
- "hero": {
-  "background": {
-   "desktop": "generated/car-wash-hero-auto-detail-hero.webp",
-   "mobile": "generated/car-wash-hero-auto-detail-hero.webp",
-   "video": null,
-   "videoMobile": null
-  },
-  "eyebrow": "El Paso, TX · Mobile Auto Detailing",
-  "headline": [
-   "Detailed At",
-   "Your *Driveway.*"
-  ],
-  "tagline": "Interior · Paint Correction · Ceramic Coating — we go to you",
-  "subheadline": "CarWasHero Auto Detail is El Paso's mobile detail shop — certified, fully equipped, and at your curb since 2020.",
-  "primaryCta": {
-   "label": "Book A Detail",
-   "target": "schedule"
-  },
-  "secondaryCta": {
-   "label": "See The Work",
-   "target": "gallery"
-  },
-  "stats": [
-   {
-    "value": "2020",
-    "label": "Est. in El Paso"
-   },
-   {
-    "value": "IDA · System X",
-    "label": "Trained & certified"
-   },
-   {
-    "value": "Mobile",
-    "label": "We go to you"
-   }
-  ],
-  "scrollCue": "See The Services"
- },
- "ctaBand": {
-  "kicker": "Cars · Trucks · Motorcycles · UTVs · Equipment",
-  "title": [
-   "We Go",
-   "To You."
-  ],
-  "callLabel": null,
-  "bookLabel": "Book A Detail ↓"
- },
- "process": {
-  "eyebrow": "Why CarWasHero",
-  "title": [
-   "Certified Hands.",
-   "Desert-Proof Shine."
-  ],
-  "text": "El Paso sun and desert dust are hard on paint and interiors. CarWasHero was built for exactly that — a certified detailer with a full mobile setup, so your vehicle gets shop-level correction and protection without you ever leaving home.",
-  "steps": [
-   {
-    "icon": "shield-check",
-    "title": "Trained & Certified",
-    "body": "Carlos is a trained member certified by IDA (International Detailing Association) and System X — the ceramic coating line he installs."
-   },
-   {
-    "icon": "map-pin",
-    "title": "We Come To You",
-    "body": "It's in the bio and it's the whole model: 'We Go To You!' The detail happens in your driveway or at your workplace, anywhere in El Paso."
-   },
-   {
-    "icon": "truck",
-    "title": "More Than Cars",
-    "body": "His feed is full of the proof — lifted trucks, side-by-sides caked in desert dirt, even a John Deere tractor cab, all brought back to clean."
-   }
-  ],
-  "numbersTitle": null,
-  "numbers": [],
-  "promisesTitle": "What you can expect",
-  "promises": [
-   "Trained member, certified by IDA & System X",
-   "Mobile service — your driveway is the shop",
-   "Cars, trucks, motorcycles, UTVs & equipment",
-   "Booking direct with Carlos — no middleman"
-  ]
- },
- "booking": {
-  "eyebrow": "Book A Detail",
-  "title": [
-   "Book Your",
-   "Detail"
-  ],
-  "text": "Tell Carlos what you drive and what it needs — he'll confirm your slot and come to you.",
-  "cardTitle": "Request A Detail",
-  "cardSubtitle": "Mobile service — El Paso, TX · (915) 765-9030",
-  "closedDays": [],
-  "closedNote": null,
-  "slots": null,
-  "extraField": {
-   "label": "Vehicle",
-   "placeholder": "Year, make & model…"
-  },
-  "notesField": {
-   "label": "What does it need?",
-   "placeholder": "Interior detail, paint correction, ceramic coating…"
-  },
-  "submitLabel": "Request This Detail",
-  "footnote": null
- },
- "guarantee": null,
- "servicesSection": {
-  "eyebrow": "The Services",
-  "title": "Full Detail Menu.",
-  "text": "From a full interior reset to multi-stage paint correction and System X ceramic coating — all of it mobile, all of it at your place.",
-  "featuredLabel": "Book Full Interior →",
-  "button": null
- },
- "services": [
-  {
-   "name": "Full Interior Detail",
-   "icon": "sparkles",
-   "blurb": "His signature service, named right in his bio: 'Full Interior Detailed.' Deep-cleaned seats, carpets, panels and glass until the cabin feels new again.",
-   "image": "generated/car-wash-hero-auto-detail-photo-1.jpg"
-  },
-  {
-   "name": "Exterior Wash & Detail",
-   "icon": "sun",
-   "blurb": "Foam-cannon pre-soak, careful hand wash, wheels and tires, and a finish that stands up to El Paso dust.",
-   "image": "generated/car-wash-hero-auto-detail-gen-1.jpg"
-  },
-  {
-   "name": "Paint Correction",
-   "icon": "paint-brush",
-   "blurb": "Machine polishing that removes swirls, haze and desert pin-striping — one panel at a time until the paint reads mirror-clear under the light.",
-   "image": "generated/car-wash-hero-auto-detail-gen-2.jpg"
-  },
-  {
-   "name": "Ceramic Coating",
-   "icon": "shield-check",
-   "blurb": "System X ceramic protection, installed by a System X certified detailer — water beads and sheets off, and the desert sun works on the coating, not your paint.",
-   "image": "generated/car-wash-hero-auto-detail-gen-3.jpg"
-  },
-  {
-   "name": "Motorcycle Detailing",
-   "icon": "bolt",
-   "blurb": "A highlight reel of its own on his page: chrome, paint and leather brought back to a show shine.",
-   "image": "generated/car-wash-hero-auto-detail-gen-4.jpg"
-  },
-  {
-   "name": "Trucks, UTVs & Equipment",
-   "icon": "truck",
-   "blurb": "Lifted trucks, side-by-sides and even tractor cabs — if it gets dirty in the desert, Carlos details it.",
-   "image": "generated/car-wash-hero-auto-detail-photo-3.jpg"
-  }
- ],
- "gallery": {
-  "eyebrow": "CarWasHero Auto Detail",
-  "title": "Recent Work.",
-  "text": "Real jobs from his own Instagram — a BMW interior brought back, a work-truck cab reset, a John Deere detailed like a show car — plus the correction and coating work in progress.",
-  "images": [
-   {
-    "src": "generated/car-wash-hero-auto-detail-photo-1.jpg",
-    "alt": "BMW interior after a full interior detail — CarWasHero Auto Detail"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-photo-3.jpg",
-    "alt": "Ford work-truck interior after detailing, paper floor mat down — CarWasHero Auto Detail"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-photo-2.jpg",
-    "alt": "John Deere tractor cab interior detailed — CarWasHero Auto Detail"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-gen-1.jpg",
-    "alt": "Pickup truck under a full foam-cannon soak during an exterior detail"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-gen-2.jpg",
-    "alt": "Paint correction in progress — polisher crossing from hazy paint to a mirror finish"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-gen-3.jpg",
-    "alt": "Water beading on a ceramic-coated hood at golden hour"
-   },
-   {
-    "src": "generated/car-wash-hero-auto-detail-gen-4.jpg",
-    "alt": "Black cruiser motorcycle after a full detail, desert light"
-   }
-  ]
- },
- "rating": null,
- "reviewCount": null,
- "reviewsSource": null,
- "reviews": [],
- "reviewsSection": {
-  "badge": null,
-  "title": null,
-  "text": null,
-  "button": null
- },
- "footer": {
-  "kicker": "Ready when you are",
-  "title": "Let's get yours shining.",
-  "button": {
-   "label": "Book A Detail",
-   "target": "schedule"
-  },
-  "about": "Mobile auto detailing in El Paso, TX — certified by IDA & System X, at your driveway since 2020.",
-  "extraLink": null
- },
- "social": {
-  "instagram": "https://instagram.com/carwashero_auto_detail",
-  "facebook": null
- },
- "sections": [
-  "hero",
-  "ctaBand",
-  "services",
-  "gallery",
-  "process",
-  "booking"
- ],
- "effects": {
-  "particles": true,
-  "waves": true,
-  "smoothScroll": true,
-  "grain": true,
-  "cursorHalo": true,
-  "cursor": null
- },
- "model3d": "auto-sedan",
- "model3dTrade": "auto detailing — sedan",
- "lead": {
-  "askQuote": "Does anyone know a good website designer or website developer here in El Paso? I'm looking for someone reliable who can help me build a professional website for my business.",
-  "askType": "direct",
-  "askerHandle": "@carwashero_auto_detail",
-  "askerName": "Car Wash Hero Auto Detail",
-  "contactMethod": "IG DM to @carwashero_auto_detail",
-  "platform": "Instagram",
-  "postDate": "2026-09-16",
-  "sourcePostUrl": "https://www.instagram.com/p/DdWWZBxyAAV/",
-  "tier": 1
- },
- "_meta": {
-  "builtFrom": [
-   "Lead record (orchestrator mock.build, leadId J0003): Instagram ask post https://www.instagram.com/p/DdWWZBxyAAV/ + profile https://www.instagram.com/carwashero_auto_detail/",
-   "REBUILD Nov 30, 2026 — Instagram @carwashero_auto_detail via instagram-cli (profile + posts): bio 'CEO-Carlos / Est. 2020 / Trained Member & Certified By IDA & System X / Full Interior Detailed / Paint Correction / Ceramic Coating / We Go To You!'; public business email Carwasheroautodetail@gmail.com from the profile's business info; 656 posts, 1,208 followers",
-   "REBUILD Nov 30, 2026 — his own ask-post graphic (pulled from his feed) prints his phone number publicly at the foot of the post: 915.765.9030 — that is the source of the phone on this mock",
-   "REBUILD Nov 30, 2026 — real photos pulled from his own posts (BMW interior after detail; John Deere tractor cab; orange Ford work-truck interior) via hatch-zeitgeist thumbnails; UTV/carpet 'before' shots reviewed and NOT used as gallery (before-only frames)"
-  ],
   "fonts": {
-   "identified": "His logo lettering is a gold-to-orange gradient flared display serif in all caps (Trajan/Copperplate family feel) inside a black circular badge with white mountain silhouettes; his social graphics use bold condensed type. Palette: black, gold/amber gradient, white.",
-   "chosen": {
     "display": "DM Serif Display",
     "body": "Barlow",
     "accent": "DM Serif Display"
-   },
-   "why": "DM Serif Display is the factory library's closest match to the logo's flared gold serif caps and is set EXPLICITLY (vibe 'bold' would otherwise impose Anton/Archivo). Barlow is the library's automotive-adjacent body face. Theme 'gold' (gold + near-black) matches his badge palette. The badge itself is carried as the logo image."
   },
-  "buildLog": [
-   {
-    "stage": "build start",
-    "at": "2026-11-30T16:58-05:00"
-   },
-   {
-    "stage": "research (Instagram profile + posts; phone found on his own ask-post graphic; email from profile business info)",
-    "at": "2026-11-30T16:58-05:00 → 17:00-05:00"
-   },
-   {
-    "stage": "assets (logo recreated from his profile badge + hand matte + QA gate; hero generated x2 — v1 rejected for a sky seam + cropped disembodied hand, v2 shipped; 4 photorealistic service images generated; 3 real photos prepped)",
-    "at": "2026-11-30T17:00-05:00 → 17:04-05:00"
-   },
-   {
-    "stage": "JSON written; mocks:check clean; local build verified",
-    "at": "2026-11-30T17:05-05:00 → 17:06-05:00"
-   },
-   {
-    "stage": "published (commit 16c0d09) + live verified: _report.json shows the commit, slug live 0 errors; all 16 assets 200; live logo composited clean",
-    "at": "2026-11-30T17:06-05:00 → 17:09-05:00"
-   }
+  "logo": {
+    "src": "generated/car-wash-hero-auto-detail-logo.png",
+    "alt": "CarWasHero Auto Detail",
+    "withName": true
+  },
+  "phone": "(915) 765-9030",
+  "email": "Carwasheroautodetail@gmail.com",
+  "address": "Mobile service — we come to you across El Paso, TX",
+  "hours": "By appointment — message or call to book your slot",
+  "about": "CarWasHero Auto Detail is El Paso's mobile detailing service, run by Carlos and on the road since 2020. Carlos is a trained member certified by IDA and System X, and the whole shop comes to you — full interior details, paint correction and ceramic coating at your home or work, on everything from daily drivers and lifted trucks to motorcycles, UTVs and farm equipment.",
+  "ctaText": "Book A Detail",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "We Come To You",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Recent Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Why CarWasHero",
+      "target": "process"
+    }
   ],
-  "fieldGaps": [
-   "address: no premises address exists (mobile service) — the address line is a descriptive placeholder ('Mobile service — we come to you across El Paso, TX'), not a premises address.",
-   "hours: PLACEHOLDER line ('By appointment — message or call to book your slot') — no hours are published on his profile; the booking form + phone are the contact route.",
-   "prices: none published anywhere found — services carry no prices (never invented).",
-   "logo: his only published logo is the 150px Instagram profile badge. It was RECREATED from that badge image at high resolution (Eclipse method — same artwork: gold CARWASHERO arch, white mountains, gold car silhouette, orange polishers, AUTO DETAIL base), then hand-matted locally per the Round 2 recipe (distance-from-black key + un-premultiply + <0.34 kill + 1px alpha erosion) and QA'd composited on white, navy, gold-brown and charcoal plus a 2x junction zoom — clean, no box/halo/fringe. The white mountain motif is invisible on a pure-white background by design (it is white artwork); it reads fully on the site's dark surfaces, and the factory's logo handling picks the surface variant.",
-   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero/logo this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
-   "Facebook: his bio links a Facebook Page but the link URL returned empty via the connector, so no Facebook photos were pulled; every real photo came from his public Instagram.",
-   "rating / reviewCount / reviews: none verified — hidden."
-  ]
- }
+  "navCta": {
+    "label": "Book A Detail",
+    "target": "schedule"
+  },
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/car-wash-hero-auto-detail-hero.webp",
+      "mobile": "generated/car-wash-hero-auto-detail-hero.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "El Paso, TX · Mobile Auto Detailing",
+    "headline": [
+      "Detailed At",
+      "Your *Driveway.*"
+    ],
+    "tagline": "Interior · Paint Correction · Ceramic Coating — we go to you",
+    "subheadline": "CarWasHero Auto Detail is El Paso's mobile detail shop — certified, fully equipped, and at your curb since 2020.",
+    "primaryCta": {
+      "label": "Book A Detail",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "value": "2020",
+        "label": "Est. in El Paso"
+      },
+      {
+        "value": "IDA · System X",
+        "label": "Trained & certified"
+      },
+      {
+        "value": "Mobile",
+        "label": "We go to you"
+      }
+    ],
+    "scrollCue": "See The Services"
+  },
+  "ctaBand": {
+    "kicker": "Cars · Trucks · Motorcycles · UTVs · Equipment",
+    "title": [
+      "We Go",
+      "To You."
+    ],
+    "callLabel": null,
+    "bookLabel": "Book A Detail ↓"
+  },
+  "process": {
+    "eyebrow": "Why CarWasHero",
+    "title": [
+      "Certified Hands.",
+      "Desert-Proof Shine."
+    ],
+    "text": "El Paso sun and desert dust are hard on paint and interiors. CarWasHero was built for exactly that — a certified detailer with a full mobile setup, so your vehicle gets shop-level correction and protection without you ever leaving home.",
+    "steps": [
+      {
+        "icon": "shield-check",
+        "title": "Trained & Certified",
+        "body": "Carlos is a trained member certified by IDA (International Detailing Association) and System X — the ceramic coating line he installs."
+      },
+      {
+        "icon": "map-pin",
+        "title": "We Come To You",
+        "body": "It's in the bio and it's the whole model: 'We Go To You!' The detail happens in your driveway or at your workplace, anywhere in El Paso."
+      },
+      {
+        "icon": "truck",
+        "title": "More Than Cars",
+        "body": "His feed is full of the proof — lifted trucks, side-by-sides caked in desert dirt, even a John Deere tractor cab, all brought back to clean."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "What you can expect",
+    "promises": [
+      "Trained member, certified by IDA & System X",
+      "Mobile service — your driveway is the shop",
+      "Cars, trucks, motorcycles, UTVs & equipment",
+      "Booking direct with Carlos — no middleman"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book A Detail",
+    "title": [
+      "Book Your",
+      "Detail"
+    ],
+    "text": "Tell Carlos what you drive and what it needs — he'll confirm your slot and come to you.",
+    "cardTitle": "Request A Detail",
+    "cardSubtitle": "Mobile service — El Paso, TX · (915) 765-9030",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "Vehicle",
+      "placeholder": "Year, make & model…"
+    },
+    "notesField": {
+      "label": "What does it need?",
+      "placeholder": "Interior detail, paint correction, ceramic coating…"
+    },
+    "submitLabel": "Request This Detail",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "The Services",
+    "title": "Full Detail Menu.",
+    "text": "From a full interior reset to multi-stage paint correction and System X ceramic coating — all of it mobile, all of it at your place.",
+    "featuredLabel": "Book Full Interior →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Full Interior Detail",
+      "icon": "sparkles",
+      "blurb": "His signature service, named right in his bio: 'Full Interior Detailed.' Deep-cleaned seats, carpets, panels and glass until the cabin feels new again.",
+      "image": "generated/car-wash-hero-auto-detail-photo-1.jpg"
+    },
+    {
+      "name": "Exterior Wash & Detail",
+      "icon": "sun",
+      "blurb": "Foam-cannon pre-soak, careful hand wash, wheels and tires, and a finish that stands up to El Paso dust.",
+      "image": "generated/car-wash-hero-auto-detail-gen-1.jpg"
+    },
+    {
+      "name": "Paint Correction",
+      "icon": "paint-brush",
+      "blurb": "Machine polishing that removes swirls, haze and desert pin-striping — one panel at a time until the paint reads mirror-clear under the light.",
+      "image": "generated/car-wash-hero-auto-detail-gen-2.jpg"
+    },
+    {
+      "name": "Ceramic Coating",
+      "icon": "shield-check",
+      "blurb": "System X ceramic protection, installed by a System X certified detailer — water beads and sheets off, and the desert sun works on the coating, not your paint.",
+      "image": "generated/car-wash-hero-auto-detail-gen-3.jpg"
+    },
+    {
+      "name": "Motorcycle Detailing",
+      "icon": "bolt",
+      "blurb": "A highlight reel of its own on his page: chrome, paint and leather brought back to a show shine.",
+      "image": "generated/car-wash-hero-auto-detail-gen-4.jpg"
+    },
+    {
+      "name": "Trucks, UTVs & Equipment",
+      "icon": "truck",
+      "blurb": "Lifted trucks, side-by-sides and even tractor cabs — if it gets dirty in the desert, Carlos details it.",
+      "image": "generated/car-wash-hero-auto-detail-photo-3.jpg"
+    }
+  ],
+  "gallery": {
+    "eyebrow": "CarWasHero Auto Detail",
+    "title": "Recent Work.",
+    "text": "Real jobs from his own Instagram — a BMW interior brought back, a work-truck cab reset, a John Deere detailed like a show car — plus the correction and coating work in progress.",
+    "images": [
+      {
+        "src": "generated/car-wash-hero-auto-detail-photo-1.jpg",
+        "alt": "BMW interior after a full interior detail — CarWasHero Auto Detail"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-photo-3.jpg",
+        "alt": "Ford work-truck interior after detailing, paper floor mat down — CarWasHero Auto Detail"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-photo-2.jpg",
+        "alt": "John Deere tractor cab interior detailed — CarWasHero Auto Detail"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-gen-1.jpg",
+        "alt": "Pickup truck under a full foam-cannon soak during an exterior detail"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-gen-2.jpg",
+        "alt": "Paint correction in progress — polisher crossing from hazy paint to a mirror finish"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-gen-3.jpg",
+        "alt": "Water beading on a ceramic-coated hood at golden hour"
+      },
+      {
+        "src": "generated/car-wash-hero-auto-detail-gen-4.jpg",
+        "alt": "Black cruiser motorcycle after a full detail, desert light"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Let's get yours shining.",
+    "button": {
+      "label": "Book A Detail",
+      "target": "schedule"
+    },
+    "about": "Mobile auto detailing in El Paso, TX — certified by IDA & System X, at your driveway since 2020.",
+    "extraLink": null
+  },
+  "social": {
+    "instagram": "https://instagram.com/carwashero_auto_detail",
+    "facebook": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "auto-sedan",
+  "model3dTrade": "auto detailing — sedan",
+  "lead": {
+    "askQuote": "Does anyone know a good website designer or website developer here in El Paso? I'm looking for someone reliable who can help me build a professional website for my business.",
+    "askType": "direct",
+    "askerHandle": "@carwashero_auto_detail",
+    "askerName": "Car Wash Hero Auto Detail",
+    "contactMethod": "IG DM to @carwashero_auto_detail",
+    "platform": "Instagram",
+    "postDate": "2026-09-16",
+    "sourcePostUrl": "https://www.instagram.com/p/DdWWZBxyAAV/",
+    "tier": 1
+  },
+  "_meta": {
+    "builtFrom": [
+      "Lead record (orchestrator mock.build, leadId J0003): Instagram ask post https://www.instagram.com/p/DdWWZBxyAAV/ + profile https://www.instagram.com/carwashero_auto_detail/",
+      "REBUILD Nov 30, 2026 — Instagram @carwashero_auto_detail via instagram-cli (profile + posts): bio 'CEO-Carlos / Est. 2020 / Trained Member & Certified By IDA & System X / Full Interior Detailed / Paint Correction / Ceramic Coating / We Go To You!'; public business email Carwasheroautodetail@gmail.com from the profile's business info; 656 posts, 1,208 followers",
+      "REBUILD Nov 30, 2026 — his own ask-post graphic (pulled from his feed) prints his phone number publicly at the foot of the post: 915.765.9030 — that is the source of the phone on this mock",
+      "REBUILD Nov 30, 2026 — real photos pulled from his own posts (BMW interior after detail; John Deere tractor cab; orange Ford work-truck interior) via hatch-zeitgeist thumbnails; UTV/carpet 'before' shots reviewed and NOT used as gallery (before-only frames)"
+    ],
+    "fonts": {
+      "identified": "His logo lettering is a gold-to-orange gradient flared display serif in all caps (Trajan/Copperplate family feel) inside a black circular badge with white mountain silhouettes; his social graphics use bold condensed type. Palette: black, gold/amber gradient, white.",
+      "chosen": {
+        "display": "DM Serif Display",
+        "body": "Barlow",
+        "accent": "DM Serif Display"
+      },
+      "why": "DM Serif Display is the factory library's closest match to the logo's flared gold serif caps and is set EXPLICITLY (vibe 'bold' would otherwise impose Anton/Archivo). Barlow is the library's automotive-adjacent body face. Theme 'gold' (gold + near-black) matches his badge palette. The badge itself is carried as the logo image."
+    },
+    "buildLog": [
+      {
+        "stage": "build start",
+        "at": "2026-11-30T16:58-05:00"
+      },
+      {
+        "stage": "research (Instagram profile + posts; phone found on his own ask-post graphic; email from profile business info)",
+        "at": "2026-11-30T16:58-05:00 → 17:00-05:00"
+      },
+      {
+        "stage": "assets (logo recreated from his profile badge + hand matte + QA gate; hero generated x2 — v1 rejected for a sky seam + cropped disembodied hand, v2 shipped; 4 photorealistic service images generated; 3 real photos prepped)",
+        "at": "2026-11-30T17:00-05:00 → 17:04-05:00"
+      },
+      {
+        "stage": "JSON written; mocks:check clean; local build verified",
+        "at": "2026-11-30T17:05-05:00 → 17:06-05:00"
+      },
+      {
+        "stage": "published (commit 16c0d09) + live verified: _report.json shows the commit, slug live 0 errors; all 16 assets 200; live logo composited clean",
+        "at": "2026-11-30T17:06-05:00 → 17:09-05:00"
+      },
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly in JSON from his own badge (was 'gold' preset). Logo audited: RECREATION of his real profile badge (Eclipse method) — kept, withName kept. Fonts kept: DM Serif Display/Barlow matched to badge serif caps."
+      }
+    ],
+    "fieldGaps": [
+      "address: no premises address exists (mobile service) — the address line is a descriptive placeholder ('Mobile service — we come to you across El Paso, TX'), not a premises address.",
+      "hours: PLACEHOLDER line ('By appointment — message or call to book your slot') — no hours are published on his profile; the booking form + phone are the contact route.",
+      "prices: none published anywhere found — services carry no prices (never invented).",
+      "logo: his only published logo is the 150px Instagram profile badge. It was RECREATED from that badge image at high resolution (Eclipse method — same artwork: gold CARWASHERO arch, white mountains, gold car silhouette, orange polishers, AUTO DETAIL base), then hand-matted locally per the Round 2 recipe (distance-from-black key + un-premultiply + <0.34 kill + 1px alpha erosion) and QA'd composited on white, navy, gold-brown and charcoal plus a 2x junction zoom — clean, no box/halo/fringe. The white mountain motif is invisible on a pure-white background by design (it is white artwork); it reads fully on the site's dark surfaces, and the factory's logo handling picks the surface variant.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero/logo this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "Facebook: his bio links a Facebook Page but the link URL returned empty via the connector, so no Facebook photos were pulled; every real photo came from his public Instagram.",
+      "rating / reviewCount / reviews: none verified — hidden."
+    ],
+    "colors": {
+      "primary": "#EA8627",
+      "dark": "#0F0D0A",
+      "source": "Own palette set in JSON (Ju order, Nov 30, 2026): primary #EA8627 = mean of the gold-orange gradient lettering pixels sampled from his own badge logo file (generated/car-wash-hero-auto-detail-logo.png); dark #0F0D0A = the badge's black ground. Replaces the generic 'gold' preset (#B08A2E)."
+    }
+  }
 }

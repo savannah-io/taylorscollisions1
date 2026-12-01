@@ -5,7 +5,10 @@
   "trade": "Auto body & collision repair",
   "town": "Duluth, GA",
   "vibe": "bold",
-  "theme": "sky",
+  "theme": {
+    "primary": "#0EA5E9",
+    "dark": "#0C1830"
+  },
   "fonts": {
     "display": "Bebas Neue",
     "body": "Inter"
@@ -357,6 +360,25 @@
       "model3d: the live site's car (crashed-sedan.glb) has no licence record, so the licence-checked stockpile sedan is used.",
       "Privacy/Terms links in the live footer are replaced by the mandatory mock line."
     ],
-    "doNotSend": "Reference example: Taylor's Collision is Ju's own client. Never send."
+    "doNotSend": "Reference example: Taylor's Collision is Ju's own client. Never send.",
+    "colors": {
+      "primary": "#0EA5E9",
+      "dark": "#0C1830",
+      "source": "Their exact site colours made explicit in the JSON: the factory's 'sky' preset is documented in config/themes.json as 'Taylor's Collision exact' (sampled from taylorscollision.com when the factory was built); primary #0EA5E9, dark #0C1830. Was riding as the preset name 'sky'."
+    },
+    "fonts": {
+      "identified": "Taylor's Collision's own site branding: tall condensed caps headings (their live site's display style, carried into this proof build).",
+      "chosen": {
+        "display": "Bebas Neue",
+        "body": "Inter"
+      },
+      "why": "Bebas Neue is the library's tall condensed face and the factory's documented Taylor's match; Inter body as on their site. Recorded explicitly in _meta (was null here though set in the fonts field)."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette made explicit in JSON (their exact colours, was preset name). Logo audited: their real site logo artwork — kept. Fonts record completed."
+      }
+    ]
   }
 }

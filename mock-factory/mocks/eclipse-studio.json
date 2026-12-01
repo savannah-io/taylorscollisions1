@@ -5,7 +5,10 @@
   "trade": "Nail studio",
   "town": "Statesboro, GA",
   "vibe": "soft-luxe",
-  "theme": "lavender",
+  "theme": {
+    "primary": "#B89FC7",
+    "dark": "#2B2440"
+  },
   "logo": {
     "src": "generated/eclipse-studio-logo.png",
     "alt": "Eclipse Studio"
@@ -294,6 +297,31 @@
       "rating / reviews: none verified yet (new studio, opened Nov 21, 2026) — sections hidden.",
       "hero image: none of her photos is large enough for a full-width hero — the theme hero + 3D model carry it; generate one with the MUSE.md Part 4.7 formula."
     ],
-    "doNotSend": "Demo built to show the system end to end. Ju decides whether to pitch Eclipse Studio; confirm the phone line first."
+    "doNotSend": "Demo built to show the system end to end. Ju decides whether to pitch Eclipse Studio; confirm the phone line first.",
+    "colors": {
+      "primary": "#B89FC7",
+      "dark": "#2B2440",
+      "source": "Sampled from her REAL logo (Instagram @eclipsestudionails profile image — research pull Nov 30, 2026): primary #B89FC7 = the lavender disc; her slate-blue field sampled #68789A and gold crescent #C4AF76 are on record as supporting tones. Dark #2B2440 = deep violet-charcoal pairing ground for the pastel (factory pairing tone). The old 'lavender' preset #7F66B3 was the right family at the wrong value — far darker than anything she uses."
+    },
+    "fonts": {
+      "identified": "Her real logo lettering: 'ECLIPSE STUDIO' in white all-caps HIGH-CONTRAST DIDONE serif (thin horizontals, thick verticals) on a lavender disc with a gold crescent; her price-menu graphics use a bold black serif heading over purple watercolor. Headings = elegant serif throughout her branding.",
+      "chosen": {
+        "display": "Bodoni Moda",
+        "body": "Jost",
+        "accent": "Bodoni Moda"
+      },
+      "why": "Bodoni Moda is the library's Didone — the direct match for her logo serif. This RE-MATCH resolves the Cormorant Garamond collision with StarAngel Babies: Eclipse's Cormorant was an unmatched soft-luxe vibe default; StarAngel's Cormorant is a recorded match to their flyer serif caps, so Eclipse moves and StarAngel keeps Cormorant. Jost body = the clean sans of her menu text. Set EXPLICITLY (was null)."
+    },
+    "buildLog": [
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from her real logo (pastel lavender, was dark preset); fonts re-matched from her real branding (Bodoni Moda) — also resolves the StarAngel font collision. Logo audited: RECREATION of her real logo (the Eclipse method) — kept."
+      }
+    ]
+  },
+  "fonts": {
+    "display": "Bodoni Moda",
+    "body": "Jost",
+    "accent": "Bodoni Moda"
   }
 }

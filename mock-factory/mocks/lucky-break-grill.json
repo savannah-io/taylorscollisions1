@@ -5,16 +5,16 @@
   "trade": "Bar & grill and billiards hall",
   "town": "Albany, GA",
   "vibe": "warm",
-  "theme": "green",
+  "theme": {
+    "primary": "#335C2B",
+    "dark": "#0C0C0C"
+  },
   "fonts": {
-    "display": "Anton",
+    "display": "Pacifico",
     "body": "Lato",
-    "accent": "Newsreader"
+    "accent": "Pacifico"
   },
-  "logo": {
-    "src": "generated/lucky-break-grill-logo.png",
-    "alt": "Lucky Break"
-  },
+  "logo": null,
   "phone": "(229) 436-7773",
   "email": null,
   "address": "2207 E Oglethorpe Blvd, Albany, GA 31705",
@@ -291,13 +291,13 @@
       "Google reviewer detail (via RestaurantJump): $2 quarter tables and $7.50/hour per-person tables; menu items mango-habanero wings, smoked wings, Philly cheesesteak, Lucky's fish sandwich, chili cheese fries"
     ],
     "fonts": {
-      "identified": "No formal brand font published. Their Facebook branding is casual bold pool-hall signage with shamrock-green accents (🍀 throughout their posts).",
+      "identified": "Their real wordmark is GREEN SCRIPT / cursive lettering with an underline swoosh on a black sign, flanked by cream four-leaf clovers, with 'Grill & Billiard's' in smaller red script below (signage photos + Facebook flyers). No bold sans anywhere in their branding.",
       "chosen": {
-        "display": "Anton",
+        "display": "Pacifico",
         "body": "Lato",
-        "accent": "Newsreader"
+        "accent": "Pacifico"
       },
-      "why": "Anton is the factory library's tall condensed display face — the closest match to vintage pool-hall sign lettering, and the same condensed character as the created wordmark. Set EXPLICITLY, not inherited from the warm vibe default. Lato for warm, readable body text."
+      "why": "Anton (bold condensed sans) was the WRONG type style entirely — withdrawn. Pacifico (added to the factory library from Google Fonts for this match) is the casual retro script — the closest available match to their sign script, and it now carries the nav wordmark since the invented logo image was removed. Lato body kept for readability."
     },
     "fieldGaps": [
       "email: no publicly published business email found — left null; the booking form + click-to-call carry the contact block.",
@@ -324,7 +324,16 @@
       {
         "stage": "JSON written",
         "at": "2026-11-30T16:56-05:00"
+      },
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): GENERATED WORDMARK REMOVED — invented (real wordmark is green script on black with cream clovers + red script sub-line; the mock's was a green-accented Anton-style mark). Logo set null. Palette set explicitly from sign samples. Fonts re-matched: Anton -> Pacifico script."
       }
-    ]
+    ],
+    "colors": {
+      "primary": "#335C2B",
+      "dark": "#0C0C0C",
+      "source": "Sampled from their REAL exterior sign (photo via lucky-break-grill-billiards.menu-page.com — research pull Nov 30, 2026): primary #335C2B = median of the green script lettering pixels; dark #0C0C0C = the sign's black ground (dominant cluster). Supporting on record: cream clovers ~#EDE3C8, red script sub-line ~#B03A2E. Replaces the generic 'green' preset #1F7A45."
+    }
   }
 }
