@@ -37,6 +37,10 @@
       {
         "at": "2026-12-01T08:14-05:00",
         "stage": "DEC 1 UPGRADE JSON: hero -> generated AI pair; headline sharpened to 'A happy little *gift shop.*' (their own bio words + the trade, clarity rule); map {query: 425 E President St, Savannah, GA 31401, zoom 16}; hours string -> structured 4-row table (their published hours) + announcement.hours set + booking.closedDays [1] (Mon); fonts dec1Checks recorded (pairing kept, both checks pass); doNotSend corrected — real Master Tracker local lead, mock in review doc awaiting Ju's approval (was a stale factory-acceptance-test flag)."
+      },
+      {
+        "at": "2026-12-01T08:40-05:00",
+        "stage": "DEC 1 UPGRADE publish: commit e3a4023 pushed to main (factory JSON + cargo-mercantile-hero-ai.jpg + -hero-ai-mobile.jpg). Live _report.json at descendant f1288d9: cargo-mercantile live, 0 errors, 0 warnings (54 live / 0 errors total). Live verification: page 106,833 B in 0.64 s (byte-size identical to local build); live hero-desktop + hero-mobile visually confirmed as the new generated scenes; map embed q=425 E President St, Savannah, GA 31401 z=16 in live markup; announcement.hours + structured hours rows live in all placements; live logo.webp = their real artwork; points gift-box.bin 200 at 360,016 B. Full record in verify.md DEC 1 UPGRADE section."
       }
     ],
     "builtFrom": [
