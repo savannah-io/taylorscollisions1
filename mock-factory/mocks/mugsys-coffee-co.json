@@ -66,6 +66,10 @@
       {
         "at": "2026-12-01T08:42-05:00",
         "stage": "DEC 1 UPGRADE scope expansion: all-slot image audit — 8 kept real, 3 gallery slots replaced with generated hyper-real images (lemon pastries / espresso bar / fall latte), each realism-inspected on first generation, 0 regenerations. Gallery text adjusted so it no longer claims every shot is a real feed photo."
+      },
+      {
+        "at": "2026-12-01T09:25-05:00",
+        "stage": "DEC 1 UPGRADE PUBLISHED + LIVE-VERIFIED: commits fd3ff00 (hero/hours/map/fonts) + 2caa8c3 (image audit expansion); live deploy 0dbf38e, _report.json 55 live / 0 errors, slug live 0 errors 0 warnings. Live hero webps + logo.webp + all 3 new gallery webps MD5-identical to the verified local build. Map embed (1102 Montgomery St, z16, output=embed), structured hours rows, announcement string, footer label + noindex all confirmed in live markup. Render-size check passed desktop + mobile (see verify.md DEC 1 UPGRADE section)."
       }
     ]
   },
