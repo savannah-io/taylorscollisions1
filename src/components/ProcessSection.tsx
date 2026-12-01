@@ -34,7 +34,7 @@ const STEPS = [
 
 const NUMBERS = [
   { value: '15+', label: 'Years', sub: 'Serving Duluth since 2010' },
-  { value: '5.0★', label: 'Google', sub: '34+ verified reviews' },
+  { value: '5.0★', label: 'Google', sub: '155+ verified reviews' },
   { value: 'Lifetime', label: 'Warranty', sub: 'Workmanship guarantee' },
   { value: '24/7', label: 'Towing', sub: 'Emergency hotline' },
 ]
