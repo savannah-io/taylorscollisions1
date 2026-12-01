@@ -98,7 +98,10 @@
   },
   "about": "StarAngel Babies Foundation is a faith-based ministry in Bakersfield serving families with babies — with compassion, dignity, hope, and the love of Jesus Christ. Through its Collection & Distribution Center, community events and referrals, the foundation meets about 15 to 20 family requests every week, led by Founder & Executive Director Trina Johnson.",
   "address": "Collection & Distribution Center — Bakersfield, CA · Bible study Fridays 10 AM at 1520 Niles Street, Bakersfield, CA 93306",
-  "map": { "query": "1520 Niles Street, Bakersfield, CA 93306", "zoom": 15 },
+  "map": {
+    "query": "1520 Niles Street, Bakersfield, CA 93306",
+    "zoom": 15
+  },
   "announcement": {
     "hours": "Bible Study Fridays 10 AM · Visits by Appointment",
     "mobilePill": "Text Trina: (661) 703-0089",
@@ -166,24 +169,24 @@
     "eyebrow": "StarAngel Babies Foundation",
     "images": [
       {
-        "alt": "A wall of donated diapers, wipes and baby essentials ready for families at the Collection & Distribution Center — the foundation's own photo",
-        "src": "generated/starangel-babies-hero.jpg"
+        "alt": "Hands packing a care basket with diapers and folded baby clothes at the Center (generated scene)",
+        "src": "generated/starangel-babies-sweep-basket.jpg"
       },
       {
-        "alt": "Bags of donated baby essentials stacked and ready at the Center — the foundation's own photo",
-        "src": "generated/starangel-babies-photo-1.jpg"
+        "alt": "Shelves of donated diapers, wipes and baby essentials organized and ready for families (generated scene)",
+        "src": "generated/starangel-babies-sweep-shelves.jpg"
       },
       {
         "alt": "The Mothers in the Word Bible study table — Bibles, notebooks and coffee at the Friday gathering — the foundation's own photo",
         "src": "generated/starangel-babies-photo-3.jpg"
       },
       {
-        "alt": "Baby clothing, strollers and gear lined up along the Center hallway for families — the foundation's own photo",
-        "src": "generated/starangel-babies-photo-2.jpg"
+        "alt": "Neat stacks of folded donated baby clothing ready for families (generated scene)",
+        "src": "generated/starangel-babies-sweep-clothes.jpg"
       },
       {
-        "alt": "A nighttime delivery — a bag of essentials carried to a family, the volunteer's face turned away — the foundation's own photo",
-        "src": "generated/starangel-babies-photo-4.jpg"
+        "alt": "A care basket of essentials delivered to a family's doorstep at dusk (generated scene)",
+        "src": "generated/starangel-babies-sweep-delivery.jpg"
       }
     ],
     "text": "Inside the Collection & Distribution Center — shelves of essentials, tables of folded baby clothes, and a Friday-morning Bible study around the table.",
@@ -335,13 +338,13 @@
     {
       "blurb": "Diapers, baby wipes and infant formula — the three most-needed items, ready for families through the Collection & Distribution Center.",
       "icon": "gift",
-      "image": "generated/starangel-babies-photo-1.jpg",
+      "image": "generated/starangel-babies-sweep-shelves.jpg",
       "name": "Baby Essentials"
     },
     {
       "blurb": "Gently gathered baby clothing and supplies, sorted with care and given freely to families who need them.",
       "icon": "shopping-bag",
-      "image": "generated/starangel-babies-photo-2.jpg",
+      "image": "generated/starangel-babies-sweep-clothes.jpg",
       "name": "Baby Clothing & Supplies"
     },
     {
@@ -353,7 +356,7 @@
     {
       "blurb": "Families are served through community events and referrals — reach out and the foundation will connect you to the help that fits.",
       "icon": "user-group",
-      "image": "generated/starangel-babies-photo-4.jpg",
+      "image": "generated/starangel-babies-sweep-delivery.jpg",
       "name": "Client Services & Referrals"
     },
     {
