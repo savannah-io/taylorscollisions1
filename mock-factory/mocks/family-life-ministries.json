@@ -21,6 +21,18 @@
       {
         "at": "2026-11-30T20:44-05:00",
         "stage": "published (taylorscollisions1 commit 82b2e26) + live verified: _report.json deploy at 8c766fa (includes 82b2e26) shows slug live, 0 errors; live page HTTP 200, 117,143 B, ~0.90s complete fetch; all asset URLs checked 200 (hero desktop/mobile, photo-1..5, service-1/6, teddy-bear points 360,016 B); footer label exact, noindex, DM Serif Display/Open Sans, phone + email present, theme #B9832D/#171310 in page CSS vars, zero Taylor's data. Total page weight ≈1.35 MB incl. 3D points — in line with Logan (~1.18 MB). FIRST BATCH — awaiting Ju's review."
+      },
+      {
+        "at": "2026-12-01T13:26-05:00",
+        "stage": "DEC 1 UPGRADE research-check: records re-read (research packet + verify + hunt log facts). Facts unchanged — no new facts added. 3D library re-scanned in full: no church-appropriate model; teddy-bear (INDEX trade: family/childcare) confirmed as best available match and kept."
+      },
+      {
+        "at": "2026-12-01T13:26-05:00",
+        "stage": "DEC 1 UPGRADE assets: NEW hero pair generated (desktop 2048x1152 + mobile 1408x1760) — a pastor's open-armed welcome at a glowing brick-church doorway, family from behind, LARGE subject (pastor fills the right half; StarAngel render-size lesson applied at composition). Plus gen-5 (shuttle-bus boarding) and gen-6 (family-session circle). All 4 realism-inspected one by one: photorealistic, natural hands, no faces in focus, no readable text, no logos — ALL PASS, 0 regenerations. Prepped with PIL: heroes 1920w/1080w JPG q84, stills 1400w JPG q84 into factory generated/ as family-life-ministries-hero-gen.jpg, -hero-gen-mobile.jpg, -gen-5.jpg, -gen-6.jpg. Canva finish remains impossible via the connector (standing gap) — finished locally per the recipe, same as every other Dec 1 pass."
+      },
+      {
+        "at": "2026-12-01T13:26-05:00",
+        "stage": "DEC 1 UPGRADE JSON: hero.background now the generated pair; gallery rebuilt to 7 images (new hero leads; gen-5 + gen-6 added); Parent Training service image -> gen-6, Volunteer & Donate -> gen-5; map field added {query: '2611 Parsons Avenue, Columbus, OH', zoom: 15} (their published gathering address); hours converted from null to structured not-published rows + announcement.hours set so all three placements render; _meta.fonts.dec1Checks recorded (branding PASS, readability PASS — pairing unchanged: DM Serif Display / Open Sans); fieldGaps updated (hours, Dec 1 imagery honesty note, 3D re-scan). Image instances: 12 -> 14 (hero 1 + services 6 + gallery 7)."
       }
     ],
     "builtFrom": "Lead #109 (hunt log): Facebook Jun 16, 2026 video/reel by Brian Humphrey (Pastor Brian) — looking for someone to build/rebuild the Family Life Ministries website and maintain it; explicitly PAID, not volunteer; 9 likes, 2 comments (very low competition). Proof: https://www.facebook.com/reel/2205779786850880/ . Facts verified from the ministry's own public posts and its live website: a Christ-Centered organization in Columbus, OH — 'Standing With and For the Family'; mission 'Reaching the Youth, Restoring Families and Transforming Communities'; vision 'Restoring the Family Through the Gospel of Jesus Christ'; slogan 'Together Changing Lives One Family at a Time'; motto 'NO FAMILY LEFT BEHIND'; Psalm 127. Founder/Executive Director: Pastor Brian Humphrey (Brian E. Humphrey). Programs (their site): Life 101 free after-school program, youth mentorship, parent training, family sessions, coaching support, life skills classes, community events, volunteer programs; youth prayer walks, community cookouts, shuttle-bus transport for children, LifeWise Academy partnership effort; long-term vision of a residential program for at-risk youth.",
@@ -30,16 +42,17 @@
       "source": "Dark #171310 grounded in their own business card (black heart/family mark and black serif lettering on white — inspected from their published card, research pull Nov 30, 2026). Primary #B9832D is a CHOSEN warm gold accent (disclosed as chosen, not sampled): the ministry publishes no digital palette, and gold is the register of their Psalm 127 / golden-hour community imagery; it is never presented as their sampled brand colour."
     },
     "fieldGaps": [
-      "hours: none published anywhere found — null; the contact block uses a descriptive placeholder line instead ('Gatherings & programs at 2611 Parsons Ave — Columbus, OH'), listed here as a placeholder, never a real schedule.",
+      "hours: none published anywhere found — still true after the Dec 1 re-check. The JSON now carries structured rows in the D'Artillery 'not published' style (gathering line + Life 101 line, both pointing to the published phone (614) 497-2589) so the footer Hours card, header announcement bar and booking-card Hours row all render; no day or time is stated anywhere, because none is published.",
       "address variant: their event post gives the gathering room behind Parsons Animal Clinic at 2611 Parsons Avenue, Columbus; another post says 2600 Parsons Ave. The mock uses 2611 Parsons Ave (the event post's own wording) and records the 2600 variant here. Mailing address is separate: 1478 Halfhill Way, Columbus, OH 43207 (also the IRS listing c/o Brian E Humphrey) — not used as the public gathering address.",
       "logo: their real mark (a black heart / family silhouette on their business card) exists but no clean standalone file could be pulled — logo set null per the NO CREATED LOGOS rule; nav is the text wordmark in DM Serif Display. No logo was generated or invented.",
       "colors: their business card is black lettering/mark on white; no digital palette is published. The mock's dark #171310 is grounded in that card black; the gold primary #B9832D is a CHOSEN accent (warm, Psalm/golden-hour register, pairs with the card's black-and-white) — disclosed as chosen, not sampled from their branding.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep) per prior runs; recorded as a gap, not skipped silently.",
       "motion: no video/GIF element this run — still-image version shipped per pipeline step 6, gap recorded.",
-      "3D model: no church/cross model exists in assets-3d/INDEX.json — 'teddy-bear' assigned (trade family/childcare; the ministry's core is youth and families) and the no-church-model gap is recorded here per the DOT PATTERN rule. effects.particles is explicitly true.",
       "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
       "donations: their posts mention giving via Zelle/Cash App/card/mail — NO payment details are shown on the mock; Donate is a generic service description only.",
-      "CAVEAT: their website familylifeministriescolumbus.com exists and was revamped mid-2026 per their posts — this mock is a concept redesign; the terms of any engagement are Ju's call. Nothing sent to anyone."
+      "CAVEAT: their website familylifeministriescolumbus.com exists and was revamped mid-2026 per their posts — this mock is a concept redesign; the terms of any engagement are Ju's call. Nothing sent to anyone.",
+      "DEC 1 UPGRADE imagery: the new hero pair (a pastor's open-armed welcome at a brick church doorway), gen-5 (shuttle bus boarding) and gen-6 (family session circle) are AI-generated illustrative scenes of ministry life — NOT photos of the ministry's actual people, pastor, building or bus; no real photos of the ministry were pullable. All passed the realism inspection (no faces in focus, no readable text, no logos). The earlier gen-1..gen-4 stills are likewise generated, as recorded in the original build log.",
+      "3D model: the full assets-3d library was re-scanned for the Dec 1 upgrade — no church, cross, dove, hands or open-book model exists. Nearest alternatives read wrong-trade ('house' is tagged real estate/home builder; 'candles' is tagged retail/spa). 'teddy-bear' stays: its own INDEX trade is 'family/childcare', which is the ministry's core (youth ages 10–17 and their families). effects.particles is explicitly true."
     ],
     "fonts": {
       "chosen": {
@@ -48,13 +61,17 @@
         "display": "DM Serif Display"
       },
       "identified": "Their business card lettering is classic serif capitals ('FAMILY LIFE MINISTRIES' in a traditional serif caps lockup, black on white) — a timeless church-print serif, not a modern sans. No other published type branding found.",
-      "why": "DM Serif Display is the factory library's classic serif — the closest match to the card's traditional serif caps, and distinct from every font in the current review set (Fraunces/Lato, Anton/Lato, Cormorant Garamond/Nunito, Bricolage Grotesque/Manrope, Poppins/Figtree, Great Vibes/Manrope). Open Sans gives a plain, very readable body for a ministry audience; the DM Serif Display italic accent keeps the *accent* words in the same classic serif voice instead of borrowing another mock's accent face."
+      "why": "DM Serif Display is the factory library's classic serif — the closest match to the card's traditional serif caps, and distinct from every font in the current review set (Fraunces/Lato, Anton/Lato, Cormorant Garamond/Nunito, Bricolage Grotesque/Manrope, Poppins/Figtree, Great Vibes/Manrope). Open Sans gives a plain, very readable body for a ministry audience; the DM Serif Display italic accent keeps the *accent* words in the same classic serif voice instead of borrowing another mock's accent face.",
+      "dec1Checks": {
+        "branding": "PASS — re-verified against their actual branding: the ministry's business card sets 'FAMILY LIFE MINISTRIES' in classic serif capitals, black on white, with a black heart/family-silhouette mark. DM Serif Display is the factory library's classic serif and the closest match to that traditional church-print voice; no script or display novelty appears in their branding, and none is used in page text.",
+        "readability": "PASS — DM Serif Display has sturdy, open letterforms that stay legible at heading sizes; Open Sans is a clean humanist body face, highly legible at every size. The pairing is unique in the current mock set (only mock on DM Serif Display; Mystica pairs Open Sans with Fraunces, a visibly different heading voice)."
+      }
     }
   },
   "about": "Family Life Ministries is a Christ-Centered organization in Columbus, Ohio, standing with and for the family. Founded and led by Pastor Brian Humphrey, it reaches youth, restores families and transforms communities — guiding young people ages 10 to 17 and their families toward healing, growth and spiritual transformation through biblical principles and supportive community programs. Its motto says it plainly: NO FAMILY LEFT BEHIND.",
   "address": "2611 Parsons Avenue, Columbus, OH",
   "announcement": {
-    "hours": null,
+    "hours": "Gatherings at 2611 Parsons Ave · Call (614) 497-2589 for times",
     "mobilePill": "Call: (614) 497-2589",
     "showAddress": true
   },
@@ -120,35 +137,43 @@
     "eyebrow": "Family Life Ministries — Columbus",
     "images": [
       {
-        "alt": "Families and teenagers gathered around a long outdoor table of home-cooked food at golden hour, a small brick church behind them",
-        "src": "generated/family-life-ministries-hero.webp"
+        "alt": "A pastor with arms open wide in welcome at the glowing doorway of a small brick church, greeting a mother and her children up the steps at golden hour",
+        "src": "generated/family-life-ministries-hero-gen.jpg"
       },
       {
         "alt": "Teenagers working at a worn wooden table with notebooks and art supplies in warm window light during an after-school program",
         "src": "generated/family-life-ministries-gen-1.jpg"
       },
       {
-        "alt": "A small group walking a tree-lined Columbus street at dawn with heads bowed in prayer",
-        "src": "generated/family-life-ministries-gen-2.jpg"
+        "alt": "Volunteers helping children with backpacks board the ministry's white shuttle bus at the curb on a tree-lined Columbus street",
+        "src": "generated/family-life-ministries-gen-5.jpg"
       },
       {
         "alt": "Burgers and corn on a smoking grill at a community cookout, children playing on the grass near a small white church",
         "src": "generated/family-life-ministries-gen-3.jpg"
       },
       {
+        "alt": "Parents seated in a warm, sunlit room, listening to a mentor reading from an open book during a family session",
+        "src": "generated/family-life-ministries-gen-6.jpg"
+      },
+      {
+        "alt": "A small group walking a tree-lined Columbus street at dawn with heads bowed in prayer",
+        "src": "generated/family-life-ministries-gen-2.jpg"
+      },
+      {
         "alt": "Rows of wooden chairs in a sunlit gathering room, an open Bible resting on one chair",
         "src": "generated/family-life-ministries-gen-4.jpg"
       }
     ],
-    "text": "After-school rooms, dawn prayer walks, cookouts on the grass and a gathering room with the chairs set out — this is what standing with Columbus families looks like, week after week.",
+    "text": "After-school rooms, the shuttle bus at the curb, dawn prayer walks, cookouts on the grass and a gathering room with the chairs set out — this is what standing with Columbus families looks like, week after week.",
     "title": "One Family At A Time."
   },
   "guarantee": null,
   "headline": "Reaching the youth. Restoring families.",
   "hero": {
     "background": {
-      "desktop": "generated/family-life-ministries-hero.webp",
-      "mobile": "generated/family-life-ministries-hero.webp",
+      "desktop": "generated/family-life-ministries-hero-gen.jpg",
+      "mobile": "generated/family-life-ministries-hero-gen-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -183,7 +208,16 @@
     "subheadline": "Family Life Ministries is a Christ-Centered organization standing with and for the family in Columbus — reaching the youth, restoring families and transforming communities through the Gospel of Jesus Christ.",
     "tagline": "Together changing lives, one family at a time."
   },
-  "hours": null,
+  "hours": [
+    {
+      "days": "Gatherings & Programs",
+      "time": "2611 Parsons Ave, Columbus — times not published · Call (614) 497-2589"
+    },
+    {
+      "days": "Life 101 After-School Program",
+      "time": "Free for youth ages 10–17 — call (614) 497-2589 to enroll"
+    }
+  ],
   "lead": {
     "askQuote": null,
     "askType": "direct",
@@ -195,8 +229,12 @@
     "tier": 1
   },
   "logo": null,
+  "map": {
+    "query": "2611 Parsons Avenue, Columbus, OH",
+    "zoom": 15
+  },
   "model3d": "teddy-bear",
-  "model3dTrade": "family / youth ministry (no church model in library — gap logged)",
+  "model3dTrade": "family / youth ministry — teddy-bear is the library's family/childcare model; no church model exists (library re-scanned Dec 1, 2026)",
   "nav": [
     {
       "label": "Home",
@@ -289,7 +327,7 @@
     {
       "blurb": "Parent training, family sessions and coaching support that strengthen homes, rebuild relationships and help families walk confidently in God's truth and grace.",
       "icon": "heart",
-      "image": "generated/family-life-ministries-hero.webp",
+      "image": "generated/family-life-ministries-gen-6.jpg",
       "name": "Parent Training & Family Sessions"
     },
     {
@@ -307,7 +345,7 @@
     {
       "blurb": "Volunteers power every program, and giving keeps them free for the families who need them. Get in touch to serve, or to donate toward the work.",
       "icon": "gift",
-      "image": "generated/family-life-ministries-gen-4.jpg",
+      "image": "generated/family-life-ministries-gen-5.jpg",
       "name": "Volunteer & Donate"
     }
   ],
