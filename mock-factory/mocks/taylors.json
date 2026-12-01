@@ -45,6 +45,10 @@
       "target": "services"
     },
     {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
       "label": "Reviews",
       "target": "reviews"
     },
@@ -257,32 +261,38 @@
     {
       "name": "Collision Repair",
       "icon": "wrench-screwdriver",
-      "blurb": "Expert repair for all types of collision damage. We restore your vehicle to pre-accident condition using OEM parts and PPG paint systems — backed by our lifetime warranty."
+      "blurb": "Expert repair for all types of collision damage. We restore your vehicle to pre-accident condition using OEM parts and PPG paint systems — backed by our lifetime warranty.",
+      "image": "generated/taylors-photo-1.jpg"
     },
     {
       "name": "Paint Services",
       "icon": "paint-brush",
-      "blurb": "Computerized color matching. Perfect finish every time."
+      "blurb": "Computerized color matching. Perfect finish every time.",
+      "image": "generated/taylors-photo-2.jpg"
     },
     {
       "name": "Dent Removal",
       "icon": "wrench",
-      "blurb": "Paintless dent repair that preserves your original paint."
+      "blurb": "Paintless dent repair that preserves your original paint.",
+      "image": "generated/taylors-photo-3.jpg"
     },
     {
       "name": "Frame & Alignment",
       "icon": "scale",
-      "blurb": "Precision frame straightening and wheel alignment."
+      "blurb": "Precision frame straightening and wheel alignment.",
+      "image": "generated/taylors-photo-4.jpg"
     },
     {
       "name": "Insurance Claims",
       "icon": "clipboard-check",
-      "blurb": "We handle the paperwork with all major insurers."
+      "blurb": "We handle the paperwork with all major insurers.",
+      "image": "generated/taylors-photo-5.jpg"
     },
     {
       "name": "Auto Detailing",
       "icon": "sparkles",
-      "blurb": "Interior and exterior detailing services."
+      "blurb": "Interior and exterior detailing services.",
+      "image": "generated/taylors-photo-6.jpg"
     }
   ],
   "rating": 5.0,
@@ -337,6 +347,7 @@
     "booking",
     "guarantee",
     "services",
+    "gallery",
     "reviews"
   ],
   "effects": {
@@ -345,7 +356,8 @@
       "light": "generated/taylors-cursor-light.png",
       "dark": "generated/taylors-cursor-dark.png"
     },
-    "waves": true
+    "waves": true,
+    "particles": true
   },
   "model3d": "auto-sedan",
   "model3dTrade": "auto/auto-repair",
@@ -358,7 +370,9 @@
     "fieldGaps": [
       "social: the live footer's social icons point to placeholder links (instagram.com, facebook.com…), not Taylor's real profiles — left out until real profile URLs are known.",
       "model3d: the live site's car (crashed-sedan.glb) has no licence record, so the licence-checked stockpile sedan is used.",
-      "Privacy/Terms links in the live footer are replaced by the mandatory mock line."
+      "Privacy/Terms links in the live footer are replaced by the mandatory mock line.",
+      "images: taylorscollision.com publishes only two photos (its desktop + mobile hero backgrounds) — both are used as this mock's hero. No service or gallery photos exist on their site, so the 6 service stills were generated near-photorealistic per Ju's preference order (Nov 30, 2026: good real > high-quality generated > bland real) and realism-inspected; none reads as AI art.",
+      "hours: Taylor's own site shows Mon–Fri 8:30 AM – 6:00 PM in its hours lines while its structured business block says 08:30–17:30; the mock follows the site's displayed hours line, as shipped originally."
     ],
     "doNotSend": "Reference example: Taylor's Collision is Ju's own client. Never send.",
     "colors": {
@@ -378,7 +392,43 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): palette made explicit in JSON (their exact colours, was preset name). Logo audited: their real site logo artwork — kept. Fonts record completed."
+      },
+      {
+        "at": "2026-11-30T23:10-05:00",
+        "stage": "REDO #14 (final redo): full-standard pass. Logo re-verified byte-identical (MD5) to the live site's current /images/taylors-logo.png — their real artwork, unchanged. Hero desktop+mobile re-verified byte-identical to the live site's real photos (back3.jpg / TC-MOBILE-BG.jpg). Fonts re-verified against the live site's CSS: it loads Bebas Neue + Inter — exact match. Colors: primary #0EA5E9 confirmed as the live site's lead colour (24 uses in its HTML + CSS ramp); dark #0C1830 kept as the factory's documented sampled ground (the site's current CSS deep-navy ramp runs #082f49–#0c4a6e; #0C1830 sits in that family — no drift change made). Added: image to all 6 services (generated near-photorealistic stills, realism-inspected, 1400w q84), a 6-image gallery (their real handoff photo + 5 of the stills), gallery in sections + nav, top-level about from their own site description, effects.particles set explicitly true (was factory-default implicit). Canva finish: not applicable — no generated HERO (hero is their real photo); the Canva connector cannot process local files (standing documented gap), service stills shipped after realism inspection instead."
       }
     ]
-  }
+  },
+  "gallery": {
+    "eyebrow": "Taylor's Collision",
+    "title": "In The Shop.",
+    "text": "The work, start to finish — from the frame rack and the paint booth to the final handoff back to you.",
+    "images": [
+      {
+        "src": "generated/taylors-hero-mobile.jpg",
+        "alt": "A finished repair handed back to its owners at Taylor's Collision, Duluth GA"
+      },
+      {
+        "src": "generated/taylors-photo-1.jpg",
+        "alt": "Collision damage under repair in the Taylor's Collision shop"
+      },
+      {
+        "src": "generated/taylors-photo-2.jpg",
+        "alt": "Fresh PPG paint going on in the booth"
+      },
+      {
+        "src": "generated/taylors-photo-4.jpg",
+        "alt": "Laser measuring on the frame rack"
+      },
+      {
+        "src": "generated/taylors-photo-3.jpg",
+        "alt": "Paintless dent repair, up close"
+      },
+      {
+        "src": "generated/taylors-photo-6.jpg",
+        "alt": "Final polish before pickup"
+      }
+    ]
+  },
+  "about": "Family-owned auto body shop in Duluth, GA since 2010. Insurance-approved collision repair, free estimates, a lifetime workmanship warranty, OEM parts and PPG paint systems — serving Duluth, Suwanee, Johns Creek and the greater Gwinnett County area."
 }
