@@ -1,0 +1,389 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "slug": "legacey-media-group",
+  "businessName": "Legacey Media Group",
+  "trade": "Video production company — live broadcast, streaming, commercial, corporate & social media video",
+  "town": "Metro Detroit, MI",
+  "vibe": "editorial",
+  "theme": {
+    "primary": "#C9A24B",
+    "dark": "#121317"
+  },
+  "logo": {
+    "src": "generated/legacey-media-group-logo.png",
+    "alt": "Legacey Media Group wordmark — created for this mock (their real logo file could not be retrieved)",
+    "withName": false
+  },
+  "phone": null,
+  "email": null,
+  "address": "Metro Detroit, MI",
+  "hours": [
+    {
+      "days": "Productions",
+      "time": "Booked per project"
+    },
+    {
+      "days": "Pre & Post-Production",
+      "time": "By appointment"
+    },
+    {
+      "days": "Consultations",
+      "time": "By appointment"
+    }
+  ],
+  "about": "Legacey Media Group was founded in 2006 by Jeff Burley, Emmy Award Winner — a global production powerhouse located in Metro Detroit. Their experienced Emmy Award-winning team produces social media, broadcast, streaming, commercial and corporate video, from one incredible video to a professional live stream with multiple cameras, viewer interaction and a website to support it — supported from conception to completion.",
+  "ctaText": null,
+  "announcement": {
+    "hours": "Productions booked per project · Metro Detroit, MI",
+    "mobilePill": "Video Production",
+    "showAddress": true
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "On Set",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Start a Project",
+    "target": "schedule"
+  },
+  "headline": "Emmy Award-winning video production — Metro Detroit",
+  "hero": {
+    "background": {
+      "desktop": "generated/legacey-media-group-hero.webp",
+      "mobile": "generated/legacey-media-group-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Metro Detroit, MI · Video Production Company",
+    "headline": [
+      "Your message is",
+      "your *legacy.*"
+    ],
+    "tagline": "Live Broadcast & Streaming · Commercials · Corporate Video · Social Media Video",
+    "subheadline": "Legacey Media Group is Metro Detroit's Emmy Award-winning video production company — live broadcasts and streams, commercials, corporate and social media video, produced **from conception to completion** since 2006.",
+    "primaryCta": {
+      "label": "Start a Project",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See Our Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "value": "Est. 2006",
+        "label": "Founded by Jeff Burley"
+      },
+      {
+        "value": "Emmy",
+        "label": "Award-winning team"
+      },
+      {
+        "value": "$500+",
+        "label": "Video packages from"
+      }
+    ],
+    "scrollCue": "See What We Make"
+  },
+  "ctaBand": {
+    "kicker": "Video packages from $500+ — published media-kit pricing",
+    "title": [
+      "Let's Make Your",
+      "Next *Production.*"
+    ],
+    "callLabel": null,
+    "bookLabel": "Start a Project ↓"
+  },
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "Founded 2006.",
+      "Still *Rolling.*"
+    ],
+    "text": "Jeff Burley founded Legacey Media Group in 2006 and built it into Metro Detroit's production powerhouse — an Emmy Award-winning team behind live broadcasts, commercials and hundreds of streamed productions.",
+    "steps": [
+      {
+        "icon": "trophy",
+        "title": "Founded by an Emmy Winner",
+        "body": "“Founded in 2006 by Jeff Burley, Emmy Award Winner. We are a global production powerhouse located in Metro Detroit.” — the company's own words, on its own contact page."
+      },
+      {
+        "icon": "user-group",
+        "title": "Conception to Completion",
+        "body": "Their experienced Emmy Award-winning team can produce all of your social media, broadcast, streaming, commercial and corporate video needs — one incredible video, or a professional live stream with multiple cameras, videos, viewer interaction and a website to support it all."
+      },
+      {
+        "icon": "star",
+        "title": "On the Record",
+        "body": "Legacey Media Group is a credited production company on JCW Lunacy, Detroit's live wrestling broadcast, and its Vimeo channel carries hundreds of productions — dance concerts, vehicle reels, live events — still growing."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "The work",
+    "promises": [
+      "Live broadcasts & streams — a JCW Lunacy production credit",
+      "Commercial & broadcast video — packages from $500+ to $9,000+",
+      "Social media video — four videos a month on The Influencer package",
+      "Pre & post-production in-house — $30–$90/hr by package tier"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Start a Project",
+    "title": [
+      "Book",
+      "Legacey"
+    ],
+    "text": "Tell us about your production — a live event, a commercial, a run of social videos. Productions are booked per project; pre- and post-production by appointment.",
+    "cardTitle": "Start a Project",
+    "cardSubtitle": "Legacey Media Group · Video Production · Metro Detroit, MI",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "What are we producing?",
+      "placeholder": "A live stream, a commercial, corporate video, social videos…"
+    },
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Your event or business, the dates you have in mind, the package you're eyeing…"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "What We Produce",
+    "title": "Broadcast, Commercial, Corporate, Social.",
+    "text": "Every package is customized — and Legacey's own published media-kit pricing runs through the services below, so you can see what a production costs before you ever call.",
+    "featuredLabel": "Book The Live Crew →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Live Broadcast & Streaming",
+      "icon": "globe",
+      "price": "$750+/day crew",
+      "blurb": "Multi-camera live streams and broadcasts with viewer interaction — full crew, engineers and direction to run your event live, the way Legacey runs Detroit productions like JCW Lunacy. Crew day rates are published in their media kit, from $750 a day.",
+      "image": "generated/legacey-media-group-gen-1.jpg"
+    },
+    {
+      "name": "Commercial & Broadcast Video",
+      "icon": "camera",
+      "price": "$4,500+",
+      "blurb": "Commercials and broadcast-ready content. The Start Up package ($4,500+, their best value) pairs a 1–3 minute video with a 30-second social short; The Mogul ($9,000+) is full broadcast quality — long-form content plus shorts, ready for TV or live.",
+      "image": "generated/legacey-media-group-gen-2.jpg"
+    },
+    {
+      "name": "Corporate Video",
+      "icon": "building",
+      "price": "$500+",
+      "blurb": "Interviews, brand stories and company films from an Emmy Award-winning team. The Intro package starts at $500+ — one 30–45 second video that highlights your product, service or message.",
+      "image": "generated/legacey-media-group-gen-3.jpg"
+    },
+    {
+      "name": "Social Media Video",
+      "icon": "chat",
+      "price": "$1,000+",
+      "blurb": "The Influencer package: four videos a month, 30 seconds to a minute each, made for the frequent social media poster — 2–3 crew, two hours of production, every month.",
+      "image": "generated/legacey-media-group-gen-4.jpg"
+    },
+    {
+      "name": "Pre-Production",
+      "icon": "clipboard-check",
+      "price": "$30–$90/hr",
+      "blurb": "Consultation, storyboards, a producer, budget and production plans, shot lists, shoot schedules, project timelines and call sheets — the planning that makes shoot day run. Billed hourly by package tier.",
+      "image": "generated/legacey-media-group-gen-5.jpg"
+    },
+    {
+      "name": "Post-Production",
+      "icon": "sparkles",
+      "price": "$30–$90/hr",
+      "blurb": "Motion graphics editing, intro and outro work, titling and lower thirds, color correction, audio engineering, music licensing, closed captioning and chroma key — the finish that makes it broadcast-ready. Billed hourly by package tier.",
+      "image": "generated/legacey-media-group-gen-6.jpg"
+    }
+  ],
+  "gallery": {
+    "eyebrow": "LEGACEY MEDIA GROUP",
+    "title": "On Set.",
+    "text": "The world Legacey works in — live stages, control rooms, studios and edit suites. (Imagery on this concept is generated; their real productions stream on Vimeo at vimeo.com/legaceymg.)",
+    "images": [
+      {
+        "src": "generated/legacey-media-group-gen-7.jpg",
+        "alt": "A live concert stage under gold spotlights in front of a crowd"
+      },
+      {
+        "src": "generated/legacey-media-group-gen-8.jpg",
+        "alt": "A broadcast camera on a crane arm sweeping over a live arena event"
+      },
+      {
+        "src": "generated/legacey-media-group-hero.webp",
+        "alt": "A camera operator filming a stage production through gold light and haze"
+      },
+      {
+        "src": "generated/legacey-media-group-gen-1.jpg",
+        "alt": "A director at a switcher console in front of a multiview monitor wall"
+      },
+      {
+        "src": "generated/legacey-media-group-gen-2.jpg",
+        "alt": "A cinema camera filming a product arrangement in a bright studio"
+      },
+      {
+        "src": "generated/legacey-media-group-gen-6.jpg",
+        "alt": "An editor at a dual-monitor suite finishing a stage production"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Your message is your legacy.",
+    "button": {
+      "label": "Start a Project",
+      "target": "schedule"
+    },
+    "about": null,
+    "extraLink": null
+  },
+  "social": {
+    "instagram": null,
+    "facebook": "https://facebook.com/jeffburley37"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "camera",
+  "model3dTrade": "media/video production — live broadcast & streaming production company (the camera is the library's media model and reads instantly as a production company; no video-camera model exists in the library)",
+  "map": {
+    "query": "Detroit, MI",
+    "zoom": 11
+  },
+  "lead": {
+    "askQuote": "Looking for recommendations for a freelance web designer capable of updating my website, it's long overdue.",
+    "askType": "recommendation",
+    "askerHandle": "@jeffburley37",
+    "askerName": "Jeff Burley",
+    "contactMethod": "Facebook (jeffburley37)",
+    "platform": "Facebook",
+    "postDate": "2026-11-08",
+    "sourcePostUrl": "https://facebook.com/2351681/posts/pfbid0QEYt7oWNXsq8zy4qBv3G8VecZnf3stJtoLMzv5msM3wErBCNsoMLm5GDKJb9cZvAl/",
+    "tier": 1
+  },
+  "press": [
+    {
+      "name": "JCW Lunacy — Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/JCW_Lunacy",
+      "quote": "Production Companies: Psychopathic Sports · Legacey Media Group"
+    },
+    {
+      "name": "Legacey Media Group",
+      "href": "https://legaceymg.com",
+      "quote": "Founded in 2006 by Jeff Burley, Emmy Award Winner"
+    }
+  ],
+  "fonts": {
+    "display": "Montserrat",
+    "body": "Archivo",
+    "accent": "Instrument Serif"
+  },
+  "_meta": {
+    "builtFrom": [
+      "Lead #235, Facebook, Nov 8, 2026 — Jeff Burley (facebook.com/jeffburley37, owner_id 2351681) posted: 'Looking for recommendations for a freelance web designer capable of updating my website, it's long overdue.' — 175 comments. Post read via facebook-cli Dec 1, 2026. Proof: https://facebook.com/2351681/posts/pfbid0QEYt7oWNXsq8zy4qBv3G8VecZnf3stJtoLMzv5msM3wErBCNsoMLm5GDKJb9cZvAl/",
+      "Identity verification (no namesake guessing): two independent commenters on Jeff's own ask post name his business — one writes 'Jeff, I looked at legaceymg.com so this isn't a guess' (and flags the site footer reading 2021, duplicate header logos, Vimeo placeholder tiles, 'the reel and the Emmy credit'); another: 'I saw Legacey Media Group linked from your profile.' The business's own contact page closes the loop: 'Founded in 2006 by Jeff Burley, Emmy Award Winner.' facebook-cli profile info returns 403 (not a friend) — recorded, same connector limit as prior builds.",
+      "Resolved-stale check: 169 of 175 comments read via facebook-cli — every one is a seller pitch, a third-party recommendation, or a question TO Jeff; no acceptance or chosen provider from Jeff anywhere; the newest comment (Nov 28, 2026) is a seller 'circling back on your overdue website update… if you still want the site done.' Ask reads as STILL OPEN — not resolved-stale; build proceeded.",
+      "legaceymg.com (fetched Dec 1, 2026 — home + contact pages): tagline 'Your message is your legacy.', Emmy Award-winning team, full production scope (social media, broadcast, streaming, commercial, corporate), Metro Detroit, founded 2006. LBMG Media Kit 2024 (their own published PDF on their site CDN): packages The Intro $500+ / The Influencer $1000+ / The Start Up $4500+ (best value) / The Mogul $9000+; pre & post hourly tiers $30/$60/$90; crew day rates. JCW Lunacy Wikipedia page: production companies 'Psychopathic Sports · Legacey Media Group'. Vimeo vimeo.com/legaceymg: 53 pages of videos, recent uploads 3 weeks ago. Research packet: hidden_files/mock-assets/legacey-media-group/research-packet.md",
+      "Rule 31 (has-website): legaceymg.com IS live — kept on the immediate list under the direct-update exception: he directly asked for an update and the ask is still open (comment check above)."
+    ],
+    "fieldGaps": [
+      "phone: none published anywhere found (their site's contact route is a form) — null; the factory validator hides fake/non-10-digit numbers, so no placeholder can render; Facebook + the booking form carry the contact block. Swap in the real number before any send.",
+      "email: none published anywhere found — null; never a guessed address.",
+      "address: no street address published — the address field carries their real published locality 'Metro Detroit, MI' only (the template gates the Google Map on a non-null address, so the locality line is what makes the real Detroit map render); map query Detroit, MI, zoom 11. No street address invented.",
+      "hours: no clock hours published anywhere. The structured rows are honest descriptive patterns (productions booked per project; pre/post-production and consultations by appointment) — no time invented.",
+      "logo: their real logo EXISTS in their site header (a commenter on Jeff's own ask post flags 'duplicate logo images stacked in the header') but the file is UNRETRIEVABLE with available tools — the site is a JS-rendered GoDaddy builder (text fetches return no image URLs), the FB profile 403s, no Places listing exists, the Vimeo avatar is not pullable as a file. Step 2 exact recreation is impossible without seeing the mark. CREATED per the Dec 1 amendment + Ju's long-name rule: a wordmark lockup — 'LEGACEY' big in Montserrat ExtraBold with a gold rule, 'MEDIA GROUP' small letterspaced underneath — on a dark plaque with a fine gold border, PIL-typeset from the factory's own self-hosted Montserrat so the spelling is exact. First version (transparent, white ink + keyline) FAILED light-ground QA (hollow outline on white/cream) and was replaced; the plaque version passes composites on white/navy/mid-tone/cream/brand-dark at 64px + junction inspection. Swap in their real logo file before any send if it becomes obtainable.",
+      "photos: no real business photos were retrievable (JS-rendered site, FB 403, Vimeo thumbnails not pullable as files) — every image on the page is AI-generated hyper-realistic concept imagery, realism-inspected, disclosed in the gallery copy.",
+      "colors/fonts: NOT sampleable from the JS-rendered site via text fetch — palette and pairing chosen to the recorded brand register and documented in _meta.colors/_meta.fonts; re-sample from real brand files before any send.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress/typeset) instead — recorded as a gap, as on prior mocks.",
+      "motion: no video/GIF element — still-image hero ships; recorded per the media standard.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — hidden. The JCW credit and the founder line are presented as press, not reviews.",
+      "model3d: no video-camera model exists in the assets-3d library — 'camera' (media) assigned as the closest instant trade read for a production company, particles explicitly true; gap recorded per the dot-pattern rule. The checker flags the model's library trade label ('media/photography') against the trade string — advisory only, same class as Eve's shipped warning."
+    ],
+    "colors": {
+      "primary": "#C9A24B",
+      "dark": "#121317",
+      "source": "NOT sampled — their site is JS-rendered and no palette could be pulled with the available tools. Chosen to the brand's recorded register: cinematic charcoal + broadcast gold (Emmy / legacy positioning, premium broadcast trade). Re-sample before any send."
+    },
+    "fonts": {
+      "identified": "No brand typography could be sampled (JS-rendered site, no retrievable brand files) — recorded honestly.",
+      "chosen": {
+        "display": "Montserrat",
+        "body": "Archivo",
+        "accent": "Instrument Serif"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no sampleable branding exists; the pairing is a deliberate trade fit (Montserrat's strong geometric caps are the broadcast/media register and match the typeset wordmark logo exactly), recorded per the Dec 1 amendment's honesty rule (NIA precedent). (b) READABLE — Montserrat headings + Archivo body are clean, highly legible faces; no script or hard-to-read display face in any page text; the Instrument Serif italic appears only on the single highlighted headline word. The full triple is distinct from the rest of the fleet (Local Market is Montserrat/Jost/Newsreader; Cargo is Oswald/Archivo/Instrument Serif).",
+      "why": "Broadcast register + exact match with the created wordmark; set EXPLICITLY in the JSON."
+    },
+    "dec1Checks": {
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected on first generation (0 regenerations across all 10 images): no waxy surfaces, no garbled instruments (broadcast camera, switcher, gimbal, crane all coherent), hands checked, screen content abstract, no legible pseudo-text.",
+      "heroRenderSize": "PASS both viewports — desktop: camera + operator ≈49% of frame width × ≈100% of height, subject right with a clean dark left third; mobile: dedicated portrait composition, camera ≈100% W × ≈62% H. Measured on the raw files.",
+      "clarityAtAGlance": "PASS — eyebrow states 'Metro Detroit, MI · Video Production Company'; headline is their own tagline; the subheadline names the trade and all four service lines in plain words; service names are the plain trade terms.",
+      "pop": "PASS — cinematic charcoal + broadcast gold editorial theme, sharp corners, camera 3D point figure with particles, 14 image instances, their real media-kit pricing woven through services, stats and the story section.",
+      "mapRealGoogleEmbed": "SET — map {query: 'Detroit, MI', zoom: 11} + locality address line; live-markup confirmation written into verify.md as the deploy close-out check.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows, no invented times.",
+      "imageCount": "14 instances (hero pair + 6 service stills + 6 gallery, hero reused once in the gallery; 10 unique files)."
+    },
+    "buildLog": [
+      {
+        "at": "2026-12-01T11:02-05:00",
+        "stage": "build start — research: lead #235 ask post + 169/175 comments read via facebook-cli (verbatim ask, resolved-stale check — still open); business identified as Legacey Media Group from two commenters on the ask post + the site's own contact page naming Jeff Burley as founder; legaceymg.com + LBMG Media Kit 2024 PDF + JCW Lunacy Wikipedia credit + Vimeo channel harvested; research packet saved"
+      },
+      {
+        "at": "2026-12-01T11:13-05:00",
+        "stage": "assets: hero pair + 8 stills generated hyper-realistic — ALL PASS realism inspection on first generation (broadcast camera at a live stage; camera close-up; control room; product shoot; interview set; gimbal social shoot; storyboard desk; edit suite; concert stage; arena crane). PIL prep: heroes WebP (2048w desktop / 1408w mobile), stills JPG 1400w q84 (gen-4 portrait at 1100w). Logo created (step-3 path, real file unretrievable): wordmark lockup typeset from the factory's self-hosted Montserrat; v1 transparent FAILED light-ground QA, plaque v2 PASSED all composites. Canva finish impossible via connector — PIL finish recorded as gap."
+      },
+      {
+        "at": "2026-12-01T11:24-05:00",
+        "stage": "JSON written in the current factory schema (modelled on eve-rifkah.json); first draft in a stale schema was discarded and rewritten. mocks:check + solo build + push follow."
+      }
+    ]
+  }
+}
