@@ -1,387 +1,387 @@
 {
- "$schema": "../schema/site-schema.json",
- "_meta": {
-  "buildLog": [
-   {
-    "at": "2026-11-30T19:48-05:00",
-    "stage": "build start"
-   },
-   {
-    "at": "2026-11-30T19:49-05:00 → 19:52-05:00",
-    "stage": "research (public web: launch coverage Bustle/VegNews/People — founded Nov 2020 by Ariana Grande with Brian & Scott Nicholson, foster coordinator Asami Kuroki; CommuniKitty listing fetched directly — Adopt/Foster/Volunteer detail, $150 cat adoption fee incl. full vetting, application + interview + virtual home check, foster network, Oxnard St address single-source so NOT used; senior/special-needs focus corroborated by multiple sources)"
-   },
-   {
-    "at": "2026-11-30T19:52-05:00 → 19:54-05:00",
-    "stage": "assets (hero + 4 photorealistic thematic stills generated and realism-inspected — natural paws/fur, natural hand in gen-4, no AI tells; wordmark generated in warm rounded burnt-orange lettering on pure black, hand-matted locally per Round 2 recipe, QA composited on white/dark/cream — clean, spelling verified ORANGE TWINS RESCUE)"
-   },
-   {
-    "at": "2026-11-30T19:54-05:00",
-    "stage": "JSON written"
-   },
-   {
-    "at": "2026-11-30T20:02-05:00",
-    "stage": "published (taylorscollisions1 commit e6cb1ac) + live verified: _report.json at e6cb1ac, slug live 0 errors 0 warnings; live page HTTP 200 104,915 B ~0.95s; all checked asset URLs 200; live logo.webp composited clean on white and dark"
-   },
-   {
-    "at": "2026-11-30T20:20-05:00",
-    "stage": "JU ORDERS FIX (Nov 30, 2026): GENERATED WORDMARK REMOVED — invented (real lettering is black rounded caps under a pink/lavender twin-cat icon; the mock's was burnt-orange with no icon). Logo set null; nav is text wordmark in Poppins. Palette replaced with their real pastel pink/black. Fraunces accent removed."
-   },
-   {
-    "at": "2026-11-30T22:21-05:00 → 22:35-05:00",
-    "stage": "REDO #9 research: Instagram re-read via connector (@orangetwinsrescue, verified, 79,442 followers, 138 posts). Their REAL logo FOUND: the account profile picture — twin cartoon cat faces (lavender + pink) over rounded black caps 'ORANGE TWINS RESCUE' + '501 (C)(3) NON-PROFIT / BASED IN LOS ANGELES, CA' on a light-blue ground (438x438 fbcdn pull). The Nov 30 build's burnt-orange wordmark was CREATED, not theirs — removed under the no-created-logos rule. Brand colours cross-checked by sampling the found mark: pink cat fill family #F5A8C0 (recorded primary), lavender cat #B1B3E3 sampled (accent recorded #B9C3E6), lettering near-black #0B0D15, window-chrome navy #413C95 sampled from their graphics (dark derived from it). Dog adoption fee $200 FOUND in their own post (Tyson, Nov 2 2021: 'Adoption fee $200 — all animals adopted will be spayed/neutered, microchipped, and vaccinated')."
-   },
-   {
-    "at": "2026-11-30T22:35-05:00 → 23:05-05:00",
-    "stage": "REDO #9 assets: 12 REAL photos pulled from their own Instagram posts (zeitgeist media pulls, full-res) and cropped out of their Y2K window-frame graphics to the clean inner photographs — hero: Bimini & Tayce, bonded-pair puppies (post CVbcocMPehj, 2x Lanczos upscale of a 623px crop + unsharp, documented); Adopt: Tyson, senior dog (CVyHxZFvovX); Foster: Jupiter the kitten from their FOSTER NEEDED graphic (CX4OI72vZAt); Donate: their own Giving Tuesday artwork (CW6KaAYvTSZ); Volunteer: Parker the kitten (CNlLClFMHBn); Rescue & Medical: Ginger, a medical-recovery dog in his orange vest, caption text cropped out (reel DYiD7KRBZC5 poster); gallery: Sasha (CVboWCHpMG1), Doc (CVbnBmkpxqX), Sleepy (CVbn94nJZrS), Happy (CVbeMXLvUk3), Mouse (CNlLj99slyo), Apollo the orange cat (CVbkyGhJwfj). Every crop visually verified clean of frame/text remnants (3 QA passes). ZERO generated images remain (old generated hero + 4 stills deleted from the factory). Logo: their real profile-picture mark hand-matted locally (border-connected flood matte against the #BAD2EA ground so the lavender cat — enclosed by its black outline — survives; un-premultiplied fringe); QA gate PASSED: composites on white / dark / pink #F5A8C0 / cream + junction zoom, no box, halo or fringe. Mobile defects reproduced pre-fix with headless Chrome: (a) hero ghosting — the pale generated hero washed out under the mobile gradient; (b) Adopt price clip — '$150 cats, incl. full vetting' set in card display type overflows the card's right edge on mobile. Fixes are data-level: vivid real hero + price shortened to '$150–$200' with the fee detail moved into the blurb."
-   },
-   {
-    "at": "2026-11-30T23:05-05:00",
-    "stage": "REDO #9 JSON rewritten: real logo, explicit theme/colors (their pink/lavender), fonts Poppins/Nunito per their rounded-caps wordmark, 12 real image refs, Adopt price fix, hero stat 'Nov 2020' (the renderer comma-formats a bare 2020 to '2,020')"
-   },
-   {
-    "at": "2026-11-30T23:38-05:00",
-    "stage": "REDO #9 published (taylorscollisions1 commit 0a4130a) + live verified: _report.json at 0a4130a, slug live, 0 errors, 1 advisory warning (theme primary #F5A8C0 lightness — their recorded brand pink kept deliberately; the factory ramp derives darker p-600/700 steps for buttons and the live CTA renders white on the deeper derived pink, readable in the headless render). Live assets MD5-identical to the local build (hero-desktop, hero-mobile, logo, photo-1, service-1 spot-checked); live _points/dog.bin 200 (360,016 B). Headless Chrome verification, desktop 1440 + mobile 390: nav carries the REAL logo (img, alt 'Orange Twins Rescue'; built logo mode 'alpha', luma 0.22 — original colours on light surfaces, mono mask on dark); Adopt price clip FIXED ('$150–$200' sits fully inside the card on mobile; desktop clean); hero ghosting re-measured against the two approved standards (Eclipse + Local Market mobile renders): the light-tone template wash is the same family on all three and Eclipse's approved mobile hero is fainter than this one — the original defect was the pale generated image, now replaced by a strong real photo. Remaining composition improvement is data-level: a dedicated mobile hero crop centred on Bimini's face (the shared landscape crop centred on the door)."
-   },
-   {
-    "at": "2026-11-30T23:44-05:00",
-    "stage": "REDO #9 mobile hero: hero.background.mobile now points to a dedicated portrait crop of the same real Bimini & Tayce photo (Bimini's face centred) — desktop hero unchanged. New-image rule check (Ju, Nov 30 10:36 PM): all 12 real photos assessed — none bland/dull/weak, no generated swaps; the two softest (Tyson, soft-focus senior portrait; Ginger, motion-soft but carrying real medical evidence — recovery vest + IV bandage) kept as good reals on content strength; zero generated images ship, so no regeneration was needed."
-   },
-   {
-    "at": "2026-11-30T23:52-05:00",
-    "stage": "REDO #9 stat fix: live render showed the hero stat 'Nov 2020' split across lines with the year comma-formatted ('Nov / 2,020') by the template's number formatter — value changed to 'Nov ’20' (same fact, Nov 2020 founding per their Instagram) so no bare 4-digit token reaches the formatter."
-   },
-   {
-    "at": "2026-12-01T07:54-05:00",
-    "stage": "DEC 1 UPGRADE start (Ju ordered ALL mocks to the Dec 1 standard) — ruleset re-read; record + live state reviewed (12 real / 0 generated, real-photo hero, Poppins/Nunito, LA area map via address, hours gap documented)"
-   },
-   {
-    "at": "2026-12-01T07:56-05:00",
-    "stage": "DEC 1 UPGRADE assets: NEW generated hyper-realistic heroes (desktop 1600x900 + mobile 1080x1350) — twin orange tabbies in a bright foster home, foster's hands stroking one cat, subject right / clean left third, brand pink+lavender cushions; realism-inspected PASS on first generation (0 regenerations); PIL-finished locally (resize + q84) as orange-twins-rescue-hero-ai.jpg / -hero-ai-mobile.jpg. Real Bimini & Tayce photo moved to gallery lead (gallery 6 → 7). Map field set explicitly {query: 'Los Angeles, CA', zoom: 10}. Fonts both-checks recorded in _meta.fonts. Hours: NO published hours and NO recurring public event schedule exist in the record (only a foster email-update cadence) — gap stands, nothing invented."
-   },
-   {
-    "at": "2026-12-01T08:11-05:00",
-    "stage": "DEC 1 UPGRADE published (taylorscollisions1 commit 5775831) + LIVE VERIFIED: _report.json slug live, errors [], 1 advisory warning (light primary #F5A8C0 — their brand pink, kept deliberately as before; factory ramp derives deeper steps for buttons). Live page HTTP 200, 112,757 B in 0.90s; live hero-desktop/hero-mobile/logo MD5-identical to the local build (the new AI heroes are what is live); map embed present in live markup (maps.google.com/maps?q=Los%20Angeles%2C%20CA&z=10&output=embed); footer label + noindex live; zero Taylor's data; photo-7 (Bimini & Tayce gallery lead) live; /_points/dog.bin 200 (360,016 B); live logo.webp composited clean on white (dark-surface mono-mask handling unchanged from Redo #9 — logo file byte-identical, untouched this pass). Image count 12 -> 13 instances (hero now generated desktop+mobile; gallery 6 -> 7 with their real bonded-pair photo). Formal separate-agent browser pass remains the pre-outreach gate; sending HELD."
-   }
-  ],
-  "builtFrom": "Lead #106 (hunt log): Facebook Jun 3, 2026 — Orange Twins Rescue, a 501(c)(3) cat & dog rescue in Los Angeles, CA, posted 'WEBSITE DESIGNER/TECH NEEDED' to help update website info (donate time / paid option stated); public email in the post: orangetwinsrescue@gmail.com; 1 comment. Proof: https://www.facebook.com/reel/990238096697017/ . Facts verified from public sources: founded/launched November 2020 by Ariana Grande with twin brothers Brian & Scott Nicholson (CommuniKitty credits Grande & Scott Nicholson); saves cats and dogs from shelters and emergencies and funds medical care, with a focus on senior, stray, neglected, abused and special-needs animals; programs Adopt / Foster / Donate / Volunteer; CommuniKitty lists the adoption process (application, interview, virtual home check) and a $150 cat adoption fee including full vetting, a foster network (short-term fosters for kittens and medical dogs, supplies provided, email updates every 48h) and volunteer roles (transport drivers, graphic designers, fundraising ambassadors). Instagram @orangetwinsrescue.",
-  "fieldGaps": [
-   "hero (DEC 1 UPGRADE): the hero images (desktop + mobile) are hyper-realistic AI-GENERATED illustrative scenes — two orange tabby cats (the 'orange twins' motif) snuggled on a couch in a bright foster home, a foster's hands gently stroking one — they are NOT photographs of the rescue's actual animals or premises, and no specific real animal is depicted. Realism-inspected (natural fur/paws, natural hands, no pseudo-text, no extra limbs): passed on first generation, 0 regenerations. The rescue's real Bimini & Tayce photo moved to the gallery lead so their real animals still anchor the page. Finished locally (colour/contrast polish + crop) — the Canva connector cannot upload local files (standing gap, see Canva entry below).",
-   "phone: no phone number published anywhere public — null (the factory validator hides fake/non-10-digit numbers at build time, so no placeholder number can render; the contact block is carried by the real email orangetwinsrescue@gmail.com, the Los Angeles location line and the adoption interest form).",
-   "address: CommuniKitty lists 15048 Oxnard Street, Los Angeles, CA, but no second public source corroborates it — left null per the corroboration rule; town shown as Los Angeles, CA only.",
-   "hours: none published — null; the contact block uses a descriptive line instead ('Adoptions by application — Los Angeles, CA'), listed here as a placeholder, never a real schedule.",
-   "adoption fees: cat $150 incl. full vetting (CommuniKitty directory listing — single source, as before); dog $200 from the rescue's OWN Instagram post (Tyson, Nov 2, 2021: 'Adoption fee $200 (All animals adopted will be spayed/neutered, microchipped, and vaccinated)'). The Adopt card price reads '$150–$200' — shortened at REDO #9 because the previous full-string price overflowed the card edge on mobile (reproduced in headless Chrome); the detail lives in the card blurb and the hero stat.",
-   "3D model: the assets-3d library has NO cat model — 'dog' is kept as the closest pets model (same class of library gap as Lucky Break's missing billiards model). effects.particles is explicitly true.",
-   "gallery-lead photo resolution: the Bimini & Tayce photo (now the gallery lead) is a 623px-wide crop upscaled 2x (Lanczos + unsharp) — mild softness at full width, kept because it is their real bonded pair and reads warm and credible at gallery size.",
-   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.",
-   "motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.",
-   "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
-   "CAVEAT: the ask is volunteer-first ('donate time / paid option stated'). The mock is built and published; the terms of any engagement are Ju's call. Nothing sent to anyone."
-  ],
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-11-30T19:48-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-11-30T19:49-05:00 → 19:52-05:00",
+        "stage": "research (public web: launch coverage Bustle/VegNews/People — founded Nov 2020 by Ariana Grande with Brian & Scott Nicholson, foster coordinator Asami Kuroki; CommuniKitty listing fetched directly — Adopt/Foster/Volunteer detail, $150 cat adoption fee incl. full vetting, application + interview + virtual home check, foster network, Oxnard St address single-source so NOT used; senior/special-needs focus corroborated by multiple sources)"
+      },
+      {
+        "at": "2026-11-30T19:52-05:00 → 19:54-05:00",
+        "stage": "assets (hero + 4 photorealistic thematic stills generated and realism-inspected — natural paws/fur, natural hand in gen-4, no AI tells; wordmark generated in warm rounded burnt-orange lettering on pure black, hand-matted locally per Round 2 recipe, QA composited on white/dark/cream — clean, spelling verified ORANGE TWINS RESCUE)"
+      },
+      {
+        "at": "2026-11-30T19:54-05:00",
+        "stage": "JSON written"
+      },
+      {
+        "at": "2026-11-30T20:02-05:00",
+        "stage": "published (taylorscollisions1 commit e6cb1ac) + live verified: _report.json at e6cb1ac, slug live 0 errors 0 warnings; live page HTTP 200 104,915 B ~0.95s; all checked asset URLs 200; live logo.webp composited clean on white and dark"
+      },
+      {
+        "at": "2026-11-30T20:20-05:00",
+        "stage": "JU ORDERS FIX (Nov 30, 2026): GENERATED WORDMARK REMOVED — invented (real lettering is black rounded caps under a pink/lavender twin-cat icon; the mock's was burnt-orange with no icon). Logo set null; nav is text wordmark in Poppins. Palette replaced with their real pastel pink/black. Fraunces accent removed."
+      },
+      {
+        "at": "2026-11-30T22:21-05:00 → 22:35-05:00",
+        "stage": "REDO #9 research: Instagram re-read via connector (@orangetwinsrescue, verified, 79,442 followers, 138 posts). Their REAL logo FOUND: the account profile picture — twin cartoon cat faces (lavender + pink) over rounded black caps 'ORANGE TWINS RESCUE' + '501 (C)(3) NON-PROFIT / BASED IN LOS ANGELES, CA' on a light-blue ground (438x438 fbcdn pull). The Nov 30 build's burnt-orange wordmark was CREATED, not theirs — removed under the no-created-logos rule. Brand colours cross-checked by sampling the found mark: pink cat fill family #F5A8C0 (recorded primary), lavender cat #B1B3E3 sampled (accent recorded #B9C3E6), lettering near-black #0B0D15, window-chrome navy #413C95 sampled from their graphics (dark derived from it). Dog adoption fee $200 FOUND in their own post (Tyson, Nov 2 2021: 'Adoption fee $200 — all animals adopted will be spayed/neutered, microchipped, and vaccinated')."
+      },
+      {
+        "at": "2026-11-30T22:35-05:00 → 23:05-05:00",
+        "stage": "REDO #9 assets: 12 REAL photos pulled from their own Instagram posts (zeitgeist media pulls, full-res) and cropped out of their Y2K window-frame graphics to the clean inner photographs — hero: Bimini & Tayce, bonded-pair puppies (post CVbcocMPehj, 2x Lanczos upscale of a 623px crop + unsharp, documented); Adopt: Tyson, senior dog (CVyHxZFvovX); Foster: Jupiter the kitten from their FOSTER NEEDED graphic (CX4OI72vZAt); Donate: their own Giving Tuesday artwork (CW6KaAYvTSZ); Volunteer: Parker the kitten (CNlLClFMHBn); Rescue & Medical: Ginger, a medical-recovery dog in his orange vest, caption text cropped out (reel DYiD7KRBZC5 poster); gallery: Sasha (CVboWCHpMG1), Doc (CVbnBmkpxqX), Sleepy (CVbn94nJZrS), Happy (CVbeMXLvUk3), Mouse (CNlLj99slyo), Apollo the orange cat (CVbkyGhJwfj). Every crop visually verified clean of frame/text remnants (3 QA passes). ZERO generated images remain (old generated hero + 4 stills deleted from the factory). Logo: their real profile-picture mark hand-matted locally (border-connected flood matte against the #BAD2EA ground so the lavender cat — enclosed by its black outline — survives; un-premultiplied fringe); QA gate PASSED: composites on white / dark / pink #F5A8C0 / cream + junction zoom, no box, halo or fringe. Mobile defects reproduced pre-fix with headless Chrome: (a) hero ghosting — the pale generated hero washed out under the mobile gradient; (b) Adopt price clip — '$150 cats, incl. full vetting' set in card display type overflows the card's right edge on mobile. Fixes are data-level: vivid real hero + price shortened to '$150–$200' with the fee detail moved into the blurb."
+      },
+      {
+        "at": "2026-11-30T23:05-05:00",
+        "stage": "REDO #9 JSON rewritten: real logo, explicit theme/colors (their pink/lavender), fonts Poppins/Nunito per their rounded-caps wordmark, 12 real image refs, Adopt price fix, hero stat 'Nov 2020' (the renderer comma-formats a bare 2020 to '2,020')"
+      },
+      {
+        "at": "2026-11-30T23:38-05:00",
+        "stage": "REDO #9 published (taylorscollisions1 commit 0a4130a) + live verified: _report.json at 0a4130a, slug live, 0 errors, 1 advisory warning (theme primary #F5A8C0 lightness — their recorded brand pink kept deliberately; the factory ramp derives darker p-600/700 steps for buttons and the live CTA renders white on the deeper derived pink, readable in the headless render). Live assets MD5-identical to the local build (hero-desktop, hero-mobile, logo, photo-1, service-1 spot-checked); live _points/dog.bin 200 (360,016 B). Headless Chrome verification, desktop 1440 + mobile 390: nav carries the REAL logo (img, alt 'Orange Twins Rescue'; built logo mode 'alpha', luma 0.22 — original colours on light surfaces, mono mask on dark); Adopt price clip FIXED ('$150–$200' sits fully inside the card on mobile; desktop clean); hero ghosting re-measured against the two approved standards (Eclipse + Local Market mobile renders): the light-tone template wash is the same family on all three and Eclipse's approved mobile hero is fainter than this one — the original defect was the pale generated image, now replaced by a strong real photo. Remaining composition improvement is data-level: a dedicated mobile hero crop centred on Bimini's face (the shared landscape crop centred on the door)."
+      },
+      {
+        "at": "2026-11-30T23:44-05:00",
+        "stage": "REDO #9 mobile hero: hero.background.mobile now points to a dedicated portrait crop of the same real Bimini & Tayce photo (Bimini's face centred) — desktop hero unchanged. New-image rule check (Ju, Nov 30 10:36 PM): all 12 real photos assessed — none bland/dull/weak, no generated swaps; the two softest (Tyson, soft-focus senior portrait; Ginger, motion-soft but carrying real medical evidence — recovery vest + IV bandage) kept as good reals on content strength; zero generated images ship, so no regeneration was needed."
+      },
+      {
+        "at": "2026-11-30T23:52-05:00",
+        "stage": "REDO #9 stat fix: live render showed the hero stat 'Nov 2020' split across lines with the year comma-formatted ('Nov / 2,020') by the template's number formatter — value changed to 'Nov ’20' (same fact, Nov 2020 founding per their Instagram) so no bare 4-digit token reaches the formatter."
+      },
+      {
+        "at": "2026-12-01T07:54-05:00",
+        "stage": "DEC 1 UPGRADE start (Ju ordered ALL mocks to the Dec 1 standard) — ruleset re-read; record + live state reviewed (12 real / 0 generated, real-photo hero, Poppins/Nunito, LA area map via address, hours gap documented)"
+      },
+      {
+        "at": "2026-12-01T07:56-05:00",
+        "stage": "DEC 1 UPGRADE assets: NEW generated hyper-realistic heroes (desktop 1600x900 + mobile 1080x1350) — twin orange tabbies in a bright foster home, foster's hands stroking one cat, subject right / clean left third, brand pink+lavender cushions; realism-inspected PASS on first generation (0 regenerations); PIL-finished locally (resize + q84) as orange-twins-rescue-hero-ai.jpg / -hero-ai-mobile.jpg. Real Bimini & Tayce photo moved to gallery lead (gallery 6 → 7). Map field set explicitly {query: 'Los Angeles, CA', zoom: 10}. Fonts both-checks recorded in _meta.fonts. Hours: NO published hours and NO recurring public event schedule exist in the record (only a foster email-update cadence) — gap stands, nothing invented."
+      },
+      {
+        "at": "2026-12-01T08:11-05:00",
+        "stage": "DEC 1 UPGRADE published (taylorscollisions1 commit 5775831) + LIVE VERIFIED: _report.json slug live, errors [], 1 advisory warning (light primary #F5A8C0 — their brand pink, kept deliberately as before; factory ramp derives deeper steps for buttons). Live page HTTP 200, 112,757 B in 0.90s; live hero-desktop/hero-mobile/logo MD5-identical to the local build (the new AI heroes are what is live); map embed present in live markup (maps.google.com/maps?q=Los%20Angeles%2C%20CA&z=10&output=embed); footer label + noindex live; zero Taylor's data; photo-7 (Bimini & Tayce gallery lead) live; /_points/dog.bin 200 (360,016 B); live logo.webp composited clean on white (dark-surface mono-mask handling unchanged from Redo #9 — logo file byte-identical, untouched this pass). Image count 12 -> 13 instances (hero now generated desktop+mobile; gallery 6 -> 7 with their real bonded-pair photo). Formal separate-agent browser pass remains the pre-outreach gate; sending HELD."
+      }
+    ],
+    "builtFrom": "Lead #106 (hunt log): Facebook Jun 3, 2026 — Orange Twins Rescue, a 501(c)(3) cat & dog rescue in Los Angeles, CA, posted 'WEBSITE DESIGNER/TECH NEEDED' to help update website info (donate time / paid option stated); public email in the post: orangetwinsrescue@gmail.com; 1 comment. Proof: https://www.facebook.com/reel/990238096697017/ . Facts verified from public sources: founded/launched November 2020 by Ariana Grande with twin brothers Brian & Scott Nicholson (CommuniKitty credits Grande & Scott Nicholson); saves cats and dogs from shelters and emergencies and funds medical care, with a focus on senior, stray, neglected, abused and special-needs animals; programs Adopt / Foster / Donate / Volunteer; CommuniKitty lists the adoption process (application, interview, virtual home check) and a $150 cat adoption fee including full vetting, a foster network (short-term fosters for kittens and medical dogs, supplies provided, email updates every 48h) and volunteer roles (transport drivers, graphic designers, fundraising ambassadors). Instagram @orangetwinsrescue.",
+    "fieldGaps": [
+      "hero (DEC 1 UPGRADE): the hero images (desktop + mobile) are hyper-realistic AI-GENERATED illustrative scenes — two orange tabby cats (the 'orange twins' motif) snuggled on a couch in a bright foster home, a foster's hands gently stroking one — they are NOT photographs of the rescue's actual animals or premises, and no specific real animal is depicted. Realism-inspected (natural fur/paws, natural hands, no pseudo-text, no extra limbs): passed on first generation, 0 regenerations. The rescue's real Bimini & Tayce photo moved to the gallery lead so their real animals still anchor the page. Finished locally (colour/contrast polish + crop) — the Canva connector cannot upload local files (standing gap, see Canva entry below).",
+      "phone: no phone number published anywhere public — null (the factory validator hides fake/non-10-digit numbers at build time, so no placeholder number can render; the contact block is carried by the real email orangetwinsrescue@gmail.com, the Los Angeles location line and the adoption interest form).",
+      "address: CommuniKitty lists 15048 Oxnard Street, Los Angeles, CA, but no second public source corroborates it — left null per the corroboration rule; town shown as Los Angeles, CA only.",
+      "hours: none published — null; the contact block uses a descriptive line instead ('Adoptions by application — Los Angeles, CA'), listed here as a placeholder, never a real schedule.",
+      "adoption fees: cat $150 incl. full vetting (CommuniKitty directory listing — single source, as before); dog $200 from the rescue's OWN Instagram post (Tyson, Nov 2, 2021: 'Adoption fee $200 (All animals adopted will be spayed/neutered, microchipped, and vaccinated)'). The Adopt card price reads '$150–$200' — shortened at REDO #9 because the previous full-string price overflowed the card edge on mobile (reproduced in headless Chrome); the detail lives in the card blurb and the hero stat.",
+      "3D model: the assets-3d library has NO cat model — 'dog' is kept as the closest pets model (same class of library gap as Lucky Break's missing billiards model). effects.particles is explicitly true.",
+      "gallery-lead photo resolution: the Bimini & Tayce photo (now the gallery lead) is a 623px-wide crop upscaled 2x (Lanczos + unsharp) — mild softness at full width, kept because it is their real bonded pair and reads warm and credible at gallery size.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.",
+      "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
+      "CAVEAT: the ask is volunteer-first ('donate time / paid option stated'). The mock is built and published; the terms of any engagement are Ju's call. Nothing sent to anyone."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": false,
+        "body": "Nunito",
+        "display": "Poppins"
+      },
+      "identified": "Their real wordmark (profile picture + Giving Tuesday badge) is set in rounded black geometric caps with a soft, chunky feel; their post graphics use the same rounded-caps treatment for names and headlines. No formal published type system exists beyond that treatment.",
+      "why": "Poppins Bold is the closest Google Fonts match to the rounded geometric caps of their real wordmark; Nunito — a rounded sans — carries body and accent with the same softness. Pairing is unique to this mock in the set. Set EXPLICITLY in the JSON per Role 1.5. (REDO #9 replaces the original build's Figtree/Fraunces pairing, which was matched to the created wordmark that has been removed.) Accent is set to false (the factory's supported 'none'): its accent list is all serif/script faces, none of which matches their rounded branding — the emphasis words render in Poppins instead of an off-brand serif. DEC 1 UPGRADE — BOTH CHECKS: (a) CORRECT — verified against the rescue's actual branding: their real logo wordmark and post graphics use rounded black geometric caps with a soft, chunky feel; Poppins Bold is the closest Google Fonts match to that rounded-caps voice and Nunito (a rounded sans) carries body text in the same family — the pairing IS their brand voice, not a generic default. (b) READABLE — Poppins headings and Nunito body are clean, highly legible sans faces at every size; NO script or hard-to-read display face appears anywhere in page text (accent stays false — the factory accent list is serif/script-only and none of it matches their branding; any script character lives only inside their real logo artwork, which is exempt). Pairing remains unique to this mock in the set."
+    },
+    "colors": {
+      "primary": "#F5A8C0",
+      "accent": "#B9C3E6",
+      "dark": "#262259",
+      "source": "Their REAL logo, found as the @orangetwinsrescue profile picture (Nov 30, 2026 redo pull): pink twin-cat fill family — primary #F5A8C0 as recorded in the Nov 30 colours audit, cross-checked tonight (pink region medians run lighter with the white muzzle included); lavender twin-cat sampled #B1B3E3, accent recorded #B9C3E6 (same lavender family, also the ground of their Giving Tuesday artwork #B6B5EF); lettering near-black #0B0D15; dark #262259 derived from the navy window-chrome #413C95 sampled from their own post graphics. Set explicitly in theme + colors; no factory preset."
+    }
+  },
+  "about": "Orange Twins Rescue is a 501(c)(3) nonprofit cat and dog rescue in Los Angeles, founded in November 2020 by Ariana Grande with Brian and Scott Nicholson. It saves cats and dogs from shelters and emergencies, funds their medical care, and gives a home-first chance to the animals shelters find hardest to place — seniors, strays, and neglected, abused or special-needs cats and dogs.",
+  "address": "Los Angeles, CA",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Email: orangetwinsrescue@gmail.com",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Los Angeles, CA · orangetwinsrescue@gmail.com",
+    "cardTitle": "Orange Twins Rescue",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you interested in?",
+      "placeholder": "Adopting / fostering / donating / volunteering…"
+    },
+    "eyebrow": "Adopt, Foster, Donate, Volunteer",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "The animal you have your eye on, your home, your timeline…"
+    },
+    "slots": null,
+    "submitLabel": "Send The Message",
+    "text": "Thinking about adopting, opening your home as a foster, or joining the volunteer team? Send a note here, or email orangetwinsrescue@gmail.com — adoptions start with an application, an interview and a virtual home check.",
+    "title": [
+      "Start Your",
+      "*Adoption Story.*"
+    ]
+  },
+  "businessName": "Orange Twins Rescue",
+  "ctaBand": {
+    "bookLabel": "Get In Touch ↓",
+    "callLabel": "Email The Rescue ↓",
+    "kicker": "Adopt · Foster · Donate · Volunteer",
+    "title": [
+      "Every Animal Deserves",
+      "*A Soft Landing.*"
+    ]
+  },
+  "ctaText": "Get In Touch",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": false,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "orangetwinsrescue@gmail.com",
   "fonts": {
-   "chosen": {
-    "accent": false,
+    "display": "Poppins",
     "body": "Nunito",
-    "display": "Poppins"
-   },
-   "identified": "Their real wordmark (profile picture + Giving Tuesday badge) is set in rounded black geometric caps with a soft, chunky feel; their post graphics use the same rounded-caps treatment for names and headlines. No formal published type system exists beyond that treatment.",
-   "why": "Poppins Bold is the closest Google Fonts match to the rounded geometric caps of their real wordmark; Nunito — a rounded sans — carries body and accent with the same softness. Pairing is unique to this mock in the set. Set EXPLICITLY in the JSON per Role 1.5. (REDO #9 replaces the original build's Figtree/Fraunces pairing, which was matched to the created wordmark that has been removed.) Accent is set to false (the factory's supported 'none'): its accent list is all serif/script faces, none of which matches their rounded branding — the emphasis words render in Poppins instead of an off-brand serif. DEC 1 UPGRADE — BOTH CHECKS: (a) CORRECT — verified against the rescue's actual branding: their real logo wordmark and post graphics use rounded black geometric caps with a soft, chunky feel; Poppins Bold is the closest Google Fonts match to that rounded-caps voice and Nunito (a rounded sans) carries body text in the same family — the pairing IS their brand voice, not a generic default. (b) READABLE — Poppins headings and Nunito body are clean, highly legible sans faces at every size; NO script or hard-to-read display face appears anywhere in page text (accent stays false — the factory accent list is serif/script-only and none of it matches their branding; any script character lives only inside their real logo artwork, which is exempt). Pairing remains unique to this mock in the set."
+    "accent": false
   },
-  "colors": {
-   "primary": "#F5A8C0",
-   "accent": "#B9C3E6",
-   "dark": "#262259",
-   "source": "Their REAL logo, found as the @orangetwinsrescue profile picture (Nov 30, 2026 redo pull): pink twin-cat fill family — primary #F5A8C0 as recorded in the Nov 30 colours audit, cross-checked tonight (pink region medians run lighter with the white muzzle included); lavender twin-cat sampled #B1B3E3, accent recorded #B9C3E6 (same lavender family, also the ground of their Giving Tuesday artwork #B6B5EF); lettering near-black #0B0D15; dark #262259 derived from the navy window-chrome #413C95 sampled from their own post graphics. Set explicitly in theme + colors; no factory preset."
-  }
- },
- "about": "Orange Twins Rescue is a 501(c)(3) nonprofit cat and dog rescue in Los Angeles, founded in November 2020 by Ariana Grande with Brian and Scott Nicholson. It saves cats and dogs from shelters and emergencies, funds their medical care, and gives a home-first chance to the animals shelters find hardest to place — seniors, strays, and neglected, abused or special-needs cats and dogs.",
- "address": "Los Angeles, CA",
- "announcement": {
+  "footer": {
+    "about": "Orange Twins Rescue — a 501(c)(3) nonprofit cat and dog rescue in Los Angeles, CA, saving animals from shelters and emergencies and funding their medical care since November 2020. Founded by Ariana Grande with Brian and Scott Nicholson.",
+    "button": {
+      "label": "Get In Touch",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Adopt, don't shop.",
+    "title": "Rescued is the best breed."
+  },
+  "gallery": {
+    "eyebrow": "Orange Twins Rescue — Los Angeles",
+    "images": [
+      {
+        "alt": "Bimini & Tayce, a bonded pair of rescue puppies — from the rescue's own Instagram posts",
+        "src": "generated/orange-twins-rescue-hero-real.jpg"
+      },
+      {
+        "alt": "Sasha, a black rescue cat with gold eyes — one of the rescue's own adoptable cats",
+        "src": "generated/orange-twins-rescue-photo-6.jpg"
+      },
+      {
+        "alt": "Doc, a tabby rescue cat against a peach wall — one of the rescue's own adoptable cats",
+        "src": "generated/orange-twins-rescue-photo-7.jpg"
+      },
+      {
+        "alt": "Sleepy, a tabby rescue cat with green eyes, resting — one of the rescue's own adoptable cats",
+        "src": "generated/orange-twins-rescue-photo-8.jpg"
+      },
+      {
+        "alt": "Happy, a smiling tabby rescue cat in a basket — one of the rescue's own adoptable cats",
+        "src": "generated/orange-twins-rescue-photo-9.jpg"
+      },
+      {
+        "alt": "Mouse, a tiny white-and-grey rescue kitten — one of the rescue's own foster kittens",
+        "src": "generated/orange-twins-rescue-photo-10.jpg"
+      },
+      {
+        "alt": "Apollo, an orange rescue cat — one of the rescue's own adoptable cats",
+        "src": "generated/orange-twins-rescue-photo-11.jpg"
+      }
+    ],
+    "text": "Bimini & Tayce, Sasha, Doc, Sleepy, Happy, Mouse and Apollo — real faces from the rescue's own posts, healing in foster homes while they wait for their people.",
+    "title": "The Soft Landings."
+  },
+  "guarantee": null,
+  "headline": "Second chances for the ones shelters overlook.",
+  "hero": {
+    "background": {
+      "desktop": "generated/orange-twins-rescue-hero-ai.jpg",
+      "mobile": "generated/orange-twins-rescue-hero-ai-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Los Angeles, CA · 501(c)(3) Cat & Dog Rescue",
+    "headline": [
+      "Rescued, Healed,",
+      "*Home.*"
+    ],
+    "primaryCta": {
+      "label": "Meet The Animals",
+      "target": "services"
+    },
+    "scrollCue": "See How To Help",
+    "secondaryCta": {
+      "label": "Our Story",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "label": "Founded In Los Angeles",
+        "value": "Nov ’20"
+      },
+      {
+        "label": "Nonprofit",
+        "value": "501(c)(3)"
+      },
+      {
+        "label": "Cat Adoption Fee, Full Vetting Included",
+        "value": "$150"
+      }
+    ],
+    "subheadline": "Orange Twins Rescue saves cats and dogs from shelters and emergencies across Los Angeles — and funds the medical care that gets seniors and special-needs animals ready for a home of their own.",
+    "tagline": "Saving the ones who need saving most."
+  },
   "hours": null,
-  "mobilePill": "Email: orangetwinsrescue@gmail.com",
-  "showAddress": false
- },
- "booking": {
-  "cardSubtitle": "Los Angeles, CA · orangetwinsrescue@gmail.com",
-  "cardTitle": "Orange Twins Rescue",
-  "closedDays": [],
-  "closedNote": null,
-  "extraField": {
-   "label": "What are you interested in?",
-   "placeholder": "Adopting / fostering / donating / volunteering…"
+  "lead": {
+    "askQuote": "WEBSITE DESIGNER/TECH NEEDED",
+    "askType": "direct",
+    "askerName": "Orange Twins Rescue",
+    "notes": "Volunteer-first ask — donate time / paid option stated; public email in post: orangetwinsrescue@gmail.com. Terms are Ju's call. Hunt log #106.",
+    "platform": "Facebook",
+    "postDate": "2026-06-03",
+    "sourcePostUrl": "https://www.facebook.com/reel/990238096697017/",
+    "tier": 1
   },
-  "eyebrow": "Adopt, Foster, Donate, Volunteer",
-  "footnote": null,
-  "notesField": {
-   "label": "Anything else?",
-   "placeholder": "The animal you have your eye on, your home, your timeline…"
+  "logo": {
+    "src": "generated/orange-twins-rescue-logo.png",
+    "alt": "Orange Twins Rescue"
   },
-  "slots": null,
-  "submitLabel": "Send The Message",
-  "text": "Thinking about adopting, opening your home as a foster, or joining the volunteer team? Send a note here, or email orangetwinsrescue@gmail.com — adoptions start with an application, an interview and a virtual home check.",
-  "title": [
-   "Start Your",
-   "*Adoption Story.*"
-  ]
- },
- "businessName": "Orange Twins Rescue",
- "ctaBand": {
-  "bookLabel": "Get In Touch ↓",
-  "callLabel": "Email The Rescue ↓",
-  "kicker": "Adopt · Foster · Donate · Volunteer",
-  "title": [
-   "Every Animal Deserves",
-   "*A Soft Landing.*"
-  ]
- },
- "ctaText": "Get In Touch",
- "effects": {
-  "cursor": null,
-  "cursorHalo": false,
-  "grain": true,
-  "particles": true,
-  "smoothScroll": true,
-  "waves": true
- },
- "email": "orangetwinsrescue@gmail.com",
- "fonts": {
-  "display": "Poppins",
-  "body": "Nunito",
-  "accent": false
- },
- "footer": {
-  "about": "Orange Twins Rescue — a 501(c)(3) nonprofit cat and dog rescue in Los Angeles, CA, saving animals from shelters and emergencies and funding their medical care since November 2020. Founded by Ariana Grande with Brian and Scott Nicholson.",
-  "button": {
-   "label": "Get In Touch",
-   "target": "schedule"
-  },
-  "extraLink": null,
-  "kicker": "Adopt, don't shop.",
-  "title": "Rescued is the best breed."
- },
- "gallery": {
-  "eyebrow": "Orange Twins Rescue — Los Angeles",
-  "images": [
-   {
-    "alt": "Bimini & Tayce, a bonded pair of rescue puppies — from the rescue's own Instagram posts",
-    "src": "generated/orange-twins-rescue-hero-real.jpg"
-   },
-   {
-    "alt": "Sasha, a black rescue cat with gold eyes — one of the rescue's own adoptable cats",
-    "src": "generated/orange-twins-rescue-photo-6.jpg"
-   },
-   {
-    "alt": "Doc, a tabby rescue cat against a peach wall — one of the rescue's own adoptable cats",
-    "src": "generated/orange-twins-rescue-photo-7.jpg"
-   },
-   {
-    "alt": "Sleepy, a tabby rescue cat with green eyes, resting — one of the rescue's own adoptable cats",
-    "src": "generated/orange-twins-rescue-photo-8.jpg"
-   },
-   {
-    "alt": "Happy, a smiling tabby rescue cat in a basket — one of the rescue's own adoptable cats",
-    "src": "generated/orange-twins-rescue-photo-9.jpg"
-   },
-   {
-    "alt": "Mouse, a tiny white-and-grey rescue kitten — one of the rescue's own foster kittens",
-    "src": "generated/orange-twins-rescue-photo-10.jpg"
-   },
-   {
-    "alt": "Apollo, an orange rescue cat — one of the rescue's own adoptable cats",
-    "src": "generated/orange-twins-rescue-photo-11.jpg"
-   }
+  "model3d": "dog",
+  "model3dTrade": "pets / animal rescue",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "How To Help",
+      "target": "services"
+    },
+    {
+      "label": "The Animals",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
   ],
-  "text": "Bimini & Tayce, Sasha, Doc, Sleepy, Happy, Mouse and Apollo — real faces from the rescue's own posts, healing in foster homes while they wait for their people.",
-  "title": "The Soft Landings."
- },
- "guarantee": null,
- "headline": "Second chances for the ones shelters overlook.",
- "hero": {
-  "background": {
-   "desktop": "generated/orange-twins-rescue-hero-ai.jpg",
-   "mobile": "generated/orange-twins-rescue-hero-ai-mobile.jpg",
-   "video": null,
-   "videoMobile": null
+  "navCta": {
+    "label": "Get In Touch",
+    "target": "schedule"
   },
-  "eyebrow": "Los Angeles, CA · 501(c)(3) Cat & Dog Rescue",
-  "headline": [
-   "Rescued, Healed,",
-   "*Home.*"
+  "phone": null,
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Seniors and special-needs animals first — the cases shelters flag as hardest to place",
+      "Medical care funded for the animals who arrive needing it most",
+      "Foster-based: animals heal in homes, not kennels",
+      "Adoptions matched carefully — application, interview and a virtual home check"
+    ],
+    "promisesTitle": "What you'll find",
+    "steps": [
+      {
+        "body": "In November 2020, Ariana Grande launched Orange Twins Rescue with twin brothers Brian and Scott Nicholson — her longtime choreographers and fellow animal people — building the rescue around the animals closest to their hearts: cats and dogs.",
+        "icon": "heart",
+        "title": "Founded By Animal People"
+      },
+      {
+        "body": "The rescue pulls cats and dogs from shelters and emergency situations and funds the medical care they need — including the seniors, strays and special-needs animals that shelters struggle to place.",
+        "icon": "shield-check",
+        "title": "The Hard Cases, On Purpose"
+      },
+      {
+        "body": "Animals recover in a network of Los Angeles foster homes — short-term fosters take kittens and medical dogs, with supplies provided — until the right adopter comes along.",
+        "icon": "home",
+        "title": "Healed In Homes"
+      }
+    ],
+    "text": "Orange Twins Rescue exists for the animals who get passed over: the 20-year-old senior, the cat recovering from surgery, the dog nobody claimed. Since 2020 the rescue has saved cats and dogs from shelters and emergencies across Los Angeles, funded their care, and matched them with homes through a careful, foster-first process.",
+    "title": [
+      "For The Ones",
+      "*Passed Over.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
   ],
-  "primaryCta": {
-   "label": "Meet The Animals",
-   "target": "services"
-  },
-  "scrollCue": "See How To Help",
-  "secondaryCta": {
-   "label": "Our Story",
-   "target": "process"
-  },
-  "stats": [
-   {
-    "label": "Founded In Los Angeles",
-    "value": "Nov ’20"
-   },
-   {
-    "label": "Nonprofit",
-    "value": "501(c)(3)"
-   },
-   {
-    "label": "Cat Adoption Fee, Full Vetting Included",
-    "value": "$150"
-   }
+  "services": [
+    {
+      "blurb": "Cats and dogs posted on Instagram and the website, matched through an application, an interview and a virtual home check. Every animal adopted is spayed/neutered, microchipped and vaccinated — cat fees include full vetting.",
+      "icon": "heart",
+      "image": "generated/orange-twins-rescue-photo-1.jpg",
+      "name": "Adopt",
+      "price": "$150–$200"
+    },
+    {
+      "blurb": "Short-term foster homes for kittens and medical dogs, backed by a full foster network — supplies provided, and fosters check in by email every 48 hours.",
+      "icon": "home",
+      "image": "generated/orange-twins-rescue-photo-2.jpg",
+      "name": "Foster"
+    },
+    {
+      "blurb": "Donations fund the medical care that gets shelter and emergency rescues healthy — surgeries, treatment and recovery for the animals who arrive needing it most.",
+      "icon": "gift",
+      "image": "generated/orange-twins-rescue-sweep-donate.jpg",
+      "name": "Donate"
+    },
+    {
+      "blurb": "Transport drivers, graphic designers and fundraising ambassadors keep the rescue moving. Apply through the volunteer form — an NDA is part of joining the team.",
+      "icon": "user-group",
+      "image": "generated/orange-twins-rescue-photo-4.jpg",
+      "name": "Volunteer"
+    },
+    {
+      "blurb": "Emergency pulls and funded vet care for cats and dogs in crisis — the medical cases other placements can't take are exactly where Orange Twins steps in.",
+      "icon": "shield-check",
+      "image": "generated/orange-twins-rescue-photo-5.jpg",
+      "name": "Rescue & Medical Care"
+    }
   ],
-  "subheadline": "Orange Twins Rescue saves cats and dogs from shelters and emergencies across Los Angeles — and funds the medical care that gets seniors and special-needs animals ready for a home of their own.",
-  "tagline": "Saving the ones who need saving most."
- },
- "hours": null,
- "lead": {
-  "askQuote": "WEBSITE DESIGNER/TECH NEEDED",
-  "askType": "direct",
-  "askerName": "Orange Twins Rescue",
-  "notes": "Volunteer-first ask — donate time / paid option stated; public email in post: orangetwinsrescue@gmail.com. Terms are Ju's call. Hunt log #106.",
-  "platform": "Facebook",
-  "postDate": "2026-06-03",
-  "sourcePostUrl": "https://www.facebook.com/reel/990238096697017/",
-  "tier": 1
- },
- "logo": {
-  "src": "generated/orange-twins-rescue-logo.png",
-  "alt": "Orange Twins Rescue"
- },
- "model3d": "dog",
- "model3dTrade": "pets / animal rescue",
- "nav": [
-  {
-   "label": "Home",
-   "target": "top"
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "How To Help",
+    "featuredLabel": "Start With The Form Below →",
+    "text": "Four ways in — adopt, foster, donate, volunteer — all of them ending the same way: an animal safe, healed and home.",
+    "title": "Pick Your Way In."
   },
-  {
-   "label": "How To Help",
-   "target": "services"
+  "slug": "orange-twins-rescue",
+  "social": {
+    "instagram": "https://www.instagram.com/orangetwinsrescue/"
   },
-  {
-   "label": "The Animals",
-   "target": "gallery"
+  "theme": {
+    "primary": "#F5A8C0",
+    "dark": "#262259"
   },
-  {
-   "label": "Our Story",
-   "target": "process"
+  "town": "Los Angeles, CA",
+  "trade": "Cat & Dog Rescue Nonprofit",
+  "vibe": "warm",
+  "colors": {
+    "primary": "#F5A8C0",
+    "accent": "#B9C3E6"
+  },
+  "map": {
+    "query": "Los Angeles, CA",
+    "zoom": 10
   }
- ],
- "navCta": {
-  "label": "Get In Touch",
-  "target": "schedule"
- },
- "phone": null,
- "process": {
-  "eyebrow": "Our Story",
-  "numbers": [],
-  "numbersTitle": null,
-  "promises": [
-   "Seniors and special-needs animals first — the cases shelters flag as hardest to place",
-   "Medical care funded for the animals who arrive needing it most",
-   "Foster-based: animals heal in homes, not kennels",
-   "Adoptions matched carefully — application, interview and a virtual home check"
-  ],
-  "promisesTitle": "What you'll find",
-  "steps": [
-   {
-    "body": "In November 2020, Ariana Grande launched Orange Twins Rescue with twin brothers Brian and Scott Nicholson — her longtime choreographers and fellow animal people — building the rescue around the animals closest to their hearts: cats and dogs.",
-    "icon": "heart",
-    "title": "Founded By Animal People"
-   },
-   {
-    "body": "The rescue pulls cats and dogs from shelters and emergency situations and funds the medical care they need — including the seniors, strays and special-needs animals that shelters struggle to place.",
-    "icon": "shield-check",
-    "title": "The Hard Cases, On Purpose"
-   },
-   {
-    "body": "Animals recover in a network of Los Angeles foster homes — short-term fosters take kittens and medical dogs, with supplies provided — until the right adopter comes along.",
-    "icon": "home",
-    "title": "Healed In Homes"
-   }
-  ],
-  "text": "Orange Twins Rescue exists for the animals who get passed over: the 20-year-old senior, the cat recovering from surgery, the dog nobody claimed. Since 2020 the rescue has saved cats and dogs from shelters and emergencies across Los Angeles, funded their care, and matched them with homes through a careful, foster-first process.",
-  "title": [
-   "For The Ones",
-   "*Passed Over.*"
-  ]
- },
- "rating": null,
- "reviewCount": null,
- "reviews": [],
- "reviewsSection": {
-  "badge": null,
-  "button": null,
-  "text": null,
-  "title": null
- },
- "reviewsSource": null,
- "sections": [
-  "hero",
-  "ctaBand",
-  "services",
-  "gallery",
-  "process",
-  "booking"
- ],
- "services": [
-  {
-   "blurb": "Cats and dogs posted on Instagram and the website, matched through an application, an interview and a virtual home check. Every animal adopted is spayed/neutered, microchipped and vaccinated — cat fees include full vetting.",
-   "icon": "heart",
-   "image": "generated/orange-twins-rescue-photo-1.jpg",
-   "name": "Adopt",
-   "price": "$150–$200"
-  },
-  {
-   "blurb": "Short-term foster homes for kittens and medical dogs, backed by a full foster network — supplies provided, and fosters check in by email every 48 hours.",
-   "icon": "home",
-   "image": "generated/orange-twins-rescue-photo-2.jpg",
-   "name": "Foster"
-  },
-  {
-   "blurb": "Donations fund the medical care that gets shelter and emergency rescues healthy — surgeries, treatment and recovery for the animals who arrive needing it most.",
-   "icon": "gift",
-   "image": "generated/orange-twins-rescue-photo-3.jpg",
-   "name": "Donate"
-  },
-  {
-   "blurb": "Transport drivers, graphic designers and fundraising ambassadors keep the rescue moving. Apply through the volunteer form — an NDA is part of joining the team.",
-   "icon": "user-group",
-   "image": "generated/orange-twins-rescue-photo-4.jpg",
-   "name": "Volunteer"
-  },
-  {
-   "blurb": "Emergency pulls and funded vet care for cats and dogs in crisis — the medical cases other placements can't take are exactly where Orange Twins steps in.",
-   "icon": "shield-check",
-   "image": "generated/orange-twins-rescue-photo-5.jpg",
-   "name": "Rescue & Medical Care"
-  }
- ],
- "servicesSection": {
-  "button": null,
-  "eyebrow": "How To Help",
-  "featuredLabel": "Start With The Form Below →",
-  "text": "Four ways in — adopt, foster, donate, volunteer — all of them ending the same way: an animal safe, healed and home.",
-  "title": "Pick Your Way In."
- },
- "slug": "orange-twins-rescue",
- "social": {
-  "instagram": "https://www.instagram.com/orangetwinsrescue/"
- },
- "theme": {
-  "primary": "#F5A8C0",
-  "dark": "#262259"
- },
- "town": "Los Angeles, CA",
- "trade": "Cat & Dog Rescue Nonprofit",
- "vibe": "warm",
- "colors": {
-  "primary": "#F5A8C0",
-  "accent": "#B9C3E6"
- },
- "map": {
-  "query": "Los Angeles, CA",
-  "zoom": 10
- }
 }
