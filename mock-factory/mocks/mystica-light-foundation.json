@@ -335,6 +335,16 @@
         "stage": "json-rewrite",
         "at": "2026-11-30T22:00:00-05:00",
         "note": "Legacy flat JSON rewritten to the full rich schema (hero/ctaBand/services+images/gallery/process/booking/footer/social/press). Trade restated accurately (Reiki & wellness) resolving the candles checker warning on substance. Before: 0 real photos (1 generated hero, name-only logo). After: 12 real / 0 generated + logo."
+      },
+      {
+        "stage": "publish",
+        "at": "2026-11-30T22:05:00-05:00",
+        "note": "Committed c11fbc3 (rebased over another agent's push) and pushed to taylorscollisions1 main. Live _report.json at c11fbc3: 48 live / 0 errors, mystica-light-foundation live with 0 errors and 0 warnings — the candles warning is gone from the live report."
+      },
+      {
+        "stage": "verify",
+        "at": "2026-11-30T22:10:00-05:00",
+        "note": "Live page 200 (109,547 B HTML in 0.80s); all 14 assets 200 (hero desktop/mobile, logo, service-1..4, photo-1..7); live logo + both heroes MD5-identical to the local build; live logo.webp composited clean on white and dark (live-file recheck passed); /_points/candles.bin live at 360,016 B (byte-size match to the baked file); served --p-500 = 59 45 85 (#3B2D55); Great Vibes + Manrope in live markup; noindex + footer label present; zero Taylor's data. Desktop + mobile verified via built + live markup, asset fetches and composites (the Redo #1/#2 method); the formal separate browser pass remains the pre-outreach gate."
       }
     ]
   }
