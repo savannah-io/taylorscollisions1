@@ -319,6 +319,14 @@
    {
     "stage": "JSON written (rich Eclipse schema)",
     "at": "2026-11-30T23:59-05:00"
+   },
+   {
+    "stage": "publish (taylorscollisions1 commit 59176ef, SSH push; only this slug's files staged)",
+    "at": "2026-12-01T00:02-05:00"
+   },
+   {
+    "stage": "verify live (_report.json at 59176ef — slug live, 0 errors, 1 expected gift-box loose-match warning; page 118,228 B, 0.81s; all 13 assets 200; live logo.webp composited clean on white/dark/mid/site purple; footer label exact, noindex, fonts, gift-box points preload present, 0 Taylor's data)",
+    "at": "2026-12-01T00:04-05:00"
    }
   ],
   "fieldGaps": [
