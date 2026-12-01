@@ -29,17 +29,33 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS FIX (Nov 30, 2026): GENERATED WORDMARK REMOVED — it did not match their real logo (real: mixed-weight white caps + needle/pink thread on navy-slate; mock's was all-bold grotesque + terracotta needle). Logo set null; nav is text wordmark. Palette replaced with their real sampled navy-slate; terracotta withdrawn."
+      },
+      {
+        "at": "2026-11-30T22:13-05:00 → 22:15-05:00",
+        "stage": "REDO #8 research (Ju's Nov 30, 2026 redo order — real IG-matched images + logo): Instagram @d_artillery313 re-read via connector (19 posts); thumbnails pulled per post via zeitgeist and viewed. FOUND: their real lockup printed on their own RFP graphic (post DfkelKHTNhd — the ask post itself) and on their storefront glass; 8 usable real photos (graduation, hands at machine, finished garments, patchwork apron, community session, cutting table, storefront, maker crate) on top of the 2 already pulled from dartillery.org."
+      },
+      {
+        "at": "2026-11-30T22:15-05:00 → 22:18-05:00",
+        "stage": "REDO #8 assets: real lockup extracted from the RFP graphic and hand-matted locally (distance-from-ground alpha + un-premultiply + edge-darkening pass); QA gate — composites on white / dark navy-slate / mid periwinkle / cream + 5x needle-junction zoom: clean, needle + pink thread intact, spelling D'ARTILLERY verified letter-by-letter. Hero replaced: wide cover-crop of their OWN photo-1 (JUKI machine + hands + fabric, subject right, no face) — generated hero retired. Photos 3-10 prepped from their Instagram posts (see verify.md FOUND lines). Generated stills gen-1..4 retired/deleted — the page now ships 0 generated images."
+      },
+      {
+        "at": "2026-11-30T22:18-05:00",
+        "stage": "REDO #8 mobile defect reproduced + diagnosed (headless Chromium, 390x844 @2x, live site): featured card title/price overlap CONFIRMED on mobile only (28px vertical overlap; desktop clean). Cause: template renders the photo-card price in an absolutely-positioned header that reserves no layout space; this card's content stack (2-line featured title + 201-char blurb + CTA) fills the 340px mobile card, so the title's first line rises into the price band. Data-level fix applied: featured blurb tightened 201 -> 145 chars, every fact kept (12-week, earn-and-learn, production/alteration/upcycling, job-or-business, sliding scale). Template fragility documented in verify.md for a parent decision — template NOT changed."
+      },
+      {
+        "at": "2026-11-30T22:19-05:00",
+        "stage": "REDO #8 JSON written (logo restored as their real extracted lockup; all 6 services + 5 gallery images now their real photos; fieldGaps logo entry resolved)"
       }
     ],
     "builtFrom": "Lead #54 (hunt log): Instagram Nov 10, 2026 — D Artillery (@d_artillery313), Metro Detroit, MI: 'We're seeking a designer or studio that understands social impact, retail, and brand storytelling and can help us strengthen our brand, website, and marketing.' URGENT — RFP deadline Nov 30, 2026 (today); contact was RFP via dartillery.org/rfp, not DM. Facts verified from dartillery.org/about (mission, founder Gracie Xavier, founded 2023, address 9528 Joseph Campau Ave, Hamtramck, MI 48212, phone (313) 502-5460, hours Mon–Thu 10–3 / Sat 10–12, impact infographic: 13 sewing classes, 150 students, 30 local vendors, 7 events, 800 attendees, 6 team members, 10 Earn & Learn participants, 11 small businesses expanded), their site structured data (contactus@dartillery.org), and foundation profiles (12-week Earn & Learn sewing course in production/alteration/upcycling, sliding scale; beginning & advanced sewing classes; ESL classes; retail shop where graduates sell aprons, pillowcases and bags; women-only space in Banglatown/Hamtramck).",
     "fieldGaps": [
       "prices: none published for classes or production — the Earn & Learn course is offered on a sliding scale (stated as such, no figures invented); services carry no prices.",
       "hours: as published on their own site (Mon–Thu 10:00–15:00, Sat 10:00–12:00); Friday and Sunday are not listed on their site and are not claimed here.",
-      "logo: no clean standalone logo file pullable from their site/socials. A typography wordmark was created — bold grotesque caps in cream with a bright terracotta needle-and-thread motif — hand-matted locally per the Round 2 recipe and QA'd on white, dark and cream: no box, halo or fringe; needle intact; spelling verified (D'ARTILLERY). On a pure-white surface the cream lettering is low-contrast by design (their warm palette); it reads fully on the site's dark/warm surfaces and the factory picks the surface variant.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally per the recipe; recorded as a gap, not skipped silently.",
       "motion: no video/GIF element this run — still-image version shipped per step 6, gap recorded.",
       "rating / reviewCount / reviews: none verified — hidden (no invented reviews).",
-      "CAVEAT: the ask's RFP deadline is Nov 30, 2026 — today. The mock is built and published; whether/how to respond to the RFP is Ju's call. Nothing sent to anyone."
+      "CAVEAT: the ask's RFP deadline is Nov 30, 2026 — today. The mock is built and published; whether/how to respond to the RFP is Ju's call. Nothing sent to anyone.",
+      "logo: RESOLVED in Redo #8 (Dec 1, 2026) — their REAL lockup (mixed-weight caps, needle-as-I with bright pink thread) extracted from their own RFP graphic on Instagram (post DfkelKHTNhd, the Nov 10, 2026 ask post itself) and hand-matted locally; QA gate passed on white/dark/mid-tone/cream + needle-junction zoom. The same lockup is on their storefront glass (photo-9). No created logo anywhere on the page."
     ],
     "fonts": {
       "identified": "Their real logo: all-caps neo-grotesque wordmark, mixed weight (D' and LLERY light, ART extra-bold), the I replaced by a needle with bright pink thread; white on navy-slate. Their site/social headlines are clean modern sans caps.",
@@ -48,7 +64,7 @@
         "body": "Manrope",
         "accent": "Newsreader"
       },
-      "why": "Bricolage Grotesque kept — it is the library's characterful grotesk and matches their grotesque caps wordmark family (the factory sets one weight; the mixed-weight detail and needle motif lived in the removed logo image). Palette correction does not change the font match."
+      "why": "Bricolage Grotesque kept — it is the library's characterful grotesk and matches their grotesque caps wordmark family (the factory sets one weight; the mixed-weight detail and needle motif live in the shipped logo image — their real lockup, extracted in Redo #8). Palette correction does not change the font match."
     },
     "colors": {
       "primary": "#6177B1",
@@ -125,24 +141,24 @@
     "eyebrow": "D'Artillery — Hamtramck",
     "images": [
       {
-        "alt": "The D'Artillery workshop — cutting tables stacked with rust, mustard and denim fabrics under tall windows",
-        "src": "generated/d-artillery-hero.webp"
-      },
-      {
         "alt": "At the machine in the D'Artillery workshop — their own photo from dartillery.org",
         "src": "generated/d-artillery-photo-1.jpg"
       },
       {
-        "alt": "Handmade garments and a floral purse on the shop wall — their own photo from dartillery.org",
-        "src": "generated/d-artillery-photo-2.jpg"
+        "alt": "Cutting pattern pieces at the green cutting table during a sewing class — their own photo from their Instagram",
+        "src": "generated/d-artillery-photo-8.jpg"
       },
       {
-        "alt": "Hands guiding patterned fabric under an industrial sewing machine needle",
-        "src": "generated/d-artillery-gen-1.jpg"
+        "alt": "The D'Artillery storefront at 9528 Joseph Campau in Hamtramck — their own photo from their Instagram",
+        "src": "generated/d-artillery-photo-9.jpg"
       },
       {
-        "alt": "Patchwork pillows, tote bags and aprons made in the studio, on the shop shelves",
-        "src": "generated/d-artillery-gen-3.jpg"
+        "alt": "Earn & Learn graduates with their certificates in the studio — their own photo from their Instagram",
+        "src": "generated/d-artillery-photo-3.jpg"
+      },
+      {
+        "alt": "The D'Artillery holiday maker crate, filled with handmade goods from seven Michigan makers — their own photo from their Instagram",
+        "src": "generated/d-artillery-photo-10.jpg"
       }
     ],
     "text": "Inside the studio on Joseph Campau — machines humming, fabric on every table, and a shop shelf of pieces made by the women who learned here.",
@@ -199,7 +215,10 @@
     "sourcePostUrl": "https://www.instagram.com/p/DfkelKHTNhd/",
     "tier": 1
   },
-  "logo": null,
+  "logo": {
+    "src": "generated/d-artillery-logo.png",
+    "alt": "D'Artillery"
+  },
   "model3d": "sewing-machine",
   "model3dTrade": "tailor / sewing",
   "nav": [
@@ -279,22 +298,22 @@
   ],
   "services": [
     {
-      "blurb": "The 12-week earn-and-learn sewing course: training in production, alteration and upcycling of clothing, geared to women who want a job or a business of their own. Offered on a sliding scale.",
+      "blurb": "The 12-week earn-and-learn course in production, alteration and upcycling — for women building a job or a business of their own. Sliding scale.",
       "icon": "sparkles",
-      "image": "generated/d-artillery-gen-1.jpg",
+      "image": "generated/d-artillery-photo-3.jpg",
       "name": "Earn & Learn Sewing Course",
       "price": "Sliding scale"
     },
     {
       "blurb": "Beginning and advanced sewing classes for women learning for work — or for the joy of it — taught in a women-centered studio.",
       "icon": "paint-brush",
-      "image": "generated/d-artillery-gen-2.jpg",
+      "image": "generated/d-artillery-photo-4.jpg",
       "name": "Sewing Classes"
     },
     {
       "blurb": "Local small-batch production, made in-house in Detroit: ethical manufacturing services for independent designers and brands, sewn by trained hands.",
       "icon": "building",
-      "image": "generated/d-artillery-photo-1.jpg",
+      "image": "generated/d-artillery-photo-5.jpg",
       "name": "Small-Batch Manufacturing"
     },
     {
@@ -306,13 +325,13 @@
     {
       "blurb": "Deadstock fabrics and donated clothes, saved from landfill and upcycled into unique, wearable pieces — planet-conscious by practice, not by slogan.",
       "icon": "sun",
-      "image": "generated/d-artillery-gen-4.jpg",
+      "image": "generated/d-artillery-photo-6.jpg",
       "name": "Upcycling & Sustainable Making"
     },
     {
       "blurb": "English as a Second Language classes serving the multicultural neighborhood — part of the support that helps students grow, succeed and build better futures.",
       "icon": "user-group",
-      "image": "generated/d-artillery-gen-3.jpg",
+      "image": "generated/d-artillery-photo-7.jpg",
       "name": "ESL Classes & Community Support"
     }
   ],
