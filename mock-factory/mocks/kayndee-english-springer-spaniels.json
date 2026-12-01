@@ -25,6 +25,10 @@
       {
         "at": "2026-12-01T10:36-05:00",
         "stage": "logo CREATED under the amended three-step order (real logo unusable — personal portrait watercolour, 200 px): olive double-ring badge, gold outer ring, laurel, liver/white Springer in show stance, no text in artwork; generated on black, hue-shifted from emerald to her olive register (ring sample (10,87,47) -> (50,87,16)), hand-matted (flood-key + feathered alpha), RGBA PNG. QA gate PASSED: white/navy/mid-tone/cream composites clean, junction zoom crisp, legible at 64 px. JSON: logo set with withName=true (badge + name in DM Serif Display), hero.background.mobile pointed at the new mobile composition, fieldGaps logo entry rewritten as the created-logo record."
+      },
+      {
+        "at": "2026-12-01T10:53-05:00",
+        "stage": "LOGO/NAV FIX per Ju's direction (he reviewed the live page by screenshot): badge replaced with a created typographic wordmark lockup ('KaynDee' big in DM Serif Display + gold rule + 'ENGLISH SPRINGER SPANIELS' letterspaced beneath, PIL-typeset, QA gate passed); logo.withName set false so the nav carries only the compact lockup (no full-name text, no icon collision at 390 px); hero subheadline shortened from the 5-line paragraph to one sentence — the grooming-DVD media series and AKC hunt test judge facts remain covered in the about and services sections"
       }
     ],
     "builtFrom": [
@@ -38,7 +42,7 @@
       "source": "Sampled from the business's own published branding: kayndee.com's stylesheet builds the whole site on olive-green ridge borders and navy menu buttons over white, in Georgia serif — the mock's palette is that olive deepened to a readable kennel green (#5A6238) over a deep hunter-green near-black (#232B1E), with the navy carried in imagery (grooming backdrop, show tents). Deliberately distinct from Misfit Homestead's sage #667C4A/#2E3B22 (different hue family — yellow-olive vs grey-sage — and a different trade register: show kennel vs farm rescue)."
     },
     "fieldGaps": [
-      "logo: CREATED because the real logo is unusable — created-because-real-logo-unusable (Dec 1 upgrade, main line, under Ju's amended three-step order of Dec 1, 9:14 AM). Step 1 FOUND: her real logo (kayndee.com images/menu-top.png, alt 'KayNDeeLogo') is a 200x246 px watercolour containing Deborah's personal portrait likeness — a personal-likeness asset that cannot ship, and too low-resolution to matte. Step 2 (recreate the real logo) is barred for the same reason: the artwork IS the portrait. Step 3 CREATE: a new badge was created to fit — a liver/white English Springer Spaniel in show stance inside an olive double-ring badge with a thin gold outer ring and laurel sprigs, matched to her brand palette (olive #5A6238 / deep green #232B1E sampled from kayndee.com's CSS) and her trade (Springer breeder/show kennel). No text inside the artwork; nav = badge + business name in the matched DM Serif Display (withName), carrying her serif-cap lettering register. Full logo QA gate PASSED Dec 1: composites on white/navy/mid-tone/cream clean (no box, halo or fringe), junction zoom crisp, dog legible at 64 px nav size on light and dark. If Deb supplies a clean lettering-only version of her real mark, swap it in before any send.",
+      "logo: CREATED WORDMARK per Ju's direction (Dec 1, 2026, after his review of the live page) — supersedes the olive badge created earlier the same day. Her real logo remains unusable: kayndee.com images/menu-top.png is a 200x246 px watercolour containing Deborah's personal portrait likeness (a personal-likeness asset that cannot ship), and step 2 (recreate the real logo) is barred for the same reason — the artwork IS the portrait. The shipped logo is a typographic wordmark lockup typeset precisely in PIL (no generated-image text): 'KaynDee' large in DM Serif Display (the mock's display face, her serif-cap register) in deep green #232B1E, a thin antique-gold rule #B08D3E as the single accent, and 'ENGLISH SPRINGER SPANIELS' in letterspaced Open Sans 600 caps in olive #5A6238 beneath, tracking stretched to the exact width of the name. Transparent PNG 1194x400. Nav = logo ONLY (withName false — the name is inside the artwork, the standing exception): at the 30 px mobile nav height the lockup is ~90 px wide, inside the header's 58vw cap with no collision against the call/menu icons (the failure Ju screenshotted with the old full-name text nav). Full logo QA gate PASSED Dec 1: composites on white/navy/mid-tone/cream clean (no box, halo or fringe), junction zoom crisp, both lines legible at 40 px tall and the name unmistakable at the 30 px nav height; on dark surfaces the template renders the lockup's alpha shape as a one-colour white mark (luma logic), verified in QA renders. If Deb supplies a clean lettering-only version of her real mark, swap it in before any send.",
       "address: 916 East Market Street, York, PA 17403 is the business's own published directions address (Best In Show Grooming Shop). Her pet-salon page notes that grooming shop closed/retired in 2011; the address remains the only street address the business publishes and is used for the map/visit card with her own 'always call before you come' instruction carried on the page. Confirm the current visit address with Deb before any send.",
       "hours: no storefront clock hours are published. The structured hours rows are her two published call windows — DVD orders Tue–Sat 3:00–7:00 PM EST on (717) 848-5541, and general calls evenings 7:00–9:00 PM EST on (717) 683-9601 — plus her published 'visits by appointment / always call first' rule. Each row is a real published fact, not an invented schedule.",
       "photos: her site's real photos are 200–344 px web images from the 2000s–2010s (too low-resolution to ship at factory sizes, and the strongest one is a personal portrait with her dogs — never a mock asset). Per the Dec 1 ruleset, low-res/bland real photos rank last: all imagery on this mock is AI-GENERATED hyper-realistic concept imagery, realism-inspected, and the gallery copy discloses that on the page. Her real champion photos (Connor, TinTin, Kiera) drop in on the live site.",
@@ -201,7 +205,7 @@
         "value": "3"
       }
     ],
-    "subheadline": "KaynDee is Deborah Kirk's York, PA kennel: champion English Springer Spaniels, the Best English Springer Spaniel Media Series of grooming DVDs, and a licensed AKC hunt test judge behind the Susquehanna Valley club's field program.",
+    "subheadline": "Deborah Kirk's York, PA kennel — champion English Springer Spaniels, bred and shown for over 50 years.",
     "tagline": "Over 50 years of continued excellence — from Westminster Best of Breed to the hunting field."
   },
   "hours": [
@@ -232,7 +236,7 @@
   "logo": {
     "src": "generated/kayndee-english-springer-spaniels-logo.png",
     "alt": "KaynDee English Springer Spaniels",
-    "withName": true
+    "withName": false
   },
   "map": {
     "query": "916 East Market Street, York, PA 17403",
