@@ -17,6 +17,18 @@
    {
     "at": "2026-12-01T02:00-05:00",
     "stage": "JSON written (rich Eclipse schema)"
+   },
+   {
+    "at": "2026-12-01T02:05-05:00",
+    "stage": "validate + local build (mocks:check clean for this slug — 2 documented warnings: UK phone shown as written, teddy-bear trade-match warning with justification recorded; npm run mock --local built out/oshays-brain-domains/: footer label exact, noindex, Fredoka/Nunito/Pacifico fonts, phone + email present, zero Taylor's Collision data — every 'Taylor' hit is the founders' son; processed logo.webp composited clean on white and dark)"
+   },
+   {
+    "at": "2026-12-01T02:07-05:00",
+    "stage": "publish (taylorscollisions1 commit edef418, SSH push; only this slug's JSON + hero + logo + 4 stills staged)"
+   },
+   {
+    "at": "2026-12-01T02:10-05:00",
+    "stage": "verify live (_report.json at edef418 — slug live, 0 errors; page HTTP 200, 123,083 B, content identical to local build apart from JS chunk hashes, 0.74s fetch; footer label exact, noindex, fonts live; all 11 asset URLs 200; teddy-bear points file 200 (360 KB); total page weight incl. points ≈995 KB; LIVE logo.webp fetched and composited on white and dark — clean, no box/halo/fringe, lettering intact)"
    }
   ],
   "builtFrom": [
