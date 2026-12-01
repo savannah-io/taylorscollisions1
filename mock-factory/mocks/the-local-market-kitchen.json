@@ -37,6 +37,10 @@
       {
         "at": "2026-11-30T20:20-05:00",
         "stage": "JU ORDERS AUDIT (Nov 30, 2026): already compliant — palette explicit in JSON from their site, logo is their OWN production logo file (real), withName kept, fonts Montserrat/Jost/Newsreader matched to their site (Raleway/Kameron). No change needed."
+      },
+      {
+        "stage": "DEC 1 UPGRADE (Dec 1, 2026 — pulled forward by Ju's direct order, 8:48 AM): NEW generated hyper-real hero pair (desktop 1920×1080 + mobile 1200×1500, first-generation realism PASS, 0 regenerations) — produce crates piled high (tomatoes on the vine, corn, peaches, peppers, greens) + glass bakery/deli case (croissants, sandwiches, quiches), subject right and LARGE, clean left third; render-size check from built files with the locked gradient composited: desktop 1440×640 ≈62% width × ~100% height, 1440×900 ≈65% × ~95%, mobile 390×620 ≈100% × ~85%, 390×760 ≈100% × ~80% — reads as a food market in one second in every slot. Old hero was their real storefront photo (a building exterior — did not sell the food; also 959×960 upscaled) → moved to gallery as image 8 (kept-real). FULL IMAGE AUDIT: hero replaced-generated; services 6 = 4 kept-real (espresso photo-7, bakery photo-6, BLT photo-1, clam roll photo-2) + 2 kept-generated (drinks gen-1, catering gen-2 — both re-inspected, photorealistic); gallery 8 = 7 kept-real + storefront added. Image instances 14 → 15. MAP added: {query: '604 Central Avenue, Ship Bottom, NJ 08008', zoom: 16} (field was missing). HOURS structured: string → 2 rows (Mon–Sat 7–5, Sun 7–4) + announcement.hours 'Mon–Sat 7–5 · Sun 7–4' (was null). FONTS dec1Checks recorded: both PASS (Montserrat/Jost/Newsreader vs their Raleway/Kameron). Logo/nav/colors/model3d(shopping-cart)/particles unchanged — already compliant. Canva finish: connector cannot upload local files (standing gap) — heroes finished locally per recipe.",
+        "at": "2026-12-01T08:52-05:00 → 09:05-05:00"
       }
     ],
     "navName": {
@@ -48,14 +52,18 @@
     "fieldGaps": [
       "Prices: their menus are published as separate pages/images, not price lists in the homepage copy — services show no prices rather than inventing any.",
       "Rating/reviews: not verified from a citable source during this build — left null and the section hidden (no invented reviews).",
-      "Hero resolution: their storefront photo's true original is 959×960 — the factory upscales it for the desktop hero; it is their real building and sign, kept for authenticity.",
       "Canva finish step: the Canva connector cannot upload local files and its create-design call takes no asset input, so the Canva finish could not run; assets were generated/finished locally per the recipe and the finished hero is saved in the lead's canva/ folder.",
-      "Instagram post thumbnails could not be pulled this run (thumbnail service returned no data) — all real photography came from their own website instead, which is their professional shoot."
+      "Instagram post thumbnails could not be pulled this run (thumbnail service returned no data) — all real photography came from their own website instead, which is their professional shoot.",
+      "Dec 1 upgrade hero: the hero is a generated hyper-realistic illustrative market scene (produce crates + bakery/deli case) — it is NOT a photograph of their actual interior and is never presented as one; their real storefront photo moved to the gallery. The previous 'hero resolution' gap (959×960 storefront photo upscaled) is retired by this replacement."
     ],
     "fonts": {
       "chosen": "display Montserrat (closest sturdy geometric sans in the factory library to Raleway), body Jost (geometric sans in the Raleway family feel), accent Newsreader (warm serif italic for the Kameron-style accents)",
       "identified": "Their Squarespace site sets headings in Raleway with Kameron serif accents; the logo's wordmark is a rounded geometric sans ('Market & Kitchen') under chunky hand-drawn block caps ('THE LOCAL') — the hand-drawn character is carried by the logo image itself.",
-      "note": "Fonts set explicitly in the JSON per Role 1.5; the factory library holds neither Raleway nor Kameron."
+      "note": "Fonts set explicitly in the JSON per Role 1.5; the factory library holds neither Raleway nor Kameron.",
+      "dec1Checks": {
+        "correct": "PASS — verified against their actual branding: their Squarespace site sets headings in Raleway with Kameron serif accents; Montserrat (display) is the closest factory-library match to Raleway's sturdy geometric sans, Jost (body) carries the same geometric-sans family feel, Newsreader (accent) covers the Kameron-style warm serif italic. The seal logo's hand-drawn block caps are carried by their real logo artwork itself.",
+        "readable": "PASS — Montserrat / Jost / Newsreader are clean, highly legible Google Fonts; no script or hard-to-read display face appears in page text anywhere; script/hand lettering lives only inside the business's real logo artwork."
+      }
     },
     "colors": {
       "primary": "#D95336",
@@ -71,7 +79,16 @@
   "phone": "(609) 342-0061",
   "email": "info@localmarketlbi.com",
   "address": "604 Central Avenue, Ship Bottom, NJ 08008",
-  "hours": "Mon–Sat 7:00 AM – 5:00 PM · Sun 7:00 AM – 4:00 PM",
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "7:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "7:00 AM – 4:00 PM"
+    }
+  ],
   "rating": null,
   "reviewCount": null,
   "reviews": [],
@@ -101,7 +118,7 @@
   "model3dTrade": "retail/grocery — specialty market & kitchen",
   "about": "The Local Market & Kitchen is Ship Bottom's one-stop market on Central Avenue, Long Beach Island — specialty drinks, grab-and-go items, gourmet prepared foods, a fully stocked bakery and extraordinary coffee drinks under one white-shingled roof. Locally sourced × crafted with love, and open seven days a week, all year long.",
   "announcement": {
-    "hours": null,
+    "hours": "Mon–Sat 7–5 · Sun 7–4",
     "mobilePill": "Open 7 Days",
     "showAddress": true
   },
@@ -130,8 +147,8 @@
   "ctaText": "Ask About Catering",
   "hero": {
     "background": {
-      "desktop": "generated/the-local-market-kitchen-hero.jpg",
-      "mobile": "generated/the-local-market-kitchen-hero.jpg",
+      "desktop": "generated/the-local-market-kitchen-hero-dec1.jpg",
+      "mobile": "generated/the-local-market-kitchen-hero-dec1-mobile.jpg",
       "video": null,
       "videoMobile": null
     },
@@ -223,7 +240,7 @@
   "gallery": {
     "eyebrow": "The Local Market & Kitchen",
     "title": "From The Counter.",
-    "text": "Their own kitchen, shot by their own team — the BLT, the clam roll, the bakery case and the espresso bar, exactly as it comes off the counter.",
+    "text": "Their own kitchen, shot by their own team — the BLT, the clam roll, the bakery case and the espresso bar, exactly as it comes off the counter — and the market itself under its wooden seal sign on Central Avenue.",
     "images": [
       {
         "alt": "Fried green tomato BLT at The Local Market & Kitchen",
@@ -252,6 +269,10 @@
       {
         "alt": "Steaming milk at the espresso bar",
         "src": "generated/the-local-market-kitchen-photo-7.jpg"
+      },
+      {
+        "alt": "The Local Market & Kitchen storefront on Central Avenue, Ship Bottom",
+        "src": "generated/the-local-market-kitchen-hero.jpg"
       }
     ]
   },
@@ -352,5 +373,9 @@
     "postDate": "2026-11-06",
     "sourcePostUrl": "https://www.instagram.com/p/DfZ5g-rqcvf/",
     "tier": 1
+  },
+  "map": {
+    "query": "604 Central Avenue, Ship Bottom, NJ 08008",
+    "zoom": 16
   }
 }
