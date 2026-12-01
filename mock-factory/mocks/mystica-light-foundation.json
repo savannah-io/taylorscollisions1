@@ -22,12 +22,29 @@
     "src": "generated/mystica-light-foundation-logo.png",
     "alt": "Mystica Light Foundation"
   },
+  "map": {
+    "query": "Slatington, PA",
+    "zoom": 12
+  },
   "model3d": "candles",
   "model3dTrade": "nonprofit — candles, crystals, calm & wellness gatherings",
   "phone": null,
   "email": null,
   "address": "Based in Slatington, PA — events across the Lehigh Valley",
-  "hours": "Event-based — Crystal Bingo & community gatherings monthly",
+  "hours": [
+    {
+      "days": "Crystal Bingo — Winter Series",
+      "time": "Jan 14 · Feb 11 · Mar 11"
+    },
+    {
+      "days": "Reiki Support Sessions",
+      "time": "Free — by request"
+    },
+    {
+      "days": "Community Gatherings",
+      "time": "Monthly · Lehigh Valley"
+    }
+  ],
   "rating": null,
   "reviewCount": null,
   "reviews": [],
@@ -73,7 +90,7 @@
     "scrollCue": "See What We Do"
   },
   "announcement": {
-    "hours": null,
+    "hours": "Event-based · Crystal Bingo winter series: Jan 14, Feb 11 & Mar 11",
     "mobilePill": "Winter Wonderland Crystal Bingo — Jan 14 · Sun Inn, Bethlehem",
     "showAddress": true
   },
@@ -301,23 +318,24 @@
       "PHONE: the foundation publishes no phone number of its own. The number on the @mysticabytiffanyjane Instagram business profile (+1 484-265-1229) belongs to her New Earth Essentials LLC shop listing — not published here as the foundation's phone.",
       "EMAIL: same — NewEarthEssentialsLLC@gmail.com is her LLC's published email, not a foundation address; the foundation publishes none. Contact runs through the demo form + socials.",
       "ADDRESS: IRS listing is a c/o mailing address (633 W Church St, Slatington, PA) — not a public venue, so no street address is published; the mock uses the Logan-style descriptive line 'Based in Slatington, PA — events across the Lehigh Valley'. Events are held at the Tavern at the Sun Inn, Bethlehem (their venue partner, named in copy, not as the foundation's address).",
-      "HOURS: event-based nonprofit; descriptive line used. Their announced winter Crystal Bingo series (Jan 14 / Feb 11 / Mar 11, Tavern at the Sun Inn) is carried in the announcement pill and services copy.",
       "3D MODEL (candles warning RESOLVED in REDO #3): candles kept, deliberately. Candles are literally part of the foundation's world — candlelight sound-bath sessions are a signature Mystica offering (her Apr 24, 2026 post: the 6PM candlelight session sold out), candles are a listed prize category on her own Crystal & Plant Bingo poster, and the foundation's name and theme is LIGHT. The candles stockpile entry's match keywords include wellness/spa/aromatherapy; the mock's trade now states the foundation's actual work — 'free Reiki & wellness support' — so the checker fit is genuine, not cosmetic. No lotus/sunrise/heart figure exists in the library; the alternatives (light-bulb = electrician, flower-bouquet = florist, gift-box = retail) read as other trades.",
       "OUTREACH CAVEAT (unchanged): the ask was VOLUNTEER-ONLY ('do I know anyone willing to volunteer to help me with this?') — affects outreach terms (Ju's call), not this redo.",
-      "GENERATED IMAGERY (Dec 1, 2026, Ju's direction): the hero (desktop + mobile) and the Reiki + sound-bath service images are AI-GENERATED hyper-realistic illustrations of the foundation's world (candlelit sound-bath/Reiki scenes in their plum palette), generated because Ju asked for hyper-realistic AI imagery that sells the services over the previous graphic/flat slots. They are illustrative scenes, NOT photographs of the foundation's actual venue or people — no real person's likeness is depicted and no face is in focus. All four passed the realism inspection on first generation (no waxy/melted/garbled tells). Her real photos remain in the bingo + retail service slots and throughout the gallery. CANVA: the generated assets ship without the Canva finishing step — the Canva connector cannot process local files (documented connector gap, same as every other redo); local PIL prep (resize/crop, JPG q84) was applied instead."
+      "GENERATED IMAGERY (Dec 1, 2026, Ju's direction): the hero (desktop + mobile) and the Reiki + sound-bath service images are AI-GENERATED hyper-realistic illustrations of the foundation's world (candlelit sound-bath/Reiki scenes in their plum palette), generated because Ju asked for hyper-realistic AI imagery that sells the services over the previous graphic/flat slots. They are illustrative scenes, NOT photographs of the foundation's actual venue or people — no real person's likeness is depicted and no face is in focus. All four passed the realism inspection on first generation (no waxy/melted/garbled tells). Her real photos remain in the bingo + retail service slots and throughout the gallery. CANVA: the generated assets ship without the Canva finishing step — the Canva connector cannot process local files (documented connector gap, same as every other redo); local PIL prep (resize/crop, JPG q84) was applied instead.",
+      "HOURS (presence upgraded Dec 1, 2026): the foundation is event-based with no weekly opening hours — that fact is now carried as a structured 3-row table (Crystal Bingo winter series dates; Reiki sessions free by request; monthly community gatherings) which renders in the footer's dedicated 'Hours' card, plus announcement.hours in the header bar and the booking card's Hours row — the most presence the schema offers. No weekly hours were invented.",
+      "MAP (Dec 1, 2026): the template renders a REAL Google Map (footer 'Visit' card, Google embed iframe). Mystica's map field is aimed explicitly at their real locality — query 'Slatington, PA', zoom 12 (area level) — because the foundation publishes no street address (IRS c/o address not published, per the ADDRESS gap). No address was invented."
     ],
     "colors": {
       "source": "Deep plum primary #3B2D55 sampled from their website hero headline/lockup and lavender accent #A79AC0 from their hero lotus/graphic (original build research). REDO #3 cross-check: the script lettering of their real logo, sampled from their own banner graphic, medians #6F4D6D — the same plum family; primary unchanged. DEC 1 2026: accent deepened from #A79AC0 (pale lavender, rendered washed out) to #C080B0 — the mauve-pink cluster (192,128,176) sampled from their own logo artwork's art band; same plum-pink family, richer on the dark plum ground. Primary/dark unchanged (theirs, verified).",
       "rule": "Every mock carries its own sampled colours; no two mocks share a primary."
     },
     "fonts": {
-      "identified": "Their Facebook logo lockup sets 'Mystica Light' in cursive script with 'FOUNDATION' in sturdy caps below; their website hero sets 'MYSTICA LIGHT' in spaced sans caps over a lavender lotus with a light lavender script sub-headline — script is the dominant brand voice.",
+      "identified": "Their Facebook logo lockup sets 'Mystica Light' in cursive script with 'FOUNDATION' in sturdy caps below; their website hero sets 'MYSTICA LIGHT' in spaced sans caps over a lavender lotus with a light lavender script sub-headline — script is the dominant brand voice. DEC 1 BRANDING CHECK (Ju's both-checks rule): re-checked against their actual materials — the foundation banner/logo (elegant script over a plum-and-lavender sunrise), their Crystal & Plant Bingo flyers (warm pink/lavender grounds, decorative display lettering for headlines, a small script accent — and every practical detail set in a plain, bold, highly readable sans), and their website hero (spaced sans caps over lavender). Their brand structure is: a decorative voice for display, plain readable type for information.",
       "chosen": {
         "display": "Fraunces",
         "body": "Open Sans",
         "accent": "Fraunces"
       },
-      "why": "Ju readability rule, Dec 1 2026: Ju viewed the live mock and rejected the Great Vibes script as 'very very hard to read' — no script/display faces that hurt readability anywhere in page text. Fraunces is a soft, warm serif with sturdy letterforms that stay highly legible at heading sizes and still feel warm, calm and premium; Open Sans is a clean humanist sans, the library's most readable body face — right for an audience that includes people in treatment. The Fraunces italic accent keeps the highlighted headline line in the same serif voice. The script character of their branding now lives ONLY in their real logo artwork (kept as-is). This exact triple is used by no other mock (Logan pairs Fraunces with Lato body and Fraunces accent; Family Life uses Open Sans with DM Serif Display). Set EXPLICITLY in the JSON."
+      "why": "Ju readability rule, Dec 1 2026: Ju viewed the live mock and rejected the Great Vibes script as 'very very hard to read' — no script/display faces that hurt readability anywhere in page text. Fraunces is a soft, warm serif with sturdy letterforms that stay highly legible at heading sizes and still feel warm, calm and premium; Open Sans is a clean humanist sans, the library's most readable body face — right for an audience that includes people in treatment. The Fraunces italic accent keeps the highlighted headline line in the same serif voice. The script character of their branding now lives ONLY in their real logo artwork (kept as-is). This exact triple is used by no other mock (Logan pairs Fraunces with Lato body and Fraunces accent; Family Life uses Open Sans with DM Serif Display). Set EXPLICITLY in the JSON. BRANDING FIT: Fraunces carries the warm, elegant, plum-world display voice of their logo and site without the script's readability cost; Open Sans mirrors the plain readable sans their own flyers use for every practical detail. Both checks pass — on-brand AND highly readable."
     },
     "buildLog": [
       {
@@ -354,6 +372,11 @@
         "stage": "priority-redo-dec1",
         "at": "2026-12-01T01:47:00-05:00",
         "note": "Ju viewed the live mock: 'looks a bit amateur... I don't want any fonts like this either very very hard to read, I don't even know what they do... I'd much rather ai images that are hyper realistic.' Redo: fonts Great Vibes/Manrope -> Fraunces/Open Sans/Fraunces (readability rule); headline/subhead/services rewritten so the offer reads at a glance (free Reiki for people facing cancer, funded by Crystal Bingo + events); 4 hyper-realistic images generated (hero desktop 1920x1080, hero mobile 1080x1350, Reiki service, sound-bath service) — all realism-inspected, passed first generation, 0 regenerations; accent deepened to #C080B0 sampled from their logo art; her real sanctuary photo moved to gallery lead; logo (found-mark recreation) kept as-is."
+      },
+      {
+        "stage": "map-hours-fontsbothchecks",
+        "at": "2026-12-01T01:52:00-05:00",
+        "note": "Ju's additional Dec 1 rules applied: (1) fonts both-checks documented in _meta.fonts (branding fit vs their flyers/site/socials + readability basis); (2) map field set {query: 'Slatington, PA', zoom: 12} so the footer's real Google Map embed shows their area; (3) hours converted to a structured 3-row table for the footer Hours card + announcement.hours set for the header bar and booking card; (4) image count kept high — 13 instances (hero bg + 4 services + 8 gallery), up from 12."
       }
     ]
   }
