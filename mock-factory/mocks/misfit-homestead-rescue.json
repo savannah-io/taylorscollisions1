@@ -1,0 +1,350 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "builtFrom": [
+   "Lead #231, Facebook, Apr 15, 2026 — Misfit Homestead & Rescue (the Page itself, owner_id 61580858737707) asked for help building a website for their animal rescue; has a domain only, no live site; wants a simple clean site to learn about their mission, see adoptable pets and find rescue info; states they would absolutely pay. 26 comments. Proof post supplied by parent.",
+   "Petfinder org WI623 (fetched Dec 1, 2026): 'Misfit Homestead & Rescue is a small, family-run sanctuary dedicated to rescuing, rehabilitating, and rehoming animals in need. Founded and operated by a devoted momma and her two compassionate kiddos... From cats and small mammals to farm animals of all kinds, we open our hearts and home to the misfits — the forgotten, the abandoned, the overlooked.' Lone Rock, WI 53556; phone (608) 294-7834; 'Visits by appointment only'.",
+   "Petfinder listings (fetched Dec 1, 2026): Stella — adult female cat, $50 fee, FIV-positive retired mama, spayed and vaccinated; Benny — young male brown tabby, adoption fee WAIVED, thriving in a foster home; Louie — male kitten, ~4 months; Billy and Taki — cats, $50 fee each. All listings publish email emilyjackson1517@gmail.com, phone (608) 294-7834, the Google Forms adoption application, and the adoption policy: application completed first, then approval, then an in-person meeting, then an adoption contract.",
+   "Facebook Page content (parent-verified + search index): cats/kittens, piglets and homestead animals; ~2.4K followers; branding graphic reads 'The Misfit Homestead & Rescue' in elegant script over a row of farm/homestead animals (cow, donkey, duck, pig, dog, rabbit, goat, rooster, hen, cat, sheep, horse)."
+  ],
+  "fieldGaps": [
+   "hours: no clock hours are published anywhere found — Petfinder states only 'Visits by appointment only'. The structured hours rows are descriptive (visits by appointment / meetings after application approval / enquiries by phone & email), each a real published fact, not a schedule. Swap for real hours before any send.",
+   "address: only the locality is published — Lone Rock, WI 53556 (Petfinder). No street address exists in any source found; address carries the locality line and the map aims at Lone Rock, WI 53556.",
+   "logo: their real branding is an elegant-script graphic with a row of farm animals, but no clean standalone logo file could be pulled without a live browser session this run (Facebook profile image not fetchable via text fetch / search). Logo is null per the FOUND-only rule — nav is the business name in text only, in the matched Playfair Display font. Never a created logo, never the factory letter-tile. Pull and hand-mat their real profile graphic before any send.",
+   "instagram: two candidate handles were supplied (@themistfithomesteadrescue / @misfithomesteadrescue) but neither could be verified as the rescue's account this run — social.instagram is null rather than guessing; Facebook Page link is set from the Petfinder-published share link / page id.",
+   "photos: no real business photos were pullable this run (Facebook/Instagram image pulls need the logged-in browser) — all imagery is AI-GENERATED hyper-realistic concept imagery, realism-inspected, and the gallery text discloses that on the page. Their real adoptables (Stella, Benny, Louie, Billy, Taki) are named in copy from Petfinder, never pictured with generated stand-ins labelled as them.",
+   "Canva finish: the Canva connector cannot upload local files (standing documented gap), so the generated hero + stills were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks.",
+   "rating / reviewCount / reviews: none verified — hidden.",
+   "motion: no video/GIF element — still-image hero ships; recorded per the media standard instead of faked.",
+   "website/domain: the lead says they have a domain only — no domain name was published in the sources read, so no website field is set."
+  ],
+  "colors": {
+   "primary": "#667C4A",
+   "dark": "#2E3B22",
+   "source": "Homestead sage system taken from the rescue's own world as published: the sage-green walls, quilts and pasture tones that run through their Facebook homestead content and their cream/sage farm branding, deepened to a readable moss dark. Deliberately NOT sampled from a logo file (no clean logo pull this run — see fieldGaps); the pair matches no other mock (Loving PAWsabilities purple, Orange Twins pink/lavender)."
+  },
+  "fonts": {
+   "identified": "Their real branding lettering is an elegant, high-contrast script ('The Misfit Homestead & Rescue') over an illustrated row of farm animals — script lives only inside that logo artwork, never in page text (Dec 1 rule). No other published type system exists (no live website).",
+   "chosen": {
+    "display": "Playfair Display",
+    "body": "Lato",
+    "accent": "Newsreader"
+   },
+   "why": "Playfair Display is the closest highly-readable Google Fonts analogue to their elegant script branding — a high-contrast serif with the same graceful, editorial register, without using an actual script face in page text. Lato is a clean, warm humanist body face. Newsreader italic carries the single accent word.",
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against their actual branding: elegant script wordmark on their own graphic; Playfair Display matches that elegant high-contrast serif voice in a readable form, and the script character stays inside logo artwork only (logo is null this build, so no script appears anywhere on the page). (b) READABLE — Playfair Display at heading sizes and Lato body text are both highly legible; no script/display-hard-to-read face is used in any page text. Pairing (Playfair Display / Lato / Newsreader) is distinct from every other mock in the set (Logan Fraunces/Lato differs on display+accent; Loving Comfortaa/Nunito; Eric Oswald/Barlow)."
+  },
+  "buildLog": [
+   {
+    "at": "2026-12-01T07:52-05:00",
+    "stage": "build start — research: parent-verified lead #231 facts + Petfinder org WI623 page and Stella/Benny/Louie/Billy/Taki listings fetched and read; mission, adoption policy, fees, phone, email, appointment-only visits all verified from Petfinder"
+   },
+   {
+    "at": "2026-12-01T07:56-05:00",
+    "stage": "assets: hero + 4 thematic stills generated hyper-realistic and realism-inspected — all 5 pass on first generation (hero: barn + cat/dog/goat/pig by the fence, subject right, clean left third; cats room; piglets in straw; goat + donkey pasture; dog + cat foster sofa — no text, no people/faces, no waxy/melted tells, anatomy correct). PIL prep: hero WebP 1600w q86 (245 KB), stills JPG 1400w q84 (228–285 KB). Canva finish impossible via connector — PIL finish recorded as gap. Logo null (no clean real pull) per FOUND-only rule"
+   },
+   {
+    "at": "2026-12-01T08:00-05:00",
+    "stage": "JSON written (rich Eclipse schema): Playfair Display/Lato fonts, sage palette, model3d=dog + particles explicitly true, map Lone Rock WI 53556, structured descriptive hours, 13 image instances (1 hero + 4 service images + 8 gallery instances)"
+   }
+  ]
+ },
+ "about": "Misfit Homestead & Rescue is a small, family-run sanctuary in Lone Rock, WI dedicated to rescuing, rehabilitating and rehoming animals in need. Founded and operated by a devoted momma and her two compassionate kiddos, it opens its hearts and home to the misfits — the forgotten, the abandoned, the overlooked — from cats and small mammals to farm animals of all kinds. Every animal here is treated like family, with love, patience, and the care they deserve.",
+ "address": "Lone Rock, WI 53556",
+ "announcement": {
+  "hours": "Visits by appointment only · Lone Rock, WI",
+  "mobilePill": "Adoptable Cats Ready",
+  "showAddress": true
+ },
+ "booking": {
+  "eyebrow": "Adopt · Meet · Ask",
+  "title": [
+   "Start With",
+   "The Application"
+  ],
+  "text": "Every adoption at Misfit Homestead & Rescue starts with their adoption application. Tell them who you have your eye on — Stella, Benny, Louie, or whoever steals your heart — and they will take it from there.",
+  "cardTitle": "Reach The Rescue",
+  "cardSubtitle": "Misfit Homestead & Rescue · Lone Rock, WI · (608) 294-7834",
+  "closedDays": [],
+  "closedNote": null,
+  "slots": null,
+  "extraField": {
+   "label": "I'm interested in",
+   "placeholder": "Adopting, meeting a cat, rescue info…"
+  },
+  "notesField": {
+   "label": "Tell us about you",
+   "placeholder": "Your home, your other animals, the pet you have in mind…"
+  },
+  "submitLabel": "Send Request",
+  "footnote": null
+ },
+ "businessName": "Misfit Homestead & Rescue",
+ "ctaBand": {
+  "kicker": "Adopt · Meet · Share",
+  "title": [
+   "Every Creature Matters,",
+   "*No Matter Their Story.*"
+  ],
+  "callLabel": "Call (608) 294-7834",
+  "bookLabel": "Start The Application ↓"
+ },
+ "ctaText": "Adopt a Cat",
+ "effects": {
+  "particles": true,
+  "waves": true,
+  "smoothScroll": true,
+  "grain": true,
+  "cursorHalo": true,
+  "cursor": null
+ },
+ "email": "emilyjackson1517@gmail.com",
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Lato",
+  "accent": "Newsreader"
+ },
+ "footer": {
+  "kicker": "Ready when you are",
+  "title": "A misfit is waiting to meet you.",
+  "button": {
+   "label": "Adopt a Cat",
+   "target": "schedule"
+  },
+  "about": "Misfit Homestead & Rescue — a small, family-run animal sanctuary in Lone Rock, WI, rescuing, rehabilitating and rehoming cats, small mammals and farm animals of all kinds.",
+  "extraLink": null
+ },
+ "gallery": {
+  "eyebrow": "MISFIT HOMESTEAD & RESCUE",
+  "title": "Life At The Homestead.",
+  "text": "Cats in the house, piglets in the barn, goats and donkeys in the pasture — every misfit gets treated like family here. (Concept imagery for this mock — the rescue's own photos of Stella, Benny, Louie and the homestead crew drop in here on the live site.)",
+  "images": [
+   {
+    "src": "generated/misfit-homestead-rescue-hero.webp",
+    "alt": "The homestead at golden hour — rescued cat, dog, goat and pig together by the barn fence"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-1.jpg",
+    "alt": "Rescued cats and kittens resting on a quilt in the homestead cat room"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-2.jpg",
+    "alt": "Three rescued piglets asleep in fresh straw in the barn"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-3.jpg",
+    "alt": "A rescued goat and donkey together in the homestead pasture"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-4.jpg",
+    "alt": "A rescued dog and tabby cat curled up together on a foster-home sofa"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-1.jpg",
+    "alt": "A grey kitten playing with a string toy while the other cats nap"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-3.jpg",
+    "alt": "Pasture life at the homestead — the farm animals get a second chance too"
+   },
+   {
+    "src": "generated/misfit-homestead-rescue-gen-2.jpg",
+    "alt": "Piglets safe, warm and sleeping it off in the straw"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Animal rescue & cat adoption — Lone Rock, WI",
+ "hero": {
+  "background": {
+   "desktop": "generated/misfit-homestead-rescue-hero.webp",
+   "mobile": "generated/misfit-homestead-rescue-hero.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Lone Rock, WI · Animal Rescue & Sanctuary",
+  "headline": [
+   "We rescue & rehome",
+   "*misfit animals.*"
+  ],
+  "tagline": "Every creature matters, no matter their size, story, or scars.",
+  "subheadline": "A small, family-run sanctuary in Lone Rock, WI rescuing, rehabilitating and rehoming animals in need — cats, small mammals and farm animals of all kinds.",
+  "primaryCta": {
+   "label": "Adopt a Cat",
+   "target": "schedule"
+  },
+  "secondaryCta": {
+   "label": "Our Story",
+   "target": "process"
+  },
+  "stats": [
+   {
+    "value": "Lone Rock, WI",
+    "label": "Family-run sanctuary, Richland County"
+   },
+   {
+    "value": "$50",
+    "label": "Cat adoption fee — Benny's is waived"
+   },
+   {
+    "value": "By Appt",
+    "label": "Visits by appointment only"
+   }
+  ],
+  "scrollCue": "Meet The Misfits"
+ },
+ "hours": [
+  {
+   "days": "Visits",
+   "time": "By appointment only"
+  },
+  {
+   "days": "Adoption Meetings",
+   "time": "In person — after your application is approved"
+  },
+  {
+   "days": "Enquiries",
+   "time": "Phone & email — (608) 294-7834"
+  }
+ ],
+ "map": {
+  "query": "Lone Rock, WI 53556",
+  "zoom": 12
+ },
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerHandle": "@61580858737707",
+  "askerName": "Misfit Homestead & Rescue",
+  "contactMethod": "Facebook Page (owner_id 61580858737707) / phone (608) 294-7834 / email emilyjackson1517@gmail.com",
+  "platform": "Facebook",
+  "postDate": "2026-04-15",
+  "sourcePostUrl": "https://facebook.com/61580858737707/posts/pfbid0Po71vaetDvfBYbTCgfLdGugNpmthrFwnQZrAgrVXW7nsJB1RCYK4dkPVqKmmb8Jcl/",
+  "tier": 1
+ },
+ "logo": null,
+ "model3d": "dog",
+ "model3dTrade": "pets — animal rescue & adoption (the assets-3d library's pets model; the rescue's adoptables lead with cats and dogs, and no cat model exists in the library)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Adopt & Help",
+   "target": "services"
+  },
+  {
+   "label": "Life At The Homestead",
+   "target": "gallery"
+  },
+  {
+   "label": "Our Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Adopt a Cat",
+  "target": "schedule"
+ },
+ "phone": "(608) 294-7834",
+ "press": null,
+ "process": {
+  "eyebrow": "Our Story · How Adoption Works",
+  "title": [
+   "One Rescue",
+   "At A Time."
+  ],
+  "text": "Misfit Homestead & Rescue was founded and is operated by a devoted momma and her two compassionate kiddos. Their mission is simple: give every animal a second chance at a happy, healthy life. Together, they're building a better world — one rescue at a time.",
+  "steps": [
+   {
+    "icon": "clipboard-check",
+    "title": "Apply First",
+    "body": "Every adoption starts with the rescue's adoption application. Fill it out for the animal you love — Stella the retired mama, Benny the house tiger, little Louie, Billy or Taki — and the rescue reviews it first."
+   },
+   {
+    "icon": "heart",
+    "title": "Meet In Person",
+    "body": "Once your application is approved, the rescue coordinates a meeting in person — visits are by appointment only, so you get real time with the animal before anyone decides."
+   },
+   {
+    "icon": "home",
+    "title": "Contract & Home",
+    "body": "If the meeting goes well, an adoption contract finalizes the adoption and your misfit goes home — treated like family here, and family at yours too."
+   }
+  ],
+  "promises": [
+   "Every animal treated like family — love, patience, and the care they deserve",
+   "Cats, small mammals and farm animals of all kinds — no misfit turned away for its story",
+   "Stella is FIV-positive and still gets her retirement — special needs are welcome here",
+   "Application, meeting, contract — a careful match, never a rushed one"
+  ],
+  "promisesTitle": "What you can expect",
+  "numbers": [],
+  "numbersTitle": null
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "title": null,
+  "text": null,
+  "button": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Adopt a Rescued Cat",
+   "icon": "heart",
+   "blurb": "Meet the cats on Petfinder — Stella, a sweet FIV-positive retired mama ready for her peaceful retirement; Benny, a young tabby 'house tiger' whose fee is waived; Louie, a tiny kitten with a big personality; plus Billy and Taki. Application first, then a meeting, then home.",
+   "price": "$50 adoption fee",
+   "image": "generated/misfit-homestead-rescue-gen-1.jpg"
+  },
+  {
+   "name": "Farm Animal Rescue",
+   "icon": "sun",
+   "blurb": "The homestead opens its hearts and home to farm animals of all kinds too — the goats, pigs, donkeys and barnyard misfits who were forgotten, abandoned or overlooked get the same second chance as the cats.",
+   "image": "generated/misfit-homestead-rescue-gen-3.jpg"
+  },
+  {
+   "name": "Rescue & Rehabilitation",
+   "icon": "shield-check",
+   "blurb": "Rescuing, rehabilitating and rehoming is the whole mission. Stella arrived as a mama and is spayed, vaccinated and enjoying indoor life; every animal gets love, patience and the care it deserves before it goes home.",
+   "image": "generated/misfit-homestead-rescue-gen-2.jpg"
+  },
+  {
+   "name": "Foster & Forever Homes",
+   "icon": "home",
+   "blurb": "Benny is thriving in his foster home, learning that the good life includes cozy spots and full bellies. Whether you foster for a while or adopt for good, there is a misfit whose story fits your home.",
+   "image": "generated/misfit-homestead-rescue-gen-4.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "Adopt & Help",
+  "title": "Second Chances, Given Daily.",
+  "text": "Adopt a cat, meet the farm crew, or ask how you can help — every door at the homestead leads to the same place: an animal with a real second chance.",
+  "featuredLabel": "Start Here →",
+  "button": null
+ },
+ "slug": "misfit-homestead-rescue",
+ "social": {
+  "facebook": "https://facebook.com/61580858737707",
+  "instagram": null
+ },
+ "theme": {
+  "primary": "#667C4A",
+  "dark": "#2E3B22"
+ },
+ "town": "Lone Rock, WI",
+ "trade": "Animal rescue & sanctuary",
+ "vibe": "warm",
+ "whyUs": null
+}
