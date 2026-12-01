@@ -48,7 +48,7 @@
     "fieldGaps": [
       "hours: none published anywhere found — still true after the Dec 1 re-check. The JSON now carries structured rows in the D'Artillery 'not published' style (gathering line + Life 101 line, both pointing to the published phone (614) 497-2589) so the footer Hours card, header announcement bar and booking-card Hours row all render; no day or time is stated anywhere, because none is published.",
       "address variant: their event post gives the gathering room behind Parsons Animal Clinic at 2611 Parsons Avenue, Columbus; another post says 2600 Parsons Ave. The mock uses 2611 Parsons Ave (the event post's own wording) and records the 2600 variant here. Mailing address is separate: 1478 Halfhill Way, Columbus, OH 43207 (also the IRS listing c/o Brian E Humphrey) — not used as the public gathering address.",
-      "logo: their real mark (a black heart / family silhouette on their business card) exists but no clean standalone file could be pulled — logo set null per the NO CREATED LOGOS rule; nav is the text wordmark in DM Serif Display. No logo was generated or invented.",
+      "logo: RESOLVED Dec 1, 2026 — their real standalone logo file was pulled from their own revamped website (familylifeministriescolumbus.com/wp-content/uploads/2026/11/Family-Life-Ministries-Logo.png) and shipped unmodified; see _meta.logo. Earlier 'not cleanly pullable' note superseded.",
       "colors: their business card is black lettering/mark on white; no digital palette is published. The mock's dark #171310 is grounded in that card black; the gold primary #B9832D is a CHOSEN accent (warm, Psalm/golden-hour register, pairs with the card's black-and-white) — disclosed as chosen, not sampled from their branding.",
       "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep) per prior runs; recorded as a gap, not skipped silently.",
       "motion: no video/GIF element this run — still-image version shipped per pipeline step 6, gap recorded.",
@@ -70,6 +70,11 @@
         "branding": "PASS — re-verified against their actual branding: the ministry's business card sets 'FAMILY LIFE MINISTRIES' in classic serif capitals, black on white, with a black heart/family-silhouette mark. DM Serif Display is the factory library's classic serif and the closest match to that traditional church-print voice; no script or display novelty appears in their branding, and none is used in page text.",
         "readability": "PASS — DM Serif Display has sturdy, open letterforms that stay legible at heading sizes; Open Sans is a clean humanist body face, highly legible at every size. The pairing is unique in the current mock set (only mock on DM Serif Display; Mystica pairs Open Sans with Fraunces, a visibly different heading voice)."
       }
+    },
+    "logo": {
+      "source": "FOUND — the ministry's own current logo file, Family-Life-Ministries-Logo.png, served from their own website familylifeministriescolumbus.com (wp-content/uploads/2026/11/Family-Life-Ministries-Logo.png), fetched Dec 1, 2026.",
+      "treatment": "Artwork shipped unmodified (house + heart/cross + open Bible + sun over 'Family Life MINISTRIES' lettering — name inside the artwork, so nav is logo-only per the nav-rule exception). Cleanup only: junk RGB under fully transparent pixels zeroed, alpha <10 dropped, tight crop. Hand QA gate passed: composited on white, site dark #171310, navy, mid-grey and cream + junction zoom — no box, halo or fringe.",
+      "dec1Fix": "Dec 1, 2026 LOGO/NAV/FONT FIX — previous record said the mark was 'never cleanly pullable'; the revamped site (mid-2026) now serves a clean standalone 500x500 RGBA logo file, pulled directly."
     }
   },
   "about": "Family Life Ministries is a Christ-Centered organization in Columbus, Ohio, standing with and for the family. Founded and led by Pastor Brian Humphrey, it reaches youth, restores families and transforms communities — guiding young people ages 10 to 17 and their families toward healing, growth and spiritual transformation through biblical principles and supportive community programs. Its motto says it plainly: NO FAMILY LEFT BEHIND.",
@@ -232,7 +237,10 @@
     "sourcePostUrl": "https://www.facebook.com/reel/2205779786850880/",
     "tier": 1
   },
-  "logo": null,
+  "logo": {
+    "src": "generated/family-life-ministries-logo.png",
+    "alt": "Family Life Ministries"
+  },
   "map": {
     "query": "2611 Parsons Avenue, Columbus, OH",
     "zoom": 15
