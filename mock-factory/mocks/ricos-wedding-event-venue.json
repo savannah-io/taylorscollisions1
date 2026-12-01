@@ -37,6 +37,10 @@
       {
         "at": "2026-12-01T09:16-05:00",
         "stage": "logo created (amended fallback rule): exact recreation of their real signage mark, hand-matted, QA gate passed locally; nav logo-only (name inside artwork)"
+      },
+      {
+        "at": "2026-12-01T09:24-05:00",
+        "stage": "published + live verified: commits 322c6af (upgrade) + 0dbf38e (logo); _report.json at 0dbf38e — slug live, 0 errors / 0 warnings, fleet 55 live / 0 errors; live page HTTP 200, 118,208 B, 0.41s; live hero-desktop / hero-mobile / logo webps MD5-identical to local build; map embed (211 West Front Street, Statesville, NC 28677, z16), structured hours + announcement.hours, photo-7, footer label, noindex all confirmed in live markup; live logo.webp composited on white + 4x junction zoom — clean, no halo/fringe. Deploy queue lagged ~15 min behind the parallel upgrade pushes; verified against the serving deploy 0dbf38e once it landed."
       }
     ],
     "builtFrom": [
