@@ -1,89 +1,311 @@
 {
   "$schema": "../schema/site-schema.json",
-  "slug": "mugsys-coffee-co",
-  "businessName": "Mugsy's",
-  "trade": "Coffee shop & micro café",
-  "town": "Savannah, GA",
-  "vibe": "warm",
-  "phone": null,
-  "email": null,
-  "address": "1102 Montgomery St, Savannah, GA 31401",
-  "hours": "Open daily from 7am",
-  "headline": "Espresso to go. Baked from scratch.",
-  "subHeadline": "A brand-new coffee shop and micro café at Montgomery & Park, on the west side of Savannah's Victorian District.",
-  "services": [
-    {
-      "name": "Espresso & Coffee",
-      "blurb": "Espresso and coffee drinks, made to order."
-    },
-    {
-      "name": "Baked from Scratch",
-      "blurb": "A small selection of house-baked treats — like the chocolate chip cookie."
-    },
-    {
-      "name": "Grab-and-Go",
-      "blurb": "Built for a quick stop, with rail seating along the storefront."
-    }
-  ],
-  "whyUs": null,
-  "about": "Mugsy's is a new coffee shop and micro café, built out from the ground up at Montgomery Street and Park Avenue on the west side of Savannah's Victorian District. It's mostly grab-and-go, with rail seating along the storefront, and opens at 7am every day.",
-  "rating": null,
-  "reviewCount": null,
-  "reviews": [],
-  "heroImage": null,
-  "effects": {
-    "particles": true
-  },
-  "model3d": "espresso-machine",
-  "model3dTrade": "food/coffee",
-  "colors": null,
-  "ctaText": null,
-  "logoUrl": null,
-  "imageUrls": [],
-  "lead": null,
   "_meta": {
     "builtFrom": [
-      "Build brief Part 7 (lead list: coffee shop, 1102 Montgomery St)",
-      "https://eatitandlikeit.com/mugsys-coffee-shop-and-micro-cafe-now-open-in-savannahs-victorian-district/ (published 2026-11-03: name, location, menu, hours)"
+      "Legacy build brief Part 7 (lead list: coffee shop, 1102 Montgomery St) — pre-intent sample lead, NOT a direct ask; lead stays null like the other legacy builds.",
+      "REDO #12 research (Dec 1, 2026): Instagram @mugsyscafe read via connector — profile bio publishes 'Coffee Shop & Micro Cafe · 1102 Montgomery St Savannah GA · 7 Days 7-3pm'; 16 posts incl. soft-launch carousel (Nov 3), fruit-pastry drops, strawberry matcha, fall lattes; roaster thanked in their own post: @origincoffee.bar; a visitor post on their feed names the founder: 'My friend Taylor just opened her coffee shop'.",
+      "REDO #12: 10 post/reel thumbnails pulled via zeitgeist from @mugsyscafe and co-authored visitor posts (sherica_snowden et al.) + the Eat It and Like It opening article (Nov 3, 2026) and its chocolate-chip-cookie photo; Places record for Mugsy's, 1102 Montgomery St (hours 7:00 AM–3:00 PM all seven days — matches the IG bio; no phone or rating published).",
+      "REDO #12 logo: their REAL logo FOUND on their own round keychain disc in their post https://www.instagram.com/p/Dfp1lEnjhzn/ (the same mark as their IG profile picture and cup stickers: 'Mugsy's' in dark-green high-contrast serif inside a rust coffee-ring stain, 'COFFEE CO. • EST. 2026 / SAVANNAH, GA', bean scoop) — extracted from that photo, hand-matted locally (circular mask + luminance matte, Round 2 recipe), QA gate passed on white/dark/mid-tone/cream composites + wordmark/ring junction zoom; spelling verified letter-by-letter against the original."
     ],
     "fieldGaps": [
-      "businessName: the business is 'Mugsy's' (IG @mugsyscafe). 'Mugsy's Coffee Co' is an UNRELATED roaster in Clarksville, TN. Slug kept as 'mugsys-coffee-co' because the build brief named the sample that way — rename to 'mugsys' before any real send.",
-      "phone: the lead list's (201) 693-6024 appears in no public source (NJ area code, possibly personal) — null, never used.",
-      "hours: only 'open seven days from 7am' is published; closing time unknown.",
-      "colors: no brand colours found — Boro defaults.",
-      "services: the public menu is only 'espresso and coffee drinks' + 'baked-from-scratch items'; the third entry encodes their grab-and-go format, also from the source.",
-      "rating / reviewCount / reviews: not verified — hidden.",
-      "heroImage: not generated yet (Muse, Part 5B formula)."
+      "phone: the business publishes no phone (IG bio, Places record and press coverage all carry none). The old lead list's (201) 693-6024 appears in no public source — null, never used. Contact block carries the address, hours, Instagram and the visit form.",
+      "email: none published anywhere found — null.",
+      "rating / reviewCount / reviews: no verified rating exists yet (brand-new shop; Places shows none) — hidden, never invented.",
+      "slug: business is 'Mugsy's' (brand line 'Mugsy's Coffee Co.' inside their own logo). Slug kept as 'mugsys-coffee-co' per the original build brief — rename to 'mugsys' before any real send. NOTE: 'Mugsy's Coffee Co' is also an unrelated roaster in Clarksville, TN — not this business.",
+      "Canva finish: not applicable this redo — zero generated images ship; every image is their real photo or their real extracted logo, so there is no generated asset for the Canva step to finish.",
+      "hero composition: the desktop hero is their real strawberry-matcha photo composed onto a blurred extension of itself (subject right, per the hero rule) — the photograph is 100% theirs; the mobile hero is a straight crop of the same photo."
     ],
-    "doNotSend": "Sample for the acceptance test. Before any send: rename the slug to 'mugsys' (ops rename-mock) and confirm the business name; the lead-list phone was unverifiable.",
     "fonts": {
-      "identified": "Their real logo wordmark: 'Mugsy's' in an elegant HIGH-CONTRAST SERIF (Didone/Playfair family), mixed case, black, over small letter-spaced sans caps 'COFFEE CO. - EST. 2026 - SAVANNAH, GA' (logo keychain + circular logo sign in their own posts). Flyer headlines are bold sans caps; in-store menus are chalkboard handwriting.",
+      "identified": "Their real logo wordmark (extracted this redo): 'Mugsy's' in an elegant HIGH-CONTRAST SERIF (Didone/Playfair family), mixed case, dark green ink, over small letter-spaced sans caps 'COFFEE CO. • EST. 2026 • SAVANNAH, GA'. Flyer headlines are bold sans caps; in-store menus are chalkboard handwriting.",
       "chosen": {
         "display": "Playfair Display",
         "body": "Nunito",
         "accent": "Instrument Serif"
       },
-      "why": "Righteous (rounded retro) did not match their actual serif wordmark — replaced with Playfair Display, the library's classic high-contrast serif, matching the logo lettering. Distinct from Eclipse's Bodoni Moda (extreme Didone contrast) and StarAngel's Cormorant Garamond (garalde). Nunito body + Instrument Serif accent kept."
+      "why": "Playfair Display is the library's classic high-contrast serif and matches the extracted logo's lettering — re-verified against the real mark this redo (the earlier Righteous pick did not match and was already replaced Nov 30). Distinct from Eclipse's Bodoni Moda (extreme Didone contrast) and StarAngel's Cormorant Garamond (garalde). Nunito body + Instrument Serif accent kept."
     },
     "colors": {
       "primary": "#2E4936",
       "dark": "#182B21",
-      "source": "Sampled from their own branding (research pull Nov 30, 2026): primary #2E4936 = median of the deep forest-green painted interior walls in the @mugsyscafe co-authored soft-launch carousel (clusters #314C3E/#425746); dark #182B21 = the walls' darkest sampled tone. Supporting on record: rust #C35839 (coffee-ring logo), cream #D8CFBD, black serif wordmark. Replaces riding on the 'warm' vibe colour. The earlier 'no brand colours found' record was WRONG."
+      "source": "Primary #2E4936 = median of the deep forest-green painted interior walls in @mugsyscafe's own photos (soft-launch carousel clusters #314C3E/#425746; the same green fills the backgrounds of their drink photos); dark #182B21 = the walls' darkest sampled tone. REDO #12 cross-check against the extracted real logo: wordmark ink median RGB (44,69,72) — the same dark green family; coffee-ring stain samples from bright #E47251 (median of lit pixels) down to the recorded deep rust #C35839; cream #D8CFBD on record. Palette unchanged — now logo-verified."
     },
     "buildLog": [
       {
         "at": "2026-11-30T20:20-05:00",
-        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from sampled brand colours (was unfixed — 'no brand colours found' was wrong); display font re-matched Righteous -> Playfair Display per their real serif wordmark. Logo: none (null) — their logo exists (oval coffee-ring + serif wordmark) but no clean logo file could be pulled; nav is text wordmark in the matched serif."
+        "stage": "JU ORDERS FIX (Nov 30, 2026): palette set explicitly from sampled brand colours; display font re-matched Righteous -> Playfair Display per their real serif wordmark. Logo: none (null) — no clean logo file could be pulled at audit time."
+      },
+      {
+        "at": "2026-12-01T00:05-05:00",
+        "stage": "REDO #12 research: IG profile + posts read via connector; 10 thumbnails + press photo pulled; hours confirmed 7am–3pm daily (IG bio + Places agree); founder (Taylor) and roaster (Origin Coffee) sourced from their own posts."
+      },
+      {
+        "at": "2026-12-01T00:15-05:00",
+        "stage": "REDO #12 logo: real logo FOUND on their keychain disc in their own post; extracted + hand-matted locally; QA composites white/dark/mid/cream + junction zoom passed; badge logo -> withName true (round badge, name also inside the artwork; nav carries badge + name text per the standing nav rule for badges)."
+      },
+      {
+        "at": "2026-12-01T00:25-05:00",
+        "stage": "REDO #12 JSON: flat legacy schema rewritten to the rich Eclipse/Logan/Tasties schema; hero = their real strawberry-matcha photo (subject right); all 4 services + 7 gallery slots filled with their real photos; zero generated images ship."
       }
     ]
   },
+  "about": "Mugsy's is a brand-new coffee shop and micro café at Montgomery Street and Park Avenue, on the west side of Savannah's Victorian District. The space was built out from the ground up — 'a vision born from scratch; a coffee shop built from the heart' — and it's already known for two things: serious espresso drinks, and the viral fruit pastries that sell out in limited drops. Beans come from Origin Coffee, the drinks are made to order, and everything is built for a quick, easy stop: mostly grab-and-go, with rail seating along the storefront and courtyard seating on the way.",
+  "address": "1102 Montgomery St, Savannah, GA 31401",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Now Open — Montgomery & Park",
+    "showAddress": true
+  },
+  "booking": {
+    "eyebrow": "Visit Mugsy's",
+    "title": [
+      "Start Your",
+      "Morning Right"
+    ],
+    "text": "Planning a pastry drop pickup, a coffee run for the office, or just want to know what's in the case today? Send a note — or find us on Instagram @mugsyscafe, where the drops are announced first.",
+    "cardTitle": "Say Hello",
+    "cardSubtitle": "Mugsy's · 1102 Montgomery St · Open daily 7am–3pm",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "What's the occasion",
+      "placeholder": "Pastry drop pickup, office coffee run, catering question…"
+    },
+    "notesField": {
+      "label": "Tell us more",
+      "placeholder": "Date, how many drinks or pastries, your favourites…"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
+  "businessName": "Mugsy's",
+  "ctaBand": {
+    "kicker": "Espresso · Viral Fruit Pastries · Strawberry Matcha · Baked From Scratch",
+    "title": [
+      "Your Morning,",
+      "Handled."
+    ],
+    "callLabel": null,
+    "bookLabel": "Plan Your Visit ↓"
+  },
+  "ctaText": "Plan Your Visit",
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "email": null,
   "fonts": {
     "display": "Playfair Display",
     "body": "Nunito",
     "accent": "Instrument Serif"
   },
+  "footer": {
+    "kicker": "Coffee's On",
+    "title": "Montgomery & Park's new morning stop.",
+    "button": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "about": "Mugsy's — a coffee shop & micro café at 1102 Montgomery St, Savannah, GA. Espresso, viral fruit pastries and baked-from-scratch bites, open every day 7am–3pm.",
+    "extraLink": null
+  },
+  "gallery": {
+    "eyebrow": "MUGSY'S",
+    "title": "From The Counter.",
+    "text": "Real shots from the Mugsy's counter and the @mugsyscafe feed — the drinks, the drops and the little green room itself.",
+    "images": [
+      {
+        "src": "generated/mugsys-photo-5.jpg",
+        "alt": "Banana fruit pastry with an iced latte and the Mugsy's keychain — Mugsy's, Savannah"
+      },
+      {
+        "src": "generated/mugsys-photo-6.jpg",
+        "alt": "Origin Coffee beans, a layered latte and Mugsy's keychains on the wooden counter"
+      },
+      {
+        "src": "generated/mugsys-photo-7.jpg",
+        "alt": "A stack of lemon fruit pastries on the counter at Mugsy's"
+      },
+      {
+        "src": "generated/mugsys-photo-8.jpg",
+        "alt": "The strawberry matcha, held up inside Mugsy's"
+      },
+      {
+        "src": "generated/mugsys-photo-9.jpg",
+        "alt": "An iced latte with cold foam and the Mugsy's logo keychain"
+      },
+      {
+        "src": "generated/mugsys-photo-10.jpg",
+        "alt": "Iced latte against the deep-green wall at Mugsy's"
+      },
+      {
+        "src": "generated/mugsys-photo-11.jpg",
+        "alt": "A fall latte on the wooden table inside Mugsy's"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Espresso to go. Baked from scratch.",
+  "hero": {
+    "background": {
+      "desktop": "generated/mugsys-hero-real.jpg",
+      "mobile": "generated/mugsys-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Savannah, GA · Coffee Shop & Micro Café",
+    "headline": [
+      "Espresso to go.",
+      "*Baked from scratch.*"
+    ],
+    "tagline": "Viral fruit pastries · Strawberry matcha · Cold-foam lattes",
+    "subheadline": "A brand-new coffee shop and micro café at Montgomery & Park, on the west side of Savannah's Victorian District — open every day from 7am.",
+    "primaryCta": {
+      "label": "See The Menu",
+      "target": "services"
+    },
+    "secondaryCta": {
+      "label": "The Mugsy's Story",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "value": "Est. 2026",
+        "label": "Mugsy's Coffee Co. — Savannah, GA"
+      },
+      {
+        "value": "7 Days · 7–3",
+        "label": "Open every morning at 7am"
+      },
+      {
+        "value": "Montgomery & Park",
+        "label": "Victorian District, Savannah"
+      }
+    ],
+    "scrollCue": "See What's Brewing"
+  },
+  "hours": "Open Daily 7am–3pm",
+  "lead": null,
+  "logo": {
+    "src": "generated/mugsys-logo.png",
+    "alt": "Mugsy's Coffee Co. — Savannah, GA",
+    "withName": true
+  },
+  "model3d": "espresso-machine",
+  "model3dTrade": "food/coffee",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Menu",
+      "target": "services"
+    },
+    {
+      "label": "From The Counter",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Visit",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": null,
+  "process": {
+    "eyebrow": "Our Story",
+    "title": [
+      "Built From Scratch,",
+      "Poured With Heart."
+    ],
+    "text": "Mugsy's didn't move into a finished space — the little shop at Montgomery & Park was built out from the ground up, painted deep green, and opened with a soft launch in the fall of 2026. Within weeks the fruit pastries were going viral and selling out.",
+    "steps": [
+      {
+        "icon": "building",
+        "title": "A Vision Born From Scratch",
+        "body": "Founder Taylor built the shop from the ground up at Montgomery & Park — in her team's words, 'a coffee shop built from the heart.' The soft launch drew the neighbourhood in from day one."
+      },
+      {
+        "icon": "map-pin",
+        "title": "Montgomery & Park",
+        "body": "On the west side of Savannah's Victorian District — a part of town that was short on coffee and sweets. Easy in, easy out for the headed-into-downtown crowd, with rail seating along the storefront and a courtyard in the works."
+      },
+      {
+        "icon": "gift",
+        "title": "The Drop Culture",
+        "body": "Beans roasted by Origin Coffee; a case that changes with the drops — lemon, peanut, apple cinnamon, mango, pistachio. When a flavour lands, Instagram hears first, and when it's gone, it's gone."
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Espresso & Coffee",
+      "icon": "star",
+      "blurb": "Espresso and coffee drinks made to order — the Eat It and Like It verdict: 'as good as any you will find downtown.' Beans by Origin Coffee.",
+      "image": "generated/mugsys-photo-1.jpg"
+    },
+    {
+      "name": "The Viral Fruit Pastries",
+      "icon": "cake",
+      "blurb": "The pastries Savannah is talking about — glossy fruit-shaped mousse cakes in rotating flavours: apple cinnamon, lemon, peanut, banana, coffee, raspberry, mango and pistachio. Limited drops, announced on Instagram, gone fast.",
+      "image": "generated/mugsys-photo-2.jpg"
+    },
+    {
+      "name": "Strawberry Matcha & Signatures",
+      "icon": "sparkles",
+      "blurb": "The layered strawberry matcha, fall lattes with cold foam 'to die for', and a rotating cast of signature iced drinks — the most-photographed cups in the shop.",
+      "image": "generated/mugsys-photo-3.jpg"
+    },
+    {
+      "name": "Baked From Scratch",
+      "icon": "heart",
+      "blurb": "A small case of house-baked bites — led by the chocolate chip cookie Eat It and Like It called 'excellent'. Baked in-house, while they last.",
+      "image": "generated/mugsys-photo-4.jpg"
+    }
+  ],
+  "servicesSection": {
+    "eyebrow": "The Menu",
+    "title": "Small Menu, Done Right.",
+    "text": "Espresso drinks, the fruit pastries everyone is posting, and a cookie people cross town for — a short menu, made properly.",
+    "featuredLabel": "Plan Your Visit →",
+    "button": null
+  },
+  "slug": "mugsys-coffee-co",
+  "social": {
+    "instagram": "https://instagram.com/mugsyscafe"
+  },
   "theme": {
     "primary": "#2E4936",
     "dark": "#182B21"
-  }
+  },
+  "town": "Savannah, GA",
+  "trade": "Coffee shop & micro café",
+  "vibe": "warm",
+  "whyUs": null
 }
