@@ -1,0 +1,369 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "slug": "goliath-property-services",
+ "businessName": "Goliath Property Services",
+ "trade": "Property services — owner-operated property care, maintenance, repairs and make-ready work",
+ "town": "Cape Coral, FL",
+ "headline": "Property services — Cape Coral, FL",
+ "address": "Cape Coral, FL",
+ "phone": null,
+ "email": null,
+ "vibe": "bold",
+ "theme": {
+  "primary": "#1E4D78",
+  "dark": "#0C1E33"
+ },
+ "fonts": {
+  "display": "Barlow Condensed",
+  "body": "Archivo",
+  "accent": false
+ },
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "model3d": "house",
+ "model3dTrade": "home/real estate & home services — the stockpile's house figure is the closest trade match for a property services company; no property-services-specific figure exists in the library",
+ "logo": {
+  "src": "generated/goliath-property-services-logo.png",
+  "alt": "Goliath Property Services logo — bright steel-blue house mark with bold white GOLIATH lettering (created for this concept; no logo exists in the business's public materials)",
+  "withName": false
+ },
+ "announcement": {
+  "hours": "Owner-operated · Cape Coral, FL",
+  "mobilePill": "Property Services · Cape Coral",
+  "showAddress": true
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "About",
+   "target": "process"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Message Ronnie",
+  "target": "schedule"
+ },
+ "ctaText": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/goliath-property-services-hero.webp",
+   "mobile": "generated/goliath-property-services-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Cape Coral, FL · Property Services",
+  "headline": [
+   "Property Services,",
+   "Done *Right.*"
+  ],
+  "subheadline": "Goliath Property Services is Ronnie Campbell's owner-operated property services company in Cape Coral — **property care, maintenance, repairs and make-ready work**, handled by the owner himself since 2020.",
+  "tagline": "Property Care · Maintenance · Repairs · Make-Ready",
+  "primaryCta": {
+   "label": "Message Ronnie",
+   "target": "schedule"
+  },
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "scrollCue": "See The Services",
+  "stats": [
+   {
+    "value": "2020",
+    "label": "Owner-operated since"
+   },
+   {
+    "value": "Cape Coral",
+    "label": "Florida — home turf"
+   },
+   {
+    "value": "1",
+    "label": "The owner does the work"
+   }
+  ]
+ },
+ "ctaBand": {
+  "kicker": "Owner-operated · Cape Coral, FL",
+  "title": [
+   "Your Property,",
+   "*Handled.*"
+  ],
+  "bookLabel": "Message Ronnie ↓",
+  "callLabel": null
+ },
+ "about": "Goliath Property Services is Ronnie Campbell's property services company in Cape Coral, Florida. Ronnie is the owner-operator — he has run Goliath since 2020, and the person you message is the person who shows up and does the work: property care and maintenance, repairs and odd jobs, cleanouts and make-ready turnovers, and property checks for owners who can't always be in town. One call, one list, handled.",
+ "servicesSection": {
+  "eyebrow": "What Goliath Does",
+  "title": "Property Services.",
+  "text": "The work a Cape Coral property needs, from one owner-operator. Message Ronnie on Facebook with your list — he'll tell you straight what he can take on and when.",
+  "button": null,
+  "featuredLabel": "Message Ronnie →"
+ },
+ "services": [
+  {
+   "name": "Property Care & Maintenance",
+   "icon": "home",
+   "price": null,
+   "image": "generated/goliath-property-services-gen-3.jpg",
+   "blurb": "The steady upkeep that keeps a property right — exterior care, yard and hedge work, and a practiced eye on the place week to week. Goliath keeps Cape Coral homes and rentals looking cared for, because they are."
+  },
+  {
+   "name": "Repairs & Odd Jobs",
+   "icon": "wrench-screwdriver",
+   "price": null,
+   "image": "generated/goliath-property-services-gen-1.jpg",
+   "blurb": "The fix-it list every property collects: rails, doors, fixtures and the small repairs that never fix themselves. Ronnie is a hands-on owner-operator — the work gets done properly, by the man whose name is on the company."
+  },
+  {
+   "name": "Cleanouts & Make-Ready Turnovers",
+   "icon": "sparkles",
+   "price": null,
+   "image": "generated/goliath-property-services-gen-2.jpg",
+   "blurb": "Between occupants, before a sale, or after a tenant leaves — cleanouts and make-ready work that gets the property emptied, freshened and ready for what's next."
+  },
+  {
+   "name": "Property Checks & Keyholding",
+   "icon": "key",
+   "price": null,
+   "image": "generated/goliath-property-services-gen-4.jpg",
+   "blurb": "Own a place in Cape Coral but aren't always in town? Goliath can hold the keys and check on the property — eyes on your home while you're away, from someone local you can message directly."
+  }
+ ],
+ "gallery": {
+  "eyebrow": "GOLIATH PROPERTY SERVICES",
+  "title": "The Work.",
+  "text": "The world Goliath works in — Cape Coral homes, canals and lanais, kept right. (The imagery on this concept mock is generated; on the live site this gallery carries Ronnie's own job photos.)",
+  "images": [
+   {
+    "src": "generated/goliath-property-services-gen-5.jpg",
+    "alt": "The work truck and equipment trailer at a Cape Coral canal home at golden hour"
+   },
+   {
+    "src": "generated/goliath-property-services-gen-6.jpg",
+    "alt": "A freshly kept screened lanai and pool deck overlooking a Cape Coral canal"
+   },
+   {
+    "src": "generated/goliath-property-services-gen-3.jpg",
+    "alt": "Hedge trimming in front of a well-kept Florida home, striped lawn in the evening light"
+   },
+   {
+    "src": "generated/goliath-property-services-gen-1.jpg",
+    "alt": "Close detail — gloved hands driving a screw into a wooden porch rail with a cordless drill"
+   },
+   {
+    "src": "generated/goliath-property-services-gen-7.jpg",
+    "alt": "The workbench — hammer, wrench, drill, tape and level laid out under a work light"
+   },
+   {
+    "src": "generated/goliath-property-services-hero.webp",
+    "alt": "Pressure-washing a driveway at a Cape Coral canal home, palms and golden-hour light"
+   }
+  ]
+ },
+ "process": {
+  "eyebrow": "Meet Ronnie",
+  "title": [
+   "Owner-Operated,",
+   "On *Purpose.*"
+  ],
+  "text": "Goliath Property Services is Ronnie Campbell's company, and Ronnie is the whole operation — owner, operator and the man on the tools. That's the point: no call centre, no handoffs, no strangers. You message Ronnie, and Ronnie does the work.",
+  "steps": [
+   {
+    "icon": "face-smile",
+    "title": "Run By Ronnie",
+    "body": "Ronnie Campbell founded Goliath Property Services and has run it as owner-operator since May 2020. The person you talk to is the person who turns up."
+   },
+   {
+    "icon": "map-pin",
+    "title": "In Cape Coral",
+    "body": "Based in Cape Coral, Florida — canal homes, lanais, rentals and family houses. Local knowledge, local pride, and a short drive to your property."
+   },
+   {
+    "icon": "clipboard-check",
+    "title": "One Call, Whole List",
+    "body": "Maintenance, repairs, cleanouts, turnovers and property checks from a single owner-operator. Send the whole list at once — that's how Goliath likes it."
+   }
+  ],
+  "promisesTitle": "Why people choose Goliath",
+  "promises": [
+   "The owner does the work — no handoffs",
+   "Owner-operated since 2020",
+   "Local to Cape Coral",
+   "Reach Ronnie directly on Facebook Messenger"
+  ],
+  "numbers": [],
+  "numbersTitle": null
+ },
+ "guarantee": null,
+ "hours": [
+  {
+   "days": "Property Work",
+   "time": "By arrangement — message Ronnie for availability"
+  },
+  {
+   "days": "Property Checks",
+   "time": "Scheduled with the owner"
+  },
+  {
+   "days": "Enquiries",
+   "time": "Facebook Messenger — Ronnie replies personally"
+  }
+ ],
+ "booking": {
+  "eyebrow": "Get On The List",
+  "title": [
+   "Message",
+   "Ronnie"
+  ],
+  "text": "Need property work in Cape Coral? Send a message here, or reach Ronnie directly on Facebook Messenger — tell him what the property needs and he'll take it from there.",
+  "cardTitle": "Message Goliath Property Services",
+  "cardSubtitle": "Goliath Property Services · Cape Coral, FL",
+  "extraField": {
+   "label": "What does the property need?",
+   "placeholder": "Maintenance, a repair, a cleanout, a property check…"
+  },
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "Tell Ronnie about the property and the work you're thinking of…"
+  },
+  "submitLabel": "Send Message",
+  "slots": null,
+  "closedDays": [],
+  "closedNote": null,
+  "footnote": null
+ },
+ "footer": {
+  "about": null,
+  "kicker": "Ready when you are",
+  "title": "One message gets your property on Ronnie's list.",
+  "button": {
+   "label": "Message Ronnie",
+   "target": "schedule"
+  },
+  "extraLink": null
+ },
+ "social": {
+  "facebook": "https://facebook.com/ron.campbell.779",
+  "instagram": null
+ },
+ "press": [
+  {
+   "name": "Ronnie Campbell on Facebook",
+   "href": "https://facebook.com/ron.campbell.779",
+   "quote": "\"Owner/Operator at Goliath Property Services\" — Ronnie's own Facebook profile, Cape Coral, FL."
+  }
+ ],
+ "map": {
+  "query": "Cape Coral, FL",
+  "zoom": 11
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "lead": {
+  "askQuote": "ISO of a website designer. TIA",
+  "askType": "owner",
+  "askerName": "Ronnie Campbell",
+  "askerHandle": "Ronnie Campbell · facebook.com/ron.campbell.779",
+  "contactMethod": "Facebook Messenger (Message button on his profile) — no email or phone published",
+  "platform": "Facebook",
+  "postDate": "2026-02-07",
+  "sourcePostUrl": "https://facebook.com/100042634664789/posts/pfbid02N5wVS6pFzfUqt7h4RruUsYkUjiQ8cTzq4Ujo7JnBd7u7fu3Efumo8hbtEhzT5yHXl/",
+  "tier": 1
+ },
+ "_meta": {
+  "builtFrom": [
+   "GATE CHECK PASS (Dec 2, 2026): (1) DIRECT ASK — Ronnie Campbell's own Facebook post, Feb 7, 2026: 'ISO of a website designer. TIA' (proof: https://facebook.com/100042634664789/posts/pfbid02N5wVS6pFzfUqt7h4RruUsYkUjiQ8cTzq4Ujo7JnBd7u7fu3Efumo8hbtEhzT5yHXl/). (2) IDENTITY — his own FB profile Work section: 'Owner/Operator at Goliath Property Services, May 2020–Present'; lives in Cape Coral, FL (seen in Ju's logged-in Chrome, Dec 2, 2026 deep pass, ask #209 / T27). (3) CONTACT — Facebook Message button on his profile; no email or phone published anywhere. (4) NO-WEBSITE GATE (Dec 2, 2026) — no Facebook Page for the business exists (Pages search found only unrelated namesakes) and no website is linked anywhere; web search (Dec 2, 2026) finds no site or logo for Ronnie's business.",
+   "Namesakes excluded: other 'Goliath Property Services' Pages/entities exist in other states (Toledo OH, Pharr TX, and Florida Sunbiz filings not attributable to Ronnie from his own materials) — NONE of their facts, services, addresses or imagery were used. Every fact in this JSON traces to Ronnie's own post or his own profile."
+  ],
+  "colors": {
+   "primary": "#1E4D78",
+   "dark": "#0C1E33",
+   "source": "No published brand colours exist (no logo, Page or site to pull from). Palette created to fit the created logo and the trade: deep steel blue #1E4D78 grounded on navy #0C1E33, with the logo's bright steel-blue house mark as the artwork accent — a trustworthy contractor register, distinct from the fleet's other blues/teals (Warren Inspire teal #00525D; Sublime sage-teal)."
+  },
+  "fonts": {
+   "identified": "No published brand typography exists (no logo/site/Page branding to match). The created logo's lettering is a bold condensed uppercase sans — the brand's condensed-caps character is carried by the logo artwork and echoed in the page display face.",
+   "chosen": {
+    "display": "Barlow Condensed",
+    "body": "Archivo",
+    "accent": false
+   },
+   "why": "Barlow Condensed (tall, strong, contractor-register caps) echoes the created wordmark's condensed lettering; Archivo is a clean, highly legible grotesque for body text. Set EXPLICITLY in the JSON. Distinctness: no other mock pairs Barlow Condensed with Archivo (RDJ pairs Oswald/Manrope; PDG pairs Anton/Barlow).",
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published branding exists to match against (recorded in fieldGaps); the pairing deliberately serves the created brand identity (condensed bold caps = strength/'Goliath'). (b) READABLE — Barlow Condensed is used for headlines only; Archivo body text is clean and highly legible; no script or display face in any page text (accent false — the headline emphasis word renders in the display face itself)."
+  },
+  "dec1Checks": {
+   "clarityAtAGlance": "PASS — eyebrow states 'Cape Coral, FL · Property Services'; headline 'Property Services, Done Right.'; subheadline names the offer plainly (property care, maintenance, repairs, make-ready, owner-operated since 2020); service names are plain property-services offerings.",
+   "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected at full size: desktop (worker pressure-washing a driveway at a white canal home, palms, golden hour, one continuous scene) and mobile (worker and two-storey Florida home filling the frame). All 7 stills inspected — real textures/wear, no waxy surfaces, no melted tools, no garbled text, no faces in focus (workers seen from behind). 1 regeneration: the first desktop hero had a hard vertical seam at the text third — regenerated as a single continuous scene.",
+   "heroRenderSize": "PASS both viewports — desktop (2048×1152): the home + worker + spray occupy the right ~55% of frame width and ~65% of height; subject unmistakable at render size. Mobile (1408×1760): worker occupies ~38% of frame width and ~57% of height, home fills the upper frame — subject large and immediate.",
+   "imageCount": "PASS — 12 image instances: hero background (desktop + mobile compositions), 4 service images, 6 gallery images (incl. hero reuse per fleet pattern).",
+   "mapRealGoogleEmbed": "Set from JSON map field {query: 'Cape Coral, FL', zoom: 11} — locality only; no street address is published, none invented. Live-markup embed check recorded in verify.md.",
+   "hoursProminent": "No clock hours are published anywhere — honest descriptive rows instead (work by arrangement, checks scheduled with the owner, enquiries via Messenger), rendered in the announcement bar, footer Hours card and booking card per the template. No time invented; gap recorded in fieldGaps.",
+   "pop": "PASS — navy/steel-blue system with the bright-blue logo mark, condensed-caps display type, golden-hour Cape Coral imagery throughout; reads as a premium local contractor site, not a template."
+  },
+  "fieldGaps": [
+   "logo: STEP 3 of the sourcing order — CREATED because none exists. FIND was genuinely attempted: his profile carries no business logo or Page (Pages search found no Cape Coral Page for the business); web search (Dec 2, 2026) finds no site, logo or branding for Ronnie's Goliath Property Services. The created mark (bright steel-blue house + bold condensed GOLIATH lettering) is matched to the trade and the site's navy/steel palette, hand-matted per Logan Round 2, QA-passed on white/dark/mid-tone/cream + junction zoom, and re-checked against the live served file. If Ronnie has a real logo, swap it in before any send.",
+   "services: Ronnie publishes no service list anywhere. The four services are the generic offerings of the confirmed trade only (property care & maintenance, repairs & odd jobs, cleanouts & make-ready turnovers, property checks & keyholding) — no prices, no specialisms, no claims beyond 'property services'. Confirm his real service list before any send.",
+   "phone: none published anywhere → phone: null (the factory hides placeholder numbers at build; the contact block is carried by Messenger + location + booking form). Real number needed before any send.",
+   "email: none published anywhere → email: null. Real email needed before any send.",
+   "hours: none published → descriptive rows only (by arrangement / scheduled / Messenger), no times invented. Real hours needed before any send.",
+   "address: no street address published → locality only ('Cape Coral, FL'); map query is the locality, zoom 11. Real address needed before any send if he wants one shown.",
+   "photos: the business has no pullable photos (no Page, no site, personal profile only — personal photos are banned as mock assets). All imagery is generated for the concept and the gallery text says so; swap in Ronnie's own job photos on the live site.",
+   "canva: the Role-3 Canva finish could not run through the connector (standing gap for the whole mock line). Heroes were finished locally instead (polish, sizing, WebP) — the same treatment the Dec 1/2 fleet shipped with; recorded here per the both-steps rule's gap clause.",
+   "reviews/ratings: none published → null/empty; no trust numbers invented."
+  ],
+  "buildLog": [
+   {
+    "at": "2026-12-02T13:00-05:00",
+    "stage": "build start — gate check: direct ask ✓ (Ronnie Campbell, Facebook, Feb 7, 2026 — 'ISO of a website designer. TIA'); identity confirmed from his own profile Work section (Owner/Operator at Goliath Property Services since May 2020, Cape Coral FL) by the Dec 2, 2026 Chrome deep pass ✓; contact path ✓ (FB profile Message button); Dec 2 no-website gate ✓ — no Page, no site, nothing linked."
+   },
+   {
+    "at": "2026-12-02T13:01-05:00 → 13:05-05:00",
+    "stage": "research/logo FIND: web search for the business in Cape Coral returns no website, logo or Page for Ronnie's business (only unrelated namesakes in other states + unattributable Sunbiz filings) → logo step 3 CREATE. No services, hours, phone, email or street address published anywhere — all recorded as gaps, nothing invented."
+   },
+   {
+    "at": "2026-12-02T13:05-05:00 → 13:20-05:00",
+    "stage": "assets: logo generated on black ground and hand-matted (Logan Round 2 recipe), QA composites on white/dark/mid-tone/cream + junction zoom PASS; hero pair generated (first desktop hero rejected — hard seam — regenerated as one continuous scene) + 7 thematic stills, all realism-inspected; heroes finished to WebP, stills prepped to JPG (1400w, q84). Canva step: connector gap — local finish, recorded in fieldGaps."
+   },
+   {
+    "at": "2026-12-02T13:20-05:00",
+    "stage": "JSON written (rich Eclipse schema), fonts set explicitly (Barlow Condensed / Archivo), model3d=house + particles=true set explicitly, map = Cape Coral locality, hours = honest descriptive rows."
+   }
+  ]
+ }
+}
