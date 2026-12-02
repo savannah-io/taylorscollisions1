@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T17:13-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Poppins / Roboto / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T17:14-05:00 → 17:38-05:00",
+        "stage": "publish + live verify PASS (local build hung at \"Building\" for the full 240s timeout under shared-clone contention — documented fleet pattern — so verification ran in full against the live deploy per fleet precedent. Publish commit a6fbb91, pushed to savannah-io/taylorscollisions1 main — only this slug’s JSON + 12 assets staged; mocks:check clean for the slug (95 OK / 0 errors fleet). Deploy landed: report commit a6fbb91, slug live, 0 errors, 0 warnings. Live page HTTP 200, 119,335 bytes, ~0.78s fetch; exact footer label + noindex + real Google Map embed (1346 Rabbit Run) + tel:+19128566094 (phone x19) + sbey.bbiclean@gmail.com confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Poppins x8 / Roboto x32 / Newsreader x8, Anton refs 0; hours in all 3 placements (9:00 AM x5, Sunday placeholder row x3); 0 Taylor’s strings; all 15 asset URLs 200. Photo weight pass followed (commit 3115f4e: real photos re-encoded 1000w q80, served asset total 2,203 KB → 1,805 KB) and re-verified live at 3115f4e; LIVE logo.webp composited on cream — spelling exact, clean lockup, template mono-mask covers dark surfaces. Added to dataset as LP-15 + Mock Outreach Order Space LOCAL PROSPECTS section P15 (LP-13/P13 and LP-14/P14 were taken by Starling Plumbing and All Clean while this build was in flight — numbers taken at write time) + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
