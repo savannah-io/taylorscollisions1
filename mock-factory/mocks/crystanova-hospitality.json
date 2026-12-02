@@ -13,6 +13,14 @@
       {
         "at": "2026-12-02T01:12-05:00",
         "stage": "JSON written (rich Eclipse schema; Cormorant Garamond + Figtree; house-key + particles true; no map / no hours — recorded gaps, no locality or hours published)"
+      },
+      {
+        "at": "2026-12-02T01:08-05:00",
+        "stage": "publish: committed ddc07b9 (JSON + generated/crystanova-hospitality-* only), pushed; Vercel report polled — queue drained 06:12 UTC, report commit ddc07b9"
+      },
+      {
+        "at": "2026-12-02T01:13-05:00",
+        "stage": "live verify PASS: report status live, 0 errors; live page HTTP 200 (110,669 B HTML, 0.585s fetch, ≈1.44 MB per-viewport weight); all 15 asset URLs 200; footer label, noindex, fonts, email verified live; zero Taylor's data; LIVE logo.webp composited on white/cream/dark/mid-tone — clean on the site's light surfaces. Full record in the lead folder verify.md"
       }
     ],
     "builtFrom": [
