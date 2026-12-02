@@ -1,0 +1,345 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T01:00-05:00",
+        "stage": "build start + NAME RESOLUTION + gate check: ask post read (browser fetch + instagram-cli); @thecrystanova post history read (28 posts) establishing Trivanta (Jun 20, 2026) → name change Jul 3, 2026 → Terrazen → Crystanova final Jul 29, 2026; profiles read — GATE PASS (proof link live; DM route + published email trivantahospitality@gmail.com confirmed)"
+      },
+      {
+        "at": "2026-12-02T01:03-05:00 → 01:10-05:00",
+        "stage": "research + assets: brand-update graphic + profile picture pulled; logo FOUND in the group's own graphic, cropped + hand-matted + QA composites; hero desktop + mobile and gen-1..gen-8 generated hyper-real, realism-inspected on a contact sheet (all pass first generation); PIL finish; palette sampled from the real logo"
+      },
+      {
+        "at": "2026-12-02T01:12-05:00",
+        "stage": "JSON written (rich Eclipse schema; Cormorant Garamond + Figtree; house-key + particles true; no map / no hours — recorded gaps, no locality or hours published)"
+      }
+    ],
+    "builtFrom": [
+      "Instagram ask post https://www.instagram.com/p/DaD1VpECGT0/ (read Dec 2, 2026): Aaditya Gupta (@sohanlal_012), co-author CRYSTANOVA HOSPITALITY GROUP (@thecrystanova), Jun 26, 2026 — direct ask for a premium, modern website for the group (then named Trivanta Hospitality Group); graphic requirements: responsive design, SEO friendly, fast loading, secure & reliable, easy to manage; brand described as luxury, comfort, unforgettable experiences, elegance, trust, professionalism; contact via DM or trivantahospitality@gmail.com",
+      "instagram-cli profile @thecrystanova (Dec 2, 2026): CRYSTANOVA HOSPITALITY GROUP, business account, 91 followers, 25 posts; bio: Founder & CEO @sohanlal_012, Hospitality & Hotel Management, building exceptional stays across India, Hotels•Resorts, DM for investments; business email trivantahospitality@gmail.com; country India; no website, no phone, no address published",
+      "instagram-cli profile @sohanlal_012 (Dec 2, 2026): Aaditya Gupta, creator account, 852 followers; bio identifies him as Founder & CEO @thecrystanova",
+      "instagram-cli posts @thecrystanova, 28 posts (Dec 2, 2026): launch as Trivanta Hospitality Group (Jun 20-28, 2026: hotels | resorts | heritage stays; vision/mission; lease search in Mahabaleshwar, Mussoorie, Coorg, Munnar, Darjeeling with preferred property criteria 80+ rooms, pool, spa, gym, restaurant, banquet hall, lawns, parking; revenue-sharing offer listing professional operations, revenue management & dynamic pricing, sales & marketing, OTA & direct booking optimisation, guest experience, brand positioning); name-change post Jul 3, 2026; Terrazen-era posts Jul 5-15, 2026 (strategic hotel management, operational excellence, sustainable growth, ADR/RevPAR revenue content, lease & revenue-sharing partnership post repeating the same email); brand-update post Jul 29, 2026 (Terrazen → Crystanova, final brand identity, previous name unavailable) — its graphic carries the group's real Crystanova logo and brand palette",
+      "Brand-update graphic (pulled via hatch-zeitgeist thumbnail, Dec 2, 2026): the group's real logo — deep-green serif 'C' emblem with palace, mountains, pines and lotus over CRYSTANOVA / HOSPITALITY GROUP / PRIVATE LIMITED lettering, deep forest green + antique gold on cream"
+    ],
+    "colors": {
+      "dark": "#0D2519",
+      "primary": "#A48351",
+      "source": "Sampled from the group's REAL Crystanova logo (brand-update graphic, Dec 2, 2026): dark #0D2519 = the median of the logo's deep-green lettering cluster (RGB 13,37,25); primary #A48351 = the median of the logo's antique-gold cluster (RGB 164,131,81). Cream ground of the logo artwork is the pairing paper tone carried by the editorial vibe."
+    },
+    "doNotSend": "Sending is HELD — build only. Nobody was contacted. The name resolution (Trivanta → Crystanova) should be surfaced to Ju before any outreach.",
+    "fieldGaps": [
+      "NAME: built under Crystanova Hospitality Group (the group's current, self-declared FINAL name, Jul 29, 2026) — the ask post's 'Trivanta' name was abandoned by the group itself for legal/availability reasons (via an intermediate name, Terrazen). Recorded in lead.notes; confirm Ju is content with the resolved name before any outreach.",
+      "phone: none published anywhere in the group's own materials (profile business_info phone is null; no post publishes one) — phone is null; the factory hides non-real numbers, so the contact block is carried by the published email, the Instagram route and the inquiry form.",
+      "address / HQ city: none published — country is India and the bio says 'across India' only. No street address or HQ city is shown; footer carries the email + India line instead.",
+      "map: NO map embed — the group's own materials publish no locality or HQ city (India-wide only), so per the build instructions no map is set and no address was invented. This is a deliberate, recorded exception to the Dec 1 map rule: there is no real locality to embed.",
+      "hours: a hospitality group publishes no opening hours — none are shown; announcement.hours is null and the gap is recorded here (descriptive placements carry 'Hotels · Resorts · Heritage Stays' instead). Recorded exception to the Dec 1 hours rule for the same reason as the map.",
+      "properties: the group names NO operating properties, room counts, clients or affiliations in its own materials — none are claimed. Its posts describe a building/pre-launch group seeking lease and revenue-sharing partner hotels (preferred criteria 80+ rooms with pool/spa/gym/restaurant/banquet/lawns/parking, and lease destinations Mahabaleshwar, Mussoorie, Coorg, Munnar, Darjeeling); the mock presents the partnership offer, not a property portfolio.",
+      "rating / reviews: none exist for the group — sections hidden (null/empty).",
+      "email: trivantahospitality@gmail.com is the group's published business email (ask post + profile business_info + partnership posts) — it keeps the group's original name because the group still publishes it under Crystanova; shown exactly as published, not 'corrected'.",
+      "images: no real property photos are pullable (the group has no properties pictured in its own materials; its posts are graphics/text). All 13 image instances are generated hyper-realistic thematic scenes (hero pair + gen-1..gen-8), disclosed as illustrative in the gallery text and here; they are not presented as photos of actual Crystanova properties.",
+      "Canva finish: the Canva connector cannot upload local files / has no asset input (documented standing gap) — heroes and stills were finished locally with PIL (crop/resize/colour) instead; crystanova-hospitality-hero.webp sits in the lead folder's canva/ as the finished hero record. Recorded, not skipped silently.",
+      "model3d: 'house-key' from the assets-3d library — the library has NO hotel, building or bell model; house-key's recorded trade (real estate, rentals, locksmith) is the closest key/access match for a hotel group, chosen per the build instruction's key/building/bell preference rather than forcing a wrong-trade scene model. effects.particles set explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Figtree",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": {
+        "correct": "PASS (Dec 1, 2026) — verified against the group's actual branding: logo + post graphics are elegant serif caps; Cormorant Garamond matches that hand, and the found logo artwork on the page carries the exact lettering.",
+        "readability": "PASS (Dec 1, 2026) — Cormorant Garamond is a clean, high-legibility serif used at headline sizes only; body text is Figtree, a highly legible sans at every size. No script or display face appears in page text; serif character lives in the logo artwork and headlines."
+      },
+      "identified": "The group's real logo lettering: 'CRYSTANOVA' in deep-green high-contrast serif capitals with tracked gold 'HOSPITALITY GROUP' beneath; its post graphics use the same elegant serif caps for headlines over cream. Serif caps throughout its branding; no sans system published.",
+      "why": "Cormorant Garamond is the factory library's refined high-contrast serif — the closest match to the logo's serif capitals; the exact lettering is carried by the real logo artwork itself. Figtree body = warm, highly legible modern sans for partnership copy. The pairing (Cormorant Garamond + Figtree) is used by no other mock in the fleet (Cormorant appears elsewhere only with Jost, Manrope and Nunito bodies)."
+    },
+    "logo": "FOUND (step 1 of the sourcing order) — the group's real Crystanova logo, cropped from its own Jul 29, 2026 brand-update graphic (the same artwork as its @thecrystanova profile picture). Hand-matted locally per the Round 2 recipe: cream ground keyed by colour-distance ramp (0.04→0.22) with a soft floor and un-premultiply, panel-border remnants in the top corners zeroed; no factory keying. QA gate passed locally on white, dark, cream and mid-tone composites — wordmark complete, no box or halo; on the dark composite the deep-green lettering reads as its gold outline (inherent to the real artwork — the site's nav is light, where the logo reads exactly as the group publishes it). logo.withName not set: the name is inside the logo artwork itself. Live-file re-check recorded in verify.md."
+  },
+  "about": "Crystanova Hospitality Group Private Limited is an Indian hospitality group founded by Aaditya Gupta, building exceptional stays across India — hotels, resorts and heritage stays. The group partners with hotel owners through professional hotel operations, long-term lease agreements and revenue-sharing models, with a focus on revenue growth, guest satisfaction and long-term value creation. Its vision is to become one of India's most respected hospitality brands; its mission is to create exceptional destinations where guests feel valued, inspired and at home.",
+  "address": null,
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Hotels · Resorts · Heritage Stays",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Hotel owners · Investors · Developers · Across India",
+    "cardTitle": "Partner Inquiry",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Partnership type",
+      "placeholder": "Lease, revenue sharing, management, investment…"
+    },
+    "eyebrow": "Partner With Crystanova",
+    "footnote": "Prefer email? Write to trivantahospitality@gmail.com — the address the group publishes for partnerships and investments.",
+    "notesField": {
+      "label": "About your property",
+      "placeholder": "Location, rooms, and what you're hoping to achieve…"
+    },
+    "slots": null,
+    "submitLabel": "Send This Inquiry",
+    "text": "Own a hotel or resort, or exploring an investment or partnership? Tell us about your property and goals — the Crystanova team will reach back out. You can also email trivantahospitality@gmail.com directly.",
+    "title": [
+      "Start A",
+      "Conversation"
+    ]
+  },
+  "businessName": "Crystanova Hospitality Group",
+  "ctaBand": {
+    "bookLabel": "Start A Conversation ↓",
+    "callLabel": null,
+    "kicker": "Hotel owners · Investors · Developers · Strategic partners",
+    "title": [
+      "Grow Together.",
+      "Succeed Together."
+    ]
+  },
+  "ctaText": "Partner With Us",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "trivantahospitality@gmail.com",
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Figtree",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": "Crystanova Hospitality Group Private Limited — hotel management, lease and revenue-sharing partnerships across India. Email trivantahospitality@gmail.com.",
+    "button": {
+      "label": "Partner With Us",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's build exceptional stays together."
+  },
+  "gallery": {
+    "eyebrow": "Crystanova Hospitality Group",
+    "images": [
+      {
+        "alt": "Heritage palace hotel at golden hour with lawns and pine trees",
+        "src": "generated/crystanova-hospitality-gen-5.jpg"
+      },
+      {
+        "alt": "Resort infinity pool at dusk above misty green hills",
+        "src": "generated/crystanova-hospitality-gen-2.jpg"
+      },
+      {
+        "alt": "Elegant hotel suite with carved headboard and a hill view",
+        "src": "generated/crystanova-hospitality-gen-3.jpg"
+      },
+      {
+        "alt": "Banquet hall set for an evening event with lotus centrepieces",
+        "src": "generated/crystanova-hospitality-gen-6.jpg"
+      },
+      {
+        "alt": "Spa treatment room with lotus bowls and candlelight",
+        "src": "generated/crystanova-hospitality-gen-7.jpg"
+      },
+      {
+        "alt": "Mountain resort terrace at sunrise above forested ridges",
+        "src": "generated/crystanova-hospitality-gen-8.jpg"
+      }
+    ],
+    "text": "Hotels, resorts and heritage stays across India's leading destinations. (Illustrative scenes in the group's style — partner properties join the real build.)",
+    "title": "The World We're Building."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/crystanova-hospitality-hero.jpg",
+      "mobile": "generated/crystanova-hospitality-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "India · Hotels · Resorts · Heritage Stays",
+    "headline": [
+      "Exceptional Stays,",
+      "Built Across *India.*"
+    ],
+    "primaryCta": {
+      "label": "Partner With Us",
+      "target": "schedule"
+    },
+    "scrollCue": "See What We Do",
+    "secondaryCta": {
+      "label": "Our Story",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "value": "Hotels",
+        "label": "Resorts · Heritage stays"
+      },
+      {
+        "value": "Lease",
+        "label": "& revenue-sharing partnerships"
+      },
+      {
+        "value": "India",
+        "label": "Tourist & business destinations"
+      }
+    ],
+    "subheadline": "Crystanova Hospitality Group partners with hotel owners to run exceptional hotels and resorts — professional operations, revenue management and guest experiences built for long-term growth.",
+    "tagline": "Hotel management · Lease & revenue-sharing partnerships · Guest-first hospitality"
+  },
+  "hours": null,
+  "lead": {
+    "askQuote": "I'm building the online presence for Trivanta Hospitality Group, and I'm looking for a talented web developer or agency to create a premium, modern, and user-friendly website that reflects our vision of luxury hospitality.",
+    "askType": "direct",
+    "askerName": "Aaditya Gupta (@sohanlal_012)",
+    "notes": "Master Tracker ask #31 (queue lead-0031). Instagram direct ask, Jun 26, 2026, co-authored by the group's account @thecrystanova. NAME RESOLUTION (Dec 2, 2026): the ask names Trivanta Hospitality Group, the name the group launched under on Jun 20, 2026; the SAME account then announced a name change on Jul 3, 2026 (posts as Terrazen Hospitality Group, Jul 5-15), and on Jul 29, 2026 announced Terrazen Hospitality Group Private Limited is now Crystanova Hospitality Group Private Limited — 'final brand identity', previous name unavailable, vision/values/leadership unchanged. Same entity, same account, same published email (trivantahospitality@gmail.com) throughout. Mock built under the current, final name: Crystanova Hospitality Group; slug crystanova-hospitality. GATE CHECK PASS: proof post read live; contact routes confirmed — Instagram DM to @thecrystanova / @sohanlal_012 and the published email in the ask post itself. Sending is HELD — build only, nobody contacted.",
+    "platform": "Instagram",
+    "postDate": "2026-06-26",
+    "sourcePostUrl": "https://www.instagram.com/p/DaD1VpECGT0/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Crystanova Hospitality Group",
+    "src": "generated/crystanova-hospitality-logo.png"
+  },
+  "model3d": "house-key",
+  "model3dTrade": "hospitality — hotel key / guest access & rentals (best trade match in the assets-3d library; no hotel/building/bell model exists)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What We Do",
+      "target": "services"
+    },
+    {
+      "label": "The World",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Partner With Us",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Professional hotel operations, end to end",
+      "Revenue management & dynamic pricing",
+      "Sales, marketing & direct-booking optimisation",
+      "Guest experience excellence at every property"
+    ],
+    "promisesTitle": "What partners can expect",
+    "steps": [
+      {
+        "body": "To become one of India's most respected hospitality brands, recognised for excellence, innovation and unforgettable guest experiences — destinations where guests feel valued, inspired and at home.",
+        "icon": "heart",
+        "title": "The Vision"
+      },
+      {
+        "body": "Crystanova works with property owners to unlock the full potential of their hotels — professional operations, revenue optimisation and transparent partnerships that protect the identity and vision of each asset.",
+        "icon": "building",
+        "title": "The Partnership"
+      },
+      {
+        "body": "Behind every great stay is a passionate team. The group builds a culture of excellence, integrity, innovation and guest-first service, led by founder Aaditya Gupta.",
+        "icon": "user-group",
+        "title": "The People"
+      }
+    ],
+    "text": "The group began in June 2026 and, after two brand updates to secure a unique and legally available identity, now moves forward under its final name: Crystanova Hospitality Group Private Limited. The vision, values, leadership and commitment to redefining hospitality remain exactly the same.",
+    "title": [
+      "New Name.",
+      "Same Vision."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Professional, end-to-end hotel operations — smart operations, empowered teams and guest-first service that builds hotels travellers trust and love.",
+      "icon": "building",
+      "image": "generated/crystanova-hospitality-gen-1.jpg",
+      "name": "Hotel Management & Operations"
+    },
+    {
+      "blurb": "Long-term lease agreements for well-located hotels — the stability of a lease with a reliable operating partner focused on your property's potential.",
+      "icon": "key",
+      "image": "generated/crystanova-hospitality-gen-5.jpg",
+      "name": "Lease Partnerships"
+    },
+    {
+      "blurb": "Your property's success is the shared goal — revenue sharing without the burden of fixed lease costs, built on transparent partnership.",
+      "icon": "currency",
+      "image": "generated/crystanova-hospitality-gen-2.jpg",
+      "name": "Revenue-Sharing Partnerships"
+    },
+    {
+      "blurb": "Revenue management and dynamic pricing, with OTA and direct-booking optimisation — decisions driven by ADR and RevPAR, not guesswork.",
+      "icon": "rocket",
+      "image": "generated/crystanova-hospitality-gen-4.jpg",
+      "name": "Revenue Management"
+    },
+    {
+      "blurb": "Sales and marketing, brand positioning and long-term growth — building a trusted hospitality brand across India, property by property.",
+      "icon": "sparkles",
+      "image": "generated/crystanova-hospitality-gen-6.jpg",
+      "name": "Sales, Marketing & Brand Positioning"
+    },
+    {
+      "blurb": "Luxury escapes, heritage experiences and business and leisure travel — stays designed to create lasting memories, inspired by India's heritage, culture and landscapes.",
+      "icon": "heart",
+      "image": "generated/crystanova-hospitality-gen-3.jpg",
+      "name": "Guest Experience & Heritage Stays"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Partner With Us →",
+    "text": "Hotel management and partnerships for owners who want more from their property — operations, revenue and guest experience under one roof.",
+    "title": "Manage. Grow. Delight."
+  },
+  "slug": "crystanova-hospitality",
+  "social": {
+    "facebook": null,
+    "instagram": "https://www.instagram.com/thecrystanova"
+  },
+  "theme": {
+    "dark": "#0D2519",
+    "primary": "#A48351"
+  },
+  "town": "India",
+  "trade": "Hotel management & hospitality group",
+  "vibe": "editorial"
+}
