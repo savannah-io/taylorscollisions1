@@ -21,6 +21,11 @@
         "at": "2026-12-02 ~14:45 ET",
         "note": "Rich Eclipse-schema JSON written; fonts set explicitly; model3d=dress-form (retail/fashion boutique — the INDEX has no hat model; closest trade match, never a wrong-trade force); particles explicitly true.",
         "stage": "json"
+      },
+      {
+        "at": "2026-12-02 ~15:30 ET",
+        "note": "Published: commit 46a8ed6 (11 files — mock JSON + logo/hero/gallery webps). Live verify PASSED after a fleet-wide Vercel queue stall (deploy line sat at 19:00 UTC commit 9b13370 for ~80 min across 22 pushes; full local build of the same tree passed 109 live / 0 errors, then the live report advanced to 98ab63a with this slug live, 0 errors). Live checks: page 200, correct title, headline/services/booking form in markup, descriptive hours row ×3, real Google embed q=Bowling Green, KY z=11, live logo file viewed on dark ground — clean. See verify.md.",
+        "stage": "publish + live verify"
       }
     ],
     "builtFrom": [
