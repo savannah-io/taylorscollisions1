@@ -1,0 +1,370 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T14:16-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-12-02T14:16-05:00 → 14:24-05:00",
+        "stage": "research (deep-pass confirmed facts re-verified: facebook-cli post read confirms the ask is public, Jun 2, 2026, 15 comments, verbatim 'I Need a website built / Anyone have info for me please.'; Page fetch confirms Chosen One Fragrance, professional account, 766 followers. facebook-cli profile/timeline = 403 for his profile and the Page (non-friend gating) and web search returns only unrelated businesses, so no product list, prices, hours, email or logo file are pullable — all recorded as gaps, nothing borrowed from same-name businesses)"
+      },
+      {
+        "at": "2026-12-02T14:25-05:00 → 14:38-05:00",
+        "stage": "assets (logo + hero pair + 6 photorealistic thematic stills generated and realism-inspected one by one — hero desktop: amber/gold-cap bottles on black gloss, subject right / clean dark left; hero mobile: portrait bottle group filling the frame; gen-1 shelf lineup; gen-2 beauty & personal care still life; gen-3 gift box; gen-4 careful shipping pack-out; gen-5 tester counter; gen-6 golden oil pour macro. No text, no logos, no faces; all passed first generation, 0 regenerations. Logo hand-matted locally with the Logan black-ground recipe and QA-gated on white/navy/mid-tone/cream + junction zoom. PIL finish in place of Canva — standing connector gap, recorded in fieldGaps)"
+      },
+      {
+        "at": "2026-12-02T14:41-05:00",
+        "stage": "JSON written"
+      }
+    ],
+    "builtFrom": [
+      "Chrome deep pass, Dec 2, 2026 (Ju's logged-in Chrome): Mustafa Coleman's own profile — cover and profile picture branded 'CHOSEN ONE FRAGRANCE', Work: 'Chosen One Fragrance'; the Chosen One Fragrance Page (766 followers, category 'Spa, Beauty & Personal Care' / 'Beauty, cosmetic & personal care', bio 'Yes We Ship', address 7315 B Parklane Rd, West Columbia, SC, phone (803) 309-9084, Messenger; no website link anywhere)",
+      "facebook-cli post read (this run): his ask post is public — 'I Need a website built / Anyone have info for me please.', Jun 2, 2026, 15 comments",
+      "Facebook Page fetch (this run): 'Chosen One Fragrance', professional account, 766 followers — facebook.com/people/Chosen-One-Fragrance/100057693751381/"
+    ],
+    "colors": {
+      "primary": "#C9A24B",
+      "dark": "#12100C",
+      "source": "No published digital palette is accessible (his branding lives in Facebook cover/profile art that this run's tools cannot download — facebook-cli 403). Palette is matched-to-register and DISCLOSED as such: the luxury fragrance register of his trade — metallic gold on warm near-black — carried consistently through the logo recreation and the generated imagery (amber glass, gold caps). Swap in his real brand colours pre-send if he publishes them."
+    },
+    "fieldGaps": [
+      "hours: none published anywhere accessible — hours rows are descriptive placeholders ('Hours coming soon — call (803) 309-9084…'), listed here as placeholders, never a fixed schedule. Swap in real hours pre-send.",
+      "email: none published — null; the contact block carries his real phone, real address, the Facebook Page route and the demo form.",
+      "products/prices: NOT published in any material this run could read (facebook-cli 403 on profile + Page; Page fetch is text-only; web search returns only unrelated businesses). Services are presented at his Page's own published category level — fragrance / beauty, cosmetic & personal care — as a documented concept menu. No product names, brands or prices invented. Swap in his real lineup pre-send.",
+      "logo: his real branding exists (FB cover/profile picture reads 'CHOSEN ONE FRAGRANCE') but the image file is not pullable via available tools, so an exact-name recreation was generated (gold serif caps + faceted-cap bottle motif, the name he uses) and hand-matted per the Logan recipe; QA gate passed on white/navy/mid-tone/cream + junction zoom. The artwork's colours are matched-to-register, NOT sampled from his real logo — replace with his real logo file pre-send if he provides one.",
+      "real photos: none pullable this run (Facebook media not downloadable via the connector for non-friends) — the full image set is AI-generated concept imagery in his trade's world, disclosed in the gallery text and every alt. Generated images are brand-world imagery, not photos of his actual shop or products.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run — assets finished locally (PIL prep, WebP/JPG q84) per prior fleet runs; recorded as a gap, not skipped silently.",
+      "motion: no video element — still-image version shipped per pipeline; gap recorded.",
+      "rating / reviewCount / reviews: none verified — hidden (no invented reviews)."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Playfair Display",
+        "body": "Jost",
+        "accent": "Playfair Display"
+      },
+      "identified": "His branding (FB cover/profile art) sets 'CHOSEN ONE FRAGRANCE' as the brand name; the artwork itself was not downloadable this run, so no lettering style could be sampled directly. No published digital font found.",
+      "why": "Playfair Display — a refined high-contrast editorial serif — is the deliberate luxury-fragrance register match for a gold-serif wordmark brand; Jost body gives the clean geometric elegance of a perfume-house label. This exact triple is used by NO other mock: the fleet's other fragrance mock (Kash.Odeur) pairs Bodoni Moda/Montserrat; Dreamin Bundles pairs Playfair with Poppins body, Eve Rifkah with Manrope, Misfit with Lato/Newsreader — the Jost body makes this pairing visibly distinct. Set EXPLICITLY, never inherited.",
+      "dec1Checks": {
+        "correct": "Display Playfair Display matches the gold serif-caps register of the recreated wordmark and the luxury fragrance trade; body Jost matches the clean label-style text a fragrance boutique uses. His real logo lettering could not be sampled (file not pullable) — disclosed in _meta.logo.",
+        "readable": "PASS — no script or hard-to-read display face in page text; Playfair Display headings + Jost body are clean, highly legible Google Fonts."
+      }
+    },
+    "logo": {
+      "source": "RECREATION (step 2 of the sourcing order) — his real logo/branding exists in his Facebook cover/profile art ('CHOSEN ONE FRAGRANCE') but the file is not pullable via this run's tools (facebook-cli 403, Page fetch text-only). The recreation carries his exact business name in gold serif capitals with a faceted-cap perfume bottle motif, generated on a pure black ground.",
+      "treatment": "Hand-matted locally with the Logan round-2 recipe (alpha smoothstep ramp on max-channel 0.05→0.32, soft floor at 0.08, un-premultiply, alpha zeroed wherever source max-channel < 0.34) and shipped as a truly transparent PNG (1578×732). QA gate passed: composites on white, navy, mid-tone and cream — clean gold on every surface, no box, halo or fringe — plus a 3× junction zoom at the bottle/lettering junction. Name is inside the artwork, so nav is logo-only per the nav-rule exception."
+    }
+  },
+  "about": "Chosen One Fragrance is Mustafa Coleman's fragrance and beauty shop at 7315 B Parklane Rd in West Columbia, SC — perfumes, colognes and personal care, picked out in person at the counter or shipped to your door ('Yes We Ship,' in the Page's own words). In June 2026 Mustafa went looking for a website builder in his own words — 'I Need a website built. Anyone have info for me please.' This free mock concept by Boro Websites shows what that site could look like.",
+  "address": "7315 B Parklane Rd, West Columbia, SC",
+  "announcement": {
+    "hours": "Yes, we ship — call (803) 309-9084 or message the Page to order",
+    "mobilePill": "West Columbia, SC",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Chosen One Fragrance · West Columbia, SC",
+    "cardTitle": "Ask About A Scent",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "For",
+      "placeholder": "Yourself, a gift, a restock…"
+    },
+    "eyebrow": "Ask About A Scent",
+    "footnote": null,
+    "notesField": {
+      "label": "What are you looking for?",
+      "placeholder": "A scent you love, something new to try, a gift…"
+    },
+    "slots": null,
+    "submitLabel": "Send This Request",
+    "text": "Tell the shop what you're hunting for — or call (803) 309-9084, or message the Chosen One Fragrance Page on Facebook. Orders are confirmed with you directly.",
+    "title": [
+      "Find Your",
+      "Scent"
+    ]
+  },
+  "businessName": "Chosen One Fragrance",
+  "ctaBand": {
+    "bookLabel": "Ask About A Scent ↓",
+    "callLabel": "Call (803) 309-9084",
+    "kicker": "Fragrances · Beauty & Personal Care · Yes, We Ship",
+    "title": [
+      "Smell Like",
+      "*The Chosen One.*"
+    ]
+  },
+  "ctaText": "Ask About A Scent",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Jost",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Chosen One Fragrance is Mustafa Coleman's fragrance & beauty shop in West Columbia, SC — fragrances and personal care in person on Parklane Rd, or shipped to your door.",
+    "button": {
+      "label": "Ask About A Scent",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Come find your scent."
+  },
+  "gallery": {
+    "eyebrow": "Chosen One Fragrance",
+    "images": [
+      {
+        "alt": "Amber and clear perfume bottles with gold caps glowing on a black boutique counter — generated concept image",
+        "src": "generated/chosen-one-fragrance-hero.webp"
+      },
+      {
+        "alt": "A lineup of perfume bottles in amber, clear and green glass on a dark wood shelf — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-1.jpg"
+      },
+      {
+        "alt": "Beauty and personal care still life — pump bottle, golden body butter and oil dropper on dark stone — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-2.jpg"
+      },
+      {
+        "alt": "Two perfume bottles resting in a black gift box with gold ribbon — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-3.jpg"
+      },
+      {
+        "alt": "Perfume bottles wrapped in paper beside an open shipping box, packed to travel — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-4.jpg"
+      },
+      {
+        "alt": "Perfume tester bottles and scent strips on a black marble counter — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-5.jpg"
+      },
+      {
+        "alt": "Golden fragrance oil pouring into a small glass bottle, backlit — generated concept image",
+        "src": "generated/chosen-one-fragrance-gen-6.jpg"
+      }
+    ],
+    "text": "Gold caps, amber glass and scents worth slowing down for — the world of Chosen One Fragrance. (Concept imagery for this free mock — the shop's own photos drop straight into these slots on the real build.)",
+    "title": [
+      "The Shop,",
+      "*In Gold.*"
+    ]
+  },
+  "guarantee": null,
+  "headline": "Fragrance & beauty — West Columbia, SC",
+  "hero": {
+    "background": {
+      "desktop": "generated/chosen-one-fragrance-hero.webp",
+      "mobile": "generated/chosen-one-fragrance-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "West Columbia, SC · Fragrance & Beauty",
+    "headline": [
+      "Your Signature Scent,",
+      "*Starts Here.*"
+    ],
+    "primaryCta": {
+      "label": "Ask About A Scent",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Scents",
+    "secondaryCta": {
+      "label": "See What's In Store",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "followers on the Chosen One Fragrance Page",
+        "value": "766"
+      },
+      {
+        "label": "7315 B Parklane Rd, West Columbia, SC",
+        "value": "Parklane Rd"
+      },
+      {
+        "label": "shipping, in the Page's own words",
+        "value": "Yes, We Ship"
+      }
+    ],
+    "subheadline": "Chosen One Fragrance is Mustafa Coleman's fragrance and beauty shop on Parklane Rd in West Columbia, SC — perfumes, colognes and personal care, picked out in person or shipped to your door.",
+    "tagline": "Fragrances · Beauty & Personal Care · Gifts · Shipping"
+  },
+  "hours": [
+    {
+      "days": "Shop Hours",
+      "time": "Hours coming soon — call (803) 309-9084 to check today's hours"
+    },
+    {
+      "days": "Shipping Orders",
+      "time": "Message the Facebook Page any time — yes, we ship"
+    }
+  ],
+  "lead": {
+    "askQuote": "I Need a website built\nAnyone have info for me please.",
+    "askType": "direct",
+    "askerHandle": "mustafa.coleman.5 (Facebook profile)",
+    "askerName": "Mustafa Coleman",
+    "contactMethod": "Facebook Page message (Chosen One Fragrance Page) · Phone available ((803) 309-9084)",
+    "platform": "Facebook",
+    "postDate": "2026-06-02",
+    "sourcePostUrl": "https://www.facebook.com/mustafa.coleman.5/posts/pfbid0eMj263Zft76aVrA4bz6tAWAaMXSFPZX3SjkRRcdNJt5QVf9PFjYc6ku5B2CKXyX2l",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Chosen One Fragrance logo — gold perfume bottle over gold serif lettering (recreated for this concept; his real logo file could not be pulled from Facebook)",
+    "src": "generated/chosen-one-fragrance-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "7315 B Parklane Rd, West Columbia, SC",
+    "zoom": 15
+  },
+  "model3d": "perfume-bottle",
+  "model3dTrade": "beauty/fragrance boutique — perfume bottle",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Shop",
+      "target": "gallery"
+    },
+    {
+      "label": "About",
+      "target": "process"
+    },
+    {
+      "label": "Ask About A Scent",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About A Scent",
+    "target": "schedule"
+  },
+  "phone": "(803) 309-9084",
+  "process": {
+    "eyebrow": "About The Business",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Fragrance and beauty in one stop",
+      "A real shop on Parklane Rd — not just a page",
+      "Shipping available — 'Yes We Ship'",
+      "Call or message — a person answers"
+    ],
+    "promisesTitle": "Why people choose Chosen One Fragrance",
+    "steps": [
+      {
+        "body": "Chosen One Fragrance has a real home: 7315 B Parklane Rd in West Columbia, SC. Come by, work through the scents in person, and leave with the one that's yours.",
+        "icon": "building",
+        "title": "On Parklane Rd"
+      },
+      {
+        "body": "The shop is Mustafa Coleman's — his name is on the Page, his work history is the business, and he's the one who answers when you call or message. No call center, no middleman.",
+        "icon": "user-group",
+        "title": "Run By Mustafa"
+      },
+      {
+        "body": "Not local? The Page says it plainly: 'Yes We Ship.' Message the shop, pick your scent, and it comes to you — packed carefully, bottle by bottle.",
+        "icon": "truck",
+        "title": "Yes, We Ship"
+      }
+    ],
+    "text": "One shop, one name on the door, one standard: the right scent, found in person or shipped with care.",
+    "title": [
+      "One Shop.",
+      "*One Standard.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "kicker": null,
+    "moreLabel": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Perfumes and colognes, lined up and ready to try — the heart of the shop. Come find the one that smells like you.",
+      "icon": "sparkles",
+      "image": "generated/chosen-one-fragrance-gen-1.jpg",
+      "name": "Fragrances"
+    },
+    {
+      "blurb": "The Page's own category — beauty, cosmetic & personal care. Oils, butters and everyday care sitting right alongside the scents.",
+      "icon": "heart",
+      "image": "generated/chosen-one-fragrance-gen-2.jpg",
+      "name": "Beauty & Personal Care"
+    },
+    {
+      "blurb": "Not sure which one is yours? Slow down at the counter, try the testers, and let the scent pick you — that's what the shop is for.",
+      "icon": "swatch",
+      "image": "generated/chosen-one-fragrance-gen-5.jpg",
+      "name": "Find Your Scent"
+    },
+    {
+      "blurb": "Fragrance makes the gift — bottles boxed up and ready to give, for birthdays, holidays, or just because.",
+      "icon": "gift",
+      "image": "generated/chosen-one-fragrance-gen-3.jpg",
+      "name": "Gifts & Sets"
+    },
+    {
+      "blurb": "'Yes We Ship' — the Page's own words. Message the shop, pick your scent, and it travels to you, packed bottle by bottle.",
+      "icon": "truck",
+      "image": "generated/chosen-one-fragrance-gen-4.jpg",
+      "name": "Shipping — Yes, We Ship"
+    },
+    {
+      "blurb": "See something on the Page, or hunting for something specific? Call (803) 309-9084 or send a message — Mustafa will get you sorted.",
+      "icon": "chat",
+      "image": "generated/chosen-one-fragrance-gen-6.jpg",
+      "name": "Call Or Message The Shop"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Ask About A Scent →",
+    "text": "Fragrance and beauty, the way the Page itself describes the shop — this concept shows how Chosen One Fragrance's services would present on the real site. Call or message the shop for today's lineup.",
+    "title": "What Chosen One Fragrance Does."
+  },
+  "slug": "chosen-one-fragrance",
+  "social": {
+    "facebook": "https://facebook.com/people/Chosen-One-Fragrance/100057693751381/",
+    "instagram": null
+  },
+  "tagline": null,
+  "theme": {
+    "dark": "#12100C",
+    "primary": "#C9A24B"
+  },
+  "town": "West Columbia, SC",
+  "trade": "Fragrance & beauty boutique",
+  "vibe": "soft-luxe"
+}
