@@ -1,0 +1,376 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T16:33-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 10; prior attempt died mid-build leaving only 2 duplicate FB headshot files — research redone via Places + Instagram connector + web, generated assets all new)"
+      },
+      {
+        "at": "2026-12-02T16:33-05:00 → 16:40-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: Google/Places record carries NO website link — links are FB Page, IG and Yelp only; IG business profile website null; targeted searches surface only same-named shops in other states — GATE PASSES, no website exists; facts confirmed: 63 E Main St, Statesboro, GA 30458; phone (912) 243-9466 re-confirmed on the live listing; Google rating 4.9 / 31 reviews; hours Mon–Fri 9 AM–6 PM, Sat–Sun closed per the Google listing via Birdeye mirror; founded December 2013 by Paul R Johnson Sr 'Pastor J'; business email pjazeproductions@gmail.com published on the IG business profile; logo search exhausted — IG/FB profile pictures are the owner's headshot, no logo artwork exists anywhere)"
+      },
+      {
+        "at": "2026-12-02T16:41-05:00 → 16:52-05:00",
+        "stage": "assets (logo step-3 CREATED — gold crown over crossed scissors, KINGDOM CUTS in gold serif capitals with BARBERSHOP & SALON in small white spaced capitals beneath as a compact lockup, matched to the owner's own purple/gold graphic palette; spelling verified K-I-N-G-D-O-M C-U-T-S letter-by-letter; hand-matted per Logan Round 2 recipe, QA composites on white/dark/mid/cream + 2x junction zoom clean; hero pair + 8 thematic stills generated hyper-realistic — mobile hero v1 REJECTED (generator-blurred faces read as an AI tell) and regenerated back-of-head only; all 10 shipped images realism-PASS; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T16:53-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Oswald / Barlow / Playfair Display)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Kingdom Cuts Barbershop & Salon is sheet row 10.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Kingdom Cuts Barbershop & Salon — barbershop & hair salon, 63 E Main St, Statesboro, GA 30458 (Places record + Birdeye + IG location data agree; coords 32.448839, -81.780889); phone (912) 243-9466 — confirmed still published on the live Google listing; Google rating 4.9 across 31 reviews; hours per the Google listing Mon–Fri 9 AM – 6 PM, Saturday and Sunday closed. Website gate: no website exists — the Places record's links are the Facebook Page, Instagram and Yelp only, the IG business profile's website field is null, and no domain or booking-platform site for this business exists (same-named shops in Picayune MS, Conyers GA, Greensboro NC etc. are different businesses).",
+      "Services and prices are taken ONLY from the business's own Google listing offerings and description (fade cuts, haircut, the Royal Treatment) and its published review summaries: haircuts from $25, the Royal Treatment $75 (fade, shave, shampoo, facial). Story facts (founded December 2013 by Paul R Johnson Sr, 'Pastor J'; a place for the whole family; motivational environment; services for male and female clients) are the business's own published description. Barbers Pastor J, PoeDogg The Barber and Marcus are named in the shop's own Google reviews.",
+      "Logo: NO logo exists anywhere for this business (IG and FB profile pictures are the owner's personal headshot; no logo on the listing or any post) — per sourcing step 3 a logo was CREATED to fit: gold crown over crossed barber scissors above KINGDOM CUTS in gold serif capitals, BARBERSHOP & SALON in small white spaced capitals beneath (compact lockup for the long name), matched to the purple-and-gold palette of the owner's own published graphics. Spelling verified letter-by-letter. Recorded as created-because-none-exists.",
+      "Palette created for the business from the owner's own graphics (his published event artwork at the same address uses royal purple, gold and black): deep royal purple #180B2A as the dark ground, gold #C9A227 as the brand accent."
+    ],
+    "colors": {
+      "dark": "#180B2A",
+      "primary": "#C9A227",
+      "source": "Created for the business from the owner's own published graphic palette (royal purple + gold on black, used across his event artwork at 63 E Main St) and the created logo's gold (#C9A227); deep royal purple-black #180B2A as the ground."
+    },
+    "fieldGaps": [
+      "photos: the business has NO usable own business images — its Instagram (@kingdomcutsstatesboro, the owner's 'Pastor J the Barber' account) is personal/ministry content (family and church photos, all personal headshots/faces) and was rejected per the pipeline's no-personal-photo rule. All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real shop photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (barber fading a client in the chair, right side) ≈45% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean purple wall on the left third; mobile slot 390x620 from the portrait file — subject (back-of-head fade in the chair) ≈95% of width x ~90% of height, unmistakable. Full image audit: hero pair NEW (mobile v1 rejected for generator-blurred faces, regenerated); gen-1 fade close-up KEPT; gen-2 Royal Treatment hot-towel shave KEPT; gen-3 scissor cut KEPT; gen-4 kids' family cut KEPT; gen-5 salon flat-iron finish KEPT; gen-6 beard shave KEPT; gen-7 shop interior KEPT; gen-8 tools flat lay with crown KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "reviews: three verbatim Google review texts are featured (via the Birdeye mirror of the Google listing); the mirror exposes no per-review authors or stars — none invented (Lakeston precedent). Birdeye's cross-platform aggregate (4.8 / 125 reviews) differs from the Google numbers used (4.9 / 31) — the mock carries the Google figures only.",
+      "prices: only two prices are published for this business — haircuts from $25 and the Royal Treatment $75. The other service rows carry no price rather than an invented one; a fuller price list would fill them.",
+      "email: pjazeproductions@gmail.com is the business email published on the shop's Instagram business profile (the owner's production email) — used as published; confirm it is the right public contact before any send.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "Barlow",
+        "display": "Oswald"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business has NO published barbershop typography (no site, no logo; its socials are personal accounts), so the pairing was matched to the created logo's classic gold serif capitals and the shop's royal barbershop character: Oswald's tall condensed caps carry the barbershop-poster vernacular of the wordmark, and Playfair Display's italic carries the royal accent. (b) READABLE — Oswald headings at display sizes + Barlow body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding found — no logo, website, or barbershop social typography exists for this business; the owner's own event graphics use bold condensed poster capitals in purple and gold.",
+      "why": "Oswald (display) echoes the tall condensed capitals of the owner's own poster graphics; Barlow is a clean grotesque body that stays readable against the serif logo; Playfair Display italic gives the highlighted headline word a royal serif note matching the created wordmark. Distinct across the fleet: Wet Whipz pairs Barlow Condensed with Archivo, Salon 3:23 pairs Cormorant Garamond with Jost — no other mock pairs Oswald with Barlow."
+    }
+  },
+  "about": "Kingdom Cuts Barbershop & Salon is a barbershop and salon at 63 E Main St in downtown Statesboro — signature fades, haircuts and the Royal Treatment for the whole family. Founded in December 2013 by Paul R Johnson Sr — 'Pastor J' — the shop was built to be a place where clients feel welcomed, encouraged and more confident in how they look, with services for men and women in a warm, motivational environment.",
+  "address": "63 E Main St, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 9 AM – 6 PM · Sat–Sun Closed · 63 E Main St, Statesboro",
+    "mobilePill": "E Main St, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "63 E Main St · Statesboro, GA",
+    "cardTitle": "Book An Appointment",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Service",
+      "placeholder": "Fade, Royal Treatment, kids cut…"
+    },
+    "eyebrow": "Book An Appointment",
+    "footnote": "The shop is closed Saturdays and Sundays — weekday chairs fill fast, so calling (912) 243-9466 ahead is smart.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "First visit, a picture of the cut you want…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Call or send a request and the shop will get you in a chair — Pastor J, PoeDogg and Marcus keep the clippers warm Monday through Friday.",
+    "title": [
+      "Book An",
+      "Appointment"
+    ]
+  },
+  "businessName": "Kingdom Cuts Barbershop & Salon",
+  "ctaBand": {
+    "bookLabel": "Book An Appointment ↓",
+    "callLabel": null,
+    "kicker": "Fades · Haircuts · Royal Treatment · Salon Services · Family Welcome",
+    "title": [
+      "Your Chair Is",
+      "*Waiting.*"
+    ]
+  },
+  "ctaText": "Book An Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "pjazeproductions@gmail.com",
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Barlow",
+    "display": "Oswald"
+  },
+  "footer": {
+    "about": "Barbershop & salon at 63 E Main St, Statesboro — signature fades, haircuts and the Royal Treatment for the whole family, since 2013.",
+    "button": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Leave looking royal."
+  },
+  "gallery": {
+    "eyebrow": "Kingdom Cuts — Fades, Shaves & Family Cuts",
+    "images": [
+      {
+        "alt": "The shop floor — black leather barber chairs and gold-framed mirrors on a deep purple wall — Kingdom Cuts concept imagery",
+        "src": "generated/kingdom-cuts-gen-7.jpg"
+      },
+      {
+        "alt": "A crisp fade taking shape under the clippers, close up",
+        "src": "generated/kingdom-cuts-gen-1.jpg"
+      },
+      {
+        "alt": "The Royal Treatment — a hot towel and a straight razor, the old-school way",
+        "src": "generated/kingdom-cuts-gen-2.jpg"
+      },
+      {
+        "alt": "Long glossy hair finished with a flat iron in the salon chair",
+        "src": "generated/kingdom-cuts-gen-5.jpg"
+      },
+      {
+        "alt": "A young guest's cut in the chair while his parent watches — families are the house specialty",
+        "src": "generated/kingdom-cuts-gen-4.jpg"
+      },
+      {
+        "alt": "Clippers, shears, a straight razor and a small gold crown on purple cloth — the tools of the trade",
+        "src": "generated/kingdom-cuts-gen-8.jpg"
+      }
+    ],
+    "text": "Fades blending, razors gliding and families in the chairs — the daily rhythm at 63 E Main St. (Concept imagery for this mock — the shop's own photos drop in here on the live site.)",
+    "title": "In The Chair."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/kingdom-cuts-hero.jpg",
+      "mobile": "generated/kingdom-cuts-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Barbershop & Salon · Fades, Cuts & The Royal Treatment",
+    "headline": [
+      "Look Sharp.",
+      "Feel *Royal.*"
+    ],
+    "primaryCta": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Google rating — 31 reviews",
+        "value": "4.9★"
+      },
+      {
+        "label": "E Main St, Statesboro, GA 30458",
+        "value": "63"
+      },
+      {
+        "label": "Founded by Pastor J — December 2013",
+        "value": "2013"
+      }
+    ],
+    "subheadline": "Kingdom Cuts is a barbershop & salon on East Main Street in Statesboro — signature fades, haircuts from $25 and the $75 Royal Treatment, for men, women and the whole family, in a welcoming shop built on faith and encouragement.",
+    "tagline": "Signature Fades · Haircuts · Royal Treatment · Salon Services · Family Cuts"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "Closed"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 243-9466 · Facebook Page message · Instagram DM",
+    "platform": "Local Prospects sheet row 10 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Kingdom Cuts Barbershop & Salon",
+    "src": "generated/kingdom-cuts-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "63 E Main St, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "barber-chair",
+  "model3dTrade": "barbershop — barber chair",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Reviews",
+      "target": "reviews"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book An Appointment",
+    "target": "schedule"
+  },
+  "phone": "(912) 243-9466",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "A chair for the whole family — men, women and kids",
+      "Free Wi-Fi while you wait",
+      "Credit cards accepted",
+      "Plenty of parking on E Main St",
+      "Fast, efficient chairs — in and out looking sharp"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Paul R Johnson Sr — Pastor J — opened Kingdom Cuts in December 2013 as a styling studio built on the best in customer service and satisfaction.",
+        "icon": "trophy",
+        "title": "Founded 2013"
+      },
+      {
+        "body": "From the start the shop was made to be conducive for the whole family — an enlightening, motivational environment where clients are encouraged to be their best.",
+        "icon": "user-group",
+        "title": "For The Whole Family"
+      },
+      {
+        "body": "The mission is simple: if the shop can improve how a person feels about themselves, it can help them move forward in life — one cut at a time.",
+        "icon": "heart",
+        "title": "Leave More Confident"
+      }
+    ],
+    "text": "Kingdom Cuts Barbershop & Salon was founded in December of 2013 by Paul R Johnson Sr, AKA Pastor J, to be a styling studio that offers the best in customer service and satisfaction — a place conducive for the whole family, where clients enjoy an enlightening and motivational environment. The shop offers a wide variety of services for its male and female clients, with every intention of helping each one feel more confident and comfortable in their appearance.",
+    "title": [
+      "Built On Faith.",
+      "Run Like *Family.*"
+    ]
+  },
+  "rating": 4.9,
+  "reviewCount": 31,
+  "reviews": [
+    {
+      "text": "Just got my hair cut for the first time at Kingdom Cuts and I must say I'm impressed. Not only with my haircut but with the customer service. I felt welcomed before I even stepped in the shop. Thank you PoeDogg The Barber for the fresh cut"
+    },
+    {
+      "text": "Marcus has been cutting Xavier's hair for years, and has always given fanatical customer service."
+    },
+    {
+      "text": "Great atmosphere and quality service!!"
+    }
+  ],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "Real reviews from Kingdom Cuts' Google profile — 4.9 stars across 31 reviews.",
+    "title": [
+      "What Statesboro",
+      "Says."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "reviews",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The shop's signature — Pastor J's fades are what Statesboro talks about. Clean blends and sharp lines, praised for fast, efficient results.",
+      "icon": "scissors",
+      "image": "generated/kingdom-cuts-gen-1.jpg",
+      "name": "Signature Fade Cuts"
+    },
+    {
+      "blurb": "From $25. Classic cuts done right for men and women — the full Kingdom Cuts chair experience at an honest price.",
+      "icon": "face-smile",
+      "image": "generated/kingdom-cuts-gen-3.jpg",
+      "name": "Haircuts"
+    },
+    {
+      "blurb": "$75 · the full works — a fade, a shave, a shampoo and a facial in one sitting. The treatment the shop is known for.",
+      "icon": "trophy",
+      "image": "generated/kingdom-cuts-gen-2.jpg",
+      "name": "The Royal Treatment"
+    },
+    {
+      "blurb": "Hot-lather straight-razor shaves and beard shaping — the finishing half of the Royal Treatment, available in the chair.",
+      "icon": "sparkles",
+      "image": "generated/kingdom-cuts-gen-6.jpg",
+      "name": "Shave & Beard Care"
+    },
+    {
+      "blurb": "It's a salon too — Kingdom Cuts serves its female clients with the same care, in the same welcoming chairs on E Main St.",
+      "icon": "heart",
+      "image": "generated/kingdom-cuts-gen-5.jpg",
+      "name": "Salon Services for Women"
+    },
+    {
+      "blurb": "A shop built for the whole family — kids are welcome in the chair, and regulars trust the team with their children's cuts for years.",
+      "icon": "user-group",
+      "image": "generated/kingdom-cuts-gen-4.jpg",
+      "name": "Kids & Family Cuts"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book Your Chair →",
+    "text": "Fades are the signature at 63 E Main St — and the Royal Treatment, family cuts and salon services round out a full barbershop & salon. Prices shown are the shop's own, from its Google listing.",
+    "title": "Fades, Cuts & The Royal Treatment."
+  },
+  "slug": "kingdom-cuts",
+  "social": {
+    "facebook": "https://www.facebook.com/kingdomcutsshopsalon",
+    "instagram": "https://www.instagram.com/kingdomcutsstatesboro"
+  },
+  "theme": {
+    "dark": "#180B2A",
+    "primary": "#C9A227"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Barbershop & salon",
+  "vibe": "bold"
+}
