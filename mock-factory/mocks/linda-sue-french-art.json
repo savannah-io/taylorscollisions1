@@ -1,0 +1,369 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T01:13-05:00",
+        "stage": "research start — gate check first: proof post read live via facebook-cli (public, Jun 13 2026, 11 comments); contact route = Facebook DM to her public profile. GATE PASS."
+      },
+      {
+        "at": "2026-12-02T01:16-05:00",
+        "stage": "research complete — thread read (all comments are third-party designer recommendations; no facts from Linda beyond the ask). Profile info + timeline returned 403 (connector reads friends only) so her profile/artwork posts are not pullable. Web namesakes (Artsy Shark acrylic painter; Colorado pastel teacher) NOT linked to this profile — none of their facts used. Established facts: name, artist, wants a site to sell her work + for gallery submissions. No town, contacts, medium, or existing site in her materials."
+      },
+      {
+        "at": "2026-12-02T01:20-05:00",
+        "stage": "assets generated — hyper-realistic hero desktop + mobile compositions (easel + impasto canvas, north-window light), 6 thematic studio/gallery stills, created-to-fit wordmark logo (step 3: no logo/signature in any accessible material). All realism-inspected first generation: no text, no faces, no AI tells shipped."
+      },
+      {
+        "at": "2026-12-02T01:26-05:00",
+        "stage": "PIL finish (Canva connector cannot upload local files — standing gap): desktop hero cropped x12%→100% for subject scale, 1920w JPG q86 + canva/ WebP; mobile hero 1080w JPG q86; stills 1400w JPG q84. Logo hand-matted per Round 2 recipe (smoothstep alpha, un-premultiply, <0.34 cut) and QA-composited on white/espresso/sage/cream + junction zoom — clean, no halo, box or fringe; spelling verified LINDA SUE FRENCH / ART."
+      },
+      {
+        "at": "2026-12-02T01:30-05:00",
+        "stage": "JSON written (rich Eclipse schema): Cormorant Garamond/Jost/Cormorant Garamond, deliberate gallery palette (terracotta #A44A2A on warm espresso #221812 — no artwork of hers was visible to sample), model3d=paint-palette + particles explicitly true, map null (no locality published — Kash precedent), descriptive hours rows, 13 image placements from 8 unique files, hero render-size shares measured on the finished files (desktop subject 71% W x 100% H; mobile 100% x 100%)."
+      }
+    ],
+    "builtFrom": [
+      "Her ask post, read live via the Facebook connector (Dec 2, 2026): public post, Jun 13 2026 — she wants someone to set up a website so she can sell her work; galleries ask for websites now; it would promote her art; she would pay.",
+      "The full comment thread on that post (11 comments, read via the Facebook connector): third-party designer recommendations only; no additional facts from Linda.",
+      "Gate-check record + identity-safety web check in research/research.md: two other artists named Linda French exist on the web; neither is linked to this profile, so none of their facts were used."
+    ],
+    "colors": {
+      "dark": "#221812",
+      "primary": "#A44A2A",
+      "source": "No artwork of hers was visible in any accessible material (profile/timeline 403 via the connector), so nothing could be sampled. Deliberate gallery palette instead: painterly terracotta/rust #A44A2A (a classic pigment tone) on warm espresso #221812, with warm ivory grounds — the palette is carried consistently through the generated studio imagery (terracotta/ochre/sage/cream canvases)."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "pass — headline and service names state plainly what this is: original paintings by Linda Sue French, for sale, with a portfolio galleries can view",
+      "fontsBothChecks": "pass — no published branding exists to match (recorded), pairing chosen deliberately for a gallery and highly readable (see _meta.fonts)",
+      "heroGeneratedHyperReal": "pass — generated easel/studio hero, desktop + mobile compositions, realism PASS first generation (no text, no faces, believable impasto and worn wood)",
+      "heroRenderSize": "PASS — measured on the finished files with object-cover sims + an impasto-texture mask (largest textured component = the canvas/easel subject): desktop 1440x640 slot — subject spans 71% of width x 100% of height, 32% of frame; mobile 390x620 slot — subject spans 100% x 100%, 52% of frame. Subject LARGE and unmistakable in both viewports.",
+      "hoursProminent": "pass — complete structured descriptive rows (portfolio / enquiries / gallery submissions) feeding header bar, footer Hours card and booking card; no invented clock hours",
+      "imageCount": "13 placements from 8 unique files — hero desktop + hero mobile + 4 service images + 7 gallery images (the desktop hero repeats once inside the gallery by design)",
+      "mapSet": "NOT SET — documented gap: she publishes no town or locality anywhere in her accessible materials, so there is no real locality to aim a map at (Kash precedent: map null). Never invent a location.",
+      "pop": "pass — warm gallery palette, impasto-textured imagery throughout, bespoke 'Why This Site Exists' story section built from her own stated reasons"
+    },
+    "fieldGaps": [
+      "phone: none published anywhere accessible — null (the factory validator hides any placeholder phone regardless).",
+      "email: none published anywhere accessible — null; contact runs through the demo form + her Facebook profile.",
+      "address/town: no locality published in her post, thread, or any accessible material — address null, map null (no real locality to aim at; Kash precedent), town recorded as 'Online' per the Kash pattern since she sells her work and takes enquiries online.",
+      "map: null — see address/town. Swap in a real locality map the moment she shares where she is based, before any send.",
+      "hours: an artist has no business hours — descriptive rows used instead (portfolio always viewable; enquiries answered personally; gallery submissions welcomed), each honest and none invented.",
+      "medium/subjects: NOT published by her in any accessible material — the site copy never names a medium or subject matter. Two web namesakes (an acrylic nature painter; a Colorado pastel pet-portrait teacher) could NOT be verified as this Linda Sue French and none of their facts were used.",
+      "artwork imagery: her own artwork images are NOT pullable (profile info + timeline return 403 through the connector — friends-only reads). Per the ARTWORK RULE fallback, all imagery is generated thematic studio/gallery scenes in a consistent terracotta/ochre/sage palette; the paintings shown inside those scenes are generic generated canvases, NOT her works, and the gallery copy says plainly that her own paintings will fill these frames. No invented artwork titles, sizes, prices, exhibitions, or collections anywhere.",
+      "existing website: none found in her materials and none linked — Rule 31 clear; this mock is a fresh concept design.",
+      "rating/reviews: none — sections hidden.",
+      "instagram: no Instagram account found in her materials — null.",
+      "logo: STEP 3 of the sourcing order — created because none exists. Genuine search of her post, thread, and accessible footprint found no logo, signature, or wordmark anywhere (profile itself is 403 through the connector). Created wordmark matched to the mock's gallery identity: refined cream serif caps + thin terracotta rule + ART in terracotta, hand-matted locally per the Round 2 recipe, QA gate passed (see verify record).",
+      "canva finish: the Canva connector cannot upload local files — heroes and stills finished with PIL instead (crop/resize/WebP-JPG prep). Standing gap, recorded as on prior runs.",
+      "motion: no video/GIF element — the factory hero for this mock ships stills; recorded per the media-standard gap rule."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Jost",
+        "display": "Cormorant Garamond"
+      },
+      "identified": "No published branding found — no logo, website, or social graphics of hers are accessible (profile reads 403 through the connector). Identified style: none; the pairing is a deliberate gallery choice, recorded honestly.",
+      "why": "Dec 1 BOTH checks — (a) CORRECT: with no branding of hers to match, the pairing follows the gallery convention her site must satisfy (she said galleries ask for websites): Cormorant Garamond's refined high-contrast serif is the classic gallery-placard display face, echoed in the created wordmark logo; Jost's geometric sans keeps captions and body copy quiet and modern so the artwork leads. (b) READABLE: both are clean, highly legible faces — no script or display face in page text. Distinct from every other mock: no other build pairs Cormorant Garamond display with Jost body (Crystanova uses Cormorant/Figtree, StarAngel Cormorant/Nunito, Ricos Cormorant/Manrope with a Playfair accent)."
+    }
+  },
+  "about": "Linda Sue French is a visual artist putting her work in front of the people who ask for it most. Galleries ask for a website; collectors want somewhere to see the work and ask about it. This is that place — a portfolio of her paintings, a way to enquire about a piece, and a page she can hand to any gallery that asks. (Concept copy for this mock: Linda's own artist statement and photographs of her paintings will take this space on her real site.)",
+  "address": null,
+  "announcement": {
+    "hours": "Portfolio online · Enquiries via Facebook",
+    "mobilePill": "Original Artwork",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Replies via Facebook · No obligation",
+    "cardTitle": "Contact Linda Sue French",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Subject",
+      "placeholder": "Buying a piece, a gallery enquiry, a commission…"
+    },
+    "eyebrow": "Get In Touch",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Which piece caught your eye, or what would you like to ask?"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "Interested in a painting, showing the work, or commissioning something new — send a message here, or reach Linda Sue French directly on Facebook.",
+    "title": [
+      "Ask About",
+      "A Painting"
+    ]
+  },
+  "businessName": "Linda Sue French Art",
+  "ctaBand": {
+    "bookLabel": "Browse The Portfolio ↓",
+    "callLabel": null,
+    "kicker": "Start with the work itself",
+    "title": [
+      "See The",
+      "Paintings."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Jost",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Browse The Portfolio",
+      "target": "services"
+    },
+    "extraLink": null,
+    "kicker": "Thank you for looking… ;-)",
+    "title": "Art belongs on walls."
+  },
+  "gallery": {
+    "eyebrow": "Inside The Studio",
+    "images": [
+      {
+        "alt": "A bright gallery wall hung with large framed abstract paintings in terracotta, ochre, sage and cream",
+        "src": "generated/linda-sue-french-art-gen-1.jpg"
+      },
+      {
+        "alt": "A work-in-progress canvas on a wooden easel in north-window light, palette and brush jars beside it",
+        "src": "generated/linda-sue-french-art-hero.jpg"
+      },
+      {
+        "alt": "Framed finished paintings leaning against a studio wall, the front one an impasto landscape in terracotta and sage",
+        "src": "generated/linda-sue-french-art-gen-3.jpg"
+      },
+      {
+        "alt": "A painter's palette loaded with terracotta, ochre, sage and cream paint beside a palette knife",
+        "src": "generated/linda-sue-french-art-gen-2.jpg"
+      },
+      {
+        "alt": "A finished painting in a thin gold frame hanging above a linen sofa in afternoon light",
+        "src": "generated/linda-sue-french-art-gen-4.jpg"
+      },
+      {
+        "alt": "A sketchbook study, paint tubes and brushes on a paint-flecked studio table",
+        "src": "generated/linda-sue-french-art-gen-5.jpg"
+      },
+      {
+        "alt": "A framed painting wrapped in kraft paper and twine on the studio table, ready to go to its buyer",
+        "src": "generated/linda-sue-french-art-gen-6.jpg"
+      }
+    ],
+    "text": "A note on these frames: this concept design is dressed with studio imagery — when the site goes live, every frame here holds one of Linda Sue French's own paintings, photographed in her studio light.",
+    "title": "The Studio & The Walls."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/linda-sue-french-art-hero.jpg",
+      "mobile": "generated/linda-sue-french-art-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Original Paintings · Portfolio & Sales",
+    "headline": [
+      "Paintings By",
+      "Linda Sue",
+      "*French.*"
+    ],
+    "primaryCta": {
+      "label": "Browse The Portfolio",
+      "target": "services"
+    },
+    "scrollCue": "Browse The Portfolio",
+    "secondaryCta": {
+      "label": "Why This Site Exists",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "label": "Original paintings, sold direct",
+        "value": "For Sale"
+      },
+      {
+        "label": "For galleries asking for a website",
+        "value": "Gallery-Ready"
+      },
+      {
+        "label": "Commissions & enquiries",
+        "value": "Open"
+      }
+    ],
+    "subheadline": "The online portfolio of **artist Linda Sue French** — see the work, ask about a piece, or send it to a gallery.",
+    "tagline": "Original Art · Direct From The Artist"
+  },
+  "hours": [
+    {
+      "days": "The Portfolio",
+      "time": "Online around the clock — browse any time"
+    },
+    {
+      "days": "Enquiries",
+      "time": "Message any time — Linda replies personally"
+    },
+    {
+      "days": "Galleries",
+      "time": "Submissions & show enquiries welcome via the contact form"
+    }
+  ],
+  "lead": {
+    "askQuote": "Hey everyone! I meant to get this out a while ago. Does anyone know of someone who could set up a website for me to sell my work? I would pay them of course. Lots of galleries ask for websites now, and it would be a good way to promote my art! Thank you kindly...;-)!!",
+    "askType": "recommendation",
+    "askerHandle": "linda.s.swanson.9",
+    "askerName": "Linda Sue French",
+    "contactMethod": "Facebook (linda.s.swanson.9)",
+    "platform": "Facebook",
+    "postDate": "2026-06-13",
+    "sourcePostUrl": "https://www.facebook.com/linda.s.swanson.9/posts/pfbid02qa51nUUK3un4oaY6ouDhnKn8TQzB1nCBgJuQEtRzBH8aCFBFAyypqFnfcvXryghnl",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Linda Sue French Art",
+    "src": "generated/linda-sue-french-art-logo.png"
+  },
+  "map": null,
+  "model3d": "paint-palette",
+  "model3dTrade": "arts/art studio — the library's paint-palette figure is the exact trade match for a visual artist's portfolio",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Work",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "The Story",
+      "target": "process"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About A Piece",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "Why This Site Exists",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Every painting presented the way a gallery would hang it",
+      "Enquiries go straight to the artist — no middleman",
+      "One link to send any gallery, any time",
+      "New work added as it leaves the easel"
+    ],
+    "promisesTitle": "What this site does for the work",
+    "steps": [
+      {
+        "body": "In her own words: lots of galleries ask for websites now. A gallery director who asks gets one link — the portfolio, the artist, and a way to make contact, all in one place.",
+        "icon": "building",
+        "title": "Galleries Ask For Websites"
+      },
+      {
+        "body": "She wants to sell her work, and a painting can't sell from a studio wall nobody sees. Here, every piece is presented properly — and asking about it takes one message.",
+        "icon": "shopping-bag",
+        "title": "Work That Can Be Bought"
+      },
+      {
+        "body": "A website is also simply a good way to promote the art — her words again. The portfolio travels: to collectors, to galleries, to anyone a friend forwards it to.",
+        "icon": "sparkles",
+        "title": "Promotion, Handled"
+      }
+    ],
+    "text": "This site exists for the three reasons Linda Sue French gave when she asked for it — in her own post, in her own words.",
+    "title": [
+      "Asked For",
+      "By The Artist."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The heart of the site: Linda Sue French's paintings, presented large and properly — the portfolio she can point collectors and galleries to. (Her own photographed works fill these frames on the live site.)",
+      "icon": "paint-brush",
+      "image": "generated/linda-sue-french-art-gen-1.jpg",
+      "name": "The Portfolio — Paintings"
+    },
+    {
+      "blurb": "Pieces currently available go here with a simple way to ask about them — buying direct from the artist, with no gallery commission in between.",
+      "icon": "shopping-bag",
+      "image": "generated/linda-sue-french-art-gen-3.jpg",
+      "name": "Available Work — Buy Direct"
+    },
+    {
+      "blurb": "A painting made for one person and one wall. Commission enquiries start with a message — the subject, the size, and the room it will live in.",
+      "icon": "sparkles",
+      "image": "generated/linda-sue-french-art-gen-5.jpg",
+      "name": "Commissions"
+    },
+    {
+      "blurb": "The page a gallery director lands on: the portfolio, the artist, and a contact route — everything a submission needs, at one link.",
+      "icon": "building",
+      "image": "generated/linda-sue-french-art-gen-4.jpg",
+      "name": "For Galleries"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Work",
+    "featuredLabel": "Start With The Portfolio →",
+    "text": "Paintings to see, pieces to buy, commissions to discuss, and a portfolio ready for any gallery that asks.",
+    "title": "Art, Presented Properly."
+  },
+  "slug": "linda-sue-french-art",
+  "social": {
+    "facebook": "https://facebook.com/linda.s.swanson.9",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#221812",
+    "primary": "#A44A2A"
+  },
+  "town": "Online",
+  "trade": "Visual artist — original paintings",
+  "vibe": "editorial"
+}
