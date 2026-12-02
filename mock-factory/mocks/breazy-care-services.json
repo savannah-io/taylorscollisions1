@@ -21,6 +21,14 @@
       {
         "at": "2026-12-02T13:38-05:00",
         "stage": "fix during local build: first local build rendered NO map embed — the template keys the footer Visit card/map on the address line (Goliath precedent: address = locality string). Set address to her published area 'South Side, Tallahassee, FL 32305' (a locality, not a street address — nothing invented) and rebuilt; embed confirmed in the rebuilt output."
+      },
+      {
+        "at": "2026-12-02T13:52-05:00",
+        "stage": "publish: mocks:check clean for the slug (no warnings); local build OK after the map fix (out/breazy-care-services/ complete — noindex, exact footer label, Comfortaa/DM Sans, phone x26 with 7 tel:+1 links, map output=embed for her published area, hours rows in 3 placements, zero Taylor's data, vacuum-cleaner points figure wired). Staged ONLY mocks/breazy-care-services.json + generated/breazy-care-services-* (9 files) and pushed as 593d3c4."
+      },
+      {
+        "at": "2026-12-02T13:58-05:00",
+        "stage": "live verify: _report.json commit 593d3c429f74fadd6901631611d9dfac27e0fc0c, 85 entries / breazy-care-services live, 0 errors, 0 warnings. Live page HTTP 200 (113,645 bytes HTML, ~1.0s fetch, ~913 KB total with all assets): noindex, exact footer label, Comfortaa/DM Sans, phone x26, email x15, map embed present, zero Taylor's data; all 13 image assets HTTP 200; live logo.webp composited on dark + white — crisp and complete. Dataset entry #48; deep-pass checkpoint W008 updated; Space entry added. Live at https://boro-mocks.vercel.app/breazy-care-services/."
       }
     ],
     "builtFrom": [
