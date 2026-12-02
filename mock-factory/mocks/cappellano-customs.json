@@ -1,1 +1,367 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T12:54-05:00","stage":"build start"},{"at":"2026-12-02T12:54-05:00 → 12:57-05:00","stage":"research (confirmed facts handed down from the Chrome deep pass Dec 2, 2026; supplementary web search for any business presence/logo — none found anywhere)"},{"at":"2026-12-02T12:57-05:00 → 13:06-05:00","stage":"assets (logo CREATED step-3 + hand-matted locally per the Logan round-2 recipe with small-hole fill so letter counters stay transparent; QA composites on white/navy/mid-tone/cream/site-dark + 3x junction zoom — clean; hero pair + 6 thematic stills generated hyper-realistic, all realism-PASS on first generation, 0 regenerations; PIL finish 1920w/1080w WebP heroes, 1400w JPG q84 stills; finished hero copies in lead canva/ — Canva connector finish remains impossible, recorded)"},{"at":"2026-12-02T13:06-05:00","stage":"JSON written (rich Eclipse schema)"}],"builtFrom":["Ask #219 (deep-pass checkpoint T19): Nicolas Cappellano, Facebook, Jun 29, 2026 — webpage + conversation ask, 2 comments; business never named in the post itself.","CHROME DEEP PASS (Dec 2, 2026, Ju's logged-in Chrome): his OWN profile intro names the business — 'Owner & Founder of Cappellano Customs & Restorations. Over ten years of experience. Auto Anything!' — auto customs and restorations; lives in North Tonawanda, NY. Facebook Pages search found NO Page for the business; his About has no Links tab and no website is linked anywhere. Verdict: BUILDABLE (identity + contact path + no website all confirmed).","LOGO SEARCH (step 1 of the sourcing order): web search for the business name + North Tonawanda (Dec 2, 2026) returned no trace of the business — no site, no listing, no logo anywhere. Steps 1–2 (find / recreate) genuinely exhausted → step 3 CREATE applied (see fieldGaps)."],"colors":{"dark":"#17120E","primary":"#A72D20","source":"Created-to-fit palette (no published brand colours exist): primary #A72D20 = the exact median brick-red sampled from the created logo's banner strip (233,961 banner pixels sampled from the raw generation); dark #17120E = warm charcoal-brown ground in the same vintage-garage family. Supporting cream #F9EBCA = median of the logo's lettering pixels (recorded, not a JSON field)."},"fieldGaps":["logo: CREATED because none exists (sourcing order step 3, Dec 1, 2026, 9:14 AM rule) — after a genuine search (his profile + Pages search in Chrome; web search Dec 2, 2026) the business has NO logo anywhere. Created to fit: vintage American garage wordmark — 'CAPPELLANO' in cream distressed slab caps over a brick-red 'CUSTOMS & RESTORATIONS' banner — matched to the trade (auto customs/restorations), the palette created for this mock (banner red #A72D20 sampled back out of the artwork as the theme primary; lettering cream #F9EBCA), and condensed slab typography echoed by the Anton display face. Hand-matted locally (Logan round-2 recipe + small-hole fill); QA gate passed on white/navy/mid-tone/cream/site-dark composites + junction zoom, and re-checked from the live served file after publish.","phone: not published anywhere found — null. The factory validator hides placeholder numbers by design, so the contact block is carried by the location line, the hours line, the Facebook profile link and the booking form. PLACEHOLDER-SWAP REQUIRED before any send.","email: not published anywhere found — null (same contact-block treatment as phone).","address: no premises address published — the address line is a descriptive placeholder from his confirmed locality ('North Tonawanda, NY — auto customs & restorations, by conversation'), not a premises address. The map renders his real published locality (North Tonawanda, NY, zoom 12) — never an invented street address.","hours: no hours published anywhere found — never invented. The hours field carries ONE structured row ('Shop Conversations' / 'By appointment — message Nicolas on Facebook to start the conversation', his own contact path from the record) so it renders in the footer Hours card and the booking card Hours row, and announcement.hours carries the same line into the header bar — the established not-published treatment. Still a placeholder: swap for real hours before any send.","services/prices: Nicolas has published NO menu or prices anywhere found. The six services on this mock are a proposed concept menu in the standard categories of his stated trade (auto customs & restorations — the only services his own materials state), with NO prices anywhere; the services section text says so on the page. Confirm his real menu before any send.","photos: the business has no Page, no website and no pullable business photos anywhere (his personal profile photos are personal, never used as mock assets). All site imagery is therefore AI-GENERATED and realism-inspected, and the gallery text says so on the page; swap in his real build photos on the live site. Image instances: 14 (hero 1 + 6 service images + 7 gallery). Hero render-size check MEASURED from the finished files: desktop hero 1920×1080 in a 1440×640 slot — the car spans ~46%→100% of width and ~55% of height (large, right-weighted, clean dark left third for the headline); mobile hero 1080×1350 in a 390×620 slot — the car fills ~100% of width × ~55% of height. Subject large and unmistakable in both viewports (red-pixel frame share ≈16% of all pixels in each, against dark grounds).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","rating / reviewCount / reviews: none verified — hidden.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":false,"body":"Inter","display":"Anton"},"dec1Checks":"DEC 1 RULESET: (a) CORRECT — no published branding exists to match against (recorded above); the pairing was chosen deliberately for the trade and matches the created wordmark's condensed slab character. (b) READABLE — Anton headings + Inter body are clean, highly legible faces; no script or hard-to-read display face appears in page text (the vintage lettering lives only inside the logo artwork, which the rule allows). BOTH CHECKS PASS.","identified":"No published branding exists to identify fonts from — no logo, no website, no Page, no flyers found anywhere (Chrome deep pass + web search, Dec 2, 2026).","why":"Created-to-fit pairing for a vintage American garage brand: Anton is the library's heavy condensed caps face — the closest match to the created wordmark's slab lettering and to classic shop signage — and Inter is a clean, highly legible body face. Accent false mirrors the bold vibe (no serif italic anywhere near this brand). Set EXPLICITLY. Distinct from the fleet's other auto mocks: Ron Miller (Archivo Black/Figtree, blue), CarWasHero (DM Serif/Barlow), Custom Marine (Fredoka/Barlow), and from Copper Comb (Anton/Archivo — different body, palette and trade treatment)."}},"about":"Cappellano Customs & Restorations is Nicolas Cappellano's auto customs and restoration shop in North Tonawanda, NY. Nicolas is the owner and founder, with over ten years of experience — and his own profile puts the scope plainly: \"Auto Anything!\" Whether it's a classic that deserves to come back or a custom idea you've been carrying around, every project here starts the same way he asked for this website: with a quick conversation about the idea.","address":"North Tonawanda, NY — auto customs & restorations, by conversation","announcement":{"hours":"By Appointment — Message Nicolas On Facebook","mobilePill":"North Tonawanda, NY","showAddress":true},"booking":{"cardSubtitle":"North Tonawanda, NY · By Appointment","cardTitle":"Request A Conversation","closedDays":[],"closedNote":null,"extraField":{"label":"Vehicle","placeholder":"Year, make & model…"},"eyebrow":"Start The Conversation","footnote":null,"notesField":{"label":"Your idea","placeholder":"A restoration, a custom build, something in between…"},"slots":null,"submitLabel":"Request This Conversation","text":"Have this idea and want to make it happen? Send it over — Nicolas will get back to you for a quick conversation about the car and the plan.","title":["Tell Nicolas","Your Idea"]},"businessName":"Cappellano Customs & Restorations","ctaBand":{"bookLabel":"Start The Conversation ↓","callLabel":null,"kicker":"Classics · Muscle · Customs · Trucks","title":["Have An Idea?","*Let's Build It.*"]},"ctaText":"Start The Conversation","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":false,"body":"Inter","display":"Anton"},"footer":{"about":"Auto customs & restorations in North Tonawanda, NY. Owner-built by Nicolas Cappellano — over ten years of experience. Auto Anything.","button":{"label":"Start The Conversation","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Let's make it happen."},"gallery":{"eyebrow":"Cappellano Customs & Restorations","images":[{"alt":"A red 1960s classic mid-restoration in a warm-lit workshop, hood off and engine exposed — Cappellano Customs & Restorations concept imagery","src":"generated/cappellano-customs-hero.webp"},{"alt":"A flawlessly restored black 1950s classic on a small-town street at golden hour","src":"generated/cappellano-customs-gen-5.jpg"},{"alt":"Metal fabrication — a welder joining a steel panel on a classic car chassis, sparks flying","src":"generated/cappellano-customs-gen-3.jpg"},{"alt":"A classic car masked and being spray-painted deep red in a professional paint booth","src":"generated/cappellano-customs-gen-2.jpg"},{"alt":"Gloved hands turning a ratchet on a polished vintage V8 engine","src":"generated/cappellano-customs-gen-1.jpg"},{"alt":"A restored classic car interior — tan leather bench seat and wood steering wheel in warm light","src":"generated/cappellano-customs-gen-4.jpg"},{"alt":"A carburetor, piston and hand tools laid out in order on a worn workbench under a shop lamp","src":"generated/cappellano-customs-gen-6.jpg"}],"text":"In the shop — a classic mid-restoration, paint going down in the booth, sparks in fabrication, and finished iron in the golden hour. (Concept imagery for this mock — Nicolas's own build photos drop in here on the live site.)","title":"The Work."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/cappellano-customs-hero.webp","mobile":"generated/cappellano-customs-hero-mobile.webp","video":null,"videoMobile":null},"eyebrow":"North Tonawanda, NY · Auto Customs & Restorations","headline":["Old Iron,","*Brought Back.*"],"primaryCta":{"label":"Start The Conversation","target":"schedule"},"scrollCue":"See The Services","secondaryCta":{"label":"See The Work","target":"gallery"},"stats":[{"label":"Of customs & restoration experience","value":"10+ Years"},{"label":"Nicolas plans and builds every project","value":"Owner-Built"},{"label":"Classics, muscle, customs & more","value":"Auto Anything"}],"subheadline":"Cappellano Customs & Restorations is Nicolas Cappellano's shop in North Tonawanda, NY — over ten years of experience turning ideas into customs and bringing classics back to life. Have an idea? That's exactly where every build here starts: with a conversation.","tagline":"Full Restorations · Custom Builds · Paint & Body · Metal Fabrication"},"hours":[{"days":"Shop Conversations","time":"By appointment — message Nicolas on Facebook to start the conversation"}],"lead":{"askQuote":"Anybody with the skills to not only make a webpage, but willing to have a quick conversation… Have this idea and I'd like to make it happen","askType":"direct","askerHandle":"nicolas.cappellano.7 (Facebook profile)","askerName":"Nicolas Cappellano","contactMethod":"Facebook — message via his profile (facebook.com/nicolas.cappellano.7)","platform":"Facebook","postDate":"2026-06-29","sourcePostUrl":"https://www.facebook.com/nicolas.cappellano.7/posts/pfbid02FwaNb7zArLJEMyZpNc89sJ4y9tUj65Mp2wPUxCHyNoFrxCgb6335dCJouMLKcQpal","tier":1},"logo":{"alt":"Cappellano Customs & Restorations","src":"generated/cappellano-customs-logo.png","withName":false},"map":{"query":"North Tonawanda, NY","zoom":12},"model3d":"auto-sedan","model3dTrade":"auto customs & restorations — sport coupé","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Work","target":"gallery"},{"label":"The Shop","target":"process"}],"navCta":{"label":"Start The Conversation","target":"schedule"},"phone":null,"process":{"eyebrow":"The Shop","numbers":[],"numbersTitle":null,"promises":["A real conversation about your idea before anything else","Owner & founder on every build — no hand-offs","Over ten years of customs & restoration experience","North Tonawanda, NY — classics, muscle, customs: Auto Anything"],"promisesTitle":"What you can expect","steps":[{"body":"No forms-first, no pressure. You bring the idea — a restoration, a custom, something in between — and talk it through with the man who'll do the work.","icon":"chat","title":"It Starts With A Conversation"},{"body":"Nicolas Cappellano owns the shop and turns the wrenches. The person you talk to is the person who builds your car — nothing gets lost in hand-offs.","icon":"wrench-screwdriver","title":"Owner & Founder"},{"body":"A decade-plus of customs and restorations behind every project — engines, metal, paint and interiors, handled by hands that have done it before.","icon":"trophy","title":"Over Ten Years Of Experience"}],"text":"Cappellano Customs & Restorations isn't a big operation with a front desk — it's Nicolas Cappellano, owner and founder, doing the work himself. His profile says he's been at it for over ten years, and his philosophy fits on a bumper sticker: Auto Anything. When he went looking for a website, he didn't ask for a sales pitch — he asked for someone willing to have a quick conversation about an idea. That's how every build in this shop starts, too.","title":["One Owner.","Ten Years In."]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"button":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The whole car, brought back — teardown to final polish, with the patience a proper restoration demands and the experience to do it right.","icon":"star","image":"generated/cappellano-customs-gen-5.jpg","name":"Full Restorations"},{"blurb":"You bring the idea, Nicolas makes it happen — one-off customs built around your car and your vision, starting with a real conversation.","icon":"fire","image":"generated/cappellano-customs-hero.webp","name":"Custom Builds"},{"blurb":"Straight panels and deep, glossy paint — bodywork and finish work that makes a build read finished from across the street.","icon":"paint-brush","image":"generated/cappellano-customs-gen-2.jpg","name":"Paint & Body"},{"blurb":"Cutting, welding and shaping steel — rust repair, panel work and the custom metal a restoration can't buy off a shelf.","icon":"bolt","image":"generated/cappellano-customs-gen-3.jpg","name":"Metal Fabrication"},{"blurb":"The mechanical heart of the build — engine work and drivetrain attention so the car runs as good as it looks.","icon":"cog","image":"generated/cappellano-customs-gen-1.jpg","name":"Engine & Drivetrain"},{"blurb":"Seats, stitching and cabin details finished to match the rest of the build — the part of the car you actually live in.","icon":"swatch","image":"generated/cappellano-customs-gen-4.jpg","name":"Interiors & Upholstery"}],"servicesSection":{"button":null,"eyebrow":"The Services","featuredLabel":"Start With A Conversation →","text":"From full restorations to one-off customs — the menu this concept site proposes for Nicolas's shop. (His published menu wasn't posted anywhere — see the gaps note in the build record.)","title":"Customs & Restorations."},"slug":"cappellano-customs","social":{"facebook":"https://www.facebook.com/nicolas.cappellano.7","instagram":null},"theme":{"dark":"#17120E","primary":"#A72D20"},"town":"North Tonawanda, NY","trade":"Auto customs & restorations","vibe":"bold"}
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T12:54-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-02T12:54-05:00 → 12:57-05:00",
+    "stage": "research (confirmed facts handed down from the Chrome deep pass Dec 2, 2026; supplementary web search for any business presence/logo — none found anywhere)"
+   },
+   {
+    "at": "2026-12-02T12:57-05:00 → 13:06-05:00",
+    "stage": "assets (logo CREATED step-3 + hand-matted locally per the Logan round-2 recipe with small-hole fill so letter counters stay transparent; QA composites on white/navy/mid-tone/cream/site-dark + 3x junction zoom — clean; hero pair + 6 thematic stills generated hyper-realistic, all realism-PASS on first generation, 0 regenerations; PIL finish 1920w/1080w WebP heroes, 1400w JPG q84 stills; finished hero copies in lead canva/ — Canva connector finish remains impossible, recorded)"
+   },
+   {
+    "at": "2026-12-02T13:06-05:00",
+    "stage": "JSON written (rich Eclipse schema)"
+   },
+   {
+    "stage": "local build + inspect (npm run mock --local under heavy multi-builder CPU contention, ~12 min wall; out/ HTML greps: noindex ✓, exact footer label ✓, map embed maps?q=North Tonawanda NY z=12 ✓, Anton/Inter ✓, 0 Taylor's strings ✓; built logo.webp composited on white + site-dark — clean)",
+    "at": "2026-12-02T13:20-05:00 → 13:32-05:00"
+   },
+   {
+    "stage": "publish (commit b03b38a, pushed to savannah-io/taylorscollisions1 main; _report.json reached b03b38a — cappellano-customs status live, 0 errors, 0 warnings; report total 80 entries)",
+    "at": "2026-12-02T13:40-05:00 → 13:52-05:00"
+   },
+   {
+    "stage": "live verify (live page HTTP 200, 114,192 bytes, HTML fetch 0.71s; footer label + noindex + map embed + hours line confirmed in LIVE markup; all 16 referenced assets HTTP 200, total page weight ≈1.38 MB with gallery; LIVE logo.webp fetched and composited on white/site-dark/mid-tone — clean, counters transparent; verify.md written; added to Mock Outreach Order Space + dataset + deep-pass checkpoint T19)",
+    "at": "2026-12-02T13:52-05:00 → 14:05-05:00"
+   }
+  ],
+  "builtFrom": [
+   "Ask #219 (deep-pass checkpoint T19): Nicolas Cappellano, Facebook, Jun 29, 2026 — webpage + conversation ask, 2 comments; business never named in the post itself.",
+   "CHROME DEEP PASS (Dec 2, 2026, Ju's logged-in Chrome): his OWN profile intro names the business — 'Owner & Founder of Cappellano Customs & Restorations. Over ten years of experience. Auto Anything!' — auto customs and restorations; lives in North Tonawanda, NY. Facebook Pages search found NO Page for the business; his About has no Links tab and no website is linked anywhere. Verdict: BUILDABLE (identity + contact path + no website all confirmed).",
+   "LOGO SEARCH (step 1 of the sourcing order): web search for the business name + North Tonawanda (Dec 2, 2026) returned no trace of the business — no site, no listing, no logo anywhere. Steps 1–2 (find / recreate) genuinely exhausted → step 3 CREATE applied (see fieldGaps)."
+  ],
+  "colors": {
+   "dark": "#17120E",
+   "primary": "#A72D20",
+   "source": "Created-to-fit palette (no published brand colours exist): primary #A72D20 = the exact median brick-red sampled from the created logo's banner strip (233,961 banner pixels sampled from the raw generation); dark #17120E = warm charcoal-brown ground in the same vintage-garage family. Supporting cream #F9EBCA = median of the logo's lettering pixels (recorded, not a JSON field)."
+  },
+  "fieldGaps": [
+   "logo: CREATED because none exists (sourcing order step 3, Dec 1, 2026, 9:14 AM rule) — after a genuine search (his profile + Pages search in Chrome; web search Dec 2, 2026) the business has NO logo anywhere. Created to fit: vintage American garage wordmark — 'CAPPELLANO' in cream distressed slab caps over a brick-red 'CUSTOMS & RESTORATIONS' banner — matched to the trade (auto customs/restorations), the palette created for this mock (banner red #A72D20 sampled back out of the artwork as the theme primary; lettering cream #F9EBCA), and condensed slab typography echoed by the Anton display face. Hand-matted locally (Logan round-2 recipe + small-hole fill); QA gate passed on white/navy/mid-tone/cream/site-dark composites + junction zoom, and re-checked from the live served file after publish.",
+   "phone: not published anywhere found — null. The factory validator hides placeholder numbers by design, so the contact block is carried by the location line, the hours line, the Facebook profile link and the booking form. PLACEHOLDER-SWAP REQUIRED before any send.",
+   "email: not published anywhere found — null (same contact-block treatment as phone).",
+   "address: no premises address published — the address line is a descriptive placeholder from his confirmed locality ('North Tonawanda, NY — auto customs & restorations, by conversation'), not a premises address. The map renders his real published locality (North Tonawanda, NY, zoom 12) — never an invented street address.",
+   "hours: no hours published anywhere found — never invented. The hours field carries ONE structured row ('Shop Conversations' / 'By appointment — message Nicolas on Facebook to start the conversation', his own contact path from the record) so it renders in the footer Hours card and the booking card Hours row, and announcement.hours carries the same line into the header bar — the established not-published treatment. Still a placeholder: swap for real hours before any send.",
+   "services/prices: Nicolas has published NO menu or prices anywhere found. The six services on this mock are a proposed concept menu in the standard categories of his stated trade (auto customs & restorations — the only services his own materials state), with NO prices anywhere; the services section text says so on the page. Confirm his real menu before any send.",
+   "photos: the business has no Page, no website and no pullable business photos anywhere (his personal profile photos are personal, never used as mock assets). All site imagery is therefore AI-GENERATED and realism-inspected, and the gallery text says so on the page; swap in his real build photos on the live site. Image instances: 14 (hero 1 + 6 service images + 7 gallery). Hero render-size check MEASURED from the finished files: desktop hero 1920×1080 in a 1440×640 slot — the car spans ~46%→100% of width and ~55% of height (large, right-weighted, clean dark left third for the headline); mobile hero 1080×1350 in a 390×620 slot — the car fills ~100% of width × ~55% of height. Subject large and unmistakable in both viewports (red-pixel frame share ≈16% of all pixels in each, against dark grounds).",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+   "rating / reviewCount / reviews: none verified — hidden.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Inter",
+    "display": "Anton"
+   },
+   "dec1Checks": "DEC 1 RULESET: (a) CORRECT — no published branding exists to match against (recorded above); the pairing was chosen deliberately for the trade and matches the created wordmark's condensed slab character. (b) READABLE — Anton headings + Inter body are clean, highly legible faces; no script or hard-to-read display face appears in page text (the vintage lettering lives only inside the logo artwork, which the rule allows). BOTH CHECKS PASS.",
+   "identified": "No published branding exists to identify fonts from — no logo, no website, no Page, no flyers found anywhere (Chrome deep pass + web search, Dec 2, 2026).",
+   "why": "Created-to-fit pairing for a vintage American garage brand: Anton is the library's heavy condensed caps face — the closest match to the created wordmark's slab lettering and to classic shop signage — and Inter is a clean, highly legible body face. Accent false mirrors the bold vibe (no serif italic anywhere near this brand). Set EXPLICITLY. Distinct from the fleet's other auto mocks: Ron Miller (Archivo Black/Figtree, blue), CarWasHero (DM Serif/Barlow), Custom Marine (Fredoka/Barlow), and from Copper Comb (Anton/Archivo — different body, palette and trade treatment)."
+  }
+ },
+ "about": "Cappellano Customs & Restorations is Nicolas Cappellano's auto customs and restoration shop in North Tonawanda, NY. Nicolas is the owner and founder, with over ten years of experience — and his own profile puts the scope plainly: \"Auto Anything!\" Whether it's a classic that deserves to come back or a custom idea you've been carrying around, every project here starts the same way he asked for this website: with a quick conversation about the idea.",
+ "address": "North Tonawanda, NY — auto customs & restorations, by conversation",
+ "announcement": {
+  "hours": "By Appointment — Message Nicolas On Facebook",
+  "mobilePill": "North Tonawanda, NY",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "North Tonawanda, NY · By Appointment",
+  "cardTitle": "Request A Conversation",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Vehicle",
+   "placeholder": "Year, make & model…"
+  },
+  "eyebrow": "Start The Conversation",
+  "footnote": null,
+  "notesField": {
+   "label": "Your idea",
+   "placeholder": "A restoration, a custom build, something in between…"
+  },
+  "slots": null,
+  "submitLabel": "Request This Conversation",
+  "text": "Have this idea and want to make it happen? Send it over — Nicolas will get back to you for a quick conversation about the car and the plan.",
+  "title": [
+   "Tell Nicolas",
+   "Your Idea"
+  ]
+ },
+ "businessName": "Cappellano Customs & Restorations",
+ "ctaBand": {
+  "bookLabel": "Start The Conversation ↓",
+  "callLabel": null,
+  "kicker": "Classics · Muscle · Customs · Trucks",
+  "title": [
+   "Have An Idea?",
+   "*Let's Build It.*"
+  ]
+ },
+ "ctaText": "Start The Conversation",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Inter",
+  "display": "Anton"
+ },
+ "footer": {
+  "about": "Auto customs & restorations in North Tonawanda, NY. Owner-built by Nicolas Cappellano — over ten years of experience. Auto Anything.",
+  "button": {
+   "label": "Start The Conversation",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Let's make it happen."
+ },
+ "gallery": {
+  "eyebrow": "Cappellano Customs & Restorations",
+  "images": [
+   {
+    "alt": "A red 1960s classic mid-restoration in a warm-lit workshop, hood off and engine exposed — Cappellano Customs & Restorations concept imagery",
+    "src": "generated/cappellano-customs-hero.webp"
+   },
+   {
+    "alt": "A flawlessly restored black 1950s classic on a small-town street at golden hour",
+    "src": "generated/cappellano-customs-gen-5.jpg"
+   },
+   {
+    "alt": "Metal fabrication — a welder joining a steel panel on a classic car chassis, sparks flying",
+    "src": "generated/cappellano-customs-gen-3.jpg"
+   },
+   {
+    "alt": "A classic car masked and being spray-painted deep red in a professional paint booth",
+    "src": "generated/cappellano-customs-gen-2.jpg"
+   },
+   {
+    "alt": "Gloved hands turning a ratchet on a polished vintage V8 engine",
+    "src": "generated/cappellano-customs-gen-1.jpg"
+   },
+   {
+    "alt": "A restored classic car interior — tan leather bench seat and wood steering wheel in warm light",
+    "src": "generated/cappellano-customs-gen-4.jpg"
+   },
+   {
+    "alt": "A carburetor, piston and hand tools laid out in order on a worn workbench under a shop lamp",
+    "src": "generated/cappellano-customs-gen-6.jpg"
+   }
+  ],
+  "text": "In the shop — a classic mid-restoration, paint going down in the booth, sparks in fabrication, and finished iron in the golden hour. (Concept imagery for this mock — Nicolas's own build photos drop in here on the live site.)",
+  "title": "The Work."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/cappellano-customs-hero.webp",
+   "mobile": "generated/cappellano-customs-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "North Tonawanda, NY · Auto Customs & Restorations",
+  "headline": [
+   "Old Iron,",
+   "*Brought Back.*"
+  ],
+  "primaryCta": {
+   "label": "Start The Conversation",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Services",
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Of customs & restoration experience",
+    "value": "10+ Years"
+   },
+   {
+    "label": "Nicolas plans and builds every project",
+    "value": "Owner-Built"
+   },
+   {
+    "label": "Classics, muscle, customs & more",
+    "value": "Auto Anything"
+   }
+  ],
+  "subheadline": "Cappellano Customs & Restorations is Nicolas Cappellano's shop in North Tonawanda, NY — over ten years of experience turning ideas into customs and bringing classics back to life. Have an idea? That's exactly where every build here starts: with a conversation.",
+  "tagline": "Full Restorations · Custom Builds · Paint & Body · Metal Fabrication"
+ },
+ "hours": [
+  {
+   "days": "Shop Conversations",
+   "time": "By appointment — message Nicolas on Facebook to start the conversation"
+  }
+ ],
+ "lead": {
+  "askQuote": "Anybody with the skills to not only make a webpage, but willing to have a quick conversation… Have this idea and I'd like to make it happen",
+  "askType": "direct",
+  "askerHandle": "nicolas.cappellano.7 (Facebook profile)",
+  "askerName": "Nicolas Cappellano",
+  "contactMethod": "Facebook — message via his profile (facebook.com/nicolas.cappellano.7)",
+  "platform": "Facebook",
+  "postDate": "2026-06-29",
+  "sourcePostUrl": "https://www.facebook.com/nicolas.cappellano.7/posts/pfbid02FwaNb7zArLJEMyZpNc89sJ4y9tUj65Mp2wPUxCHyNoFrxCgb6335dCJouMLKcQpal",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Cappellano Customs & Restorations",
+  "src": "generated/cappellano-customs-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "North Tonawanda, NY",
+  "zoom": 12
+ },
+ "model3d": "auto-sedan",
+ "model3dTrade": "auto customs & restorations — sport coupé",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "The Shop",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Start The Conversation",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "The Shop",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "A real conversation about your idea before anything else",
+   "Owner & founder on every build — no hand-offs",
+   "Over ten years of customs & restoration experience",
+   "North Tonawanda, NY — classics, muscle, customs: Auto Anything"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "No forms-first, no pressure. You bring the idea — a restoration, a custom, something in between — and talk it through with the man who'll do the work.",
+    "icon": "chat",
+    "title": "It Starts With A Conversation"
+   },
+   {
+    "body": "Nicolas Cappellano owns the shop and turns the wrenches. The person you talk to is the person who builds your car — nothing gets lost in hand-offs.",
+    "icon": "wrench-screwdriver",
+    "title": "Owner & Founder"
+   },
+   {
+    "body": "A decade-plus of customs and restorations behind every project — engines, metal, paint and interiors, handled by hands that have done it before.",
+    "icon": "trophy",
+    "title": "Over Ten Years Of Experience"
+   }
+  ],
+  "text": "Cappellano Customs & Restorations isn't a big operation with a front desk — it's Nicolas Cappellano, owner and founder, doing the work himself. His profile says he's been at it for over ten years, and his philosophy fits on a bumper sticker: Auto Anything. When he went looking for a website, he didn't ask for a sales pitch — he asked for someone willing to have a quick conversation about an idea. That's how every build in this shop starts, too.",
+  "title": [
+   "One Owner.",
+   "Ten Years In."
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The whole car, brought back — teardown to final polish, with the patience a proper restoration demands and the experience to do it right.",
+   "icon": "star",
+   "image": "generated/cappellano-customs-gen-5.jpg",
+   "name": "Full Restorations"
+  },
+  {
+   "blurb": "You bring the idea, Nicolas makes it happen — one-off customs built around your car and your vision, starting with a real conversation.",
+   "icon": "fire",
+   "image": "generated/cappellano-customs-hero.webp",
+   "name": "Custom Builds"
+  },
+  {
+   "blurb": "Straight panels and deep, glossy paint — bodywork and finish work that makes a build read finished from across the street.",
+   "icon": "paint-brush",
+   "image": "generated/cappellano-customs-gen-2.jpg",
+   "name": "Paint & Body"
+  },
+  {
+   "blurb": "Cutting, welding and shaping steel — rust repair, panel work and the custom metal a restoration can't buy off a shelf.",
+   "icon": "bolt",
+   "image": "generated/cappellano-customs-gen-3.jpg",
+   "name": "Metal Fabrication"
+  },
+  {
+   "blurb": "The mechanical heart of the build — engine work and drivetrain attention so the car runs as good as it looks.",
+   "icon": "cog",
+   "image": "generated/cappellano-customs-gen-1.jpg",
+   "name": "Engine & Drivetrain"
+  },
+  {
+   "blurb": "Seats, stitching and cabin details finished to match the rest of the build — the part of the car you actually live in.",
+   "icon": "swatch",
+   "image": "generated/cappellano-customs-gen-4.jpg",
+   "name": "Interiors & Upholstery"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The Services",
+  "featuredLabel": "Start With A Conversation →",
+  "text": "From full restorations to one-off customs — the menu this concept site proposes for Nicolas's shop. (His published menu wasn't posted anywhere — see the gaps note in the build record.)",
+  "title": "Customs & Restorations."
+ },
+ "slug": "cappellano-customs",
+ "social": {
+  "facebook": "https://www.facebook.com/nicolas.cappellano.7",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#17120E",
+  "primary": "#A72D20"
+ },
+ "town": "North Tonawanda, NY",
+ "trade": "Auto customs & restorations",
+ "vibe": "bold"
+}
