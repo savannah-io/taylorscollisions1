@@ -1,0 +1,382 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T20:55-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-12-01T20:55-05:00 → 21:05-05:00",
+        "stage": "research (queue lead-0058 read; proof post verified via hatch-zeitgeist; instagram-cli profile + posts read — bio, Fora/Virtuoso affiliation, services post; her existing Squarespace site, Getaways page, traveler form and Fora advisor profile fetched — Buffalo NY base, packages + prices, emails, founded 2021, Fora 2023; real logo pulled from her site's own files; Linktree fetch blocked — recorded gap)"
+      },
+      {
+        "at": "2026-12-01T21:05-05:00 → 21:20-05:00",
+        "stage": "assets (logo hand-matted from her real logo file — marigold ground chroma extraction, Logan Round 2 approach; heroes desktop+mobile generated + realism-inspected, desktop crop-zoomed in PIL so the couple reads large; 8 thematic stills generated + inspected; PIL finish in place of Canva — recorded gap)"
+      },
+      {
+        "at": "2026-12-01T21:20-05:00",
+        "stage": "JSON written"
+      },
+      {
+        "at": "2026-12-01T21:35-05:00",
+        "stage": "local build + inspect (mocks:check clean for slug; noindex, exact footer label, fonts, map embed q=Buffalo NY, zero Taylor's data verified in out/)"
+      },
+      {
+        "at": "2026-12-01T21:38-05:00",
+        "stage": "publish (commit + push)"
+      }
+    ],
+    "builtFrom": [
+      "Master Tracker ask #58 / queue lead-0058 (queue record authoritative): Small Beautiful Moments, travel advisor Julie Fago (@jtfago), Western New York, direct Instagram ask posted 2026-11-18 by @smallbusinessjobswny, proof https://www.instagram.com/p/Df41dPDzlU0/ — caption verified verbatim this run via hatch-zeitgeist thumbnail record.",
+      "instagram-cli profile for @jtfago (Dec 1, 2026): 'Owner of Small Beautiful Moments ☀️ Travel, Food and Photos 📸 Pro Travel Advisor @foratravel @virtuosoltd — DM for trip planning & bookings 📩'; bio links linktr.ee/smallbeautifulmoments and a Lakeside Trolley tour link; 601 posts, 1,982 followers; country United States, no city on the profile itself.",
+      "Her EXISTING site https://www.smallbeautifulmoments.com/ (Squarespace, fetched this run): founded 2021; joined Fora Travel as an advisor in 2023; 'Based in Buffalo, NY'; her little-moments philosophy (quiet coffee, unexpected view, in-between moments); her real logo file (sbm final logo-2) pulled from the site's own files; site font Rubik (not in factory library — see fonts).",
+      "Her Getaways page https://www.smallbeautifulmoments.com/getaways (fetched this run): Weekender $150 (2–3 days), Get Me Outta Here $300 (5–7 days), Extended Get Me Outta Here $500+, Consultation $30 per hour, gift certificates via smallbeautifulmoments@gmail.com — all package copy on this mock is adapted from that page, nothing invented.",
+      "Her Book Your Trip page https://www.smallbeautifulmoments.com/travelerform (fetched this run): 'woman-owned, boutique travel agency based in Buffalo, New York. Great for girls trips, family adventure, and anniversaries'; Fora partnership perks copy; traveler form asks must-haves / do-nots (mirrored in this mock's booking form). NOTE: that page's 25% deposit / Venmo detail is deliberately NOT carried onto the mock — a payment instruction does not belong on a concept page.",
+      "Her Fora advisor profile https://www.Foratravel.com/advisor/julie-fago (fetched this run): 'Based in Buffalo, NY'; specialties Boutique Travel, Family Travel, Cruises, Italy, Northeast; her story ('outdoor adventures, road trips, searching for hidden gems… lover of a good boutique hotel and an ocean sunrise. Owner of Small Beautiful Moments.'); travel style (off the beaten path, hidden gems). Email julie.fago@fora.travel is published on her own site's blog for bookings.",
+      "Her Instagram post of Sep 23, 2026 (tagged Buffalo, New York): 'Hotels, cruises, resorts, weekend getaways, all-inclusives, group trips, custom itineraries, tours, transfers — and everything in between… Sometimes you just need a hotel for a weekend away.' — the source for the two booking services beyond her named packages."
+    ],
+    "colors": {
+      "dark": "#2B211A",
+      "primary": "#C47F17",
+      "source": "Her REAL logo ground sampled this run from her own site logo file: marigold #FFBD59. Primary is that marigold deepened to #C47F17 so white button text holds contrast on it (an intermediate #E8A33D was still flagged too light by mocks:check; the sampled value is recorded here). Dark #2B211A = a warm near-black derived from her logo's black lettering, warmed toward the marigold. These are her published brand colours, from her own materials."
+    },
+    "fieldGaps": [
+      "EXISTING SITE (the refresh target): https://www.smallbeautifulmoments.com/ — a Squarespace site (homepage + Getaways packages page + Traveler Form booking page + travel blog). What this refresh concept replaces: the dated template layout and blog-first structure, with a booking-first design that leads with her packages/prices, her Fora perks and a consultation request form. Her site content was NOT copied wholesale — package names, prices and positioning are hers; layout and copy structure are new.",
+      "phone: NO phone number is published on her Instagram profile, her website or her Fora profile (contact is DM / email / form only). phone is null, so no click-to-call renders — documented per the factory phone rule (a placeholder number can never render). Email julie.fago@fora.travel + the booking form + Instagram DM carry the contact block.",
+      "address: no street address published anywhere — she is a Buffalo, NY-based advisor working by appointment. address carries her published base city only ('Buffalo, NY', the Eve Rifkah / Lexington precedent) so the Dec 1 rule-5 map renders: map query 'Buffalo, NY', zoom 11 — her published base city from her own site and Fora profile, not just the WNY region on the queue record.",
+      "hours: no opening hours published (travel planning is by appointment). The Hours card carries descriptive lines instead ('Trip Planning & Bookings — By appointment — start with a consultation'; 'Consultations — In person or by phone — $30 per hour', the consultation price being her own published rate). Nothing invented.",
+      "logo: FOUND in her own materials (sourcing step 1) — her real logo ('sbm final logo-2') ships on her own Squarespace site: camera / champagne / suitcase line icons over 'SMALL BEAUTIFUL / MOMENTS' in thin tracked sans capitals, on a solid marigold ground (#FFBD59 sampled). The marigold ground was hand-matted locally this run (chroma extraction on the sampled ground colour with a soft alpha ramp and sub-0.08 floor — the Logan Round 2 approach adapted to a coloured ground) so the artwork ships transparent; the factory detects real alpha and keeps it. Passed the logo QA gate locally (white / dark / mid-tone / cream composites + junction zoom — no box, halo or fringe; white icon fills read on dark, black lettering reads on light; factory mono variant serves dark surfaces). Re-check from the LIVE logo file is recorded in verify.md. The artwork carries the full business name, so nav = logo alone satisfies NAV = LOGO + NAME.",
+      "photos: NO REAL PHOTOS USED — her Instagram and Fora imagery is personal travel photos of Julie herself and her family (never mock assets, per pipeline rules). The entire image set is generated thematic stills in her warm marigold/golden-hour world, realism-inspected; the gallery copy states plainly that her own photos take these slots on the live site. Her profile picture (a personal photo) was pulled for research only and is NOT used on the mock.",
+      "rating / reviewCount / reviews: a web-search snippet for her Fora profile indicated a reviews section (49), but no star rating or review count was verified on the fetched Fora page this run, so the reviews section stays hidden per the no-fake-reviews rule. Verify on Fora before any send if Ju wants the count used.",
+      "Linktree: her bio links linktr.ee/smallbeautifulmoments — fetching it was blocked in this environment, so any links behind it beyond her known site/Fora/Instagram could not be read. Recorded as an open research gap; check before any send.",
+      "Canva finish: the Canva finish cannot run in this environment (standing gap, same as prior builds) — heroes were finished with PIL (crop/composition grade to the hero slot) and the finished file is in canva/ as small-beautiful-moments-hero.webp. Recorded, not skipped silently.",
+      "model3d: 'airliner' (aviation/airline, travel — Commercial Aircraft) is the assets-3d library's travel-class model and an instant read for a travel advisor — assigned deliberately as the best trade match. effects.particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "Figtree",
+        "display": "Montserrat"
+      },
+      "dec1Checks": {
+        "branding": "PASS — display face matched to her real logo lettering (tracked geometric sans caps) and her site's geometric sans (Rubik, unavailable in the library; Montserrat is its closest library match).",
+        "readability": "PASS — Montserrat headings and Figtree body are both clean, highly legible faces; no script or hard-to-read display face anywhere in page text (her branding has none).",
+        "rule": "Ju Dec 1, 2026 ruleset — fonts both checks"
+      },
+      "identified": "Her real logo lettering: 'SMALL BEAUTIFUL MOMENTS' in thin, wide-tracked geometric sans capitals. Her existing Squarespace site sets text in Rubik (a rounded geometric sans — not in the factory library). No serif or script anywhere in her branding.",
+      "why": "Montserrat is the library's geometric sans — the closest match to her logo's tracked geometric capitals and to Rubik's geometric character, set EXPLICITLY. Figtree body = the library's 'warm, friendly' sans, in the same geometric family as her site text. Fraunces appears ONLY as the italic accent for highlighted headline words (warm, travel-journal feel) — never as the display face. DISTINCT as a pairing from Intuitive Flow Coaching (DM Serif Display/Jost), Eclipse (Bodoni Moda/Jost), Logan Barnhill (Fraunces display/Lato), Russ Lema (Playfair Display/Open Sans) and Drizm (Archivo Black/Archivo): no other recent build pairs a geometric-sans display with Figtree."
+    }
+  },
+  "about": "Small Beautiful Moments is the boutique travel practice of Julie Fago, a Buffalo, NY-based travel advisor with Fora Travel and Virtuoso. Julie started Small Beautiful Moments in 2021 on a simple idea: the best trips aren't just about where you go, but how it all feels along the way — the quiet coffee in the morning, the unexpected view, the little in-between moments that end up meaning the most. In 2023 she joined Fora Travel as an advisor, adding preferred hotel partnerships, exclusive perks and insider connections around the world. From a quick weekend escape to a once-in-a-lifetime adventure, she handles the planning and the booking details so travel feels effortless — and a little more special.",
+  "address": "Buffalo, NY",
+  "announcement": {
+    "hours": "Trip planning by appointment — DM or email to start",
+    "mobilePill": "Travel Advisor",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Consultation · In person or by phone · Buffalo, NY & everywhere",
+    "cardTitle": "Start Your Trip",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Where do you want to go?",
+      "placeholder": "Italy, a Caribbean cruise, a Finger Lakes weekend…"
+    },
+    "eyebrow": "Book Your Trip",
+    "footnote": null,
+    "notesField": {
+      "label": "Your must-haves & do-nots",
+      "placeholder": "What would make this trip perfect — and what should we avoid?"
+    },
+    "slots": null,
+    "submitLabel": "Request My Consultation",
+    "text": "Tell Julie what would make your perfect getaway — your must-haves and your absolute do-nots — or email julie.fago@fora.travel.",
+    "title": [
+      "Let's Get",
+      "Planning"
+    ]
+  },
+  "businessName": "Small Beautiful Moments",
+  "ctaBand": {
+    "bookLabel": "Start Planning ↓",
+    "callLabel": null,
+    "kicker": "Skip the endless scrolling and review-reading",
+    "title": [
+      "Let Julie",
+      "Plan It."
+    ]
+  },
+  "ctaText": "Plan My Trip",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "julie.fago@fora.travel",
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "Figtree",
+    "display": "Montserrat"
+  },
+  "footer": {
+    "about": "Small Beautiful Moments — Julie Fago, travel advisor with Fora Travel & Virtuoso, based in Buffalo, NY. Gift certificates for all Getaways are available, personalised for the recipient and valid one calendar year — email smallbeautifulmoments@gmail.com to purchase.",
+    "button": {
+      "label": "Plan My Trip",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Your next beautiful moment starts here."
+  },
+  "gallery": {
+    "eyebrow": "Small Beautiful Moments",
+    "images": [
+      {
+        "alt": "A boutique hotel courtyard in Italy with bougainvillea and a breakfast table",
+        "src": "generated/small-beautiful-moments-gen-1.jpg"
+      },
+      {
+        "alt": "Cruise ship deck chairs overlooking the ocean at sunset",
+        "src": "generated/small-beautiful-moments-gen-2.jpg"
+      },
+      {
+        "alt": "A family walking a beach boardwalk at sunrise",
+        "src": "generated/small-beautiful-moments-gen-4.jpg"
+      },
+      {
+        "alt": "A vineyard road curving down to a Finger Lakes shoreline at golden hour",
+        "src": "generated/small-beautiful-moments-gen-6.jpg"
+      },
+      {
+        "alt": "A resort pool and palm trees above the ocean at golden hour",
+        "src": "generated/small-beautiful-moments-gen-7.jpg"
+      },
+      {
+        "alt": "A cozy cabin in autumn woods with warm light in the windows",
+        "src": "generated/small-beautiful-moments-gen-3.jpg"
+      },
+      {
+        "alt": "Coffee and a croissant on a balcony overlooking a coastal town at sunrise",
+        "src": "generated/small-beautiful-moments-gen-8.jpg"
+      },
+      {
+        "alt": "An open suitcase packed on a hotel bed with a camera and map",
+        "src": "generated/small-beautiful-moments-gen-5.jpg"
+      }
+    ],
+    "text": "The trips this practice is built around — boutique hotels, cruises, road trips and quiet mornings. Thematic imagery for this concept; Julie's own travel photos take these slots on the live site.",
+    "title": "Moments Like These."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/small-beautiful-moments-hero.jpg",
+      "mobile": "generated/small-beautiful-moments-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Buffalo, NY · Fora Travel Advisor",
+    "headline": [
+      "Travel, Planned",
+      "Around *You.*"
+    ],
+    "primaryCta": {
+      "label": "Plan My Trip",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Getaways",
+    "secondaryCta": {
+      "label": "See The Getaways",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Founded in Buffalo, NY",
+        "value": "2021"
+      },
+      {
+        "label": "Advisor — perks & upgrades",
+        "value": "Fora"
+      },
+      {
+        "label": "Weekender getaways from",
+        "value": "$150"
+      }
+    ],
+    "subheadline": "**Julie Fago** plans and books the whole trip — hotels, cruises, resorts, all-inclusives, group trips, tours and transfers — with Fora perks, upgrades and VIP treatment at no extra cost to you.",
+    "tagline": "Hotels · Cruises · Resorts · Weekend getaways · Custom itineraries"
+  },
+  "hours": [
+    {
+      "days": "Trip Planning & Bookings",
+      "time": "By appointment — start with a consultation"
+    },
+    {
+      "days": "Consultations",
+      "time": "In person or by phone — $30 per hour"
+    }
+  ],
+  "lead": {
+    "askQuote": "@jtfago of Small Beautiful Moments is seeking support with a Website Refresh project!",
+    "askType": "direct",
+    "askerName": "Julie Fago",
+    "notes": "Master Tracker ask #58, queue lead-0058. Direct ask posted on Instagram by @smallbusinessjobswny on Julie's behalf, Nov 18, 2026 — she is seeking support with a Website Refresh project for her EXISTING site, smallbeautifulmoments.com (Squarespace). Qualifies under Rule 31's direct-ask exception: she directly asked and is still seeking. This mock is the refresh concept: it replaces the dated Squarespace layout with a modern, booking-first design carrying the same published packages, prices and Fora positioning. No outreach — sending is HELD.",
+    "platform": "Instagram",
+    "postDate": "2026-11-18",
+    "sourcePostUrl": "https://www.instagram.com/p/Df41dPDzlU0/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Small Beautiful Moments",
+    "src": "generated/small-beautiful-moments-logo.png"
+  },
+  "map": {
+    "query": "Buffalo, NY",
+    "zoom": 11
+  },
+  "model3d": "airliner",
+  "model3dTrade": "aviation/airline, travel — commercial aircraft, the library's travel-class model",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Getaways",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "About Julie",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan My Trip",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "About Julie",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Hotels, cruises, resorts and all-inclusives — booked for you",
+      "Fora perks, upgrades and VIP treatment at no extra cost",
+      "Hidden gems and insider recommendations, not endless scrolling",
+      "A Buffalo-based advisor who has actually been there"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "A consultation — in person or by phone — to navigate your likes and dislikes, must-haves and travel wishlist. $30 per hour.",
+        "icon": "chat",
+        "title": "Start With A Chat"
+      },
+      {
+        "body": "Accommodations, dining recommendations and activities matched to your style — the hidden gems and special experiences that turn an escape into cherished memories.",
+        "icon": "map-pin",
+        "title": "She Builds The Trip"
+      },
+      {
+        "body": "As a Fora advisor, Julie books it all with access to exclusive perks, upgrades and VIP treatment at hundreds of luxury hotels worldwide — at no extra cost to you.",
+        "icon": "sparkles",
+        "title": "Travel Like A VIP"
+      }
+    ],
+    "text": "Julie started Small Beautiful Moments in 2021 with a simple idea: that the best trips aren't just about where you go, but how it all feels along the way. You'll find her on outdoor adventures and road trips, searching for hidden gems, loving a good boutique hotel and an ocean sunrise. In 2023, she joined Fora Travel as an advisor to expand what she could offer — preferred hotel partnerships, exclusive perks, and insider connections around the world.",
+    "title": [
+      "The Little Moments",
+      "Are The *Trip.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "A perfectly curated 2–3 day escape: accommodations arranged, insider dining recommendations, and seasonal activities matched to your style — a quiet cabin, a romantic surprise, or a weekend away with friends.",
+      "icon": "sun",
+      "image": "generated/small-beautiful-moments-gen-3.jpg",
+      "name": "The Weekender",
+      "price": "$150"
+    },
+    {
+      "blurb": "More than a weekend to reset: a 5–7 day getaway with thoughtfully chosen accommodations, unique dining experiences, and activities tailored to foodies, adventure seekers, culture enthusiasts and nature lovers alike.",
+      "icon": "globe",
+      "image": "generated/small-beautiful-moments-gen-6.jpg",
+      "name": "Get Me Outta Here",
+      "price": "$300"
+    },
+    {
+      "blurb": "For trips beyond seven days — a multi-week adventure or a slow, immersive getaway, with the same personalised planning. Extended trips may require additional planning fees based on lead time and multi-destination logistics.",
+      "icon": "map-pin",
+      "image": "generated/small-beautiful-moments-gen-1.jpg",
+      "name": "Extended Get Me Outta Here",
+      "price": "From $500"
+    },
+    {
+      "blurb": "Not sure where to go? Location ideas for a family vacation, a special occasion or a girls trip — chat it through and navigate your likes, dislikes, must-haves and travel wishlist together.",
+      "icon": "chat",
+      "image": "generated/small-beautiful-moments-gen-8.jpg",
+      "name": "Consultation",
+      "price": "$30 per hour"
+    },
+    {
+      "blurb": "Yes — she can book that too. Cruises, resorts and all-inclusive escapes, booked end to end, with Julie watching for price drops and checking in while you travel.",
+      "icon": "sparkles",
+      "image": "generated/small-beautiful-moments-gen-7.jpg",
+      "name": "Cruises, Resorts & All-Inclusives"
+    },
+    {
+      "blurb": "Hotels, group trips, custom itineraries, tours and transfers — and everything in between. It doesn't have to be a bucket-list trip: sometimes you just need a hotel for a weekend away.",
+      "icon": "key",
+      "image": "generated/small-beautiful-moments-gen-5.jpg",
+      "name": "Hotels & Custom Itineraries"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Getaways",
+    "featuredLabel": "Start Planning →",
+    "text": "Let Julie create your beautiful moments — curated getaway packages, plus full-service booking for hotels, cruises, resorts and everything in between.",
+    "title": "Ways To Travel."
+  },
+  "slug": "small-beautiful-moments",
+  "social": {
+    "facebook": null,
+    "instagram": "https://instagram.com/jtfago"
+  },
+  "theme": {
+    "dark": "#2B211A",
+    "primary": "#C47F17"
+  },
+  "town": "Buffalo, NY",
+  "trade": "Travel advisor — boutique travel planning & booking",
+  "vibe": "warm"
+}
