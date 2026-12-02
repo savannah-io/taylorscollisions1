@@ -1,0 +1,379 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T15:47-05:00",
+    "stage": "build start (Step 2 local prospect — Local Prospects sheet row 4)"
+   },
+   {
+    "at": "2026-12-02T15:47-05:00 → 15:55-05:00",
+    "stage": "research re-verified at build time: WEBSITE GATE PASS — no site of his exists; the claimed ralphwhite.com is still an unrelated third-party directory page (zero business content). Google-profile mirror (Birdeye, crawled ~Nov 21, 2026, re-read Dec 2) governs: 306 Northside Dr W, Statesboro, GA 30458; phone (912) 764-2153 re-confirmed live on the listing; hours Mon–Fri 8:00 AM–5:00 PM, Sat 8:00 AM–12:00 PM, Sun closed; rating 4.6 / 73 reviews; three review texts taken verbatim. Aggregator conflict (2652 Northside Dr W, differing hours) resolved: geocoding 306 Northside Dr W returns 32.45674, -81.7892 — the same physical location as the aggregator's own coordinates; the Google-profile record governs."
+   },
+   {
+    "at": "2026-12-02T15:55-05:00 → 16:05-05:00",
+    "stage": "assets (logo step 3 CREATE — no logo exists anywhere: no FB/IG, no pullable listing photos — generated wide wordmark on black, spelling verified letter-by-letter LAKESTON / MUFFLER & MORE, hand-matted locally per the Logan Round 2 recipe, QA composites on white/dark/mid-tone/cream + junction zoom clean; hero pair + 6 thematic stills generated hyper-real, ALL realism-PASS first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; hero render-size MEASURED from cover sims — desktop 1440x900: subject 55.9% of right 2/3, left-third text zone 0.4% subject; mobile 390x844: bright metal 44.3% of frame, twin tips span ~98% of width; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+   },
+   {
+    "at": "2026-12-02T16:06-05:00",
+    "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly — Oswald/Barlow)"
+   }
+  ],
+  "builtFrom": [
+   "Step 2 of Ju's mock work order (Dec 2, 2026): every prospect on the Local Prospects sheet gets a mock — sheet is the trigger, no ask post. Lakeston Muffler & More is sheet row 4 (verified Dec 1, 2026). Nobody contacted; sending HELD.",
+   "Verified facts (re-verified at build time, Dec 2, 2026): muffler & exhaust specialist + general auto repair, Statesboro, GA; 306 Northside Dr W, Statesboro, GA 30458 (Google Business Profile via its Birdeye mirror); phone (912) 764-2153 — the ONLY contact route (no email, no socials published); hours Mon–Fri 8:00 AM – 5:00 PM, Sat 8:00 AM – 12:00 PM, Sun closed; Google rating 4.6 from 73 reviews; owner known locally as Matt ('Muffler Matt' in reviews). NO website — claimed ralphwhite.com is an unrelated third-party page.",
+   "Logo: NONE exists anywhere (no Facebook/Instagram, no pullable listing imagery) — sourcing step 3 CREATE: a wide vintage-garage wordmark generated on solid black (LAKESTON in bold cream caps, MUFFLER & MORE in letterspaced burnt orange, orange muffler-and-pipe silhouette beneath), spelling verified letter-by-letter, hand-matted locally (Logan Round 2 recipe: smoothstep alpha on max-channel 0.05→0.32, soft floor 0.08, un-premultiply, alpha zeroed where source max-channel < 0.34), QA-composited on white, site dark, mid-grey and cream plus a 3x motif/lettering junction zoom — clean, no box/halo/fringe. The wide wordmark carries the business name in lettering, satisfying the nav rule as-is.",
+   "Palette sampled from the created logo artwork itself: burnt orange median #D45C2B (236k opaque pixels sampled), cream lettering ≈ #F7F0D4; theme primary #D45C2B, dark #171310 (warm charcoal drawn from the hero photography's shadow tones)."
+  ],
+  "colors": {
+   "dark": "#171310",
+   "primary": "#D45C2B",
+   "source": "Sampled from the created logo artwork (median of opaque orange pixels #D45C2B; cream lettering ≈ #F7F0D4 rides in the artwork). No published brand colors exist — the business has no website or socials. Dark is the warm charcoal of the shop photography."
+  },
+  "fieldGaps": [
+   "address conflict on record: a Places/Yelp aggregator dataset lists '2652 Northside Dr W' with different hours (Mon–Thu 9:00–4:30, Fri 9:00–4:00). Geocoding the Google-profile address (306 Northside Dr W) returns coordinates within ~15 m of the aggregator's own coordinates — same physical shop, street-number discrepancy in the aggregator. The business's own Google profile (via Birdeye mirror) governs: 306 Northside Dr W + Mon–Fri 8–5 / Sat 8–12 hours used. Confirm the street number before any send.",
+   "email: no public business email anywhere — null. Contact is carried by the real phone (912) 764-2153 (the only route on record), the address and the booking form.",
+   "socials: no Facebook or Instagram on record — social block empty; logo/photos could not be sourced from the business (see logo step 3 + photos gap).",
+   "photos: no real business photos were pullable (no socials; aggregator gallery empty). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in the shop's real job photos on the live site. Image audit: hero pair NEW (desktop: truck on lift right-weighted, muffler wall, welding foreground — clean dark left third; mobile: chrome true-dual tips + weld spark filling the frame); gen-1 muffler install KEPT; gen-2 pipe bender + bent-pipe wall KEPT; gen-3 rusted vs new muffler KEPT; gen-4 catalytic converter + flange wrench KEPT; gen-5 creeper inspection under a work truck, fleet semis outside KEPT; gen-6 diagnostic scanner + engine bay KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery). Hero render-size MEASURED from object-cover sims of the finished files: desktop 1440x900 — bright subject 37.4% of frame, 55.9% of the right two-thirds, left-third text zone only 0.4% subject; mobile 390x844 — bright metal 44.3% of frame, twin-tip band spans ~98% of frame width. Subject unmistakable at first glance in both viewports.",
+   "reviews: rating 4.6 / 73 reviews and all three review texts are REAL, taken verbatim from the business's Google profile (Birdeye mirror, re-read Dec 2, 2026). The mirror does not expose per-review star values or author names, so review cards carry text only (no stars, no invented names) — the aggregate 4.6/73 is carried by the hero proof line and stats.",
+   "services: stated at listing level only — muffler/exhaust work and custom exhaust/true duals (Google profile + its reviews), fleet services, engine services and general automotive repair (aggregator offerings list, corroborating the '& More'). No invented specialties, no prices anywhere.",
+   "owner name: reviews name the owner as Matt ('Muffler Matt') — used once in the About copy as reviewers refer to him; no surname is published anywhere and none is stated.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+   "3D model: no exhaust/muffler-specific figure exists in the assets-3d library; auto-sedan assigned (library trade: auto/auto repair — the generic shop vehicle figure, same as the sibling auto mocks)."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Barlow",
+    "display": "Oswald"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business publishes no typography (no website/socials); the created logo's lettering is a heavy bold grotesque caps wordmark, and Oswald is the library's tall, sturdy condensed grotesque — the closest match to that sign-lettering character. (b) READABLE — Oswald headings + Barlow body are clean, highly legible faces at every size; no script/display face in page text. BOTH CHECKS PASS.",
+   "identified": "No published brand typography exists (no website, no socials, no pullable signage photo). The created logo uses bold cream grotesque caps over letterspaced orange caps — vintage garage-sign character.",
+   "why": "Oswald (display) + Barlow (body), set EXPLICITLY in the top-level fonts field. Distinct across the fleet: Wet Whipz (Barlow Condensed/Archivo), Taylor's (Bebas Neue/Inter), Cappellano (Anton/Inter), Men @ Mowers (Bebas Neue/Barlow) — no other mock pairs Oswald with Barlow."
+  }
+ },
+ "about": "Lakeston Muffler & More is Statesboro's muffler and exhaust shop on Northside Drive — the place locals take their trucks for true duals, custom exhaust and muffler work, and the '& More' covers general auto repair besides. Reviewers know the man behind the work as Matt — 'Muffler Matt' — and the Google profile tells the story: 4.6 stars across 73 reviews, with customers coming back to the same shop, at the same location, for decades.",
+ "address": "306 Northside Dr W, Statesboro, GA 30458",
+ "announcement": {
+  "hours": "Mon–Fri 8 AM – 5 PM · Sat 8 AM – Noon · 306 Northside Dr W, Statesboro",
+  "mobilePill": "Northside Dr W, Statesboro",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "306 Northside Dr W · Statesboro, GA",
+  "cardTitle": "Book A Visit",
+  "closedDays": [
+   "Sunday"
+  ],
+  "closedNote": "Closed Sundays — Saturday hours run 8 AM to noon.",
+  "extraField": {
+   "label": "Vehicle",
+   "placeholder": "Year, make & model…"
+  },
+  "eyebrow": "Book A Visit",
+  "footnote": null,
+  "notesField": {
+   "label": "What's it doing?",
+   "placeholder": "Rattling, loud, leaking, or ready for true duals…"
+  },
+  "slots": null,
+  "submitLabel": "Request This Visit",
+  "text": "Tell the shop what it's doing and what you drive — they'll take it from there.",
+  "title": [
+   "Get On",
+   "The Lift"
+  ]
+ },
+ "businessName": "Lakeston Muffler & More",
+ "ctaBand": {
+  "bookLabel": "Book A Visit ↓",
+  "callLabel": null,
+  "kicker": "Cars · Trucks · Work Trucks",
+  "title": [
+   "Hear The",
+   "*Difference.*"
+  ]
+ },
+ "ctaText": "Book A Visit",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Barlow",
+  "display": "Oswald"
+ },
+ "footer": {
+  "about": "Muffler & exhaust specialist and general auto repair — 306 Northside Dr W, Statesboro, GA. 4.6 stars from 73 Google reviews.",
+  "button": {
+   "label": "Book A Visit",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Let's quiet it down — or turn it up."
+ },
+ "gallery": {
+  "eyebrow": "Lakeston Muffler & More — Exhaust & Auto Repair",
+  "images": [
+   {
+    "alt": "Inside the shop — a truck on the lift, a wall of mufflers, and a fresh dual system being welded up — Lakeston concept imagery",
+    "src": "generated/lakeston-muffler-hero.jpg"
+   },
+   {
+    "alt": "The pipe bender at work, with a wall of custom-bent exhaust pipes behind it",
+    "src": "generated/lakeston-muffler-gen-2.jpg"
+   },
+   {
+    "alt": "Under a work truck on a creeper, work light on the exhaust — fleet and work-truck service",
+    "src": "generated/lakeston-muffler-gen-5.jpg"
+   },
+   {
+    "alt": "Catalytic converter and manifold flange work under a raised vehicle",
+    "src": "generated/lakeston-muffler-gen-4.jpg"
+   },
+   {
+    "alt": "General repair — a diagnostic scan tool over an open engine bay",
+    "src": "generated/lakeston-muffler-gen-6.jpg"
+   },
+   {
+    "alt": "Old and new on the bench — a rusted-through muffler next to its clean replacement",
+    "src": "generated/lakeston-muffler-gen-3.jpg"
+   }
+  ],
+  "text": "True duals bent and welded in-house, rusted systems cut out and replaced, work trucks kept on the road — the Lakeston bay on Northside Drive. (Concept imagery for this mock — the shop's own job photos drop in here on the live site.)",
+  "title": "The Work."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/lakeston-muffler-hero.jpg",
+   "mobile": "generated/lakeston-muffler-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Statesboro, GA · Muffler & Exhaust Specialist",
+  "headline": [
+   "Mufflers, Exhaust",
+   "& *More.*"
+  ],
+  "primaryCta": {
+   "label": "Book A Visit",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Services",
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Google rating — 73 reviews",
+    "value": "4.6"
+   },
+   {
+    "label": "Northside Dr W, Statesboro, GA 30458",
+    "value": "306"
+   },
+   {
+    "label": "Open Monday – Saturday",
+    "value": "6 Days"
+   }
+  ],
+  "subheadline": "Statesboro's muffler and exhaust shop on Northside Drive — muffler replacement, custom exhaust and true duals, exhaust repair, and general auto repair, all under one roof.",
+  "tagline": "Muffler Replacement · Custom Exhaust & True Duals · Exhaust Repair · Catalytic Converters · General Auto Repair"
+ },
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "8:00 AM – 5:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "8:00 AM – 12:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+  "askerHandle": null,
+  "askerName": null,
+  "contactMethod": "Phone (912) 764-2153 — only contact route on record",
+  "platform": "Local Prospects sheet (row 4)",
+  "postDate": null,
+  "sourcePostUrl": null,
+  "tier": null
+ },
+ "logo": {
+  "alt": "Lakeston Muffler & More — Statesboro, GA",
+  "src": "generated/lakeston-muffler-logo.png"
+ },
+ "map": {
+  "query": "306 Northside Dr W, Statesboro, GA 30458",
+  "zoom": 15
+ },
+ "model3d": "auto-sedan",
+ "model3dTrade": "auto repair / muffler & exhaust — sedan (no exhaust-specific figure in the library; closest auto-trade match)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "Reviews",
+   "target": "reviews"
+  },
+  {
+   "label": "How It Works",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book A Visit",
+  "target": "schedule"
+ },
+ "phone": "(912) 764-2153",
+ "process": {
+  "eyebrow": "How It Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Exhaust work done in-house — bent, welded and fitted at the shop",
+   "Custom exhaust and true duals — the work the reviews keep naming",
+   "Cars, trucks and work trucks, six days a week",
+   "A real shop on Northside Dr W — walk in or call (912) 764-2153"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "Roll in to 306 Northside Dr W or call (912) 764-2153. The exhaust gets looked over end to end — muffler, pipes, hangers, converter — and you hear what it needs before any work starts.",
+    "icon": "clipboard-check",
+    "title": "Bring It In"
+   },
+   {
+    "body": "Rusted sections cut out, new pipe bent to fit, mufflers and duals welded up in-house — precision work, even and symmetrical, the way the reviews describe it.",
+    "icon": "wrench-screwdriver",
+    "title": "Bent, Welded, Fitted"
+   },
+   {
+    "body": "Fired up and checked for leaks before it leaves the lift — so the sound you drive away with is the sound you asked for.",
+    "icon": "check-badge",
+    "title": "Hear It Before You Leave"
+   }
+  ],
+  "text": "A loud, rattling exhaust usually means rust, a blown muffler or a leak somewhere along the line — and most shops just bolt on whatever's on the shelf. Lakeston bends, welds and fits the system at the shop on Northside Drive, from a single muffler to a full set of true duals.",
+  "title": [
+   "On The Lift.",
+   "Done Right."
+  ]
+ },
+ "rating": 4.6,
+ "reviewCount": 73,
+ "reviews": [
+  {
+   "text": "Matt got my truck in and out with true duals in an hour. Very professional, it sounds great and has ZERO leaks. Everything is even and symmetrical. I would recommend going to see him for ANY exhaust related work. 10/10"
+  },
+  {
+   "text": "Precision work, couldn't ask for anymore."
+  },
+  {
+   "text": "Top quality workmanship. Best exhaust shop anywhere around! I've been taking my work to this same shop, same location for 30 years."
+  }
+ ],
+ "reviewsSection": {
+  "badge": "Google Reviews",
+  "button": null,
+  "text": "Real reviews from Lakeston's Google profile — 4.6 stars across 73 reviews.",
+  "title": [
+   "What Statesboro",
+   "Says."
+  ]
+ },
+ "reviewsSource": "google",
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "reviews",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Rusted out, rattling or just plain loud — mufflers replaced and repaired so your exhaust sounds the way it should.",
+   "icon": "wrench",
+   "image": "generated/lakeston-muffler-gen-1.jpg",
+   "name": "Muffler Replacement & Repair"
+  },
+  {
+   "blurb": "Custom-bent exhaust systems and true duals — the work Lakeston's reviews keep coming back for, built and welded in-house.",
+   "icon": "fire",
+   "image": "generated/lakeston-muffler-gen-2.jpg",
+   "name": "Custom Exhaust & True Duals"
+  },
+  {
+   "blurb": "From a rusted-through pipe to a full system, exhaust leaks and broken sections are cut out and replaced with fresh metal.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/lakeston-muffler-gen-3.jpg",
+   "name": "Exhaust Repair & Replacement"
+  },
+  {
+   "blurb": "Converter, manifold and flange work — the front half of the exhaust system handled under the same roof as the rest of it.",
+   "icon": "shield-check",
+   "image": "generated/lakeston-muffler-gen-4.jpg",
+   "name": "Catalytic Converters & Manifolds"
+  },
+  {
+   "blurb": "Work trucks and fleet vehicles kept on the road — exhaust and repair work for the trucks Statesboro businesses run on.",
+   "icon": "truck",
+   "image": "generated/lakeston-muffler-gen-5.jpg",
+   "name": "Fleet & Work Truck Service"
+  },
+  {
+   "blurb": "The '& More' in the name — general automotive repair and engine services alongside the exhaust work.",
+   "icon": "cog",
+   "image": "generated/lakeston-muffler-gen-6.jpg",
+   "name": "General Auto Repair"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The Services",
+  "featuredLabel": "Start With A Visit →",
+  "text": "The full Lakeston lineup — exhaust first, and more besides, all at 306 Northside Dr W.",
+  "title": "Exhaust First. And More."
+ },
+ "slug": "lakeston-muffler",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#171310",
+  "primary": "#D45C2B"
+ },
+ "town": "Statesboro, GA",
+ "trade": "Muffler & exhaust · auto repair",
+ "vibe": "bold"
+}
