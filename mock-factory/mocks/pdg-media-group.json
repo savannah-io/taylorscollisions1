@@ -1,0 +1,382 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T01:33-05:00",
+        "stage": "build start — gate check + research: proof post DTOzQv9jjat fetched (direct paid ask, Jan 7 2026, DM invitation = contact route — GATE PASS); @pdgmediagroup profile read via instagram-cli (bio hosts/producer/booking manager, TikTok + YouTube links); services flyer post DbO8a4UOyBF pulled full-res via zeitgeist thumbnail — full service list, prices, phone, email, Williamsport PA, real logo + palette all from their own flyer; Rule 31 clear (no website anywhere)"
+      },
+      {
+        "at": "2026-12-02T01:45-05:00",
+        "stage": "assets: hero pair + 8 thematic stills generated hyper-realistic (podcast studio pair in their black + volt-lime palette; dunk, team huddle, studio two-mic setup, edit desk, athlete portrait, tournament gym, vertical-clip phone rig, sideline cinema camera) — all realism-inspected, 0 regenerations. Logo: step-2 exact recreation of their real flyer logo generated from the flyer reference (spelling verified), hand-matted per Logan Round 2 recipe + dark-motif (headphones) restoration; QA composites on 5 grounds. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1408w, stills JPG 1400w q84, their real flyer JPG 1100w as gallery photo-1"
+      },
+      {
+        "at": "2026-12-02T01:52-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + legacey-media-group.json). mocks:check + local build + push follow."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 rule) PASS Dec 2, 2026: (1) proof link live — https://www.instagram.com/p/DTOzQv9jjat/ is PDG Media Group's own Jan 7, 2026 post: 'Any web designer available need one dm us if u want to work / Win wit us serious inquiries only !!!' with hashtags #webdesigner #webdesignneeded #designopportunity — a direct, PAID website ask (work offered, serious inquiries only). (2) Contact route confirmed — the post itself invites Instagram DMs to @pdgmediagroup; their flyer also publishes phone (570) 220-4187 and an email. Both gate legs verified before any building.",
+      "Instagram profile @pdgmediagroup (read via instagram-cli Dec 2, 2026): name 'PDG Media Group', creator account, 467 followers, 35 posts. Bio: Host 🎙️ @dayvonnihel, @4thqtrphotos, @____yola_____, @fat_rah_ · Prod 🎥 @kinggtomtom · 'For bookings please contact our booking manager @mr.fisher_05'. Bio links: TikTok @passdagaspodcast (the Pass Da Gas Podcast), YouTube @p.d.g.podcast.",
+      "Their own services flyer (Instagram post https://www.instagram.com/p/DbO8a4UOyBF/, full-res pull in research/): 'PDG MEDIA GROUP LLC — SPORTS HIGHLIGHTS & PODCAST SERVICES', tagline 'YOUR GAME. YOUR STORY. WE CAPTURE IT ALL.', 'REAL TALK. REAL PEOPLE. REAL SPORTS.', 'BARBERSHOP TALK PDG'. Full published pricing used verbatim in services: Athlete Highlight Basic $50 / Premium $75 / Team Highlight Package from $125 / Tournament Coverage from $200 / Podcast Recording $50 per episode / Podcast Recording + Editing $100 per episode / Podcast Social Media Package $25; add-ons $15–$30; travel free within 20 miles of Williamsport; team discounts (recreation leagues, school athletic programs, AAU organizations, travel teams); footer contacts: phone 570-220-4187, email VICK.STRICKLAND@ICLOUD.COM, WILLIAMSPORT, PA.",
+      "Rule 31 (has-website): CLEAR — no website exists in their bio links (TikTok + YouTube only), none found at screening, none on the flyer. The ask is for a first website, not an update."
+    ],
+    "colors": {
+      "dark": "#0B0E07",
+      "primary": "#72AE0E",
+      "source": "Sampled from their REAL flyer (research/pdg-media-group-post-2.jpg): the lime brush-stroke green sampled #72AE0E / #75AD2E across multiple points; dark = the flyer's near-black green-tinted ground. Their brand is black + volt lime — the palette is theirs, not a factory preset."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Williamsport, PA · Sports Highlights & Podcast Services'; headline is their own tagline; subheadline names both halves of the business (highlight reels + tournament coverage + podcast studio) in plain words; service names are their flyer's own package names with their prices.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop studio shot (host from behind at a broadcast mic, lime LED on acoustic foam, coherent second mic + headphones on the table, no text, no face in focus); mobile portrait (broadcast mic + headphones filling the frame, coherent shock mount and pop filter). All 8 stills inspected at generation; dunk + edit-desk stills viewed full-size — no waxy surfaces, no garbled gear, hands coherent, no legible pseudo-text (0 regenerations).",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): host + microphone occupy the right ≈55% of frame width × ≈100% of height, clean dark left third for the headline; mobile (1408×1760): microphone + headphones ≈65% of frame width × ≈60% of height, unmistakable at render size. Measured on the raw files.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows, no invented times.",
+      "imageCount": "15 instances (hero pair counted once each + 8 service stills + 6 gallery, hero reused once in the gallery; 11 unique files).",
+      "mapRealGoogleEmbed": "SET — map {query: 'Williamsport, PA', zoom: 12} + locality address line; live-markup confirmation owed if the deploy queue stalls (see buildLog).",
+      "pop": "PASS — volt-lime on near-black street theme, Anton condensed caps, headphones 3D point figure with particles, 15 image instances, their real flyer + real pricing woven through services, stats and the story section."
+    },
+    "fieldGaps": [
+      "hours: no clock hours published anywhere. The structured rows are honest descriptive patterns from their own flyer (coverage booked per event; podcast sessions booked per episode; free custom quotes) — no time invented.",
+      "address: no street address published — the address field carries their real published locality 'Williamsport, PA' only (the template gates the Google Map on a non-null address, so the locality line is what makes the real Williamsport map render); map query Williamsport, PA, zoom 12. No street address invented.",
+      "email: vick.strickland@icloud.com is published on their flyer as 'VICK.STRICKLAND@ICLOUD.COM' (case normalized — email is case-insensitive). It reads as a personal iCloud address on the business flyer; confirm it's the inbox they want on a live site before any send.",
+      "facebook: their flyer shows a Facebook icon among their socials but no Facebook URL/handle is published anywhere found — social.facebook is null rather than a guessed URL. Their TikTok (@passdagaspodcast / @pdgmediagroup per flyer) and YouTube (@p.d.g.podcast) are linked from the process section copy instead, as the schema's social block carries instagram/facebook only.",
+      "logo: STEP 2 of the sourcing order — their real logo EXISTS (the cracked-lime PDG + mic/headphones + 'MEDIA GROUP LLC' brush lockup at the head of their own flyer) but only embedded in that busy flyer graphic over flames and a studio scene — not extractable as a clean file. Exact recreation generated FROM the flyer as reference (spelling verified letter-by-letter: PDG / MEDIA GROUP LLC), then hand-matted per the Logan Round 2 recipe (smoothstep alpha on max-channel, un-premultiply, sub-0.34 alpha zeroed) with dark-motif restoration: the black headphone cups/headband were segmented as enclosed band components and restored in near-black under the keyed art. QA: composites on white / navy / mid-tone / cream / brand-dark + junction inspection — PASS on dark grounds (the site's own surfaces); on pure white the white brush script is inherently low-contrast (it is white in their real logo — the factory's logo pipeline serves its one-colour ink variant on light surfaces).",
+      "photos: their real business photos were not pullable as files (Instagram post pulls returned the flyer + the ask graphic only) — the flyer itself ships in the gallery as their real published graphic; every other image is AI-generated hyper-realistic concept imagery, realism-inspected, disclosed in the gallery copy.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished hero ships from the lead's canva/ folder as pdg-media-group-hero.webp.",
+      "motion: no video/GIF element — still-image hero ships; recorded per the media standard.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden.",
+      "model3d: 'headphones' (tech/audio, music) assigned as the media fit — it is also PDG's own logo motif. 'studio-microphone' was deliberately NOT used: it is Drizm's assigned model. 'camera' was the runner-up (Legacey uses it). Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Barlow",
+        "display": "Anton"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Anton is the library's heavy condensed caps face, the direct match for their flyer's condensed heading register; Barlow is the clean athletic sans their flyer body text follows. The script character of their branding lives only inside the logo artwork (per rule). (b) READABLE — Anton headings + Barlow body are clean, highly legible faces; no script/display face in any page text; Instrument Serif italic appears only on highlighted headline words. The triple is distinct from the rest of the fleet (Legacey is Montserrat/Archivo/Instrument Serif; Drizm differs; no other mock pairs Anton with Barlow).",
+      "identified": "Their flyer's type system: huge cracked-stone display lettering for the PDG mark (carried by the logo artwork itself), bold condensed all-caps for every heading and package name ('SPORTS HIGHLIGHT PACKAGES', 'PODCAST SERVICES'), and white brush script for 'MEDIA GROUP LLC' and accents. Headings across their graphics are condensed grotesque caps throughout.",
+      "why": "Condensed-caps sports register matched to their own flyer; set EXPLICITLY in the JSON (the 'street' vibe default would have given Anton/Archivo with no accent)."
+    }
+  },
+  "about": "PDG Media Group LLC is a Williamsport, PA media group built on one line: real talk, real people, real sports. From their own studio they record podcasts — including the Pass Da Gas Podcast and Barbershop Talk — and out on the field they film the games: athlete highlight reels, full team packages and tournament coverage for recreation leagues, school athletic programs, AAU organizations and travel teams across the Williamsport area. Your game. Your story. They capture it all.",
+  "address": "Williamsport, PA",
+  "announcement": {
+    "hours": "Coverage booked per event · Williamsport, PA",
+    "mobilePill": "Sports Highlights & Podcasts",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "PDG Media Group LLC · Sports Highlights & Podcast Services · Williamsport, PA",
+    "cardTitle": "Book PDG Media Group",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we capturing?",
+      "placeholder": "An athlete highlight, a tournament, a podcast episode…"
+    },
+    "eyebrow": "Book PDG",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Your team or show, the date, the package you're eyeing…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Quote",
+    "text": "Tell us about your game, your tournament, or your show. Bookings are handled by PDG's booking manager — or reach the studio direct at (570) 220-4187. Custom quotes are free.",
+    "title": [
+      "Get Your",
+      "Free Quote"
+    ]
+  },
+  "businessName": "PDG Media Group",
+  "ctaBand": {
+    "bookLabel": "Get a Free Quote ↓",
+    "callLabel": null,
+    "kicker": "Team discounts for leagues, schools, AAU & travel teams",
+    "title": [
+      "Book Today.",
+      "Let's Tell *Your Story.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "vick.strickland@icloud.com",
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Barlow",
+    "display": "Anton"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Get a Free Quote",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Your game. Your story. We capture it all."
+  },
+  "gallery": {
+    "eyebrow": "PDG MEDIA GROUP",
+    "images": [
+      {
+        "alt": "PDG Media Group's own services flyer — sports highlight packages and podcast services with their published prices",
+        "src": "generated/pdg-media-group-photo-1.jpg"
+      },
+      {
+        "alt": "A youth basketball player dunking at golden hour while a gimbal camera films the play",
+        "src": "generated/pdg-media-group-gen-1.jpg"
+      },
+      {
+        "alt": "A tournament basketball game in a packed school gym, filmed courtside",
+        "src": "generated/pdg-media-group-gen-6.jpg"
+      },
+      {
+        "alt": "A football team in a huddle under stadium lights at night",
+        "src": "generated/pdg-media-group-gen-2.jpg"
+      },
+      {
+        "alt": "A podcast host at a broadcast microphone in the PDG-style studio, lime-green light on acoustic panels",
+        "src": "generated/pdg-media-group-hero.webp"
+      },
+      {
+        "alt": "A cinema camera on a tripod at the sideline of a night football game",
+        "src": "generated/pdg-media-group-gen-8.jpg"
+      }
+    ],
+    "text": "Game nights, tournament weekends and studio sessions — the world PDG works in. (Concept imagery on this mock is generated; the flyer below is PDG's own, with their real packages and prices.)",
+    "title": "The Work."
+  },
+  "guarantee": null,
+  "headline": "Sports highlights & podcast services — Williamsport, PA",
+  "hero": {
+    "background": {
+      "desktop": "generated/pdg-media-group-hero.webp",
+      "mobile": "generated/pdg-media-group-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Williamsport, PA · Sports Highlights & Podcast Services",
+    "headline": [
+      "Your Game. Your Story.",
+      "We Capture *It All.*"
+    ],
+    "primaryCta": {
+      "label": "Get a Free Quote",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Packages",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Highlight reels from",
+        "value": "$50"
+      },
+      {
+        "label": "Podcast recording / episode",
+        "value": "$50"
+      },
+      {
+        "label": "Travel within 20 miles of Williamsport",
+        "value": "Free"
+      }
+    ],
+    "subheadline": "PDG Media Group LLC films the games and records the talk — cinematic athlete highlight reels, full tournament coverage, and a podcast studio in Williamsport, PA, with recording, editing and social clips **ready for YouTube & streaming**.",
+    "tagline": "Athlete Highlights · Tournament Coverage · Podcast Recording & Editing"
+  },
+  "hours": [
+    {
+      "days": "Game & Tournament Coverage",
+      "time": "Booked per event"
+    },
+    {
+      "days": "Podcast Sessions",
+      "time": "Booked per episode"
+    },
+    {
+      "days": "Bookings & Quotes",
+      "time": "Free custom quotes — call or DM"
+    }
+  ],
+  "lead": {
+    "askQuote": "Any web designer available need one dm us if u want to work — Win wit us serious inquiries only !!!",
+    "askType": "direct",
+    "askerHandle": "@pdgmediagroup",
+    "askerName": "PDG Media Group",
+    "contactMethod": "Instagram DM (@pdgmediagroup) — the ask post itself invites DMs",
+    "platform": "Instagram",
+    "postDate": "2026-01-07",
+    "sourcePostUrl": "https://www.instagram.com/p/DTOzQv9jjat/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "PDG Media Group LLC logo — cracked lime-green PDG lettering with a vintage microphone and headphones, MEDIA GROUP LLC in white brush script (exact recreation of their real logo)",
+    "src": "generated/pdg-media-group-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Williamsport, PA",
+    "zoom": 12
+  },
+  "model3d": "headphones",
+  "model3dTrade": "media/podcast & sports video — headphones are the library's audio/media figure and match PDG's own logo motif (headphones over the PDG letters); studio-microphone was NOT used — it is assigned to Drizm's mock",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "The Studio",
+      "target": "process"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Get a Free Quote",
+    "target": "schedule"
+  },
+  "phone": "(570) 220-4187",
+  "press": [
+    {
+      "href": "https://www.instagram.com/p/DbO8a4UOyBF/",
+      "name": "PDG Media Group — their own services flyer (Instagram)",
+      "quote": "PDG Media Group LLC — Sports Highlights & Podcast Services. Your Game. Your Story. We Capture It All."
+    }
+  ],
+  "process": {
+    "eyebrow": "The Studio",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "High quality video — HD highlights and multi-camera podcast sessions",
+      "Fast turnaround — same-day social media clips available on tournament coverage",
+      "Passionate about youth — team discounts for leagues, schools, AAU & travel teams",
+      "Affordable pricing — packages from $25, and a free custom quote before you book"
+    ],
+    "promisesTitle": "Why teams & shows book PDG",
+    "steps": [
+      {
+        "body": "PDG's own show — find it on YouTube (@p.d.g.podcast) and TikTok (@passdagaspodcast). The hosts from the PDG crew: @dayvonnihel, @4thqtrphotos, @____yola_____ and @fat_rah_, produced by @kinggtomtom.",
+        "icon": "musical-note",
+        "title": "Pass Da Gas Podcast"
+      },
+      {
+        "body": "“Real talk. Real people. Real sports.” — Barbershop Talk is PDG's conversation format, straight from the flyer: unscripted sports talk, the way it sounds in the shop.",
+        "icon": "chat",
+        "title": "Barbershop Talk"
+      },
+      {
+        "body": "Every session runs on professional audio with a multi-camera setup — and the edited episode comes back with intro & outro, ready for YouTube & streaming.",
+        "icon": "camera",
+        "title": "Recorded Right"
+      }
+    ],
+    "text": "The podcast side of PDG runs out of their Williamsport studio — the Pass Da Gas Podcast on YouTube and TikTok, and Barbershop Talk: real conversation, recorded on professional audio with a multi-camera setup.",
+    "title": [
+      "Real Talk. Real People.",
+      "Real *Sports.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Athlete Highlights",
+      "icon": "bolt",
+      "price": "$50 – $75",
+      "image": "generated/pdg-media-group-gen-1.jpg",
+      "blurb": "Basic ($50): one game or event cut into a 30–60 second highlight in HD quality. Premium ($75): a 1–2 minute cinematic highlight — slow motion, music, name & graphics. The reel that gets an athlete seen."
+    },
+    {
+      "name": "Team Highlight Package",
+      "icon": "user-group",
+      "price": "From $125",
+      "image": "generated/pdg-media-group-gen-2.jpg",
+      "blurb": "Full game coverage cut into a 2–3 minute team highlight — team logo & graphics, social media ready."
+    },
+    {
+      "name": "Tournament Coverage",
+      "icon": "trophy",
+      "price": "From $200",
+      "image": "generated/pdg-media-group-gen-6.jpg",
+      "blurb": "Multiple games, a team recap video and individual player highlights — with same-day social media clips available."
+    },
+    {
+      "name": "Podcast Recording",
+      "icon": "musical-note",
+      "price": "$50 / episode",
+      "image": "generated/pdg-media-group-gen-3.jpg",
+      "blurb": "Up to one hour in the studio — professional audio and a multi-camera setup. You talk; PDG captures it."
+    },
+    {
+      "name": "Podcast Recording + Editing",
+      "icon": "sparkles",
+      "price": "$100 / episode",
+      "image": "generated/pdg-media-group-gen-4.jpg",
+      "blurb": "Recording plus a full edited episode — intro & outro included, finished ready for YouTube & streaming."
+    },
+    {
+      "name": "Podcast Social Media Package",
+      "icon": "chat",
+      "price": "$25",
+      "image": "generated/pdg-media-group-gen-7.jpg",
+      "blurb": "Two vertical clips (30–60 seconds each) with captions included, optimized for all platforms."
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Book Tournament Coverage →",
+    "text": "Every price below is PDG's own published flyer pricing — sports highlight packages on one side, podcast services on the other. Add-ons: extra hour $25 · additional highlight reel $20 · individual player clips $15 each · thumbnail design $20 · rush editing (24–48 hours) $30 · raw footage $20.",
+    "title": "Highlights & Podcasts."
+  },
+  "slug": "pdg-media-group",
+  "social": {
+    "facebook": null,
+    "instagram": "https://instagram.com/pdgmediagroup"
+  },
+  "theme": {
+    "dark": "#0B0E07",
+    "primary": "#72AE0E"
+  },
+  "town": "Williamsport, PA",
+  "trade": "Sports highlights & podcast services — athlete highlight reels, tournament coverage, podcast recording & editing",
+  "vibe": "street"
+}
