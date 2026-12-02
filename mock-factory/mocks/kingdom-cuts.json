@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T16:53-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Oswald / Barlow / Playfair Display)"
+      },
+      {
+        "at": "2026-12-02T17:00-05:00 → 17:15-05:00",
+        "stage": "publish (commit 27d6566, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 11 assets staged; mocks:check clean for the slug. NOTE: the local factory build was killed mid-run by shared-clone contention with a concurrent builder, so verification ran on the LIVE page per fleet precedent)"
+      },
+      {
+        "at": "2026-12-02T17:15-05:00 → 17:25-05:00",
+        "stage": "live verify PASS (production reached 27d6566; live page HTTP 200, 124,725 bytes, ~0.6s fetch; exact footer label + noindex + real Google Map embed (63 E Main St) + tel:+19122439466 + structured Google-listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Oswald / Barlow / Playfair Display, Anton absent (0 refs); 0 Taylor's strings; all 15 asset URLs 200, total ≈1.12 MB incl. HTML; LIVE logo.webp re-composited on the site's dark purple — clean, spelling exact. Added to dataset as LP-12 + Mock Outreach Order Space LOCAL PROSPECTS section P12 + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
