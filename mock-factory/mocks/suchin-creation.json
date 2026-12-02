@@ -16,6 +16,16 @@
         "at": "2026-12-02 ~14:00 ET",
         "note": "Rich Eclipse schema written from recorded facts only",
         "stage": "json"
+      },
+      {
+        "stage": "publish",
+        "at": "2026-12-02",
+        "note": "Pushed in factory commit 89ba731 (12 files: JSON + 11 generated assets). Fleet-wide Vercel stall froze production at commit 9b13370 (19:00 UTC) for ~83 min; deploy landed 20:23:33 UTC at commit 98ab63a — _report.json lists suchin-creation status live, errors [], warnings []."
+      },
+      {
+        "stage": "verify",
+        "at": "2026-12-02",
+        "note": "LIVE PASS (Role 5 self-check, fleet practice): HTTP 200, 113 KB HTML in ~1.2 s; exact footer label; noindex; fonts Righteous/Figtree/Pacifico in markup; published email + ₹199/₹1,999 + 21,000+ present; zero Taylor's data; map absent (documented exception — no iframe, only the template CSP allowance); hours in announcement bar + footer card + booking card; all 15 asset URLs 200; live logo.webp matte recheck PASS (composites on white/dark clean, spelling exact). Full record: files/mock-assets/suchin-creation/verify.md."
       }
     ],
     "builtFrom": [
