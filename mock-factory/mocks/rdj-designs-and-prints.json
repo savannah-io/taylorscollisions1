@@ -13,6 +13,14 @@
    {
     "at": "2026-12-02T13:05-05:00",
     "stage": "JSON written in the rich Eclipse schema (modelled on pdg-media-group.json). mocks:check + local build + push follow."
+   },
+   {
+    "at": "2026-12-02T14:30-05:00",
+    "stage": "publish: mocks:check clean for the slug (one advisory trade-CTA tip only). First local build attempt was wiped by concurrent fleet builds in the shared clone (.mockdata race); re-ran in a quiet window — local build OK (out/rdj-designs-and-prints/ complete: noindex, exact footer label, Oswald/Manrope/Newsreader, Macon map embed x2, dress-form points, zero Taylor's data, real phone x20). Staged ONLY mocks/rdj-designs-and-prints.json + generated/rdj-designs-and-prints-*; pushed as 0bbcf30."
+   },
+   {
+    "at": "2026-12-02T15:24-05:00",
+    "stage": "live verify PASS: Vercel queue stalled ~45 min at report 9b13370, then drained — _report.json reached 98ab63a (includes 0bbcf30; generatedAt 2026-12-02T20:23:33Z), rdj-designs-and-prints status live, 0 errors, 0 warnings, 109 live total. Live page HTTP 200, HTML 111,366 B in 0.74 s, all 13 asset URLs 200, total page ~844 KB; noindex + exact footer label + map embed x2 + phone confirmed in live markup; LIVE logo.webp (545x160) composited on brand-dark (crisp, complete), mid-tone (clean) and white (RDJ strong; white subline faint — it is white in the artwork, factory serves ink variant on light surfaces). Full checklist in the lead folder's verify.md."
    }
   ],
   "builtFrom": [
