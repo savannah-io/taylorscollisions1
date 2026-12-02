@@ -1,0 +1,369 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T12:59-05:00",
+    "stage": "build start — gate check: Chrome deep pass (Dec 2, 2026) confirmed BUILDABLE: direct recommendation ask Feb 10, 2026 ('Who do y'all recommend for website design? We need a website designer that has credibility'); identity confirmed from HER OWN logo (her FB profile picture): 'Supreme Acre Farms — Goods of the Highest Quality, Est. 2023, Town Creek, AL'; contact path = Facebook Message on her profile; NO website and NO business Page (Dec 2 gate PASS). TRADE CAVEAT carried through the whole build: trade is farm goods — her cover photo shows farm products incl. cannabis/hemp flower, pre-rolls and jars (imagery only; no text states products), so copy stays at farm / farm-goods framing + her tagline and asserts NO specific product names or claims."
+   },
+   {
+    "at": "2026-12-02T13:03-05:00",
+    "stage": "assets: hero pair + 8 thematic stills generated hyper-realistic in the farm's world (golden-hour crop rows + produce crates, jarred golden goods, sunrise rows in mist, hands cupping soil + seedling, vintage tractor at dusk, farm stand, greenhouse rows, harvest basket) — all realism-inspected at generation; 1 regeneration (first desktop hero had a hard panel seam down the frame — replaced with a single continuous scene). Logo: STEP 2 recreation of her real badge (exact recorded wording/design — see fieldGaps), flood-fill hand-matted (the badge's deep-green interior sits too close to black for the standard keyer), QA composites on white / navy / mid-tone / cream PASS. Palette sampled from the badge art. PIL finish in place of Canva (standing connector gap). Heroes WebP 1920x1280 / 1280x1920, stills JPG 1400w q84."
+   },
+   {
+    "at": "2026-12-02T18:04:37+00:00",
+    "stage": "JSON written in the rich Eclipse schema (modelled on sublime-pilates.json). mocks:check + local build + push follow."
+   }
+  ],
+  "builtFrom": [
+   "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) direct ask — ReeSe Washington's public Facebook post, Feb 10, 2026: 'Who do y'all recommend for website design? We need a website designer that has credibility' (recommendation ask). (2) Identity confirmed in the Chrome deep pass from HER OWN materials: her Facebook profile picture IS the farm's logo — 'Supreme Acre Farms — Goods of the Highest Quality, Est. 2023, Town Creek, AL'; she lives in Town Creek, AL. (3) Contact path confirmed: Facebook Message button on her profile (facebook.com/reese.washington.7); no email or phone published. (4) Rule 31 / Dec 2 gate CLEAR: no website linked anywhere and no Facebook Page for the business exists — the ask is for a first website.",
+   "TRADE CAVEAT (from the deep pass, applied to all copy): the trade is farm goods. Her cover photo shows farm products including cannabis/hemp flower, pre-rolls and jars — imagery only; NO text on her profile states the trade or any product. The mock therefore builds copy strictly around the farm / farm-goods framing and her own tagline ('Goods of the Highest Quality'); imagery reflects what her own materials show (fields, harvests, jars) but the copy asserts no specific product names or claims. Recorded here so the caveat travels with the mock.",
+   "Facebook profile info via connector returned 403 (friends-only) and the Graph picture endpoint refused the vanity ID — the same gate as RDJ / Russ Lema; all business facts above come from the Chrome deep pass over her own public profile, supplied in the build brief. No fact on the mock comes from any other business."
+  ],
+  "colors": {
+   "dark": "#12271C",
+   "primary": "#003F28",
+   "source": "Sampled from the recreated badge art (itself built to her real logo's recorded design): badge green median of opaque green pixels RGB(0,63,40) = #003F28 (primary), harvest gold median RGB(238,194,101) = #EEC265, cream RGB(254,238,196) = #FEEEC4. Dark is the badge green deepened for the site's dark surfaces. These ARE her brand colours — they come from her own logo."
+  },
+  "dec1Checks": {
+   "clarityAtAGlance": "PASS — eyebrow states 'Town Creek, Alabama · Farm Goods'; headline is her own tagline 'Goods Of The Highest Quality.'; subheadline names the farm, the town, the trade (farm goods) and the est. year in plain words; service names are plain farm facets (Fresh Farm Goods, Jarred Goods, Seasonal Harvests, Grown In Town Creek) — no product claims, per the trade caveat.",
+   "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop (one continuous golden-hour field — crop rows sweeping to the horizon, produce crates at the right edge, red barn in the warm distance, open sky/field on the left for the headline; the first attempt's panel seam was caught and regenerated), mobile (stacked produce crates filling the frame, rows + barn behind). All 8 stills inspected at generation and viewed full-size — hands coherent on the soil/seedling shot, jars label-free, no waxy surfaces, no garbled gear, no text anywhere (1 regeneration total).",
+   "heroRenderSize": "PASS both viewports — desktop (1920x1280): the crop-row field IS the subject and fills ~100% of frame width x ~65% of height, with the produce crates anchoring the right ~20% and the barn beyond; the farm reads instantly at render size. Mobile (1280x1920): the stacked crates + produce occupy ~92% of frame width x ~55% of height, unmistakable. Measured on the raw compositions.",
+   "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows, no invented times (no hours are published).",
+   "imageCount": "14 instances (hero pair counted once each + 4 service stills + 6 gallery; 10 unique files + logo).",
+   "mapRealGoogleEmbed": "SET — map {query: 'Town Creek, AL', zoom: 12} + locality address line; live-markup confirmation in verify.md.",
+   "pop": "PASS — deep badge-green + harvest-gold farm theme, DM Serif Display heritage serif, tractor 3D point figure with particles, 14 image instances, the badge standard carried as the bespoke story section, her own tagline as the headline."
+  },
+  "fieldGaps": [
+   "TRADE CAVEAT: the trade is farm goods — confirmed as a farm from her own logo; the specific products visible in her cover imagery (cannabis/hemp flower, pre-rolls, jars) are NEVER named or claimed in copy, because no text in her materials states them. Copy is farm / farm-goods framing + her tagline only. If she confirms her product line in her own words, the services can be made specific on the live build.",
+   "logo: STEP 2 of the sourcing order — faithful recreation of her REAL logo. The logo exists (it is her Facebook profile picture) but no extractable file could be obtained from this environment: facebook-cli profile info returned 403 (friends-only) and the Graph picture endpoint refused the vanity username. The recreation carries the badge's exact recorded content from the Chrome deep pass — 'SUPREME ACRE FARMS', wheat-sheaf motif, the 'GOODS OF THE HIGHEST QUALITY' ribbon, 'EST. 2023 - TOWN CREEK, AL', deep green + cream + gold — spelling verified letter-by-letter against the transcription. Matted by flood-fill (badge interior green is too close to black for the standard distance keyer) with un-premultiplied feathered edges. QA: composites on white / navy / mid-tone / cream — PASS on all grounds, no box, halo or fringe. Badge-style mark, so logo.withName=true (nav carries the name in text beside the badge per the small-logo nav rule). If her real logo file is pulled later in Chrome, swap it in — a recreation never replaces a findable real file.",
+   "hours: no hours published anywhere. The structured rows are honest descriptive patterns (goods by message; harvests when the land gives) — no time invented.",
+   "address: no street address published — the address field carries her real published locality 'Town Creek, AL' only (the template gates the Google Map on a non-null address, so the locality line is what makes the real Town Creek map render); map query Town Creek, AL, zoom 12. No street address invented.",
+   "phone: no phone published — phone is null (the factory validator hides placeholder-style numbers by design, so no fake number can render); contact runs through Facebook message.",
+   "email: no email published on her profile — email is null; contact runs through the Facebook Message button.",
+   "services: no service list is published anywhere in her materials. The four services are facets of the single recorded fact — farm goods — framed without asserting any specific product (see the trade caveat). Availability wording routes through Facebook message, which is her real contact path.",
+   "photos: her real farm photos were not pullable as files (Facebook 403 via connector) — every image is AI-generated hyper-realistic concept imagery in her trade and palette, realism-inspected, and the gallery copy discloses that her own farm photos take these slots on the live build.",
+   "facebook Page: no business Page exists (deep pass searched) — social.facebook links her verified personal profile from the ask post (facebook.com/reese.washington.7, the Russ Lema precedent). Instagram: no handle found — null.",
+   "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished hero ships from the lead's canva/ folder as supreme-acre-farms-hero.webp.",
+   "motion: no video/GIF element — still-image hero ships; recorded per the media standard.",
+   "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden.",
+   "model3d: 'tractor' (farm/agriculture) assigned — the stockpile's exact trade match for a farm; a tractor still also sits in the gallery (gen-5). Particles explicitly true."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Instrument Serif",
+    "body": "Nunito",
+    "display": "DM Serif Display"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — her badge lettering is classic serif capitals (the farm-mark register); DM Serif Display is the library's sturdy heritage serif and matches that lettering's character; the badge artwork itself carries the exact wordmark. (b) READABLE — DM Serif Display headings + Nunito body are clean, highly legible faces; no script/display face in any page text; Instrument Serif italic appears only on highlighted headline words. The triple is distinct from the fleet: DM Serif Display elsewhere pairs with Open Sans (Family Life, KaynDee) or Manrope (La Casa Toscana); Nunito bodies elsewhere pair with Comfortaa, Poppins, Fredoka or Cormorant displays — no other mock pairs DM Serif Display with Nunito.",
+   "identified": "Her logo's lettering — classic serif capitals in a circular farm badge (cream on deep green, gold accents). No website or other published type exists to sample.",
+   "why": "A heritage farm mark gets a heritage serif: DM Serif Display for the wordmark register and headings, Nunito's warm rounded body for readability, set EXPLICITLY in the JSON rather than riding the vibe default."
+  }
+ },
+ "about": "Supreme Acre Farms is a farm in Town Creek, Alabama, established in 2023. The farm's own badge carries its whole promise — Goods of the Highest Quality — and everything about the place runs on that one standard: goods grown and gathered on Alabama soil, shared straight from the farm. There's no website and no shopfront — the farm is reached by message on Facebook.",
+ "address": "Town Creek, AL",
+ "announcement": {
+  "hours": "Farm goods by message · Town Creek, AL",
+  "mobilePill": "Farm Goods · Town Creek, AL",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Supreme Acre Farms · Town Creek, AL",
+  "cardTitle": "Message Supreme Acre Farms",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you after?",
+   "placeholder": "Fresh goods, jarred goods, what's in season…"
+  },
+  "eyebrow": "Message The Farm",
+  "footnote": null,
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "Tell the farm what you're looking for…"
+  },
+  "slots": null,
+  "submitLabel": "Send Message",
+  "text": "Want to know what's fresh, or what's in jars? Send a message here, or find Supreme Acre Farms on Facebook — the farm answers there.",
+  "title": [
+   "Message",
+   "The Farm"
+  ]
+ },
+ "businessName": "Supreme Acre Farms",
+ "ctaBand": {
+  "bookLabel": "Message The Farm ↓",
+  "callLabel": null,
+  "kicker": "Farm goods · Town Creek, AL",
+  "title": [
+   "Straight From The Farm.",
+   "Held To The *Highest* Standard."
+  ]
+ },
+ "ctaText": null,
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Instrument Serif",
+  "body": "Nunito",
+  "display": "DM Serif Display"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Message The Farm",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Fresh, when the land gives",
+  "title": "The farm is one message away."
+ },
+ "gallery": {
+  "eyebrow": "SUPREME ACRE FARMS",
+  "images": [
+   {
+    "alt": "Sunrise over the crop rows — golden mist hanging over the field at first light",
+    "src": "generated/supreme-acre-farms-gen-3.jpg"
+   },
+   {
+    "alt": "The farm's tractor at dusk, worn red paint glowing, crop rows stretching behind it",
+    "src": "generated/supreme-acre-farms-gen-5.jpg"
+   },
+   {
+    "alt": "The farm stand — baskets and crates of fresh greens and vegetables under the wooden shelter",
+    "src": "generated/supreme-acre-farms-gen-6.jpg"
+   },
+   {
+    "alt": "Inside the greenhouse — long rows of green plants in sunbeams through the glass",
+    "src": "generated/supreme-acre-farms-gen-7.jpg"
+   },
+   {
+    "alt": "Jars of the farm's golden goods lined up on the barn table in the sunlight",
+    "src": "generated/supreme-acre-farms-gen-2.jpg"
+   },
+   {
+    "alt": "A woven harvest basket of greens, herbs and vegetables at the edge of a crop row",
+    "src": "generated/supreme-acre-farms-gen-8.jpg"
+   }
+  ],
+  "text": "The farm's world — fields, harvests and goods. (The imagery on this concept mock is generated; on the live site this gallery carries the farm's own photos.)",
+  "title": "Life On The Farm."
+ },
+ "guarantee": null,
+ "headline": "Farm goods — Town Creek, Alabama",
+ "hero": {
+  "background": {
+   "desktop": "generated/supreme-acre-farms-hero.webp",
+   "mobile": "generated/supreme-acre-farms-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Town Creek, Alabama · Farm Goods",
+  "headline": [
+   "Goods Of The",
+   "*Highest Quality.*"
+  ],
+  "primaryCta": {
+   "label": "Message The Farm",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Goods",
+  "secondaryCta": {
+   "label": "See The Farm",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Established",
+    "value": "2023"
+   },
+   {
+    "label": "Alabama home",
+    "value": "Town Creek"
+   },
+   {
+    "label": "The quality standard — it's on the badge",
+    "value": "Highest"
+   }
+  ],
+  "subheadline": "Supreme Acre Farms is a Town Creek, Alabama farm, established in 2023 — growing farm goods under one standard, the one printed right on its badge: goods of the highest quality.",
+  "tagline": "Est. 2023 · Town Creek, AL · Farm Goods"
+ },
+ "hours": [
+  {
+   "days": "Farm Goods",
+   "time": "By message — reach the farm on Facebook"
+  },
+  {
+   "days": "Seasonal Harvests",
+   "time": "When the land gives — message for what's in"
+  },
+  {
+   "days": "Town Creek, AL",
+   "time": "Straight from the farm"
+  }
+ ],
+ "lead": {
+  "askQuote": "Who do y'all recommend for website design? We need a website designer that has credibility",
+  "askType": "recommendation",
+  "askerHandle": "ReeSe Washington · facebook.com/reese.washington.7",
+  "askerName": "ReeSe Washington",
+  "contactMethod": "Facebook message (facebook.com/reese.washington.7)",
+  "platform": "Facebook",
+  "postDate": "2026-02-10",
+  "sourcePostUrl": "https://facebook.com/100000884580432/posts/pfbid0F9ik2u2UEvhbq7BsHvTrQQm9XShhau2xmHp7h4L31EfsnzvNuvqfzrgx9QPSKmZol/",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Supreme Acre Farms badge — cream serif lettering and a gold wheat sheaf on deep green: 'Supreme Acre Farms — Goods of the Highest Quality, Est. 2023, Town Creek, AL' (faithful recreation of the farm's own logo; the original file is Facebook-gated)",
+  "src": "generated/supreme-acre-farms-logo.png",
+  "withName": true
+ },
+ "map": {
+  "query": "Town Creek, AL",
+  "zoom": 12
+ },
+ "model3d": "tractor",
+ "model3dTrade": "farm/agriculture — the stockpile's exact trade match for a farm; the farm's world is field-and-harvest, and a tractor still also sits in the gallery",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The Goods",
+   "target": "services"
+  },
+  {
+   "label": "The Farm",
+   "target": "process"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Message",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Message The Farm",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": [
+  {
+   "href": "https://www.facebook.com/reese.washington.7",
+   "name": "Supreme Acre Farms on Facebook",
+   "quote": "The farm's home on Facebook — ReeSe Washington's profile carries the Supreme Acre Farms badge: farm goods from Town Creek, Alabama, est. 2023."
+  }
+ ],
+ "process": {
+  "eyebrow": "The Farm",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Grown in Town Creek, Alabama",
+   "Est. 2023 — the badge says so",
+   "One standard: goods of the highest quality",
+   "Straight from the farm — message on Facebook"
+  ],
+  "promisesTitle": "The Supreme Acre standard",
+  "steps": [
+   {
+    "body": "Supreme Acre Farms was established in 2023 in Town Creek, Alabama — the year is printed right on the farm's own badge, alongside its name and its hometown.",
+    "icon": "sun",
+    "title": "Est. 2023"
+   },
+   {
+    "body": "The farm's logo isn't decoration — it's the whole promise: 'Goods of the Highest Quality.' Everything the farm grows and gathers is held to the words on the badge.",
+    "icon": "check-badge",
+    "title": "The Badge Standard"
+   },
+   {
+    "body": "There's no website — the farm is reached directly, by message on Facebook, and its goods come straight from the source, not a middleman.",
+    "icon": "chat",
+    "title": "Straight From The Farm"
+   }
+  ],
+  "text": "Supreme Acre Farms started in 2023 in Town Creek, Alabama, and put its promise where everyone can see it — right on the farm's badge. No website, no storefront: just a farm, its goods, and a message thread on Facebook.",
+  "title": [
+   "One Farm,",
+   "One *Standard.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The heart of the farm — fresh goods grown and gathered in Town Creek, shared straight from the source. What comes off the land is what the farm offers, at its freshest.",
+   "icon": "sun",
+   "image": "generated/supreme-acre-farms-gen-1.jpg",
+   "name": "Fresh Farm Goods",
+   "price": null
+  },
+  {
+   "blurb": "The farm's goods, put up in jars — the jars are right there in the farm's own photos. Golden farm goods, jarred and ready to take home.",
+   "icon": "sparkles",
+   "image": "generated/supreme-acre-farms-gen-2.jpg",
+   "name": "Jarred Goods",
+   "price": null
+  },
+  {
+   "blurb": "A farm runs on seasons, and so does what it can offer. Each harvest brings its own short run of fresh goods — when it's gone, it's gone until the land gives again.",
+   "icon": "calendar",
+   "image": "generated/supreme-acre-farms-gen-8.jpg",
+   "name": "Seasonal Harvests",
+   "price": null
+  },
+  {
+   "blurb": "Every good starts in Alabama soil — planted, tended and picked right on the farm in Town Creek. Nothing travels far to reach you; it starts here.",
+   "icon": "map-pin",
+   "image": "generated/supreme-acre-farms-gen-4.jpg",
+   "name": "Grown In Town Creek",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What The Farm Offers",
+  "featuredLabel": "Message The Farm →",
+  "text": "What the farm has is what the land is giving — message Supreme Acre Farms on Facebook to ask what's fresh and what's in jars right now.",
+  "title": "From The Farm."
+ },
+ "slug": "supreme-acre-farms",
+ "social": {
+  "facebook": "https://www.facebook.com/reese.washington.7",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#12271C",
+  "primary": "#003F28"
+ },
+ "town": "Town Creek, AL",
+ "trade": "Farm goods — grown and gathered in Town Creek, Alabama",
+ "vibe": "warm"
+}
