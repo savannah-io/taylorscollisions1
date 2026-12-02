@@ -1,1 +1,383 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T13:11-05:00","stage":"build start — gate check: direct ask Nov 24, 2026 on his own Facebook profile (proof post pfbid02L5X6…) 'Need a Website designer' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Apostrophe Travel Agency LLC — leisure + business travel booking, the two services his current site names); contact paths = phone +1 (833) 233-3335, help@apostrophetravel.agency, Facebook Message; existing site apostrophetravel.agency opened and judged THIN (landing page with two booking buttons + contact line only — NOT a complete site; IN10SITY-class exception) — Dec 2 gate PASS"},{"at":"2026-12-02T13:14-05:00","stage":"research: his current Wix site read (homepage = Book Leisure Travel / Book Business Travel buttons, contact +1 (833)233-3335 / help@apostrophetravel.agency, © 2026 Apostrophe Travel Agency LLC). His REAL logo pulled from the site's own media (2000×2000 transparent PNG badge: deep-purple disc, silver plane + violet orbit swoosh, silver serif 'Apostrophe / TRAVEL AGENCY'). Brand colours sampled from the logo file itself: disc #210B38, swoosh violet #59377F, silver #C1BFC0. Two photos from his current site kept (Wix library images he chose: Cinque Terre traveller, business traveller on a train). No town/address/hours published anywhere — gaps recorded, nothing invented. Owner Scott Algar lives in Thailand, from the UK (deep-pass record) — abroad-owner flag; the business is a US LLC with a US toll-free number."},{"at":"2026-12-02T13:22-05:00","stage":"assets: hero pair + 7 thematic stills generated hyper-realistic in his violet/twilight brand world (overwater-bungalow hero pair; Santorini dusk; airport business lounge; cruise deck; planning flat-lay with blank passport — no readable text; group sunset viewpoint; mountain cabin; European café street). All realism-inspected at generation and again on a contact sheet — no waxy surfaces, no garbled text, no faces in focus. Logo: STEP 1 of the sourcing order — his real logo, already transparent; cropped to the disc and QA-composited on white / his own deep purple / mid-violet / cream — crisp, no halo, no box. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1120w, stills + site photos JPG 1400w q84."},{"at":"2026-12-02T13:38-05:00","stage":"JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + dreamin-bundles.json + kash-odeur.json for the online-only / no-map pattern). mocks:check + local build + push follow."}],"builtFrom":["GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://www.facebook.com/fatboysllimontour/posts/pfbid02L5X6keRuK6Dd4DiMsQziiduRaSHKThCv2yjPap2kz4DLpMLmkSppugSZ56uFkrFal is Scott Algar's own Nov 24, 2026 post: 'Need a Website designer #website #webdesign #WebsiteDevelopment #fypシ' — a direct ask. (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed Apostrophe Travel Agency LLC from his own profile links/posts (his latest post is a Cyber Monday sale for the agency). (3) Contact routes confirmed — phone +1 (833) 233-3335 and help@apostrophetravel.agency published on his own site, plus Facebook Message. (4) No-website gate — his site apostrophetravel.agency was OPENED and judged: a thin landing page (two booking buttons + a contact line), not a complete site — buildable under the Dec 2 gate's thin-site class (IN10SITY precedent). Rule 31 clear.","His current site (read Dec 2, 2026): 'Book Leisure Travel' and 'Book Business Travel' buttons; 'Contact Us: +1 (833)233-3335 or help@apostrophetravel.agency'; 'Copyright © 2026 Apostrophe Travel Agency LLC'. The two named services — leisure travel and business travel booking — are the spine of this mock; the wider trip types in Services (cruises, city breaks, groups, honeymoons) are presented as trips the agency books within those two published services, not as separate published facts.","His real logo (site media file, research/apostrophe-travel-logo-source.png): circular deep-purple badge, silver airliner circling a violet/silver orbit swoosh, 'Apostrophe' in a silver classical serif, 'TRAVEL AGENCY' in letterspaced caps. Colours sampled from the file: disc #210B38, swoosh #59377F, silver #C1BFC0.","ABROAD-OWNER FLAG: owner Scott Algar lives in Thailand and is from the United Kingdom (deep-pass record from his own profile). The business itself is a US LLC with a US toll-free number and a US-facing site. No business town or address is published anywhere — none is asserted on the mock."],"colors":{"dark":"#210B38","primary":"#59377F","source":"Sampled directly from his REAL logo file (research/apostrophe-travel-logo-source.png): disc purple #210B38 (pixel-sampled), orbit-swoosh violet #59377F (median of the swoosh's most saturated pixels), silver lettering #C1BFC0. No deepening or substitution — the exact brand colours as published."},"dec1Checks":{"clarityAtAGlance":"PASS — eyebrow states 'Apostrophe Travel Agency · Leisure & Business Travel'; headline names the offer (leisure trips and business travel, booked for you); subheadline says plainly what the agency does and how to reach it; service names are his own two published services first (Leisure Travel Booking, Business Travel Booking) with the trip types he books under them.","heroHyperReal":"PASS — generated hyper-realistic hero pair, realism-inspected: desktop overwater bungalows + palms on the right two-thirds over a turquoise lagoon, deep violet twilight sky and calm water as the clean left third; mobile portrait of the same resort world, bungalows + lagoon filling the frame. Seven thematic stills in the same violet/gold twilight register, all inspected on a contact sheet — no text, no logos, no faces in focus.","heroRenderSize":"PASS both viewports — desktop (2048×1152): bungalows + palms + lagoon occupy the right ≈55% of frame width × ≈85% of height; mobile (1120×2240): bungalow row + lagoon occupy ≈95% of frame width × ≈55% of height, unmistakable at render size. Measured on the raw files.","hoursProminent":"Descriptive hours rows feeding the footer Hours card, header ribbon (announcement.hours) and booking card — his published contact facts (phone + email) in all placements. He publishes NO opening hours anywhere: the Hours row carries the sanctioned 'Hours coming soon' placeholder, listed in fieldGaps — no time invented.","imageCount":"13 instances (hero pair + 6 service images + 6 gallery; 11 unique files: hero pair, 7 generated stills, 2 photos from his current site, logo).","mapRealGoogleEmbed":"DOCUMENTED GAP (kash-odeur precedent) — map is null: NO business town, city or address is published anywhere in his materials (his site, his profile). Placing a map would invent the fact the map asserts; the conflict-free honest line is 'Booking online & by phone — wherever you're starting from'. Swap in his confirmed base before any send.","pop":"PASS — deep-purple + violet + silver luxury-travel register straight from his own logo, Cormorant Garamond classical-serif headings, airliner 3D point figure with particles, 13 image instances, his real badge logo crisp in the nav with the name in matched text beside it."},"fieldGaps":["location / map: NO town, city or street address is published for this business anywhere (site or profile read Dec 2, 2026). Map is null per the kash-odeur precedent — a map would invent a location. town carries the honest descriptor 'Online' (booking is by phone/email, as his own site presents it) and every location line says booking is online & by phone. Confirm his business base before any send.","hours: he publishes no opening hours — the Hours rows carry his real published contact facts plus the sanctioned 'Hours coming soon' placeholder line. Never presented as real hours; swap in real hours before any send.","owner location (flag, not a page fact): owner Scott Algar lives in Thailand, from the UK (his own profile, per the deep pass). The page asserts no location for him or the business; flagged here and in the report because the business is US-registered with a US toll-free number while the owner is based abroad.","services scope: only TWO services are published facts — leisure travel booking and business travel booking (his site's own buttons). Cruises, Europe/city breaks, group trips and honeymoon/escape planning appear as trip types within those services (the ordinary content of leisure travel booking), framed as 'trips we book', with no invented specialisms, partners, accreditations or prices. All prices null — he publishes none.","logo: STEP 1 of the sourcing order — his REAL logo found on his own site (2000×2000 transparent PNG). Cropped to the badge and downscaled; no recreation needed. QA composites on white / deep purple / mid-violet / cream — PASS. It is a badge mark, so the nav carries the business name in text beside it (small-logo nav rule), set in the matched Cormorant Garamond.","photos: 2 images from his current site ship (the Cinque Terre traveller and the train traveller — Wix library photos he chose for his own site's pages, research/apostrophe-travel-photo-1/2.jpg). The rest of the imagery is AI-generated hyper-realistic concept photography in his brand's violet twilight world, disclosed in the gallery copy.","rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. Nothing about his Cyber Monday sale post is presented as a review or a number.","Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as apostrophe-travel-hero.webp / apostrophe-travel-hero-mobile.webp.","model3d: 'airliner' (aviation/airline, travel) assigned — the library's travel figure, matching his logo's own airliner motif; unused by any other mock in the fleet. Particles explicitly true."],"fonts":{"chosen":{"accent":"Cormorant Garamond","body":"Montserrat","display":"Cormorant Garamond"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — his real logo wordmark is a classical flared serif (Trajan/Cinzel register) over letterspaced sans caps; Cormorant Garamond is the library's closest classical-serif match for the headings and the nav name, and Montserrat's geometric caps echo his 'TRAVEL AGENCY' letterspacing in body/labels. (b) READABLE — Cormorant Garamond headings + Montserrat body are clean, highly legible faces; no script/display face in any page text. Distinct from the fleet: no other mock pairs Cormorant Garamond with Montserrat (soft-luxe mocks pair Cormorant with Jost; Kash.Odeur pairs Bodoni Moda with Montserrat).","identified":"His logo: 'Apostrophe' in an elegant classical serif with flared strokes (Trajan/Cinzel family register), silver on deep purple; 'TRAVEL AGENCY' beneath in wide-letterspaced geometric sans caps. His Wix site body type is Wix defaults (madefor/DIN) — template defaults, not branding; the logo is the brand sheet.","why":"Classical-serif luxury-travel register matched to his own logo lettering; set EXPLICITLY in the JSON (the 'editorial' vibe default would have given Bodoni Moda/Manrope — Bodoni already rides on Kash.Odeur and reads fashion-editorial rather than classical-travel)."}},"about":"Apostrophe Travel Agency LLC books travel — leisure trips and business travel — and right now its whole website is two buttons and a phone number. This concept shows the agency Scott Algar is actually running: one place to book the holiday, the honeymoon, the group trip or the work trip, with a real person on the end of +1 (833) 233-3335 and help@apostrophetravel.agency.","address":null,"announcement":{"hours":"Book by phone or email — +1 (833) 233-3335","mobilePill":"Leisure & Business Travel","showAddress":false},"booking":{"cardSubtitle":"Apostrophe Travel Agency LLC · Leisure & Business Travel","cardTitle":"Plan My Trip","closedDays":[],"closedNote":null,"extraField":{"label":"Where are you headed?","placeholder":"A beach, a city, a cruise, a work trip…"},"eyebrow":"Book","footnote":null,"notesField":{"label":"Your message","placeholder":"Dates, who's travelling, and what you've got in mind…"},"slots":null,"submitLabel":"Request My Trip","text":"Tell us the trip — where, when, who's going — and we'll come back with options. Or reach Apostrophe direct: call +1 (833) 233-3335 or email help@apostrophetravel.agency.","title":["Start The","Trip"]},"businessName":"Apostrophe Travel Agency","ctaBand":{"bookLabel":"Plan My Trip ↓","callLabel":null,"kicker":"Leisure travel · Business travel · One call books it","title":["The World Is Closer","Than *You Think.*"]},"ctaText":null,"effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"help@apostrophetravel.agency","fonts":{"accent":"Cormorant Garamond","body":"Montserrat","display":"Cormorant Garamond"},"footer":{"about":null,"button":{"label":"Plan My Trip","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Your next trip starts with one call."},"gallery":{"eyebrow":"APOSTROPHE TRAVEL AGENCY","images":[{"alt":"A traveller looking over the pastel cliff villages of Cinque Terre, Italy — from Apostrophe's current site","src":"generated/apostrophe-travel-photo-1.jpg"},{"alt":"Santorini's whitewashed caldera villages lit up at dusk above the Aegean","src":"generated/apostrophe-travel-gen-1.jpg"},{"alt":"A cruise ship's polished deck at sunset, calm ocean to the horizon","src":"generated/apostrophe-travel-gen-3.jpg"},{"alt":"Friends silhouetted at a clifftop viewpoint, sunset over a coastal town","src":"generated/apostrophe-travel-gen-5.jpg"},{"alt":"A café-lined European cobblestone street at twilight, string lights overhead","src":"generated/apostrophe-travel-gen-7.jpg"},{"alt":"A mountain cabin glowing at blue hour under snow-dusted peaks","src":"generated/apostrophe-travel-gen-6.jpg"}],"text":"Places Apostrophe books: the Italian coast, the Greek islands, the open ocean, the old towns of Europe and the quiet of the mountains. Two photos are from the agency's own site; the rest are concept imagery in the brand's twilight violet.","title":"Where To Next?"},"guarantee":null,"headline":"Leisure & business travel, booked for you — Apostrophe Travel Agency","hero":{"background":{"desktop":"generated/apostrophe-travel-hero.webp","mobile":"generated/apostrophe-travel-hero-mobile.webp","video":null,"videoMobile":null},"eyebrow":"Apostrophe Travel Agency · Leisure & Business Travel","headline":["Leisure Trips & Business Travel,","Booked *For You.*"],"primaryCta":{"label":"Plan My Trip","target":"schedule"},"scrollCue":"See The Trips","secondaryCta":{"label":"Where We Book","target":"gallery"},"stats":[{"label":"His site's own two buttons — the whole service","value":"2 Ways To Book"},{"label":"Book direct — +1 (833) 233-3335","value":"1 Call"},{"label":"Holidays, honeymoons, groups & work trips","value":"Every Trip"}],"subheadline":"Apostrophe Travel Agency LLC books **leisure travel** and **business travel** — holidays, cruises, city breaks, group trips and work trips, arranged by a real person. Call **+1 (833) 233-3335** or email **help@apostrophetravel.agency** and the trip gets built around you.","tagline":"Leisure Travel · Business Travel · Cruises · City Breaks · Group Trips"},"hours":[{"days":"Booking Line — Phone","time":"+1 (833) 233-3335"},{"days":"Booking Line — Email","time":"help@apostrophetravel.agency"},{"days":"Hours","time":"Hours coming soon — call or email any time"}],"lead":{"askQuote":"Need a Website designer #website #webdesign #WebsiteDevelopment #fypシ","askType":"direct","askerHandle":"fatboysllimontour (Facebook)","askerName":"Scott Algar","contactMethod":"Phone +1 (833) 233-3335 or email help@apostrophetravel.agency (both published on his site); Facebook Message via his profile","platform":"Facebook","postDate":"2026-11-24","sourcePostUrl":"https://www.facebook.com/fatboysllimontour/posts/pfbid02L5X6keRuK6Dd4DiMsQziiduRaSHKThCv2yjPap2kz4DLpMLmkSppugSZ56uFkrFal","tier":1},"logo":{"alt":"Apostrophe Travel Agency logo — silver airliner and orbit swoosh over 'Apostrophe Travel Agency' on a deep-purple badge (his real logo)","src":"generated/apostrophe-travel-logo.png","withName":true},"map":null,"model3d":"airliner","model3dTrade":"aviation/airline, travel — the library's travel figure, echoing the airliner in his own logo; unused by any other mock in the fleet","nav":[{"label":"Home","target":"top"},{"label":"Book Travel","target":"services"},{"label":"Destinations","target":"gallery"},{"label":"How It Works","target":"process"},{"label":"Plan A Trip","target":"schedule"}],"navCta":{"label":"Plan My Trip","target":"schedule"},"phone":"+1 (833) 233-3335","press":[],"process":{"eyebrow":"How It Works","numbers":[],"numbersTitle":null,"promises":["Leisure travel and business travel — his site's own two services","A real person on the phone: +1 (833) 233-3335","Trips built around you — dates, budget, who's travelling","One agency for the holiday and the work trip alike"],"promisesTitle":"Why book with Apostrophe","steps":[{"body":"Call +1 (833) 233-3335, email help@apostrophetravel.agency, or send the trip form — where you want to go, when, and who's travelling.","icon":"chat","title":"Tell Us The Trip"},{"body":"We shape the options around your dates and budget — leisure trips, cruises, city breaks and business travel alike — and talk them through with you.","icon":"clipboard-check","title":"We Build The Options"},{"body":"Pick the one that fits and we book it. Then all that's left is the packing.","icon":"rocket","title":"Book & Go"}],"text":"Right now, booking with Apostrophe means landing on a page with two buttons. This is how it should feel: tell the agency the trip, get options built around you, book, and go — the same two services his site already names, given the website they deserve.","title":["Two Buttons,","Made *Whole.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"button":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The first of the two buttons on his current site — holidays, beach escapes, honeymoons and once-a-year trips, booked end to end. This photo is from that site.","icon":"sun","image":"generated/apostrophe-travel-photo-1.jpg","name":"Leisure Travel Booking","price":null},{"blurb":"The second button on his site — work trips arranged properly: flights, stays and schedules that get you there rested and back on time.","icon":"building","image":"generated/apostrophe-travel-gen-2.jpg","name":"Business Travel Booking","price":null},{"blurb":"Sailings booked as part of a leisure trip — ocean days, island stops and a deck chair with your name on it.","icon":"globe","image":"generated/apostrophe-travel-gen-3.jpg","name":"Cruises & Ocean Voyages","price":null},{"blurb":"Santorini at dusk, café streets after dark, long weekends in the old towns — city breaks and European trips, planned around what you want to see.","icon":"camera","image":"generated/apostrophe-travel-gen-1.jpg","name":"Europe & City Breaks","price":null},{"blurb":"Friends, family, reunions and celebrations — group trips where one call sorts everybody's travel at once.","icon":"user-group","image":"generated/apostrophe-travel-gen-5.jpg","name":"Group & Celebration Trips","price":null},{"blurb":"Honeymoons and getaways that deserve quiet — cabins under the peaks, resorts over the water, trips built for two.","icon":"heart","image":"generated/apostrophe-travel-gen-6.jpg","name":"Honeymoons & Escapes","price":null}],"servicesSection":{"button":null,"eyebrow":"Book Travel","featuredLabel":"Book Leisure Travel →","text":"His current site offers exactly two things — Book Leisure Travel and Book Business Travel. Here they are in full: the two services, and the kinds of trips each one covers. Every booking starts the same way — call +1 (833) 233-3335 or email help@apostrophetravel.agency.","title":"Two Buttons. Every Trip."},"slug":"apostrophe-travel","social":{"facebook":"https://facebook.com/fatboysllimontour"},"theme":{"dark":"#210B38","primary":"#59377F"},"town":"Online","trade":"Travel agency — leisure travel & business travel booking","vibe":"editorial"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T13:11-05:00",
+        "stage": "build start — gate check: direct ask Nov 24, 2026 on his own Facebook profile (proof post pfbid02L5X6…) 'Need a Website designer' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Apostrophe Travel Agency LLC — leisure + business travel booking, the two services his current site names); contact paths = phone +1 (833) 233-3335, help@apostrophetravel.agency, Facebook Message; existing site apostrophetravel.agency opened and judged THIN (landing page with two booking buttons + contact line only — NOT a complete site; IN10SITY-class exception) — Dec 2 gate PASS"
+      },
+      {
+        "at": "2026-12-02T13:14-05:00",
+        "stage": "research: his current Wix site read (homepage = Book Leisure Travel / Book Business Travel buttons, contact +1 (833)233-3335 / help@apostrophetravel.agency, © 2026 Apostrophe Travel Agency LLC). His REAL logo pulled from the site's own media (2000×2000 transparent PNG badge: deep-purple disc, silver plane + violet orbit swoosh, silver serif 'Apostrophe / TRAVEL AGENCY'). Brand colours sampled from the logo file itself: disc #210B38, swoosh violet #59377F, silver #C1BFC0. Two photos from his current site kept (Wix library images he chose: Cinque Terre traveller, business traveller on a train). No town/address/hours published anywhere — gaps recorded, nothing invented. Owner Scott Algar lives in Thailand, from the UK (deep-pass record) — abroad-owner flag; the business is a US LLC with a US toll-free number."
+      },
+      {
+        "at": "2026-12-02T13:22-05:00",
+        "stage": "assets: hero pair + 7 thematic stills generated hyper-realistic in his violet/twilight brand world (overwater-bungalow hero pair; Santorini dusk; airport business lounge; cruise deck; planning flat-lay with blank passport — no readable text; group sunset viewpoint; mountain cabin; European café street). All realism-inspected at generation and again on a contact sheet — no waxy surfaces, no garbled text, no faces in focus. Logo: STEP 1 of the sourcing order — his real logo, already transparent; cropped to the disc and QA-composited on white / his own deep purple / mid-violet / cream — crisp, no halo, no box. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1120w, stills + site photos JPG 1400w q84."
+      },
+      {
+        "at": "2026-12-02T13:38-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + dreamin-bundles.json + kash-odeur.json for the online-only / no-map pattern). mocks:check + local build + push follow."
+      },
+      {
+        "at": "2026-12-02T13:47-05:00",
+        "stage": "publish: mocks:check clean for the slug (one trade-defaults tip — all CTAs are set explicitly in the JSON, so no generic default surfaces). Local render verified from the factory export in out/apostrophe-travel/ (119,040-byte HTML: noindex, exact footer label, Cormorant Garamond/Montserrat, phone x47 with 7 tel: links, email x30, hours rows in 3 placements, airliner points figure wired, zero Taylor's data; built logo.webp composited at nav size on dark + white — crisp, complete). NOTE on process: five sibling builders ran local builds concurrently in the shared clone; the first local attempt failed at the shared Next export step (module-resolution race on the app root routes, not this slug) and the render above came from the factory export that included this slug. Staged ONLY mocks/apostrophe-travel.json + generated/apostrophe-travel-* (13 files) and pushed as ea34318."
+      },
+      {
+        "at": "2026-12-02T13:55-05:00",
+        "stage": "live verify: _report.json at commit ea34318 — 87 live / 0 errors, apostrophe-travel live, 0 errors, 0 warnings. Live page HTTP 200 (119,040 bytes, ~1.1s first hit): noindex, exact footer label, Cormorant Garamond/Montserrat, phone x47, email x30, 'Hours coming soon' x3, zero Taylor's or other-business data; all 14 image assets HTTP 200; live logo.webp fetched and composited on dark — crisp and complete (same file as the locally verified build). Total asset weight ~1.74 MB across both hero variants + full gallery (only one hero variant loads per viewport; HTML itself 119 KB). Live at https://boro-mocks.vercel.app/apostrophe-travel/."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://www.facebook.com/fatboysllimontour/posts/pfbid02L5X6keRuK6Dd4DiMsQziiduRaSHKThCv2yjPap2kz4DLpMLmkSppugSZ56uFkrFal is Scott Algar's own Nov 24, 2026 post: 'Need a Website designer #website #webdesign #WebsiteDevelopment #fypシ' — a direct ask. (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed Apostrophe Travel Agency LLC from his own profile links/posts (his latest post is a Cyber Monday sale for the agency). (3) Contact routes confirmed — phone +1 (833) 233-3335 and help@apostrophetravel.agency published on his own site, plus Facebook Message. (4) No-website gate — his site apostrophetravel.agency was OPENED and judged: a thin landing page (two booking buttons + a contact line), not a complete site — buildable under the Dec 2 gate's thin-site class (IN10SITY precedent). Rule 31 clear.",
+      "His current site (read Dec 2, 2026): 'Book Leisure Travel' and 'Book Business Travel' buttons; 'Contact Us: +1 (833)233-3335 or help@apostrophetravel.agency'; 'Copyright © 2026 Apostrophe Travel Agency LLC'. The two named services — leisure travel and business travel booking — are the spine of this mock; the wider trip types in Services (cruises, city breaks, groups, honeymoons) are presented as trips the agency books within those two published services, not as separate published facts.",
+      "His real logo (site media file, research/apostrophe-travel-logo-source.png): circular deep-purple badge, silver airliner circling a violet/silver orbit swoosh, 'Apostrophe' in a silver classical serif, 'TRAVEL AGENCY' in letterspaced caps. Colours sampled from the file: disc #210B38, swoosh #59377F, silver #C1BFC0.",
+      "ABROAD-OWNER FLAG: owner Scott Algar lives in Thailand and is from the United Kingdom (deep-pass record from his own profile). The business itself is a US LLC with a US toll-free number and a US-facing site. No business town or address is published anywhere — none is asserted on the mock."
+    ],
+    "colors": {
+      "dark": "#210B38",
+      "primary": "#59377F",
+      "source": "Sampled directly from his REAL logo file (research/apostrophe-travel-logo-source.png): disc purple #210B38 (pixel-sampled), orbit-swoosh violet #59377F (median of the swoosh's most saturated pixels), silver lettering #C1BFC0. No deepening or substitution — the exact brand colours as published."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Apostrophe Travel Agency · Leisure & Business Travel'; headline names the offer (leisure trips and business travel, booked for you); subheadline says plainly what the agency does and how to reach it; service names are his own two published services first (Leisure Travel Booking, Business Travel Booking) with the trip types he books under them.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop overwater bungalows + palms on the right two-thirds over a turquoise lagoon, deep violet twilight sky and calm water as the clean left third; mobile portrait of the same resort world, bungalows + lagoon filling the frame. Seven thematic stills in the same violet/gold twilight register, all inspected on a contact sheet — no text, no logos, no faces in focus.",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): bungalows + palms + lagoon occupy the right ≈55% of frame width × ≈85% of height; mobile (1120×2240): bungalow row + lagoon occupy ≈95% of frame width × ≈55% of height, unmistakable at render size. Measured on the raw files.",
+      "hoursProminent": "Descriptive hours rows feeding the footer Hours card, header ribbon (announcement.hours) and booking card — his published contact facts (phone + email) in all placements. He publishes NO opening hours anywhere: the Hours row carries the sanctioned 'Hours coming soon' placeholder, listed in fieldGaps — no time invented.",
+      "imageCount": "13 instances (hero pair + 6 service images + 6 gallery; 11 unique files: hero pair, 7 generated stills, 2 photos from his current site, logo).",
+      "mapRealGoogleEmbed": "DOCUMENTED GAP (kash-odeur precedent) — map is null: NO business town, city or address is published anywhere in his materials (his site, his profile). Placing a map would invent the fact the map asserts; the conflict-free honest line is 'Booking online & by phone — wherever you're starting from'. Swap in his confirmed base before any send.",
+      "pop": "PASS — deep-purple + violet + silver luxury-travel register straight from his own logo, Cormorant Garamond classical-serif headings, airliner 3D point figure with particles, 13 image instances, his real badge logo crisp in the nav with the name in matched text beside it."
+    },
+    "fieldGaps": [
+      "location / map: NO town, city or street address is published for this business anywhere (site or profile read Dec 2, 2026). Map is null per the kash-odeur precedent — a map would invent a location. town carries the honest descriptor 'Online' (booking is by phone/email, as his own site presents it) and every location line says booking is online & by phone. Confirm his business base before any send.",
+      "hours: he publishes no opening hours — the Hours rows carry his real published contact facts plus the sanctioned 'Hours coming soon' placeholder line. Never presented as real hours; swap in real hours before any send.",
+      "owner location (flag, not a page fact): owner Scott Algar lives in Thailand, from the UK (his own profile, per the deep pass). The page asserts no location for him or the business; flagged here and in the report because the business is US-registered with a US toll-free number while the owner is based abroad.",
+      "services scope: only TWO services are published facts — leisure travel booking and business travel booking (his site's own buttons). Cruises, Europe/city breaks, group trips and honeymoon/escape planning appear as trip types within those services (the ordinary content of leisure travel booking), framed as 'trips we book', with no invented specialisms, partners, accreditations or prices. All prices null — he publishes none.",
+      "logo: STEP 1 of the sourcing order — his REAL logo found on his own site (2000×2000 transparent PNG). Cropped to the badge and downscaled; no recreation needed. QA composites on white / deep purple / mid-violet / cream — PASS. It is a badge mark, so the nav carries the business name in text beside it (small-logo nav rule), set in the matched Cormorant Garamond.",
+      "photos: 2 images from his current site ship (the Cinque Terre traveller and the train traveller — Wix library photos he chose for his own site's pages, research/apostrophe-travel-photo-1/2.jpg). The rest of the imagery is AI-generated hyper-realistic concept photography in his brand's violet twilight world, disclosed in the gallery copy.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. Nothing about his Cyber Monday sale post is presented as a review or a number.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as apostrophe-travel-hero.webp / apostrophe-travel-hero-mobile.webp.",
+      "model3d: 'airliner' (aviation/airline, travel) assigned — the library's travel figure, matching his logo's own airliner motif; unused by any other mock in the fleet. Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Montserrat",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — his real logo wordmark is a classical flared serif (Trajan/Cinzel register) over letterspaced sans caps; Cormorant Garamond is the library's closest classical-serif match for the headings and the nav name, and Montserrat's geometric caps echo his 'TRAVEL AGENCY' letterspacing in body/labels. (b) READABLE — Cormorant Garamond headings + Montserrat body are clean, highly legible faces; no script/display face in any page text. Distinct from the fleet: no other mock pairs Cormorant Garamond with Montserrat (soft-luxe mocks pair Cormorant with Jost; Kash.Odeur pairs Bodoni Moda with Montserrat).",
+      "identified": "His logo: 'Apostrophe' in an elegant classical serif with flared strokes (Trajan/Cinzel family register), silver on deep purple; 'TRAVEL AGENCY' beneath in wide-letterspaced geometric sans caps. His Wix site body type is Wix defaults (madefor/DIN) — template defaults, not branding; the logo is the brand sheet.",
+      "why": "Classical-serif luxury-travel register matched to his own logo lettering; set EXPLICITLY in the JSON (the 'editorial' vibe default would have given Bodoni Moda/Manrope — Bodoni already rides on Kash.Odeur and reads fashion-editorial rather than classical-travel)."
+    }
+  },
+  "about": "Apostrophe Travel Agency LLC books travel — leisure trips and business travel — and right now its whole website is two buttons and a phone number. This concept shows the agency Scott Algar is actually running: one place to book the holiday, the honeymoon, the group trip or the work trip, with a real person on the end of +1 (833) 233-3335 and help@apostrophetravel.agency.",
+  "address": null,
+  "announcement": {
+    "hours": "Book by phone or email — +1 (833) 233-3335",
+    "mobilePill": "Leisure & Business Travel",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Apostrophe Travel Agency LLC · Leisure & Business Travel",
+    "cardTitle": "Plan My Trip",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Where are you headed?",
+      "placeholder": "A beach, a city, a cruise, a work trip…"
+    },
+    "eyebrow": "Book",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Dates, who's travelling, and what you've got in mind…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Trip",
+    "text": "Tell us the trip — where, when, who's going — and we'll come back with options. Or reach Apostrophe direct: call +1 (833) 233-3335 or email help@apostrophetravel.agency.",
+    "title": [
+      "Start The",
+      "Trip"
+    ]
+  },
+  "businessName": "Apostrophe Travel Agency",
+  "ctaBand": {
+    "bookLabel": "Plan My Trip ↓",
+    "callLabel": null,
+    "kicker": "Leisure travel · Business travel · One call books it",
+    "title": [
+      "The World Is Closer",
+      "Than *You Think.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "help@apostrophetravel.agency",
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Montserrat",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Plan My Trip",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Your next trip starts with one call."
+  },
+  "gallery": {
+    "eyebrow": "APOSTROPHE TRAVEL AGENCY",
+    "images": [
+      {
+        "alt": "A traveller looking over the pastel cliff villages of Cinque Terre, Italy — from Apostrophe's current site",
+        "src": "generated/apostrophe-travel-photo-1.jpg"
+      },
+      {
+        "alt": "Santorini's whitewashed caldera villages lit up at dusk above the Aegean",
+        "src": "generated/apostrophe-travel-gen-1.jpg"
+      },
+      {
+        "alt": "A cruise ship's polished deck at sunset, calm ocean to the horizon",
+        "src": "generated/apostrophe-travel-gen-3.jpg"
+      },
+      {
+        "alt": "Friends silhouetted at a clifftop viewpoint, sunset over a coastal town",
+        "src": "generated/apostrophe-travel-gen-5.jpg"
+      },
+      {
+        "alt": "A café-lined European cobblestone street at twilight, string lights overhead",
+        "src": "generated/apostrophe-travel-gen-7.jpg"
+      },
+      {
+        "alt": "A mountain cabin glowing at blue hour under snow-dusted peaks",
+        "src": "generated/apostrophe-travel-gen-6.jpg"
+      }
+    ],
+    "text": "Places Apostrophe books: the Italian coast, the Greek islands, the open ocean, the old towns of Europe and the quiet of the mountains. Two photos are from the agency's own site; the rest are concept imagery in the brand's twilight violet.",
+    "title": "Where To Next?"
+  },
+  "guarantee": null,
+  "headline": "Leisure & business travel, booked for you — Apostrophe Travel Agency",
+  "hero": {
+    "background": {
+      "desktop": "generated/apostrophe-travel-hero.webp",
+      "mobile": "generated/apostrophe-travel-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Apostrophe Travel Agency · Leisure & Business Travel",
+    "headline": [
+      "Leisure Trips & Business Travel,",
+      "Booked *For You.*"
+    ],
+    "primaryCta": {
+      "label": "Plan My Trip",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Trips",
+    "secondaryCta": {
+      "label": "Where We Book",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "His site's own two buttons — the whole service",
+        "value": "2 Ways To Book"
+      },
+      {
+        "label": "Book direct — +1 (833) 233-3335",
+        "value": "1 Call"
+      },
+      {
+        "label": "Holidays, honeymoons, groups & work trips",
+        "value": "Every Trip"
+      }
+    ],
+    "subheadline": "Apostrophe Travel Agency LLC books **leisure travel** and **business travel** — holidays, cruises, city breaks, group trips and work trips, arranged by a real person. Call **+1 (833) 233-3335** or email **help@apostrophetravel.agency** and the trip gets built around you.",
+    "tagline": "Leisure Travel · Business Travel · Cruises · City Breaks · Group Trips"
+  },
+  "hours": [
+    {
+      "days": "Booking Line — Phone",
+      "time": "+1 (833) 233-3335"
+    },
+    {
+      "days": "Booking Line — Email",
+      "time": "help@apostrophetravel.agency"
+    },
+    {
+      "days": "Hours",
+      "time": "Hours coming soon — call or email any time"
+    }
+  ],
+  "lead": {
+    "askQuote": "Need a Website designer #website #webdesign #WebsiteDevelopment #fypシ",
+    "askType": "direct",
+    "askerHandle": "fatboysllimontour (Facebook)",
+    "askerName": "Scott Algar",
+    "contactMethod": "Phone +1 (833) 233-3335 or email help@apostrophetravel.agency (both published on his site); Facebook Message via his profile",
+    "platform": "Facebook",
+    "postDate": "2026-11-24",
+    "sourcePostUrl": "https://www.facebook.com/fatboysllimontour/posts/pfbid02L5X6keRuK6Dd4DiMsQziiduRaSHKThCv2yjPap2kz4DLpMLmkSppugSZ56uFkrFal",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Apostrophe Travel Agency logo — silver airliner and orbit swoosh over 'Apostrophe Travel Agency' on a deep-purple badge (his real logo)",
+    "src": "generated/apostrophe-travel-logo.png",
+    "withName": true
+  },
+  "map": null,
+  "model3d": "airliner",
+  "model3dTrade": "aviation/airline, travel — the library's travel figure, echoing the airliner in his own logo; unused by any other mock in the fleet",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Book Travel",
+      "target": "services"
+    },
+    {
+      "label": "Destinations",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Plan A Trip",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Plan My Trip",
+    "target": "schedule"
+  },
+  "phone": "+1 (833) 233-3335",
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Leisure travel and business travel — his site's own two services",
+      "A real person on the phone: +1 (833) 233-3335",
+      "Trips built around you — dates, budget, who's travelling",
+      "One agency for the holiday and the work trip alike"
+    ],
+    "promisesTitle": "Why book with Apostrophe",
+    "steps": [
+      {
+        "body": "Call +1 (833) 233-3335, email help@apostrophetravel.agency, or send the trip form — where you want to go, when, and who's travelling.",
+        "icon": "chat",
+        "title": "Tell Us The Trip"
+      },
+      {
+        "body": "We shape the options around your dates and budget — leisure trips, cruises, city breaks and business travel alike — and talk them through with you.",
+        "icon": "clipboard-check",
+        "title": "We Build The Options"
+      },
+      {
+        "body": "Pick the one that fits and we book it. Then all that's left is the packing.",
+        "icon": "rocket",
+        "title": "Book & Go"
+      }
+    ],
+    "text": "Right now, booking with Apostrophe means landing on a page with two buttons. This is how it should feel: tell the agency the trip, get options built around you, book, and go — the same two services his site already names, given the website they deserve.",
+    "title": [
+      "Two Buttons,",
+      "Made *Whole.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The first of the two buttons on his current site — holidays, beach escapes, honeymoons and once-a-year trips, booked end to end. This photo is from that site.",
+      "icon": "sun",
+      "image": "generated/apostrophe-travel-photo-1.jpg",
+      "name": "Leisure Travel Booking",
+      "price": null
+    },
+    {
+      "blurb": "The second button on his site — work trips arranged properly: flights, stays and schedules that get you there rested and back on time.",
+      "icon": "building",
+      "image": "generated/apostrophe-travel-gen-2.jpg",
+      "name": "Business Travel Booking",
+      "price": null
+    },
+    {
+      "blurb": "Sailings booked as part of a leisure trip — ocean days, island stops and a deck chair with your name on it.",
+      "icon": "globe",
+      "image": "generated/apostrophe-travel-gen-3.jpg",
+      "name": "Cruises & Ocean Voyages",
+      "price": null
+    },
+    {
+      "blurb": "Santorini at dusk, café streets after dark, long weekends in the old towns — city breaks and European trips, planned around what you want to see.",
+      "icon": "camera",
+      "image": "generated/apostrophe-travel-gen-1.jpg",
+      "name": "Europe & City Breaks",
+      "price": null
+    },
+    {
+      "blurb": "Friends, family, reunions and celebrations — group trips where one call sorts everybody's travel at once.",
+      "icon": "user-group",
+      "image": "generated/apostrophe-travel-gen-5.jpg",
+      "name": "Group & Celebration Trips",
+      "price": null
+    },
+    {
+      "blurb": "Honeymoons and getaways that deserve quiet — cabins under the peaks, resorts over the water, trips built for two.",
+      "icon": "heart",
+      "image": "generated/apostrophe-travel-gen-6.jpg",
+      "name": "Honeymoons & Escapes",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Book Travel",
+    "featuredLabel": "Book Leisure Travel →",
+    "text": "His current site offers exactly two things — Book Leisure Travel and Book Business Travel. Here they are in full: the two services, and the kinds of trips each one covers. Every booking starts the same way — call +1 (833) 233-3335 or email help@apostrophetravel.agency.",
+    "title": "Two Buttons. Every Trip."
+  },
+  "slug": "apostrophe-travel",
+  "social": {
+    "facebook": "https://facebook.com/fatboysllimontour"
+  },
+  "theme": {
+    "dark": "#210B38",
+    "primary": "#59377F"
+  },
+  "town": "Online",
+  "trade": "Travel agency — leisure travel & business travel booking",
+  "vibe": "editorial"
+}
