@@ -1,0 +1,356 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T17:23-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 21)"
+      },
+      {
+        "at": "2026-12-02T17:23-05:00 → 17:32-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: the business's Google/Places listing carries NO website link — its only links are the Facebook Page and the IG location page; two web searches surfaced no business-owned website or booking page attributable to Statesboro Massage at 815 Gentilly Rd — GATE PASSES, no-website confirmed; facts confirmed via the Places record: 815 Gentilly Rd, Statesboro, GA 30458; phone (912) 682-7999 matches the sheet; hours Mon–Fri 10:00 AM – 6:30 PM; their own listing description: 'Professional massage therapy customized to your liking.'; rating null on the record — none featured; FB Page content not readable via the connector, 403 friends-only — the Logan/Salon precedent gap; logo search exhausted — no logo in any accessible material)"
+      },
+      {
+        "at": "2026-12-02T17:27-05:00 → 17:40-05:00",
+        "stage": "assets (logo step-3 CREATED — elegant classic serif STATESBORO MASSAGE wordmark with a sage lotus motif, spelling verified S-T-A-T-E-S-B-O-R-O M-A-S-S-A-G-E letter-by-letter, hand-matted per Logan Round 2 recipe, QA composites on white/dark/mid/cream + 3x lotus zoom clean; hero pair + 9 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T17:41-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Playfair Display / DM Sans / Playfair Display; pairing deliberately re-picked at write time because DM Serif Display + Manrope would have duplicated LP-16 Roscoe Laircey's display/body pair)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Massage is sheet row 21.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Massage — massage service / massage therapist / spa, 815 Gentilly Rd, Statesboro, GA 30458 (Places record; coords 32.426767, -81.772367); phone (912) 682-7999 — matches the sheet and the live listing; hours per the listing Mon–Fri 10:00 AM – 6:30 PM (weekend hours not published anywhere). Their own published description: 'Professional massage therapy customized to your liking.' Website gate: the listing carries NO website link at all (only the Facebook Page + IG location page) and no business-owned site or booking page is attributable to them in search — no-website confirmed first-hand.",
+      "Logo: NO logo exists in any accessible material for this business (no website; FB Page content unreadable via the friends-only connector, 403; the listing carries none) — per sourcing step 3 a logo was CREATED to fit: an elegant classic serif STATESBORO MASSAGE wordmark with a sage lotus motif, colours drawn from the spa imagery's eucalyptus-sage and cream world. Spelling verified letter-by-letter. Recorded as created-because-none-exists.",
+      "Palette created for the business (no published brand colours accessible): eucalyptus sage sampled from the created logo's lotus and the treatment-room imagery (#A9BFA5 family), deepened to #5B7563 for contrast; deep botanical green #26332B for the dark ground."
+    ],
+    "colors": {
+      "dark": "#26332B",
+      "primary": "#5B7563",
+      "source": "Created for the business (no published brand colours accessible anywhere). Eucalyptus sage sampled from the created logo's lotus motif and the hero imagery's sage walls, deepened to #5B7563 for contrast; deep botanical green #26332B drawn from the same calm treatment-room palette."
+    },
+    "fieldGaps": [
+      "services menu: the business publishes NO accessible service menu or prices (no website; FB Page content unreadable via the friends-only connector — 403, the standing fleet gap). The six services on the mock are a CONCEPT menu for the trade, built around their one published line — 'Professional massage therapy customized to your liking' — with NO prices and NO durations claimed anywhere. Swap in their real menu before any send.",
+      "hours: the listing publishes Mon–Fri 10:00 AM – 6:30 PM only; Saturday–Sunday hours are not published anywhere — the mock carries a call-to-confirm row ('Not published — call (912) 682-7999 to check') in the structured hours, never invented times.",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, the Facebook Page, the address and the booking form.",
+      "rating/reviews: the Places record's rating is null and no review texts were exposed — rating/reviewCount null, reviews section omitted entirely rather than featuring unverified numbers.",
+      "photos: the business has NO accessible own images (FB connector read 403; listing gallery empty). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy says so on the page; swap in their real room photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (linen-draped massage table with the client and therapist's hands, right side) ≈55% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean sage wall on the left third; mobile slot 390x620 from the portrait file — subject (therapist's hands working the client's back) ≈100% of width x ~80% of height, unmistakable. Full image audit: hero pair NEW; gen-1 deep tissue KEPT; gen-2 Swedish leg work KEPT; gen-3 hot stone KEPT; gen-4 neck & shoulder KEPT; gen-5 treatment room KEPT; gen-6 aromatherapy oils (blank labels) KEPT; gen-7 foot massage KEPT; gen-8 towel/candle shelf KEPT; gen-9 hands warming oil KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "instagram: no business Instagram account exists on record — the only IG link is the location page for the address, so social.instagram is null rather than pointing the mock at a location page.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "DM Sans",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business has NO published typography anywhere (no site, no accessible logo or social graphics), so the pairing was matched to the created logo's classic serif lettering and the practice's calm, upscale treatment-room world: Playfair Display's elegant high-contrast serif carries the same character as the wordmark. (b) READABLE — Playfair Display headings at display sizes + DM Sans body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding found — no logo, website, or social typography is accessible for this business. The created logo uses elegant classic serif capitals (spa/wellness vernacular).",
+      "why": "Playfair Display (display + accent italic) echoes the created wordmark's elegant serif; DM Sans is a soft, modern, highly readable body that keeps the page calm. Distinct across the fleet: Salon 3:23 pairs Cormorant Garamond with Jost, Roscoe Laircey DM Serif Display with Manrope, Sugar Coat Bodoni Moda with Figtree — no other mock pairs Playfair Display display with a DM Sans body."
+    }
+  },
+  "about": "Statesboro Massage is a massage and wellness practice at 815 Gentilly Rd in Statesboro — professional massage therapy customized to your liking, in a calm, quiet room minutes from downtown. Open weekdays from 10 AM to 6:30 PM; book by phone or through their Facebook Page.",
+  "address": "815 Gentilly Rd, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 10 AM – 6:30 PM · 815 Gentilly Rd, Statesboro",
+    "mobilePill": "Gentilly Rd, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "815 Gentilly Rd · Statesboro, GA",
+    "cardTitle": "Book A Massage",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we working on?",
+      "placeholder": "Back and shoulders, full-body relaxation…"
+    },
+    "eyebrow": "Book A Massage",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Pressure you like, areas to focus on or avoid…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Sessions are booked by phone — call (912) 682-7999, or send a request here and they'll confirm a time that suits you.",
+    "title": [
+      "Book A",
+      "Massage"
+    ]
+  },
+  "businessName": "Statesboro Massage",
+  "ctaBand": {
+    "bookLabel": "Book A Massage ↓",
+    "callLabel": null,
+    "kicker": "Customized Massage · Deep Tissue · Hot Stone · Aromatherapy",
+    "title": [
+      "Your Table Is",
+      "*Waiting.*"
+    ]
+  },
+  "ctaText": "Book A Massage",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "DM Sans",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Massage and wellness practice at 815 Gentilly Rd, Statesboro — professional massage therapy customized to your liking, weekdays 10 AM to 6:30 PM.",
+    "button": {
+      "label": "Book A Massage",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Time to unwind."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Massage — Massage & Wellness",
+    "images": [
+      {
+        "alt": "The treatment room in the morning — cream linens, candles and eucalyptus by the window — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-5.jpg"
+      },
+      {
+        "alt": "Warm basalt stones resting along the spine during a hot stone session — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-3.jpg"
+      },
+      {
+        "alt": "Long, gliding strokes down the leg in a Swedish relaxation massage — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-2.jpg"
+      },
+      {
+        "alt": "A foot massage to finish the session, towels stacked close by — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-7.jpg"
+      },
+      {
+        "alt": "Rolled cream towels, eucalyptus and candlelight on the treatment-room shelf — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-8.jpg"
+      },
+      {
+        "alt": "Oil warmed between the palms before the first stroke — Statesboro Massage concept imagery",
+        "src": "generated/statesboro-massage-gen-9.jpg"
+      }
+    ],
+    "text": "A look inside the kind of calm Statesboro Massage is built around — quiet light, warm towels, unhurried hands. (Concept imagery — the real room is even better in person.)",
+    "title": [
+      "Inside The",
+      "*Calm.*"
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-massage-hero.jpg",
+      "mobile": "generated/statesboro-massage-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Massage Therapy · Gentilly Rd",
+    "headline": [
+      "Massage, Customized",
+      "*To You.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Massage",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Treatments",
+    "secondaryCta": {
+      "label": "See The Studio",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Gentilly Rd, Statesboro, GA 30458",
+        "value": "815"
+      },
+      {
+        "label": "Weekday hours, Monday–Friday",
+        "value": "10–6:30"
+      },
+      {
+        "label": "Every session customized to your liking",
+        "value": "1-on-1"
+      }
+    ],
+    "subheadline": "Statesboro Massage is a massage and wellness practice on Gentilly Road in Statesboro — professional massage therapy customized to your liking, in a calm room built for switching off.",
+    "tagline": "Customized Massage · Deep Tissue · Swedish · Hot Stone · Aromatherapy"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "10:00 AM – 6:30 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Weekend hours not published — call (912) 682-7999 to check"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 682-7999 · Facebook Page message",
+    "platform": "Local Prospects sheet row 21 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.facebook.com/157825128471416",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Statesboro Massage",
+    "src": "generated/statesboro-massage-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "815 Gentilly Rd, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "candles",
+  "model3dTrade": "massage & wellness spa — candles",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Treatments",
+      "target": "services"
+    },
+    {
+      "label": "The Studio",
+      "target": "gallery"
+    },
+    {
+      "label": "Your Visit",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Massage",
+    "target": "schedule"
+  },
+  "phone": "(912) 682-7999",
+  "process": {
+    "eyebrow": "Your Visit",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Professional massage therapy, customized to your liking — their promise, in their own words",
+      "A calm, quiet room on Gentilly Rd, minutes from downtown Statesboro",
+      "Weekday hours that fit around work — open until 6:30 PM",
+      "Book by phone, or message the Facebook Page"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 682-7999 or message the Facebook Page to find a time. The practice is open Monday to Friday, 10 AM to 6:30 PM.",
+        "icon": "phone",
+        "title": "Call To Book"
+      },
+      {
+        "body": "Every session is customized to your liking — say where the tension lives and how much pressure you want, and the work follows your lead.",
+        "icon": "chat",
+        "title": "Say What You Need"
+      },
+      {
+        "body": "Settle onto the table, breathe, and let the room do its work — warm towels, low light, and unhurried hands.",
+        "icon": "sparkles",
+        "title": "Unwind"
+      }
+    ],
+    "text": "Statesboro Massage keeps it simple: one calm room on Gentilly Road, and professional massage therapy customized to your liking — their own description of what they do. No two backs carry the same week around, so no two sessions are worked the same way: the pressure, the pace and the focus are set by what you walk in with.",
+    "title": [
+      "Made Around",
+      "*You.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The house specialty, in their own words: professional massage therapy customized to your liking — pressure, pace and focus areas set by you, start to finish.",
+      "icon": "heart",
+      "image": "generated/statesboro-massage-gen-9.jpg",
+      "name": "Customized Therapeutic Massage"
+    },
+    {
+      "blurb": "Slow, firm work for the knots that keep coming back — forearms and thumbs into the deep layers of the back, shoulders and legs.",
+      "icon": "hand-thumb-up",
+      "image": "generated/statesboro-massage-gen-1.jpg",
+      "name": "Deep Tissue Massage"
+    },
+    {
+      "blurb": "Long, gliding strokes and a steady rhythm — the classic full-body reset for stress, sleep and general aches.",
+      "icon": "sparkles",
+      "image": "generated/statesboro-massage-gen-2.jpg",
+      "name": "Swedish Relaxation Massage"
+    },
+    {
+      "blurb": "Warm basalt stones rest along the spine and melt tension loose before hands even start — deep warmth for tight, cold muscles.",
+      "icon": "sun",
+      "image": "generated/statesboro-massage-gen-3.jpg",
+      "name": "Hot Stone Massage"
+    },
+    {
+      "blurb": "A focused session for desk necks, driving shoulders and headaches that start at the base of the skull — all the work where you actually carry it.",
+      "icon": "face-smile",
+      "image": "generated/statesboro-massage-gen-4.jpg",
+      "name": "Neck, Shoulder & Back Focus"
+    },
+    {
+      "blurb": "Your customized session with warmed aromatherapy oils in the room — eucalyptus-calm from the first breath to the last stroke.",
+      "icon": "beaker",
+      "image": "generated/statesboro-massage-gen-6.jpg",
+      "name": "Aromatherapy Massage"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Treatments",
+    "featuredLabel": "Book A Massage →",
+    "text": "Every session at Statesboro Massage starts from the same promise — professional massage therapy customized to your liking. Call (912) 682-7999 to talk through what you need and confirm the current menu.",
+    "title": "Work That Fits Your Body."
+  },
+  "slug": "statesboro-massage",
+  "social": {
+    "facebook": "https://www.facebook.com/157825128471416",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#26332B",
+    "primary": "#5B7563"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Massage therapy & wellness",
+  "vibe": "soft-luxe"
+}
