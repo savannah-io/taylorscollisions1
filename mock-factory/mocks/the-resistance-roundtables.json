@@ -1,0 +1,331 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T14:40-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-02T14:40-05:00",
+    "stage": "research — facts from the Chrome deep pass (Dec 2, 2026) + task brief: Page bio (educational space; liberation/advocacy/elevation of minoritized voices; workshops, diversity trainings, programming, facilitation), profile Work (CEO & Founder, Jul 2 2020 – Present), Page facebook.com/TheResistanceRoundtables, 161 followers, Educational Consultant, linked domain theresistanceroundtables.com DEAD (NXDOMAIN). No town, phone or email published anywhere in his materials."
+   },
+   {
+    "at": "2026-12-02T14:44-05:00",
+    "stage": "logo step 1 FOUND — the Page profile picture IS the real logo (photo-text wordmark + raised fists, \"EDUCATION for SOCIAL JUSTICE\"); downloaded via the Graph picture endpoint, hand-matted to alpha by the Logan recipe (PIL/numpy/scipy), full QA gate composites + junction zoom viewed and passed."
+   },
+   {
+    "at": "2026-12-02T14:52-05:00",
+    "stage": "imagery — hero pair + 9 thematic stills generated hyper-real (roundtable/panel/workshop world, no faces in focus, no text), each visually inspected and passed; PIL finish (Canva connector cannot run — fleet-wide documented gap, recorded in fieldGaps)."
+   }
+  ],
+  "builtFrom": "Chrome deep pass Dec 2, 2026 (W115) + ask #94 task brief",
+  "colors": {
+   "primary": "#B03030",
+   "dark": "#17110C",
+   "source": "Sampled from the REAL logo with PIL: red outline bins #B03030/#C02020 → primary #B03030; gold script bins #E0A030/#F0B010 → accent #E8A41C carried in the mark and theme highlights; ground is pure black → warm near-black dark #17110C. Accent gold lives in the logo artwork itself."
+  },
+  "fieldGaps": [
+   "TOWN / MAP: town field carries the factory's required-field placeholder \"Online\" (the Apostrophe Travel / Kash-Odeur documented-gap precedent) and map = null — no locality is stated anywhere on Johnnie Campbell's profile or the business Page (checked in the Chrome deep pass, Dec 2, 2026), no town is displayed as his location, and a town is never invented. Third-party pages (Loyola University Chicago) associate him with Chicago, but that is not his own published business material and is NOT used on the mock.",
+   "PHONE / EMAIL = null: none published on the profile or Page. Contact paths are Facebook only (Page Message + profile Message) — the factory hides fake phones rather than inventing one.",
+   "HOURS: none published → descriptive rows (sessions scheduled with your group; enquiries by Facebook message).",
+   "ADDRESS: no premises published → descriptive line only (sessions arranged with your group by message).",
+   "PRICES: none published anywhere → no prices on the mock; the four services are exactly the Page bio's four (Educational Workshops, Diversity Trainings, Programming, Facilitation).",
+   "INSTAGRAM: a handle @TheResistanceRoundtables appears only in a third-party podcast description — unconfirmed → social.instagram = null. social.facebook = the confirmed Page.",
+   "LOGO NOTE: the real artwork was designed for black — its hairline white sub-lettering (\"THE\", \"EDUCATION for SOCIAL JUSTICE\", bottom rule) is low-contrast in original colours on light surfaces (inherent to the artwork, never redesigned). The factory renders its ink one-colour variant on light surfaces and the original on dark; the live served logo is re-checked on both in verify.md.",
+   "CANVA GAP (fleet-wide, documented): the Canva connector finish cannot run in this environment; heroes were finished locally with PIL instead (resize + JPG q84). The generate → finish → swap pipeline was otherwise followed in full.",
+   "IMAGERY: no business photos were pullable (Page media not accessible via fetch; his personal photos are never used as business assets) → all imagery is generated concept photography matched to the service world and the logo palette, recorded here rather than passed off as real."
+  ],
+  "fonts": {
+   "chosen": {
+    "display": "Anton",
+    "body": "Archivo",
+    "accent": "Fraunces"
+   },
+   "dec1Checks": "CHECK 1 (set in JSON): fonts.display=Anton, fonts.body=Archivo, fonts.accent=Fraunces are set explicitly in this JSON — not the template default. CHECK 2 (distinctness): Anton/Archivo/Fraunces does not repeat any recent pairing (Bulgaria Fraunces/Inter/Newsreader; Dreamin Bundles Libre Baskerville/Poppins; Cappellano Anton/Inter — display shared with Cappellano but the trio differs). REASONING: Anton's tall condensed bold caps mirror the logo's own heavy condensed lettering; Archivo is a sturdy grotesk that keeps long educational copy readable; Fraunces italic gives the scholarly, editorial register of an education practice for accents and pull-lines."
+  },
+  "nonUsFlag": false
+ },
+ "about": "The Resistance Roundtables LLC is an educational space dedicated to the liberation, advocacy and elevation of minoritized voices. Founded by Johnnie Campbell in 2020, the Roundtables bring educational workshops, diversity trainings, programming and facilitation to the conversations that need them most — education for social justice, built around the voices too often left at the margins.",
+ "address": "Workshops, trainings & programs arranged with your group — booked by Facebook message",
+ "announcement": {
+  "hours": "Now booking workshops, trainings & programs — message the Page to start",
+  "mobilePill": "Book A Roundtable",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Workshops · Trainings · Programming · Facilitation",
+  "cardTitle": "Message The Roundtables",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you looking for?",
+   "placeholder": "A workshop, a training, programming, facilitation…"
+  },
+  "eyebrow": "Begin",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything you'd like Johnnie to know",
+   "placeholder": "Your group, your goals, your timeline…"
+  },
+  "slots": null,
+  "submitLabel": "Send My Message",
+  "text": "Every roundtable starts the same way — a message. Tell Johnnie what you're planning and he'll come back to you. The Roundtables are on Facebook — that's where bookings begin.",
+  "title": [
+   "Start The",
+   "Conversation"
+  ]
+ },
+ "businessName": "The Resistance Roundtables",
+ "ctaBand": {
+  "bookLabel": "Message The Page ↓",
+  "callLabel": null,
+  "kicker": "Liberation · Advocacy · Elevation",
+  "title": [
+   "Take Your Seat",
+   "At The *Table.*"
+  ]
+ },
+ "ctaText": "Start With A Message",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Fraunces",
+  "body": "Archivo",
+  "display": "Anton"
+ },
+ "footer": {
+  "about": "The Resistance Roundtables LLC — educational workshops, diversity trainings, programming and facilitation, founded by Johnnie Campbell in 2020. Reach the Roundtables by Facebook message.",
+  "button": {
+   "label": "Start The Conversation",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Education for social justice",
+  "title": "Take your seat at the table."
+ },
+ "gallery": {
+  "eyebrow": "Inside The Roundtables",
+  "images": [
+   {
+    "alt": "Raised fists silhouetted against a red and amber sunset at a community gathering",
+    "src": "generated/the-resistance-roundtables-gen-6.jpg"
+   },
+   {
+    "alt": "A community panel discussion with an audience member raising a hand",
+    "src": "generated/the-resistance-roundtables-gen-3.jpg"
+   },
+   {
+    "alt": "An educational workshop in session, participants with notebooks facing a blank flip chart",
+    "src": "generated/the-resistance-roundtables-gen-1.jpg"
+   },
+   {
+    "alt": "A hand adding a blank sticky note to a workshop brainstorm wall",
+    "src": "generated/the-resistance-roundtables-gen-7.jpg"
+   },
+   {
+    "alt": "A stack of worn hardcover books with reading glasses and a cup of tea",
+    "src": "generated/the-resistance-roundtables-gen-5.jpg"
+   },
+   {
+    "alt": "Two people in conversation over coffee and an open notebook",
+    "src": "generated/the-resistance-roundtables-gen-8.jpg"
+   },
+   {
+    "alt": "A study desk with an open notebook, fountain pen, books and a small brass globe",
+    "src": "generated/the-resistance-roundtables-gen-9.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/the-resistance-roundtables-hero.jpg",
+   "mobile": "generated/the-resistance-roundtables-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "The Resistance Roundtables LLC · Education For Social Justice",
+  "headline": [
+   "Education That Centers",
+   "*Every Voice.*"
+  ],
+  "primaryCta": {
+   "label": "Start With A Message",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Work",
+  "secondaryCta": null,
+  "stats": [
+   {
+    "label": "Founded by Johnnie Campbell — CEO & Founder",
+    "value": "2020"
+   },
+   {
+    "label": "Workshops · Trainings · Programming · Facilitation",
+    "value": "4"
+   },
+   {
+    "label": "Every session a conversation — never a lecture",
+    "value": "Roundtable"
+   }
+  ],
+  "subheadline": "An educational space dedicated to the liberation, advocacy and elevation of minoritized voices — educational workshops, diversity trainings, programming and facilitation.",
+  "tagline": "Workshops · Diversity Trainings · Programming · Facilitation"
+ },
+ "hours": [
+  {
+   "days": "Workshops & Trainings",
+   "time": "Scheduled with your group — dates arranged by message"
+  },
+  {
+   "days": "Programming & Facilitation",
+   "time": "By arrangement — tell us what you are planning"
+  },
+  {
+   "days": "Enquiries",
+   "time": "By Facebook message via the Page"
+  }
+ ],
+ "lead": {
+  "askQuote": "I'm looking to build a website sometime in the very near future",
+  "askType": "owner",
+  "askerName": "Johnnie Campbell",
+  "notes": "Master Tracker ask #94. Direct ask on Facebook, posted Apr 21, 2026. Identity confirmed by the Chrome deep pass (Dec 2, 2026) from his own profile + Page: profile Work \"The Resistance Roundtables Chief Executive Officer (CEO) & Founder, Jul 2, 2020 – Present\"; Page facebook.com/TheResistanceRoundtables (161 followers, Educational Consultant) with the bio \"an educational space dedicated to the liberation, advocacy and elevation of minoritized voices\" offering Educational Workshops, Diversity Trainings, Programming and Facilitation. The Page links theresistanceroundtables.com → NXDOMAIN, dead, no live website — Dec 2 build gate clear. NO town published anywhere → map null (documented gap). Contact paths: Page Message + profile Message (facebook.com/JohnnieLCampbellJr). No email/phone published.",
+  "platform": "Facebook"
+ },
+ "logo": {
+  "alt": "The Resistance Roundtables — photo-text wordmark with raised fists: Education for Social Justice",
+  "src": "generated/the-resistance-roundtables-logo.png",
+  "withName": false
+ },
+ "map": null,
+ "model3d": "graduation-cap",
+ "model3dTrade": "education — graduation cap (exact trade match for an educational consultancy; cap exists in assets-3d and is used by 2 prior mocks)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Do",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Message Johnnie",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": [],
+ "process": {
+  "eyebrow": "About The Roundtables",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Minoritized voices at the center — never at the margins",
+   "Liberation, advocacy and elevation in every session",
+   "A roundtable, not a podium: dialogue over lecture",
+   "Founded and led by an educator — Johnnie Campbell, CEO & Founder"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "It begins with a message. Tell Johnnie what you are planning — a workshop, a training, a program, a conversation that needs holding — and who it is for.",
+    "icon": "chat",
+    "title": "Start With A Message"
+   },
+   {
+    "body": "Together you shape the session around your group: the questions on the table, the voices that need centering, the outcome you are working toward.",
+    "icon": "clipboard-check",
+    "title": "Shape The Roundtable"
+   },
+   {
+    "body": "Workshop, training, program or facilitated conversation — the roundtable convenes, and every voice at the table is heard.",
+    "icon": "user-group",
+    "title": "Take Your Seat"
+   }
+  ],
+  "text": "Johnnie Campbell founded The Resistance Roundtables LLC on July 2, 2020 — an educational space dedicated to the liberation, advocacy and elevation of minoritized voices. The work takes four forms: educational workshops, diversity trainings, programming and facilitation. Each one is a roundtable, where the voices too often pushed to the margins set the terms of the conversation.",
+  "title": "Founded 2020. Built On *Dialogue.*"
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Interactive workshops that bring minoritized voices to the center of the room — learning built on dialogue, story and shared experience, never a lecture.",
+   "icon": "user-group",
+   "image": "generated/the-resistance-roundtables-gen-1.jpg",
+   "name": "Educational Workshops"
+  },
+  {
+   "blurb": "Trainings that move a group past checklists: honest conversation about identity, power and belonging, facilitated so every voice in the room is heard.",
+   "icon": "scale",
+   "image": "generated/the-resistance-roundtables-gen-2.jpg",
+   "name": "Diversity Trainings"
+  },
+  {
+   "blurb": "Panels, series and community programs designed around liberation, advocacy and elevation — programming built with its audience, not just for it.",
+   "icon": "calendar",
+   "image": "generated/the-resistance-roundtables-gen-3.jpg",
+   "name": "Programming"
+  },
+  {
+   "blurb": "A steady, skilled hand for the conversations that matter — facilitation that makes sure hard topics get heard, held and moved forward.",
+   "icon": "chat",
+   "image": "generated/the-resistance-roundtables-gen-4.jpg",
+   "name": "Facilitation"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What The Roundtables Do",
+  "featuredLabel": "Start With A Message ↓",
+  "text": "Four forms, one mission — the liberation, advocacy and elevation of minoritized voices.",
+  "title": "The Work."
+ },
+ "slug": "the-resistance-roundtables",
+ "social": {
+  "facebook": "https://facebook.com/TheResistanceRoundtables",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#17110C",
+  "primary": "#B03030"
+ },
+ "town": "Online",
+ "trade": "Education — workshops, diversity trainings, programming & facilitation",
+ "vibe": "street"
+}
