@@ -17,6 +17,18 @@
       {
         "at": "2026-12-02T13:06-05:00",
         "stage": "JSON written (rich Eclipse schema, modelled on pdg-media-group.json + oshays-brain-domains.json). mocks:check + local build + publish + live verify follow."
+      },
+      {
+        "at": "2026-12-02T18:12-05:00",
+        "stage": "publish: mocks:check clean (1 advisory — kettlebell trade match, justified in fieldGaps). NOTE: the local --local build failed on a shared-state clash (four sibling builders building concurrently in the same clone, sharing .next/out) — verification was done in full against the live page instead. Committed e9724c7 (JSON + 11 assets, only-this-mock staging), pushed; factory report at e9724c7 shows sublime-pilates LIVE, 0 errors."
+      },
+      {
+        "at": "2026-12-02T18:12-05:00",
+        "stage": "LIVE VERIFY PASS: HTTP 200, HTML 108,791 bytes, total page weight ~690 KB, 0.89s load; footer label exact; noindex; Plus Jakarta Sans + Instrument Sans; email + FB Page link + 632 stat present; real Google embed (Lisburn); kettlebell 3D + particles markers; zero Taylor's data; all 13 asset URLs 200; LIVE logo.webp fetched and composited on white + site dark — clean. Full checklist: lead folder verify.md."
+      },
+      {
+        "at": "2026-12-02T18:12-05:00",
+        "stage": "Space + dataset: added to the Mock Outreach Order Space in send order (between Intuitive Flow Coaching and Russ Lema — Oct 15, 2026 ask) with proof link + contact route + VERIFIED stamp; dataset record in outreach-order-data.md. FLAG: non-US (Lisburn, Northern Ireland, UK) — outreach is Ju's call. Sending HELD; nobody contacted."
       }
     ],
     "builtFrom": [
