@@ -1,0 +1,397 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T21:17-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-12-01T21:17-05:00 → 21:30-05:00",
+        "stage": "gate check + research (proof Threads post DfiUywSj_06 fetched and verified — Kristy Drutman publicly soliciting a redesign of browngirlgreen.com, posted 2026-11-09; contact routes confirmed: Threads DM @browngirl_green + her own site browngirlgreen.com + Instagram business profile @browngirl_green with published business email and an inquiries contact in the bio — GATE PASS; her homepage, Who Am I page and Green Jobs page fetched; instagram-cli profile read; her two site photos pulled for research only — both are personal photos of Kristy, rejected as mock assets; no standalone logo file exists in her materials — site header is a text wordmark and her profile picture is a personal photo)"
+      },
+      {
+        "at": "2026-12-01T21:30-05:00 → 21:45-05:00",
+        "stage": "assets (heroes desktop+mobile generated + realism-inspected — desktop subject right with clean left third, mobile monstera fills the frame; 8 thematic stills generated + inspected; wordmark logo created step-3 and hand-matted locally per the Logan Round 2 recipe, QA composites on white/dark/mid-tone/cream + junction zoom passed; PIL finish in place of Canva — recorded gap)"
+      },
+      {
+        "at": "2026-12-01T21:45-05:00",
+        "stage": "JSON written"
+      }
+    ],
+    "builtFrom": [
+      "Master Tracker ask #34 / queue lead-0034 (queue record authoritative): Kristy Drutman — Browngirl Green, Threads direct redesign ask posted 2026-11-09, proof https://www.threads.com/@browngirl_green/post/DfiUywSj_06 — post fetched and verified this run: she is publicly soliciting designers to revamp her personal brand website browngirlgreen.com and invites portfolio DMs. Qualifies under Rule 31's direct-ask exception (she directly asked; the ask is the redesign itself).",
+      "Her OWN homepage https://browngirlgreen.com/ (fetched this run): 'My name is Kristy Drutman and I'm the founder of Browngirl Green!'; 'I turn climate doom into humor, healing chats, and educational tools for action.'; 'My work operates at the intersections between media, culture, storytelling, and environmental advocacy.'; 'Learn more about my services, talks, and content to book me for an event or partner with me!'; 'And if you're here looking for a green job… I gotchu.'; a Featured In row carrying The Strategist, Democracy Now, Vogue, Outside Business Journal, Do Something and Clean Eating logos.",
+      "Her OWN Who Am I page https://www.browngirlgreen.com/who-am-i (fetched this run): 'Media Host, Educator, Solutions-builder.'; 'Kristy Drutman, otherwise known as “Browngirl Green” is a speaker, consultant, media producer, and environmental educator passionate about working at the intersections between media, diversity, and environmentalism.'; 'has educated hundreds of thousands of people across the globe about modern-day environmental issues through speeches and media content as well as facilitates workshops centered around environmental media and storytelling in cities across the United States.'; 'Co-Founder of the Green Jobs Board, a climate tech start-up bridging the equity and inclusion gap within the green economy through conversations, resources, and pathways to bring more diverse talent into the environmental field.' — the about/process copy on this mock is adapted from this page, nothing invented.",
+      "Her OWN Green Jobs page https://www.browngirlgreen.com/greenjobs (fetched this run): 'Green Jobs Board: find your climate space — Where Climate Careers Take Shape. Climate jobs, and the teams hiring for them.' — the source for the Green Jobs Board service on this mock.",
+      "instagram-cli profile for @browngirl_green (Dec 1, 2026, her own business profile): bio 'Filipina 🇵🇭girl moss @greenjobsboard 🌎 LA/NYC — Contact- gabriela@koshu.co for inquiries'; business email browngirlgreenshow@gmail.com published in the profile's business info; linktr.ee/browngirl_green; 87,773 followers, 2,451 posts, verified. The follower count is NOT used on the mock (social counts are not a verified business stat for the page); the published LA/NYC base, the business email and the inquiries contact ARE used.",
+      "Her published brand world (her own site photos, research only): vivid chartreuse/lime green is her signature colour (her chartreuse jacket in her own Who Am I photo; sampled chartreuse #C4DB16 and leaf green #00762C from the created wordmark matched to it). Both pulled site photos are personal photos of Kristy herself — research only, never mock assets."
+    ],
+    "colors": {
+      "dark": "#1E3320",
+      "primary": "#26702B",
+      "source": "Her signature chartreuse sampled this run at #C4DB16 and her leaf green at #00762C (from the created wordmark, matched to the chartreuse/lime that runs through her own published imagery — e.g. the chartreuse jacket in her own Who Am I photo). Primary #26702B is that leaf green deepened so white button text holds contrast; dark #1E3320 is a deep forest green from the same palette. Chartreuse itself is too light for button backgrounds, so it lives in the logo artwork and accents."
+    },
+    "fieldGaps": [
+      "EXISTING SITE (the redesign target): https://browngirlgreen.com/ — a Squarespace site (homepage + Who Am I + Green Jobs Board page + newsletter signup). What this redesign concept improves: the current site buries the offer — services/talks are a single line on the homepage and there is no dedicated speaking/booking path. This concept leads with booking: a speaking-first hero, a named services set (talks, workshops, media & content, consulting, Green Jobs Board) and a booking request form up front. Her published copy and positioning are carried over in adapted form; her site content was NOT copied wholesale.",
+      "phone: NO phone number is published on her website or her Instagram business profile (contact is DM / email / form only). phone is null, so no click-to-call renders — documented per the factory phone rule (a placeholder number can never render). Email browngirlgreenshow@gmail.com (published in her Instagram business info) + the booking form + Threads/Instagram DM carry the contact block. NOTE: her Instagram bio also publishes a management inquiries contact, gabriela@koshu.co — recorded here; the mock's email field uses her own business email instead.",
+      "address / map: NO street address is published anywhere, and NO single town or city is published either — her own Instagram bio publishes a bicoastal base, 'LA/NYC'. map is null in the JSON (no invented query); the factory's footer Visit card still renders its standard Google Map embed from the published address string itself ('Los Angeles · New York City' — exactly the base she publishes, never an invented address), which satisfies the Dec 1 rule-5 map requirement with her own published locality. address carries her published base verbatim in long form. If she confirms one home base before any send, set an explicit map query then.",
+      "hours: no opening hours exist for a speaker/creator (booking is by inquiry). The Hours card carries descriptive lines instead ('Speaking & Events — Booked by inquiry — tell Kristy about your event'; 'Workshops & Partnerships — By arrangement — in person across the US and online'). Nothing invented.",
+      "logo: CREATED — sourcing step 3, created-because-none-exists. Genuine search this run: her Squarespace site header carries a plain text wordmark (no logo image file among her site's image assets — the homepage/Who Am I image files are personal photos and press logos); her Instagram/Threads profile picture is a personal photo of Kristy, not a logo; no logo appears in her published materials found. The created wordmark — 'BROWNGIRL GREEN' in bold rounded sans capitals in her signature chartreuse (#C4DB16 sampled) with a deep leaf-green (#00762C) leaf growing from the O of BROWNGIRL into the G of GREEN — was matched to her published palette and her bold contemporary creator branding, generated on a black ground and hand-matted locally this run (Logan Round 2 recipe: alpha ramp on max-channel, sub-0.08 floor, un-premultiply, sub-0.34 alpha zeroing). Passed the logo QA gate locally (white / dark / mid-tone / cream composites + leaf-junction pixel zoom — no box, halo, fringe or missing lettering). Re-check from the LIVE logo file is recorded in verify.md. The artwork carries the full business name, so nav = logo alone satisfies NAV = LOGO + NAME.",
+      "photos: NO REAL PHOTOS USED — every photo on her own site and profiles is a personal photo of Kristy herself (never a mock asset, per pipeline rules and the build brief). The entire image set is generated thematic stills in her greenhouse/garden world, realism-inspected and disclosed as thematic imagery in the gallery copy; her own photos take these slots on the live site.",
+      "rating / reviewCount / reviews: none published as a business rating anywhere in her materials — the reviews section stays hidden per the no-fake-reviews rule. Her Featured In press row (The Strategist, Democracy Now, Vogue, Outside Business Journal, Do Something, Clean Eating — logos published on her own homepage) is carried as the press list with no quotes attached, because her homepage publishes the logos without quote text.",
+      "prices: she publishes NO speaking/workshop/consulting prices anywhere — no service on this mock carries a price. Nothing invented.",
+      "Canva finish: the Canva finish cannot run in this environment (standing gap, same as prior builds) — heroes were finished with PIL (crop/composition grade to the hero slot) and the finished file is in canva/ as browngirl-green-hero.webp. Recorded, not skipped silently.",
+      "model3d: 'potted-plant' (garden/plants class) is the assets-3d library's plant-class model and an instant read for an environmental educator whose brand world is gardens and greenhouses — assigned deliberately as the best trade match. effects.particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "DM Sans",
+        "display": "Bricolage Grotesque"
+      },
+      "dec1Checks": {
+        "branding": "PASS — her published branding is a bold contemporary sans (text wordmark on her Squarespace site, bold creator graphics on her socials; no serif or script anywhere in her branding). Bricolage Grotesque is the library's modern grotesk — the closest match to that bold, characterful sans voice, and it echoes the rounded-bold lettering of the created wordmark.",
+        "readability": "PASS — Bricolage Grotesque headings and DM Sans body are both clean, highly legible faces; no script or hard-to-read display face anywhere in page text.",
+        "rule": "Ju Dec 1, 2026 ruleset — fonts both checks"
+      },
+      "identified": "No published brand font is identifiable: her site is a Squarespace build with a plain text wordmark and standard sans body text, and her social graphics use bold contemporary sans lettering. No serif, no script in her branding.",
+      "why": "Display Bricolage Grotesque (modern grotesk, bold and characterful — a climate-creator voice, not a corporate one), body DM Sans (soft modern, highly readable), accent Newsreader italic for highlighted headline words only. DISTINCT as a pairing from Small Beautiful Moments (Montserrat/Figtree), Intuitive Flow Coaching (DM Serif Display/Jost), Eclipse (Bodoni Moda/Jost), Logan Barnhill (Fraunces/Lato) and Russ Lema (Playfair Display/Open Sans): no other recent build pairs Bricolage Grotesque with DM Sans."
+    }
+  },
+  "about": "Browngirl Green is the media platform of Kristy Drutman — speaker, consultant, media producer and environmental educator working at the intersections between media, diversity and environmentalism. In her own words, she turns climate doom into humor, healing chats and educational tools for action. Through speeches and media content she has educated hundreds of thousands of people across the globe about modern-day environmental issues, and she facilitates workshops centered around environmental media and storytelling in cities across the United States. Kristy is also the Co-Founder of the Green Jobs Board, bridging the equity and inclusion gap within the green economy. Book her for a talk, a workshop or a partnership — and let's build the world we want to see together.",
+  "address": "Los Angeles · New York City",
+  "announcement": {
+    "hours": "Now booking talks & workshops — by inquiry",
+    "mobilePill": "Speaker & Educator",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Speaking · Workshops · Partnerships · LA · NYC · Online",
+    "cardTitle": "Book Kristy",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you planning?",
+      "placeholder": "A keynote, a campus talk, a workshop, a brand partnership…"
+    },
+    "eyebrow": "Book Browngirl Green",
+    "footnote": null,
+    "notesField": {
+      "label": "Tell Kristy about it",
+      "placeholder": "Your audience, your date, and what you want people to walk away with…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Booking Request",
+    "text": "Tell Kristy about your event, workshop or project — or email browngirlgreenshow@gmail.com.",
+    "title": [
+      "Let's Build It",
+      "Together"
+    ]
+  },
+  "businessName": "Browngirl Green",
+  "ctaBand": {
+    "bookLabel": "Book Kristy ↓",
+    "callLabel": null,
+    "kicker": "Talks, workshops & content that move people to act",
+    "title": [
+      "Bring Kristy",
+      "To Your Stage."
+    ]
+  },
+  "ctaText": "Book Kristy",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "browngirlgreenshow@gmail.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "DM Sans",
+    "display": "Bricolage Grotesque"
+  },
+  "footer": {
+    "about": "Browngirl Green — Kristy Drutman, speaker, consultant, media producer and environmental educator. Founder of Browngirl Green and Co-Founder of the Green Jobs Board. Looking for a green job? She gotchu — start with the Green Jobs Board.",
+    "button": {
+      "label": "Book Kristy",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's build the world we want to see together."
+  },
+  "gallery": {
+    "eyebrow": "The Browngirl Green World",
+    "images": [
+      {
+        "alt": "A speaker addressing an audience in front of a living green plant wall",
+        "src": "generated/browngirl-green-gen-1.jpg"
+      },
+      {
+        "alt": "A storytelling workshop around a wooden table with notebooks and seedlings",
+        "src": "generated/browngirl-green-gen-2.jpg"
+      },
+      {
+        "alt": "A podcast microphone and headphones in a plant-filled studio corner",
+        "src": "generated/browngirl-green-gen-3.jpg"
+      },
+      {
+        "alt": "A camera on a tripod filming a community garden at golden hour",
+        "src": "generated/browngirl-green-gen-4.jpg"
+      },
+      {
+        "alt": "A consulting session at a table in front of a living green wall",
+        "src": "generated/browngirl-green-gen-5.jpg"
+      },
+      {
+        "alt": "Hands filming a short garden video on a smartphone",
+        "src": "generated/browngirl-green-gen-6.jpg"
+      },
+      {
+        "alt": "A green jobs career table with a laptop and a potted plant",
+        "src": "generated/browngirl-green-gen-7.jpg"
+      },
+      {
+        "alt": "A small healing circle on blankets under a tree at golden hour",
+        "src": "generated/browngirl-green-gen-8.jpg"
+      }
+    ],
+    "text": "Stages, workshops, studios and gardens — where the work happens. Thematic imagery for this concept; Kristy's own photos take these slots on the live site.",
+    "title": "Where The Work Grows."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/browngirl-green-hero.jpg",
+      "mobile": "generated/browngirl-green-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "LA · NYC · Environmental Speaker & Educator",
+    "headline": [
+      "Climate Doom,",
+      "Turned Into *Action.*"
+    ],
+    "primaryCta": {
+      "label": "Book Kristy",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Work",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Reached through speeches & media",
+        "value": "100s of 1000s"
+      },
+      {
+        "label": "Talks, workshops & content",
+        "value": "Speaker"
+      },
+      {
+        "label": "Green Jobs Board",
+        "value": "Co-Founder"
+      }
+    ],
+    "subheadline": "**Kristy Drutman** — speaker, consultant, media producer and environmental educator — turns climate doom into humor, healing chats and educational tools for action. Book her for your event, or partner with her.",
+    "tagline": "Speaking · Workshops · Media & Content · Consulting · Green Jobs Board"
+  },
+  "hours": [
+    {
+      "days": "Speaking & Events",
+      "time": "Booked by inquiry — tell Kristy about your event"
+    },
+    {
+      "days": "Workshops & Partnerships",
+      "time": "By arrangement — in person across the US and online"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "Kristy Drutman",
+    "notes": "Master Tracker ask #34, queue lead-0034. Direct Threads ask posted 2026-11-09 by Kristy Drutman (@browngirl_green): she is publicly soliciting designers to revamp her personal brand website browngirlgreen.com, emphasising creative work for personal brands and inviting respondents to DM portfolios (per the fetched post record; no verbatim quote was captured, so askQuote is null rather than reconstructed). Qualifies under Rule 31's direct-ask exception: she directly asked and the ask is the redesign itself. This mock is the redesign concept: it replaces the Squarespace layout — where services/talks are one line and there is no booking path — with a booking/speaking-first design carrying her published offer. Contact routes confirmed at gate check: Threads DM @browngirl_green, her site browngirlgreen.com, Instagram DM @browngirl_green with published business email. No outreach — sending is HELD.",
+    "platform": "Threads",
+    "postDate": "2026-11-09",
+    "sourcePostUrl": "https://www.threads.com/@browngirl_green/post/DfiUywSj_06",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Browngirl Green",
+    "src": "generated/browngirl-green-logo.png"
+  },
+  "map": null,
+  "model3d": "potted-plant",
+  "model3dTrade": "garden/plants — a potted plant, the library's plant-class model and an instant read for an environmental educator",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Work",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "About Kristy",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book Kristy",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [
+    {
+      "href": null,
+      "name": "Vogue",
+      "quote": null
+    },
+    {
+      "href": null,
+      "name": "Democracy Now",
+      "quote": null
+    },
+    {
+      "href": null,
+      "name": "The Strategist",
+      "quote": null
+    },
+    {
+      "href": null,
+      "name": "Outside Business Journal",
+      "quote": null
+    },
+    {
+      "href": null,
+      "name": "Do Something",
+      "quote": null
+    },
+    {
+      "href": null,
+      "name": "Clean Eating",
+      "quote": null
+    }
+  ],
+  "process": {
+    "eyebrow": "About Kristy",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Keynotes and talks that turn climate doom into action",
+      "Workshops on environmental media and storytelling, in cities across the US",
+      "Content and partnerships at the intersection of media, culture and advocacy",
+      "Green career pathways through the Green Jobs Board"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Kristy Drutman, otherwise known as Browngirl Green: a speaker, consultant, media producer and environmental educator working at the intersections between media, diversity and environmentalism.",
+        "icon": "chat",
+        "title": "Media Host, Educator, Solutions-Builder"
+      },
+      {
+        "body": "Through speeches and media content, Kristy has educated hundreds of thousands of people across the globe about modern-day environmental issues — with humor, healing chats and educational tools for action.",
+        "icon": "globe",
+        "title": "Hundreds Of Thousands Reached"
+      },
+      {
+        "body": "As Co-Founder of the Green Jobs Board — a climate tech start-up bridging the equity and inclusion gap within the green economy — Kristy builds pathways for more diverse talent to find their climate space.",
+        "icon": "sparkles",
+        "title": "Co-Founder, Green Jobs Board"
+      }
+    ],
+    "text": "Kristy founded Browngirl Green to work where media, culture, storytelling and environmental advocacy meet. Her workshops center environmental media and storytelling, her talks make climate action feel possible, and her content reaches audiences far beyond the stage.",
+    "title": [
+      "The Voice Behind",
+      "Browngirl *Green.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Keynotes and talks for events, campuses and conferences — climate doom turned into humor, healing chats and educational tools for action, for audiences who are ready to do something.",
+      "icon": "chat",
+      "image": "generated/browngirl-green-gen-1.jpg",
+      "name": "Speaking & Keynotes"
+    },
+    {
+      "blurb": "Hands-on workshops centered around environmental media and storytelling, facilitated in cities across the United States — and online — for teams, schools and communities.",
+      "icon": "user-group",
+      "image": "generated/browngirl-green-gen-2.jpg",
+      "name": "Workshops"
+    },
+    {
+      "blurb": "The Browngirl Green platform itself: podcasts, videos and social content at the intersections between media, culture, storytelling and environmental advocacy.",
+      "icon": "camera",
+      "image": "generated/browngirl-green-gen-3.jpg",
+      "name": "Media & Content"
+    },
+    {
+      "blurb": "Partner with Kristy on campaigns and content — she works with creators, organizations and companies to produce intersectional environmental content that educates and motivates.",
+      "icon": "sparkles",
+      "image": "generated/browngirl-green-gen-4.jpg",
+      "name": "Brand Partnerships"
+    },
+    {
+      "blurb": "Consulting for companies and organizations on climate communications, digital media strategy and bringing more diverse talent into the environmental field.",
+      "icon": "globe",
+      "image": "generated/browngirl-green-gen-5.jpg",
+      "name": "Consulting"
+    },
+    {
+      "blurb": "Here looking for a green job? She gotchu. The Green Jobs Board — co-founded by Kristy — is where climate careers take shape: search climate jobs and find your climate space.",
+      "icon": "sun",
+      "image": "generated/browngirl-green-gen-7.jpg",
+      "name": "Green Jobs Board"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services & Talks",
+    "featuredLabel": "Book Kristy →",
+    "text": "Learn more about Kristy's services, talks and content — book her for an event, or partner with her.",
+    "title": "Book The Work."
+  },
+  "slug": "browngirl-green",
+  "social": {
+    "facebook": null,
+    "instagram": "https://instagram.com/browngirl_green"
+  },
+  "theme": {
+    "dark": "#1E3320",
+    "primary": "#26702B"
+  },
+  "town": "Los Angeles · New York City",
+  "trade": "Environmental speaker, educator & media producer — Browngirl Green",
+  "vibe": "bold"
+}
