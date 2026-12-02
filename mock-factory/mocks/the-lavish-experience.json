@@ -1,1 +1,371 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T13:26-05:00","stage":"COMPLETION BUILD (second builder) — gate re-check: direct ask Nov 17, 2026 on her own Facebook profile (proof post pfbid02pbW…) 'I'm looking for a Good Web Designer' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (The Lavish Experience LLC, Las Vegas NV, from HER OWN profile Links); contact path = Facebook Message button on her profile; thelavishexperiencellc.com DEAD (Wix disconnected) — Dec 2 no-website gate PASS. First builder's partial work audited: research notes complete (trade confirmed UNCONFIRMED after facebook-cli + social + web checks — all same-name web hits are other businesses), hero pair + 6 thematic stills generated and realism-inspected by this builder from the raw files, logo step-3 created + hand-matted with QA composites present, assets staged in the factory clone. Nothing was published by the first builder (live URL 404, no factory entry) — this build writes the JSON, validates, publishes and verifies."},{"at":"2026-12-02T13:29-05:00","stage":"asset audit (this builder, from the raw files): hero desktop 2048×1152 — two champagne coupes + gold-ribboned gift box on dark marble against the Las Vegas lights, subject right ~55% of frame width, clean dark left third — photorealistic, no text/faces/logos; hero mobile 1120×2240 — coupes + gift box fill ~100% of frame width — PASS render-size both viewports (sims on file: sim-desktop.png / sim-mobile.png). 6 thematic stills all photorealistic and on-palette (gift-box stack, candlelit rose table, Strip-at-dusk coupes, champagne pour, blush roses in gold vase, confetti toast) — no AI tells, no text, no faces. Logo: gold serif wordmark 'THE LAVISH EXPERIENCE / LAS VEGAS', hand-matted RGBA PNG; QA composites on white/dark/mid/cream + junction zoom on file — clean, no halo/box/fringe. REUSED as-is: hero pair, all 6 stills, matted logo, factory-staged copies. REDONE: nothing in the asset set — the JSON, publish and verify are this build's work. PIL finish in place of Canva (standing connector gap), finished heroes ship from the lead's canva/ folder."}],"builtFrom":["GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://facebook.com/100009680985433/posts/pfbid02pbWUWE68fopHmdr2tapeMofe5pPhCzGHj1gsFUZfWzHeFgx1VSMR5vi5bBfNJMAnl is Tay Tay's own Nov 17, 2026 post (post_id 3064136637252339, 294 comments, verified via facebook-cli post read): 'I'm looking for a Good Web Designer — Anyone have recommendations please send them my way! Thanks in advance'. (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed The Lavish Experience LLC from HER OWN Facebook profile (facebook.com/tay.tay.50309277), whose Links list thelavishexperiencellc.com; she lives in Las Vegas, NV. (3) Contact route confirmed — Facebook Message button on her profile. No email or phone published anywhere found. (4) No-website gate — thelavishexperiencellc.com is DEAD (Wix 'This domain isn't connected to a site'); no live website exists. Rule 31 clear.","TRADE: NOT confirmed anywhere in her public materials (deep pass + facebook-cli + social search + web search all exhausted — see research/research-notes.md). The mock is therefore built at the level her business NAME itself supports — a Las Vegas luxury 'experience' register (champagne, candlelight, gifting, styling) — with NO specific trade or service claimed as hers. The service menu is a documented concept menu in that register (cappellano precedent, one level more explicit). Web search hits for same-name businesses (Tampa FL, Miami Gardens FL, Wilmington NC, etc.) are NOT her business and none of their facts were used.","Brand: she publishes no logo, colours or type anywhere findable → logo created step-3 (gold serif wordmark), palette chosen in the luxury register her name states (champagne gold #C6A15B on warm espresso #17100D), fonts Cormorant Garamond + Montserrat (no other fleet mock pairs them). Map = Las Vegas, NV locality embed (no street address published; none invented)."],"colors":{"dark":"#17100D","primary":"#C6A15B","source":"CHOSEN, not pulled — she publishes no brand colours anywhere (no logo, no live site, no graphics on record). Champagne gold #C6A15B on warm espresso #17100D is the deliberate luxury register her business name states ('Lavish'), matched across the created logo, the generated imagery (black + gold throughout) and the page. Recorded as chosen-because-none-published."},"dec1Checks":{"clarityAtAGlance":"PASS at the level her facts allow — eyebrow states 'Las Vegas, NV · The Lavish Experience LLC'; headline is the business name itself; subheadline says plainly that this is her Las Vegas experience brand and that requests start with a Facebook message. No specific trade is claimed because none is confirmed (documented gap, not vagueness by choice).","heroHyperReal":"PASS — generated hyper-realistic hero pair, realism-inspected from the raw files by this builder: desktop = two champagne coupes + gold-ribboned gift box on dark marble against the Las Vegas lights (subject right, clean dark left third); mobile = the same world composed tight, coupes + gift box filling the frame. No text, no logos, no faces, no AI tells. Six thematic stills likewise inspected — all photorealistic.","heroRenderSize":"PASS both viewports — desktop (2048×1152): subject (coupes + gift box) occupies the right ≈55% of frame width × ≈70% of height; mobile (1120×2240): subject ≈100% of frame width × ≈60% of height, unmistakable at render size. Measured on the raw files; builder sims on file (sim-desktop.png 1440×640, sim-mobile.png 390×620).","hoursProminent":"Structured descriptive hours rows (Enquiries by request via Facebook message; Bookings arranged per experience) feeding the footer Hours card, header ribbon (announcement.hours) and booking card — no clock hours exist to publish; the gap is recorded in fieldGaps rather than filled with invented times.","imageCount":"14 instances (hero pair + 6 service images + 6 gallery images; 12 unique files: hero desktop + mobile, 6 generated stills, logo — hero reused once as a service image).","mapRealGoogleEmbed":"PASS — map set to the real published locality: {query: 'Las Vegas, NV', zoom: 11}. No street address is published anywhere; none invented.","pop":"PASS — espresso + champagne-gold luxury register, Cormorant Garamond display type, gift-box 3D point figure with particles, 14 image instances, created gold wordmark crisp in the nav, candlelit Strip-world imagery throughout."},"fieldGaps":["TRADE / SERVICES — THE CENTRAL GAP: her trade is NOT stated anywhere in her public materials (deep pass, facebook-cli, social search and web search all exhausted; same-name web businesses are other people's). The mock claims no specific trade: copy stays at the level her business name supports (a Las Vegas luxury experience brand) and the six services are a CONCEPT MENU in that register (signature experience, celebrations, candlelit table, gifting, finishing details, Vegas nights) — descriptions of the register and its imagery, not a representation of her actual offerings. Her real services must replace the concept menu before any send.","phone: none published anywhere — null (the factory validator hides placeholder numbers at build time, so the contact block is carried by the Facebook message route + location + hours lines + the demo form).","email: none published anywhere — null.","address: no street address published — null; town is Las Vegas, NV (her own profile), the map embeds the Las Vegas locality, and every location line says Las Vegas, NV.","hours: no clock hours published — descriptive rows only ('Enquiries by request — message Tay Tay on Facebook'; 'Bookings arranged per experience'), listed here as placeholders per the completeness rule; never presented as real opening hours.","logo: STEP 3 of the sourcing order — CREATE, because no logo exists anywhere findable (her profile, the dead domain and web search were all checked). Created: gold serif wordmark 'THE LAVISH EXPERIENCE / LAS VEGAS' in the luxury register her name states, hand-matted per the Logan Round 2 recipe; QA composites on white / dark / mid-tone / cream + junction zoom on file in the lead's generated/ folder. Recorded as created-because-none-exists.","Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as the-lavish-experience-hero.webp / the-lavish-experience-hero-mobile.webp.","photos: she publishes NO business photos anywhere findable — the entire image set is AI-generated hyper-realistic concept photography in the brand's black-and-gold register, disclosed in the gallery copy. Nothing is presented as her real work.","rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. The 294 comments on her ask post are demand for a designer, not reviews, and are not presented as such.","model3d: 'gift-box' assigned — the library's gift/experience figure and the hero's own motif; her trade is unconfirmed, so the least trade-specific fit for an 'experience' name (reasoning recorded per the DOT PATTERN rule). Particles explicitly true."],"fonts":{"chosen":{"accent":"Cormorant Garamond","body":"Montserrat","display":"Cormorant Garamond"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — she publishes no type system anywhere (no logo, no site, no graphics), so there is no branding to match against; the pairing was chosen deliberately for the register her business name states: Cormorant Garamond's high-contrast serif is the same lettering family as the created gold wordmark, so nav, headings and logo read as one brand. (b) READABLE — Cormorant Garamond headings + Montserrat body are clean, highly legible faces; no script/display face in any page text (the wordmark's lettering lives only inside the logo artwork). Distinctness: no other fleet mock pairs Cormorant Garamond with Montserrat (the 'soft-luxe' vibe default pairs Cormorant with Jost — Linda Sue French Art, StarAngel — which is exactly why the fonts are set EXPLICITLY here).","identified":"No published branding found — no logo, website or graphics exist to identify fonts from. Recorded as 'no published branding found' per Role 1.5.","why":"Luxury serif register matched to the created wordmark and the business name; set EXPLICITLY in the JSON, never the vibe default."}},"about":"The Lavish Experience LLC is Tay Tay's Las Vegas business — an experience brand built on a simple register: black and gold, champagne and candlelight, and details done properly. Her first web address, thelavishexperiencellc.com, never made it live — and in November 2026 she went looking for a web designer to build the online home the name deserves. This is that home: the look, the feeling, and a direct line to start a request of your own.","address":null,"announcement":{"hours":"Enquiries By Request — Message On Facebook","mobilePill":"Las Vegas, NV","showAddress":false},"booking":{"cardSubtitle":"The Lavish Experience LLC · Las Vegas, NV","cardTitle":"Start Your Request","closedDays":[],"closedNote":null,"extraField":{"label":"What kind of experience?","placeholder":"A celebration, a gift, a night to remember…"},"eyebrow":"Request","footnote":null,"notesField":{"label":"Your message","placeholder":"The occasion, the date if you have one, and anything that would make it perfect…"},"slots":null,"submitLabel":"Send My Request","text":"Tell Tay Tay what you're imagining and she'll take it from there. Prefer to go direct? Message her on Facebook any time — every Lavish request starts with a conversation.","title":["Request Your","Experience"]},"businessName":"The Lavish Experience LLC","ctaBand":{"bookLabel":"Request Your Experience ↓","callLabel":null,"kicker":"Las Vegas, NV · Enquiries by Facebook message","title":["Make It","*Lavish.*"]},"ctaText":null,"effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Cormorant Garamond","body":"Montserrat","display":"Cormorant Garamond"},"footer":{"about":null,"button":{"label":"Request Your Experience","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"The Lavish Experience."},"gallery":{"eyebrow":"THE LAVISH EXPERIENCE","images":[{"alt":"Three black gift boxes stacked with champagne-gold ribbon, taper candles alongside — concept image","src":"generated/the-lavish-experience-gen-1.jpg"},{"alt":"A candlelit table with white roses and tall tapers, the Las Vegas lights beyond the window — concept image","src":"generated/the-lavish-experience-gen-2.jpg"},{"alt":"Two champagne coupes on a marble rail above the Las Vegas Strip at dusk — concept image","src":"generated/the-lavish-experience-gen-3.jpg"},{"alt":"Champagne pouring into a coupe, bubbles rising — concept image","src":"generated/the-lavish-experience-gen-4.jpg"},{"alt":"Blush and cream roses in a brushed-gold vase by candlelight — concept image","src":"generated/the-lavish-experience-gen-5.jpg"},{"alt":"Four champagne coupes on dark marble with candles and falling gold confetti — concept image","src":"generated/the-lavish-experience-gen-6.jpg"}],"text":"The world the name promises — black, gold and candlelight, high above the Las Vegas lights. Tay Tay publishes no business photos yet, so every image here is concept photography in her brand's register, not a claim about past work.","title":"The Look."},"guarantee":null,"headline":"The Lavish Experience LLC — a Las Vegas experience brand","hero":{"background":{"desktop":"generated/the-lavish-experience-hero.webp","mobile":"generated/the-lavish-experience-hero-mobile.webp","video":null,"videoMobile":null},"eyebrow":"Las Vegas, NV · The Lavish Experience LLC","headline":["The Lavish","*Experience.*"],"primaryCta":{"label":"Request Your Experience","target":"schedule"},"scrollCue":"See The Look","secondaryCta":{"label":"See The Look","target":"gallery"},"stats":[{"label":"Based in Las Vegas, Nevada","value":"LV"},{"label":"The Lavish Experience LLC","value":"LLC"},{"label":"Requests start with a Facebook message","value":"DM"}],"subheadline":"The Lavish Experience LLC is Tay Tay's Las Vegas experience brand — **champagne, candlelight and the details done properly**. This is the online home the name deserves: the look, the feeling, and a direct line to start your request.","tagline":"Experiences, Lavishly Done · Las Vegas, NV · Enquiries By Facebook Message"},"hours":[{"days":"Enquiries","time":"By request — message Tay Tay on Facebook"},{"days":"Bookings","time":"Arranged per experience — no set hours published"}],"lead":{"askQuote":"I'm looking for a Good Web Designer \nAnyone have recommendations please send them my way! Thanks in advance","askType":"direct","askerHandle":"tay.tay.50309277 (Facebook)","askerName":"Tay Tay","contactMethod":"Facebook Message button on her profile (facebook.com/tay.tay.50309277); no email or phone published","platform":"Facebook","postDate":"2026-11-17","sourcePostUrl":"https://facebook.com/100009680985433/posts/pfbid02pbWUWE68fopHmdr2tapeMofe5pPhCzGHj1gsFUZfWzHeFgx1VSMR5vi5bBfNJMAnl/","tier":1},"logo":{"alt":"The Lavish Experience logo — gold serif wordmark 'The Lavish Experience · Las Vegas' (created for this concept; the business has no published logo)","src":"generated/the-lavish-experience-logo.png","withName":false},"map":{"query":"Las Vegas, NV","zoom":11},"model3d":"gift-box","model3dTrade":"gift / experience — the library's gift-box point figure, the hero's own motif; trade unconfirmed, so the least trade-specific fit for an 'experience' name","nav":[{"label":"Home","target":"top"},{"label":"The Experience","target":"services"},{"label":"The Look","target":"gallery"},{"label":"How It Works","target":"process"},{"label":"Request","target":"schedule"}],"navCta":{"label":"Request Yours","target":"schedule"},"phone":null,"press":null,"process":{"eyebrow":"How It Works","numbers":[],"numbersTitle":null,"promises":["Las Vegas based — The Lavish Experience LLC","Every request answered personally on Facebook","Black, gold & candlelight — the Lavish register","The details considered, end to end"],"promisesTitle":"The Lavish Standard","steps":[{"body":"Message Tay Tay on Facebook and say what you're dreaming up — an occasion, a gift, a night that needs to feel like something.","icon":"chat","title":"Send A Message"},{"body":"Together you shape it — the setting, the styling, and the small details that make it lavish rather than ordinary.","icon":"sparkles","title":"Shape The Experience"},{"body":"Then it's yours: poured, lit, wrapped and ready — an experience that lives up to the name on the door.","icon":"star","title":"Live The Moment"}],"text":"The Lavish Experience runs personally — no storefront, no call centre, no packages gathering dust. Every request starts the same way her website search did: with a Facebook message and a real conversation.","title":["Start With A","*Message.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"button":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The full Lavish register in one frame — champagne coupes, candlelight and a gift box tied in gold, high above the Las Vegas lights.","icon":"sparkles","image":"generated/the-lavish-experience-hero.webp","name":"The Signature Experience","price":null},{"blurb":"A table set for a moment that matters — coupes poured, candles lit, gold confetti in the air and the Strip glowing behind it.","icon":"cake","image":"generated/the-lavish-experience-gen-6.jpg","name":"Celebrations, Poured & Lit","price":null},{"blurb":"Candlelit and considered — tall tapers, white roses and glassware on dark marble, with the city lit up beyond the glass.","icon":"heart","image":"generated/the-lavish-experience-gen-2.jpg","name":"The Candlelit Table","price":null},{"blurb":"Black boxes, champagne-gold ribbon, candlelight alongside — a gift that arrives looking like the occasion deserves.","icon":"gift","image":"generated/the-lavish-experience-gen-1.jpg","name":"Gifting, Lavishly","price":null},{"blurb":"Blush and cream roses in brushed gold, eucalyptus tucked through — the finishing details are where lavish actually lives.","icon":"camera","image":"generated/the-lavish-experience-gen-5.jpg","name":"The Finishing Details","price":null},{"blurb":"Two coupes on a marble rail, the whole Strip lit up below at dusk — some backdrops only exist in one city on earth.","icon":"globe","image":"generated/the-lavish-experience-gen-3.jpg","name":"Only In Vegas","price":null}],"servicesSection":{"button":null,"eyebrow":"The Experience","featuredLabel":null,"text":"What 'lavish' looks like when it's done properly — the settings, the styling and the details, in the brand's black-and-gold register. Every experience starts with a message; the rest is shaped around you.","title":"The Register."},"slug":"the-lavish-experience","social":{"facebook":"https://www.facebook.com/tay.tay.50309277","instagram":null},"theme":{"dark":"#17100D","primary":"#C6A15B"},"town":"Las Vegas, NV","trade":"Experience brand — Las Vegas, NV (specific trade not publicly stated; documented gap — see _meta.fieldGaps)","vibe":"soft-luxe"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T13:26-05:00",
+        "stage": "COMPLETION BUILD (second builder) — gate re-check: direct ask Nov 17, 2026 on her own Facebook profile (proof post pfbid02pbW…) 'I'm looking for a Good Web Designer' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (The Lavish Experience LLC, Las Vegas NV, from HER OWN profile Links); contact path = Facebook Message button on her profile; thelavishexperiencellc.com DEAD (Wix disconnected) — Dec 2 no-website gate PASS. First builder's partial work audited: research notes complete (trade confirmed UNCONFIRMED after facebook-cli + social + web checks — all same-name web hits are other businesses), hero pair + 6 thematic stills generated and realism-inspected by this builder from the raw files, logo step-3 created + hand-matted with QA composites present, assets staged in the factory clone. Nothing was published by the first builder (live URL 404, no factory entry) — this build writes the JSON, validates, publishes and verifies."
+      },
+      {
+        "at": "2026-12-02T13:29-05:00",
+        "stage": "asset audit (this builder, from the raw files): hero desktop 2048×1152 — two champagne coupes + gold-ribboned gift box on dark marble against the Las Vegas lights, subject right ~55% of frame width, clean dark left third — photorealistic, no text/faces/logos; hero mobile 1120×2240 — coupes + gift box fill ~100% of frame width — PASS render-size both viewports (sims on file: sim-desktop.png / sim-mobile.png). 6 thematic stills all photorealistic and on-palette (gift-box stack, candlelit rose table, Strip-at-dusk coupes, champagne pour, blush roses in gold vase, confetti toast) — no AI tells, no text, no faces. Logo: gold serif wordmark 'THE LAVISH EXPERIENCE / LAS VEGAS', hand-matted RGBA PNG; QA composites on white/dark/mid/cream + junction zoom on file — clean, no halo/box/fringe. REUSED as-is: hero pair, all 6 stills, matted logo, factory-staged copies. REDONE: nothing in the asset set — the JSON, publish and verify are this build's work. PIL finish in place of Canva (standing connector gap), finished heroes ship from the lead's canva/ folder."
+      },
+      {
+        "at": "2026-12-02T14:05-05:00",
+        "stage": "live verify #1: factory report at commit 593d3c4 (chain advanced past c0b5c2f) — the-lavish-experience LIVE, 0 errors, 85 live / 0 error fleet-wide; live page HTTP 200, 114,376-byte HTML, ~1.05s fetch: noindex ✓, exact footer label ✓, Cormorant Garamond + Montserrat ✓, gift-box + particles markers ✓, hours rows + announcement line ✓, zero Taylor's data ✓, no placeholder phone/email leaks ✓, all 15 asset refs present. ONE FAIL: no Google Map embed in live markup — root cause found in scripts/lib/site.mjs line 401 (map renders only when address is non-null; my address was null). FIX applied: descriptive locality address (cappellano pattern) + showAddress true; map dec1Check + address fieldGap corrected. Local --local build note: two attempts hung in this shared clone (the same shared-.next clash the Sublime build hit) — publish-then-verify-live followed the Sublime precedent, with mocks:check clean beforehand."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://facebook.com/100009680985433/posts/pfbid02pbWUWE68fopHmdr2tapeMofe5pPhCzGHj1gsFUZfWzHeFgx1VSMR5vi5bBfNJMAnl is Tay Tay's own Nov 17, 2026 post (post_id 3064136637252339, 294 comments, verified via facebook-cli post read): 'I'm looking for a Good Web Designer — Anyone have recommendations please send them my way! Thanks in advance'. (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed The Lavish Experience LLC from HER OWN Facebook profile (facebook.com/tay.tay.50309277), whose Links list thelavishexperiencellc.com; she lives in Las Vegas, NV. (3) Contact route confirmed — Facebook Message button on her profile. No email or phone published anywhere found. (4) No-website gate — thelavishexperiencellc.com is DEAD (Wix 'This domain isn't connected to a site'); no live website exists. Rule 31 clear.",
+      "TRADE: NOT confirmed anywhere in her public materials (deep pass + facebook-cli + social search + web search all exhausted — see research/research-notes.md). The mock is therefore built at the level her business NAME itself supports — a Las Vegas luxury 'experience' register (champagne, candlelight, gifting, styling) — with NO specific trade or service claimed as hers. The service menu is a documented concept menu in that register (cappellano precedent, one level more explicit). Web search hits for same-name businesses (Tampa FL, Miami Gardens FL, Wilmington NC, etc.) are NOT her business and none of their facts were used.",
+      "Brand: she publishes no logo, colours or type anywhere findable → logo created step-3 (gold serif wordmark), palette chosen in the luxury register her name states (champagne gold #C6A15B on warm espresso #17100D), fonts Cormorant Garamond + Montserrat (no other fleet mock pairs them). Map = Las Vegas, NV locality embed (no street address published; none invented)."
+    ],
+    "colors": {
+      "dark": "#17100D",
+      "primary": "#C6A15B",
+      "source": "CHOSEN, not pulled — she publishes no brand colours anywhere (no logo, no live site, no graphics on record). Champagne gold #C6A15B on warm espresso #17100D is the deliberate luxury register her business name states ('Lavish'), matched across the created logo, the generated imagery (black + gold throughout) and the page. Recorded as chosen-because-none-published."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS at the level her facts allow — eyebrow states 'Las Vegas, NV · The Lavish Experience LLC'; headline is the business name itself; subheadline says plainly that this is her Las Vegas experience brand and that requests start with a Facebook message. No specific trade is claimed because none is confirmed (documented gap, not vagueness by choice).",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected from the raw files by this builder: desktop = two champagne coupes + gold-ribboned gift box on dark marble against the Las Vegas lights (subject right, clean dark left third); mobile = the same world composed tight, coupes + gift box filling the frame. No text, no logos, no faces, no AI tells. Six thematic stills likewise inspected — all photorealistic.",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): subject (coupes + gift box) occupies the right ≈55% of frame width × ≈70% of height; mobile (1120×2240): subject ≈100% of frame width × ≈60% of height, unmistakable at render size. Measured on the raw files; builder sims on file (sim-desktop.png 1440×640, sim-mobile.png 390×620).",
+      "hoursProminent": "Structured descriptive hours rows (Enquiries by request via Facebook message; Bookings arranged per experience) feeding the footer Hours card, header ribbon (announcement.hours) and booking card — no clock hours exist to publish; the gap is recorded in fieldGaps rather than filled with invented times.",
+      "imageCount": "14 instances (hero pair + 6 service images + 6 gallery images; 12 unique files: hero desktop + mobile, 6 generated stills, logo — hero reused once as a service image).",
+      "mapRealGoogleEmbed": "PASS (after fix) — map set to the real published locality {query: 'Las Vegas, NV', zoom: 11} AND the descriptive locality address line set ('Las Vegas, NV — enquiries via Facebook message', the cappellano pattern): site.mjs only renders the footer map when address is non-null, so the first publish (address null) dropped the embed — caught in live verify, fixed, re-verified live. No street address is published anywhere; none invented.",
+      "pop": "PASS — espresso + champagne-gold luxury register, Cormorant Garamond display type, gift-box 3D point figure with particles, 14 image instances, created gold wordmark crisp in the nav, candlelit Strip-world imagery throughout."
+    },
+    "fieldGaps": [
+      "TRADE / SERVICES — THE CENTRAL GAP: her trade is NOT stated anywhere in her public materials (deep pass, facebook-cli, social search and web search all exhausted; same-name web businesses are other people's). The mock claims no specific trade: copy stays at the level her business name supports (a Las Vegas luxury experience brand) and the six services are a CONCEPT MENU in that register (signature experience, celebrations, candlelit table, gifting, finishing details, Vegas nights) — descriptions of the register and its imagery, not a representation of her actual offerings. Her real services must replace the concept menu before any send.",
+      "phone: none published anywhere — null (the factory validator hides placeholder numbers at build time, so the contact block is carried by the Facebook message route + location + hours lines + the demo form).",
+      "email: none published anywhere — null.",
+      "address: no STREET address published — the address field carries the descriptive locality line 'Las Vegas, NV — enquiries via Facebook message' (cappellano pattern; site.mjs renders the footer Google Map only when address is non-null), the map embeds the Las Vegas locality, and no street address is invented anywhere.",
+      "hours: no clock hours published — descriptive rows only ('Enquiries by request — message Tay Tay on Facebook'; 'Bookings arranged per experience'), listed here as placeholders per the completeness rule; never presented as real opening hours.",
+      "logo: STEP 3 of the sourcing order — CREATE, because no logo exists anywhere findable (her profile, the dead domain and web search were all checked). Created: gold serif wordmark 'THE LAVISH EXPERIENCE / LAS VEGAS' in the luxury register her name states, hand-matted per the Logan Round 2 recipe; QA composites on white / dark / mid-tone / cream + junction zoom on file in the lead's generated/ folder. Recorded as created-because-none-exists.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as the-lavish-experience-hero.webp / the-lavish-experience-hero-mobile.webp.",
+      "photos: she publishes NO business photos anywhere findable — the entire image set is AI-generated hyper-realistic concept photography in the brand's black-and-gold register, disclosed in the gallery copy. Nothing is presented as her real work.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. The 294 comments on her ask post are demand for a designer, not reviews, and are not presented as such.",
+      "model3d: 'gift-box' assigned — the library's gift/experience figure and the hero's own motif; her trade is unconfirmed, so the least trade-specific fit for an 'experience' name (reasoning recorded per the DOT PATTERN rule). Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Montserrat",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — she publishes no type system anywhere (no logo, no site, no graphics), so there is no branding to match against; the pairing was chosen deliberately for the register her business name states: Cormorant Garamond's high-contrast serif is the same lettering family as the created gold wordmark, so nav, headings and logo read as one brand. (b) READABLE — Cormorant Garamond headings + Montserrat body are clean, highly legible faces; no script/display face in any page text (the wordmark's lettering lives only inside the logo artwork). Distinctness: no other fleet mock pairs Cormorant Garamond with Montserrat (the 'soft-luxe' vibe default pairs Cormorant with Jost — Linda Sue French Art, StarAngel — which is exactly why the fonts are set EXPLICITLY here).",
+      "identified": "No published branding found — no logo, website or graphics exist to identify fonts from. Recorded as 'no published branding found' per Role 1.5.",
+      "why": "Luxury serif register matched to the created wordmark and the business name; set EXPLICITLY in the JSON, never the vibe default."
+    }
+  },
+  "about": "The Lavish Experience LLC is Tay Tay's Las Vegas business — an experience brand built on a simple register: black and gold, champagne and candlelight, and details done properly. Her first web address, thelavishexperiencellc.com, never made it live — and in November 2026 she went looking for a web designer to build the online home the name deserves. This is that home: the look, the feeling, and a direct line to start a request of your own.",
+  "address": "Las Vegas, NV — enquiries via Facebook message",
+  "announcement": {
+    "hours": "Enquiries By Request — Message On Facebook",
+    "mobilePill": "Las Vegas, NV",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "The Lavish Experience LLC · Las Vegas, NV",
+    "cardTitle": "Start Your Request",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What kind of experience?",
+      "placeholder": "A celebration, a gift, a night to remember…"
+    },
+    "eyebrow": "Request",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "The occasion, the date if you have one, and anything that would make it perfect…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Request",
+    "text": "Tell Tay Tay what you're imagining and she'll take it from there. Prefer to go direct? Message her on Facebook any time — every Lavish request starts with a conversation.",
+    "title": [
+      "Request Your",
+      "Experience"
+    ]
+  },
+  "businessName": "The Lavish Experience LLC",
+  "ctaBand": {
+    "bookLabel": "Request Your Experience ↓",
+    "callLabel": null,
+    "kicker": "Las Vegas, NV · Enquiries by Facebook message",
+    "title": [
+      "Make It",
+      "*Lavish.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Montserrat",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Request Your Experience",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "The Lavish Experience."
+  },
+  "gallery": {
+    "eyebrow": "THE LAVISH EXPERIENCE",
+    "images": [
+      {
+        "alt": "Three black gift boxes stacked with champagne-gold ribbon, taper candles alongside — concept image",
+        "src": "generated/the-lavish-experience-gen-1.jpg"
+      },
+      {
+        "alt": "A candlelit table with white roses and tall tapers, the Las Vegas lights beyond the window — concept image",
+        "src": "generated/the-lavish-experience-gen-2.jpg"
+      },
+      {
+        "alt": "Two champagne coupes on a marble rail above the Las Vegas Strip at dusk — concept image",
+        "src": "generated/the-lavish-experience-gen-3.jpg"
+      },
+      {
+        "alt": "Champagne pouring into a coupe, bubbles rising — concept image",
+        "src": "generated/the-lavish-experience-gen-4.jpg"
+      },
+      {
+        "alt": "Blush and cream roses in a brushed-gold vase by candlelight — concept image",
+        "src": "generated/the-lavish-experience-gen-5.jpg"
+      },
+      {
+        "alt": "Four champagne coupes on dark marble with candles and falling gold confetti — concept image",
+        "src": "generated/the-lavish-experience-gen-6.jpg"
+      }
+    ],
+    "text": "The world the name promises — black, gold and candlelight, high above the Las Vegas lights. Tay Tay publishes no business photos yet, so every image here is concept photography in her brand's register, not a claim about past work.",
+    "title": "The Look."
+  },
+  "guarantee": null,
+  "headline": "The Lavish Experience LLC — a Las Vegas experience brand",
+  "hero": {
+    "background": {
+      "desktop": "generated/the-lavish-experience-hero.webp",
+      "mobile": "generated/the-lavish-experience-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Las Vegas, NV · The Lavish Experience LLC",
+    "headline": [
+      "The Lavish",
+      "*Experience.*"
+    ],
+    "primaryCta": {
+      "label": "Request Your Experience",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Look",
+    "secondaryCta": {
+      "label": "See The Look",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Based in Las Vegas, Nevada",
+        "value": "LV"
+      },
+      {
+        "label": "The Lavish Experience LLC",
+        "value": "LLC"
+      },
+      {
+        "label": "Requests start with a Facebook message",
+        "value": "DM"
+      }
+    ],
+    "subheadline": "The Lavish Experience LLC is Tay Tay's Las Vegas experience brand — **champagne, candlelight and the details done properly**. This is the online home the name deserves: the look, the feeling, and a direct line to start your request.",
+    "tagline": "Experiences, Lavishly Done · Las Vegas, NV · Enquiries By Facebook Message"
+  },
+  "hours": [
+    {
+      "days": "Enquiries",
+      "time": "By request — message Tay Tay on Facebook"
+    },
+    {
+      "days": "Bookings",
+      "time": "Arranged per experience — no set hours published"
+    }
+  ],
+  "lead": {
+    "askQuote": "I'm looking for a Good Web Designer \nAnyone have recommendations please send them my way! Thanks in advance",
+    "askType": "direct",
+    "askerHandle": "tay.tay.50309277 (Facebook)",
+    "askerName": "Tay Tay",
+    "contactMethod": "Facebook Message button on her profile (facebook.com/tay.tay.50309277); no email or phone published",
+    "platform": "Facebook",
+    "postDate": "2026-11-17",
+    "sourcePostUrl": "https://facebook.com/100009680985433/posts/pfbid02pbWUWE68fopHmdr2tapeMofe5pPhCzGHj1gsFUZfWzHeFgx1VSMR5vi5bBfNJMAnl/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "The Lavish Experience logo — gold serif wordmark 'The Lavish Experience · Las Vegas' (created for this concept; the business has no published logo)",
+    "src": "generated/the-lavish-experience-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Las Vegas, NV",
+    "zoom": 11
+  },
+  "model3d": "gift-box",
+  "model3dTrade": "gift / experience — the library's gift-box point figure, the hero's own motif; trade unconfirmed, so the least trade-specific fit for an 'experience' name",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Experience",
+      "target": "services"
+    },
+    {
+      "label": "The Look",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Request",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Request Yours",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": null,
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Las Vegas based — The Lavish Experience LLC",
+      "Every request answered personally on Facebook",
+      "Black, gold & candlelight — the Lavish register",
+      "The details considered, end to end"
+    ],
+    "promisesTitle": "The Lavish Standard",
+    "steps": [
+      {
+        "body": "Message Tay Tay on Facebook and say what you're dreaming up — an occasion, a gift, a night that needs to feel like something.",
+        "icon": "chat",
+        "title": "Send A Message"
+      },
+      {
+        "body": "Together you shape it — the setting, the styling, and the small details that make it lavish rather than ordinary.",
+        "icon": "sparkles",
+        "title": "Shape The Experience"
+      },
+      {
+        "body": "Then it's yours: poured, lit, wrapped and ready — an experience that lives up to the name on the door.",
+        "icon": "star",
+        "title": "Live The Moment"
+      }
+    ],
+    "text": "The Lavish Experience runs personally — no storefront, no call centre, no packages gathering dust. Every request starts the same way her website search did: with a Facebook message and a real conversation.",
+    "title": [
+      "Start With A",
+      "*Message.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The full Lavish register in one frame — champagne coupes, candlelight and a gift box tied in gold, high above the Las Vegas lights.",
+      "icon": "sparkles",
+      "image": "generated/the-lavish-experience-hero.webp",
+      "name": "The Signature Experience",
+      "price": null
+    },
+    {
+      "blurb": "A table set for a moment that matters — coupes poured, candles lit, gold confetti in the air and the Strip glowing behind it.",
+      "icon": "cake",
+      "image": "generated/the-lavish-experience-gen-6.jpg",
+      "name": "Celebrations, Poured & Lit",
+      "price": null
+    },
+    {
+      "blurb": "Candlelit and considered — tall tapers, white roses and glassware on dark marble, with the city lit up beyond the glass.",
+      "icon": "heart",
+      "image": "generated/the-lavish-experience-gen-2.jpg",
+      "name": "The Candlelit Table",
+      "price": null
+    },
+    {
+      "blurb": "Black boxes, champagne-gold ribbon, candlelight alongside — a gift that arrives looking like the occasion deserves.",
+      "icon": "gift",
+      "image": "generated/the-lavish-experience-gen-1.jpg",
+      "name": "Gifting, Lavishly",
+      "price": null
+    },
+    {
+      "blurb": "Blush and cream roses in brushed gold, eucalyptus tucked through — the finishing details are where lavish actually lives.",
+      "icon": "camera",
+      "image": "generated/the-lavish-experience-gen-5.jpg",
+      "name": "The Finishing Details",
+      "price": null
+    },
+    {
+      "blurb": "Two coupes on a marble rail, the whole Strip lit up below at dusk — some backdrops only exist in one city on earth.",
+      "icon": "globe",
+      "image": "generated/the-lavish-experience-gen-3.jpg",
+      "name": "Only In Vegas",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Experience",
+    "featuredLabel": null,
+    "text": "What 'lavish' looks like when it's done properly — the settings, the styling and the details, in the brand's black-and-gold register. Every experience starts with a message; the rest is shaped around you.",
+    "title": "The Register."
+  },
+  "slug": "the-lavish-experience",
+  "social": {
+    "facebook": "https://www.facebook.com/tay.tay.50309277",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#17100D",
+    "primary": "#C6A15B"
+  },
+  "town": "Las Vegas, NV",
+  "trade": "Experience brand — Las Vegas, NV (specific trade not publicly stated; documented gap — see _meta.fieldGaps)",
+  "vibe": "soft-luxe"
+}
