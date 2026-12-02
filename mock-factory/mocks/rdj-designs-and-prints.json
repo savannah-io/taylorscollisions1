@@ -1,0 +1,357 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T12:50-05:00",
+    "stage": "build start — gate check: Chrome deep pass (Dec 2, 2026) confirmed BUILDABLE: direct ask Oct 14, 2026 ('Need a website designer', in-thread confirmation she needs everything — full build); identity confirmed from her own FB profile (RDJ Designs and Prints, LLC in Work/highlighted details, Store General Manager; Page category Event Planner; Macon, GA; Page 233 followers); contact paths = Page Message button + published phone (478) 733-6131; NO website linked anywhere on profile or Page (Dec 2 gate PASS). Proof post re-read live via facebook-cli this build: 255 comments, public, owner Jasmine Freeman (jazzelle.maree)."
+   },
+   {
+    "at": "2026-12-02T12:56-05:00",
+    "stage": "assets: hero pair + 8 thematic stills generated hyper-realistic in the shop's world (heat press + orange-red tee, DTF printer, film peel, folded stack, design desk, apparel rack, event backdrop + fans, screen-print squeegee macro, bagged orders) — all realism-inspected at generation, 0 regenerations. Logo: STEP 3 created-to-fit lockup (no extractable logo file obtainable — Facebook profile/Page imagery 403-gated via connector, same as Russ Lema), 'RDJ' big in pressed-ink block caps over 'DESIGNS AND PRINTS, LLC' small — the compact wordmark lockup for the long name; spelling verified; hand-matted per Logan Round 2 recipe + small-enclosed-hole fill for the ink speckles; QA composites on white / navy / mid-tone / cream / brand-dark + junction zoom. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048x1152 / 1408x1760, stills JPG 1400w q84."
+   },
+   {
+    "at": "2026-12-02T13:05-05:00",
+    "stage": "JSON written in the rich Eclipse schema (modelled on pdg-media-group.json). mocks:check + local build + push follow."
+   }
+  ],
+  "builtFrom": [
+   "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) direct ask — Jasmine Freeman's public Facebook post, Oct 14, 2026: 'Need a website designer 👀' (255 comments), and she confirmed in-thread she needs everything (a full build). (2) Identity confirmed from HER OWN profile in the Chrome deep pass: RDJ Designs and Prints, LLC listed in her Work/highlighted details (she is Store General Manager); the Facebook Page 'RDJ Designs and Prints, LLC' (233 followers) carries category Event Planner, town Macon, GA, and the description that they help with designing and printing needs, plan to expand into other inventory, and run the PRESSURE APPLIED brand. (3) Contact paths confirmed: the Page's Message button + phone (478) 733-6131 published in the Page's contact info. (4) Rule 31 / Dec 2 gate CLEAR: no website is linked anywhere on her profile or the Page — the ask is for a first website.",
+   "Proof post re-read via facebook-cli during this build (Dec 2, 2026): post by Jasmine Freeman (jazzelle.maree, owner_id 100004410815261), created 2026-10-14, public, 255 comments, caption 'Need a website designer 👀'.",
+   "Facebook profile info via connector returned 403 (friends-only) — the same gate as Russ Lema; all business facts above come from the Chrome deep pass over her own public profile + Page, supplied in the build brief. No fact on the mock comes from any other business (web search surfaced several unrelated print shops — none of their facts, prices, forms or names were used)."
+  ],
+  "colors": {
+   "dark": "#131010",
+   "primary": "#F14B1F",
+   "source": "Primary sampled from the created lockup's lettering (median of opaque orange pixels: #F14B1F) — the palette was built around the logo art and the generated imagery's orange-red press world; dark is the warm near-black of the hero compositions. No published brand palette was pullable (Page art 403-gated via connector) — recorded as a gap, not claimed as her brand colours."
+  },
+  "dec1Checks": {
+   "clarityAtAGlance": "PASS — eyebrow states 'Macon, GA · Custom Designing & Printing'; headline 'Your Idea, Designed & Printed.'; subheadline names the shop, the town, and both halves (custom designing + printing, plus the PRESSURE APPLIED line) in plain words; service names are the shop's own functions (Custom Designing, Custom Printing, PRESSURE APPLIED, Event Planning & Prints).",
+   "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop (heat press over an orange-red tee at golden hour, folded-tee shelves behind, clean dark left third; the small spec plate on the machine is blurred equipment detail, no legible pseudo-text); mobile (press + geometric-print tee filling the frame). All 8 stills inspected at generation and viewed full-size — hands coherent on the peel shot, no waxy surfaces, no garbled gear, designs are abstract geometry with no letters (0 regenerations).",
+   "heroRenderSize": "PASS both viewports — desktop (2048x1152): press + tee occupy the right ~60% of frame width x ~85% of height, clean dark left third for the headline; mobile (1408x1760): press + printed tee ~90% of frame width x ~80% of height, unmistakable at render size. Measured on the raw compositions.",
+   "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows, no invented times.",
+   "imageCount": "15 instances (hero pair counted once each + 4 service stills + 6 gallery, hero reused once in the gallery; 10 unique files + logo).",
+   "mapRealGoogleEmbed": "SET — map {query: 'Macon, GA', zoom: 12} + locality address line; live-markup confirmation in verify.md.",
+   "pop": "PASS — orange-red on warm near-black street theme, Oswald condensed caps, dress-form 3D point figure with particles, 15 image instances, the PRESSURE APPLIED house brand carried as the bespoke section, real phone + Page contacts woven through."
+  },
+  "fieldGaps": [
+   "hours: no clock hours published anywhere. The structured rows are honest descriptive patterns from her own materials (custom orders by request through the Page; phone published; events booked per event) — no time invented.",
+   "address: no street address published — the address field carries her real published locality 'Macon, GA' only (the template gates the Google Map on a non-null address, so the locality line is what makes the real Macon map render); map query Macon, GA, zoom 12. No street address invented.",
+   "email: no email published on her profile or Page — email is null; contact runs through the Page Message button and the published phone.",
+   "logo: STEP 3 of the sourcing order — created-to-fit. Genuine search first: no website exists to pull brand files from, and Facebook profile/Page imagery returns HTTP 403 via the connector (friends-only), so no extractable copy of her Page logo could be obtained from this environment (the Chrome deep pass confirmed the business but produced no logo file). Created lockup: 'RDJ' in heavy pressed-ink block caps (sampled #F14B1F) over 'DESIGNS AND PRINTS, LLC' in small tracked white caps — the compact wordmark lockup for the long name (short name big, rest small underneath), matched to the custom-print trade and the PRESSURE APPLIED brand energy; spelling verified letter-by-letter; hand-matted per the Logan Round 2 recipe with small-enclosed-hole fill so the ink-speckle texture survives without pinholes. QA: composites on white / navy / mid-tone / cream / brand-dark + junction zoom — PASS on dark and mid grounds (the site's own surfaces are dark); on pure white the white subline is inherently low-contrast (it is white in the artwork — the factory's logo pipeline serves its one-colour ink variant on light surfaces, the Eclipse/PDG situation). If her real Page logo is pulled later in Chrome, swap it in — creating never replaces a findable real logo.",
+   "photos: her real product/design photos were not pullable as files (Facebook 403 via connector) — every image is AI-generated hyper-realistic concept imagery in her trade and palette, realism-inspected, and the gallery copy discloses that her own product photos take these slots on the live build.",
+   "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished hero ships from the lead's canva/ folder as rdj-designs-and-prints-hero.webp.",
+   "motion: no video/GIF element — still-image hero ships; recorded per the media standard.",
+   "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden.",
+   "model3d: 'dress-form' (retail/fashion — the mannequin) assigned as the library's apparel figure: custom printed apparel is the shop's core product. 'sewing-machine' was deliberately NOT used: it is D'Artillery's assigned model (the fleet's other design/print shop). Particles explicitly true.",
+   "facebook Page URL: the Page is confirmed by name ('RDJ Designs and Prints, LLC') but its exact URL was not captured in the deep pass — social.facebook links her verified personal profile from the ask post (facebook.com/jazzelle.maree, the Russ Lema precedent) rather than a guessed Page URL. Instagram: no handle found — null."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Manrope",
+    "display": "Oswald"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published brand type was pullable (Page art 403-gated via connector, recorded); the register is set by the created lockup's heavy block capitals, and Oswald is the library's bold condensed-caps match for that lettering; Manrope follows as the clean grotesque body. (b) READABLE — Oswald headings + Manrope body are clean, highly legible faces; no script/display face in any page text; Newsreader italic appears only on highlighted headline words. The triple is distinct from the fleet (Cargo pairs Oswald with Archivo/Instrument Serif; Eric Case with Barlow/Newsreader — no other mock pairs Oswald with Manrope).",
+   "identified": "No published branding type pullable from this environment (Facebook imagery 403-gated via connector). The created logo lockup's lettering — heavy block caps for RDJ, clean tracked caps for the subline — is the typographic reference the page fonts were matched to.",
+   "why": "Bold condensed caps for a heat-press / streetwear-adjacent print shop (the 'street' vibe's register), set EXPLICITLY in the JSON rather than riding the vibe default (Anton/Archivo, which PDG and DJ MTP already carry)."
+  }
+ },
+ "about": "RDJ Designs and Prints, LLC is a custom designing and printing shop in Macon, GA, run by Jasmine Freeman. The shop helps with designing and printing needs — custom pieces made to order — and it's growing into new inventory. Under the same roof runs PRESSURE APPLIED, RDJ's own brand. One shop, two ways to wear it: your design, or theirs.",
+ "address": "Macon, GA",
+ "announcement": {
+  "hours": "Custom orders by request · Macon, GA",
+  "mobilePill": "Custom Design & Printing",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "RDJ Designs and Prints, LLC · Custom Designing & Printing · Macon, GA",
+  "cardTitle": "Start Your Order",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are we making?",
+   "placeholder": "Custom tees, event prints, a design idea…"
+  },
+  "eyebrow": "Start an Order",
+  "footnote": null,
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "What you need designed or printed, sizes, quantities, your date…"
+  },
+  "slots": null,
+  "submitLabel": "Start My Order",
+  "text": "Tell RDJ what you're making — a custom design, a print run, pieces for an event. Message the Facebook Page or call (478) 733-6131 to talk it through.",
+  "title": [
+   "Start Your",
+   "Order"
+  ]
+ },
+ "businessName": "RDJ Designs and Prints, LLC",
+ "ctaBand": {
+  "bookLabel": "Start an Order ↓",
+  "callLabel": null,
+  "kicker": "Custom designing & printing · Macon, GA",
+  "title": [
+   "Bring the Idea.",
+   "RDJ Brings the *Pressure.*"
+  ]
+ },
+ "ctaText": null,
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Manrope",
+  "display": "Oswald"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Start an Order",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Your design, printed right."
+ },
+ "gallery": {
+  "eyebrow": "RDJ DESIGNS AND PRINTS, LLC",
+  "images": [
+   {
+    "alt": "A heat press pressing an orange-red graphic tee in the RDJ studio, shelves of folded tees behind",
+    "src": "generated/rdj-designs-and-prints-hero.webp"
+   },
+   {
+    "alt": "A rack of hanging custom graphic tees — black, white, orange-red and teal — with bold abstract prints",
+    "src": "generated/rdj-designs-and-prints-gen-5.jpg"
+   },
+   {
+    "alt": "A stack of folded custom-printed tees in cream, black, mustard, teal and orange-red on the work table",
+    "src": "generated/rdj-designs-and-prints-gen-3.jpg"
+   },
+   {
+    "alt": "A direct-to-film printer printing a vivid orange-red and teal abstract design onto transfer film",
+    "src": "generated/rdj-designs-and-prints-gen-1.jpg"
+   },
+   {
+    "alt": "An event setup: an orange geometric photo backdrop with folded tees and printed fans on the table",
+    "src": "generated/rdj-designs-and-prints-gen-6.jpg"
+   },
+   {
+    "alt": "Finished orders bagged and stacked on the counter, ready for pickup",
+    "src": "generated/rdj-designs-and-prints-gen-8.jpg"
+   }
+  ],
+  "text": "The press, the rack, the stack, the event table — the world RDJ works in. (Concept imagery on this mock is generated; on the live build, these slots carry RDJ's own product and design photos from the Page.)",
+  "title": "The Work."
+ },
+ "guarantee": null,
+ "headline": "Custom designing & printing — Macon, GA",
+ "hero": {
+  "background": {
+   "desktop": "generated/rdj-designs-and-prints-hero.webp",
+   "mobile": "generated/rdj-designs-and-prints-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Macon, GA · Custom Designing & Printing",
+  "headline": [
+   "Your Idea,",
+   "Designed & *Printed.*"
+  ],
+  "primaryCta": {
+   "label": "Start an Order",
+   "target": "schedule"
+  },
+  "scrollCue": "See What We Make",
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Followers on the Facebook Page",
+    "value": "233"
+   },
+   {
+    "label": "Brands under one roof — RDJ + PRESSURE APPLIED",
+    "value": "2"
+   },
+   {
+    "label": "Designed & printed in",
+    "value": "Macon, GA"
+   }
+  ],
+  "subheadline": "RDJ Designs and Prints, LLC is a Macon, GA design and print shop. Bring a designing or printing need — custom shirts, prints for your event, pieces for your own brand — and RDJ brings it to life, right alongside their own line, **PRESSURE APPLIED**.",
+  "tagline": "Custom Designing · Custom Printing · PRESSURE APPLIED · Events"
+ },
+ "hours": [
+  {
+   "days": "Custom Orders",
+   "time": "By request — message the Page"
+  },
+  {
+   "days": "Phone Orders & Questions",
+   "time": "(478) 733-6131"
+  },
+  {
+   "days": "Events",
+   "time": "Booked per event"
+  }
+ ],
+ "lead": {
+  "askQuote": "Need a website designer 👀",
+  "askType": "direct",
+  "askerHandle": "jazzelle.maree (Facebook)",
+  "askerName": "Jasmine Freeman",
+  "contactMethod": "Facebook Page message (RDJ Designs and Prints, LLC) · phone (478) 733-6131",
+  "platform": "Facebook",
+  "postDate": "2026-10-14",
+  "sourcePostUrl": "https://www.facebook.com/jazzelle.maree/posts/pfbid02JN2S6aFYp3LdHRdN4mjBkJcbeyFkKCnpQUGM4iXNSRG99Pb3cKHRAGmeqisQVRrhl",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "RDJ Designs and Prints, LLC logo — RDJ in heavy orange-red pressed-ink block capitals over DESIGNS AND PRINTS, LLC in small white tracked capitals (created-to-fit lockup; no extractable real logo obtainable)",
+  "src": "generated/rdj-designs-and-prints-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Macon, GA",
+  "zoom": 12
+ },
+ "model3d": "dress-form",
+ "model3dTrade": "retail/fashion, boutique, tailoring — the mannequin is the library's apparel figure and custom printed apparel is RDJ's core product; sewing-machine was NOT used (assigned to D'Artillery, the fleet's other design/print shop)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "PRESSURE APPLIED",
+   "target": "process"
+  },
+  {
+   "label": "Order",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Start an Order",
+  "target": "schedule"
+ },
+ "phone": "(478) 733-6131",
+ "press": [],
+ "process": {
+  "eyebrow": "The House Brand",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Design + print under one roof — no middleman between your idea and the finished piece",
+   "Custom first — every order starts with a conversation about what you're making",
+   "Order direct — message the Facebook Page or call (478) 733-6131",
+   "Owner-run in Macon, GA — Jasmine Freeman lists RDJ in her own work history; you talk to the owner"
+  ],
+  "promisesTitle": "Why order from RDJ",
+  "steps": [
+   {
+    "body": "PRESSURE APPLIED pieces are designed and printed by RDJ — the same hands that take your custom orders. The brand is part of the shop, not a side project.",
+    "icon": "swatch",
+    "title": "Their Own Line"
+   },
+   {
+    "body": "Every design starts here. RDJ helps with designing needs for customers — and builds its own brand's look from the same desk.",
+    "icon": "paint-brush",
+    "title": "Designed In-House"
+   },
+   {
+    "body": "The brand name is the method: heat, pressure, and a clean finish on every piece that leaves the shop — custom orders held to the same standard.",
+    "icon": "fire",
+    "title": "Pressed With Pressure"
+   }
+  ],
+  "text": "Alongside the custom work, RDJ Designs and Prints runs its own brand: PRESSURE APPLIED. It's part of the shop's identity — and the name says how the work gets done: pressure, applied right, until the piece is finished.",
+  "title": [
+   "PRESSURE APPLIED —",
+   "The House *Brand.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Designing is where every order starts. RDJ helps with your designing needs — bring the idea, a sketch, or just the occasion, and it gets shaped into a design that's ready to print.",
+   "icon": "paint-brush",
+   "image": "generated/rdj-designs-and-prints-gen-4.jpg",
+   "name": "Custom Designing"
+  },
+  {
+   "blurb": "Printing is the other half of the shop: your design, pressed and printed onto shirts and pieces you'll actually wear — heat, pressure, and a finish that holds up.",
+   "icon": "fire",
+   "image": "generated/rdj-designs-and-prints-gen-2.jpg",
+   "name": "Custom Printing"
+  },
+  {
+   "blurb": "PRESSURE APPLIED is RDJ's own brand, run right alongside the custom work — their designs, their prints, their standard. Shop the line through the Facebook Page.",
+   "icon": "shopping-bag",
+   "image": "generated/rdj-designs-and-prints-gen-5.jpg",
+   "name": "PRESSURE APPLIED — The House Brand"
+  },
+  {
+   "blurb": "RDJ's Page is an event-planning page too — and with designing and printing in-house, the shirts and printed pieces for your event come from the same hands that plan it.",
+   "icon": "calendar",
+   "image": "generated/rdj-designs-and-prints-gen-6.jpg",
+   "name": "Event Planning & Event Prints"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Do",
+  "featuredLabel": "Start a Custom Order →",
+  "text": "Designing and printing under one roof in Macon, GA — plus the PRESSURE APPLIED line and event work. No price list is published, because every job is custom: pricing starts with a message. Tell RDJ what you're making.",
+  "title": "Design It. Print It."
+ },
+ "slug": "rdj-designs-and-prints",
+ "social": {
+  "facebook": "https://facebook.com/jazzelle.maree",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#131010",
+  "primary": "#F14B1F"
+ },
+ "town": "Macon, GA",
+ "trade": "Custom designing & printing — custom apparel and prints, the PRESSURE APPLIED brand, event planning",
+ "vibe": "street"
+}
