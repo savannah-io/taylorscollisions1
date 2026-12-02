@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T17:41-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Playfair Display / DM Sans / Playfair Display; pairing deliberately re-picked at write time because DM Serif Display + Manrope would have duplicated LP-16 Roscoe Laircey's display/body pair)"
+      },
+      {
+        "at": "2026-12-02T18:02-05:00",
+        "stage": "publish (commit 688d26f, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 12 assets staged; mocks:check clean for the slug; local build inspected first: all 15 assets present, footer label, noindex, map embed, tel link confirmed)"
+      },
+      {
+        "at": "2026-12-02T18:05-05:00 → 18:08-05:00",
+        "stage": "live verify PASS (production advanced past 688d26f; report: slug live, 0 errors, 0 warnings. Live page HTTP 200, 116,759 bytes, ~0.66s fetch; exact footer label + noindex + real Google Map embed (815 Gentilly Rd) + tel:+19126827999 + structured listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Playfair Display / DM Sans, Anton absent (0 refs); 0 Taylor's strings; all 15 asset URLs 200, total ≈784 KB incl. HTML; LIVE logo.webp re-composited on dark + cream — clean, spelling exact, nav uses the template mono-mask variant; mobile fit: 19c053d stacked-CTA hero row confirmed in live markup — headless 390px measurement unavailable in the build sandbox, recorded in verify.md. Added to dataset as LP-18 + Mock Outreach Order Space LOCAL PROSPECTS section P18 + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
