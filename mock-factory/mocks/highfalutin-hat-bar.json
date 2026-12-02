@@ -1,0 +1,356 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02 ~14:30 ET",
+        "note": "Ask post re-read via facebook-cli (Lisa Kay Wise, Feb 2, 2026, caption confirmed verbatim). Page identity from the Chrome deep pass (Dec 2, 2026): Page 'Highfalutin Hat Bar' (83 followers, Shopping & Retail, Bowling Green, KY; bio 'Made with love in KY', 'pop-ups | sorority events | bach parties | more!', 'Wholesale available'); her profile Work 'Highfalutin Hat Bar Chief brand officer (CBO) Apr 4, 2026 – Present'; Page links highfalutinhatbar.com — domain PARKED (GoDaddy), no site exists. Page profile picture pulled via the Graph endpoint: DEFAULT SILHOUETTE — the Page has no logo image set. Web search found no logo artwork and no attributable prices (an unattributed Jotform 'Custom Hat Order' was found and NOT used — no business name on it). A KY Secretary of State record for a similarly named LLC in Warren County was noted as corroboration only — none of its details used (not published by the business as customer-facing facts).",
+        "stage": "research"
+      },
+      {
+        "at": "2026-12-02 ~14:35 ET",
+        "note": "Logo step 3 — CREATED because none exists: genuine search first (Graph profile picture = default silhouette; web search = no logo artwork anywhere). Created a gold wide-brim hat mark over HIGHFALUTIN in western serif caps with HAT BAR in spaced cream caps on black (spelling verified letter-by-letter against her business name), hand-matted locally per the Logan recipe (threshold matte on the black ground, un-premultiply). QA gate passed (see verify.md).",
+        "stage": "logo"
+      },
+      {
+        "at": "2026-12-02 ~14:40 ET",
+        "note": "Hyper-real hero pair generated (desktop hat-bar table composition, subject right / clean dark left third; mobile single styled hat filling the frame) + 7 thematic stills, all realism-inspected from the raw files. No real photos were pullable — her Page's photos are not reachable through the available connectors (facebook-cli reads friends only; the Page is not Ju's managed page) — so generated concept photography carries the mock and is disclosed as concept photos in the gallery copy. Finish step done locally (crop/grade/format with PIL) — Canva connector cannot run (fleet-documented gap).",
+        "stage": "assets"
+      },
+      {
+        "at": "2026-12-02 ~14:45 ET",
+        "note": "Rich Eclipse-schema JSON written; fonts set explicitly; model3d=dress-form (retail/fashion boutique — the INDEX has no hat model; closest trade match, never a wrong-trade force); particles explicitly true.",
+        "stage": "json"
+      }
+    ],
+    "builtFrom": [
+      "Chrome deep pass (Dec 2, 2026): identity from asker's own FB profile Work ('Highfalutin Hat Bar Chief brand officer (CBO) Apr 4, 2026 – Present'; she lives in Mount Sterling, KY) + matching Page (83 followers, Shopping & Retail, listed in Bowling Green, KY; bio 'Made with love in KY', 'pop-ups | sorority events | bach parties | more!', 'Wholesale available'); Page links highfalutinhatbar.com — PARKED domain, no site. Contact: Page Message; profile Message (facebook.com/lisa.kaywise). No email/phone published.",
+      "facebook-cli post read (Dec 2, 2026): the ask post itself — Lisa Kay Wise, Feb 2, 2026, 'Need help building a couple websites. Anyone out there that can help me?' — caption and date confirmed.",
+      "browser fetch of facebook.com/people/Highfalutin-Hat-Bar/61555499850270/ (Dec 2, 2026): Page name + 83 followers confirmed; Graph picture endpoint returned the default silhouette (no logo set)."
+    ],
+    "colors": "Palette built for the created logo + generated photography: antique gold #D0A050 sampled as the dominant ink of the created logo artwork; primary saddle brown #7A4A21 deepened from the heroes' leather-band/wood tones for text contrast; dark espresso #1F1206 from the heroes' shadow ground. Schema carries primary + dark only; the gold lives in the logo artwork and image accents.",
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Bowling Green, KY · Custom Hat Bar'; headline 'Pick a Hat. Make It Yours.'; subheadline states plainly what it is (a Kentucky custom hat bar for pop-ups, sorority events and bachelorette parties, plus wholesale) and how to book (by message). Service names are her Page's own four offerings.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected from the raw files: desktop = three felt hats on stands with bands, feathers and pins on a worn table at golden hour, subject right, clean dark left third; mobile = one tan felt hat with blush ribbon, feather and brass concho filling the frame. No text, logos, faces, or AI tells.",
+      "heroRenderSize": "Desktop hero (1920×1280): the hat display occupies the right ~72% of frame width and ~85% of frame height — large and unmistakable. Mobile hero (1000×1500 as shipped; raw 1280×1920): the hat spans ~100% of frame width and ~55% of frame height. Both PASS the StarAngel test.",
+      "hoursProminent": "She publishes no opening hours (a pop-up/party business booked by message); structured descriptive rows supplied ('Pop-Ups & Parties — by booking', etc.) so the announcement bar, footer Hours card and booking Hours row all render. Listed in fieldGaps as descriptive, not real hours.",
+      "imageCount": "13 instances: hero desktop + mobile, 4 service images, 7 gallery images (10 unique generated files; all concept photography, disclosed in gallery copy).",
+      "mapReal": "map.query = 'Bowling Green, KY' (the Page's listed town; no street address published) — real Google embed, verified in live markup. Town caveat: she lives in Mount Sterling, KY — the Page's Bowling Green listing is used, per the build brief.",
+      "pop": "Warm western-boutique photography in a saddle-brown/espresso/antique-gold palette, Bodoni Moda display against Nunito, a created gold hat-mark logo up front — reads as a Kentucky hat bar, not a template."
+    },
+    "fieldGaps": [
+      "hours: the business publishes no opening hours (pop-ups and parties, booked by message) — the hours rows are DESCRIPTIVE ('Pop-Ups & Parties — by booking — the bar comes to your event'), not recorded opening hours; swap for real hours if she ever publishes them.",
+      "address: no street address published (mobile pop-up business) — the address field carries the descriptive locality line 'Bowling Green, KY — the hat bar pops up at your event'; the map embeds the Bowling Green, KY locality (zoom 11). No address was invented.",
+      "town: CONFLICT on her own materials — the Page lists Bowling Green, KY; her profile says she lives in Mount Sterling, KY. The mock uses Bowling Green (the Page's business listing) per the build brief; recorded here and in the dataset/Space entry.",
+      "ask-target caveat: her Hat Bar CBO role began Apr 4, 2026 — AFTER her Feb 2, 2026 ask for 'a couple websites' — so the ask may not have been for the Hat Bar specifically; the Hat Bar is her only confirmed business. Recorded here and in the dataset/Space entry.",
+      "prices: no prices are published on her Page/materials — all four services carry null prices. (An unattributed Jotform 'Custom Hat Order' found in web search was NOT used — it carries no business name.)",
+      "phone/email: none published anywhere — both null (the validator hides non-real numbers); contact is the Page Message button and her profile Message button.",
+      "reviews/rating: no verified review numbers exist for the business — null; reviews section hidden.",
+      "logo: step 3 CREATED because none exists — the Page's profile picture is the default silhouette and no logo artwork exists anywhere findable. Created to fit (antique-gold wide-brim hat mark + western serif wordmark on black), hand-matted locally, QA gate passed. Recorded as created-because-none-exists.",
+      "photos: none of her real Page photos were pullable through the available connectors — all imagery is generated concept photography, disclosed in the gallery copy ('concept photo' in every gallery alt).",
+      "canva: the Role 3 Canva finish cannot run through the connector (fleet-documented standing gap) — heroes were finished locally instead (crop/grade/format with PIL) and the finished files live in the lead folder's canva/ as the pipeline requires."
+    ],
+    "fonts": {
+      "checks": "CORRECT — Bodoni Moda is the factory library's high-contrast Didone serif, matching the elegant serif character of the created logo wordmark and the boutique (not rustic-saloon) end of a hat bar's brand; the logo itself carries the western-serif lettering in the nav. READABLE — Bodoni Moda headings + Nunito body are clean, highly legible Google Fonts; no script in page text. DISTINCT — the Bodoni Moda/Nunito pairing is used by no other mock (Eclipse = Bodoni/Jost, Explicitly Lashed = Bodoni/Poppins, Just Greatness = Bodoni/Archivo, Kash Odeur = Bodoni/Montserrat; Nunito bodies elsewhere pair with Montserrat, Comfortaa, Poppins, Fredoka, Cormorant and DM Serif displays).",
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Nunito",
+        "display": "Bodoni Moda"
+      },
+      "identified": "No brand typography exists to match (no logo, no site) — pairing chosen for the trade: high-contrast fashion serif (boutique hat bar) + soft rounded sans body (party-friendly), with the western character carried by the created logo artwork."
+    }
+  },
+  "about": "Highfalutin Hat Bar is Lisa Kay Wise's Kentucky custom hat bar — a pop-up bar where you pick a felt hat and style it yourself with bands, feathers, ribbons and pins. The bar comes to the party: pop-ups, sorority events and bachelorette parties across Kentucky, with wholesale available for shops and sellers. Every hat leaves different, and every one is made with love in KY.",
+  "address": "Bowling Green, KY — the hat bar pops up at your event",
+  "announcement": {
+    "hours": "Bowling Green, KY · Pop-Ups & Parties by Booking",
+    "mobilePill": "Highfalutin Hat Bar · Bowling Green, KY",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "By message · Bowling Green, KY · Highfalutin Hat Bar",
+    "cardTitle": "Book the Hat Bar",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Event type",
+      "placeholder": "Pop-up, sorority event, bachelorette party, wholesale…"
+    },
+    "eyebrow": "Book the Hat Bar",
+    "footnote": null,
+    "notesField": {
+      "label": "Date, place & party size",
+      "placeholder": "When and where is the event, and how many hats are we styling?…"
+    },
+    "slots": null,
+    "submitLabel": "Send the Booking",
+    "text": "Tell Highfalutin Hat Bar about your event — the date, the place, and how many hats you're styling — and it will be confirmed with you directly by message.",
+    "title": [
+      "Book the",
+      "Hat Bar"
+    ]
+  },
+  "businessName": "Highfalutin Hat Bar",
+  "ctaBand": {
+    "bookLabel": "Book the Hat Bar ↓",
+    "callLabel": null,
+    "kicker": "Pop-Ups · Sorority · Bach Parties · Wholesale",
+    "title": [
+      "Your Party,",
+      "*But Make It Hats.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Book the Hat Bar",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Highfalutin Hat Bar",
+    "title": "Made with love in KY."
+  },
+  "gallery": {
+    "eyebrow": "HIGHFALUTIN HAT BAR",
+    "images": [
+      {
+        "alt": "The hat bar set up at an outdoor Kentucky pop-up — four felt hats on stands with trays of feathers, ribbons and bands under string lights (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-1.webp"
+      },
+      {
+        "alt": "Hands tucking a pheasant feather into a tooled leather band on a tan felt hat at the styling table (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-2.webp"
+      },
+      {
+        "alt": "Finished custom hats in a row — blush with a silk bow, ivory with pearls, camel with a feather, black with a gold concho (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-3.webp"
+      },
+      {
+        "alt": "Stacks of blank felt hats in cream, blush, sage, espresso and black on stockroom shelves, ready for wholesale and parties (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-4.webp"
+      },
+      {
+        "alt": "The trimmings table — pheasant and guinea feathers, silk ribbons, tooled leather bands, brass conchos and hat pins (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-5.webp"
+      },
+      {
+        "alt": "A bachelorette hat table — ivory hats on stands, the bride's white hat with a pearl band, blush ribbons and rosé (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-6.webp"
+      },
+      {
+        "alt": "Three styled felt hats resting on a fence rail in Kentucky horse country at golden hour (concept photo)",
+        "src": "generated/highfalutin-hat-bar-gallery-7.webp"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/highfalutin-hat-bar-hero.webp",
+      "mobile": "generated/highfalutin-hat-bar-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Bowling Green, KY · Custom Hat Bar",
+    "headline": [
+      "Pick a Hat.",
+      "*Make It Yours.*"
+    ],
+    "primaryCta": {
+      "label": "Book the Hat Bar",
+      "target": "schedule"
+    },
+    "scrollCue": "See the Styles",
+    "secondaryCta": {
+      "label": "See the Styles",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Ways to book the bar",
+        "value": "4"
+      },
+      {
+        "label": "Facebook followers",
+        "value": "83"
+      },
+      {
+        "label": "Made with love in",
+        "value": "KY"
+      }
+    ],
+    "subheadline": "**Highfalutin Hat Bar** is a Kentucky custom hat bar — pop-ups, sorority events and bachelorette parties where you pick a felt hat and style it your way, plus wholesale for shops and sellers. Made with love in KY.",
+    "tagline": "Pop-Ups · Sorority Events · Bach Parties · Wholesale"
+  },
+  "hours": [
+    {
+      "days": "Pop-Ups & Parties",
+      "time": "By booking — the bar comes to your event"
+    },
+    {
+      "days": "Sorority & Bachelorette Events",
+      "time": "By booking — message the Page to plan yours"
+    },
+    {
+      "days": "Wholesale",
+      "time": "By message — message the Page to ask"
+    }
+  ],
+  "lead": {
+    "askQuote": "Need help building a couple websites. Anyone out there that can help me?",
+    "askType": "direct",
+    "askerHandle": "Lisa Kay Wise · facebook.com/lisa.kaywise",
+    "askerName": "Lisa Kay Wise",
+    "contactMethod": "Facebook Page message (Highfalutin Hat Bar Page) or profile message (facebook.com/lisa.kaywise)",
+    "platform": "Facebook",
+    "postDate": "2026-02-02",
+    "sourcePostUrl": "https://facebook.com/1780677201/posts/pfbid02qoJ27jN7u49Ed8DVkAUqAtKWRShV3skX1PQsiEUMXMU3VgbsZF5MaFHk9nfxyT22l/"
+  },
+  "logo": {
+    "alt": "Highfalutin Hat Bar — an antique-gold wide-brim hat over HIGHFALUTIN in western serif capitals, HAT BAR beneath (logo created for this mock — the business has no logo of its own)",
+    "src": "generated/highfalutin-hat-bar-logo.webp",
+    "withName": false
+  },
+  "map": {
+    "query": "Bowling Green, KY",
+    "zoom": 11
+  },
+  "model3d": "dress-form",
+  "model3dTrade": "retail/fashion boutique",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Styles",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Book the Hat Bar",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "The Hat Bar",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Made with love in KY",
+      "Pop-ups — the bar comes to your event",
+      "Sorority events & bachelorette parties",
+      "Wholesale available"
+    ],
+    "promisesTitle": "Straight from the Page",
+    "steps": [
+      {
+        "body": "Every booking starts with a message to the Page — your date, your event, your crew.",
+        "icon": "chat",
+        "title": "Message to Book"
+      },
+      {
+        "body": "At the bar, pick your felt hat, then make it yours — bands, feathers, ribbons, pins and conchos.",
+        "icon": "swatch",
+        "title": "Pick & Style Your Hat"
+      },
+      {
+        "body": "You leave wearing a hat nobody else has — styled by you, at your own party.",
+        "icon": "star",
+        "title": "Wear It Out"
+      }
+    ],
+    "text": "Highfalutin Hat Bar is Lisa Kay Wise's Kentucky hat bar — not a store you visit, but a bar that pops up where the party already is. A table of felt hats, every trimming you could want, and a hat that leaves with your name written all over it — without your name anywhere on it.",
+    "title": [
+      "Made With Love,",
+      "in Kentucky."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The full hat bar, set up at your event — a table of felt hats on stands, and every band, feather, ribbon and pin your guests need to style their own.",
+      "icon": "sparkles",
+      "image": "generated/highfalutin-hat-bar-gallery-1.webp",
+      "name": "Pop-Up Hat Bar",
+      "price": null
+    },
+    {
+      "blurb": "A hat bar for the whole chapter — sisters pick their hats and style them side by side, and no two come out alike.",
+      "icon": "user-group",
+      "image": "generated/highfalutin-hat-bar-gallery-3.webp",
+      "name": "Sorority Events",
+      "price": null
+    },
+    {
+      "blurb": "Bach parties with a hat for the bride and one for every girl in the crew — styled at the table, worn all night.",
+      "icon": "heart",
+      "image": "generated/highfalutin-hat-bar-gallery-6.webp",
+      "name": "Bachelorette Parties",
+      "price": null
+    },
+    {
+      "blurb": "Hats for shops and sellers — wholesale is available. Message the Page to ask about styles, colors and quantities.",
+      "icon": "shopping-bag",
+      "image": "generated/highfalutin-hat-bar-gallery-4.webp",
+      "name": "Wholesale",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Hat Bar",
+    "featuredLabel": "Book the Hat Bar →",
+    "text": "What Highfalutin Hat Bar does — the four ways the Page itself offers the bar: pop-ups, sorority events, bachelorette parties, and wholesale. Everything is booked by message.",
+    "title": "Book the Bar."
+  },
+  "slug": "highfalutin-hat-bar",
+  "social": {
+    "facebook": "https://facebook.com/people/Highfalutin-Hat-Bar/61555499850270/",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#1F1206",
+    "primary": "#7A4A21"
+  },
+  "town": "Bowling Green, KY",
+  "trade": "Custom hat bar — pop-ups, parties & wholesale",
+  "vibe": "warm"
+}
