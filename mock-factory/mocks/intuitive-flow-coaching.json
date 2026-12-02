@@ -1,0 +1,359 @@
+{
+    "$schema": "../schema/site-schema.json",
+    "_meta": {
+        "buildLog": [
+            {
+                "at": "2026-12-01T20:47-05:00",
+                "stage": "build start"
+            },
+            {
+                "at": "2026-12-01T20:47-05:00 \u2192 20:56-05:00",
+                "stage": "research (queue lead-0005 read; proof post pulled via hatch-zeitgeist \u2014 ask text transcribed verbatim from the post image; instagram-cli profile + 60 posts read: business email/phone, bio, Linktree, services, retreat pricing, her story; logo found in her own retreat-feedback graphic; Linktree fetch blocked by policy \u2014 recorded as gap)"
+            },
+            {
+                "at": "2026-12-01T20:56-05:00 \u2192 21:12-05:00",
+                "stage": "assets (logo RECREATED step-2 from her real logo crop + hand-matted per Logan Round 2 recipe, dark-green lettering restored by green-dominance segmentation after the first matte zeroed it; heroes desktop+mobile generated + realism-inspected; 8 thematic stills generated + inspected; PIL finish in place of Canva \u2014 recorded gap)"
+            },
+            {
+                "at": "2026-12-01T21:12-05:00",
+                "stage": "JSON written"
+            }
+        ],
+        "builtFrom": [
+            "Master Tracker ask #5 / queue lead-0005 (queue record authoritative): Jackie Herbert-Valentine, Instagram recommendation ask, posted 2026-11-21, proof https://www.instagram.com/p/DgADVa1tqn_/",
+            "Proof post image (pulled this run via hatch-zeitgeist thumbnail): the ask text verbatim \u2014 'Looking for a squarespace website designer who can work with a vision that is starting to bloom. Would love recommendations, if you've worked with anyone who may fit the bill.'",
+            "instagram-cli profile for @intuitive_flow_coaching (Dec 1, 2026): business name 'Intuitive flow coaching by Jackie Herbert-Valentine'; bio 'taking you on a journey of inner reflection. supporting you to connect to intuition to make significant change. Rooted in trust of self & universe.'; business email jackie.intuitiveflow@gmail.com; business phone +447850277186; country United Kingdom; link in bio http://linktr.ee/jackie.intuitiveflowcoaching; 267 posts, 396 followers.",
+            "Her own Instagram posts (60 read this run): the intuitive flow method and how coaching works (Oct 20 post \u2014 informal first chat, starting point, intuitive authenticity scale, no pressure); 90-minute sessions and whole-person between-session work (Oct 25 post); retreat days \u2014 yoga, soundbath, hot/cold therapy, nourishing food by Roots & Seeds (Oct 24 / Oct 26 / Nov 20 posts); Spring retreat pink moon, Sunday 18th April, early bird \u00a325 deposit + 4 \u00d7 \u00a318.75 (Nov 20 post); guided journalling on Zoom, Sunday 13th Dec 8\u20138.45pm, free (Nov 16 post); her story \u2014 NHS specialist midwife in a safeguarding team, burnout and autistic overwhelm, diagnosed autistic in her 40s (Oct 29 post); her real logo in the retreat-feedback graphic (Nov 17 post).",
+            "Screening-verified lead facts supplied with the brief: business name Intuitive Flow Coaching; coach Jackie Herbert-Valentine; UK-based (non-US flag); no existing website found Dec 1, 2026 (Rule 31 clear)."
+        ],
+        "colors": {
+            "dark": "#2F422D",
+            "primary": "#748468",
+            "source": "Sampled this run from her REAL logo (the mark in her own Nov 17, 2026 retreat-feedback graphic, recreated for this mock): sage green #748468 (the infinity loop / figure, mean of opaque logo pixels) set as primary; deep green #2F422D (her 'INTUITIVE FLOW' lettering) set as dark. Her logo gold sampled #B08747 \u2014 carried in the logo artwork and the imagery. These are her published brand colours, from her own materials."
+        },
+        "fieldGaps": [
+            "NON-US FLAG: UK-based business (see _meta.nonUsFlag). UK spelling and formats used throughout ('journalling', \u00a3 pricing, +44 phone).",
+            "town/city + map: NO TOWN/CITY published in her own materials \u2014 her Instagram business profile lists country 'United Kingdom' with no city, street address or postcode. Map set to null (Kash Odeur precedent): NO map embed ships on this mock, by design, and this gap is the documented reason. (Her posts mention visiting a massage business in Cheltenham \u2014 that is a place she visited, NOT a published base, so it is not used as her location anywhere.) If she publishes a base town, add map {query: that town, UK} and update the eyebrow lines.",
+            "address: none published \u2014 address null, announcement showAddress false. The contact block carries her published email, UK phone and the booking form instead.",
+            "hours: no opening hours published (coaching is by appointment). The Hours card carries descriptive lines instead ('1:1 Coaching \u2014 By appointment \u2014 start with a free, informal chat'; 'Retreat Days & Online Sessions \u2014 Dates announced on Instagram'), per the brief. Nothing invented.",
+            "logo: FOUND in her own materials, then RECREATED (sourcing step 2) \u2014 her real logo (gold crescent + star, sage figure with gold heart, green infinity loop, 'INTUITIVE FLOW' serif caps over gold 'COACHING') appears small in the corner of her Nov 17, 2026 retreat-feedback graphic over a starry background, unusable at nav size as-is. Recreated exactly from that crop with Muse generation on a pure black ground, then hand-matted locally per the Logan Round 2 recipe (smoothstep key + un-premultiply + shadow-zeroing; the near-black deep-green lettering was restored by green-dominance segmentation after the standard zeroing rule removed it \u2014 the Logan dark-motif trap). Passed the logo QA gate locally (white/dark/mid-tone/cream composites + lettering zoom, no box/halo/fringe); re-check from the LIVE logo file is recorded in verify.md. The artwork carries the full name \u2014 'INTUITIVE FLOW' big with 'COACHING' small beneath IS the compact wordmark lockup \u2014 so nav = logo alone satisfies NAV = LOGO + NAME.",
+            "photos: NO REAL PHOTOS USABLE \u2014 her Instagram imagery is personal photos of Jackie herself (never a mock asset, per pipeline rules) and text graphics. The entire image set is generated thematic stills in her sage/cream/gold palette, realism-inspected; the gallery copy states plainly that her own photos take these slots on the live site. Her profile picture (a personal headshot) was pulled for research only and is NOT used on the mock.",
+            "Linktree: her bio links linktr.ee/jackie.intuitiveflowcoaching, which her posts describe as the sign-up route ('sign up on my website \u2014 link in bio'). Fetching it was blocked in this environment, so any pages/offers behind it could not be read \u2014 recorded as an open research gap; check it before any send. Screening (Dec 1, 2026) found no existing website \u2014 Rule 31 clear on that basis.",
+            "services/prices: only what her posts publish \u2014 1:1 coaching (90-minute sessions, intuitive authenticity scale), retreat days (Spring early bird \u00a325 deposit + 4 \u00d7 \u00a318.75 = \u00a3100, shown as 'Early bird \u00a3100'), guided journalling on Zoom (13th Dec session published as free). No 1:1 coaching price is published anywhere found \u2014 none is shown. No programme names were invented; her own term 'intuitive flow method' is used as she uses it.",
+            "credentials: her posts state she trained in intuitive psychology coaching (the intuitive authenticity scale is a technique of @we.are.ipa) and was completing her training/qualification around Nov 2026 \u2014 no credential title or awarding body is published in the materials read, so none is claimed on the page. Her NHS background (specialist midwife, safeguarding team) is stated in her own Oct 29, 2026 post and is used only in her story section, as she tells it.",
+            "testimonials: she published one piece of retreat feedback (anonymous, Nov 17, 2026 graphic: 'Thank you so much for such a beautiful day today\u2026 I came away feeling so relaxed, grateful and like I'd had a little bit of time just for me.'). It is a single anonymous quote with no rating or count, so the reviews section stays hidden per the no-fake-reviews rule; the quote itself is on record here if Ju wants it used.",
+            "rating / reviewCount / reviews: none verified \u2014 sections hidden.",
+            "Canva finish: the Canva finish cannot run in this environment (standing gap, same as prior builds) \u2014 heroes were finished with PIL (colour/contrast grade to the hero slot) and the finished file is in canva/ as intuitive-flow-coaching-hero.webp. Recorded, not skipped silently.",
+            "model3d: no coaching/wellness-specific model exists in the assets-3d library; 'candles' (retail/candles, home decor, spa class) is the closest wellness match \u2014 assigned deliberately, not forced from a wrong trade. effects.particles explicitly true."
+        ],
+        "fonts": {
+            "chosen": {
+                "accent": "Newsreader",
+                "body": "Jost",
+                "display": "DM Serif Display"
+            },
+            "dec1Checks": {
+                "branding": "PASS \u2014 display face matched to her real logo serif capitals (the only published display typography she has); body matched to the clean sans of her post graphics; script from her graphics deliberately NOT used in page text (Dec 1 rule 1).",
+                "readability": "PASS \u2014 DM Serif Display at heading sizes and Jost body are both clean, highly legible faces; no script or hard-to-read display face anywhere in page text.",
+                "rule": "Ju Dec 1, 2026 ruleset \u2014 fonts both checks"
+            },
+            "identified": "Her real logo lettering: 'INTUITIVE FLOW' in classic Trajan-style serif capitals (deep green), 'COACHING' in gold tracked serif capitals beneath. Her post graphics use a clean light sans for body text and handwritten script for accents (graphics only \u2014 script never enters page text, per the Dec 1 rule). No website exists to sample heading/body faces from.",
+            "why": "DM Serif Display is the factory library's soft classic serif \u2014 the closest match to her logo's Trajan-style serif capitals without hard contrast; Jost is a clean, geometric, highly legible body sans in the spirit of the light sans on her graphics; Newsreader accent is the library's 'calm italic \u2014 professional', fitting a reflective coaching voice. DISTINCT as a pairing from Eclipse (Bodoni Moda/Jost), Russ Lema (Playfair Display/Open Sans), Drizm (Archivo Black/Archivo), Logan Barnhill (Fraunces/Lato) and Mystica (Fraunces/Open Sans). Set EXPLICITLY in the JSON."
+        },
+        "nonUsFlag": "NON-US LEAD \u2014 Jackie Herbert-Valentine / Intuitive Flow Coaching is based in the UNITED KINGDOM (Instagram business profile country: United Kingdom; published phone +44 7850 277186; retreat pricing in GBP). Built per the Oshay's precedent with her real UK location/contacts. FLAG prominently in the send list before any outreach decision."
+    },
+    "about": "Intuitive Flow Coaching is the practice of Jackie Herbert-Valentine. Her work takes you on a journey of inner reflection \u2014 supporting you to connect to your intuition, trust yourself, and make significant change. Born from Jackie's own experience of burnout, it is a space to be heard and understood, where you unlock the answers you already hold. Nature and the seasons run through everything she does, from one-to-one coaching to full-day retreats.",
+    "address": null,
+    "announcement": {
+        "hours": "Coaching by appointment \u2014 start with a free informal chat",
+        "mobilePill": "Intuitive Coaching",
+        "showAddress": false
+    },
+    "booking": {
+        "cardSubtitle": "Free first chat \u00b7 1:1 coaching by appointment \u00b7 UK & online",
+        "cardTitle": "Request Your Chat",
+        "closedDays": [],
+        "closedNote": null,
+        "extraField": {
+            "label": "What are you interested in?",
+            "placeholder": "1:1 coaching, a retreat day, the journalling session\u2026"
+        },
+        "eyebrow": "Begin",
+        "footnote": null,
+        "notesField": {
+            "label": "Anything you'd like Jackie to know",
+            "placeholder": "Where you are right now, and what you're hoping might change\u2026"
+        },
+        "slots": null,
+        "submitLabel": "Request My Chat",
+        "text": "Every coaching journey starts with an informal chat \u2014 a chance to see if you are a match, with no pressure. Or email jackie.intuitiveflow@gmail.com.",
+        "title": [
+            "Book Your",
+            "First Chat"
+        ]
+    },
+    "businessName": "Intuitive Flow Coaching",
+    "ctaBand": {
+        "bookLabel": "Book Your Chat \u2193",
+        "callLabel": null,
+        "kicker": "No pressure sales tactics \u2014 ever",
+        "title": [
+            "Start With",
+            "A Chat."
+        ]
+    },
+    "ctaText": "Start With A Chat",
+    "effects": {
+        "cursor": null,
+        "cursorHalo": true,
+        "grain": true,
+        "particles": true,
+        "smoothScroll": true,
+        "waves": true
+    },
+    "email": "jackie.intuitiveflow@gmail.com",
+    "fonts": {
+        "accent": "Newsreader",
+        "body": "Jost",
+        "display": "DM Serif Display"
+    },
+    "footer": {
+        "about": "Intuitive Flow Coaching \u2014 Jackie Herbert-Valentine. One-to-one intuitive psychology coaching, retreat days and guided journalling, rooted in trust of self & universe. jackie.intuitiveflow@gmail.com \u00b7 +44 7850 277186.",
+        "button": {
+            "label": "Start With A Chat",
+            "target": "schedule"
+        },
+        "extraLink": null,
+        "kicker": "Ready when you are",
+        "title": "Your intuition already knows."
+    },
+    "gallery": {
+        "eyebrow": "Intuitive Flow Coaching",
+        "images": [
+            {
+                "alt": "Two cream armchairs and a teapot in a calm coaching room",
+                "src": "generated/intuitive-flow-coaching-gen-8.jpg"
+            },
+            {
+                "alt": "Women in a gentle outdoor yoga session in a green garden",
+                "src": "generated/intuitive-flow-coaching-gen-4.jpg"
+            },
+            {
+                "alt": "Singing bowls arranged for a soundbath",
+                "src": "generated/intuitive-flow-coaching-gen-2.jpg"
+            },
+            {
+                "alt": "A wooden sauna and cold plunge barrel in a garden at golden hour",
+                "src": "generated/intuitive-flow-coaching-gen-3.jpg"
+            },
+            {
+                "alt": "An open blank journal, a candle and a cup of herbal tea",
+                "src": "generated/intuitive-flow-coaching-gen-1.jpg"
+            },
+            {
+                "alt": "A woman with a warm mug looking out at a green garden in morning light",
+                "src": "generated/intuitive-flow-coaching-gen-7.jpg"
+            },
+            {
+                "alt": "A dandelion clock in soft morning light",
+                "src": "generated/intuitive-flow-coaching-gen-6.jpg"
+            },
+            {
+                "alt": "A cosy desk with a laptop, candle and journal for an online session",
+                "src": "generated/intuitive-flow-coaching-gen-5.jpg"
+            }
+        ],
+        "text": "The settings this coaching lives in \u2014 the session room, the retreat garden, the soundbath, the quiet morning ritual. Thematic imagery for this concept; Jackie's own photos take these slots on the live site.",
+        "title": "The World Of The Work."
+    },
+    "guarantee": null,
+    "headline": null,
+    "hero": {
+        "background": {
+            "desktop": "generated/intuitive-flow-coaching-hero.jpg",
+            "mobile": "generated/intuitive-flow-coaching-hero-mobile.jpg",
+            "video": null,
+            "videoMobile": null
+        },
+        "eyebrow": "Intuitive Psychology Coaching \u00b7 UK & Online",
+        "headline": [
+            "Come Back",
+            "To *Yourself.*"
+        ],
+        "primaryCta": {
+            "label": "Start With A Chat",
+            "target": "schedule"
+        },
+        "scrollCue": "Explore Coaching",
+        "secondaryCta": {
+            "label": "Call Jackie",
+            "target": "call"
+        },
+        "stats": [
+            {
+                "label": "Coaching, in person & online",
+                "value": "1:1"
+            },
+            {
+                "label": "Retreats \u2014 yoga, soundbath & nature",
+                "value": "Full-day"
+            },
+            {
+                "label": "First chat \u2014 no pressure, you decide",
+                "value": "Free"
+            }
+        ],
+        "subheadline": "Intuitive Flow Coaching with **Jackie Herbert-Valentine** \u2014 one-to-one coaching that helps you connect to your intuition, quiet the noise, and make significant change, at your pace.",
+        "tagline": "1:1 coaching \u00b7 Retreat days \u00b7 Guided journalling \u2014 rooted in trust of self & universe"
+    },
+    "hours": [
+        {
+            "days": "1:1 Coaching",
+            "time": "By appointment \u2014 start with a free, informal chat"
+        },
+        {
+            "days": "Retreat Days & Online Sessions",
+            "time": "Dates announced on Instagram \u2014 @intuitive_flow_coaching"
+        }
+    ],
+    "lead": {
+        "askQuote": "Looking for a squarespace website designer who can work with a vision that is starting to bloom. Would love recommendations, if you've worked with anyone who may fit the bill.",
+        "askType": "recommendation",
+        "askerName": "Jackie Herbert-Valentine",
+        "notes": "Master Tracker ask #5, queue lead-0005. Recommendation ask on Instagram (posted Nov 21, 2026) \u2014 the ask text is set as an image caption over a dandelion photograph on her own post (proof URL below; quote transcribed verbatim from that image this run). NON-US FLAG: Jackie is UK-based (Instagram business profile country: United Kingdom; UK phone +44 and GBP pricing in her own posts). Built under the Oshay's precedent with her real UK details; the parent must flag the non-US status in the send list. No existing website found by screening (Dec 1, 2026) \u2014 Rule 31 clear. NOTE: her posts mention signing up 'on my website' via the Linktree in her bio, but screening found no website; the Linktree itself could not be fetched this run (blocked) \u2014 re-check before any send.",
+        "platform": "Instagram",
+        "postDate": "2026-11-21",
+        "sourcePostUrl": "https://www.instagram.com/p/DgADVa1tqn_/",
+        "tier": 1
+    },
+    "logo": {
+        "alt": "Intuitive Flow Coaching",
+        "src": "generated/intuitive-flow-coaching-logo.png"
+    },
+    "map": null,
+    "model3d": "candles",
+    "model3dTrade": "wellness/coaching \u2014 candles (library's spa/wellness-class match; no coaching-specific model exists in the assets-3d library)",
+    "nav": [
+        {
+            "label": "Home",
+            "target": "top"
+        },
+        {
+            "label": "Coaching",
+            "target": "services"
+        },
+        {
+            "label": "Gallery",
+            "target": "gallery"
+        },
+        {
+            "label": "Jackie's Story",
+            "target": "process"
+        }
+    ],
+    "navCta": {
+        "label": "Start With A Chat",
+        "target": "schedule"
+    },
+    "phone": "+44 7850 277186",
+    "press": [],
+    "process": {
+        "eyebrow": "Jackie's Story",
+        "numbers": [],
+        "numbersTitle": null,
+        "promises": [
+            "A judgement-free space to be heard and understood",
+            "No pressure sales tactics \u2014 you decide, always",
+            "Nature and the seasons woven through the work",
+            "Support between sessions, not just in them"
+        ],
+        "promisesTitle": "What you can expect",
+        "steps": [
+            {
+                "body": "An informal chat to see if you are a match. You get to decide \u2014 if you feel at ease and a connection, your intuition is telling you it is right to work together.",
+                "icon": "chat",
+                "title": "Start At The Beginning"
+            },
+            {
+                "body": "You look at your starting point \u2014 where you are in life, what you have come from, and what you need \u2014 including the intuitive authenticity scale, a visual evidence of self.",
+                "icon": "map-pin",
+                "title": "See Where You Are"
+            },
+            {
+                "body": "Change doesn't just happen in a 90-minute session. Between sessions you explore self-care, meditation, journalling and morning rituals \u2014 the magic happens in the quieter moments.",
+                "icon": "heart",
+                "title": "The Whole Of You"
+            }
+        ],
+        "text": "Six months ago, Jackie was broken \u2014 a combination of burnout and autistic overwhelm after years working in the NHS as a specialist midwife within a safeguarding team, and a diagnosis of autism in her 40s after a lifetime of masking. Coaching changed that. Intuitive Flow Coaching was born from her vision: a space for people to come back to themselves.",
+        "title": [
+            "From Burnout",
+            "To *Flow.*"
+        ]
+    },
+    "rating": null,
+    "reviewCount": null,
+    "reviews": [],
+    "reviewsSection": {
+        "badge": null,
+        "button": null,
+        "text": null,
+        "title": null
+    },
+    "reviewsSource": null,
+    "sections": [
+        "hero",
+        "ctaBand",
+        "services",
+        "gallery",
+        "process",
+        "booking"
+    ],
+    "services": [
+        {
+            "blurb": "One-to-one coaching sessions built around the intuitive flow method: your starting point, your inner child, the shadows, and the change you want to make \u2014 with the intuitive authenticity scale to show your growth. Sessions run 90 minutes, with support woven between them.",
+            "icon": "heart",
+            "image": "generated/intuitive-flow-coaching-gen-8.jpg",
+            "name": "1:1 Intuitive Coaching"
+        },
+        {
+            "blurb": "Full-day retreats for women, in nature: yoga, a soundbath and hot/cold therapy intertwined with elements of the intuitive flow method, with nourishing food served through the day. The Spring retreat welcomes the pink moon \u2014 early bird places are \u00a325 deposit, followed by 4 payments of \u00a318.75.",
+            "icon": "sun",
+            "image": "generated/intuitive-flow-coaching-gen-4.jpg",
+            "name": "Retreat Days",
+            "price": "Early bird \u00a3100"
+        },
+        {
+            "blurb": "A gentle online session together on Zoom \u2014 a guided meditation followed by time to journal. Bring a cuppa and get cosy. The Sunday session on 13th December, 8\u20138.45pm, is free to attend.",
+            "icon": "sparkles",
+            "image": "generated/intuitive-flow-coaching-gen-5.jpg",
+            "name": "Guided Journalling On Zoom",
+            "price": "Free session"
+        },
+        {
+            "blurb": "It starts at the beginning: an informal chat to see if you are a match. There are no pressure sales tactics here \u2014 you get to decide, and your intuition does the choosing.",
+            "icon": "chat",
+            "image": "generated/intuitive-flow-coaching-gen-1.jpg",
+            "name": "Your First Chat"
+        }
+    ],
+    "servicesSection": {
+        "button": null,
+        "eyebrow": "Work With Jackie",
+        "featuredLabel": "Start With A Chat \u2192",
+        "text": "Not just a coaching session \u2014 a space where you connect with your intuition to understand what the whole of you needs.",
+        "title": "Coaching & Retreats."
+    },
+    "slug": "intuitive-flow-coaching",
+    "social": {
+        "facebook": null,
+        "instagram": "https://instagram.com/intuitive_flow_coaching"
+    },
+    "theme": {
+        "dark": "#2F422D",
+        "primary": "#748468"
+    },
+    "town": "United Kingdom",
+    "trade": "Intuitive psychology coaching",
+    "vibe": "soft-luxe"
+}
