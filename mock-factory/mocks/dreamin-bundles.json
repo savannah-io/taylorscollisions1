@@ -1,0 +1,387 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T12:43-05:00",
+        "stage": "build start — gate check: direct ask Apr 1, 2026 on her own Facebook Page (proof post pfbid0uWrW…) 'I need a website builder!!! My website is already designed!!! I just need someone to make it come together!!!!' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Dreamin Bundles LLC, luxury virgin & raw Indian hair); contact paths = Facebook Page message + Instagram DM @dreaminbundles; NO live website (only a PayPal link FB mislabels 'Website') — Dec 2 no-website gate PASS"
+      },
+      {
+        "at": "2026-12-02T12:47-05:00",
+        "stage": "research: Instagram @dreaminbundles read live via instagram-cli (bio: NYC-based, 'Lux Indian virgin & raw hair', NYC delivery & shipping only, no cash, Cash App $DIBofficial, phone (347) 852-1509 published in the bio, PayPal link dreaminbundlesLLC); 8 post images pulled full-res via zeitgeist thumbnails — 5 strong real product photos kept (frontal wigs, bob, 613 back view, tagged bundles), 3 rejected (colored wigs in bags = bland; a KLT Lingerie ad = another business + personal photo; a quote graphic). Her real logo = the 'Dream In Bundles — By Jen Marie' wordmark used as her IG profile image (pink + black Didone serif on grey)."
+      },
+      {
+        "at": "2026-12-02T12:55-05:00",
+        "stage": "assets: hero pair + 4 thematic stills generated hyper-realistic (blush-pink studio world matching her logo pink; mannequin frontal-wig hero pair, marble bundle flat-lay, deep-wave weft close-up, 613 fan, raw-hair hand shot — the first hand shot regenerated once: weathered elderly hand was off-brand; replacement passes). All realism-inspected. Logo: STEP 2 exact recreation generated FROM her real logo (spelling verified: Dream In Bundles / By Jen Marie), hand-matted per the Logan Round 2 recipe; QA composites on white / dark / pink / mid-tone. The direct matte of her 150px original was attempted first and FAILED QA — JPEG compression at 150px destroys the pale-pink lettering (only the black capitals survived) — which is exactly the step-2 trigger. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1408w, stills + real photos JPG 1400w q84."
+      },
+      {
+        "at": "2026-12-02T13:00-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + pdg-media-group.json + kash-odeur.json for the online-only / no-map pattern). mocks:check + local build + push follow."
+      },
+      {
+        "at": "2026-12-02T13:12-05:00",
+        "stage": "publish: mocks:check clean for the slug (one headline-length advisory, fixed — 62 chars); local build OK (78 live, 0 not built; out/dreamin-bundles/ complete — noindex, exact footer label, Playfair Display/Poppins, phone x20 with 7 tel: links, hours rows in 3 placements, zero Taylor's data, hair-dryer points figure wired); built logo.webp composited at nav size on dark (crisp, complete) and white (pink strong; white 'In'/script ride the template's ink variant, PDG precedent). Staging ONLY mocks/dreamin-bundles.json + generated/dreamin-bundles-* and pushing."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://www.facebook.com/dreamin.bundles.1/posts/pfbid0uWrW3hdVuhKfxRE4eGUby6VHUQZ1Se9AMWjZHdDjLumjwGkicAJ96Ep244EgcPF9l is Dreamin Bundles' own Apr 1, 2026 post: 'I need a website builder!!! My website is already designed!!! I just need someone to make it come together!!!!' (post_id 1520831422998699, 39 comments — a direct build-out ask). (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed the trade from her own Page/IG materials after the connector screen could not (Page was 403 via connector): luxury virgin & raw Indian hair — bundles and wigs, ready-to-wear units. (3) Contact routes confirmed — Facebook Page message button (facebook.com/dreamin.bundles.1) + Instagram DM @dreaminbundles. (4) No-website gate — no website exists; her only link is paypal.me/dreaminbundlesllc, which Facebook mislabels 'Website'; it is a payment link, not a site. Rule 31 clear.",
+      "Instagram @dreaminbundles (read live via instagram-cli Dec 2, 2026): name 'Dream In Bundles', 781 followers, 23 posts. Bio verbatim facts used: 'NYC📍Lux Indian virgin & raw hair' · 'NYC Delivery & Shipping ONLY' · 'No cash🚫❌' · '$DIBofficial Cash App' · '(347) 852-1509' · bio link paypal.me/dreaminbundlesLLC ('Dreamin Bundles LLC').",
+      "Products from her own posts/highlights (per the deep-pass record): hair bundles incl. 1B and 613, frontal wigs (1B frontal, 613 frontal), virgin bob wig ($130 posted price — the only price published), deepwave wigs, ready-to-wear units, raw hair in multiple colors/textures. Deliveries 7 days a week, 10 AM – 6 PM (published as delivery hours — labelled as delivery hours everywhere they appear).",
+      "Her real product photography (pulled from her own Instagram posts, research/): mannequin-head wig shots on her signature green hedge backdrop + her tagged bundle shot showing her own 'Dream In Bundles' hang tags. Five photos ship (gallery + services); her branding pink + black comes from her real logo (profile image) and hang tags."
+    ],
+    "colors": {
+      "dark": "#171014",
+      "primary": "#C05C8E",
+      "source": "Her REAL logo (Instagram profile image, research/dreamin-bundles-profile-pic.jpg): 'Dream' + 'Bundles' in a pale rose pink, 'In' + the 'By Jen Marie' script in black, on a grey ground; her hang tags repeat pink/black. The 150px source's pink samples pale (≈#D89DBB after JPEG compression); primary #C05C8E is that same rose deepened to stay legible as a site accent — matched-to-register, disclosed (the Kash.Odeur precedent). Dark #171014 = the warm near-black of her lettering and tags."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'NYC Metro · Luxury Virgin & Raw Indian Hair'; headline names the products (bundles, frontal wigs, ready-to-wear units); subheadline says plainly what she sells, how delivery works and the delivery window; service names are her own product categories.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop mannequin wearing a long body-wave frontal wig on a blush-pink studio backdrop (subject right, clean left third); mobile close portrait, hair + lace frontal filling the frame. Stills inspected at generation; one regeneration (raw-hair hand shot — first hand read elderly/weathered, off-brand; replacement is a young manicured hand, fingers coherent). No text, no logos, no real faces (mannequins only — her own product-photo style).",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): mannequin + hair occupy the right ≈47% of frame width × ≈100% of height; mobile (1408×1760): hair + mannequin head ≈92% of frame width × ≈95% of height, unmistakable at render size. Measured on the raw files.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — her published DELIVERY hours (7 days, 10 AM – 6 PM) labelled as delivery hours, plus her published payment facts (PayPal & Cash App — no cash) and shipping line. No time invented.",
+      "imageCount": "15 instances (hero pair counted once each + 6 service images + 6 gallery + hero reused once in the gallery; 12 unique files: 5 of her real product photos, hero pair, 4 generated stills, logo).",
+      "mapRealGoogleEmbed": "DOCUMENTED GAP (kash-odeur precedent) — map is null: her two own sources conflict on location (Facebook Page lists Newark, NJ; her Instagram bio says NYC-based) and neither publishes a street address. Picking one city for a map would be inventing the fact the map asserts; the conflict is recorded in fieldGaps and the page carries the honest service-area line 'NYC metro — delivery & shipping only' instead. Swap in her confirmed base before any send.",
+      "pop": "PASS — blush-pink + warm-black luxury beauty register, Playfair Display headings, hair-dryer 3D point figure with particles, 15 image instances, five of her own real product photos leading the gallery, her real wordmark recreated crisp in the nav."
+    },
+    "fieldGaps": [
+      "location / map: LOCATION CONFLICT in her own materials — Facebook Page lists Newark, NJ; Instagram bio says NYC-based ('NYC📍', 'NYC Delivery'). No street address is published anywhere. Per the build brief, the conflict is recorded, not silently resolved: map is null (kash-odeur precedent — a map asserting one city would invent a fact), address is null, town carries the honest descriptive service area 'NYC Metro' and every location line says 'NYC metro — delivery & shipping only'. Confirm her base (NYC vs Newark) before any send.",
+      "phone: the build brief said no phone was published in the deep-pass materials — her CURRENT Instagram bio (read live Dec 2, 2026 via instagram-cli) publishes (347) 852-1509 in the bio itself, so it is used as a real published fact, sourced here. It renders click-to-call.",
+      "email: none published anywhere — null; the contact block carries her real phone, the DM routes (FB Page message + IG DM), the delivery-hours line and the demo form.",
+      "pricing: only ONE price is published in her materials — the virgin bob wig at $130 (seen on her post). It is used on the Bob Wigs service and the hero stats; every other service carries price: null rather than an invented figure. Her IG has a pricing highlight — its contents were not readable through the connector; check it before any send.",
+      "logo: STEP 2 of the sourcing order — her real logo EXISTS (the 'Dream In Bundles — By Jen Marie' wordmark, her Instagram profile image) but only as a 150×150 heavily-compressed JPEG. A direct matte of the original was attempted first and FAILED the QA gate: at 150px the pale-pink lettering is destroyed by compression (only the black capitals + script survived keying). Exact recreation was therefore generated FROM the original as reference (spelling verified letter-by-letter: Dream In Bundles / By Jen Marie; pink 'Dream'/'Bundles', contrasting 'In', script tagline), then hand-matted per the Logan Round 2 recipe (smoothstep alpha on max-channel, un-premultiply, sub-0.34 alpha zeroed). QA: composites on white / warm-dark / pink / mid-tone — PASS on dark grounds (the site's nav surfaces); on pure white the white 'In' + script are inherently low-contrast (they are white in the recreation, black in her original — the factory logo pipeline serves its one-colour ink variant on light surfaces, as with PDG). The recreation's lettering came out in an elegant italic serif/sans mix rather than her exact upright Didone — closest faithful generation across two attempts; flagged here honestly rather than hidden.",
+      "hours: the 10 AM – 6 PM window is published as her DELIVERY hours (7 days a week) — labelled 'Delivery' in every placement, never presented as shop hours; she is an online/delivery business with no storefront hours published.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as dreamin-bundles-hero.webp / dreamin-bundles-hero-mobile.webp.",
+      "photos: 5 of her real product photos ship (her own Instagram product shots). Rejected from her feed: colored wigs in plastic bags (bland), a KLT Lingerie sale graphic (a different business + a personal photo — never a mock asset), and a text quote graphic. The remaining imagery is AI-generated hyper-realistic concept photography in her pink brand world, disclosed in the gallery copy.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. Her follower counts (FB 4.7K, IG 781) are audience numbers, not reviews, and are not presented as such.",
+      "model3d: 'hair-dryer' (salon/hair, blowout bar) assigned — the library's hair-trade figure, unused by any other mock in the fleet (salon-chair was the runner-up). Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "Poppins",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — her real logo lettering is a high-contrast Didone serif; Playfair Display is the library's closest upright Didone register and carries her wordmark style into the headings, while the script character of her branding lives only inside the logo artwork (per rule). (b) READABLE — Playfair Display headings + Poppins body are clean, highly legible faces; no script/display face in any page text. The pairing is distinct from the rest of the fleet: no other mock pairs Playfair with Poppins (Mugsy's is Playfair/Nunito, Eve Rifkah is Playfair/Manrope, Russ Lema is Playfair/Open Sans).",
+      "identified": "Her logo wordmark is an elegant high-contrast Didone serif (Bodoni/Didot register) in pink + black with a small script tagline ('By Jen Marie'); her hang tags use a casual script for the name. No other published type system exists (no website, graphics are product photos).",
+      "why": "Didone-serif luxury beauty register matched to her own logo; set EXPLICITLY in the JSON (the 'soft-luxe' vibe default would have given Cormorant Garamond/Jost — Linda Sue French Art and StarAngel already ride that pairing)."
+    }
+  },
+  "about": "Dreamin Bundles LLC — Dream In Bundles, by Jen Marie — sells luxury virgin and raw Indian hair: bundles in natural black 1B and blonde 613, frontal wigs, deep-wave units, bobs and ready-to-wear styles, in multiple colors and textures. She runs it the modern way — shop her posts, DM or call to order, pay by PayPal or Cash App — with delivery across NYC seven days a week, 10 AM to 6 PM, and shipping available.",
+  "address": null,
+  "announcement": {
+    "hours": "NYC delivery 7 days a week · 10 AM – 6 PM",
+    "mobilePill": "Virgin & Raw Indian Hair",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Dreamin Bundles LLC · Luxury Virgin & Raw Indian Hair · NYC Metro",
+    "cardTitle": "Order Your Hair",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you ordering?",
+      "placeholder": "Bundles, a frontal wig, a ready-to-wear unit…"
+    },
+    "eyebrow": "Order",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Texture, color and length you're after, and delivery or shipping…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Order",
+    "text": "Tell us what you're after — texture, color, length — and we'll confirm price and delivery. Or reach Dreamin Bundles direct: call or text (347) 852-1509, or DM @dreaminbundles on Instagram. Payments by PayPal & Cash App — no cash.",
+    "title": [
+      "Get Your",
+      "Hair"
+    ]
+  },
+  "businessName": "Dreamin Bundles",
+  "ctaBand": {
+    "bookLabel": "Order Your Hair ↓",
+    "callLabel": null,
+    "kicker": "NYC delivery 7 days a week · 10 AM – 6 PM · Shipping available",
+    "title": [
+      "Your Next Look,",
+      "The *Dreamin* Way."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Poppins",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Order Your Hair",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Luxury hair, the Dreamin way."
+  },
+  "gallery": {
+    "eyebrow": "DREAMIN BUNDLES",
+    "images": [
+      {
+        "alt": "Dreamin Bundles' own deep-wave bundles with her branded hang tags — her real product photo",
+        "src": "generated/dreamin-bundles-photo-5.jpg"
+      },
+      {
+        "alt": "Her 1B frontal wig with a blonde skunk stripe on a mannequin head — her real product photo",
+        "src": "generated/dreamin-bundles-photo-1.jpg"
+      },
+      {
+        "alt": "Her body-wave frontal wig on a mannequin head — her real product photo",
+        "src": "generated/dreamin-bundles-photo-2.jpg"
+      },
+      {
+        "alt": "Her 613 blonde unit from the back, long and straight — her real product photo",
+        "src": "generated/dreamin-bundles-photo-4.jpg"
+      },
+      {
+        "alt": "Three silky straight bundles tied with blush-pink ribbons on marble",
+        "src": "generated/dreamin-bundles-gen-1.jpg"
+      },
+      {
+        "alt": "A Dreamin-style frontal unit in long body waves on a blush-pink backdrop",
+        "src": "generated/dreamin-bundles-hero.webp"
+      }
+    ],
+    "text": "The units and bundles, up close — her own product photos lead this gallery (the mannequin shots and tagged bundles are hers); the marble flat-lay and studio shot are concept imagery in her brand's pink.",
+    "title": "The Hair."
+  },
+  "guarantee": null,
+  "headline": "Virgin & raw Indian hair — bundles, wigs & ready-to-wear units",
+  "hero": {
+    "background": {
+      "desktop": "generated/dreamin-bundles-hero.webp",
+      "mobile": "generated/dreamin-bundles-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "NYC Metro · Luxury Virgin & Raw Indian Hair",
+    "headline": [
+      "Bundles, Frontal Wigs &",
+      "Ready-to-Wear *Units.*"
+    ],
+    "primaryCta": {
+      "label": "Order Your Hair",
+      "target": "schedule"
+    },
+    "scrollCue": "Shop The Hair",
+    "secondaryCta": {
+      "label": "See The Hair",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "NYC delivery — 7 days a week",
+        "value": "10–6"
+      },
+      {
+        "label": "Bundles & frontals, natural black & blonde",
+        "value": "1B · 613"
+      },
+      {
+        "label": "Virgin bob wig — her posted price",
+        "value": "$130"
+      }
+    ],
+    "subheadline": "Dreamin Bundles LLC sells luxury virgin and raw Indian hair — bundles, frontal wigs, deep-wave units and ready-to-wear styles in multiple colors and textures — with **NYC delivery 7 days a week** and shipping available.",
+    "tagline": "Virgin Bundles · Raw Indian Hair · Frontal Wigs · Ready-to-Wear Units"
+  },
+  "hours": [
+    {
+      "days": "NYC Delivery — 7 Days a Week",
+      "time": "10:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Shipping Orders",
+      "time": "Shipping available — DM or call to order"
+    },
+    {
+      "days": "Payments",
+      "time": "PayPal & Cash App — no cash"
+    }
+  ],
+  "lead": {
+    "askQuote": "I need a website builder!!! My website is already designed!!! I just need someone to make it come together!!!!",
+    "askType": "direct",
+    "askerHandle": "dreamin.bundles.1 (Facebook Page) · @dreaminbundles (Instagram)",
+    "askerName": "Dreamin Bundles",
+    "contactMethod": "Facebook Page message (facebook.com/dreamin.bundles.1) or Instagram DM (@dreaminbundles); phone (347) 852-1509 published in her Instagram bio",
+    "platform": "Facebook",
+    "postDate": "2026-04-01",
+    "sourcePostUrl": "https://www.facebook.com/dreamin.bundles.1/posts/pfbid0uWrW3hdVuhKfxRE4eGUby6VHUQZ1Se9AMWjZHdDjLumjwGkicAJ96Ep244EgcPF9l",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Dream In Bundles logo — 'Dream In Bundles' wordmark in rose pink with 'By Jen Marie' script (exact recreation of her real logo)",
+    "src": "generated/dreamin-bundles-logo.png",
+    "withName": false
+  },
+  "map": null,
+  "model3d": "hair-dryer",
+  "model3dTrade": "salon/hair — the library's hair-trade point figure (blowout bar / hair), unused by any other mock in the fleet; salon-chair was the runner-up",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Shop",
+      "target": "services"
+    },
+    {
+      "label": "The Hair",
+      "target": "gallery"
+    },
+    {
+      "label": "How To Order",
+      "target": "process"
+    },
+    {
+      "label": "Order",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Order Your Hair",
+    "target": "schedule"
+  },
+  "phone": "(347) 852-1509",
+  "press": [
+    {
+      "href": "https://www.instagram.com/dreaminbundles",
+      "name": "Dreamin Bundles on Instagram — @dreaminbundles",
+      "quote": "NYC — Lux Indian virgin & raw hair. NYC Delivery & Shipping ONLY."
+    }
+  ],
+  "process": {
+    "eyebrow": "How To Order",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Luxury virgin & raw Indian hair — her bio's own words",
+      "Ready-to-wear units — styled and set to wear",
+      "Delivery across NYC 7 days a week, 10 AM – 6 PM",
+      "PayPal & Cash App accepted — no cash"
+    ],
+    "promisesTitle": "Why girls order Dreamin",
+    "steps": [
+      {
+        "body": "Bundles in 1B and 613, frontal wigs, deep-wave units, bobs and ready-to-wear styles — raw hair in multiple colors and textures. Her posts and highlights show what's in stock.",
+        "icon": "sparkles",
+        "title": "Pick Your Hair"
+      },
+      {
+        "body": "DM @dreaminbundles on Instagram, message the Dreamin Bundles Facebook Page, or call/text (347) 852-1509. Payments run through PayPal (dreaminbundlesLLC) and Cash App ($DIBofficial) — no cash.",
+        "icon": "chat",
+        "title": "DM Or Call To Order"
+      },
+      {
+        "body": "NYC delivery runs 7 days a week, 10 AM – 6 PM — and if you're not in the city, shipping is available. Your hair comes to you.",
+        "icon": "truck",
+        "title": "Delivered Or Shipped"
+      }
+    ],
+    "text": "Dreamin Bundles runs on DMs and delivery — no storefront, no middleman. You pick your hair from her posts, order direct, and it comes to you anywhere in NYC, seven days a week.",
+    "title": [
+      "Shop The Posts.",
+      "Get It *Delivered.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Her signature bundles — luxury virgin hair in natural black 1B, deep wave and more, tagged and ready. The bundles in this photo are hers.",
+      "icon": "gift",
+      "image": "generated/dreamin-bundles-photo-5.jpg",
+      "name": "Virgin Hair Bundles",
+      "price": null
+    },
+    {
+      "blurb": "Raw Indian hair in multiple colors and textures — the top shelf of her line, with the natural luster raw hair is known for.",
+      "icon": "globe",
+      "image": "generated/dreamin-bundles-gen-4.jpg",
+      "name": "Raw Indian Hair",
+      "price": null
+    },
+    {
+      "blurb": "Lace frontal wigs in 1B and 613 — including her two-tone skunk-stripe frontal, shot on her own mannequin stand.",
+      "icon": "star",
+      "image": "generated/dreamin-bundles-photo-1.jpg",
+      "name": "Frontal Wigs",
+      "price": null
+    },
+    {
+      "blurb": "Deep-wave bundles and wigs — big, defined, glossy curls that hold their pattern.",
+      "icon": "sun",
+      "image": "generated/dreamin-bundles-gen-2.jpg",
+      "name": "Deep Wave Hair",
+      "price": null
+    },
+    {
+      "blurb": "Units that arrive ready to wear — like this body-wave frontal, styled and set before it ever reaches you.",
+      "icon": "clock",
+      "image": "generated/dreamin-bundles-photo-2.jpg",
+      "name": "Ready-to-Wear Units",
+      "price": null
+    },
+    {
+      "blurb": "The virgin bob — hers is posted at $130, in color-kissed styles like this honey-highlight bob with bangs.",
+      "icon": "scissors",
+      "image": "generated/dreamin-bundles-photo-3.jpg",
+      "name": "Bob Wigs",
+      "price": "$130"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Shop",
+    "featuredLabel": "Order The Bob — $130 →",
+    "text": "Everything Dreamin Bundles sells, in one place: bundles, raw hair, frontals, deep wave, ready-to-wear units and the $130 virgin bob. Lengths, textures and current stock are confirmed when you order — DM or call (347) 852-1509.",
+    "title": "The Lineup."
+  },
+  "slug": "dreamin-bundles",
+  "social": {
+    "facebook": "https://facebook.com/dreamin.bundles.1",
+    "instagram": "https://instagram.com/dreaminbundles"
+  },
+  "theme": {
+    "dark": "#171014",
+    "primary": "#C05C8E"
+  },
+  "town": "NYC Metro",
+  "trade": "Luxury virgin & raw Indian hair — bundles, frontal wigs, deep-wave units, bob wigs & ready-to-wear units; NYC delivery & shipping",
+  "vibe": "soft-luxe"
+}
