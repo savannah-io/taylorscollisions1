@@ -17,6 +17,14 @@
    {
     "at": "2026-12-02T14:22-05:00",
     "stage": "JSON written (rich Eclipse schema)"
+   },
+   {
+    "at": "2026-12-02T14:31-05:00 → 14:36-05:00",
+    "stage": "publish (commit b1b62fe, pushed to savannah-io/taylorscollisions1 main — staged and pushed by the completing agent after the original builder went inactive post-JSON; mocks:check clean for wet-whipz, 0 errors; local build attempted but abandoned under extreme multi-builder CPU contention (load 12+ on 1.5 CPUs, six concurrent prepare.mjs runs, 20+ min no output) — verification run in full against the live deploy per the Warren Inspire precedent)"
+   },
+   {
+    "at": "2026-12-02T15:21-05:00 → 15:25-05:00",
+    "stage": "live verify (deploy queue took ~46 min to reach the commit — production sat at 9b13370 while ~8 sibling commits queued; report commit 98ab63a: wet-whipz status live, 0 errors, 0 warnings, 109 total entries. Live page HTTP 200, 110,775 bytes, ~1.0s fetch; exact footer label + noindex + real Google Map embed (804 Wheaton St) + phone tel:+19122724980 + structured hours confirmed in LIVE markup; 0 Taylor's strings; all 15 referenced assets HTTP 200, total page weight ≈1.31 MB with gallery; LIVE logo.webp composited on white/site-dark/mid-tone/cream + 2x junction zoom — clean, spelling exact; live heroes viewed — desktop car right-weighted ~65% width, mobile car ~100% width, both photoreal. Added to Mock Outreach Order Space LOCAL PROSPECTS section (P1, below the direct-ask main list) + dataset + prospect checkpoint note)"
    }
   ],
   "builtFrom": [
