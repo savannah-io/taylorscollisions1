@@ -24,6 +24,12 @@
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
     scroll-padding-top: 88px;
+    /* Mobile-fit guard (Dec 2, 2026): clip horizontal overflow at the root too —
+       body-only overflow-x:clip does not propagate to the viewport in every
+       engine (WKWebView widened pages fleet-wide). overflow:clip creates no
+       scroll container, so fixed/sticky behaviour is unchanged. */
+    overflow-x: hidden;
+    overflow-x: clip;
   }
   html:not(.lenis) { scroll-behavior: smooth; }
   html.lenis, html.lenis body { height: auto; }
@@ -146,7 +152,10 @@
   .stage { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
   .stage canvas { display: block; }
   .grain {
-    position: fixed; inset: -50%; z-index: 40; pointer-events: none; opacity: 0.028;
+    /* inset was -50% (a 200vw fixed layer — the widest viewport-overflow source
+       on mobile). The grain keyframes translate at most ±3%, so -8% still covers
+       the jitter with margin; the tile, opacity and animation are unchanged. */
+    position: fixed; inset: -8%; z-index: 40; pointer-events: none; opacity: 0.028;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     animation: grain 0.6s steps(2) infinite;
   }

@@ -25,6 +25,10 @@
       {
         "at": "2026-12-02T16:20-05:00 → 16:26-05:00",
         "stage": "live verify PASS (deploy queue reached 8d0e148; report: slug live, 0 errors, 0 warnings, fleet 117 live / 0 errors. Live page HTTP 200, 120,514 bytes, ~1.17s fetch; exact footer label + noindex + real Google Map embed (520 Fair Rd Ste 60) + tel:+19127644247 + structured Google-listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Cormorant Garamond / Jost, Anton absent; 0 Taylor's strings; all 15 asset URLs 200, total ≈1.20 MB incl. HTML; LIVE logo.webp composited on dark + cream — clean, spelling exact, template mono variant covers light surfaces. Added to dataset as LP-9 + Mock Outreach Order Space LOCAL PROSPECTS section P9 + prospect checkpoint updated)"
+      },
+      {
+        "at": "2026-12-02T16:45-05:00",
+        "stage": "MOBILE FIT FIX (template-wide, reported by Ju from his phone on salon-323): hero CTA row no longer uses grid-cols-2 on mobile — the two nowrap .btn-cta buttons were squeezed into ~160px cells and .btn-cta's overflow:hidden clipped the labels (primary 'Book An Appointment' needs 203px; rendered 'OK AN APPOINTMENT'). Hero.jsx now stacks CTAs in one column below the sm breakpoint (sm:flex unchanged, desktop unchanged). globals.css: html gets overflow-x:hidden/clip alongside body (body-only clip did not stop WKWebView page-widening), and .grain fixed layer inset reduced -50% -> -8% (keyframes translate max ±3%; tile/opacity/animation unchanged) to remove the 200vw overflow source. Verified live at 390px on salon-323 + fleet sample after deploy."
       }
     ],
     "builtFrom": [

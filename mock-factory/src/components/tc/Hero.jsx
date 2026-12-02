@@ -83,7 +83,7 @@ export default function Hero({ m }) {
                 <Rich text={h.subheadline || h.tagline} />
               </motion.p>
             )}
-            <motion.div {...fade(0.65)} className={`hero-cta-row mt-7 grid gap-2.5 sm:flex sm:flex-wrap sm:gap-3 ${h.primaryCta && h.secondaryCta ? 'grid-cols-2' : 'grid-cols-1'}`}>
+            <motion.div {...fade(0.65)} className="hero-cta-row mt-7 grid gap-2.5 grid-cols-1 sm:flex sm:flex-wrap sm:gap-3">
               {h.primaryCta && <a href={h.primaryCta.href} className="btn-cta btn-cta-primary">{h.primaryCta.label}<Arrow /></a>}
               {h.secondaryCta && <a href={h.secondaryCta.href} className="btn-cta btn-cta-ghost">{h.secondaryCta.label}</a>}
             </motion.div>
