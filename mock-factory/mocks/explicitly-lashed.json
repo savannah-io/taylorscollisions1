@@ -1,0 +1,358 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T14:00-05:00",
+    "stage": "build start — gate check: direct ask ✓ (Cari, Facebook, Jul 8, 2026 — 'Who make websites???'); identity confirmed from her own FB profile (bio 'LASH TECH', business Explicitly Lashed, Buffalo NY) by the Dec 2, 2026 Chrome deep pass ✓ (ask #198 / W082); contact path ✓ (Facebook Message on her profile, facebook.com/carianna.brown.52); Dec 2 no-website gate ✓ — her only web link, explicitlylashed.as.me, is an INACTIVE Acuity booking page ('Online scheduling is not currently available'), opened and read during this build: no services, prices or hours are published on it."
+   },
+   {
+    "at": "2026-12-02T14:02-05:00 → 14:10-05:00",
+    "stage": "research: her as.me page fetched in full (inactive, no menu). Web search run for a logo/menu under 'Explicitly Lashed' Buffalo — none exists. One near-match found and deliberately NOT used: an Acuity page for 'EstheticsXCari', a differently-named business that is not linked from any of Cari's own materials — attributing its menu/prices to Explicitly Lashed would be inventing facts, so services stay at the general lash-service level with NO prices (see fieldGaps). No logo exists anywhere → step 3 CREATE. No phone/email/hours published anywhere."
+   },
+   {
+    "at": "2026-12-02T14:10-05:00 → 14:35-05:00",
+    "stage": "assets: logo generated on black ground (spelling verified: EXPLICITLY LASHED), hand-matted locally per the Logan Round 2 recipe, QA composites on white/dark/mid-tone/cream + junction zoom PASS; hero pair + 6 thematic stills generated and realism-inspected (1 regeneration: first mobile hero carried a smeared/blurred client face — regenerated with the face out of frame; final mobile hero is hands/tweezers/lash fan over the plum bed). Heroes finished to WebP, stills prepped to JPG (1400w, q84). Canva step: connector gap — local finish, recorded in fieldGaps."
+   }
+  ],
+  "builtFrom": [
+   "GATE CHECK PASS (Dec 2, 2026): (1) DIRECT ASK — Cari's own Facebook post, Jul 8, 2026: 'Who make websites???' (proof: https://facebook.com/100005714029200/posts/pfbid0qGcCTEpiJ6N89SfPPuzRJbr7ZBQsJ1TsD3T7jNuLpvm7rLgEXQqN4Qp6ut2jvteLl/). (2) IDENTITY — her own FB profile (facebook.com/carianna.brown.52) bio reads 'LASH TECH'; the deep pass confirmed the business name Explicitly Lashed and Buffalo, NY from her own profile materials (ask #198 / W082, seen in Ju's logged-in Chrome, Dec 2, 2026). Her Walmart Supercenter job is an employer, not the business, and is not used. (3) CONTACT — Facebook Message button on her profile; no email or phone is published anywhere. (4) NO-WEBSITE GATE (Dec 2, 2026) — her only web link, explicitlylashed.as.me, was opened during this build: an Acuity Scheduling page reading 'Online scheduling is not currently available — Please contact the business directly.' A dead booking page, not a website; web search finds no site for the business.",
+   "Every service on this page is a standard lash-technician service category described in general terms only — no price, duration, policy or product claim appears anywhere, because Cari publishes none on her own materials. The 'EstheticsXCari' Acuity menu returned by web search was NOT used: it is a differently-named business not linked from her materials (recorded in fieldGaps)."
+  ],
+  "colors": {
+   "dark": "#221118",
+   "primary": "#71324A",
+   "source": "No published brand colours exist (no logo, site or branded materials to pull from). Palette created for the created brand identity: deep berry plum #71324A grounded on near-black plum #221118, with blush/cream grounds — drawn from the lash studio world (plum velvet, rose-gold light) carried through the generated imagery. Distinct from the fleet's other plum-family builds: Dreamin Bundles (bright pink #C05C8E, hair) and Curves of Ixonia (violet #762788, fitness)."
+  },
+  "dec1Checks": {
+   "clarityAtAGlance": "PASS — eyebrow states 'Buffalo, NY · Lash Extensions · Fills & Lifts'; headline 'Lash Extensions in Buffalo, NY'; subheadline names the offer plainly (classic, hybrid and volume sets, fills, lifts and removals by Cari); service names are the standard, self-explanatory lash-service categories.",
+   "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected at full size: desktop (lash artist working over a client on a plum-velvet bed, rose-gold lamp, clean blush wall as the left third) and mobile (artist's hands, tweezers and a lash fan filling the frame over the plum bed — no face in frame). First mobile attempt was regenerated (blurred client face). All 6 stills inspected — real skin/fabric textures, correctly formed tweezers and lash trays, no waxy surfaces, no garbled text (no text anywhere), no faces in focus.",
+   "heroRenderSize": "PASS both viewports — desktop (1920×1280): the appointment scene (artist, client, bed, lamp) occupies the right ~68% of frame width and ~100% of height; the trade reads instantly. Mobile (1280×1920): hands + tweezers + lash fan occupy ~95% of frame width and ~55% of height, bed filling the rest — subject large and unmistakable.",
+   "hoursProminent": "No clock hours are published anywhere (appointment-only, and her booking page is inactive) — honest descriptive rows built from her real situation instead (by appointment; message Cari on Facebook to book; online scheduling currently inactive), rendered in the announcement bar, footer Hours card and booking card per the template. No time invented; gap recorded in fieldGaps.",
+   "imageCount": "PASS — 14 image instances: hero background (desktop + mobile compositions), 6 service images, 6 gallery images.",
+   "mapRealGoogleEmbed": "Set from JSON map field {query: 'Buffalo, NY', zoom: 12} — her confirmed town only; no street address is published and none was invented. Live-markup embed check recorded in verify.md.",
+   "pop": "PASS — deep berry-plum/cream system with the created Bodoni-style serif wordmark + eyelash flourish logo, Bodoni Moda display type, plum-and-rose-gold studio imagery throughout; reads as a premium lash studio site, not a template."
+  },
+  "fieldGaps": [
+   "logo: STEP 3 of the sourcing order — CREATED because none exists. FIND was genuinely attempted: her FB profile (deep pass) shows no logo, her as.me page carries none, and web search (Dec 2, 2026) finds no logo or branding for Explicitly Lashed. The created mark (rose-gold Bodoni-style serif wordmark + a single eyelash flourish) is matched to the created plum palette and the page display face, generated on a pure black ground and hand-matted locally with PIL, QA-passed on white/dark/mid-tone/cream + junction zoom. If Cari has a real logo, swap it in before any send.",
+   "services/prices: Cari publishes NO service menu or prices on her own materials — her only booking page (explicitlylashed.as.me) is inactive and lists nothing. The six services shown are the standard lash-technician categories described in general terms, with price: null throughout. NOT USED: the 'EstheticsXCari' Acuity page that web search surfaces — a differently-named business (esthetics by a 'Cari') that is not linked from any of Cari's own materials; its menu and prices may or may not be hers and were not attributed. Pull her real menu + prices from Cari before any send.",
+   "hours: no clock hours published anywhere → descriptive rows only (by appointment; book by Facebook message; online scheduling currently inactive). No times invented. Real hours needed before any send if she wants them shown.",
+   "phone/email: neither is published anywhere → phone: null, email: null (the factory hides placeholders; the contact block is carried by Facebook Messenger + the booking form + the Buffalo location line). Real phone/email needed before any send.",
+   "address: no street address published → address carries the descriptive locality line 'Buffalo, NY — appointments by Facebook message' (so the footer Visit card + map render, per the fleet's descriptive-locality precedent) and the map query is 'Buffalo, NY' at zoom 12. No address invented. Confirm her studio address with Cari before any send if she wants it shown.",
+   "photos: no business photos are pullable (her FB materials are not connector-readable and her booking page is inactive) → all imagery is generated for the concept and the gallery text says so; swap in Cari's own work photos on the live site.",
+   "canva: the Role-3 Canva finish could not run through the connector (standing gap for the whole mock line). Heroes were finished locally instead (sizing, WebP) — the same treatment the Dec 1/2 fleet shipped with; recorded here per the both-steps rule's gap clause.",
+   "reviews: none published anywhere → rating null, reviews empty; the reviews section does not render."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Bodoni Moda",
+    "body": "Poppins",
+    "display": "Bodoni Moda"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published brand typography exists to match against (recorded in fieldGaps); the pairing deliberately serves the created brand identity and echoes the created logo's high-fashion serif lettering. (b) READABLE — Bodoni Moda is used for headlines only; Poppins body text is clean and highly legible; no script or display face in any page text.",
+   "identified": "No published brand typography exists (no logo/site/booking-page branding to match). The created logo's lettering is an elegant high-contrast Didone serif — the brand's serif character is carried by the logo artwork and echoed in the page display face.",
+   "why": "Bodoni Moda (the library's high-fashion Didone serif — the beauty/editorial face) echoes the created wordmark; Poppins is a clean geometric sans that keeps the body soft and highly legible. Set EXPLICITLY in the JSON. Distinctness: Bodoni Moda displays elsewhere pair with Jost (Eclipse), Roboto (Charlotte Southern Lions) and Montserrat (Kash Odeur) bodies — no other mock pairs Bodoni Moda with Poppins."
+  }
+ },
+ "about": "Explicitly Lashed is Cari's lash studio in Buffalo, NY. Her own profile says it in two words — LASH TECH — and lashes are the whole business: full sets built lash by lash, fills that keep them fresh, lifts and gentle removals. Every appointment is one-on-one with Cari, booked by messaging her on Facebook.",
+ "address": "Buffalo, NY — appointments by Facebook message",
+ "announcement": {
+  "hours": "By appointment — message Cari on Facebook to book",
+  "mobilePill": "Lashes · Buffalo, NY",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Explicitly Lashed · Buffalo, NY · By appointment",
+  "cardTitle": "Book Your Appointment",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Set you're booking",
+   "placeholder": "Classic, hybrid, volume, wispy…"
+  },
+  "eyebrow": "Book",
+  "footnote": "Cari's online scheduling page is currently inactive — messaging her on Facebook is the way to book. She confirms every appointment personally.",
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "The look you're after, your preferred day…"
+  },
+  "slots": null,
+  "submitLabel": "Send Booking Request",
+  "text": "Tell Cari the set you're after and when suits you — or message her directly on Facebook. She confirms every appointment personally.",
+  "title": [
+   "Book With",
+   "Cari"
+  ]
+ },
+ "businessName": "Explicitly Lashed",
+ "ctaBand": {
+  "bookLabel": "Book With Cari ↓",
+  "callLabel": "Message Cari on Facebook",
+  "kicker": "Explicitly Lashed · Buffalo, NY · By appointment",
+  "title": [
+   "Your Lashes,",
+   "*Handled.*"
+  ]
+ },
+ "ctaText": null,
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Bodoni Moda",
+  "body": "Poppins",
+  "display": "Bodoni Moda"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Book With Cari",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Lash Extensions · Buffalo, NY",
+  "title": "Wake up lashed."
+ },
+ "gallery": {
+  "eyebrow": "EXPLICITLY LASHED",
+  "images": [
+   {
+    "alt": "Inside the studio — a plum-velvet treatment bed, rose-gold arc lamp and Cari's tools laid out by the window",
+    "src": "generated/explicitly-lashed-gen-4.jpg"
+   },
+   {
+    "alt": "The finished work — a close-up of a full, fanned set of lash extensions on a closed eye",
+    "src": "generated/explicitly-lashed-gen-1.jpg"
+   },
+   {
+    "alt": "Cari's tools of the trade — lash trays, rose-gold tweezers and spoolies on plum silk",
+    "src": "generated/explicitly-lashed-gen-3.jpg"
+   },
+   {
+    "alt": "Lash care, laid out — cleanser, serums and cotton pads on a marble tray",
+    "src": "generated/explicitly-lashed-gen-5.jpg"
+   },
+   {
+    "alt": "Mid-appointment — a client resting on the plum bed while Cari works, seen over her shoulder",
+    "src": "generated/explicitly-lashed-gen-6.jpg"
+   },
+   {
+    "alt": "The appointment in full — artist, client and rose-gold lamp in the plum-toned studio",
+    "src": "generated/explicitly-lashed-hero.webp"
+   }
+  ],
+  "text": "The world of Explicitly Lashed — sets, fills and lifts in Buffalo. This concept mock's imagery is generated; on the live site this gallery carries Cari's own client photos.",
+  "title": "The Work."
+ },
+ "guarantee": null,
+ "headline": "Lash extensions in Buffalo, NY",
+ "hero": {
+  "background": {
+   "desktop": "generated/explicitly-lashed-hero.webp",
+   "mobile": "generated/explicitly-lashed-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Buffalo, NY · Lash Extensions · Fills & Lifts",
+  "headline": [
+   "Lashes, Done",
+   "*Explicitly.*"
+  ],
+  "primaryCta": {
+   "label": "Book With Cari",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Services",
+  "secondaryCta": {
+   "label": "See The Services",
+   "target": "services"
+  },
+  "stats": [],
+  "subheadline": "Explicitly Lashed is Cari's lash studio in Buffalo — **classic, hybrid and volume sets**, fills, lifts and safe removals, every appointment one-on-one and built lash by lash.",
+  "tagline": "Classic · Hybrid · Volume · Wispy"
+ },
+ "hours": [
+  {
+   "days": "Appointments",
+   "time": "By appointment — message Cari on Facebook to book"
+  },
+  {
+   "days": "Online scheduling",
+   "time": "Currently inactive — Facebook message is the way to book"
+  },
+  {
+   "days": "Full sets & fills",
+   "time": "Booked one-on-one with Cari — allow time to relax and be lashed"
+  }
+ ],
+ "lead": {
+  "askQuote": "Who make websites???",
+  "askType": "owner",
+  "askerHandle": "Cari Cari Cari · facebook.com/carianna.brown.52",
+  "askerName": "Cari Cari Cari",
+  "contactMethod": "Facebook Messenger (Message button on her profile)",
+  "platform": "Facebook",
+  "postDate": "2026-07-08",
+  "sourcePostUrl": "https://facebook.com/100005714029200/posts/pfbid0qGcCTEpiJ6N89SfPPuzRJbr7ZBQsJ1TsD3T7jNuLpvm7rLgEXQqN4Qp6ut2jvteLl/",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Explicitly Lashed logo — rose-gold serif wordmark with an eyelash flourish (created for this concept; no logo exists in the business's public materials)",
+  "src": "generated/explicitly-lashed-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Buffalo, NY",
+  "zoom": 12
+ },
+ "model3d": "lipstick",
+ "model3dTrade": "beauty/makeup, cosmetics — the stockpile's lipstick figure is the closest beauty-trade match for a lash studio (no lash-specific figure exists); it is unused elsewhere in the fleet",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About",
+   "target": "process"
+  },
+  {
+   "label": "Book",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Book With Cari",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": null,
+ "process": {
+  "eyebrow": "Meet Cari",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Every set built lash by lash, one-on-one",
+   "Classic, hybrid, volume & wispy styles",
+   "Fills, lifts & safe removals",
+   "By appointment — message to book"
+  ],
+  "promisesTitle": "Why clients book Cari",
+  "steps": [
+   {
+    "body": "Her own profile bio is two words: LASH TECH. Lashes aren't a side service at Explicitly Lashed — they're the whole business, and every set gets a specialist's full attention.",
+    "icon": "face-smile",
+    "title": "A Lash Specialist"
+   },
+   {
+    "body": "No hand-offs and no strangers — the person you message is the person who does your lashes. Cari takes every appointment herself, start to finish.",
+    "icon": "heart",
+    "title": "One-On-One, Always"
+   },
+   {
+    "body": "Buffalo based and appointment-only, so the chair is ready when you are — message Cari on Facebook, tell her the look you're after, and she confirms your slot personally.",
+    "icon": "map-pin",
+    "title": "Buffalo, By Appointment"
+   }
+  ],
+  "text": "Explicitly Lashed is Cari's own lash studio, and Cari is the whole experience — artist, booker and the name on the door. That's the point: you message her, you sit with her, and you leave lashed.",
+  "title": [
+   "One Artist,",
+   "One *Chair.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The natural classic: one extension applied to each of your own lashes for a darker, longer lash line that still looks like you — just more. The everyday set clients start with.",
+   "icon": "sparkles",
+   "image": "generated/explicitly-lashed-gen-1.jpg",
+   "name": "Classic Lash Extensions",
+   "price": null
+  },
+  {
+   "blurb": "The in-between set: classic lashes and soft volume fans mixed through the lash line for more fullness than a classic, without going full glam. Texture and body, still wearable every day.",
+   "icon": "face-smile",
+   "image": "generated/explicitly-lashed-gen-6.jpg",
+   "name": "Hybrid Lash Extensions",
+   "price": null
+  },
+  {
+   "blurb": "The fullest look: handmade fans of fine lashes on each natural lash for a dense, fluffy, glamorous line. Built lash by lash at your appointment, mapped to your eyes.",
+   "icon": "heart",
+   "image": "generated/explicitly-lashed-gen-2.jpg",
+   "name": "Volume Lash Extensions",
+   "price": null
+  },
+  {
+   "blurb": "The textured look: wispy spikes and varied lengths layered through the set for that fluttery, piecey finish — the set for clients who want their lashes to look styled, not just full.",
+   "icon": "star",
+   "image": "generated/explicitly-lashed-gen-3.jpg",
+   "name": "Wispy & Textured Sets",
+   "price": null
+  },
+  {
+   "blurb": "Sets shed with your natural lashes — fills replace what's grown out and keep the line full and even. Book them regularly and your set never reaches the sparse stage.",
+   "icon": "calendar",
+   "image": "generated/explicitly-lashed-gen-5.jpg",
+   "name": "Lash Fills",
+   "price": null
+  },
+  {
+   "blurb": "A lift curls and lifts your own natural lashes for a wide-awake look with no extensions at all — and when it's time for a break, removals take extensions off gently, without pulling your natural lashes with them.",
+   "icon": "shield-check",
+   "image": "generated/explicitly-lashed-gen-4.jpg",
+   "name": "Lash Lift & Safe Removal",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The Services",
+  "featuredLabel": "Book With Cari →",
+  "text": "The Explicitly Lashed menu — full sets, fills, lifts and removals. Message Cari on Facebook for her current prices and to book.",
+  "title": "Sets, Fills & Lifts."
+ },
+ "slug": "explicitly-lashed",
+ "social": {
+  "facebook": "https://www.facebook.com/carianna.brown.52",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#221118",
+  "primary": "#71324A"
+ },
+ "town": "Buffalo, NY",
+ "trade": "Lash studio — lashes, fills, lifts & removal",
+ "vibe": "soft-luxe"
+}
