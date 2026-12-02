@@ -1,0 +1,347 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T12:52-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-02T12:52-05:00 → 12:56-05:00",
+    "stage": "research (confirmed facts from the Chrome deep pass, Dec 2, 2026: brand + trade from his own pinned post Jan 30, 2024; Bristol UK; FB Message contact; no website linked; ask #244 verbatim + proof link). No browser work in this build — facts supplied verified."
+   },
+   {
+    "at": "2026-12-02T12:56-05:00 → 13:08-05:00",
+    "stage": "assets (heroes desktop+mobile + 8 thematic stills generated hyper-real and realism-inspected — all faces from behind/blurred, no text; logo CREATED step-3 and hand-matted per Logan Round 2 recipe, QA composites passed; PIL finish in place of Canva — recorded gap, same as prior builds)"
+   },
+   {
+    "at": "2026-12-02T13:08-05:00",
+    "stage": "JSON written"
+   }
+  ],
+  "builtFrom": [
+   "Master Tracker ask #244: Warren Ryan, Facebook direct paid ask, posted 2026-09-17, proof https://facebook.com/100092276826326/posts/pfbid02fZJRute8B64aWBGwQy5z9WGrSww7nVxvXJUsMYhn9FhBsTZuYcDMisZLfbGfm2Rcl/",
+   "Chrome deep pass (Dec 2, 2026, Ju's logged-in Chrome): his pinned post (Jan 30, 2024) names the brand 'Warren Inspire' and describes public speaking coaching for entrepreneurs — keynotes + personalised coaching programmes, 'go-to expert for entrepreneurs seeking to drive revenue'.",
+   "Deep pass: town Bristol, UK; contact = Facebook Message button on his profile; no email/phone published; NO website linked anywhere on his profile."
+  ],
+  "colors": {
+   "dark": "#082A2E",
+   "primary": "#00525D",
+   "source": "Sampled this run from the CREATED logo (step 3 — no published palette exists in his confirmed materials): the logo's teal bars sampled #00525D set as primary; dark #082A2E is that teal deepened toward black for grounds. The logo's amber #E3A543 is carried in the logo artwork and the stage imagery. Recorded as derived from the created mark, never claimed as his published brand colours."
+  },
+  "fieldGaps": [
+   "NON-US FLAG: UK-based business (see _meta.nonUsFlag). UK spelling used throughout ('personalised', 'programme').",
+   "logo: CREATED (sourcing step 3) — no logo exists in his confirmed public materials (deep pass found none on his profile). Created to fit: rising voice-bars motif in deep teal + 'WARREN INSPIRE' in bold geometric caps in warm amber, generated on a pure black ground and hand-matted locally per the Logan Round 2 recipe (smoothstep key + un-premultiply + shadow-zeroing). Passed the logo QA gate locally (white/dark/mid-tone/cream composites + lettering zoom — no box, halo or fringe; spelling verified WARREN INSPIRE). The artwork carries the full name, so nav = logo alone satisfies NAV = LOGO + NAME. Live-file recheck recorded in verify.md.",
+   "photos: NO REAL PHOTOS AVAILABLE to this build — his profile photos are personal (never a mock asset, per pipeline rules) and none were supplied. The entire image set is generated thematic stills in his teal/amber stage world. If Warren supplies stage photos, they take the gallery slots on the live site.",
+   "Canva finish: the mandatory Role 3 Canva step could not run from this environment (standing gap, same as all Dec 1–2 builds); heroes and stills were finished with PIL (crop/size/quality) instead and the finished copies are in the lead folder's canva/. Recorded, not hidden.",
+   "phone: none published anywhere found — phone null (a fake/placeholder number can never render, per factory validate). Contact block is carried by the Facebook message route + booking form.",
+   "email: none published anywhere found — email null. No placeholder email is shown as a fact.",
+   "hours: no clock hours published (a coach works by appointment — his materials publish none). The Hours card carries descriptive rows instead ('Coaching Programmes — By appointment…'; 'Keynotes & Events — Booked by enquiry…'). Nothing invented.",
+   "prices: none published for keynotes or coaching — no prices on the mock. Nothing invented.",
+   "reviews/ratings: none verified — rating/reviewCount null, reviews empty; no trust numbers fabricated.",
+   "address: no street address published — the address line is the descriptive placeholder 'Based in Bristol, UK — coaching in person & online' (Logan/Russ precedent; the factory only renders the footer map when an address line exists). The map itself is a real Google embed for Bristol, UK — his published town. No street address invented."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Instrument Serif",
+    "body": "Inter",
+    "display": "Poppins"
+   },
+   "dec1Checks": {
+    "branding": "PASS — no published typography exists in his confirmed materials; the pairing was chosen deliberately for the trade: Poppins' bold geometric caps echo the created wordmark's lettering (geometric sans, stage-poster confidence) and suit an entrepreneur-facing speaking brand; distinct from every other mock's pairing (nearest, Montserrat/Figtree and Poppins/Nunito, differ in body and accent).",
+    "readability": "PASS — Poppins at heading sizes and Inter body are both clean, highly legible faces; no script or display face in page text.",
+    "rule": "Ju Dec 1, 2026 ruleset — fonts both checks"
+   },
+   "identified": "No published branding typography in the confirmed research (no website, no logo, no graphics supplied). Deliberate trade match recorded instead — see dec1Checks.branding."
+  },
+  "nonUsFlag": "NON-US LEAD — Warren Ryan / Warren Inspire is based in BRISTOL, UNITED KINGDOM (his own profile, confirmed by the Chrome deep pass Dec 2, 2026). Built per the Oshay's / Intuitive Flow precedent with his real UK location. FLAG prominently in the send list before any outreach decision."
+ },
+ "about": "Warren Inspire is the public speaking coaching practice of Warren Ryan, based in Bristol. Warren coaches entrepreneurs to speak with confidence and clarity — on stage, on camera and in the room where deals happen — through keynote speaking and personalised coaching programmes. His own description of the work: a public speaking coach and go-to expert for entrepreneurs seeking to drive revenue through speaking.",
+ "address": "Based in Bristol, UK — coaching in person & online",
+ "announcement": {
+  "hours": "Coaching by appointment — message Warren on Facebook to start",
+  "mobilePill": "Speaking Coaching",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Keynotes · 1:1 coaching · Bristol & online",
+  "cardTitle": "Message Warren",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you interested in?",
+   "placeholder": "A keynote booking, 1:1 coaching, a workshop…"
+  },
+  "eyebrow": "Begin",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything you'd like Warren to know",
+   "placeholder": "Your business, your next stage date, where speaking feels hard right now…"
+  },
+  "slots": null,
+  "submitLabel": "Send My Message",
+  "text": "Every engagement starts the same way — a message. Tell Warren what you're working towards and he'll come back to you. Warren is on Facebook — that's the fastest way to reach him.",
+  "title": [
+   "Start The",
+   "Conversation"
+  ]
+ },
+ "businessName": "Warren Inspire",
+ "ctaBand": {
+  "bookLabel": "Message Warren ↓",
+  "callLabel": null,
+  "kicker": "Your voice is the pitch",
+  "title": [
+   "Own",
+   "The Room."
+  ]
+ },
+ "ctaText": "Start With A Message",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Poppins",
+  "body": "Inter",
+  "accent": "Instrument Serif"
+ },
+ "footer": {
+  "about": "Warren Inspire — Warren Ryan. Public speaking coaching for entrepreneurs: keynotes and personalised coaching programmes, from Bristol, UK. Reach Warren by Facebook message.",
+  "button": {
+   "label": "Start The Conversation",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Your voice, amplified",
+  "title": "The room is waiting."
+ },
+ "gallery": {
+  "eyebrow": "Warren Inspire",
+  "title": "The World Of The Work.",
+  "text": "The stage, the workshop room, the rehearsal — the settings this coaching lives in. Thematic imagery for this concept; Warren's own photos take these slots on the live site.",
+  "images": [
+   {
+    "alt": "A stage set for a keynote — lectern and microphone in a warm spotlight",
+    "src": "generated/warren-inspire-gen-1.jpg"
+   },
+   {
+    "alt": "A one-to-one coaching session at a wooden table, notebooks open",
+    "src": "generated/warren-inspire-gen-2.jpg"
+   },
+   {
+    "alt": "A founder workshop — presenter at a whiteboard, attendees with laptops",
+    "src": "generated/warren-inspire-gen-3.jpg"
+   },
+   {
+    "alt": "A stage microphone and earset resting on a lectern",
+    "src": "generated/warren-inspire-gen-4.jpg"
+   },
+   {
+    "alt": "A conference audience applauding a keynote",
+    "src": "generated/warren-inspire-gen-5.jpg"
+   },
+   {
+    "alt": "A virtual coaching setup — laptop, ring light and microphone",
+    "src": "generated/warren-inspire-gen-6.jpg"
+   },
+   {
+    "alt": "A blank notebook and fountain pen — where every talk starts",
+    "src": "generated/warren-inspire-gen-7.jpg"
+   },
+   {
+    "alt": "Talking with founders in the foyer after a keynote",
+    "src": "generated/warren-inspire-gen-8.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/warren-inspire-hero.jpg",
+   "mobile": "generated/warren-inspire-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Public Speaking Coaching · Bristol, UK",
+  "headline": [
+   "Speak Like",
+   "The *Expert.*"
+  ],
+  "primaryCta": {
+   "label": "Start With A Message",
+   "target": "schedule"
+  },
+  "scrollCue": "Explore Coaching",
+  "secondaryCta": null,
+  "stats": [
+   {
+    "label": "Keynotes for conferences & events",
+    "value": "Live"
+   },
+   {
+    "label": "Personalised coaching programmes",
+    "value": "1:1"
+   },
+   {
+    "label": "For founders who sell by speaking",
+    "value": "Entrepreneurs"
+   }
+  ],
+  "subheadline": "**Warren Inspire** — public speaking coaching for entrepreneurs. Keynotes that hold a room, and personalised coaching that turns your voice into revenue.",
+  "tagline": "Keynote speaking · 1:1 coaching programmes · Bristol & online"
+ },
+ "hours": [
+  {
+   "days": "Coaching Programmes",
+   "time": "By appointment — message Warren on Facebook to start"
+  },
+  {
+   "days": "Keynotes & Events",
+   "time": "Booked by enquiry — dates confirmed per event"
+  }
+ ],
+ "lead": {
+  "askQuote": "Is anyone good at designing wix websites? Paid opportunity",
+  "askType": "owner",
+  "askerName": "Warren Ryan",
+  "notes": "Master Tracker ask #244. Direct paid ask on Facebook, posted Sep 17, 2026 (10 comments at screening). Business unnamed in the ask; identity confirmed by the Chrome deep pass (Dec 2, 2026) from Warren's own pinned post (Jan 30, 2024) naming the brand 'Warren Inspire' and describing him as a public speaking coach / go-to expert for entrepreneurs seeking to drive revenue. Town Bristol, UK — NON-US FLAG. No website linked anywhere on his profile (checked Dec 2, 2026) — Dec 2 build gate clear. Contact path: Facebook Message button on his profile. No email or phone published anywhere found.",
+  "platform": "Facebook",
+  "postDate": "2026-09-17",
+  "sourcePostUrl": "https://facebook.com/100092276826326/posts/pfbid02fZJRute8B64aWBGwQy5z9WGrSww7nVxvXJUsMYhn9FhBsTZuYcDMisZLfbGfm2Rcl/",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Warren Inspire",
+  "src": "generated/warren-inspire-logo.png"
+ },
+ "map": {
+  "query": "Bristol, UK",
+  "zoom": 11
+ },
+ "model3d": "studio-microphone",
+ "model3dTrade": "public speaking / keynote coaching — studio microphone (the speaker's instrument; exact trade match in the assets-3d library)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Coaching",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Warren's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Start The Conversation",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": [],
+ "process": {
+  "eyebrow": "Warren's Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Coaching built around your voice — not a script that sounds like someone else",
+   "Talks structured to position you as the expert, every time",
+   "Honest, direct feedback — and the practice to act on it",
+   "Speaking treated as a revenue channel, not a performance"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "icon": "chat",
+    "title": "Start With A Conversation",
+    "body": "It begins with a message. Warren gets to know you, your business and the rooms you want to own — a keynote stage, a pitch meeting, your own event."
+   },
+   {
+    "icon": "clipboard-check",
+    "title": "Build The Talk",
+    "body": "Together you shape the talk itself: the story, the structure and the moments your audience will remember — built from your real experience, in your real voice."
+   },
+   {
+    "icon": "rocket",
+    "title": "Deliver It Like The Expert",
+    "body": "Rehearsed, refined and ready. You step up able to hold the room — and speaking starts doing what it should: building your authority and driving revenue."
+   }
+  ],
+  "text": "Warren Ryan built Warren Inspire around one belief: for an entrepreneur, speaking is the fastest way to be seen as the go-to expert in your market. From Bristol, he coaches founders to find their voice and use it — in keynotes of his own and in personalised coaching programmes for the people he works with."
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Keynote Speaking",
+   "icon": "user-group",
+   "image": "generated/warren-inspire-gen-1.jpg",
+   "blurb": "Warren speaks at conferences, summits and business events — practical, high-energy keynotes on public speaking, confidence and communication for entrepreneurs who want their message to land and their audience to act."
+  },
+  {
+   "name": "1:1 Public Speaking Coaching",
+   "icon": "chat",
+   "image": "generated/warren-inspire-gen-2.jpg",
+   "blurb": "Personalised coaching programmes built around you: your voice, your stories, your offers. Work one-to-one with Warren to structure talks that position you as the go-to expert in your market — and drive revenue when you deliver them."
+  },
+  {
+   "name": "Workshops For Teams & Founders",
+   "icon": "clipboard-check",
+   "image": "generated/warren-inspire-gen-3.jpg",
+   "blurb": "Hands-on group sessions for founder communities and teams: build the talk, rehearse it, refine it. Everyone leaves with a presentation they can deliver with confidence — not just notes they meant to use."
+  },
+  {
+   "name": "Online Coaching",
+   "icon": "globe",
+   "image": "generated/warren-inspire-gen-6.jpg",
+   "blurb": "Coaching over video call, wherever you are. Prepare for a launch, a pitch or a stage date with the same personalised programme — structured sessions, honest feedback and practice between calls."
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Work With Warren",
+  "featuredLabel": "Start With A Message →",
+  "text": "Speaking is a skill, not a talent — and for entrepreneurs, it is the shortest route to being seen as the expert.",
+  "title": "Keynotes & Coaching."
+ },
+ "slug": "warren-inspire",
+ "social": {
+  "facebook": "https://facebook.com/100092276826326",
+  "instagram": null
+ },
+ "theme": {
+  "primary": "#00525D",
+  "dark": "#082A2E"
+ },
+ "town": "Bristol",
+ "trade": "Public speaking coaching for entrepreneurs",
+ "vibe": "bold"
+}
