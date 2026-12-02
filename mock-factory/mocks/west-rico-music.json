@@ -318,6 +318,14 @@
       {
         "at": "2026-12-01T22:08-05:00",
         "stage": "local build + inspect (mocks:check clean for slug — 0 errors, only the standard trade-defaults tip also carried by Drizm/DJ MTP; local out/ inspected: hero desktop+mobile, logo, 6 photos + 6 service images present; noindex, exact footer label, Poppins/Manrope fonts, zero Taylor's data, no placeholder phone/email, Facebook profile link verified in built HTML; no map embed — correct, no locality published; built logo.webp composited clean on dark)"
+      },
+      {
+        "at": "2026-12-01T22:10-05:00",
+        "stage": "publish (commit 9bb7b0b + push; deploy report confirmed commit == HEAD, west-rico-music live, 0 errors, 0 warnings)"
+      },
+      {
+        "at": "2026-12-01T22:20-05:00",
+        "stage": "verify (live 200 in 0.52 s, footer label, noindex, fonts, Facebook link, 15 image instances incl. logo, live logo QA composites + junction zoom passed, page weight ≈752 KB all-in — full record in verify.md; this buildLog-completion entry ships in a follow-up commit)"
       }
     ],
     "builtFrom": [
