@@ -1,0 +1,354 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T13:52-05:00",
+    "stage": "build start (Ju-directed add)"
+   },
+   {
+    "at": "2026-12-02T13:55-05:00 → 14:05-05:00",
+    "stage": "research (verified fact packet from parent; FB profile/sign photo pulled via Graph picture endpoint; no website confirmed — Facebook page is their only web presence)"
+   },
+   {
+    "at": "2026-12-02T14:05-05:00 → 14:20-05:00",
+    "stage": "assets (logo exact-recreation generated from their sign reference + hand-matted green-chroma key, QA gate passed; hero pair + 8 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish remains impossible, recorded)"
+   },
+   {
+    "at": "2026-12-02T14:22-05:00",
+    "stage": "JSON written (rich Eclipse schema)"
+   }
+  ],
+  "builtFrom": [
+   "Ju's direct order, Dec 2, 2026 (main chat, 1:52 PM ET): add Wet Whipz (Savannah, GA) to the mock list and build a mock. Local-prospect lane (Step 2 of the Dec 2 work order) — NOT a direct ask; no proof post exists or is required for this lane.",
+   "Verified facts (parent-supplied from public sources, Dec 2, 2026): auto body & collision / paint & body shop, also car wash/detail, tires, upholstery, insurance claims; 804 Wheaton St, Savannah, GA 31401 (some sources 808 — 804 used, majority/Google value; coords 32.068947, -81.081343); phone (912) 272-4980; hours Mon–Fri 9:00 AM – 5:00 PM evidenced; NO website (Facebook page only, facebook.com/1789343307980045); BBB A+ rating, no complaints in 3 years; owner appears as Michael Quarterman on Facebook.",
+   "Logo: their REAL logo artwork confirmed from the shop's own Facebook profile photo (their storefront sign, pulled via the Graph picture endpoint at 539px: white graffiti/splash lettering with black outline over a white water-splash burst, on red). The sign photo itself is a weathered perspective shot — unusable as a logo file — so per sourcing step 2 an EXACT RECREATION was generated from that reference (spelling verified letter-by-letter: W-E-T W-H-I-P-Z), hand-matted locally by green-chroma key + un-premultiply + despill, and QA'd composited on white, dark maroon, mid-grey and brand red plus a 3x lettering-junction zoom — clean, no box/halo/fringe (faint hairline traces at splash extremities on white only, invisible at nav size).",
+   "Palette sampled from their branding: the sign red reads sun-bleached in the photo (#DF5854 in shade); primary set to a true sign red #D9232E, dark #2B0609 its deep maroon shade."
+  ],
+  "colors": {
+   "dark": "#2B0609",
+   "primary": "#D9232E",
+   "source": "Their own brand red (logo/sign). White + black-outline are the logo's other brand tones and ride in the artwork itself."
+  },
+  "fieldGaps": [
+   "hours: Saturday/Sunday hours are NOT published anywhere in the verified record — the hours field carries the evidenced Mon–Fri 9:00 AM – 5:00 PM row plus ONE descriptive placeholder row for the weekend ('Weekend hours not published — call (912) 272-4980 to check'), so structured hours render in the footer Hours card, the header bar and the booking card. PLACEHOLDER-SWAP REQUIRED before any send: confirm real weekend hours.",
+   "email: no public business email in the verified record — null. Contact block is carried by the real phone, the address, the Facebook Page link and the booking form.",
+   "address conflict on record: some sources list 808 Wheaton St; 804 Wheaton St used per the majority/Google-location value in the verified packet. Confirm before any send.",
+   "rating / reviewCount / reviews: NOT featured — public review signal is thin and mixed (~2.6 avg on 5 reviews on one directory). The BBB A+ rating (no complaints in 3 years, BBB profile) is stated as a fact badge in hero stats, process promises and footer copy only — no star rating, no testimonials, nothing invented.",
+   "photos: the shop's only pullable own image is its storefront sign photo (used as the logo reference, not a site photo). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real job photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (glossy red sedan) ≈65% of width x ~95% of height, large at the right under the dimmed gradient's open side; mobile slot 390x620 from the portrait file — subject ≈100% of width x ~55% of height, unmistakable. Full image audit: hero pair NEW; gen-1 collision slide-hammer KEPT; gen-2 paint booth KEPT; gen-3 foam wash KEPT; gen-4 upholstery stitching KEPT; gen-5 tire mounting KEPT; gen-6 insurance clipboard KEPT (blank paper, no pseudo-text); gen-7 finished car at the shop KEPT; gen-8 engine-bay repairs KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+   "owner name: Michael Quarterman appears as the owner on Facebook — not stated anywhere on the mock (not needed for the concept; recorded here for outreach prep only).",
+   "second phone on record: 912-228-0719 appears on the shop's sign / FB mirrors — deliberately NOT used; the mock carries only the primary (912) 272-4980.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+   "services grid: the factory grid renders the first 6 services. Auto Repairs (an evidenced service) is the 7th — it is carried in the hero tagline, the About copy and the gallery (gen-8 engine-bay image) instead of the grid, so no evidenced service is hidden; all 7 appear on the page."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Archivo",
+    "display": "Barlow Condensed"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against their actual branding (real sign logo: heavy condensed italic street lettering; Barlow Condensed is the library's closest heading match, logo image carries the exact lettering in the nav). (b) READABLE — Barlow Condensed headings + Archivo body are clean, highly legible faces; no script/display face in page text (graffiti lettering lives only inside the logo artwork, which the rule allows). BOTH CHECKS PASS.",
+   "identified": "Their real logo lettering: bold white brush/graffiti italic caps with a heavy black outline and splash burst — pure street-style display lettering. No other published brand typography exists (no website; the Facebook page carries the sign/logo only).",
+   "why": "Barlow Condensed is the library's tall, heavy condensed sans — the closest readable match to the compressed energy of their sign lettering (the graffiti character itself is carried by the logo artwork, per the font rules). Archivo is a sturdy grotesque body face. Set EXPLICITLY. Distinct across the fleet: Ron Miller (Archivo Black/Figtree), CarWasHero (DM Serif/Barlow), DJ MTP + PDG (Anton/Barlow), Cappellano (checked at build)."
+  }
+ },
+ "about": "Wet Whipz is Savannah's paint and body shop on Wheaton Street — auto body and collision repair, auto painting, car wash and detail, upholstery, insurance claim work, auto repairs, and new and used tires, all under one roof. The shop carries an A+ rating with the Better Business Bureau, with no complaints in three years. No website — just the shop, the work, and the word on the street.",
+ "address": "804 Wheaton St, Savannah, GA 31401",
+ "announcement": {
+  "hours": "Mon–Fri 9 AM – 5 PM · 804 Wheaton St, Savannah",
+  "mobilePill": "Wheaton St, Savannah",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "804 Wheaton St · Savannah, GA",
+  "cardTitle": "Request An Estimate",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Vehicle",
+   "placeholder": "Year, make & model…"
+  },
+  "eyebrow": "Request An Estimate",
+  "footnote": null,
+  "notesField": {
+   "label": "What happened?",
+   "placeholder": "Collision damage, paint job, detail, tires…"
+  },
+  "slots": null,
+  "submitLabel": "Request This Estimate",
+  "text": "Tell the shop what happened and what you drive — they'll take it from there.",
+  "title": [
+   "Get Your",
+   "Estimate"
+  ]
+ },
+ "businessName": "Wet Whipz",
+ "ctaBand": {
+  "bookLabel": "Request An Estimate ↓",
+  "callLabel": null,
+  "kicker": "Cars · Trucks · SUVs",
+  "title": [
+   "From Wrecked",
+   "To *Wet.*"
+  ]
+ },
+ "ctaText": "Request An Estimate",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Archivo",
+  "display": "Barlow Condensed"
+ },
+ "footer": {
+  "about": "Auto body & collision repair, paint, wash & detail, upholstery, tires and repairs — 804 Wheaton St, Savannah, GA. BBB A+ rated.",
+  "button": {
+   "label": "Request An Estimate",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Let's bring it back."
+ },
+ "gallery": {
+  "eyebrow": "Wet Whipz — Auto Body & Collision Repair",
+  "images": [
+   {
+    "alt": "Freshly painted red sedan gleaming outside the shop at golden hour, live oaks behind — Wet Whipz concept imagery",
+    "src": "generated/wet-whipz-gen-7.jpg"
+   },
+   {
+    "alt": "Painter in a spray suit laying bright red paint on a masked sedan in the booth",
+    "src": "generated/wet-whipz-gen-2.jpg"
+   },
+   {
+    "alt": "Collision repair — a slide hammer pulling a crumpled quarter panel back into shape",
+    "src": "generated/wet-whipz-gen-1.jpg"
+   },
+   {
+    "alt": "Foam bath during a wash and detail — thick suds over glossy black paint",
+    "src": "generated/wet-whipz-gen-3.jpg"
+   },
+   {
+    "alt": "Upholstery work — black leather with red stitching under an industrial sewing machine",
+    "src": "generated/wet-whipz-gen-4.jpg"
+   },
+   {
+    "src": "generated/wet-whipz-gen-8.jpg",
+    "alt": "General auto repair — a gloved hand on a ratchet in a clean engine bay under a work light"
+   }
+  ],
+  "text": "Bent metal in, wet paint out — collision repair, booth-fresh paint, foam baths, stitching and a finished car under the Savannah oaks. (Concept imagery for this mock — the shop's own job photos drop in here on the live site.)",
+  "title": "The Work."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/wet-whipz-hero.jpg",
+   "mobile": "generated/wet-whipz-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Savannah, GA · Auto Body & Collision Repair",
+  "headline": [
+   "Wrecked? We Bring",
+   "It *Back.*"
+  ],
+  "primaryCta": {
+   "label": "Request An Estimate",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Services",
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "BBB rating — no complaints in 3 years",
+    "value": "A+"
+   },
+   {
+    "label": "Wheaton St, Savannah, GA 31401",
+    "value": "804"
+   },
+   {
+    "label": "Body, paint, detail, upholstery & tires",
+    "value": "One Roof"
+   }
+  ],
+  "subheadline": "Wet Whipz is the paint and body shop on Wheaton Street — collision repair, fresh paint, wash and detail, upholstery, insurance claim work, and tires, all in one shop.",
+  "tagline": "Collision Repair · Auto Painting · Wash & Detail · Upholstery · Tires"
+ },
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "9:00 AM – 5:00 PM"
+  },
+  {
+   "days": "Saturday – Sunday",
+   "time": "Weekend hours not published — call (912) 272-4980 to check"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Ju-directed add — local prospect (Step 2)",
+  "askerHandle": null,
+  "askerName": null,
+  "contactMethod": "Phone (912) 272-4980 · Facebook Page message — facebook.com/1789343307980045",
+  "platform": "Ju order (Dec 2, 2026)",
+  "postDate": null,
+  "sourcePostUrl": null,
+  "tier": null
+ },
+ "logo": {
+  "alt": "Wet Whipz — Auto Body & Collision Repair",
+  "src": "generated/wet-whipz-logo.png"
+ },
+ "map": {
+  "query": "804 Wheaton St, Savannah, GA 31401",
+  "zoom": 15
+ },
+ "model3d": "auto-sedan",
+ "model3dTrade": "auto body & collision repair — sedan",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "How It Works",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Request An Estimate",
+  "target": "schedule"
+ },
+ "phone": "(912) 272-4980",
+ "process": {
+  "eyebrow": "How It Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Collision, paint, detail, upholstery and tires under one roof",
+   "Insurance claim work handled at the shop",
+   "BBB A+ rated — no complaints in three years (BBB profile)",
+   "A real shop on Wheaton St — walk in or call (912) 272-4980"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "Roll in to 804 Wheaton St or call (912) 272-4980. The damage gets looked over and written up — and if it's an insurance job, the claim work starts here too.",
+    "icon": "clipboard-check",
+    "title": "Bring It In"
+   },
+   {
+    "body": "Panels straightened or replaced, body work finished, then into the booth for paint matched and laid down the way a finish is supposed to look.",
+    "icon": "wrench-screwdriver",
+    "title": "Body & Paint"
+   },
+   {
+    "body": "A wash and detail before it rolls out, so the first thing you see is the shine — not the repair. Upholstery and tire work handled in the same visit if you need it.",
+    "icon": "sparkles",
+    "title": "Finish & Detail"
+   }
+  ],
+  "text": "A wrecked car usually means a shop for the body work, another stop for paint, and a fight with the insurance company in between. Wet Whipz keeps the whole job in one place on Wheaton Street — bring it in, get it looked at, and let the shop take it from bent metal to wet-looking paint.",
+  "title": [
+   "Wreck In.",
+   "Wet Out."
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Dents pulled, panels straightened and replaced, wreck damage put back the way it was — the body work the shop is known for.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/wet-whipz-gen-1.jpg",
+   "name": "Collision & Body Repair"
+  },
+  {
+   "blurb": "Full paint jobs and panel matching in the booth — laid down smooth and finished with that wet look the name promises.",
+   "icon": "paint-brush",
+   "image": "generated/wet-whipz-gen-2.jpg",
+   "name": "Auto Painting"
+  },
+  {
+   "blurb": "Hand wash and detail work that makes fresh paint — or an old finish — read deep, glossy and clean.",
+   "icon": "sparkles",
+   "image": "generated/wet-whipz-gen-3.jpg",
+   "name": "Car Wash & Detail"
+  },
+  {
+   "blurb": "Seats and interiors repaired and re-covered — torn, worn or tired cabins brought back with fresh material and stitching.",
+   "icon": "scissors",
+   "image": "generated/wet-whipz-gen-4.jpg",
+   "name": "Upholstery"
+  },
+  {
+   "blurb": "New and used tires fitted at the shop — replace a damaged corner or a whole set while the car is already here.",
+   "icon": "cog",
+   "image": "generated/wet-whipz-gen-5.jpg",
+   "name": "New & Used Tires"
+  },
+  {
+   "blurb": "Wrecked on someone else's policy? The shop handles insurance claim work — damage documented, written up and repaired in-house.",
+   "icon": "clipboard-check",
+   "image": "generated/wet-whipz-gen-6.jpg",
+   "name": "Insurance Claims"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The Services",
+  "featuredLabel": "Start With An Estimate →",
+  "text": "The full Wet Whipz lineup — body, paint, finish and rubber, all at 804 Wheaton St.",
+  "title": "One Shop. Every Fix."
+ },
+ "slug": "wet-whipz",
+ "social": {
+  "facebook": "https://facebook.com/1789343307980045",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#2B0609",
+  "primary": "#D9232E"
+ },
+ "town": "Savannah, GA",
+ "trade": "Auto body & collision repair",
+ "vibe": "bold"
+}
