@@ -13,6 +13,14 @@
    {
     "at": "2026-12-02T18:04:37+00:00",
     "stage": "JSON written in the rich Eclipse schema (modelled on sublime-pilates.json). mocks:check + local build + push follow."
+   },
+   {
+    "at": "2026-12-02T18:28:48+00:00",
+    "stage": "publish: committed 0691d2c (mocks/supreme-acre-farms.json + 11 generated assets only) and pushed to origin main; Vercel deployed it in report commit 87f2b92 (a later sibling commit that contains 0691d2c). NOTE: the pre-publish local build collided with three concurrent sibling builds in the shared factory tree (ENOTEMPTY on .next/export cleanup) — mocks:check passed clean and the isolated Vercel build + full live verify carried the gate; recorded in verify.md."
+   },
+   {
+    "at": "2026-12-02T18:28:48+00:00",
+    "stage": "live verify PASS (verify.md in the lead folder): factory report live / 0 errors / 0 warnings; HTTP 200, HTML 112 KB in 1.11 s; footer label exact; noindex; Town Creek Google map embed in live markup; DM Serif Display + Nunito in markup; descriptive hours present; 0 Taylor's data; no placeholder phone/email; 'cannabis'/'hemp' absent from markup (trade caveat held); all 13 asset URLs 200; live logo.webp composited on white + navy and junction-zoomed — clean. Added to the Mock Outreach Order Space as entry #45 and to the dataset as Tier D #45. Total live lead mocks after this build: 50 (factory report at 87f2b92: 82 live entries − 32 templates/demos/examples = 50 lead mocks; the send list in the dataset/Space now runs to 45 entries, the other 5 live lead mocks being the 4 built-but-held entries and Mystica)."
    }
   ],
   "builtFrom": [
