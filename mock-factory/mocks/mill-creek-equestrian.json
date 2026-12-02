@@ -1,1 +1,377 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T18:08-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 24)"},{"at":"2026-12-02T18:08-05:00 → 18:11-05:00","stage":"research + gate (website gate re-opened first-hand: millcreekequestrian.com is a dated GoDaddy builder site, footer © 2018, whose /equestrian and /events subpages return 404 — a thin shell, NOT a complete modern website — GATE PASSES as outdated under the Step 2 premise. Contact paths re-confirmed: phone (912) 587-4072 on their site + Google listing + IG business record; email info@millcreekequestrian.com on their site (second published email michelle@millcreekequestrian.com on the IG business profile); IG @mcecevents (486 followers, business profile) + @mcechorses; FB Page. Facts confirmed: 407 Bruce Groover Rd, Statesboro, GA 30461 (their site + Google listing; the IG business record prints ZIP 30458 — 30461 carried, gap recorded); Google rating 4.8 / 31 reviews with hours Mon–Sat 8 AM–6 PM, Sun 1 PM–6 PM per the Google listing via the ridingstables.net mirror; 140 acres; full-service boarding + training, multidiscipline Western (reining, cow horse, ranch riding, trail) and English (jumping, dressage) per their own homepage; clinics & shows per their own site nav; weddings/events with the Manor, pond peninsula, historic barn and covered arena per their WeddingWire/The Knot listings and reviews; 300+ event guests per The Knot; owner Michelle Higdon named in their own public reviews. Logo FOUND on their own site (step 1): gold MC monogram framed by snaffle-bit chains on a deep espresso ground, 192×192.)"},{"at":"2026-12-02T18:11-05:00 → 18:16-05:00","stage":"assets (logo step-1 FOUND + step-2 finish: hand-matted locally per the Logan Round 2 recipe — dark espresso ground keyed out by max-channel ramp, un-premultiplied, upscaled 4× — QA composites on white/dark/mid/cream clean, spelling/monogram exact; hero pair + 8 thematic stills generated hyper-realistic, ALL realism-inspected PASS on a contact sheet (no faces in focus, no text/logos, no AI tells); hero desktop right-weighted crop so the grazing horses read large; 2 of the business's OWN photos ship (their barn across the pond; their covered arena building — both pulled from their own site); PIL prep hero 1920w, mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T18:17-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Cormorant Garamond / Lato / DM Serif Display)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Mill Creek Equestrian Center is sheet row 24.","Verified facts (re-verified at build time, Dec 2, 2026): Mill Creek Equestrian Center & Performance Horses — full-service equestrian boarding and training facility and wedding/event venue, 407 Bruce Groover Rd, Statesboro, GA 30461; phone (912) 587-4072; email info@millcreekequestrian.com; Google rating 4.8 across 31 reviews; hours per the Google listing Mon–Sat 8:00 AM – 6:00 PM, Sunday 1:00 PM – 6:00 PM. Their own homepage: 'a picturesque, 140-acre equestrian facility… specializing in premier boarding and training services… Whether your passion is Western reining, cow horse, ranch riding, or trail riding, or you enjoy English riding, jumping, or dressage, Mill Creek welcomes riders of all levels.' Their site nav carries Clinics & Shows and Events. Their WeddingWire/The Knot listings and reviews document the wedding side: the Manor (on-site lodging for the wedding party), a pond-side peninsula ceremony site, the historic barn, a state-of-the-art covered arena as rain backup, the 'Sippin' Spur' converted-trailer bar, and 300+ guest capacity (The Knot). Owner Michelle Higdon is named in the business's own public reviews.","Logo: FOUND (sourcing step 1) — the business's real MC bit-badge, served from their own website's files; finished per step 2 (hand-matted to transparency per the Logan Round 2 recipe and upscaled) because the found file is 192×192 with an opaque ground. Never redesigned: same gold MC monogram, same snaffle-bit chains, same gold (#C4AA4F sampled from the artwork).","Palette taken from the business's own logo artwork: antique gold #C4AA4F on deep espresso brown #28201E (both sampled from the logo file itself)."],"colors":{"dark":"#28201E","primary":"#C4AA4F","source":"Sampled directly from the business's own logo file (their site): ground #28201E deep espresso brown, monogram/bit gold #C4AA4F."},"fieldGaps":["photos: the business's Instagram is largely event posters and personal photos (rejected per the no-personal-photo rule); two of their OWN property photos ship (barn across the pond; covered arena building — pulled from their own website). The remaining imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in more of their real photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subjects (two grazing horses + white fence, right-weighted after the crop) ≈40% of width x ~85% of height under the dimmed gradient's open side, clean pasture/sky on the left third; mobile slot 390x620 from the portrait file — subject (chestnut horse at the fence) ≈55% of width x ~60% of height, unmistakable. Full image audit: hero pair NEW; gen-1 barn aisle KEPT; gen-2 arena schooling KEPT; gen-3 reining slide KEPT; gen-4 jumping KEPT; gen-5 covered arena KEPT; gen-6 pond ceremony KEPT; gen-7 sunrise fence KEPT; gen-8 barn reception KEPT — all 10 generated images realism-PASS on first generation, none regenerated. Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","reviews: three verbatim Google review texts are featured (via the ridingstables.net mirror of the Google listing); the mirror exposes no per-review authors — none invented (Kingdom Cuts precedent). WeddingWire separately rates the venue 5.0 / 6 reviews and The Knot 5.0 / 4 — the mock carries the Google figures only (4.8 / 31).","prices: no prices are published for boarding, training or events anywhere in the business's own materials — no service row carries a price rather than an invented one.","address ZIP: their site and Google listing print 407 Bruce Groover Rd, Statesboro, GA 30461; their Instagram business record prints ZIP 30458 for the same street address. 30461 (site + Google) is carried; confirm before any send.","email: info@millcreekequestrian.com (their site) is the primary email on the mock; their Instagram business profile also publishes michelle@millcreekequestrian.com — recorded here, not printed on the page.","socials: the business runs two Instagram accounts (@mcechorses for the farm, @mcecevents for weddings/events) and two Facebook presences (mcecstables, MCECEvents) — the mock's social fields carry the farm pair its own homepage links first (@mcechorses / mcecstables); all four are recorded as contact routes in the dataset.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"DM Serif Display","body":"Lato","display":"Cormorant Garamond"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the business's own branding is classical serif: its logo is a gold serif MC monogram, its event graphics set 'Equestrian Center' in serif capitals under a script wordmark (script lives only inside their artwork, never in page text). Cormorant Garamond's refined high-contrast serif matches that estate register for headings; DM Serif Display italic carries the accent word. (b) READABLE — Cormorant at display sizes + Lato body are clean, highly legible faces. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"Their logo lettering is a classic roman serif (gold MC monogram); their event-poster lockup pairs a script 'Mill Creek' with spaced serif capitals for 'EQUESTRIAN CENTER'; their website body text is a plain builder sans.","why":"Cormorant Garamond (display) echoes the logo's refined serif capitals and the wedding-estate register; Lato is a warm, readable body that sits well under it; DM Serif Display italic gives the highlighted headline word a classic note. Distinct across the fleet: Salon 3:23 pairs Cormorant Garamond with Jost and a Cormorant accent — this pairing (Cormorant + Lato + DM Serif Display) is a different combination, and no other equestrian/events mock exists in the set."}},"about":"Mill Creek Equestrian Center & Performance Horses is a full-service boarding and training facility on 140 acres at 407 Bruce Groover Rd in Statesboro — premier horse care for Western and English riders alike, and one of the area's most loved wedding and event venues, with a Manor, a pond-side ceremony lawn, a historic barn and a state-of-the-art covered arena.","address":"407 Bruce Groover Rd, Statesboro, GA 30461","announcement":{"hours":"Mon–Sat 8 AM – 6 PM · Sun 1 PM – 6 PM · 407 Bruce Groover Rd, Statesboro","mobilePill":"Bruce Groover Rd, Statesboro","showAddress":true},"booking":{"cardSubtitle":"407 Bruce Groover Rd · Statesboro, GA","cardTitle":"Plan A Visit","closedDays":[],"closedNote":null,"extraField":{"label":"I'm interested in","placeholder":"Boarding, training, a wedding tour…"},"eyebrow":"Plan A Visit","footnote":"Wedding dates book early — the venue's calendar stays full, so asking about your date sooner is smart.","notesField":{"label":"Anything we should know?","placeholder":"Your date, your horse, your discipline…"},"slots":null,"submitLabel":"Request This Visit","text":"Call or send a request — whether it's a stall for your horse, training, or a tour of the venue for your wedding day, the Mill Creek team will take it from there.","title":["Plan Your","Visit"]},"businessName":"Mill Creek Equestrian Center","ctaBand":{"bookLabel":"Plan A Visit ↓","callLabel":null,"kicker":"Boarding · Training · Western & English · Clinics & Shows · Weddings & Events","title":["Come See The","*Farm.*"]},"ctaText":"Plan A Visit","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"info@millcreekequestrian.com","fonts":{"accent":"DM Serif Display","body":"Lato","display":"Cormorant Garamond"},"footer":{"about":"Full-service boarding & training facility and wedding/event venue on 140 acres at 407 Bruce Groover Rd, Statesboro.","button":{"label":"Plan A Visit","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"See it in person."},"gallery":{"eyebrow":"Mill Creek — The Farm & The Venue","images":[{"alt":"The Mill Creek barn across the pond, with a white horse grazing — the farm's own photo","src":"generated/mill-creek-equestrian-photo-1.jpg"},{"alt":"Three horses at a white board fence at sunrise, mist over the pasture — Mill Creek concept imagery","src":"generated/mill-creek-equestrian-gen-7.jpg"},{"alt":"A wedding reception set inside the barn — farm tables, candles and string lights — Mill Creek concept imagery","src":"generated/mill-creek-equestrian-gen-8.jpg"},{"alt":"The farm's covered arena building in its pasture — Mill Creek's own photo","src":"generated/mill-creek-equestrian-photo-2.jpg"},{"alt":"A ceremony set on the pond peninsula at dusk — white chairs, string lights and lanterns on the water — Mill Creek concept imagery","src":"generated/mill-creek-equestrian-gen-6.jpg"},{"alt":"A western reining horse in a sliding stop, dust rising in the arena — Mill Creek concept imagery","src":"generated/mill-creek-equestrian-gen-3.jpg"}],"text":"Ponds, pastures, the old barn and the covered arena — the 140 acres couples and riders fall for. (Two photos are the farm's own; the rest is concept imagery for this mock — Mill Creek's real event photos drop in here on the live site.)","title":"The Farm."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/mill-creek-equestrian-hero.jpg","mobile":"generated/mill-creek-equestrian-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Boarding & Training · Weddings & Events · 140 Acres","headline":["Boarding, Training &","*Beautiful Events.*"],"primaryCta":{"label":"Plan A Visit","target":"schedule"},"scrollCue":"See The Farm","secondaryCta":{"label":"See The Farm","target":"gallery"},"stats":[{"label":"Google rating — 31 reviews","value":"4.8★"},{"label":"Acres of pasture, ponds & arenas","value":"140"},{"label":"Event guests, per The Knot listing","value":"300+"}],"subheadline":"Mill Creek Equestrian Center is a full-service boarding and training facility on 140 acres in Statesboro — premier care for Western and English riders, and a wedding and event venue with a Manor, a pond-side ceremony lawn and a covered arena.","tagline":"Premier Boarding · Training · Western & English · Clinics & Shows · Weddings & Events"},"hours":[{"days":"Monday – Saturday","time":"8:00 AM – 6:00 PM"},{"days":"Sunday","time":"1:00 PM – 6:00 PM"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 587-4072 · Email info@millcreekequestrian.com · Instagram DM (@mcecevents / @mcechorses) · Facebook Page message","platform":"Local Prospects sheet row 24 (source: Google)","postDate":null,"sourcePostUrl":"http://www.millcreekequestrian.com/","tier":null},"logo":{"alt":"Mill Creek Equestrian Center","src":"generated/mill-creek-equestrian-logo.png","withName":true},"map":{"query":"407 Bruce Groover Rd, Statesboro, GA 30461","zoom":13},"model3d":"horse","model3dTrade":"equestrian — horse","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Farm","target":"gallery"},{"label":"Reviews","target":"reviews"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Plan A Visit","target":"schedule"},"phone":"(912) 587-4072","process":{"eyebrow":"Our Story","numbers":[],"numbersTitle":null,"promises":["Premier boarding & training — Western and English under one roof","Weddings & events for 300+ guests","The Manor — the wedding party stays right on site","A covered arena — the rain plan that isn't a compromise","Clinics & shows through the year"],"promisesTitle":"What you can expect","steps":[{"body":"A picturesque 140-acre facility in Statesboro — pastures, ponds, an old barn and a state-of-the-art covered arena, built to be beautiful and welcoming for horses and riders alike.","icon":"map-pin","title":"140 Acres in Statesboro"},{"body":"Western reining, cow horse, ranch riding and trail riding on one side; English riding, jumping and dressage on the other. Riders of all levels and disciplines feel at home here.","icon":"sparkles","title":"Every Discipline at Home"},{"body":"Couples marry on the pond peninsula at dusk, celebrate in the barn, and stay the weekend in the Manor — owner Michelle Higdon is hands-on from the first tour to the last dance.","icon":"heart","title":"The Manor & The Pond"}],"text":"Mill Creek Equestrian Center is a picturesque, 140-acre equestrian facility offering a beautiful and welcoming environment for horses and riders alike. Specializing in premier boarding and training services, the farm fosters a community where equestrians of all disciplines feel at home — and on the events side, that same care has made it one of Statesboro's most loved places to get married, with reviewers calling it a fairy tale and its calendar booked well ahead.","title":["A Multidiscipline Farm,","A *Family* Welcome."]},"rating":4.8,"reviewCount":31,"reviews":[{"text":"I attended a wedding there recently and the facility is absolutely beautiful! Everything was perfect! What a wonderful place to have a wedding or any event."},{"text":"Absolute fairy tale! What a fabulous location for a 50th birthday! The property was absolutely stunning! No detail was left out! Mill Creek Equestrian Center is the perfect location for your most memorable life moments."},{"text":"September 12th, 2020 will forever be our favorite day... At our favorite place! Wow, where do we even begin?! Every second of the weekend was a dream and would not have been possible without the wonderful accommodations and folks at Mill Creek Equestrian Center. Y'all truly make the world go round!"}],"reviewsSection":{"badge":"Google Reviews","button":null,"text":"Real reviews from Mill Creek's Google profile — 4.8 stars across 31 reviews.","title":["What Guests","Say."]},"reviewsSource":"google","sections":["hero","ctaBand","services","gallery","reviews","process","booking"],"services":[{"blurb":"Premier full-service boarding on 140 acres — the picturesque, welcoming home-away-from-home for your horse that Mill Creek is known for.","icon":"home","image":"generated/mill-creek-equestrian-gen-1.jpg","name":"Premier Horse Boarding"},{"blurb":"Training and performance-horse services for riders of all levels, from a team that fosters a real community of equestrians.","icon":"trophy","image":"generated/mill-creek-equestrian-gen-2.jpg","name":"Training & Performance Horses"},{"blurb":"Reining, cow horse, ranch riding and trail riding — the Western disciplines are at home in Mill Creek's arenas and pastures.","icon":"sun","image":"generated/mill-creek-equestrian-gen-3.jpg","name":"Western Riding"},{"blurb":"English riding, jumping and dressage — the other half of a genuinely multidiscipline facility.","icon":"star","image":"generated/mill-creek-equestrian-gen-4.jpg","name":"English Riding"},{"blurb":"Clinics and shows through the year, with a state-of-the-art covered arena that keeps the schedule rain or shine.","icon":"calendar","image":"generated/mill-creek-equestrian-gen-5.jpg","name":"Clinics & Shows"},{"blurb":"A 140-acre estate venue for 300+ guests — pond-side ceremonies at dusk, the historic barn, the Manor for the wedding party, and a covered-arena rain plan.","icon":"heart","image":"generated/mill-creek-equestrian-gen-6.jpg","name":"Weddings & Events"}],"servicesSection":{"button":null,"eyebrow":"The Services","featuredLabel":"Plan Your Visit →","text":"Boarding and training are the heart of Mill Creek — and the same 140 acres host weddings and events that guests call a fairy tale. Every service below is the business's own, from its site and listings.","title":"Boarding, Training & Events."},"slug":"mill-creek-equestrian","social":{"facebook":"https://www.facebook.com/mcecstables/","instagram":"https://www.instagram.com/mcechorses"},"theme":{"dark":"#28201E","primary":"#C4AA4F"},"town":"Statesboro, GA","trade":"Equestrian boarding, training & event venue","vibe":"warm"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T18:08-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 24)"
+      },
+      {
+        "at": "2026-12-02T18:08-05:00 → 18:11-05:00",
+        "stage": "research + gate (website gate re-opened first-hand: millcreekequestrian.com is a dated GoDaddy builder site, footer © 2018, whose /equestrian and /events subpages return 404 — a thin shell, NOT a complete modern website — GATE PASSES as outdated under the Step 2 premise. Contact paths re-confirmed: phone (912) 587-4072 on their site + Google listing + IG business record; email info@millcreekequestrian.com on their site (second published email michelle@millcreekequestrian.com on the IG business profile); IG @mcecevents (486 followers, business profile) + @mcechorses; FB Page. Facts confirmed: 407 Bruce Groover Rd, Statesboro, GA 30461 (their site + Google listing; the IG business record prints ZIP 30458 — 30461 carried, gap recorded); Google rating 4.8 / 31 reviews with hours Mon–Sat 8 AM–6 PM, Sun 1 PM–6 PM per the Google listing via the ridingstables.net mirror; 140 acres; full-service boarding + training, multidiscipline Western (reining, cow horse, ranch riding, trail) and English (jumping, dressage) per their own homepage; clinics & shows per their own site nav; weddings/events with the Manor, pond peninsula, historic barn and covered arena per their WeddingWire/The Knot listings and reviews; 300+ event guests per The Knot; owner Michelle Higdon named in their own public reviews. Logo FOUND on their own site (step 1): gold MC monogram framed by snaffle-bit chains on a deep espresso ground, 192×192.)"
+      },
+      {
+        "at": "2026-12-02T18:11-05:00 → 18:16-05:00",
+        "stage": "assets (logo step-1 FOUND + step-2 finish: hand-matted locally per the Logan Round 2 recipe — dark espresso ground keyed out by max-channel ramp, un-premultiplied, upscaled 4× — QA composites on white/dark/mid/cream clean, spelling/monogram exact; hero pair + 8 thematic stills generated hyper-realistic, ALL realism-inspected PASS on a contact sheet (no faces in focus, no text/logos, no AI tells); hero desktop right-weighted crop so the grazing horses read large; 2 of the business's OWN photos ship (their barn across the pond; their covered arena building — both pulled from their own site); PIL prep hero 1920w, mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T18:17-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Cormorant Garamond / Lato / DM Serif Display)"
+      },
+      {
+        "at": "2026-12-02T18:2x-05:00 → 18:4x-05:00",
+        "stage": "publish + live verify PASS (commits 18a6033 build, 1ae3e33 hero/photo weight pass, 2bf93ef pond-photo crop; production reached 18a6033 with the slug live, 0 errors, 0 warnings; local factory build hung under shared-clone contention and was killed — verification ran in full against the LIVE deploy per fleet precedent. Live page HTTP 200, 125,806 bytes, ~0.8s fetch; exact footer label + noindex + real Google Map embed (407 Bruce Groover Rd, z13) + tel:+19125874072 + email + structured Google-listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Cormorant Garamond / Lato / DM Serif Display, Anton absent (0 refs); 0 Taylor's strings; all 15 asset URLs 200; total all-in ≈2.14 MB counting BOTH hero variants (a real visit loads one hero — 220 KB desktop / 77 KB mobile — plus lazy below-fold gallery); LIVE logo.webp re-composited on dark + cream — clean, spelling/monogram exact. Added to dataset as LP-21 + Mock Outreach Order Space LOCAL PROSPECTS section P21 + prospect checkpoint updated. Nobody contacted; sending HELD.)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Mill Creek Equestrian Center is sheet row 24.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Mill Creek Equestrian Center & Performance Horses — full-service equestrian boarding and training facility and wedding/event venue, 407 Bruce Groover Rd, Statesboro, GA 30461; phone (912) 587-4072; email info@millcreekequestrian.com; Google rating 4.8 across 31 reviews; hours per the Google listing Mon–Sat 8:00 AM – 6:00 PM, Sunday 1:00 PM – 6:00 PM. Their own homepage: 'a picturesque, 140-acre equestrian facility… specializing in premier boarding and training services… Whether your passion is Western reining, cow horse, ranch riding, or trail riding, or you enjoy English riding, jumping, or dressage, Mill Creek welcomes riders of all levels.' Their site nav carries Clinics & Shows and Events. Their WeddingWire/The Knot listings and reviews document the wedding side: the Manor (on-site lodging for the wedding party), a pond-side peninsula ceremony site, the historic barn, a state-of-the-art covered arena as rain backup, the 'Sippin' Spur' converted-trailer bar, and 300+ guest capacity (The Knot). Owner Michelle Higdon is named in the business's own public reviews.",
+      "Logo: FOUND (sourcing step 1) — the business's real MC bit-badge, served from their own website's files; finished per step 2 (hand-matted to transparency per the Logan Round 2 recipe and upscaled) because the found file is 192×192 with an opaque ground. Never redesigned: same gold MC monogram, same snaffle-bit chains, same gold (#C4AA4F sampled from the artwork).",
+      "Palette taken from the business's own logo artwork: antique gold #C4AA4F on deep espresso brown #28201E (both sampled from the logo file itself)."
+    ],
+    "colors": {
+      "dark": "#28201E",
+      "primary": "#C4AA4F",
+      "source": "Sampled directly from the business's own logo file (their site): ground #28201E deep espresso brown, monogram/bit gold #C4AA4F."
+    },
+    "fieldGaps": [
+      "photos: the business's Instagram is largely event posters and personal photos (rejected per the no-personal-photo rule); two of their OWN property photos ship (barn across the pond; covered arena building — pulled from their own website). The remaining imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in more of their real photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subjects (two grazing horses + white fence, right-weighted after the crop) ≈40% of width x ~85% of height under the dimmed gradient's open side, clean pasture/sky on the left third; mobile slot 390x620 from the portrait file — subject (chestnut horse at the fence) ≈55% of width x ~60% of height, unmistakable. Full image audit: hero pair NEW; gen-1 barn aisle KEPT; gen-2 arena schooling KEPT; gen-3 reining slide KEPT; gen-4 jumping KEPT; gen-5 covered arena KEPT; gen-6 pond ceremony KEPT; gen-7 sunrise fence KEPT; gen-8 barn reception KEPT — all 10 generated images realism-PASS on first generation, none regenerated. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "reviews: three verbatim Google review texts are featured (via the ridingstables.net mirror of the Google listing); the mirror exposes no per-review authors — none invented (Kingdom Cuts precedent). WeddingWire separately rates the venue 5.0 / 6 reviews and The Knot 5.0 / 4 — the mock carries the Google figures only (4.8 / 31).",
+      "prices: no prices are published for boarding, training or events anywhere in the business's own materials — no service row carries a price rather than an invented one.",
+      "address ZIP: their site and Google listing print 407 Bruce Groover Rd, Statesboro, GA 30461; their Instagram business record prints ZIP 30458 for the same street address. 30461 (site + Google) is carried; confirm before any send.",
+      "email: info@millcreekequestrian.com (their site) is the primary email on the mock; their Instagram business profile also publishes michelle@millcreekequestrian.com — recorded here, not printed on the page.",
+      "socials: the business runs two Instagram accounts (@mcechorses for the farm, @mcecevents for weddings/events) and two Facebook presences (mcecstables, MCECEvents) — the mock's social fields carry the farm pair its own homepage links first (@mcechorses / mcecstables); all four are recorded as contact routes in the dataset.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "DM Serif Display",
+        "body": "Lato",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business's own branding is classical serif: its logo is a gold serif MC monogram, its event graphics set 'Equestrian Center' in serif capitals under a script wordmark (script lives only inside their artwork, never in page text). Cormorant Garamond's refined high-contrast serif matches that estate register for headings; DM Serif Display italic carries the accent word. (b) READABLE — Cormorant at display sizes + Lato body are clean, highly legible faces. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their logo lettering is a classic roman serif (gold MC monogram); their event-poster lockup pairs a script 'Mill Creek' with spaced serif capitals for 'EQUESTRIAN CENTER'; their website body text is a plain builder sans.",
+      "why": "Cormorant Garamond (display) echoes the logo's refined serif capitals and the wedding-estate register; Lato is a warm, readable body that sits well under it; DM Serif Display italic gives the highlighted headline word a classic note. Distinct across the fleet: Salon 3:23 pairs Cormorant Garamond with Jost and a Cormorant accent — this pairing (Cormorant + Lato + DM Serif Display) is a different combination, and no other equestrian/events mock exists in the set."
+    }
+  },
+  "about": "Mill Creek Equestrian Center & Performance Horses is a full-service boarding and training facility on 140 acres at 407 Bruce Groover Rd in Statesboro — premier horse care for Western and English riders alike, and one of the area's most loved wedding and event venues, with a Manor, a pond-side ceremony lawn, a historic barn and a state-of-the-art covered arena.",
+  "address": "407 Bruce Groover Rd, Statesboro, GA 30461",
+  "announcement": {
+    "hours": "Mon–Sat 8 AM – 6 PM · Sun 1 PM – 6 PM · 407 Bruce Groover Rd, Statesboro",
+    "mobilePill": "Bruce Groover Rd, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "407 Bruce Groover Rd · Statesboro, GA",
+    "cardTitle": "Plan A Visit",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "I'm interested in",
+      "placeholder": "Boarding, training, a wedding tour…"
+    },
+    "eyebrow": "Plan A Visit",
+    "footnote": "Wedding dates book early — the venue's calendar stays full, so asking about your date sooner is smart.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Your date, your horse, your discipline…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Visit",
+    "text": "Call or send a request — whether it's a stall for your horse, training, or a tour of the venue for your wedding day, the Mill Creek team will take it from there.",
+    "title": [
+      "Plan Your",
+      "Visit"
+    ]
+  },
+  "businessName": "Mill Creek Equestrian Center",
+  "ctaBand": {
+    "bookLabel": "Plan A Visit ↓",
+    "callLabel": null,
+    "kicker": "Boarding · Training · Western & English · Clinics & Shows · Weddings & Events",
+    "title": [
+      "Come See The",
+      "*Farm.*"
+    ]
+  },
+  "ctaText": "Plan A Visit",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "info@millcreekequestrian.com",
+  "fonts": {
+    "accent": "DM Serif Display",
+    "body": "Lato",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": "Full-service boarding & training facility and wedding/event venue on 140 acres at 407 Bruce Groover Rd, Statesboro.",
+    "button": {
+      "label": "Plan A Visit",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "See it in person."
+  },
+  "gallery": {
+    "eyebrow": "Mill Creek — The Farm & The Venue",
+    "images": [
+      {
+        "alt": "The Mill Creek barn across the pond, with a white horse grazing — the farm's own photo",
+        "src": "generated/mill-creek-equestrian-photo-1.jpg"
+      },
+      {
+        "alt": "Three horses at a white board fence at sunrise, mist over the pasture — Mill Creek concept imagery",
+        "src": "generated/mill-creek-equestrian-gen-7.jpg"
+      },
+      {
+        "alt": "A wedding reception set inside the barn — farm tables, candles and string lights — Mill Creek concept imagery",
+        "src": "generated/mill-creek-equestrian-gen-8.jpg"
+      },
+      {
+        "alt": "The farm's covered arena building in its pasture — Mill Creek's own photo",
+        "src": "generated/mill-creek-equestrian-photo-2.jpg"
+      },
+      {
+        "alt": "A ceremony set on the pond peninsula at dusk — white chairs, string lights and lanterns on the water — Mill Creek concept imagery",
+        "src": "generated/mill-creek-equestrian-gen-6.jpg"
+      },
+      {
+        "alt": "A western reining horse in a sliding stop, dust rising in the arena — Mill Creek concept imagery",
+        "src": "generated/mill-creek-equestrian-gen-3.jpg"
+      }
+    ],
+    "text": "Ponds, pastures, the old barn and the covered arena — the 140 acres couples and riders fall for. (Two photos are the farm's own; the rest is concept imagery for this mock — Mill Creek's real event photos drop in here on the live site.)",
+    "title": "The Farm."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/mill-creek-equestrian-hero.jpg",
+      "mobile": "generated/mill-creek-equestrian-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Boarding & Training · Weddings & Events · 140 Acres",
+    "headline": [
+      "Boarding, Training &",
+      "*Beautiful Events.*"
+    ],
+    "primaryCta": {
+      "label": "Plan A Visit",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Farm",
+    "secondaryCta": {
+      "label": "See The Farm",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Google rating — 31 reviews",
+        "value": "4.8★"
+      },
+      {
+        "label": "Acres of pasture, ponds & arenas",
+        "value": "140"
+      },
+      {
+        "label": "Event guests, per The Knot listing",
+        "value": "300+"
+      }
+    ],
+    "subheadline": "Mill Creek Equestrian Center is a full-service boarding and training facility on 140 acres in Statesboro — premier care for Western and English riders, and a wedding and event venue with a Manor, a pond-side ceremony lawn and a covered arena.",
+    "tagline": "Premier Boarding · Training · Western & English · Clinics & Shows · Weddings & Events"
+  },
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "8:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "1:00 PM – 6:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 587-4072 · Email info@millcreekequestrian.com · Instagram DM (@mcecevents / @mcechorses) · Facebook Page message",
+    "platform": "Local Prospects sheet row 24 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "http://www.millcreekequestrian.com/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Mill Creek Equestrian Center",
+    "src": "generated/mill-creek-equestrian-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "407 Bruce Groover Rd, Statesboro, GA 30461",
+    "zoom": 13
+  },
+  "model3d": "horse",
+  "model3dTrade": "equestrian — horse",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Farm",
+      "target": "gallery"
+    },
+    {
+      "label": "Reviews",
+      "target": "reviews"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan A Visit",
+    "target": "schedule"
+  },
+  "phone": "(912) 587-4072",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Premier boarding & training — Western and English under one roof",
+      "Weddings & events for 300+ guests",
+      "The Manor — the wedding party stays right on site",
+      "A covered arena — the rain plan that isn't a compromise",
+      "Clinics & shows through the year"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "A picturesque 140-acre facility in Statesboro — pastures, ponds, an old barn and a state-of-the-art covered arena, built to be beautiful and welcoming for horses and riders alike.",
+        "icon": "map-pin",
+        "title": "140 Acres in Statesboro"
+      },
+      {
+        "body": "Western reining, cow horse, ranch riding and trail riding on one side; English riding, jumping and dressage on the other. Riders of all levels and disciplines feel at home here.",
+        "icon": "sparkles",
+        "title": "Every Discipline at Home"
+      },
+      {
+        "body": "Couples marry on the pond peninsula at dusk, celebrate in the barn, and stay the weekend in the Manor — owner Michelle Higdon is hands-on from the first tour to the last dance.",
+        "icon": "heart",
+        "title": "The Manor & The Pond"
+      }
+    ],
+    "text": "Mill Creek Equestrian Center is a picturesque, 140-acre equestrian facility offering a beautiful and welcoming environment for horses and riders alike. Specializing in premier boarding and training services, the farm fosters a community where equestrians of all disciplines feel at home — and on the events side, that same care has made it one of Statesboro's most loved places to get married, with reviewers calling it a fairy tale and its calendar booked well ahead.",
+    "title": [
+      "A Multidiscipline Farm,",
+      "A *Family* Welcome."
+    ]
+  },
+  "rating": 4.8,
+  "reviewCount": 31,
+  "reviews": [
+    {
+      "text": "I attended a wedding there recently and the facility is absolutely beautiful! Everything was perfect! What a wonderful place to have a wedding or any event."
+    },
+    {
+      "text": "Absolute fairy tale! What a fabulous location for a 50th birthday! The property was absolutely stunning! No detail was left out! Mill Creek Equestrian Center is the perfect location for your most memorable life moments."
+    },
+    {
+      "text": "September 12th, 2020 will forever be our favorite day... At our favorite place! Wow, where do we even begin?! Every second of the weekend was a dream and would not have been possible without the wonderful accommodations and folks at Mill Creek Equestrian Center. Y'all truly make the world go round!"
+    }
+  ],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "Real reviews from Mill Creek's Google profile — 4.8 stars across 31 reviews.",
+    "title": [
+      "What Guests",
+      "Say."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "reviews",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Premier full-service boarding on 140 acres — the picturesque, welcoming home-away-from-home for your horse that Mill Creek is known for.",
+      "icon": "home",
+      "image": "generated/mill-creek-equestrian-gen-1.jpg",
+      "name": "Premier Horse Boarding"
+    },
+    {
+      "blurb": "Training and performance-horse services for riders of all levels, from a team that fosters a real community of equestrians.",
+      "icon": "trophy",
+      "image": "generated/mill-creek-equestrian-gen-2.jpg",
+      "name": "Training & Performance Horses"
+    },
+    {
+      "blurb": "Reining, cow horse, ranch riding and trail riding — the Western disciplines are at home in Mill Creek's arenas and pastures.",
+      "icon": "sun",
+      "image": "generated/mill-creek-equestrian-gen-3.jpg",
+      "name": "Western Riding"
+    },
+    {
+      "blurb": "English riding, jumping and dressage — the other half of a genuinely multidiscipline facility.",
+      "icon": "star",
+      "image": "generated/mill-creek-equestrian-gen-4.jpg",
+      "name": "English Riding"
+    },
+    {
+      "blurb": "Clinics and shows through the year, with a state-of-the-art covered arena that keeps the schedule rain or shine.",
+      "icon": "calendar",
+      "image": "generated/mill-creek-equestrian-gen-5.jpg",
+      "name": "Clinics & Shows"
+    },
+    {
+      "blurb": "A 140-acre estate venue for 300+ guests — pond-side ceremonies at dusk, the historic barn, the Manor for the wedding party, and a covered-arena rain plan.",
+      "icon": "heart",
+      "image": "generated/mill-creek-equestrian-gen-6.jpg",
+      "name": "Weddings & Events"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Plan Your Visit →",
+    "text": "Boarding and training are the heart of Mill Creek — and the same 140 acres host weddings and events that guests call a fairy tale. Every service below is the business's own, from its site and listings.",
+    "title": "Boarding, Training & Events."
+  },
+  "slug": "mill-creek-equestrian",
+  "social": {
+    "facebook": "https://www.facebook.com/mcecstables/",
+    "instagram": "https://www.instagram.com/mcechorses"
+  },
+  "theme": {
+    "dark": "#28201E",
+    "primary": "#C4AA4F"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Equestrian boarding, training & event venue",
+  "vibe": "warm"
+}
