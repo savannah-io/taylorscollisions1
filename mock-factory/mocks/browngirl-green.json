@@ -17,6 +17,18 @@
       {
         "at": "2026-12-01T21:45-05:00",
         "stage": "JSON written"
+      },
+      {
+        "at": "2026-12-01T22:05-05:00",
+        "stage": "local build + inspect (mocks:check clean for slug — 0 errors, 1 deliberate model3d heuristic warning; noindex, exact footer label, fonts, map embed from published LA/NYC address string, zero Taylor's data verified in out/)"
+      },
+      {
+        "at": "2026-12-01T22:10-05:00",
+        "stage": "publish (commit 6e48355 + push; deploy report confirmed commit == HEAD, browngirl-green live, 0 errors)"
+      },
+      {
+        "at": "2026-12-01T22:20-05:00",
+        "stage": "verify (live 200, footer label, noindex, fonts, email, map embed, 17 image instances, live logo QA composites + junction zoom passed, page weight ≈1.53 MB, HTML fetch 1.02 s — full record in verify.md; this buildLog-completion entry ships in a follow-up commit)"
       }
     ],
     "builtFrom": [
