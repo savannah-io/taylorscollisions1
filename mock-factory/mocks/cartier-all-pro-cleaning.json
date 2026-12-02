@@ -1,1 +1,366 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T13:40:00-05:00","note":"Buildable confirmed by the Chrome deep pass (Dec 2, 2026): business identity from Cartier's own FB profile — display name 'Cartier All pro cleaning', profile-picture logo 'CARTIER ALL PRO SERVICES — Commercial and residential cleaning done right!', highlighted details 'Operate business, St. Louis, Missouri, and Central Illinois' + 'Owner and CEO' (Work: Owner and CEO, Jan 5, 2022); lives in Decatur, IL, from St. Louis, MO. Cover photo advertises packages with prices (Entire House Package $2700 up to 1200 sq ft; Seven Rooms or Walls $1800). No business Page found, no website linked anywhere (web search Dec 2 confirms zero web presence). Contact = FB Message on her profile. Ask Aug 29, 2026, verbatim quote + proof link in lead{}. facebook-cli profile read returned 403 (non-friend) — the logo image file itself is unobtainable from here, so the logo was RECREATED (step 2) from its recorded wording. Hours/phone/email not published anywhere.","stage":"research"},{"at":"2026-12-02T13:44:00-05:00","note":"Logo RECREATED (step 2 of the sourcing order): generated artwork carrying the real logo's exact recorded wording — CARTIER / ALL PRO SERVICES / COMMERCIAL AND RESIDENTIAL CLEANING DONE RIGHT! — spelling verified character-for-character against the deep-pass record. Hand-matted locally per the Logan round-2 recipe (alpha smoothstep on max channel 0.05→0.32, floor <0.08→0, un-premultiply, zero alpha where source max <0.34); QA composites on white/navy/mid-tone/cream + sparkle-junction zoom — edges clean, no halo or fringe; white CARTIER lettering is white by design (template ink-variant precedent, as on men-at-mowers / Dreamin Bundles). Theme primary #0051FE = the median blue sampled from the recreated logo's ALL PRO SERVICES lettering (212,710 sampled pixels); dark #07182B deep navy from the same family. Fonts display Montserrat / body Nunito (see _meta.fonts). Vibe clean. model3d spray-bottle; particles true explicitly. Map query 'Decatur, IL' z=11 (confirmed home base; no street address published).","stage":"design"},{"at":"2026-12-02T13:46:00-05:00","note":"Hero desktop (1920×1280) + hero mobile (1120×2240) generated hyper-real; 6 thematic stills generated; ALL 8 viewed — realism PASS, 0 regenerations. PIL finish: heroes → 1920w/1080w WebP, stills → 1920w JPG q84 (factory serves at 1100w WebP). Render-size check: desktop slot crop (1440×640) — cleaner spans ~62% of frame width × ~100% of height, right-weighted, clean bright left third; mobile slot crop (390×620) — cleaner + countertop + spray bottle fill ~100% of height and the right ~55% of width. PASS both.","stage":"assets"}],"colors":{"dark":"#07182B","primary":"#0051FE","source":"Sampled from her own logo: primary #0051FE is the median blue of the ALL PRO SERVICES lettering in her profile-picture logo artwork (sampled from the step-2 recreation of that logo, 212,710 blue pixels); dark #07182B is a deep navy from the same blue family for grounds and footer."},"fieldGaps":["Logo: RECREATED (step 2 of the logo order) — her real logo exists (her FB profile picture: 'CARTIER ALL PRO SERVICES — Commercial and residential cleaning done right!') but the image file is unobtainable from here (facebook-cli profile read 403s for non-friends; no web presence anywhere). The recreation carries the logo's exact recorded wording, spelling-verified; hand-matted per the Logan recipe; QA'd on 5 surfaces + junction zoom. White CARTIER lettering is white by design (ink-variant precedent).","Phone: not published anywhere — null (no fake tel: link).","Email: not published anywhere — null.","Address: no street address published — descriptive placeholder 'Decatur, IL — serving St. Louis, MO & Central Illinois, by message'.","Hours: not published — structured 'By appointment — message Cartier on Facebook' rows in hours{} and announcement{}; no times invented.","Services: the two packages and their prices (Entire House Package $2,700 up to 1,200 sq ft; Seven Rooms or Walls $1,800) are from her own published cover photo. The other four services are a concept menu of the standard work her confirmed trade (commercial and residential cleaning) covers — NO further prices or specialty claims; she published no service list.","Photos: no pullable business photos exist (no Page, no site; personal profile photos are never used as assets) — all imagery is generated concept photography, disclosed in the gallery text and every alt text.","Canva finish: the Canva connector cannot upload local files (fleet-wide documented gap) — heroes finished locally with PIL to the same spec and recorded here.","Rating/reviews: none exist publicly — rating null, reviews empty; no social proof invented.","Motion/3D: factory spray-bottle model (cleaning/janitorial trade match) + particles=true set explicitly in effects{}."],"fonts":{"accent":false,"body":"Nunito","dec1Checks":"Correct-vs-brand: her logo's wordmark is a bold geometric sans in caps — Montserrat ExtraBold caps are the closest library match to that lettering, so the nav/headings speak in her logo's own register; readable: Montserrat for display only, Nunito (rounded humanist sans, highly legible) carries all body copy. Distinct pairing: no other mock pairs Montserrat with Nunito (hsda-dharmic-caucus Montserrat/Open Sans, legacey-media-group Montserrat/Archivo, small-beautiful-moments Montserrat/Figtree, the-local-market-kitchen Montserrat/Jost).","display":"Montserrat"}},"about":"Cartier All Pro Cleaning — Cartier All Pro Services — is Cartier's commercial and residential cleaning business. She runs it as owner and CEO, based in Decatur, IL and serving St. Louis, MO and Central Illinois. Her promise is printed right in her logo: 'Commercial and residential cleaning done right!' — and her published packages put real prices on it, from the Seven Rooms or Walls clean to the full Entire House Package. In August 2026 she went looking for someone to build her a website. This free mock concept by Boro Websites shows what that site could look like.","address":"Decatur, IL — serving St. Louis, MO & Central Illinois, by message","announcement":{"hours":"By appointment — message Cartier on Facebook to book your clean","mobilePill":"Decatur, IL","showAddress":true},"booking":{"cardSubtitle":"Cartier All Pro Cleaning · Decatur, IL","cardTitle":"Request A Clean","closedDays":[],"closedNote":null,"extraField":{"label":"Property","placeholder":"Home or business address…"},"eyebrow":"Request A Clean","footnote":null,"notesField":{"label":"What needs cleaning","placeholder":"Whole house, a few rooms, an office, a move-out…"},"slots":null,"submitLabel":"Request This Clean","text":"Send the details over — where the property is and what it needs — and Cartier will get back to you about getting it on the Cartier All Pro schedule.","title":["Tell Cartier","About Your Space"]},"businessName":"Cartier All Pro Cleaning","ctaBand":{"bookLabel":"Request A Clean ↓","callLabel":null,"kicker":"Residential · Commercial · Packages With Real Prices","title":["Ready For A Space That's","*Done Right?*"]},"ctaText":"Request A Clean","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":false,"body":"Nunito","display":"Montserrat"},"footer":{"about":"Cartier All Pro Cleaning (Cartier All Pro Services) is Cartier's commercial and residential cleaning business — owner-run from Decatur, IL, serving St. Louis, MO and Central Illinois.","button":{"label":"Request A Clean","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Let's get your space handled."},"gallery":{"eyebrow":"Cartier All Pro Cleaning","images":[{"alt":"Professional cleaner in a royal-blue uniform polishing a white quartz kitchen island in a sunlit home — generated concept image","src":"generated/cartier-all-pro-cleaning-hero.webp"},{"alt":"Spotless modern kitchen after a professional deep clean, folded blue cloth and spray bottle on the island — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-1.jpg"},{"alt":"Gleaming bathroom after a professional clean — polished chrome, folded white towels, blue cloth on the tub — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-2.jpg"},{"alt":"Cleaner wiping down desks in a bright modern office at dusk, cleaning cart beside her — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-3.jpg"},{"alt":"Freshly cleaned living room with crisp vacuum lines in the carpet and sunlight streaming in — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-4.jpg"},{"alt":"Gloved hand running a squeegee down a soapy window, clean streak against a blue sky — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-5.jpg"},{"alt":"Empty apartment with gleaming hardwood floors after a move-out clean, supplies grouped by the door — generated concept image","src":"generated/cartier-all-pro-cleaning-gen-6.jpg"}],"text":"Kitchens, bathrooms, offices and whole houses — cleaned until they shine. (Concept imagery for this free mock — Cartier's own job photos drop straight into these slots on the real build.)","title":["The Work,","*Up Close.*"]},"guarantee":null,"headline":"Commercial & residential cleaning — Decatur, IL · St. Louis, MO · Central Illinois","hero":{"background":{"desktop":"generated/cartier-all-pro-cleaning-hero.webp","mobile":"generated/cartier-all-pro-cleaning-hero-mobile.webp","video":null,"videoMobile":null},"eyebrow":"Decatur, IL · Commercial & Residential Cleaning","headline":["Cleaning,","*Done Right.*"],"primaryCta":{"label":"Request A Clean","target":"schedule"},"scrollCue":"See The Work","secondaryCta":{"label":"See The Work","target":"gallery"},"stats":[{"label":"Cartier runs the business herself","value":"Owner-Run"},{"label":"Homes and businesses, both","value":"Residential + Commercial"},{"label":"Decatur, IL · St. Louis, MO · Central Illinois","value":"Two-State Service Area"}],"subheadline":"Cartier All Pro Services is Cartier's cleaning business — commercial and residential cleaning done right, from Decatur, IL to St. Louis, MO and across Central Illinois. Published packages, real prices, and an owner who answers her own messages.","tagline":"Entire House Package · Seven Rooms or Walls · Residential · Commercial"},"hours":[{"days":"Cleaning Appointments","time":"By appointment — message Cartier on Facebook to book your clean"},{"days":"New Requests","time":"Message any time on Facebook — Cartier replies between jobs"}],"lead":{"askQuote":"Who can make me a Website three Paige Website or A Landon Paige","askType":"direct","askerHandle":"cartier.cartier.936900 (Facebook profile)","askerName":"Cartier Cartier","contactMethod":"Facebook — message via her profile (facebook.com/cartier.cartier.936900)","platform":"Facebook","postDate":"2026-08-29","sourcePostUrl":"https://facebook.com/61557024213790/posts/pfbid02pSLNuy3xqzbGshb3XBwJVXRzXgrvSnqn2a9FWNGgYkMwGEcTbiWv6jKXu9xQLHnql/","tier":1},"logo":{"alt":"Cartier All Pro Services logo — CARTIER in bold white caps over ALL PRO SERVICES in blue, tagline 'Commercial and residential cleaning done right!' (recreation of her real profile-picture logo, whose exact wording this carries; the original file is not publicly pullable)","src":"generated/cartier-all-pro-cleaning-logo.png","withName":false},"map":{"query":"Decatur, IL","zoom":11},"model3d":"spray-bottle","model3dTrade":"cleaning/janitorial, maid service — spray bottle","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Work","target":"gallery"},{"label":"About","target":"process"},{"label":"Request A Clean","target":"schedule"}],"navCta":{"label":"Request A Clean","target":"schedule"},"phone":null,"process":{"eyebrow":"About The Business","numbers":[],"numbersTitle":null,"promises":["The owner herself on the business — no call center","Homes and businesses — residential and commercial","Published package prices — no guessing what a clean costs","Message-first: quick answers, no pressure"],"promisesTitle":"Why people choose Cartier All Pro","steps":[{"body":"Cartier lists herself as Owner and CEO of the business on her own profile — the person you message is the person running your clean. No franchises, no strangers sent out by an app.","icon":"user-group","title":"Owner Herself"},{"body":"She has run Cartier All Pro since January 2022 — going on four years of homes and businesses cleaned across two states' worth of map.","icon":"calendar","title":"Running Since 2022"},{"body":"Based in Decatur, IL, operating across St. Louis, MO and Central Illinois — a local business that answers to its neighbors on both sides of the river.","icon":"map-pin","title":"Decatur · St. Louis · Central Illinois"}],"text":"One owner, one standard, printed right in the logo: cleaning done right.","title":["One Owner.","*Done Right.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"kicker":null,"moreLabel":null,"title":null},"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The full reset, priced up front on her own cover: the entire house cleaned top to bottom, for homes up to 1,200 sq ft.","icon":"home","image":"generated/cartier-all-pro-cleaning-gen-1.jpg","name":"Entire House Package","price":"$2,700"},{"blurb":"Her published room package — seven rooms or walls, cleaned until they shine. A set price, straight from her own price list.","icon":"tag","image":"generated/cartier-all-pro-cleaning-gen-2.jpg","name":"Seven Rooms or Walls","price":"$1,800"},{"blurb":"Kitchens, bathrooms, floors and living spaces — the whole home cleaned and reset, the Cartier All Pro way.","icon":"sparkles","image":"generated/cartier-all-pro-cleaning-gen-4.jpg","name":"Residential Cleaning","price":null},{"blurb":"Offices and workplaces kept client-ready — desks, common areas and floors handled on a schedule that fits your business.","icon":"building","image":"generated/cartier-all-pro-cleaning-gen-3.jpg","name":"Commercial Cleaning","price":null},{"blurb":"Moving out or moving in? A full clean that leaves the space empty, gleaming and ready for whatever comes next.","icon":"key","image":"generated/cartier-all-pro-cleaning-gen-6.jpg","name":"Move-In / Move-Out Cleaning","price":null},{"blurb":"Get on a regular route and the clean simply stays done — recurring visits for homes and businesses, booked by message.","icon":"calendar","image":"generated/cartier-all-pro-cleaning-gen-5.jpg","name":"Recurring Cleaning Plans","price":null}],"servicesSection":{"button":null,"eyebrow":"What We Do","featuredLabel":"Request A Clean →","text":"The two packages carry her own published prices, straight from her cover photo. The rest of the menu shows how her residential and commercial work would present on the real site — message Cartier on Facebook for a quote on your space.","title":"What Cartier All Pro Does."},"slug":"cartier-all-pro-cleaning","social":{"facebook":"https://www.facebook.com/cartier.cartier.936900","instagram":null},"tagline":null,"theme":{"dark":"#07182B","primary":"#0051FE"},"town":"Decatur, IL","trade":"Commercial & residential cleaning","vibe":"clean"}
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T13:40:00-05:00",
+    "note": "Buildable confirmed by the Chrome deep pass (Dec 2, 2026): business identity from Cartier's own FB profile — display name 'Cartier All pro cleaning', profile-picture logo 'CARTIER ALL PRO SERVICES — Commercial and residential cleaning done right!', highlighted details 'Operate business, St. Louis, Missouri, and Central Illinois' + 'Owner and CEO' (Work: Owner and CEO, Jan 5, 2022); lives in Decatur, IL, from St. Louis, MO. Cover photo advertises packages with prices (Entire House Package $2700 up to 1200 sq ft; Seven Rooms or Walls $1800). No business Page found, no website linked anywhere (web search Dec 2 confirms zero web presence). Contact = FB Message on her profile. Ask Aug 29, 2026, verbatim quote + proof link in lead{}. facebook-cli profile read returned 403 (non-friend) — the logo image file itself is unobtainable from here, so the logo was RECREATED (step 2) from its recorded wording. Hours/phone/email not published anywhere.",
+    "stage": "research"
+   },
+   {
+    "at": "2026-12-02T13:44:00-05:00",
+    "note": "Logo RECREATED (step 2 of the sourcing order): generated artwork carrying the real logo's exact recorded wording — CARTIER / ALL PRO SERVICES / COMMERCIAL AND RESIDENTIAL CLEANING DONE RIGHT! — spelling verified character-for-character against the deep-pass record. Hand-matted locally per the Logan round-2 recipe (alpha smoothstep on max channel 0.05→0.32, floor <0.08→0, un-premultiply, zero alpha where source max <0.34); QA composites on white/navy/mid-tone/cream + sparkle-junction zoom — edges clean, no halo or fringe; white CARTIER lettering is white by design (template ink-variant precedent, as on men-at-mowers / Dreamin Bundles). Theme primary #0051FE = the median blue sampled from the recreated logo's ALL PRO SERVICES lettering (212,710 sampled pixels); dark #07182B deep navy from the same family. Fonts display Montserrat / body Nunito (see _meta.fonts). Vibe clean. model3d spray-bottle; particles true explicitly. Map query 'Decatur, IL' z=11 (confirmed home base; no street address published).",
+    "stage": "design"
+   },
+   {
+    "at": "2026-12-02T13:46:00-05:00",
+    "note": "Hero desktop (1920×1280) + hero mobile (1120×2240) generated hyper-real; 6 thematic stills generated; ALL 8 viewed — realism PASS, 0 regenerations. PIL finish: heroes → 1920w/1080w WebP, stills → 1920w JPG q84 (factory serves at 1100w WebP). Render-size check: desktop slot crop (1440×640) — cleaner spans ~62% of frame width × ~100% of height, right-weighted, clean bright left third; mobile slot crop (390×620) — cleaner + countertop + spray bottle fill ~100% of height and the right ~55% of width. PASS both.",
+    "stage": "assets"
+   },
+   {
+    "at": "2026-12-02T15:30:00-05:00",
+    "note": "Published as factory commit 1007b99 (Dec 2, 1:57 PM ET); Vercel queue stalled ~87 min (documented fleet pattern), deploy landed 3:24 PM ET. LIVE VERIFY PASS: report status live, 0 errors; HTTP 200, HTML 120 KB in 1.08s, total ≈985 KB; footer label exact + noindex in live markup; map embed Decatur, IL z=11 live (x2 placements); fonts Montserrat/Nunito live; only her published prices render ($2,700 / $1,800); all 16 assets HTTP 200; live logo.webp composited on navy/white — clean, exact wording; zero Taylor's data. Local build collided with concurrent sibling builds (ENOENT .mockdata/report.json — shared-clone race), so live verification carried the gate per fleet precedent. Full record: verify.md in the lead folder.",
+    "stage": "publish + live verify"
+   }
+  ],
+  "colors": {
+   "dark": "#07182B",
+   "primary": "#0051FE",
+   "source": "Sampled from her own logo: primary #0051FE is the median blue of the ALL PRO SERVICES lettering in her profile-picture logo artwork (sampled from the step-2 recreation of that logo, 212,710 blue pixels); dark #07182B is a deep navy from the same blue family for grounds and footer."
+  },
+  "fieldGaps": [
+   "Logo: RECREATED (step 2 of the logo order) — her real logo exists (her FB profile picture: 'CARTIER ALL PRO SERVICES — Commercial and residential cleaning done right!') but the image file is unobtainable from here (facebook-cli profile read 403s for non-friends; no web presence anywhere). The recreation carries the logo's exact recorded wording, spelling-verified; hand-matted per the Logan recipe; QA'd on 5 surfaces + junction zoom. White CARTIER lettering is white by design (ink-variant precedent).",
+   "Phone: not published anywhere — null (no fake tel: link).",
+   "Email: not published anywhere — null.",
+   "Address: no street address published — descriptive placeholder 'Decatur, IL — serving St. Louis, MO & Central Illinois, by message'.",
+   "Hours: not published — structured 'By appointment — message Cartier on Facebook' rows in hours{} and announcement{}; no times invented.",
+   "Services: the two packages and their prices (Entire House Package $2,700 up to 1,200 sq ft; Seven Rooms or Walls $1,800) are from her own published cover photo. The other four services are a concept menu of the standard work her confirmed trade (commercial and residential cleaning) covers — NO further prices or specialty claims; she published no service list.",
+   "Photos: no pullable business photos exist (no Page, no site; personal profile photos are never used as assets) — all imagery is generated concept photography, disclosed in the gallery text and every alt text.",
+   "Canva finish: the Canva connector cannot upload local files (fleet-wide documented gap) — heroes finished locally with PIL to the same spec and recorded here.",
+   "Rating/reviews: none exist publicly — rating null, reviews empty; no social proof invented.",
+   "Motion/3D: factory spray-bottle model (cleaning/janitorial trade match) + particles=true set explicitly in effects{}."
+  ],
+  "fonts": {
+   "accent": false,
+   "body": "Nunito",
+   "dec1Checks": "Correct-vs-brand: her logo's wordmark is a bold geometric sans in caps — Montserrat ExtraBold caps are the closest library match to that lettering, so the nav/headings speak in her logo's own register; readable: Montserrat for display only, Nunito (rounded humanist sans, highly legible) carries all body copy. Distinct pairing: no other mock pairs Montserrat with Nunito (hsda-dharmic-caucus Montserrat/Open Sans, legacey-media-group Montserrat/Archivo, small-beautiful-moments Montserrat/Figtree, the-local-market-kitchen Montserrat/Jost).",
+   "display": "Montserrat"
+  }
+ },
+ "about": "Cartier All Pro Cleaning — Cartier All Pro Services — is Cartier's commercial and residential cleaning business. She runs it as owner and CEO, based in Decatur, IL and serving St. Louis, MO and Central Illinois. Her promise is printed right in her logo: 'Commercial and residential cleaning done right!' — and her published packages put real prices on it, from the Seven Rooms or Walls clean to the full Entire House Package. In August 2026 she went looking for someone to build her a website. This free mock concept by Boro Websites shows what that site could look like.",
+ "address": "Decatur, IL — serving St. Louis, MO & Central Illinois, by message",
+ "announcement": {
+  "hours": "By appointment — message Cartier on Facebook to book your clean",
+  "mobilePill": "Decatur, IL",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Cartier All Pro Cleaning · Decatur, IL",
+  "cardTitle": "Request A Clean",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Property",
+   "placeholder": "Home or business address…"
+  },
+  "eyebrow": "Request A Clean",
+  "footnote": null,
+  "notesField": {
+   "label": "What needs cleaning",
+   "placeholder": "Whole house, a few rooms, an office, a move-out…"
+  },
+  "slots": null,
+  "submitLabel": "Request This Clean",
+  "text": "Send the details over — where the property is and what it needs — and Cartier will get back to you about getting it on the Cartier All Pro schedule.",
+  "title": [
+   "Tell Cartier",
+   "About Your Space"
+  ]
+ },
+ "businessName": "Cartier All Pro Cleaning",
+ "ctaBand": {
+  "bookLabel": "Request A Clean ↓",
+  "callLabel": null,
+  "kicker": "Residential · Commercial · Packages With Real Prices",
+  "title": [
+   "Ready For A Space That's",
+   "*Done Right?*"
+  ]
+ },
+ "ctaText": "Request A Clean",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Nunito",
+  "display": "Montserrat"
+ },
+ "footer": {
+  "about": "Cartier All Pro Cleaning (Cartier All Pro Services) is Cartier's commercial and residential cleaning business — owner-run from Decatur, IL, serving St. Louis, MO and Central Illinois.",
+  "button": {
+   "label": "Request A Clean",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Let's get your space handled."
+ },
+ "gallery": {
+  "eyebrow": "Cartier All Pro Cleaning",
+  "images": [
+   {
+    "alt": "Professional cleaner in a royal-blue uniform polishing a white quartz kitchen island in a sunlit home — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-hero.webp"
+   },
+   {
+    "alt": "Spotless modern kitchen after a professional deep clean, folded blue cloth and spray bottle on the island — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-1.jpg"
+   },
+   {
+    "alt": "Gleaming bathroom after a professional clean — polished chrome, folded white towels, blue cloth on the tub — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-2.jpg"
+   },
+   {
+    "alt": "Cleaner wiping down desks in a bright modern office at dusk, cleaning cart beside her — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-3.jpg"
+   },
+   {
+    "alt": "Freshly cleaned living room with crisp vacuum lines in the carpet and sunlight streaming in — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-4.jpg"
+   },
+   {
+    "alt": "Gloved hand running a squeegee down a soapy window, clean streak against a blue sky — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-5.jpg"
+   },
+   {
+    "alt": "Empty apartment with gleaming hardwood floors after a move-out clean, supplies grouped by the door — generated concept image",
+    "src": "generated/cartier-all-pro-cleaning-gen-6.jpg"
+   }
+  ],
+  "text": "Kitchens, bathrooms, offices and whole houses — cleaned until they shine. (Concept imagery for this free mock — Cartier's own job photos drop straight into these slots on the real build.)",
+  "title": [
+   "The Work,",
+   "*Up Close.*"
+  ]
+ },
+ "guarantee": null,
+ "headline": "Commercial & residential cleaning — Decatur, IL · St. Louis, MO · Central Illinois",
+ "hero": {
+  "background": {
+   "desktop": "generated/cartier-all-pro-cleaning-hero.webp",
+   "mobile": "generated/cartier-all-pro-cleaning-hero-mobile.webp",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Decatur, IL · Commercial & Residential Cleaning",
+  "headline": [
+   "Cleaning,",
+   "*Done Right.*"
+  ],
+  "primaryCta": {
+   "label": "Request A Clean",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Work",
+  "secondaryCta": {
+   "label": "See The Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Cartier runs the business herself",
+    "value": "Owner-Run"
+   },
+   {
+    "label": "Homes and businesses, both",
+    "value": "Residential + Commercial"
+   },
+   {
+    "label": "Decatur, IL · St. Louis, MO · Central Illinois",
+    "value": "Two-State Service Area"
+   }
+  ],
+  "subheadline": "Cartier All Pro Services is Cartier's cleaning business — commercial and residential cleaning done right, from Decatur, IL to St. Louis, MO and across Central Illinois. Published packages, real prices, and an owner who answers her own messages.",
+  "tagline": "Entire House Package · Seven Rooms or Walls · Residential · Commercial"
+ },
+ "hours": [
+  {
+   "days": "Cleaning Appointments",
+   "time": "By appointment — message Cartier on Facebook to book your clean"
+  },
+  {
+   "days": "New Requests",
+   "time": "Message any time on Facebook — Cartier replies between jobs"
+  }
+ ],
+ "lead": {
+  "askQuote": "Who can make me a Website three Paige Website or A Landon Paige",
+  "askType": "direct",
+  "askerHandle": "cartier.cartier.936900 (Facebook profile)",
+  "askerName": "Cartier Cartier",
+  "contactMethod": "Facebook — message via her profile (facebook.com/cartier.cartier.936900)",
+  "platform": "Facebook",
+  "postDate": "2026-08-29",
+  "sourcePostUrl": "https://facebook.com/61557024213790/posts/pfbid02pSLNuy3xqzbGshb3XBwJVXRzXgrvSnqn2a9FWNGgYkMwGEcTbiWv6jKXu9xQLHnql/",
+  "tier": 1
+ },
+ "logo": {
+  "alt": "Cartier All Pro Services logo — CARTIER in bold white caps over ALL PRO SERVICES in blue, tagline 'Commercial and residential cleaning done right!' (recreation of her real profile-picture logo, whose exact wording this carries; the original file is not publicly pullable)",
+  "src": "generated/cartier-all-pro-cleaning-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Decatur, IL",
+  "zoom": 11
+ },
+ "model3d": "spray-bottle",
+ "model3dTrade": "cleaning/janitorial, maid service — spray bottle",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "The Work",
+   "target": "gallery"
+  },
+  {
+   "label": "About",
+   "target": "process"
+  },
+  {
+   "label": "Request A Clean",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Request A Clean",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "About The Business",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "The owner herself on the business — no call center",
+   "Homes and businesses — residential and commercial",
+   "Published package prices — no guessing what a clean costs",
+   "Message-first: quick answers, no pressure"
+  ],
+  "promisesTitle": "Why people choose Cartier All Pro",
+  "steps": [
+   {
+    "body": "Cartier lists herself as Owner and CEO of the business on her own profile — the person you message is the person running your clean. No franchises, no strangers sent out by an app.",
+    "icon": "user-group",
+    "title": "Owner Herself"
+   },
+   {
+    "body": "She has run Cartier All Pro since January 2022 — going on four years of homes and businesses cleaned across two states' worth of map.",
+    "icon": "calendar",
+    "title": "Running Since 2022"
+   },
+   {
+    "body": "Based in Decatur, IL, operating across St. Louis, MO and Central Illinois — a local business that answers to its neighbors on both sides of the river.",
+    "icon": "map-pin",
+    "title": "Decatur · St. Louis · Central Illinois"
+   }
+  ],
+  "text": "One owner, one standard, printed right in the logo: cleaning done right.",
+  "title": [
+   "One Owner.",
+   "*Done Right.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "kicker": null,
+  "moreLabel": null,
+  "title": null
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The full reset, priced up front on her own cover: the entire house cleaned top to bottom, for homes up to 1,200 sq ft.",
+   "icon": "home",
+   "image": "generated/cartier-all-pro-cleaning-gen-1.jpg",
+   "name": "Entire House Package",
+   "price": "$2,700"
+  },
+  {
+   "blurb": "Her published room package — seven rooms or walls, cleaned until they shine. A set price, straight from her own price list.",
+   "icon": "tag",
+   "image": "generated/cartier-all-pro-cleaning-gen-2.jpg",
+   "name": "Seven Rooms or Walls",
+   "price": "$1,800"
+  },
+  {
+   "blurb": "Kitchens, bathrooms, floors and living spaces — the whole home cleaned and reset, the Cartier All Pro way.",
+   "icon": "sparkles",
+   "image": "generated/cartier-all-pro-cleaning-gen-4.jpg",
+   "name": "Residential Cleaning",
+   "price": null
+  },
+  {
+   "blurb": "Offices and workplaces kept client-ready — desks, common areas and floors handled on a schedule that fits your business.",
+   "icon": "building",
+   "image": "generated/cartier-all-pro-cleaning-gen-3.jpg",
+   "name": "Commercial Cleaning",
+   "price": null
+  },
+  {
+   "blurb": "Moving out or moving in? A full clean that leaves the space empty, gleaming and ready for whatever comes next.",
+   "icon": "key",
+   "image": "generated/cartier-all-pro-cleaning-gen-6.jpg",
+   "name": "Move-In / Move-Out Cleaning",
+   "price": null
+  },
+  {
+   "blurb": "Get on a regular route and the clean simply stays done — recurring visits for homes and businesses, booked by message.",
+   "icon": "calendar",
+   "image": "generated/cartier-all-pro-cleaning-gen-5.jpg",
+   "name": "Recurring Cleaning Plans",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Do",
+  "featuredLabel": "Request A Clean →",
+  "text": "The two packages carry her own published prices, straight from her cover photo. The rest of the menu shows how her residential and commercial work would present on the real site — message Cartier on Facebook for a quote on your space.",
+  "title": "What Cartier All Pro Does."
+ },
+ "slug": "cartier-all-pro-cleaning",
+ "social": {
+  "facebook": "https://www.facebook.com/cartier.cartier.936900",
+  "instagram": null
+ },
+ "tagline": null,
+ "theme": {
+  "dark": "#07182B",
+  "primary": "#0051FE"
+ },
+ "town": "Decatur, IL",
+ "trade": "Commercial & residential cleaning",
+ "vibe": "clean"
+}
