@@ -17,6 +17,14 @@
    {
     "at": "2026-12-02T13:08-05:00",
     "stage": "JSON written"
+   },
+   {
+    "at": "2026-12-02T13:35-05:00 → 14:05-05:00",
+    "stage": "publish (commit 749dc4e pushed; Vercel queue worked through sibling commits; factory report c0b5c2f shows warren-inspire live, 0 errors)"
+   },
+   {
+    "at": "2026-12-02T14:05-05:00",
+    "stage": "live verify PASS — HTTP 200, exact footer label, noindex, real Bristol UK map embed in live markup, descriptive hours rows, Poppins/Inter/Instrument Serif live, studio-microphone points + particles=true, 15/15 assets 200, ~846 KB all-in, HTML fetch 1.14 s, live logo.webp QA composites + zoom clean, zero Taylor's data. Full record: mock-assets/warren-inspire/verify.md"
    }
   ],
   "builtFrom": [
