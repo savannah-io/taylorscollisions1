@@ -21,6 +21,14 @@
       {
         "at": "2026-12-01T22:52-05:00",
         "stage": "local build #1 inspection: noindex + footer label + fonts + 0 Taylor's data PASS, but map embed MISSING — factory site.mjs only builds the map when address is set; fixed by setting address to the published city only ('Charlotte, NC'), rebuilt"
+      },
+      {
+        "at": "2026-12-01T23:02-05:00",
+        "stage": "publish #1 (commit 467f75b, SSH push; only this slug's JSON + 10 generated assets staged; package-lock untouched)"
+      },
+      {
+        "at": "2026-12-01T23:08-05:00 → 23:14-05:00",
+        "stage": "live verify #1 (_report.json at 467f75b — slug live, 71 live / 0 errors fleet-wide; page HTTP 200, 124,191 B, 1.59 s first fetch; footer label exact, noindex, map embed q=Charlotte NC, fonts live, phone live, 0 Taylor's data; all 17 asset URLs 200; live logo.webp composites clean at nav size; page+images+points 1.76 MB — above the Logan class, so gen-3/gen-5 recompressed (1200w q78 / 1300w q80) and republished as a weight trim"
       }
     ],
     "builtFrom": [
