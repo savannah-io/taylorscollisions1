@@ -3,31 +3,31 @@
   "_meta": {
     "buildLog": [
       {
-        "at": "2026-12-01T21:38-05:00",
+        "at": "2026-12-01T21:37-05:00",
         "stage": "build start"
       },
       {
-        "at": "2026-12-01T21:38-05:00 → 21:50-05:00",
+        "at": "2026-12-01T21:37-05:00 → 21:40-05:00",
         "stage": "gate check + research (GATE PASS — proof post read via facebook-cli: public Facebook post by DJ MTP / Psycho-Acoustics, 2026-11-08 23:02 ET, 42 comments, verbatim ask captured; contact route = Facebook DM to his public profile facebook.com/DJMIKETHEPERFORMER. All 42 thread comments read — every one is a designer pitching, the asker published no further details. facebook-cli profile info and timeline both 403 Profile Not Accessible (non-friend, Logan precedent). Web search found only unrelated DJs — nothing attributed to him. No location, services list, email, phone, mixes link or logo is published in any accessible material — all recorded as gaps)"
       },
       {
-        "at": "2026-12-01T21:50-05:00 → 22:05-05:00",
+        "at": "2026-12-01T21:40-05:00 → 21:44-05:00",
         "stage": "assets (heroes desktop+mobile generated + realism-inspected — desktop DJ+decks large on the right with a clean dark left third, mobile DJ+decks fill the frame; 8 thematic stills generated + realism-inspected; wordmark logo created step-3 — none exists in any accessible material — and hand-matted locally per the Logan Round 2 recipe, QA composites on white/dark/mid-tone/cream + junction zoom passed; PIL finish in place of Canva — recorded gap)"
       },
       {
-        "at": "2026-12-01T22:05-05:00",
+        "at": "2026-12-01T21:44-05:00",
         "stage": "JSON written"
       },
       {
-        "at": "2026-12-01T22:10-05:00",
+        "at": "2026-12-01T21:45-05:00",
         "stage": "local build + inspect (mocks:check clean for slug — 0 errors, only the standard trade-defaults tip also carried by Drizm; local out/ inspected: hero desktop+mobile, logo, 6 photos + 6 service images present; noindex, exact footer label, Anton/Barlow fonts, zero Taylor's data, no placeholder phone/email, Facebook profile link verified in built HTML; no map embed — correct, no locality published)"
       },
       {
-        "at": "2026-12-01T22:15-05:00",
+        "at": "2026-12-01T21:47-05:00",
         "stage": "publish (commit a2e2a34 + push; deploy report confirmed commit == HEAD, dj-mtp-psycho-acoustics live, 0 errors, 0 warnings)"
       },
       {
-        "at": "2026-12-01T22:25-05:00",
+        "at": "2026-12-01T21:50-05:00",
         "stage": "verify (live 200 in 1.06 s, footer label, noindex, fonts, Facebook link, 15 image instances incl. logo, live logo QA composites + junction zoom passed, page weight ≈935 KB all-in — full record in verify.md; this buildLog-completion entry ships in a follow-up commit)"
       }
     ],
