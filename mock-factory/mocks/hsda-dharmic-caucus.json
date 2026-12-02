@@ -17,6 +17,18 @@
       {
         "at": "2026-12-01T22:22-05:00",
         "stage": "JSON written (rich Eclipse schema)"
+      },
+      {
+        "at": "2026-12-01T22:26-05:00 → 22:40-05:00",
+        "stage": "local build + inspection (first build caught a factory auto-map embed generated from the descriptive address line — fixed: address null + showAddress false per west-rico precedent, map gap documented; rebuilt clean: noindex, exact footer label, Montserrat/Open Sans/Newsreader, 0 Taylor’s data, 0 map embeds; built logo.webp composites clean)"
+      },
+      {
+        "at": "2026-12-01T22:41-05:00",
+        "stage": "publish (taylorscollisions1 commit 4853528, SSH push; only this slug’s JSON + 10 generated assets staged; package-lock untouched)"
+      },
+      {
+        "at": "2026-12-01T22:47-05:00 → 22:55-05:00",
+        "stage": "verify live (_report.json at 4853528 — slug live, 0 errors, 0 warnings; page HTTP 200, 117,099 B, 1.12 s; footer label exact, noindex, fonts live, 0 Taylor’s data, 0 map embeds per documented gap; all 16 asset URLs 200; live logo.webp QA composites clean on white/navy; graduation-cap points file 200; page+images ≈995 KB, ≈1.36 MB incl. points; hero frame shares ≈65% width desktop / ≈95% mobile — PASS; full checklist in verify.md)"
       }
     ],
     "builtFrom": [
