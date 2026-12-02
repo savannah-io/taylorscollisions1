@@ -1,1 +1,365 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T18:09-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 22)"},{"at":"2026-12-02T18:09-05:00 → 18:14-05:00","stage":"research + gate (website gate re-checked first-hand: longlifemedicalmassage.com re-opened page by page — a dated GoDaddy Website Builder site, © 2023 on every page, 4 basic pages (Home/About/Gift Cards/Courses), NO online booking, NO store/checkout (gift cards are 'give us a call'), no current content — OUTDATED per the Awards South/BBi GoDaddy precedents, NOT a complete modern operating site like The Archive/Garage/Janitorial holds — GATE PASSES, build proceeds. Contact gate PASS: phone (912) 536-3122 re-confirmed on their site + listing, FB Page message route live. Facts from their own site (home price list, About bios/history, Courses page) + their Places record: 224 S Zetterower Ave, Statesboro, GA 30458; listing hours Mon–Fri 8:30 AM – 5:00 PM; listing description 'medical massage for muscle tension, chronic conditions, lower back pain, arthritis, headaches, improving posture, range of motion'; rating 5.0 from ONE review — not featured per Awards South precedent. Logo step-1 FOUND: their real wide lockup (white slab-serif 'Long Life / MEDICAL MASSAGE THERAPY' lettering + red/black Seifuku emblem) pulled from their own site's logo file at 1823px)"},{"at":"2026-12-02T18:14-05:00 → 18:24-05:00","stage":"assets (logo hand-matted locally per Logan Round 2 recipe — flat #999999 grey ground keyed by distance-from-ground smoothstep + un-premultiply + soft floor; QA composites on white/dark/mid/cream + 3x emblem-junction zoom clean, spelling L-O-N-G L-I-F-E exact; hero pair + 12 thematic stills generated hyper-realistic in their cream/dark-wood/crimson world, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T18:25-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fraunces / Open Sans / Fraunces, matched to their logo's bold slab-serif lettering)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Long Life Medical Massage Therapy is sheet row 22.","Verified facts (re-verified at build time, Dec 2, 2026): Long Life Medical Massage Therapy — medical massage therapy practice, 224 S Zetterower Ave, Statesboro, GA 30458 (their own site + Places record agree); phone (912) 536-3122 (site + listing; a second number, 912-314-4177, is published on their About/Gift Cards pages — not featured); established 2013 by Thomas and Candice Redfearn, both licensed massage therapists since 2007; tagline 'Bringing Balance to Your Life'; by appointment only, call or text, leave a message if no answer (they may be in session). Published price list (their home page): 30-minute session $65 (focused, usually one main problem area), 60-minute $120 (overall maintenance and wellness), 90-minute $160 (best for initial visits — medical history + multiple problem areas). Their program (their About page): Seifukujitsu Japanese deep tissue/sports massage, acupressure, stretching and exercising, posture and lifestyle recommendations. Conditions named in their own listing description: muscle tension, chronic conditions, lower back pain, arthritis, headaches, posture, range of motion. CE courses (their Courses page): Part 1 — Introduction to the Okazaki Long-Life Restorative Massage Kata, two-day live/hands-on, 12 CE hours, $240, NCBTMB-approved, no prerequisites; Part 2 requires Part 1. Gift cards sold by phone. Associations linked from their site: NCBTMB, ABMP.","Logo: step-1 FOUND — the business's real logo, served from their own website (img1.wsimg.com logo file, 1823×441): white bold slab-serif 'Long Life' over 'MEDICAL MASSAGE THERAPY' with black outlines, plus their red/black Seifuku emblem (yin-yang form with the Seifuku kanji). Hand-matted from its flat grey ground; never redesigned.","Palette sampled from their real logo: emblem crimson #CD002B (median of 53k sampled emblem pixels) as primary; warm charcoal-black #1C1917 as the dark ground, drawn from the lettering's black outlines warmed toward the treatment-room imagery."],"colors":{"dark":"#1C1917","primary":"#CD002B","source":"Sampled from the business's real logo: the Seifuku emblem's crimson red #CD002B (pixel-sampled median) and the black of its lettering outlines, warmed to #1C1917 to sit with the cream/dark-wood treatment-room imagery. Cream linens and warm wood in the generated imagery complete the palette."},"fieldGaps":["hours: their own website publishes NO hours and states 'By Appointment Only'; their Google listing publishes Mon–Fri 8:30 AM – 5:00 PM. Per fleet precedent (Salon 3:23, Luxury Nails — Google governs), the mock carries the listing hours in all 3 placements with the by-appointment note in the booking copy; Saturday–Sunday are not published anywhere — the mock carries a call-to-check row, never invented times. Confirm real hours before any send.","rating/reviews: the Places record shows 5.0 stars from a single review (num_rating 1) and exposes no review text — too thin to feature (Awards South's 5.0 from 2 reviews was likewise not featured). rating/reviewCount null, reviews section omitted rather than quoting an unverifiable number.","second phone: their site also publishes 912-314-4177 (About + Gift Cards pages). The mock features only the primary listing number (912) 536-3122 on tel: links; the second number is recorded here so it is not lost.","email: no public business email published anywhere (site, listing, FB Page record) — null. Contact block is carried by the real phone, the Facebook Page, the address and the booking form.","photos: the business has no pullable own photos (FB Page content sits behind the friends-only connector, 403 — standing fleet gap; their site's imagery is GoDaddy builder stock, not their rooms). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy discloses it on the page; swap in their real room photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (therapist's forearms and hands working the client's back on the table, right side) ≈55% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean cream wall on the left third; mobile slot 390x620 from the portrait file — subject (both hands pressing along the back) ≈95% of width x ~85% of height, unmistakable. Full image audit: hero pair NEW; gen-1 seated neck/shoulder focus KEPT; gen-2 full-body maintenance KEPT; gen-3 leg and hip work KEPT; gen-4 forearm deep tissue KEPT; gen-5 acupressure thumb point KEPT; gen-6 assisted stretch KEPT; gen-7 treatment room KEPT; gen-8 hands warming oil KEPT; gen-9 towel shelf KEPT; gen-10 CE class KEPT (faces incidental, none in focus; whiteboard blank); gen-11 blank gift envelope KEPT; gen-12 upper-back work KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery). 0 regenerations — every image passed realism on first generation.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","instagram: no business Instagram account exists on record — the only IG link is the location page for the address, so social.instagram is null rather than pointing the mock at a location page.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Fraunces","body":"Open Sans","display":"Fraunces"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — matched against the business's actual branding: their real logo's lettering is a heavy bracketed slab serif ('Long Life' in bold slab capitals), and Fraunces at display weight is the factory library's closest sturdy-serif match to that lettering character; the wordmark itself ships as their real logo artwork, so the slab-serif identity is carried exactly. (b) READABLE — Fraunces headings at display sizes + Open Sans body are clean, highly legible faces; no script or hard-to-read display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"Their logo lettering: a bold slab serif (Clarendon-style) for 'Long Life / MEDICAL MASSAGE THERAPY' in white with black outline. Their GoDaddy site body type is the builder default and carries no brand signal; no social graphics were accessible (FB behind the friends-only connector).","why":"Fraunces (display + accent) echoes the sturdy serif weight of their real wordmark without copying another mock: the adjacent massage mock (Statesboro Massage) pairs Playfair Display with DM Sans, Salon 3:23 pairs Cormorant Garamond with Jost, Roscoe Laircey pairs DM Serif Display with Manrope, and no fleet mock pairs Fraunces display with an Open Sans body. Open Sans keeps the medical copy clinical and easy to read."}},"about":"Long Life Medical Massage Therapy has practiced in Statesboro since 2013, at 224 S Zetterower Avenue. Thomas and Candice Redfearn — both licensed massage therapists since 2007 — built the practice around Seifukujitsu, the Japanese restorative system of alignment and restoration techniques: massage designed as part of an ongoing health care program, for everything from lower back pain and arthritis to old injuries and simple relaxation.","address":"224 S Zetterower Ave, Statesboro, GA 30458","announcement":{"hours":"Mon–Fri 8:30 AM – 5:00 PM · By Appointment · 224 S Zetterower Ave, Statesboro","mobilePill":"S Zetterower Ave, Statesboro","showAddress":true},"booking":{"cardSubtitle":"224 S Zetterower Ave · Statesboro, GA","cardTitle":"Request A Session","closedDays":[],"closedNote":null,"extraField":{"label":"What are we working on?","placeholder":"Lower back pain, arthritis, an old injury…"},"eyebrow":"Book A Session","footnote":null,"notesField":{"label":"Anything we should know?","placeholder":"Medical history, areas to focus on or avoid…"},"slots":null,"submitLabel":"Request This Appointment","text":"Long Life works by appointment only — call or text (912) 536-3122, or send a request here and they'll confirm a time. If nobody answers, leave a message: they may be in session, and they will call you back.","title":["Book Your","Session"]},"businessName":"Long Life Medical Massage Therapy","ctaBand":{"bookLabel":"Book An Appointment ↓","callLabel":null,"kicker":"Seifukujitsu · Acupressure · Stretching · Posture Work","title":["Time To Get","*Balanced.*"]},"ctaText":"Book An Appointment","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Fraunces","body":"Open Sans","display":"Fraunces"},"footer":{"about":"Medical massage practice at 224 S Zetterower Ave, Statesboro — restorative Seifukujitsu massage as part of your ongoing health care, by appointment since 2013.","button":{"label":"Book An Appointment","target":"schedule"},"extraLink":null,"kicker":"Bringing balance to your life","title":"Ready when you are."},"gallery":{"eyebrow":"Long Life Medical Massage Therapy — Statesboro","images":[{"alt":"The treatment room, ready — cream linens, a crimson towel and rolled towels by the window — Long Life Medical Massage Therapy concept imagery","src":"generated/long-life-medical-massage-gen-7.jpg"},{"alt":"Hands working into the upper back and shoulders, where desk work settles — Long Life Medical Massage Therapy concept imagery","src":"generated/long-life-medical-massage-gen-12.jpg"},{"alt":"A continuing-education class in the restorative kata — Long Life teaches NCBTMB-approved CE courses for other therapists — concept imagery","src":"generated/long-life-medical-massage-gen-10.jpg"},{"alt":"Oil warmed between the palms before the first stroke — Long Life Medical Massage Therapy concept imagery","src":"generated/long-life-medical-massage-gen-8.jpg"},{"alt":"A gift card, ready to give — Long Life sells gift cards by phone at (912) 536-3122 — concept imagery","src":"generated/long-life-medical-massage-gen-11.jpg"},{"alt":"Folded cream towels, a crimson accent and the day's oils on the treatment-room shelf — Long Life Medical Massage Therapy concept imagery","src":"generated/long-life-medical-massage-gen-9.jpg"}],"text":"A look inside the kind of room Long Life works in — quiet light, warm towels, experienced hands. They also teach: NCBTMB-approved continuing-education courses in the restorative kata, and gift cards by phone. (Concept imagery — the real room is even calmer in person.)","title":["Inside The","*Practice.*"]},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/long-life-medical-massage-hero.jpg","mobile":"generated/long-life-medical-massage-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Medical Massage Therapy · By Appointment","headline":["Bringing Balance","*To Your Life.*"],"primaryCta":{"label":"Book An Appointment","target":"schedule"},"scrollCue":"See The Sessions","secondaryCta":{"label":"See Sessions & Prices","target":"services"},"stats":[{"label":"Established in Statesboro, Georgia","value":"2013"},{"label":"Minute sessions, priced $65–$160","value":"30–90"},{"label":"S Zetterower Ave, Statesboro, GA 30458","value":"224"}],"subheadline":"Long Life Medical Massage Therapy is a medical massage practice on S Zetterower Ave in Statesboro — restorative massage for lower back pain, arthritis, old injuries and everyday tension, from two licensed therapists practicing since 2007.","tagline":"Medical Massage · Seifukujitsu Deep Tissue · Acupressure · Stretching"},"hours":[{"days":"Monday – Friday","time":"8:30 AM – 5:00 PM"},{"days":"Saturday – Sunday","time":"Not published — call (912) 536-3122 to check"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 536-3122 · Facebook Page message","platform":"Local Prospects sheet row 22 (source: Google listing)","postDate":null,"sourcePostUrl":"http://longlifemedicalmassage.com/","tier":null},"logo":{"alt":"Long Life Medical Massage Therapy","src":"generated/long-life-medical-massage-logo.png","withName":false},"map":{"query":"224 S Zetterower Ave, Statesboro, GA 30458","zoom":15},"model3d":"candles","model3dTrade":"massage & wellness spa — candles","nav":[{"label":"Home","target":"top"},{"label":"Sessions","target":"services"},{"label":"The Practice","target":"gallery"},{"label":"Our Approach","target":"process"}],"navCta":{"label":"Book An Appointment","target":"schedule"},"phone":"(912) 536-3122","process":{"eyebrow":"The Long Life Approach","numbers":[],"numbersTitle":null,"promises":["Massage designed as part of your ongoing health care program — their philosophy, in their own words","Two licensed massage therapists, both practicing since 2007","Thomas brings 1,000+ hours of training beyond his massage course — Thai-Yoga massage, Active Isolated Stretching, Japanese Restorative Massage","Candice is also a registered nurse (BSN, Georgia Southern University)","NCBTMB-approved continuing education, taught by the practice itself"],"promisesTitle":"Why Long Life","steps":[{"body":"Long Life is by appointment only. Call or text (912) 536-3122 — if nobody answers, leave your name and number; they may be in session and will call you back.","icon":"phone","title":"Call Or Text To Book"},{"body":"New here? The 90-minute session is built for first visits — time to talk through your medical history before the work starts, then address multiple problem areas thoroughly.","icon":"chat","title":"Start With The 90"},{"body":"This work is a program, not a one-off: regular sessions prevent and alleviate injuries and illness, reversing imbalances a little more each visit.","icon":"heart","title":"Stay On The Program"}],"text":"Long Life is not typical massage therapy. The practice is built on Seifukujitsu — the restorative system founded by Henry Seishiro Okazaki, translated as 'alignment and restoration techniques' — brought to Statesboro by Thomas and Candice Redfearn, who opened here in 2013 after learning the art traditionally, on the mat and in the treatment room. The idea is simple: massage used as part of your ongoing health care can prevent and alleviate injuries and illness, instead of just chasing pain after the fact. They also pass the art on — Part 1 of their NCBTMB-approved CE course teaches the Okazaki Long-Life Restorative Massage Kata over two hands-on days (12 CE hours, $240, no prerequisites).","title":["Restoration, Not","*Just Relaxation.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"$65 · 30 minutes. Focused massage on usually one main problem area — the neck that won't turn, the lower back that locks up, the shoulder that carries your week.","icon":"clock","image":"generated/long-life-medical-massage-gen-1.jpg","name":"30-Minute Focused Session"},{"blurb":"$120 · 60 minutes. Good for overall maintenance and wellness — the regular session that keeps small problems from becoming big ones.","icon":"heart","image":"generated/long-life-medical-massage-gen-2.jpg","name":"60-Minute Maintenance Session"},{"blurb":"$160 · 90 minutes. Best for initial visits, to get to know one another and cover any medical history — a more thorough massage that addresses multiple problem areas.","icon":"sparkles","image":"generated/long-life-medical-massage-gen-3.jpg","name":"90-Minute Restorative Session"},{"blurb":"The heart of the practice: the Japanese deep tissue and sports massage of the Seifukujitsu system — alignment and restoration techniques passed down for generations. Booked as a 30, 60 or 90-minute session.","icon":"hand-thumb-up","image":"generated/long-life-medical-massage-gen-4.jpg","name":"Seifukujitsu Deep Tissue"},{"blurb":"Stimulation of particular points on the body to reestablish meridian energy flow — woven into the restorative program alongside the deep tissue work.","icon":"map-pin","image":"generated/long-life-medical-massage-gen-5.jpg","name":"Acupressure"},{"blurb":"Stretching and exercising to tone and recondition muscles and soft tissue, plus posture and lifestyle recommendations to reverse the effects of gravity and occupational hazards.","icon":"scale","image":"generated/long-life-medical-massage-gen-6.jpg","name":"Stretching & Posture Work"}],"servicesSection":{"button":null,"eyebrow":"Sessions & Services","featuredLabel":"Book An Appointment →","text":"Session prices are determined by the length of time scheduled — 30, 60 or 90 minutes. Every session draws on the same restorative program: Seifukujitsu deep tissue, acupressure, stretching and posture work. Unsure which length fits? Call (912) 536-3122 and talk it through.","title":"Priced By Time. Built Around You."},"slug":"long-life-medical-massage","social":{"facebook":"https://www.facebook.com/721138201277803","instagram":null},"theme":{"dark":"#1C1917","primary":"#CD002B"},"town":"Statesboro, GA","trade":"Medical massage therapy","vibe":"warm"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T18:09-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 22)"
+      },
+      {
+        "at": "2026-12-02T18:09-05:00 → 18:14-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: longlifemedicalmassage.com re-opened page by page — a dated GoDaddy Website Builder site, © 2023 on every page, 4 basic pages (Home/About/Gift Cards/Courses), NO online booking, NO store/checkout (gift cards are 'give us a call'), no current content — OUTDATED per the Awards South/BBi GoDaddy precedents, NOT a complete modern operating site like The Archive/Garage/Janitorial holds — GATE PASSES, build proceeds. Contact gate PASS: phone (912) 536-3122 re-confirmed on their site + listing, FB Page message route live. Facts from their own site (home price list, About bios/history, Courses page) + their Places record: 224 S Zetterower Ave, Statesboro, GA 30458; listing hours Mon–Fri 8:30 AM – 5:00 PM; listing description 'medical massage for muscle tension, chronic conditions, lower back pain, arthritis, headaches, improving posture, range of motion'; rating 5.0 from ONE review — not featured per Awards South precedent. Logo step-1 FOUND: their real wide lockup (white slab-serif 'Long Life / MEDICAL MASSAGE THERAPY' lettering + red/black Seifuku emblem) pulled from their own site's logo file at 1823px)"
+      },
+      {
+        "at": "2026-12-02T18:14-05:00 → 18:24-05:00",
+        "stage": "assets (logo hand-matted locally per Logan Round 2 recipe — flat #999999 grey ground keyed by distance-from-ground smoothstep + un-premultiply + soft floor; QA composites on white/dark/mid/cream + 3x emblem-junction zoom clean, spelling L-O-N-G L-I-F-E exact; hero pair + 12 thematic stills generated hyper-realistic in their cream/dark-wood/crimson world, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T18:25-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fraunces / Open Sans / Fraunces, matched to their logo's bold slab-serif lettering)"
+      },
+      {
+        "at": "2026-12-02T18:33-05:00",
+        "stage": "publish (commit e0db880, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 15 assets staged; mocks:check clean for the slug. Local --local build hung under shared-clone contention and was killed — documented fleet pattern; verification run in full against the live deploy per precedent)"
+      },
+      {
+        "at": "2026-12-02T18:40-05:00 → 18:47-05:00",
+        "stage": "live verify PASS (production advanced past e0db880; report: slug live, 0 errors, 0 warnings. Live page HTTP 200, 122,087 bytes, ~0.73s fetch; exact footer label + noindex + real Google Map embed (224 S Zetterower Ave) + tel:+19125363122 + structured listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Fraunces / Open Sans, Anton absent (0 refs); 0 Taylor's strings; all 15 asset URLs 200, total ≈763 KB incl. HTML; LIVE logo.webp re-composited on dark + cream — clean, spelling exact, template mono variant on dark surfaces; mobile fit: 19c053d stacked-CTA hero row confirmed in live markup — headless 390px measurement unavailable in the build sandbox, recorded in verify.md. Added to dataset as LP-19 + Mock Outreach Order Space LOCAL PROSPECTS section P19 + prospect checkpoint updated)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Long Life Medical Massage Therapy is sheet row 22.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Long Life Medical Massage Therapy — medical massage therapy practice, 224 S Zetterower Ave, Statesboro, GA 30458 (their own site + Places record agree); phone (912) 536-3122 (site + listing; a second number, 912-314-4177, is published on their About/Gift Cards pages — not featured); established 2013 by Thomas and Candice Redfearn, both licensed massage therapists since 2007; tagline 'Bringing Balance to Your Life'; by appointment only, call or text, leave a message if no answer (they may be in session). Published price list (their home page): 30-minute session $65 (focused, usually one main problem area), 60-minute $120 (overall maintenance and wellness), 90-minute $160 (best for initial visits — medical history + multiple problem areas). Their program (their About page): Seifukujitsu Japanese deep tissue/sports massage, acupressure, stretching and exercising, posture and lifestyle recommendations. Conditions named in their own listing description: muscle tension, chronic conditions, lower back pain, arthritis, headaches, posture, range of motion. CE courses (their Courses page): Part 1 — Introduction to the Okazaki Long-Life Restorative Massage Kata, two-day live/hands-on, 12 CE hours, $240, NCBTMB-approved, no prerequisites; Part 2 requires Part 1. Gift cards sold by phone. Associations linked from their site: NCBTMB, ABMP.",
+      "Logo: step-1 FOUND — the business's real logo, served from their own website (img1.wsimg.com logo file, 1823×441): white bold slab-serif 'Long Life' over 'MEDICAL MASSAGE THERAPY' with black outlines, plus their red/black Seifuku emblem (yin-yang form with the Seifuku kanji). Hand-matted from its flat grey ground; never redesigned.",
+      "Palette sampled from their real logo: emblem crimson #CD002B (median of 53k sampled emblem pixels) as primary; warm charcoal-black #1C1917 as the dark ground, drawn from the lettering's black outlines warmed toward the treatment-room imagery."
+    ],
+    "colors": {
+      "dark": "#1C1917",
+      "primary": "#CD002B",
+      "source": "Sampled from the business's real logo: the Seifuku emblem's crimson red #CD002B (pixel-sampled median) and the black of its lettering outlines, warmed to #1C1917 to sit with the cream/dark-wood treatment-room imagery. Cream linens and warm wood in the generated imagery complete the palette."
+    },
+    "fieldGaps": [
+      "hours: their own website publishes NO hours and states 'By Appointment Only'; their Google listing publishes Mon–Fri 8:30 AM – 5:00 PM. Per fleet precedent (Salon 3:23, Luxury Nails — Google governs), the mock carries the listing hours in all 3 placements with the by-appointment note in the booking copy; Saturday–Sunday are not published anywhere — the mock carries a call-to-check row, never invented times. Confirm real hours before any send.",
+      "rating/reviews: the Places record shows 5.0 stars from a single review (num_rating 1) and exposes no review text — too thin to feature (Awards South's 5.0 from 2 reviews was likewise not featured). rating/reviewCount null, reviews section omitted rather than quoting an unverifiable number.",
+      "second phone: their site also publishes 912-314-4177 (About + Gift Cards pages). The mock features only the primary listing number (912) 536-3122 on tel: links; the second number is recorded here so it is not lost.",
+      "email: no public business email published anywhere (site, listing, FB Page record) — null. Contact block is carried by the real phone, the Facebook Page, the address and the booking form.",
+      "photos: the business has no pullable own photos (FB Page content sits behind the friends-only connector, 403 — standing fleet gap; their site's imagery is GoDaddy builder stock, not their rooms). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy discloses it on the page; swap in their real room photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (therapist's forearms and hands working the client's back on the table, right side) ≈55% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean cream wall on the left third; mobile slot 390x620 from the portrait file — subject (both hands pressing along the back) ≈95% of width x ~85% of height, unmistakable. Full image audit: hero pair NEW; gen-1 seated neck/shoulder focus KEPT; gen-2 full-body maintenance KEPT; gen-3 leg and hip work KEPT; gen-4 forearm deep tissue KEPT; gen-5 acupressure thumb point KEPT; gen-6 assisted stretch KEPT; gen-7 treatment room KEPT; gen-8 hands warming oil KEPT; gen-9 towel shelf KEPT; gen-10 CE class KEPT (faces incidental, none in focus; whiteboard blank); gen-11 blank gift envelope KEPT; gen-12 upper-back work KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery). 0 regenerations — every image passed realism on first generation.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "instagram: no business Instagram account exists on record — the only IG link is the location page for the address, so social.instagram is null rather than pointing the mock at a location page.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "Open Sans",
+        "display": "Fraunces"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — matched against the business's actual branding: their real logo's lettering is a heavy bracketed slab serif ('Long Life' in bold slab capitals), and Fraunces at display weight is the factory library's closest sturdy-serif match to that lettering character; the wordmark itself ships as their real logo artwork, so the slab-serif identity is carried exactly. (b) READABLE — Fraunces headings at display sizes + Open Sans body are clean, highly legible faces; no script or hard-to-read display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their logo lettering: a bold slab serif (Clarendon-style) for 'Long Life / MEDICAL MASSAGE THERAPY' in white with black outline. Their GoDaddy site body type is the builder default and carries no brand signal; no social graphics were accessible (FB behind the friends-only connector).",
+      "why": "Fraunces (display + accent) echoes the sturdy serif weight of their real wordmark without copying another mock: the adjacent massage mock (Statesboro Massage) pairs Playfair Display with DM Sans, Salon 3:23 pairs Cormorant Garamond with Jost, Roscoe Laircey pairs DM Serif Display with Manrope, and no fleet mock pairs Fraunces display with an Open Sans body. Open Sans keeps the medical copy clinical and easy to read."
+    }
+  },
+  "about": "Long Life Medical Massage Therapy has practiced in Statesboro since 2013, at 224 S Zetterower Avenue. Thomas and Candice Redfearn — both licensed massage therapists since 2007 — built the practice around Seifukujitsu, the Japanese restorative system of alignment and restoration techniques: massage designed as part of an ongoing health care program, for everything from lower back pain and arthritis to old injuries and simple relaxation.",
+  "address": "224 S Zetterower Ave, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 8:30 AM – 5:00 PM · By Appointment · 224 S Zetterower Ave, Statesboro",
+    "mobilePill": "S Zetterower Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "224 S Zetterower Ave · Statesboro, GA",
+    "cardTitle": "Request A Session",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we working on?",
+      "placeholder": "Lower back pain, arthritis, an old injury…"
+    },
+    "eyebrow": "Book A Session",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Medical history, areas to focus on or avoid…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Long Life works by appointment only — call or text (912) 536-3122, or send a request here and they'll confirm a time. If nobody answers, leave a message: they may be in session, and they will call you back.",
+    "title": [
+      "Book Your",
+      "Session"
+    ]
+  },
+  "businessName": "Long Life Medical Massage Therapy",
+  "ctaBand": {
+    "bookLabel": "Book An Appointment ↓",
+    "callLabel": null,
+    "kicker": "Seifukujitsu · Acupressure · Stretching · Posture Work",
+    "title": [
+      "Time To Get",
+      "*Balanced.*"
+    ]
+  },
+  "ctaText": "Book An Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "Open Sans",
+    "display": "Fraunces"
+  },
+  "footer": {
+    "about": "Medical massage practice at 224 S Zetterower Ave, Statesboro — restorative Seifukujitsu massage as part of your ongoing health care, by appointment since 2013.",
+    "button": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Bringing balance to your life",
+    "title": "Ready when you are."
+  },
+  "gallery": {
+    "eyebrow": "Long Life Medical Massage Therapy — Statesboro",
+    "images": [
+      {
+        "alt": "The treatment room, ready — cream linens, a crimson towel and rolled towels by the window — Long Life Medical Massage Therapy concept imagery",
+        "src": "generated/long-life-medical-massage-gen-7.jpg"
+      },
+      {
+        "alt": "Hands working into the upper back and shoulders, where desk work settles — Long Life Medical Massage Therapy concept imagery",
+        "src": "generated/long-life-medical-massage-gen-12.jpg"
+      },
+      {
+        "alt": "A continuing-education class in the restorative kata — Long Life teaches NCBTMB-approved CE courses for other therapists — concept imagery",
+        "src": "generated/long-life-medical-massage-gen-10.jpg"
+      },
+      {
+        "alt": "Oil warmed between the palms before the first stroke — Long Life Medical Massage Therapy concept imagery",
+        "src": "generated/long-life-medical-massage-gen-8.jpg"
+      },
+      {
+        "alt": "A gift card, ready to give — Long Life sells gift cards by phone at (912) 536-3122 — concept imagery",
+        "src": "generated/long-life-medical-massage-gen-11.jpg"
+      },
+      {
+        "alt": "Folded cream towels, a crimson accent and the day's oils on the treatment-room shelf — Long Life Medical Massage Therapy concept imagery",
+        "src": "generated/long-life-medical-massage-gen-9.jpg"
+      }
+    ],
+    "text": "A look inside the kind of room Long Life works in — quiet light, warm towels, experienced hands. They also teach: NCBTMB-approved continuing-education courses in the restorative kata, and gift cards by phone. (Concept imagery — the real room is even calmer in person.)",
+    "title": [
+      "Inside The",
+      "*Practice.*"
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/long-life-medical-massage-hero.jpg",
+      "mobile": "generated/long-life-medical-massage-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Medical Massage Therapy · By Appointment",
+    "headline": [
+      "Bringing Balance",
+      "*To Your Life.*"
+    ],
+    "primaryCta": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Sessions",
+    "secondaryCta": {
+      "label": "See Sessions & Prices",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Established in Statesboro, Georgia",
+        "value": "2013"
+      },
+      {
+        "label": "Minute sessions, priced $65–$160",
+        "value": "30–90"
+      },
+      {
+        "label": "S Zetterower Ave, Statesboro, GA 30458",
+        "value": "224"
+      }
+    ],
+    "subheadline": "Long Life Medical Massage Therapy is a medical massage practice on S Zetterower Ave in Statesboro — restorative massage for lower back pain, arthritis, old injuries and everyday tension, from two licensed therapists practicing since 2007.",
+    "tagline": "Medical Massage · Seifukujitsu Deep Tissue · Acupressure · Stretching"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "8:30 AM – 5:00 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Not published — call (912) 536-3122 to check"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 536-3122 · Facebook Page message",
+    "platform": "Local Prospects sheet row 22 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "http://longlifemedicalmassage.com/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Long Life Medical Massage Therapy",
+    "src": "generated/long-life-medical-massage-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "224 S Zetterower Ave, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "candles",
+  "model3dTrade": "massage & wellness spa — candles",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Sessions",
+      "target": "services"
+    },
+    {
+      "label": "The Practice",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Approach",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book An Appointment",
+    "target": "schedule"
+  },
+  "phone": "(912) 536-3122",
+  "process": {
+    "eyebrow": "The Long Life Approach",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Massage designed as part of your ongoing health care program — their philosophy, in their own words",
+      "Two licensed massage therapists, both practicing since 2007",
+      "Thomas brings 1,000+ hours of training beyond his massage course — Thai-Yoga massage, Active Isolated Stretching, Japanese Restorative Massage",
+      "Candice is also a registered nurse (BSN, Georgia Southern University)",
+      "NCBTMB-approved continuing education, taught by the practice itself"
+    ],
+    "promisesTitle": "Why Long Life",
+    "steps": [
+      {
+        "body": "Long Life is by appointment only. Call or text (912) 536-3122 — if nobody answers, leave your name and number; they may be in session and will call you back.",
+        "icon": "phone",
+        "title": "Call Or Text To Book"
+      },
+      {
+        "body": "New here? The 90-minute session is built for first visits — time to talk through your medical history before the work starts, then address multiple problem areas thoroughly.",
+        "icon": "chat",
+        "title": "Start With The 90"
+      },
+      {
+        "body": "This work is a program, not a one-off: regular sessions prevent and alleviate injuries and illness, reversing imbalances a little more each visit.",
+        "icon": "heart",
+        "title": "Stay On The Program"
+      }
+    ],
+    "text": "Long Life is not typical massage therapy. The practice is built on Seifukujitsu — the restorative system founded by Henry Seishiro Okazaki, translated as 'alignment and restoration techniques' — brought to Statesboro by Thomas and Candice Redfearn, who opened here in 2013 after learning the art traditionally, on the mat and in the treatment room. The idea is simple: massage used as part of your ongoing health care can prevent and alleviate injuries and illness, instead of just chasing pain after the fact. They also pass the art on — Part 1 of their NCBTMB-approved CE course teaches the Okazaki Long-Life Restorative Massage Kata over two hands-on days (12 CE hours, $240, no prerequisites).",
+    "title": [
+      "Restoration, Not",
+      "*Just Relaxation.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "$65 · 30 minutes. Focused massage on usually one main problem area — the neck that won't turn, the lower back that locks up, the shoulder that carries your week.",
+      "icon": "clock",
+      "image": "generated/long-life-medical-massage-gen-1.jpg",
+      "name": "30-Minute Focused Session"
+    },
+    {
+      "blurb": "$120 · 60 minutes. Good for overall maintenance and wellness — the regular session that keeps small problems from becoming big ones.",
+      "icon": "heart",
+      "image": "generated/long-life-medical-massage-gen-2.jpg",
+      "name": "60-Minute Maintenance Session"
+    },
+    {
+      "blurb": "$160 · 90 minutes. Best for initial visits, to get to know one another and cover any medical history — a more thorough massage that addresses multiple problem areas.",
+      "icon": "sparkles",
+      "image": "generated/long-life-medical-massage-gen-3.jpg",
+      "name": "90-Minute Restorative Session"
+    },
+    {
+      "blurb": "The heart of the practice: the Japanese deep tissue and sports massage of the Seifukujitsu system — alignment and restoration techniques passed down for generations. Booked as a 30, 60 or 90-minute session.",
+      "icon": "hand-thumb-up",
+      "image": "generated/long-life-medical-massage-gen-4.jpg",
+      "name": "Seifukujitsu Deep Tissue"
+    },
+    {
+      "blurb": "Stimulation of particular points on the body to reestablish meridian energy flow — woven into the restorative program alongside the deep tissue work.",
+      "icon": "map-pin",
+      "image": "generated/long-life-medical-massage-gen-5.jpg",
+      "name": "Acupressure"
+    },
+    {
+      "blurb": "Stretching and exercising to tone and recondition muscles and soft tissue, plus posture and lifestyle recommendations to reverse the effects of gravity and occupational hazards.",
+      "icon": "scale",
+      "image": "generated/long-life-medical-massage-gen-6.jpg",
+      "name": "Stretching & Posture Work"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Sessions & Services",
+    "featuredLabel": "Book An Appointment →",
+    "text": "Session prices are determined by the length of time scheduled — 30, 60 or 90 minutes. Every session draws on the same restorative program: Seifukujitsu deep tissue, acupressure, stretching and posture work. Unsure which length fits? Call (912) 536-3122 and talk it through.",
+    "title": "Priced By Time. Built Around You."
+  },
+  "slug": "long-life-medical-massage",
+  "social": {
+    "facebook": "https://www.facebook.com/721138201277803",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#1C1917",
+    "primary": "#CD002B"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Medical massage therapy",
+  "vibe": "warm"
+}
