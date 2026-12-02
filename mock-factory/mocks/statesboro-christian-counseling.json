@@ -1,1 +1,371 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T18:12-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 25)"},{"at":"2026-12-02T18:12-05:00 → 18:17-05:00","stage":"research + gate (website gate re-checked first-hand: statesborochristiancounseling.com is a dated single-template QuickSite one-pager with dotted-leader separators and four short pages — OUTDATED, NOT a complete modern website; the sheet's 'Outdated' call holds up — GATE PASSES. Three sibling 'outdated' calls proved wrong on re-open (Archive/Garage/Janitorial were full stores); this one was judged on its own live pages. Facts confirmed via the clinic's OWN site pages (Home / Information / About-Us / Our-Mission) + Places record 604622091835886: 2316 Northside Dr W, Statesboro, GA 30458; phone (912) 687-3338 re-confirmed on their site and the listing; rating null on the Places record; no hours published anywhere; logo search exhausted — their site carries no logo file (only a stock landscape banner), no FB/IG exists)"},{"at":"2026-12-02T18:17-05:00 → 18:24-05:00","stage":"assets (logo step-3 CREATED — gold dove rising over an open book + classic serif STATESBORO / Christian Counseling / CLINIC lockup, spelling verified letter-by-letter, hand-matted per Logan Round 2 recipe + 1px alpha erosion for edge speckle, QA composites on white/dark/mid/cream + 3x junction zoom + 34px nav-size sim clean; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T18:25-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fraunces / Nunito / Newsreader)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Christian Counseling is sheet row 25.","Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Christian Counseling Clinic — Christ-centered, Biblically-based counseling, 2316 Northside Dr W, Statesboro, GA 30458 (Google/Places listing; coords 32.455753, -81.784969); phone (912) 687-3338 — published on the clinic's own site header and the listing. Counselor: Ed Neubert, BA, MA, Board Certified Christian Counselor (International Institute of Faith-Based Counselors), member of the American Association of Christian Counselors; clinic doors opened 2005; well over 1,000 individuals, couples and families served. Rates and appointment facts are the clinic's own published ones: $60/hour; first marriage-counseling session $70 including the Intake Interview; sessions by appointment, daytime Monday through Saturday morning, about an hour; video counseling available; home visits schedulable for an additional charge depending on location. Website gate: their only web presence is their own dated QuickSite one-pager — outdated, not a complete modern website (gate clear).","Services are taken ONLY from the clinic's own published pages: individual, marital and family counseling (About-Us), confidential counseling for individuals and the entire family struggling with life-controlling issues (Information — Philosophy), video counseling and home visits (Information — Appointments). Copy keeps their own framing: healing for spirit, soul and body; the roots, not just the fruit; the five published mission points appear as the promises list.","Logo: NO logo exists anywhere for this business (their website carries no logo — its only image is a stock countryside banner; no Facebook or Instagram exists) — per sourcing step 3 a logo was CREATED to fit: a gold line-art dove rising over an open book beside a classic serif lockup of their full name, in antique gold sampled from the artwork and the deep field green of their own site banner. Spelling verified letter-by-letter. Recorded as created-because-none-exists.","Palette drawn from the business's own materials: the only imagery on their website is a countryside banner of deep green fields and a golden field under a soft sky — sampled deep field green #015734 (primary) and a deep green-charcoal #12291B (dark); gold lives in the created logo and the imagery."],"colors":{"dark":"#12291B","primary":"#015734","source":"Sampled from the business's own website banner image (the only imagery they publish): deep field green #015734 sampled directly from the banner's fields; dark #12291B deepened from the same green family. Gold accent lives in the created logo and imagery."},"fieldGaps":["address CONFLICT: the clinic's own Information page says the Post Office changed the address from 124 Northside Dr. West to 2136 Northside Dr. West, while the Google/Places listing publishes 2316 Northside Dr W. Per fleet precedent (the Google listing governs) the mock carries 2316 Northside Dr W in all placements. CONFIRM the street number before any send. (A related listing, 'Compassion Christian Counseling Clinic' at 115 Northside Dr W, shares the same phone, and the clinic's Information page uses that name once in its Philosophy text — the mock uses the clinic's own site name, Statesboro Christian Counseling Clinic, throughout.)","hours: NO clock hours are published anywhere (Places opening_hours is empty). The clinic's own site says only: sessions are by appointment, available during the day Monday through Saturday morning. The mock carries exactly that as descriptive rows in all 3 placements — no times invented. Get real hours before any send.","email: no public business email published anywhere — null. Contact block is carried by the real phone, the address and the booking form.","rating/reviews: the Places record's rating is null — no rating featured and the reviews section is omitted entirely; nothing invented.","photos: the business has NO usable own images — their website's only image is a stock landscape banner (not used as a mock asset beyond palette sampling). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real office photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (the two sage armchairs + sunlit window, right side) ≈55% of width x ~90% of height, right-weighted under the dimmed gradient's open side, clean wall on the left third; mobile slot 390x620 from the portrait file — subject (armchair with the wooden cross above) ≈95% of width x ~60% of height, unmistakable. Full image audit: hero pair NEW; gen-1 individual session chair KEPT; gen-2 two chairs + mugs KEPT; gen-3 family room sofa KEPT; gen-4 sunrise road through green + gold fields KEPT (echoes their own site banner); gen-5 video-session laptop KEPT (blank screen, blank notebook); gen-6 porch rocking chairs KEPT; gen-7 open book + glasses (pages blurred, no readable text) KEPT; gen-8 waiting-room chairs KEPT; gen-9 candle + leather book KEPT; gen-10 garden path + bench KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","socials: no Facebook Page or Instagram account exists for the clinic on any record — social.facebook and social.instagram are null rather than guessed.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Newsreader","body":"Nunito","display":"Fraunces"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the clinic publishes no typography anywhere (their site is a plain template in default faces; no logo existed), so the pairing was matched to the created wordmark's classic serif capitals and the clinic's traditional, book-centred, pastoral character: Fraunces carries the same warm old-style serif character. (b) READABLE — Fraunces headings at display sizes + Nunito body are clean, highly legible faces; no script/display face in page text (the serif character lives in the logo artwork and display headings only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"No published branding typography found — no logo existed and their website uses its template's default faces. The created logo uses classic high-contrast serif capitals (traditional church-ministry vernacular).","why":"Fraunces (display) matches the created wordmark's warm, bookish serif and the clinic's pastoral character; Nunito is a warm, rounded, highly readable body that keeps the page gentle and approachable; Newsreader italic carries the accent words with a scripture-page feel. Distinct across the fleet: Logan Barnhill pairs Fraunces with Lato, The Way Apostolic pairs Fraunces with Jost — no other mock pairs Fraunces with Nunito."}},"about":"Statesboro Christian Counseling Clinic offers Christ-centered, Biblically-based counseling on Northside Drive in Statesboro. The clinic's unwavering belief is that the Bible is the resource in which we find the answers to life's complex challenges — and that through the principles of the Kingdom of God, a person can find healing for the spirit, soul and body. Where many agencies focus on the outcome of a problem, this clinic goes after the cause of it: the roots, not just the fruit.","address":"2316 Northside Dr W, Statesboro, GA 30458","announcement":{"hours":"By appointment Mon–Sat · 2316 Northside Dr W, Statesboro","mobilePill":"Northside Dr, Statesboro","showAddress":true},"booking":{"cardSubtitle":"2316 Northside Dr W · Statesboro, GA","cardTitle":"Request An Appointment","closedDays":[],"closedNote":null,"extraField":{"label":"Type of counseling","placeholder":"Individual, marriage, family…"},"eyebrow":"Request An Appointment","footnote":"Sessions run about an hour and are $60 an hour; the first marriage-counseling session is $70, including the intake interview (the clinic's published rates, kept affordable on purpose). Video counseling is available, and home visits can be arranged where necessary.","notesField":{"label":"Anything we should know?","placeholder":"A few words about what you're facing — only what you're comfortable sharing…"},"slots":null,"submitLabel":"Request This Appointment","text":"Your journey begins with a call to the office. Sessions are by appointment during the day, Monday through Saturday morning — call (912) 687-3338 or send the request below.","title":["Request An","Appointment"]},"businessName":"Statesboro Christian Counseling Clinic","ctaBand":{"bookLabel":"Request An Appointment ↓","callLabel":null,"kicker":"Individual · Marriage · Family · Video · Home Visits","title":["Help Is A","*Phone Call Away.*"]},"ctaText":"Request An Appointment","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Newsreader","body":"Nunito","display":"Fraunces"},"footer":{"about":"Christ-centered, Biblically-based counseling at 2316 Northside Dr W, Statesboro — individuals, couples and families, since 2005.","button":{"label":"Request An Appointment","target":"schedule"},"extraLink":null,"kicker":"We're committed to helping you","title":"You can be made whole."},"gallery":{"eyebrow":"Statesboro Christian Counseling — A Quiet Place To Heal","images":[{"alt":"The waiting corner — wooden chairs, water and a plant in soft daylight — Statesboro Christian Counseling concept imagery","src":"generated/statesboro-christian-counseling-gen-8.jpg"},{"alt":"A country road at sunrise through green fields and a golden wildflower field — the journey toward wholeness","src":"generated/statesboro-christian-counseling-gen-4.jpg"},{"alt":"An open book on a wooden table with reading glasses and coffee, pages softly out of focus","src":"generated/statesboro-christian-counseling-gen-7.jpg"},{"alt":"A wooden bench beside a garden path under a moss-draped oak in morning light","src":"generated/statesboro-christian-counseling-gen-10.jpg"},{"alt":"A lit candle beside a leather-bound book on a side table, the session room softly behind","src":"generated/statesboro-christian-counseling-gen-9.jpg"},{"alt":"Two rocking chairs on a front porch at golden hour, pines and green lawn beyond","src":"generated/statesboro-christian-counseling-gen-6.jpg"}],"text":"A quiet room, an open Bible, time to talk — the setting the clinic makes for every session. (Concept imagery for this mock — the clinic's own photos drop in here on the live site.)","title":"Room To Breathe."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/statesboro-christian-counseling-hero.jpg","mobile":"generated/statesboro-christian-counseling-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Christian Counseling · Individuals, Couples & Families","headline":["Healing For Spirit,","*Soul & Body.*"],"primaryCta":{"label":"Request An Appointment","target":"schedule"},"scrollCue":"See The Services","secondaryCta":{"label":"See The Services","target":"services"},"stats":[{"label":"Doors opened — serving Statesboro since","value":"2005"},{"label":"Individuals, couples & families helped","value":"1,000+"},{"label":"Per-hour session rate — affordable on purpose","value":"$60"}],"subheadline":"Statesboro Christian Counseling Clinic offers Christ-centered, Biblically-based counseling in Statesboro — confidential help for individuals, couples and families struggling with life's complex challenges. Your journey begins with a call to our office.","tagline":"Individual · Marriage · Family · Video Counseling · Home Visits"},"hours":[{"days":"Monday – Friday","time":"By appointment — daytime"},{"days":"Saturday","time":"By appointment — morning"},{"days":"Sunday","time":"No sessions published — appointments run Mon–Sat, call (912) 687-3338"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 687-3338","platform":"Local Prospects sheet row 25 (source: Google listing)","postDate":null,"sourcePostUrl":null,"tier":null},"logo":{"alt":"Statesboro Christian Counseling Clinic","src":"generated/statesboro-christian-counseling-logo.png","withName":false},"map":{"query":"2316 Northside Dr W, Statesboro, GA 30458","zoom":15},"model3d":"potted-plant","model3dTrade":"counseling / ministry — growth & roots motif (their own philosophy is the roots of the tree); no counseling-specific model exists in the assets-3d library","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Clinic","target":"gallery"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Request An Appointment","target":"schedule"},"phone":"(912) 687-3338","process":{"eyebrow":"Our Story","numbers":[],"numbersTitle":null,"promises":["Meeting the pressing needs of all needy people — regardless of age, race, sex, or religious affiliation","Meeting people where they are, with compassion and understanding, without judgment","Guiding people into a life-changing understanding of their identity, position, purpose and significance in Christ","Solid, Biblically-based therapeutic counseling that is both Christ-centered and affordable","Informing clients about the nutritional needs of the human body, guiding them to optimum health"],"promisesTitle":"The clinic's mission","steps":[{"body":"Your journey begins with a call to the office — (912) 687-3338. Sessions are by appointment, available during the day Monday through Saturday morning, and usually last about an hour.","icon":"phone","title":"Make The Call"},{"body":"Ed Neubert, BA, MA, is Board Certified as a Christian Counselor through the International Institute of Faith-Based Counselors and is a member of the American Association of Christian Counselors — with 40 years of pastoring and hundreds of couples and individuals counseled.","icon":"chat","title":"Meet Your Counselor"},{"body":"Through Scripture, prayer and the Faith Based Therapy Model, the work goes to the roots of the tree — the spiritual cause — so the fruit can change: healing for spirit, soul and body.","icon":"sun","title":"Grow Toward Wholeness"}],"text":"The doors to the Counseling Clinic opened in 2005, and well over 1,000 individuals, couples and families have — by the grace of God — been transformed through the application of the spiritual principles found in God's Word. Before ministry, Ed Neubert worked 18 years in education with those coping with mental, emotional and social disorders, specialising in crisis counseling with incarcerated youth and adults; he still ministers weekly at the local Correctional Center and Addiction Recovery Center. The clinic is unique in its spiritual approach — and after 18 years of experience, it can guide the willing client to individual, marital or family health.","title":["The Roots,","Not Just *The Fruit.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":"Google Reviews","button":null,"text":"","title":["What Statesboro","Says."]},"reviewsSource":"google","sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"$60 an hour · sessions run about an hour. Confidential, Biblically-based counseling for individuals — Scripture, prayer and the Faith Based Therapy Model, addressing the roots of the struggle, not just its outcomes.","icon":"chat","image":"generated/statesboro-christian-counseling-gen-1.jpg","name":"Individual Counseling"},{"blurb":"First session $70, including the Intake Interview · $60 an hour after. Christ-centered help for couples — Ed has counseled hundreds of couples across 40 years of pastoring.","icon":"heart","image":"generated/statesboro-christian-counseling-gen-2.jpg","name":"Marriage Counseling"},{"blurb":"Confidential counseling for the entire family — the clinic can guide the willing client to individual, marital or family health, processing each person's story through the lens of God's Word.","icon":"user-group","image":"generated/statesboro-christian-counseling-gen-3.jpg","name":"Family Counseling"},{"blurb":"A faith-based approach to counseling and recovery for individuals and families struggling with life-controlling issues — ministering to the whole person: spirit, soul and body.","icon":"sun","image":"generated/statesboro-christian-counseling-gen-4.jpg","name":"Life-Controlling Issues"},{"blurb":"Video counseling is also available — the same Christ-centered, confidential care when getting to Northside Drive isn't possible. Call (912) 687-3338 to arrange it.","icon":"globe","image":"generated/statesboro-christian-counseling-gen-5.jpg","name":"Video Counseling"},{"blurb":"Where necessary, home visits can be scheduled for an additional charge, depending on location — ask when you call.","icon":"home","image":"generated/statesboro-christian-counseling-gen-6.jpg","name":"Home Visits"}],"servicesSection":{"button":null,"eyebrow":"The Services","featuredLabel":"Request An Appointment →","text":"Every service below is the clinic's own, published on their site — with their own rates. Sessions are by appointment, and the rate is kept affordable on purpose so the help is available to most everyone.","title":"Counseling, Grounded In Scripture."},"slug":"statesboro-christian-counseling","social":{"facebook":null,"instagram":null},"theme":{"dark":"#12291B","primary":"#015734"},"town":"Statesboro, GA","trade":"Christian counseling","vibe":"clean"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T18:12-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 25)"
+      },
+      {
+        "at": "2026-12-02T18:12-05:00 → 18:17-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: statesborochristiancounseling.com is a dated single-template QuickSite one-pager with dotted-leader separators and four short pages — OUTDATED, NOT a complete modern website; the sheet's 'Outdated' call holds up — GATE PASSES. Three sibling 'outdated' calls proved wrong on re-open (Archive/Garage/Janitorial were full stores); this one was judged on its own live pages. Facts confirmed via the clinic's OWN site pages (Home / Information / About-Us / Our-Mission) + Places record 604622091835886: 2316 Northside Dr W, Statesboro, GA 30458; phone (912) 687-3338 re-confirmed on their site and the listing; rating null on the Places record; no hours published anywhere; logo search exhausted — their site carries no logo file (only a stock landscape banner), no FB/IG exists)"
+      },
+      {
+        "at": "2026-12-02T18:17-05:00 → 18:24-05:00",
+        "stage": "assets (logo step-3 CREATED — gold dove rising over an open book + classic serif STATESBORO / Christian Counseling / CLINIC lockup, spelling verified letter-by-letter, hand-matted per Logan Round 2 recipe + 1px alpha erosion for edge speckle, QA composites on white/dark/mid/cream + 3x junction zoom + 34px nav-size sim clean; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T18:25-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fraunces / Nunito / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T18:31-05:00",
+        "stage": "publish (commit dee60e5, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 13 assets staged; mocks:check clean for the slug, 1 documented model3d trade-match warning; fleet 100 OK / 0 errors. Local --local build contended under shared-clone load and completed clean in the background after publish: 129 live / 0 not built)"
+      },
+      {
+        "at": "2026-12-02T18:36-05:00 → 18:40-05:00",
+        "stage": "live verify PASS (production reached dee60e5; report: slug live, 0 errors. Live page HTTP 200, 123,104 bytes, ~0.74s fetch; exact footer label + noindex + real Google Map embed (2316 Northside Dr W) + tel:+19126873338 + by-appointment hours rows in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Fraunces / Nunito / Newsreader, Anton absent (0 refs); mobile-fit template fix (grid-cols-1 stacked hero CTAs, commit 19c053d) present in live markup; 0 Taylor's strings; all 15 asset URLs 200, total ≈1.52 MB incl. HTML + both hero variants; LIVE logo.webp re-composited on dark + cream — clean, spelling exact, template logo-mono alpha-mask variant present in live markup for light surfaces. Added to dataset as LP-19 + Mock Outreach Order Space LOCAL PROSPECTS section P19 + prospect checkpoint updated)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Christian Counseling is sheet row 25.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Christian Counseling Clinic — Christ-centered, Biblically-based counseling, 2316 Northside Dr W, Statesboro, GA 30458 (Google/Places listing; coords 32.455753, -81.784969); phone (912) 687-3338 — published on the clinic's own site header and the listing. Counselor: Ed Neubert, BA, MA, Board Certified Christian Counselor (International Institute of Faith-Based Counselors), member of the American Association of Christian Counselors; clinic doors opened 2005; well over 1,000 individuals, couples and families served. Rates and appointment facts are the clinic's own published ones: $60/hour; first marriage-counseling session $70 including the Intake Interview; sessions by appointment, daytime Monday through Saturday morning, about an hour; video counseling available; home visits schedulable for an additional charge depending on location. Website gate: their only web presence is their own dated QuickSite one-pager — outdated, not a complete modern website (gate clear).",
+      "Services are taken ONLY from the clinic's own published pages: individual, marital and family counseling (About-Us), confidential counseling for individuals and the entire family struggling with life-controlling issues (Information — Philosophy), video counseling and home visits (Information — Appointments). Copy keeps their own framing: healing for spirit, soul and body; the roots, not just the fruit; the five published mission points appear as the promises list.",
+      "Logo: NO logo exists anywhere for this business (their website carries no logo — its only image is a stock countryside banner; no Facebook or Instagram exists) — per sourcing step 3 a logo was CREATED to fit: a gold line-art dove rising over an open book beside a classic serif lockup of their full name, in antique gold sampled from the artwork and the deep field green of their own site banner. Spelling verified letter-by-letter. Recorded as created-because-none-exists.",
+      "Palette drawn from the business's own materials: the only imagery on their website is a countryside banner of deep green fields and a golden field under a soft sky — sampled deep field green #015734 (primary) and a deep green-charcoal #12291B (dark); gold lives in the created logo and the imagery."
+    ],
+    "colors": {
+      "dark": "#12291B",
+      "primary": "#015734",
+      "source": "Sampled from the business's own website banner image (the only imagery they publish): deep field green #015734 sampled directly from the banner's fields; dark #12291B deepened from the same green family. Gold accent lives in the created logo and imagery."
+    },
+    "fieldGaps": [
+      "address CONFLICT: the clinic's own Information page says the Post Office changed the address from 124 Northside Dr. West to 2136 Northside Dr. West, while the Google/Places listing publishes 2316 Northside Dr W. Per fleet precedent (the Google listing governs) the mock carries 2316 Northside Dr W in all placements. CONFIRM the street number before any send. (A related listing, 'Compassion Christian Counseling Clinic' at 115 Northside Dr W, shares the same phone, and the clinic's Information page uses that name once in its Philosophy text — the mock uses the clinic's own site name, Statesboro Christian Counseling Clinic, throughout.)",
+      "hours: NO clock hours are published anywhere (Places opening_hours is empty). The clinic's own site says only: sessions are by appointment, available during the day Monday through Saturday morning. The mock carries exactly that as descriptive rows in all 3 placements — no times invented. Get real hours before any send.",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, the address and the booking form.",
+      "rating/reviews: the Places record's rating is null — no rating featured and the reviews section is omitted entirely; nothing invented.",
+      "photos: the business has NO usable own images — their website's only image is a stock landscape banner (not used as a mock asset beyond palette sampling). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real office photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (the two sage armchairs + sunlit window, right side) ≈55% of width x ~90% of height, right-weighted under the dimmed gradient's open side, clean wall on the left third; mobile slot 390x620 from the portrait file — subject (armchair with the wooden cross above) ≈95% of width x ~60% of height, unmistakable. Full image audit: hero pair NEW; gen-1 individual session chair KEPT; gen-2 two chairs + mugs KEPT; gen-3 family room sofa KEPT; gen-4 sunrise road through green + gold fields KEPT (echoes their own site banner); gen-5 video-session laptop KEPT (blank screen, blank notebook); gen-6 porch rocking chairs KEPT; gen-7 open book + glasses (pages blurred, no readable text) KEPT; gen-8 waiting-room chairs KEPT; gen-9 candle + leather book KEPT; gen-10 garden path + bench KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "socials: no Facebook Page or Instagram account exists for the clinic on any record — social.facebook and social.instagram are null rather than guessed.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Nunito",
+        "display": "Fraunces"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the clinic publishes no typography anywhere (their site is a plain template in default faces; no logo existed), so the pairing was matched to the created wordmark's classic serif capitals and the clinic's traditional, book-centred, pastoral character: Fraunces carries the same warm old-style serif character. (b) READABLE — Fraunces headings at display sizes + Nunito body are clean, highly legible faces; no script/display face in page text (the serif character lives in the logo artwork and display headings only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding typography found — no logo existed and their website uses its template's default faces. The created logo uses classic high-contrast serif capitals (traditional church-ministry vernacular).",
+      "why": "Fraunces (display) matches the created wordmark's warm, bookish serif and the clinic's pastoral character; Nunito is a warm, rounded, highly readable body that keeps the page gentle and approachable; Newsreader italic carries the accent words with a scripture-page feel. Distinct across the fleet: Logan Barnhill pairs Fraunces with Lato, The Way Apostolic pairs Fraunces with Jost — no other mock pairs Fraunces with Nunito."
+    }
+  },
+  "about": "Statesboro Christian Counseling Clinic offers Christ-centered, Biblically-based counseling on Northside Drive in Statesboro. The clinic's unwavering belief is that the Bible is the resource in which we find the answers to life's complex challenges — and that through the principles of the Kingdom of God, a person can find healing for the spirit, soul and body. Where many agencies focus on the outcome of a problem, this clinic goes after the cause of it: the roots, not just the fruit.",
+  "address": "2316 Northside Dr W, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "By appointment Mon–Sat · 2316 Northside Dr W, Statesboro",
+    "mobilePill": "Northside Dr, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "2316 Northside Dr W · Statesboro, GA",
+    "cardTitle": "Request An Appointment",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Type of counseling",
+      "placeholder": "Individual, marriage, family…"
+    },
+    "eyebrow": "Request An Appointment",
+    "footnote": "Sessions run about an hour and are $60 an hour; the first marriage-counseling session is $70, including the intake interview (the clinic's published rates, kept affordable on purpose). Video counseling is available, and home visits can be arranged where necessary.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "A few words about what you're facing — only what you're comfortable sharing…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Your journey begins with a call to the office. Sessions are by appointment during the day, Monday through Saturday morning — call (912) 687-3338 or send the request below.",
+    "title": [
+      "Request An",
+      "Appointment"
+    ]
+  },
+  "businessName": "Statesboro Christian Counseling Clinic",
+  "ctaBand": {
+    "bookLabel": "Request An Appointment ↓",
+    "callLabel": null,
+    "kicker": "Individual · Marriage · Family · Video · Home Visits",
+    "title": [
+      "Help Is A",
+      "*Phone Call Away.*"
+    ]
+  },
+  "ctaText": "Request An Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Nunito",
+    "display": "Fraunces"
+  },
+  "footer": {
+    "about": "Christ-centered, Biblically-based counseling at 2316 Northside Dr W, Statesboro — individuals, couples and families, since 2005.",
+    "button": {
+      "label": "Request An Appointment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "We're committed to helping you",
+    "title": "You can be made whole."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Christian Counseling — A Quiet Place To Heal",
+    "images": [
+      {
+        "alt": "The waiting corner — wooden chairs, water and a plant in soft daylight — Statesboro Christian Counseling concept imagery",
+        "src": "generated/statesboro-christian-counseling-gen-8.jpg"
+      },
+      {
+        "alt": "A country road at sunrise through green fields and a golden wildflower field — the journey toward wholeness",
+        "src": "generated/statesboro-christian-counseling-gen-4.jpg"
+      },
+      {
+        "alt": "An open book on a wooden table with reading glasses and coffee, pages softly out of focus",
+        "src": "generated/statesboro-christian-counseling-gen-7.jpg"
+      },
+      {
+        "alt": "A wooden bench beside a garden path under a moss-draped oak in morning light",
+        "src": "generated/statesboro-christian-counseling-gen-10.jpg"
+      },
+      {
+        "alt": "A lit candle beside a leather-bound book on a side table, the session room softly behind",
+        "src": "generated/statesboro-christian-counseling-gen-9.jpg"
+      },
+      {
+        "alt": "Two rocking chairs on a front porch at golden hour, pines and green lawn beyond",
+        "src": "generated/statesboro-christian-counseling-gen-6.jpg"
+      }
+    ],
+    "text": "A quiet room, an open Bible, time to talk — the setting the clinic makes for every session. (Concept imagery for this mock — the clinic's own photos drop in here on the live site.)",
+    "title": "Room To Breathe."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-christian-counseling-hero.jpg",
+      "mobile": "generated/statesboro-christian-counseling-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Christian Counseling · Individuals, Couples & Families",
+    "headline": [
+      "Healing For Spirit,",
+      "*Soul & Body.*"
+    ],
+    "primaryCta": {
+      "label": "Request An Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Services",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Doors opened — serving Statesboro since",
+        "value": "2005"
+      },
+      {
+        "label": "Individuals, couples & families helped",
+        "value": "1,000+"
+      },
+      {
+        "label": "Per-hour session rate — affordable on purpose",
+        "value": "$60"
+      }
+    ],
+    "subheadline": "Statesboro Christian Counseling Clinic offers Christ-centered, Biblically-based counseling in Statesboro — confidential help for individuals, couples and families struggling with life's complex challenges. Your journey begins with a call to our office.",
+    "tagline": "Individual · Marriage · Family · Video Counseling · Home Visits"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "By appointment — daytime"
+    },
+    {
+      "days": "Saturday",
+      "time": "By appointment — morning"
+    },
+    {
+      "days": "Sunday",
+      "time": "No sessions published — appointments run Mon–Sat, call (912) 687-3338"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 687-3338",
+    "platform": "Local Prospects sheet row 25 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Statesboro Christian Counseling Clinic",
+    "src": "generated/statesboro-christian-counseling-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "2316 Northside Dr W, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "potted-plant",
+  "model3dTrade": "counseling / ministry — growth & roots motif (their own philosophy is the roots of the tree); no counseling-specific model exists in the assets-3d library",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Clinic",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Request An Appointment",
+    "target": "schedule"
+  },
+  "phone": "(912) 687-3338",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Meeting the pressing needs of all needy people — regardless of age, race, sex, or religious affiliation",
+      "Meeting people where they are, with compassion and understanding, without judgment",
+      "Guiding people into a life-changing understanding of their identity, position, purpose and significance in Christ",
+      "Solid, Biblically-based therapeutic counseling that is both Christ-centered and affordable",
+      "Informing clients about the nutritional needs of the human body, guiding them to optimum health"
+    ],
+    "promisesTitle": "The clinic's mission",
+    "steps": [
+      {
+        "body": "Your journey begins with a call to the office — (912) 687-3338. Sessions are by appointment, available during the day Monday through Saturday morning, and usually last about an hour.",
+        "icon": "phone",
+        "title": "Make The Call"
+      },
+      {
+        "body": "Ed Neubert, BA, MA, is Board Certified as a Christian Counselor through the International Institute of Faith-Based Counselors and is a member of the American Association of Christian Counselors — with 40 years of pastoring and hundreds of couples and individuals counseled.",
+        "icon": "chat",
+        "title": "Meet Your Counselor"
+      },
+      {
+        "body": "Through Scripture, prayer and the Faith Based Therapy Model, the work goes to the roots of the tree — the spiritual cause — so the fruit can change: healing for spirit, soul and body.",
+        "icon": "sun",
+        "title": "Grow Toward Wholeness"
+      }
+    ],
+    "text": "The doors to the Counseling Clinic opened in 2005, and well over 1,000 individuals, couples and families have — by the grace of God — been transformed through the application of the spiritual principles found in God's Word. Before ministry, Ed Neubert worked 18 years in education with those coping with mental, emotional and social disorders, specialising in crisis counseling with incarcerated youth and adults; he still ministers weekly at the local Correctional Center and Addiction Recovery Center. The clinic is unique in its spiritual approach — and after 18 years of experience, it can guide the willing client to individual, marital or family health.",
+    "title": [
+      "The Roots,",
+      "Not Just *The Fruit.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "",
+    "title": [
+      "What Statesboro",
+      "Says."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "$60 an hour · sessions run about an hour. Confidential, Biblically-based counseling for individuals — Scripture, prayer and the Faith Based Therapy Model, addressing the roots of the struggle, not just its outcomes.",
+      "icon": "chat",
+      "image": "generated/statesboro-christian-counseling-gen-1.jpg",
+      "name": "Individual Counseling"
+    },
+    {
+      "blurb": "First session $70, including the Intake Interview · $60 an hour after. Christ-centered help for couples — Ed has counseled hundreds of couples across 40 years of pastoring.",
+      "icon": "heart",
+      "image": "generated/statesboro-christian-counseling-gen-2.jpg",
+      "name": "Marriage Counseling"
+    },
+    {
+      "blurb": "Confidential counseling for the entire family — the clinic can guide the willing client to individual, marital or family health, processing each person's story through the lens of God's Word.",
+      "icon": "user-group",
+      "image": "generated/statesboro-christian-counseling-gen-3.jpg",
+      "name": "Family Counseling"
+    },
+    {
+      "blurb": "A faith-based approach to counseling and recovery for individuals and families struggling with life-controlling issues — ministering to the whole person: spirit, soul and body.",
+      "icon": "sun",
+      "image": "generated/statesboro-christian-counseling-gen-4.jpg",
+      "name": "Life-Controlling Issues"
+    },
+    {
+      "blurb": "Video counseling is also available — the same Christ-centered, confidential care when getting to Northside Drive isn't possible. Call (912) 687-3338 to arrange it.",
+      "icon": "globe",
+      "image": "generated/statesboro-christian-counseling-gen-5.jpg",
+      "name": "Video Counseling"
+    },
+    {
+      "blurb": "Where necessary, home visits can be scheduled for an additional charge, depending on location — ask when you call.",
+      "icon": "home",
+      "image": "generated/statesboro-christian-counseling-gen-6.jpg",
+      "name": "Home Visits"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Request An Appointment →",
+    "text": "Every service below is the clinic's own, published on their site — with their own rates. Sessions are by appointment, and the rate is kept affordable on purpose so the help is available to most everyone.",
+    "title": "Counseling, Grounded In Scripture."
+  },
+  "slug": "statesboro-christian-counseling",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#12291B",
+    "primary": "#015734"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Christian counseling",
+  "vibe": "clean"
+}
