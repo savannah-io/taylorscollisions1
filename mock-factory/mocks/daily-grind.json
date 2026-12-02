@@ -19,11 +19,11 @@
     "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Figtree / Fraunces — per today's Anton-fallback lesson)"
    },
    {
-    "at": "2026-12-02T16:12-05:00 → 16:20-05:00",
+    "at": "2026-12-02T15:47-05:00 → 15:52-05:00",
     "stage": "publish (commit 9655966, pushed to savannah-io/taylorscollisions1 main — staged ONLY mocks/daily-grind.json + generated/daily-grind-* (11 files); mocks:check clean for daily-grind, 0 warnings. Local build attempted in the shared clone and produced no export under multi-builder contention — verification run in full against the live deploy per the Warren Inspire / Wet Whipz precedent)"
    },
    {
-    "at": "2026-12-02T16:20-05:00 → 16:31-05:00",
+    "at": "2026-12-02T15:52-05:00 → 15:58-05:00",
     "stage": "live verify PASS (deploy report commit 9655966: daily-grind status live, 0 errors. Live page HTTP 200, 121,268 bytes, ~1.17s fetch; exact footer label + noindex + real Google Map embed (124 Savannah Ave, z=16) + tel:+19124895070 + borogrind@gmail.com + structured hours in LIVE markup; 0 Taylor's strings; FONT LESSON CHECK: live CSS variables resolve to DM Serif Display / Figtree / Fraunces — exactly the declared top-level fonts, 'Anton' absent; all 15 referenced assets HTTP 200, total page weight ≈1.25 MB; LIVE logo.webp composited on white — clean, spelling exact; live hero viewed — photoreal; espresso-machine 3D point cloud wired in markup with attribution, particles true. Full record in verify.md. Added to dataset as LP-2 + Mock Outreach Order Space LOCAL PROSPECTS section (P2) + prospect checkpoint updated)"
    }
   ],
