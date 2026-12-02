@@ -363,6 +363,14 @@
    {
     "at": "2026-12-02T13:20-05:00",
     "stage": "JSON written (rich Eclipse schema), fonts set explicitly (Barlow Condensed / Archivo), model3d=house + particles=true set explicitly, map = Cape Coral locality, hours = honest descriptive rows."
+   },
+   {
+    "at": "2026-12-02T13:21-05:00 → 13:26-05:00",
+    "stage": "publish: mocks:check clean for this slug; local build compiled (HTML verified: footer label, noindex, Barlow Condensed/Archivo, Cape Coral map embed ×2, house points, zero Taylor's data) — the local build's per-slug asset files were wiped by concurrent sibling builds sharing the clone (prepare race), so asset verification was completed against the LIVE deploy instead. Committed 87f2b92 (JSON + 10 asset files only), pushed; Vercel report reached 87f2b92 with goliath status live, 0 errors, 0 warnings."
+   },
+   {
+    "at": "2026-12-02T13:27-05:00 → 13:35-05:00",
+    "stage": "live verify: page 200 (110 KB HTML, ~1.2 s cold fetch); all 13 asset URLs 200; live logo.webp fetched and re-composited (dark PASS, junction zoom PASS — no halo/fringe); footer label exact ×2, noindex ×2, map embed ×2, fonts live, zero Taylor's data, no placeholder phone renders. Total page weight HTML + all images ≈1.56 MB (gallery lazy-loaded; recorded — within the fleet's shipped range, cf. Browngirl 1.53 MB / Small Beautiful Moments 2.11 MB notes). Added to the Mock Outreach Order Space + dataset as entry #42; deep-pass checkpoint T27 updated. Nobody contacted; sending HELD."
    }
   ]
  }
