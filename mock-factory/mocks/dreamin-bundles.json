@@ -21,6 +21,10 @@
       {
         "at": "2026-12-02T13:12-05:00",
         "stage": "publish: mocks:check clean for the slug (one headline-length advisory, fixed — 62 chars); local build OK (78 live, 0 not built; out/dreamin-bundles/ complete — noindex, exact footer label, Playfair Display/Poppins, phone x20 with 7 tel: links, hours rows in 3 placements, zero Taylor's data, hair-dryer points figure wired); built logo.webp composited at nav size on dark (crisp, complete) and white (pink strong; white 'In'/script ride the template's ink variant, PDG precedent). Staging ONLY mocks/dreamin-bundles.json + generated/dreamin-bundles-* and pushing."
+      },
+      {
+        "at": "2026-12-02T13:24-05:00",
+        "stage": "live verify: pushed 9b4a5a4; _report.json commit 9b4a5a42d58b7e42fae7aa1c8f7bfe1049801a28, 78 entries / 78 live / dreamin-bundles live, 0 errors, 0 warnings. Live page HTTP 200 (119,590 bytes HTML, ~1.3s first hit): noindex, exact footer label, Playfair Display/Poppins, phone x20, hours rows x3, $130 bob price, zero Taylor's data; all 15 image assets HTTP 200; live logo.webp composited on dark — crisp and complete (same file as the locally verified build). Live at https://boro-mocks.vercel.app/dreamin-bundles/."
       }
     ],
     "builtFrom": [
