@@ -13,6 +13,14 @@
       {
         "at": "2026-12-02T01:52-05:00",
         "stage": "JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + legacey-media-group.json). mocks:check + local build + push follow."
+      },
+      {
+        "at": "2026-12-02T02:00-05:00",
+        "stage": "publish: mocks:check clean for the slug (one advisory trade-CTA tip only); local build OK (77 live, 0 not built; out/pdg-media-group/ complete — noindex, exact footer label, Anton/Barlow/Instrument Serif, Williamsport map embed x2, zero Taylor's data, real phone + email render); staged ONLY mocks/pdg-media-group.json + generated/pdg-media-group-*; pushed as ce5e120."
+      },
+      {
+        "at": "2026-12-02T02:06-05:00",
+        "stage": "live verify PASS: the Vercel queue (stalled at d98bae8 at build start) DRAINED — _report.json reached ce5e120 (generatedAt 2026-12-02T06:44:16Z), pdg-media-group status live, 0 errors, 0 warnings, 77 live total. Live page HTTP 200, HTML 122 KB in 1.13 s, all 15 asset URLs 200, total page ~1,005 KB; noindex + exact footer label + map embed + phone confirmed in live markup; LIVE logo.webp composited on brand-dark (crisp, complete) and white (mark strong; white brush script faint — it is white in their real logo). Full checklist in the lead folder's verify.md."
       }
     ],
     "builtFrom": [
