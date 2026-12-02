@@ -1,1 +1,350 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T16:57-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 14)"},{"at":"2026-12-02T16:57-05:00 → 17:00-05:00","stage":"research + gate (website gate re-checked first-hand: the Places record for place_id 5332259886861034 carries links: [] — no website field at all; targeted web searches for a business domain, Facebook Page or Instagram return only the Places/Google record — GATE PASSES, no website exists; contact route re-confirmed: phone (912) 764-5112 published on the live listing; a second look for FB/IG found none. Facts confirmed: 211 Stockyard Rd, Statesboro, GA 30458; hours 9:00 AM – 5:00 PM seven days a week per the listing; listing offerings: generator installation, water main services, bathtub install or replace; categories Plumbing Service (primary), Electrician, Contractor; rating null on the record — no rating featured; logo search exhausted — no logo exists anywhere)"},{"at":"2026-12-02T17:00-05:00 → 17:12-05:00","stage":"assets (logo step-3 CREATED — STARLING in copper-orange heavy block capitals, a starling bird perched on a lightning bolt above, PLUMBING AND ELECTRIC in small white spaced capitals beneath; the bolt carries the electric trade, the copper the plumbing; spelling verified S-T-A-R-L-I-N-G letter-by-letter; hand-matted per the Logan Round 2 recipe, QA composites on white/dark/mid/cream + 2x junction zoom clean; hero pair + 8 thematic stills generated hyper-realistic, all realism-PASS, no faces in focus, no text/logos; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T17:13-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Inter / Instrument Serif; built on the current template incl. the 19c053d mobile-fit fix)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Starling Plumbing and Electric is sheet row 14.","Verified facts (re-verified at build time, Dec 2, 2026): Starling Plumbing and Electric — plumbing service (primary), electrician and contractor, 211 Stockyard Rd, Statesboro, GA 30458 (Places record; coords 32.46305, -81.799356); phone (912) 764-5112 — confirmed published on the live listing; hours per the listing 9:00 AM – 5:00 PM, seven days a week. Website gate: no website exists — the Places record's links array is empty and no domain, Facebook Page or Instagram for this business exists anywhere (searches surface only the listing itself).","Services: the three published listing offerings (generator installation, water main services, bathtub install or replace) lead; water heaters, plumbing repairs & drains and electrical panel & wiring work are stated plainly as the two trades the business is listed under (Plumbing Service + Electrician) — no prices are published anywhere for this business, so no service row carries a price. The Places record's rating is null, so NO rating, review count or review text is featured — nothing invented.","Logo: NO logo exists anywhere for this business (no site, no socials, no logo artwork on the listing) — per sourcing step 3 a logo was CREATED to fit: STARLING in heavy copper-orange block capitals with a starling bird perched on a lightning bolt above and PLUMBING AND ELECTRIC in small white spaced capitals beneath, matched to the created trade palette. Spelling verified letter-by-letter. Recorded as created-because-none-exists.","Palette created for the business (no published branding exists): deep ink-navy #0C1B26 as the ground (pipe-steel night) and copper-amber #D97B29 as the accent — copper pipe and electric spark, the two trades in one colour, sampled from the created logo artwork."],"colors":{"dark":"#0C1B26","primary":"#D97B29","source":"Created for the business (no published branding exists anywhere): copper-amber #D97B29 from the created logo — copper pipe for the plumbing, spark for the electric — over a deep ink-navy ground #0C1B26."},"fieldGaps":["photos: the business has NO usable own images — no website, no Facebook, no Instagram; the listing carries no pullable business photos. All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real job photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (plumber tightening copper under-sink pipework, right side) ≈70% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean dark cabinet wall on the left third; mobile slot 390x620 from the portrait file — subject (plumber at a water heater under a copper manifold) ≈95% of width x ~95% of height, unmistakable. Full image audit: hero pair NEW; gen-1 water-main valve KEPT; gen-2 generator install KEPT; gen-3 bathtub install KEPT; gen-4 breaker panel KEPT; gen-5 water heater KEPT; gen-6 drain work KEPT; gen-7 lighting install KEPT; gen-8 tool flat lay KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","rating/reviews: the Places record's rating is null — no rating, count or review text could be evidenced, so the reviews section is omitted entirely rather than invented (sections array excludes reviews).","prices: no prices are published anywhere for this business — every service row is unpriced rather than invented.","email: no email is published anywhere for this business — email is null; the contact block rides on the phone, the address, the hours and the booking form.","social: no Facebook or Instagram exists for this business after two searches — social is null; phone (912) 764-5112 is the single contact route (valid under the contact-path rule; no fallback if it fails at send time).","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Instrument Serif","body":"Inter","display":"Archivo Black"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the business has NO published typography (no site, no logo, no socials), so the pairing was matched to the created logo's heavy block capitals and the dual-trade contractor character: Archivo Black carries the wordmark's weight in headlines, and Instrument Serif italic gives the highlighted headline word a copper-plate contrast. (b) READABLE — Archivo Black at display sizes + Inter body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"No published branding found — no logo, website or social typography exists for this business.","why":"Archivo Black (display) mirrors the created wordmark's heavy block lettering; Inter is a neutral, highly readable grotesque for service copy; Instrument Serif italic accents the highlighted word. Distinct across the fleet: Wet Whipz pairs Barlow Condensed with Archivo, Kingdom Cuts pairs Oswald with Barlow, Maverick's pairs Bebas Neue with Jost — no other mock pairs Archivo Black with Inter."}},"about":"Starling Plumbing and Electric is a plumbing and electrical contractor at 211 Stockyard Rd in Statesboro. One local crew for both trades — water main services, generator installation, bathtub installs, water heaters, repairs and electrical work — open seven days a week, 9 to 5. When the water or the power acts up, there is one number to call: (912) 764-5112.","address":"211 Stockyard Rd, Statesboro, GA 30458","announcement":{"hours":"Open 7 Days · 9 AM – 5 PM · 211 Stockyard Rd, Statesboro","mobilePill":"Stockyard Rd, Statesboro","showAddress":true},"booking":{"cardSubtitle":"211 Stockyard Rd · Statesboro, GA","cardTitle":"Request Service","closedDays":[],"closedNote":null,"extraField":{"label":"What do you need?","placeholder":"Leak, water main, generator, panel, new tub…"},"eyebrow":"Request Service","footnote":"Open seven days a week, 9 AM to 5 PM — for anything urgent, calling (912) 764-5112 is fastest.","notesField":{"label":"Anything we should know?","placeholder":"Where it is, when it started, what's happening…"},"slots":null,"submitLabel":"Request This Service Call","text":"Call or send a request and Starling will get you on the schedule — plumbing or electrical, it's the same crew and the same number.","title":["Request","Service"]},"businessName":"Starling Plumbing and Electric","ctaBand":{"bookLabel":"Request Service ↓","callLabel":null,"kicker":"Plumbing · Electrical · Water Mains · Generators · Water Heaters","title":["One Call.","*Both Trades.*"]},"ctaText":"Get a Free Estimate","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Instrument Serif","body":"Inter","display":"Archivo Black"},"footer":{"about":"Plumbing & electrical contractor at 211 Stockyard Rd, Statesboro — water mains, generators, tubs, water heaters, repairs and wiring, open 7 days.","button":{"label":"Request Service","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Water or power — one call."},"gallery":{"eyebrow":"Starling Plumbing and Electric — On The Job","images":[{"alt":"A new water heater plumbed in copper against a deep navy wall — Starling concept imagery","src":"generated/starling-plumbing-electric-gen-5.jpg"},{"alt":"Breaker panel wiring, neat and labelled by the work — copper runs in a row","src":"generated/starling-plumbing-electric-gen-4.jpg"},{"alt":"A ceiling light going in at dusk, warm light coming on","src":"generated/starling-plumbing-electric-gen-7.jpg"},{"alt":"A standby generator opened up for its install beside a Statesboro home","src":"generated/starling-plumbing-electric-gen-2.jpg"},{"alt":"The tools of both trades — pipe wrench, copper fittings and a voltage tester on the bench","src":"generated/starling-plumbing-electric-gen-8.jpg"},{"alt":"Gloved hands on a brass water-main valve, copper on every side","src":"generated/starling-plumbing-electric-gen-1.jpg"}],"text":"Copper, brass and breaker panels — the daily work at 211 Stockyard Rd. (Concept imagery for this mock — the crew's own job photos drop in here on the live site.)","title":"On The Job."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/starling-plumbing-electric-hero.jpg","mobile":"generated/starling-plumbing-electric-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Plumbing & Electrical · Open 7 Days","headline":["Plumbing & Electric.","One *Local Crew.*"],"primaryCta":{"label":"Request Service","target":"schedule"},"scrollCue":"See The Services","secondaryCta":{"label":"See The Work","target":"gallery"},"stats":[{"label":"Days a week — 9 AM to 5 PM","value":"7"},{"label":"Stockyard Rd, Statesboro, GA 30458","value":"211"},{"label":"Trades under one roof — one call","value":"2"}],"subheadline":"Starling Plumbing and Electric is a Statesboro plumbing and electrical contractor on Stockyard Road — water main services, generator installation, bathtub installs and replacements, water heaters, repairs and wiring, open seven days a week.","tagline":"Water Mains · Generators · Bathtubs · Water Heaters · Repairs · Wiring"},"hours":[{"days":"Monday – Sunday","time":"9:00 AM – 5:00 PM"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 764-5112","platform":"Local Prospects sheet row 14 (source: Google listing)","postDate":null,"sourcePostUrl":"https://meta.ai?place_id=5332259886861034","tier":null},"logo":{"alt":"Starling Plumbing and Electric","src":"generated/starling-plumbing-electric-logo.png","withName":false},"map":{"query":"211 Stockyard Rd, Statesboro, GA 30458","zoom":15},"model3d":"pipe-wrench","model3dTrade":"plumbing — pipe wrench (plumbing is the listing's primary category)","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Work","target":"gallery"},{"label":"How It Works","target":"process"}],"navCta":{"label":"Request Service","target":"schedule"},"phone":"(912) 764-5112","process":{"eyebrow":"How It Works","numbers":[],"numbersTitle":null,"promises":["Plumbing and electrical from one local crew","Open 7 days a week, 9 AM – 5 PM","Based right here in Statesboro, on Stockyard Rd","One number for the whole house — (912) 764-5112"],"promisesTitle":"What you can expect","steps":[{"body":"Plumbing problem or electrical problem, it starts the same way — one call to (912) 764-5112, any day of the week between 9 and 5.","icon":"phone","title":"One Call, Both Trades"},{"body":"Water mains, generators, tubs, water heaters, panels — the crew looks at the whole picture, water and power together, not just the one broken piece.","icon":"clipboard-check","title":"The Whole Picture"},{"body":"Starling is a Statesboro shop on Stockyard Road — local crew, local number, open Sundays when the weekend project turns into a weekend problem.","icon":"shield-check","title":"Local & Open Sundays"}],"text":"Most home problems don't respect the line between plumbing and electrical — a water heater is both, a generator is both, a bathroom remodel is both. Starling Plumbing and Electric is built for exactly that: one Statesboro contractor listed for plumbing service, electrical work and general contracting, based at 211 Stockyard Rd and open every day of the week.","title":["Two Trades.","One *Number.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":null,"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"Water main services are on Starling's own listing — the big line coming into the house, handled by the same crew that does the work inside it.","icon":"wrench","image":"generated/starling-plumbing-electric-gen-1.jpg","name":"Water Main Services"},{"blurb":"Generator installation, straight from the listing — standby power wired in by the shop that handles both the plumbing and the electrical side.","icon":"bolt","image":"generated/starling-plumbing-electric-gen-2.jpg","name":"Generator Installation"},{"blurb":"Bathtub install or replace — another of the listing's own offerings. Old tub out, new tub in, plumbed and sealed by the same crew.","icon":"sparkles","image":"generated/starling-plumbing-electric-gen-3.jpg","name":"Bathtub Install & Replacement"},{"blurb":"Panels, wiring and electrical repairs — Starling is listed as an electrician as well as a plumber, so the panel and the pipes come from one shop.","icon":"cog","image":"generated/starling-plumbing-electric-gen-4.jpg","name":"Electrical Panels & Wiring"},{"blurb":"New water heaters installed and old ones swapped — plumbed in copper and wired right, the job where the two trades meet.","icon":"fire","image":"generated/starling-plumbing-electric-gen-5.jpg","name":"Water Heaters"},{"blurb":"Leaks, drains and the everyday repair list — the plumbing side of the shop, open seven days a week at (912) 764-5112.","icon":"wrench-screwdriver","image":"generated/starling-plumbing-electric-gen-6.jpg","name":"Plumbing Repairs & Drains"}],"servicesSection":{"button":null,"eyebrow":"The Services","featuredLabel":"Request Service →","text":"The listing's own offerings lead — water mains, generators and bathtubs — with the two trades Starling is listed under rounding out the board. No prices are published for this business, so none are shown.","title":"Water, Power & Everything Between."},"slug":"starling-plumbing-electric","social":null,"theme":{"dark":"#0C1B26","primary":"#D97B29"},"town":"Statesboro, GA","trade":"Plumbing & electrical contractor","vibe":"bold"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T16:57-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 14)"
+      },
+      {
+        "at": "2026-12-02T16:57-05:00 → 17:00-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: the Places record for place_id 5332259886861034 carries links: [] — no website field at all; targeted web searches for a business domain, Facebook Page or Instagram return only the Places/Google record — GATE PASSES, no website exists; contact route re-confirmed: phone (912) 764-5112 published on the live listing; a second look for FB/IG found none. Facts confirmed: 211 Stockyard Rd, Statesboro, GA 30458; hours 9:00 AM – 5:00 PM seven days a week per the listing; listing offerings: generator installation, water main services, bathtub install or replace; categories Plumbing Service (primary), Electrician, Contractor; rating null on the record — no rating featured; logo search exhausted — no logo exists anywhere)"
+      },
+      {
+        "at": "2026-12-02T17:00-05:00 → 17:12-05:00",
+        "stage": "assets (logo step-3 CREATED — STARLING in copper-orange heavy block capitals, a starling bird perched on a lightning bolt above, PLUMBING AND ELECTRIC in small white spaced capitals beneath; the bolt carries the electric trade, the copper the plumbing; spelling verified S-T-A-R-L-I-N-G letter-by-letter; hand-matted per the Logan Round 2 recipe, QA composites on white/dark/mid/cream + 2x junction zoom clean; hero pair + 8 thematic stills generated hyper-realistic, all realism-PASS, no faces in focus, no text/logos; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T17:13-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Inter / Instrument Serif; built on the current template incl. the 19c053d mobile-fit fix)"
+      },
+      {
+        "at": "2026-12-02T17:14-05:00 → 17:22-05:00",
+        "stage": "publish (commit cf28b69, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 11 assets staged; mocks:check clean for the slug, 0 warnings. NOTE: the local factory build was killed mid-run by shared-clone contention with concurrent builders, so verification ran on the LIVE page per fleet precedent)"
+      },
+      {
+        "at": "2026-12-02T17:22-05:00 → 17:30-05:00",
+        "stage": "live verify PASS (production reached cf28b69; factory report: slug live, 0 errors; live page HTTP 200, 112,922 bytes, ~0.74s fetch; exact footer label + noindex + real Google Map embed (211 Stockyard Rd) + tel:+19127645112 + structured listing hours (9:00 AM – 5:00 PM) in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Archivo Black / Inter / Instrument Serif, Anton absent (0 refs); 0 Taylor's strings; all 15 asset URLs 200, total ≈1.08 MB incl. HTML; LIVE logo.webp re-composited on the site's dark navy — clean, spelling exact; white subline washes on cream (template mono variant covers light surfaces — Kingdom/Salon precedent). Added to dataset as LP-13 + Mock Outreach Order Space LOCAL PROSPECTS section P13 + prospect checkpoint updated)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Starling Plumbing and Electric is sheet row 14.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Starling Plumbing and Electric — plumbing service (primary), electrician and contractor, 211 Stockyard Rd, Statesboro, GA 30458 (Places record; coords 32.46305, -81.799356); phone (912) 764-5112 — confirmed published on the live listing; hours per the listing 9:00 AM – 5:00 PM, seven days a week. Website gate: no website exists — the Places record's links array is empty and no domain, Facebook Page or Instagram for this business exists anywhere (searches surface only the listing itself).",
+      "Services: the three published listing offerings (generator installation, water main services, bathtub install or replace) lead; water heaters, plumbing repairs & drains and electrical panel & wiring work are stated plainly as the two trades the business is listed under (Plumbing Service + Electrician) — no prices are published anywhere for this business, so no service row carries a price. The Places record's rating is null, so NO rating, review count or review text is featured — nothing invented.",
+      "Logo: NO logo exists anywhere for this business (no site, no socials, no logo artwork on the listing) — per sourcing step 3 a logo was CREATED to fit: STARLING in heavy copper-orange block capitals with a starling bird perched on a lightning bolt above and PLUMBING AND ELECTRIC in small white spaced capitals beneath, matched to the created trade palette. Spelling verified letter-by-letter. Recorded as created-because-none-exists.",
+      "Palette created for the business (no published branding exists): deep ink-navy #0C1B26 as the ground (pipe-steel night) and copper-amber #D97B29 as the accent — copper pipe and electric spark, the two trades in one colour, sampled from the created logo artwork."
+    ],
+    "colors": {
+      "dark": "#0C1B26",
+      "primary": "#D97B29",
+      "source": "Created for the business (no published branding exists anywhere): copper-amber #D97B29 from the created logo — copper pipe for the plumbing, spark for the electric — over a deep ink-navy ground #0C1B26."
+    },
+    "fieldGaps": [
+      "photos: the business has NO usable own images — no website, no Facebook, no Instagram; the listing carries no pullable business photos. All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real job photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (plumber tightening copper under-sink pipework, right side) ≈70% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean dark cabinet wall on the left third; mobile slot 390x620 from the portrait file — subject (plumber at a water heater under a copper manifold) ≈95% of width x ~95% of height, unmistakable. Full image audit: hero pair NEW; gen-1 water-main valve KEPT; gen-2 generator install KEPT; gen-3 bathtub install KEPT; gen-4 breaker panel KEPT; gen-5 water heater KEPT; gen-6 drain work KEPT; gen-7 lighting install KEPT; gen-8 tool flat lay KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "rating/reviews: the Places record's rating is null — no rating, count or review text could be evidenced, so the reviews section is omitted entirely rather than invented (sections array excludes reviews).",
+      "prices: no prices are published anywhere for this business — every service row is unpriced rather than invented.",
+      "email: no email is published anywhere for this business — email is null; the contact block rides on the phone, the address, the hours and the booking form.",
+      "social: no Facebook or Instagram exists for this business after two searches — social is null; phone (912) 764-5112 is the single contact route (valid under the contact-path rule; no fallback if it fails at send time).",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Inter",
+        "display": "Archivo Black"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business has NO published typography (no site, no logo, no socials), so the pairing was matched to the created logo's heavy block capitals and the dual-trade contractor character: Archivo Black carries the wordmark's weight in headlines, and Instrument Serif italic gives the highlighted headline word a copper-plate contrast. (b) READABLE — Archivo Black at display sizes + Inter body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding found — no logo, website or social typography exists for this business.",
+      "why": "Archivo Black (display) mirrors the created wordmark's heavy block lettering; Inter is a neutral, highly readable grotesque for service copy; Instrument Serif italic accents the highlighted word. Distinct across the fleet: Wet Whipz pairs Barlow Condensed with Archivo, Kingdom Cuts pairs Oswald with Barlow, Maverick's pairs Bebas Neue with Jost — no other mock pairs Archivo Black with Inter."
+    }
+  },
+  "about": "Starling Plumbing and Electric is a plumbing and electrical contractor at 211 Stockyard Rd in Statesboro. One local crew for both trades — water main services, generator installation, bathtub installs, water heaters, repairs and electrical work — open seven days a week, 9 to 5. When the water or the power acts up, there is one number to call: (912) 764-5112.",
+  "address": "211 Stockyard Rd, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Open 7 Days · 9 AM – 5 PM · 211 Stockyard Rd, Statesboro",
+    "mobilePill": "Stockyard Rd, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "211 Stockyard Rd · Statesboro, GA",
+    "cardTitle": "Request Service",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need?",
+      "placeholder": "Leak, water main, generator, panel, new tub…"
+    },
+    "eyebrow": "Request Service",
+    "footnote": "Open seven days a week, 9 AM to 5 PM — for anything urgent, calling (912) 764-5112 is fastest.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Where it is, when it started, what's happening…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Service Call",
+    "text": "Call or send a request and Starling will get you on the schedule — plumbing or electrical, it's the same crew and the same number.",
+    "title": [
+      "Request",
+      "Service"
+    ]
+  },
+  "businessName": "Starling Plumbing and Electric",
+  "ctaBand": {
+    "bookLabel": "Request Service ↓",
+    "callLabel": null,
+    "kicker": "Plumbing · Electrical · Water Mains · Generators · Water Heaters",
+    "title": [
+      "One Call.",
+      "*Both Trades.*"
+    ]
+  },
+  "ctaText": "Get a Free Estimate",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Inter",
+    "display": "Archivo Black"
+  },
+  "footer": {
+    "about": "Plumbing & electrical contractor at 211 Stockyard Rd, Statesboro — water mains, generators, tubs, water heaters, repairs and wiring, open 7 days.",
+    "button": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Water or power — one call."
+  },
+  "gallery": {
+    "eyebrow": "Starling Plumbing and Electric — On The Job",
+    "images": [
+      {
+        "alt": "A new water heater plumbed in copper against a deep navy wall — Starling concept imagery",
+        "src": "generated/starling-plumbing-electric-gen-5.jpg"
+      },
+      {
+        "alt": "Breaker panel wiring, neat and labelled by the work — copper runs in a row",
+        "src": "generated/starling-plumbing-electric-gen-4.jpg"
+      },
+      {
+        "alt": "A ceiling light going in at dusk, warm light coming on",
+        "src": "generated/starling-plumbing-electric-gen-7.jpg"
+      },
+      {
+        "alt": "A standby generator opened up for its install beside a Statesboro home",
+        "src": "generated/starling-plumbing-electric-gen-2.jpg"
+      },
+      {
+        "alt": "The tools of both trades — pipe wrench, copper fittings and a voltage tester on the bench",
+        "src": "generated/starling-plumbing-electric-gen-8.jpg"
+      },
+      {
+        "alt": "Gloved hands on a brass water-main valve, copper on every side",
+        "src": "generated/starling-plumbing-electric-gen-1.jpg"
+      }
+    ],
+    "text": "Copper, brass and breaker panels — the daily work at 211 Stockyard Rd. (Concept imagery for this mock — the crew's own job photos drop in here on the live site.)",
+    "title": "On The Job."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/starling-plumbing-electric-hero.jpg",
+      "mobile": "generated/starling-plumbing-electric-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Plumbing & Electrical · Open 7 Days",
+    "headline": [
+      "Plumbing & Electric.",
+      "One *Local Crew.*"
+    ],
+    "primaryCta": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Days a week — 9 AM to 5 PM",
+        "value": "7"
+      },
+      {
+        "label": "Stockyard Rd, Statesboro, GA 30458",
+        "value": "211"
+      },
+      {
+        "label": "Trades under one roof — one call",
+        "value": "2"
+      }
+    ],
+    "subheadline": "Starling Plumbing and Electric is a Statesboro plumbing and electrical contractor on Stockyard Road — water main services, generator installation, bathtub installs and replacements, water heaters, repairs and wiring, open seven days a week.",
+    "tagline": "Water Mains · Generators · Bathtubs · Water Heaters · Repairs · Wiring"
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "9:00 AM – 5:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 764-5112",
+    "platform": "Local Prospects sheet row 14 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://meta.ai?place_id=5332259886861034",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Starling Plumbing and Electric",
+    "src": "generated/starling-plumbing-electric-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "211 Stockyard Rd, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "pipe-wrench",
+  "model3dTrade": "plumbing — pipe wrench (plumbing is the listing's primary category)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Request Service",
+    "target": "schedule"
+  },
+  "phone": "(912) 764-5112",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Plumbing and electrical from one local crew",
+      "Open 7 days a week, 9 AM – 5 PM",
+      "Based right here in Statesboro, on Stockyard Rd",
+      "One number for the whole house — (912) 764-5112"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Plumbing problem or electrical problem, it starts the same way — one call to (912) 764-5112, any day of the week between 9 and 5.",
+        "icon": "phone",
+        "title": "One Call, Both Trades"
+      },
+      {
+        "body": "Water mains, generators, tubs, water heaters, panels — the crew looks at the whole picture, water and power together, not just the one broken piece.",
+        "icon": "clipboard-check",
+        "title": "The Whole Picture"
+      },
+      {
+        "body": "Starling is a Statesboro shop on Stockyard Road — local crew, local number, open Sundays when the weekend project turns into a weekend problem.",
+        "icon": "shield-check",
+        "title": "Local & Open Sundays"
+      }
+    ],
+    "text": "Most home problems don't respect the line between plumbing and electrical — a water heater is both, a generator is both, a bathroom remodel is both. Starling Plumbing and Electric is built for exactly that: one Statesboro contractor listed for plumbing service, electrical work and general contracting, based at 211 Stockyard Rd and open every day of the week.",
+    "title": [
+      "Two Trades.",
+      "One *Number.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Water main services are on Starling's own listing — the big line coming into the house, handled by the same crew that does the work inside it.",
+      "icon": "wrench",
+      "image": "generated/starling-plumbing-electric-gen-1.jpg",
+      "name": "Water Main Services"
+    },
+    {
+      "blurb": "Generator installation, straight from the listing — standby power wired in by the shop that handles both the plumbing and the electrical side.",
+      "icon": "bolt",
+      "image": "generated/starling-plumbing-electric-gen-2.jpg",
+      "name": "Generator Installation"
+    },
+    {
+      "blurb": "Bathtub install or replace — another of the listing's own offerings. Old tub out, new tub in, plumbed and sealed by the same crew.",
+      "icon": "sparkles",
+      "image": "generated/starling-plumbing-electric-gen-3.jpg",
+      "name": "Bathtub Install & Replacement"
+    },
+    {
+      "blurb": "Panels, wiring and electrical repairs — Starling is listed as an electrician as well as a plumber, so the panel and the pipes come from one shop.",
+      "icon": "cog",
+      "image": "generated/starling-plumbing-electric-gen-4.jpg",
+      "name": "Electrical Panels & Wiring"
+    },
+    {
+      "blurb": "New water heaters installed and old ones swapped — plumbed in copper and wired right, the job where the two trades meet.",
+      "icon": "fire",
+      "image": "generated/starling-plumbing-electric-gen-5.jpg",
+      "name": "Water Heaters"
+    },
+    {
+      "blurb": "Leaks, drains and the everyday repair list — the plumbing side of the shop, open seven days a week at (912) 764-5112.",
+      "icon": "wrench-screwdriver",
+      "image": "generated/starling-plumbing-electric-gen-6.jpg",
+      "name": "Plumbing Repairs & Drains"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Request Service →",
+    "text": "The listing's own offerings lead — water mains, generators and bathtubs — with the two trades Starling is listed under rounding out the board. No prices are published for this business, so none are shown.",
+    "title": "Water, Power & Everything Between."
+  },
+  "slug": "starling-plumbing-electric",
+  "social": null,
+  "theme": {
+    "dark": "#0C1B26",
+    "primary": "#D97B29"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Plumbing & electrical contractor",
+  "vibe": "bold"
+}
