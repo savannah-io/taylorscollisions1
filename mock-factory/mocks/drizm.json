@@ -1,0 +1,354 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "slug": "drizm",
+ "businessName": "Drizm",
+ "trade": "Music artist — EPK & artist portfolio",
+ "town": "Online",
+ "vibe": "studio",
+ "theme": {
+  "primary": "#4B2E83",
+  "dark": "#0B0718"
+ },
+ "logo": {
+  "src": "generated/drizm-logo.png",
+  "alt": "Drizm"
+ },
+ "phone": null,
+ "email": "drizmmusic@gmail.com",
+ "address": null,
+ "hours": [
+  {
+   "days": "Live Bookings",
+   "time": "Dates by request — booking by email"
+  },
+  {
+   "days": "EPK & Press",
+   "time": "Available anytime — drizmmusic@gmail.com"
+  }
+ ],
+ "about": "Drizm is the music project of Aaron M. Shamus. This is his electronic press kit home: the music, the story, live and video highlights, and one direct line for booking — everything a venue, promoter or collaborator needs, in one place, without digging through social posts.",
+ "ctaText": "Book Drizm",
+ "announcement": {
+  "hours": "Now booking — dates by request",
+  "mobilePill": "Now Booking",
+  "showAddress": false
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The EPK",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "The Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book Drizm",
+  "target": "schedule"
+ },
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/drizm-hero.jpg",
+   "mobile": "generated/drizm-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Drizm · Music Artist · Electronic Press Kit",
+  "headline": [
+   "The Music.",
+   "The Story.",
+   "*One EPK.*"
+  ],
+  "tagline": "Music · Live shows · Videos · Booking — everything about Drizm in one place",
+  "subheadline": "Drizm is the artist project of **Aaron M. Shamus** — this press kit puts his music, story and booking contact in front of venues, promoters and collaborators, fast.",
+  "primaryCta": {
+   "label": "Book Drizm",
+   "target": "schedule"
+  },
+  "secondaryCta": {
+   "label": "See The EPK",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "value": "EPK",
+    "label": "Music, story & booking in one place"
+   },
+   {
+    "value": "Live",
+    "label": "Shows & events — dates by request"
+   },
+   {
+    "value": "Direct",
+    "label": "Booking by email — no middleman"
+   }
+  ],
+  "scrollCue": "See The EPK"
+ },
+ "ctaBand": {
+  "kicker": "Venues · Promoters · Events · Collaborators",
+  "title": [
+   "Book",
+   "Drizm."
+  ],
+  "callLabel": null,
+  "bookLabel": "Start A Booking ↓"
+ },
+ "process": {
+  "eyebrow": "The Story",
+  "title": [
+   "From The",
+   "Studio To",
+   "The Stage."
+  ],
+  "text": "An EPK only works if it tells the artist's story plainly. Drizm's is built the way his ask framed it: a really good home for the music — the sound, the shows, and the road from writing songs to playing them live.",
+  "steps": [
+   {
+    "icon": "musical-note",
+    "title": "The Writing",
+    "body": "Songs start in the notebook — lyrics and ideas worked out by hand before they ever reach a microphone."
+   },
+   {
+    "icon": "sparkles",
+    "title": "The Studio",
+    "body": "In the studio the songs become records: tracked, mixed and finished around the mic, the console and the sound Drizm hears in his head."
+   },
+   {
+    "icon": "trophy",
+    "title": "The Stage",
+    "body": "Live is where it lands — Drizm on stage in front of a crowd, which is exactly what this EPK is built to book more of."
+   }
+  ],
+  "numbersTitle": null,
+  "numbers": [],
+  "promisesTitle": "What bookers get",
+  "promises": [
+   "One link with music, story and photos — no chasing posts",
+   "A direct email line to the artist himself",
+   "Live, studio and session enquiries in one form",
+   "An EPK built to be sent — and to be read in minutes"
+  ]
+ },
+ "booking": {
+  "eyebrow": "Book Drizm",
+  "title": [
+   "Start A",
+   "Booking"
+  ],
+  "text": "Tell Drizm about your venue, event or session — he'll confirm the date with you directly. Or email drizmmusic@gmail.com.",
+  "cardTitle": "Request A Date",
+  "cardSubtitle": "Live shows · Events · Sessions — booking by email",
+  "closedDays": [],
+  "closedNote": null,
+  "slots": null,
+  "extraField": {
+   "label": "Enquiry type",
+   "placeholder": "Live show, event, feature, studio session…"
+  },
+  "notesField": {
+   "label": "About your event",
+   "placeholder": "Venue, town, and the date you're hoping for…"
+  },
+  "submitLabel": "Send Booking Request",
+  "footnote": null
+ },
+ "guarantee": null,
+ "servicesSection": {
+  "eyebrow": "The EPK",
+  "title": "Everything In One Place.",
+  "text": "The full press kit Drizm asked for — music first, then the story, the stage, and the booking line.",
+  "featuredLabel": "Book Drizm →",
+  "button": null
+ },
+ "services": [
+  {
+   "name": "The Music",
+   "icon": "musical-note",
+   "image": "generated/drizm-gen-1.jpg",
+   "blurb": "Start here: Drizm's music, front and centre — the latest tracks and the sound this whole kit is built around. On the live site, his releases and streaming links take this slot."
+  },
+  {
+   "name": "Live Shows & Booking",
+   "icon": "trophy",
+   "image": "generated/drizm-gen-2.jpg",
+   "blurb": "Drizm live — the stage show bookers are hiring. Dates are by request: send the venue, the town and the date, and the conversation starts."
+  },
+  {
+   "name": "Videos & Gallery",
+   "icon": "camera",
+   "image": "generated/drizm-gen-5.jpg",
+   "blurb": "Performance footage and photos that show the room, the crowd and the energy — the proof a promoter needs before they book."
+  },
+  {
+   "name": "Press & Collaborations",
+   "icon": "chat",
+   "image": "generated/drizm-gen-6.jpg",
+   "blurb": "Features, sessions and press enquiries — one direct line to the artist: drizmmusic@gmail.com. No agency, no middleman."
+  }
+ ],
+ "gallery": {
+  "eyebrow": "Drizm",
+  "title": "In The Studio, On The Stage.",
+  "text": "The world Drizm works in — the mic, the console, the notebook and the stage. Thematic imagery for this concept; Drizm's own photos and artwork take these slots on the live site.",
+  "images": [
+   {
+    "src": "generated/drizm-gen-1.jpg",
+    "alt": "A condenser microphone and mixing console in a recording studio"
+   },
+   {
+    "src": "generated/drizm-gen-5.jpg",
+    "alt": "A concert crowd seen from the stage wings under violet and amber lights"
+   },
+   {
+    "src": "generated/drizm-gen-3.jpg",
+    "alt": "Hands writing song lyrics in a worn notebook beside studio headphones"
+   },
+   {
+    "src": "generated/drizm-gen-2.jpg",
+    "alt": "An empty stage with a microphone stand and guitar under amber spotlights"
+   },
+   {
+    "src": "generated/drizm-gen-8.jpg",
+    "alt": "A microphone and in-ear monitors resting on a road case backstage"
+   },
+   {
+    "src": "generated/drizm-gen-4.jpg",
+    "alt": "A turntable and studio monitors in a dim listening room"
+   },
+   {
+    "src": "generated/drizm-gen-7.jpg",
+    "alt": "A guitar and microphone on a stool under a single spotlight"
+   },
+   {
+    "src": "generated/drizm-gen-6.jpg",
+    "alt": "A live mixing console with the stage glowing behind it"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviewsSource": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "footer": {
+  "about": "Drizm — the music project of Aaron M. Shamus. Music, story, live highlights and booking, in one press kit. Booking: drizmmusic@gmail.com.",
+  "button": {
+   "label": "Book Drizm",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ready when you are",
+  "title": "Let's put a date on the calendar."
+ },
+ "social": {
+  "facebook": "https://facebook.com/aron.shamus",
+  "instagram": null
+ },
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "model3d": "studio-microphone",
+ "model3dTrade": "music/artist — studio microphone (library match for a recording/performing artist)",
+ "map": null,
+ "lead": {
+  "askQuote": "I might want to pay someone to make a really good website/EPK for me soon. If anyone is willing?",
+  "askType": "direct",
+  "askerName": "Aaron M. Shamus",
+  "notes": "Master Tracker ask #100, queue lead-0100. Direct ask on Facebook (Nov 28, 2026, 26 comments at read time) for a paid website/EPK. Proof URL is the queue.json lead-0100 record verbatim (queue record wins over any other transcription). Artist name Drizm and booking email drizmmusic@gmail.com per screening-verified lead facts from his own materials. No town/city published anywhere found — no map embed (Kash Odeur precedent). No existing website found — Rule 31 clear.",
+  "platform": "Facebook",
+  "postDate": "2026-11-28",
+  "sourcePostUrl": "https://facebook.com/100003806854080/posts/pfbid0B36Vjbei598hXt8X86km5fvnzBsbzDGhN4JRJA2e4AMK5tghSpyb5A73pLNPkudUl/",
+  "tier": 1
+ },
+ "press": [],
+ "fonts": {
+  "display": "Archivo Black",
+  "body": "Archivo",
+  "accent": "Instrument Serif"
+ },
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-01T20:30-05:00",
+    "stage": "build start"
+   },
+   {
+    "at": "2026-12-01T20:30-05:00 → 20:38-05:00",
+    "stage": "research (queue lead-0100 read; ask re-verified via facebook-cli post read — Aaron M. Shamus, Nov 28, 2026, 26 comments, profile facebook.com/aron.shamus; web search found NO verifiable Drizm releases/genre/socials — unrelated artists of similar names excluded, nothing borrowed)"
+   },
+   {
+    "at": "2026-12-01T20:38-05:00 → 21:05-05:00",
+    "stage": "assets (heroes desktop+mobile generated + realism-inspected; 8 thematic stills generated + inspected; wordmark logo CREATED step-3 and hand-matted per Logan Round 2 recipe; PIL finish in place of Canva — recorded gap)"
+   },
+   {
+    "at": "2026-12-01T21:05-05:00",
+    "stage": "JSON written"
+   }
+  ],
+  "builtFrom": [
+   "Master Tracker ask #100 / queue lead-0100 (queue record is authoritative): Aaron M. Shamus, Facebook, posted 2026-11-28, proof https://facebook.com/100003806854080/posts/pfbid0B36Vjbei598hXt8X86km5fvnzBsbzDGhN4JRJA2e4AMK5tghSpyb5A73pLNPkudUl/",
+   "Ask re-verified this run via facebook-cli post read (owner Aaron M. Shamus, profile https://facebook.com/aron.shamus, 26 comments): a paid website/EPK wanted.",
+   "Screening-verified lead facts supplied with the brief: artist name Drizm; contact email drizmmusic@gmail.com published in his own materials; no town/city published anywhere; no phone published; no existing website (Rule 31 clear).",
+   "Web research this run: no verifiable Drizm streaming/social presence found under that name/email — search results resolve to unrelated artists (Driz, Drizzy Sam, GRiZ and others). NOTHING from those artists is used anywhere in this mock."
+  ],
+  "colors": {
+   "primary": "#4B2E83",
+   "dark": "#0B0718",
+   "source": "Derived, no published palette found (no website; no artist artwork pullable): deliberate artist palette built from the generated hero's own stage lighting — deep stage indigo/violet (#4B2E83 primary, #0B0718 near-black indigo ground) with warm amber carried in the imagery and the created logo's gold waveform. Recorded as derived, never claimed as his published brand colours."
+  },
+  "fonts": {
+   "identified": "No published branding found — no existing website and no pullable artist artwork/social graphics, so no wordmark, heading or body style could be identified from his own materials. Recorded as a research gap, not a silent default.",
+   "chosen": {
+    "display": "Archivo Black",
+    "body": "Archivo",
+    "accent": "Instrument Serif"
+   },
+   "why": "Deliberate EPK/artist match from the factory library: Archivo Black's wide, heavy condensed-weight caps read like a concert-poster / release-artwork headline and match the created DRIZM wordmark's bold sans lettering; Archivo is its clean, highly legible companion body face; Instrument Serif accent gives the italic highlight an editorial press-kit contrast. DISTINCT from Russ Lema (Playfair Display/Open Sans), Logan Barnhill (Fraunces/Lato) and Kash Odeur (Bodoni Moda/Montserrat). Set EXPLICITLY in the JSON.",
+   "dec1Checks": {
+    "branding": "PASS (with recorded gap) — no published branding exists to match against (no site, no pullable artwork); the pairing was chosen deliberately for an artist EPK and matched to the created logo's bold sans lettering. If his real graphics surface later, re-match then.",
+    "readability": "PASS — Archivo Black at heading sizes and Archivo body are both clean, highly legible faces; no script or hard-to-read display face anywhere in page text. All display lettering lives only inside the created logo artwork.",
+    "rule": "Ju Dec 1, 2026 ruleset — fonts both checks"
+   }
+  },
+  "fieldGaps": [
+   "town/location: NO TOWN/CITY published anywhere found — never invented. town set to 'Online' and map set to null (Kash Odeur precedent): NO map embed ships on this mock, by design, and this gap is the documented reason. If he publishes a base city, add map {query: that locality} and update the eyebrow/address lines.",
+   "phone: NO PHONE — no public number published anywhere found. Set null: the factory validator hides any fake/placeholder number by design, so the contact block carries the published email, the booking line and the booking/demo form instead.",
+   "address: no address or locality published — address null, announcement showAddress false (Kash Odeur pattern). The booking block carries the published email line instead.",
+   "hours: no hours published (artist, dates by request) — the Hours card carries descriptive booking lines instead ('Live Bookings — Dates by request — booking by email'; 'EPK & Press — Available anytime — drizmmusic@gmail.com'), per the brief. Nothing invented.",
+   "logo: CREATED-BECAUSE-NONE-EXISTS (sourcing step 3, Dec 1, 2026 rule) — genuine search first: no existing website, no pullable profile/artwork imagery carrying a logo or wordmark (web search found no verifiable Drizm artist pages at all). Created a bold condensed-sans wordmark lockup ('DRIZM' big in cream, amber-gold sound-wave bars forming the I, 'MUSIC ARTIST' small tracked caps beneath) matched to the derived indigo/amber palette and his music trade; hand-matted locally per the Logan Round 2 recipe (black-ground key, un-premultiply, shadow-zeroing) and passed the logo QA gate (white/dark/mid-tone/cream composites + junction zoom; re-check from the LIVE logo file in verify.md). Nav = logo (name inside the artwork) — wide wordmark satisfies NAV = LOGO + NAME as-is.",
+   "photos: NO REAL PHOTOS PULLABLE — no website and no verifiable artist pages to pull performance photos from. The entire image set is generated thematic stills in his palette (Logan sprinkle method), realism-inspected; gallery copy states plainly that his own photos and artwork take these slots on the live site.",
+   "music/releases/genre: NOT PUBLISHED anywhere verifiable — no releases, track titles, genre label or streaming links could be verified as his (search resolves to unrelated artists). The EPK's Music service and gallery are framed as the slots his releases/artwork fill on the live site; NO track, release, genre or streaming claim is made anywhere. This is the mock's biggest content gap — his release list and links complete it.",
+   "social: Instagram/streaming — no handles or profile URLs verifiably his were found; set null. Facebook links his real public profile (facebook.com/aron.shamus, from the verified ask post).",
+   "Canva finish: the Canva finish cannot run in this environment (standing gap, same as prior builds) — heroes were finished with PIL (colour/contrast grade to the hero slot) and the finished file is in canva/ as drizm-hero.webp. Recorded, not skipped silently.",
+   "rating / reviewCount / reviews: none verified — sections hidden."
+  ]
+ }
+}
