@@ -17,6 +17,14 @@
    {
     "at": "2026-12-02T16:06-05:00",
     "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly — Oswald/Barlow)"
+   },
+   {
+    "at": "2026-12-02T16:10-05:00 → 16:14-05:00",
+    "stage": "publish (commit d893878, pushed to savannah-io/taylorscollisions1 main — only lakeston files staged; mocks:check clean for lakeston-muffler, 0 errors 0 warnings; local build skipped under multi-builder CPU contention (load ~6.8), verification run in full against the live deploy per the Wet Whipz precedent; report reached the commit on poll 6, ~4 min)"
+   },
+   {
+    "at": "2026-12-02T16:15-05:00 → 16:22-05:00",
+    "stage": "live verify PASS (report commit d893878 == HEAD: lakeston-muffler live, 0 errors, 0 warnings, 110 entries. Live page HTTP 200, 121,596 bytes, ~0.86s; exact footer label + noindex + real Google Map embed (306 Northside Dr W) + tel:+19127642153 + structured hours in all 3 placements (announcement, booking card + Sunday closed note, footer rows) confirmed in LIVE markup; declared fonts Oswald/Barlow render in live markup, Anton absent; 4.6/73 + all three verbatim reviews present; 0 Taylor's strings; all 15 assets HTTP 200, total page weight ≈1.25 MB; LIVE logo.webp composited on white/site-dark/mid-tone/cream + junction zoom — clean, spelling exact; live heroes viewed — desktop subject right-weighted with clean left third, mobile tips ~98% width, both photoreal. Added to Mock Outreach Order Space LOCAL PROSPECTS section (P2, below the direct-ask main list) + dataset LP-2 + prospect checkpoint §3. Sending HELD — nobody contacted)"
    }
   ],
   "builtFrom": [
