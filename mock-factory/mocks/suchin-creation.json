@@ -1,0 +1,363 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02 13:46–13:53 ET",
+        "note": "IG profile + posts via connector; sales page opened and read; ask reel thumbnail pulled; profile pic rejected (personal photo of a child)",
+        "stage": "research"
+      },
+      {
+        "at": "2026-12-02 13:49–13:55 ET",
+        "note": "Logo generated (step-3 creation) + hand-matted + QA composites; heroes (desktop+mobile) and 8 thematic stills generated, every image realism-inspected; PIL finish (Canva connector gap recorded)",
+        "stage": "assets"
+      },
+      {
+        "at": "2026-12-02 ~14:00 ET",
+        "note": "Rich Eclipse schema written from recorded facts only",
+        "stage": "json"
+      }
+    ],
+    "builtFrom": [
+      "Instagram profile @suchincreation via instagram-cli (Dec 2, 2026): name line, bio, 1,000 followers, 91 posts, country India, bio links",
+      "Her own SuperProfile sales page (opened and read Dec 2, 2026): product name, ₹199 / ₹1,999 launch pricing, full bundle contents list, why-parents-love-it points, digital/download model",
+      "Her ask reel (Aug 19, 2026) on-screen text — the verbatim ask quote and her yellow→orange→coral gradient palette",
+      "Chrome deep pass (Dec 2, 2026): identity, contact paths incl. published email, no-standalone-website gate, NON-US (India) flag"
+    ],
+    "colors": {
+      "dark": "#2E1B16",
+      "primary": "#FF6B5C",
+      "source": "Sampled from HER OWN ask-reel graphic (Aug 19, 2026): a sunny yellow → orange → coral gradient. Primary is the gradient's coral; dark is a deep warm cocoa shade of the same family for dark surfaces (her materials publish no dark colour)."
+    },
+    "fieldGaps": [
+      "location/town: NO town or city is published anywhere (IG profile country = India only). address is null and town carries the honest descriptive value Online (schema requires a town string; it is NOT a guessed city). map is null — documented exception per the kash-odeur precedent: no verified locality, never invent one. Swap in her real base before any send.",
+      "phone: none published anywhere — null per the factory validator rule (a fake/placeholder number cannot render); the contact block carries her real published email + Instagram + the hours lines + demo form.",
+      "hours: she publishes no business hours. The hours rows describe her digital storefront model only (24/7 instant download, print at home, digital-only delivery) — every element is from her own sales page; no clock hours invented.",
+      "logo: NONE exists in her materials — her IG profile picture is a personal photo of a child (banned as an asset, never used) and her ask graphic is plain text on a gradient. Logo CREATED at sourcing step 3 (Dec 1, 2026, 9:14 AM rule): playful rounded wordmark + rainbow/sun motif matched to her trade and to the yellow→orange→coral palette of her own ask graphic. Hand-matted per the Logan Round 2 recipe; QA gate passed on white/dark/mid-tone/cream composites + junction zoom (zero semi-transparent dark pixels measured), live-file recheck after publish.",
+      "facebook Page: her IG profile links a Facebook Page but the connector returned no URL/title for it — social.facebook is null rather than guessed. Add the real Page URL before any send.",
+      "real photos: her recent IG feed is personal family content (not business assets, never used) and her product graphics are text-heavy promos. All mock imagery is generated hyper-realistic concept photography (hands-only, no faces), realism-inspected image by image; the gallery copy discloses concept photos on the page itself.",
+      "Canva finish: the Canva connector step cannot run from this environment (fleet-wide documented gap) — assets were finished locally with PIL (resize/convert/quality) and the finish is recorded here rather than silently skipped.",
+      "NON-US FLAG: India (IG profile country + ₹ pricing). Outreach is Ju's call, same class as the other non-US mocks."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Righteous",
+        "body": "Figtree",
+        "accent": "Pacifico"
+      },
+      "identified": "No published branding typography exists — no logo, no wordmark, no website; her one graphic (the ask reel) uses a plain rounded sans for its text. Nothing to match against; chosen to fit the trade per Role 1.5 fallback.",
+      "why": "CORRECT check: no brand fonts exist to contradict the choice; the pairing serves a kids' printables brand — Righteous is a bold, rounded, friendly display face, Figtree keeps body text warm and highly legible, and Pacifico carries only the single accent word. The bubble-letter character of her (created) logo lives in the logo artwork itself, per Role 1.5. READABLE check: no script/display face is used in page text — headings and body are clean rounded sans faces; the script appears only as the factory's accent-word treatment. DISTINCT check (verified against every factory mock's fonts field Dec 2, 2026): the natural first pick, Fredoka/Nunito, was REJECTED because Oshay's Brain Domains already ships Fredoka+Nunito — Righteous/Figtree/Pacifico appears in no other mock (Righteous is used once, by an unrelated nonprofit with a different body and accent; Figtree twice in unrelated trades)."
+    }
+  },
+  "about": "SuchinCreation makes screen-free printable fun for kids — coloring pages, worksheets and activity sheets you download once and print as many times as you like. The idea is simple: keep children happily engaged while they build creativity, learning skills and confidence, with no screens needed. The Ultimate Printable Activity Bundle packs 21,000+ activities into one download — coloring pages, tracing and pencil-control practice, puzzles and brain games, alphabet and number activities, creative art, learning worksheets and preschool activities — plus a parenting guide and 100 screen-free activity ideas for quiet time, travel and home learning.",
+  "address": null,
+  "announcement": {
+    "hours": "Open online 24/7 · Instant download — print at home",
+    "mobilePill": "Screen-Free Printable Fun",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "SuchinCreation · Digital download · Print at home",
+    "cardTitle": "Get The Bundle",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Who's it for?",
+      "placeholder": "Ages of your kids — e.g. 4 and 6"
+    },
+    "eyebrow": "Get The Bundle",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Questions about the bundle, printing, or what's inside…"
+    },
+    "slots": null,
+    "submitLabel": "Request The Bundle",
+    "text": "Send a quick message and we'll point you straight to the bundle — or find SuchinCreation on Instagram @suchincreation and tap the link in the bio. Prefer email? suchinveersuchin@gmail.com",
+    "title": [
+      "21,000+ Activities,",
+      "One *Download*."
+    ]
+  },
+  "businessName": "SuchinCreation",
+  "ctaBand": {
+    "bookLabel": "Get The Bundle ↓",
+    "callLabel": null,
+    "kicker": "Special launch offer — save ₹1,800 today",
+    "title": [
+      "Thousands Of Activities.",
+      "One Small *Download*."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "suchinveersuchin@gmail.com",
+  "fonts": {
+    "display": "Righteous",
+    "body": "Figtree",
+    "accent": "Pacifico"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Get The Bundle",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Screen-free fun, on tap."
+  },
+  "gallery": {
+    "eyebrow": "SuchinCreation",
+    "images": [
+      {
+        "alt": "Printed coloring pages — rabbit, turtle, butterfly, fox and bird — fanned out with crayons",
+        "src": "generated/suchin-creation-gen-1.jpg"
+      },
+      {
+        "alt": "A bunny maze and a spot-the-difference puzzle page on a cozy rug",
+        "src": "generated/suchin-creation-gen-3.jpg"
+      },
+      {
+        "alt": "Alphabet and number coloring pages — A, B, C, 1, 2, 3 — with the A colored in amber",
+        "src": "generated/suchin-creation-gen-4.jpg"
+      },
+      {
+        "alt": "Paper-chain craft in progress — small hands cutting coral paper with safety scissors",
+        "src": "generated/suchin-creation-gen-5.jpg"
+      },
+      {
+        "alt": "A parent and child coloring a big fox page together at the kitchen table",
+        "src": "generated/suchin-creation-gen-7.jpg"
+      },
+      {
+        "alt": "Travel-ready activity pages on a clipboard in a tote bag by a train window",
+        "src": "generated/suchin-creation-gen-8.jpg"
+      }
+    ],
+    "text": "Coloring pages, puzzles, worksheets and crafty afternoons — a peek at the fun inside the bundle. (Concept photos shown for this preview — the bundle itself is 21,000+ printable pages.)",
+    "title": "Fresh Off The Printer."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/suchin-creation-hero.webp",
+      "mobile": "generated/suchin-creation-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "SuchinCreation · Screen-Free Kids' Printables · Download & Print At Home",
+    "headline": [
+      "21,000+ Activities.",
+      "*Zero* Screens."
+    ],
+    "primaryCta": {
+      "label": "Get The Bundle — ₹199",
+      "target": "schedule"
+    },
+    "scrollCue": "Peek Inside",
+    "secondaryCta": {
+      "label": "See What's Inside",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Printable activities",
+        "value": "21,000+"
+      },
+      {
+        "label": "Screen-free activities",
+        "value": "100"
+      },
+      {
+        "label": "Launch price · was ₹1,999",
+        "value": "₹199"
+      }
+    ],
+    "subheadline": "One bundle of printable **coloring pages, worksheets and activities** for kids — download it once, print at home whenever you need it, and print the favorites again and again.",
+    "tagline": "Coloring pages · Tracing · Puzzles · Worksheets"
+  },
+  "hours": [
+    {
+      "days": "Shop Online",
+      "time": "24/7 — instant download after payment"
+    },
+    {
+      "days": "Printing",
+      "time": "Print at home — download once, print unlimited"
+    },
+    {
+      "days": "Delivery",
+      "time": "Digital only — nothing ships"
+    }
+  ],
+  "lead": {
+    "askQuote": "Looking for a website developer who can create website for me Dm me",
+    "askType": "direct",
+    "askerHandle": "@suchincreation (Instagram)",
+    "askerName": "SuchinCreation",
+    "contactMethod": "Instagram DM (@suchincreation); email suchinveersuchin@gmail.com (published on her own sales page); Facebook Page linked from her IG profile",
+    "platform": "Instagram",
+    "postDate": "2026-08-19",
+    "sourcePostUrl": "https://www.instagram.com/p/DcOGTNky9Ke/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "SuchinCreation",
+    "src": "generated/suchin-creation-logo.png"
+  },
+  "map": null,
+  "model3d": "teddy-bear",
+  "model3dTrade": "family/childcare, toy store — teddy bear (kids' brand match in assets-3d)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What's Inside",
+      "target": "services"
+    },
+    {
+      "label": "Peek Inside",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Get The Bundle",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Get The Bundle",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Keeps children happily engaged — without screens",
+      "Encourages creativity, imagination and confidence",
+      "Supports early learning and skill development",
+      "Great for quiet time, travel and home learning",
+      "Saves hours of searching — fresh pages whenever you need them"
+    ],
+    "promisesTitle": "Why parents love it",
+    "steps": [
+      {
+        "body": "Grab the Ultimate Printable Activity Bundle — 21,000+ activities at the ₹199 launch price (was ₹1,999).",
+        "icon": "shopping-bag",
+        "title": "Get The Bundle"
+      },
+      {
+        "body": "Your files arrive right away. It's a digital bundle — no physical product is shipped, nothing to wait for.",
+        "icon": "bolt",
+        "title": "Download Instantly"
+      },
+      {
+        "body": "Print the pages you want, whenever you need them — download one time and print unlimited, favorites included.",
+        "icon": "sparkles",
+        "title": "Print At Home"
+      },
+      {
+        "body": "Coloring, tracing, puzzles and worksheets that build creativity and early learning skills — happily screen-free.",
+        "icon": "heart",
+        "title": "Color, Learn, Play"
+      }
+    ],
+    "text": "No waiting on shipping — the bundle is digital. Order, download, and fresh pages are on the table in minutes.",
+    "title": [
+      "Download. Print.",
+      "*Play.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Animals, flowers and friendly scenes in bold, kid-sized outlines — ready for crayons, pencils and very serious artistic decisions.",
+      "icon": "paint-brush",
+      "image": "generated/suchin-creation-gen-7.jpg",
+      "name": "Coloring Pages"
+    },
+    {
+      "blurb": "Dotted lines, curves and shapes that build the hand control little writers need — practice that feels like play.",
+      "icon": "clipboard-check",
+      "image": "generated/suchin-creation-gen-2.jpg",
+      "name": "Tracing & Pencil-Control Activities"
+    },
+    {
+      "blurb": "Mazes, spot-the-difference and brain-boosting challenges that keep curious minds busy — and thinking.",
+      "icon": "sparkles",
+      "image": "generated/suchin-creation-gen-3.jpg",
+      "name": "Puzzles & Brain Games"
+    },
+    {
+      "blurb": "Big friendly letters and numbers to color, trace and learn — the building blocks of reading and counting, one page at a time.",
+      "icon": "star",
+      "image": "generated/suchin-creation-gen-4.jpg",
+      "name": "Alphabet & Number Activities"
+    },
+    {
+      "blurb": "Cutting, sticking and making — printable templates for paper crafts and art projects that end up on the fridge.",
+      "icon": "scissors",
+      "image": "generated/suchin-creation-gen-5.jpg",
+      "name": "Creative & Art Activities"
+    },
+    {
+      "blurb": "Matching, counting, shapes and early skills for preschoolers and early learners — structured practice, sized for short attention spans.",
+      "icon": "check-badge",
+      "image": "generated/suchin-creation-gen-6.jpg",
+      "name": "Learning Worksheets & Preschool Activities"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What's Inside",
+    "featuredLabel": "Get The Whole Bundle →",
+    "text": "Eleven kinds of printable fun in one download — made to keep kids creating, learning and playing, away from screens.",
+    "title": "Inside The Bundle."
+  },
+  "slug": "suchin-creation",
+  "social": {
+    "facebook": null,
+    "instagram": "https://instagram.com/suchincreation"
+  },
+  "theme": {
+    "dark": "#2E1B16",
+    "primary": "#FF6B5C"
+  },
+  "town": "Online",
+  "trade": "Kids' coloring & activity printables",
+  "vibe": "warm"
+}
