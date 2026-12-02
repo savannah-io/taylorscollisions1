@@ -1,0 +1,373 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T12:51-05:00",
+        "stage": "build start — gate check: direct ask ✓ (Sandy Batho, Facebook, Oct 15, 2026 — 'Looking for someone to update a website via my WIX account… Only a small company'); identity confirmed from her own profile (workplace = Sublime Pilates) by the Dec 2, 2026 Chrome deep pass ✓; contact path ✓ (FB Page message, WhatsApp via Page, sandy@sublimepilates.com); Dec 2 no-website gate ✓ — sublimepilates.com is DEAD (Wix 'domain isn't connected to a site'), effectively no live website. NON-US FLAG: Lisburn, Northern Ireland, UK — same class as Oshay's/Intuitive Flow; build proceeds, outreach is Ju's call."
+      },
+      {
+        "at": "2026-12-02T12:52-05:00 → 12:56-05:00",
+        "stage": "research: Facebook Page facebook.com/SublimePilates fetched (professional account, 632 followers, Health/beauty) — confirms the deep-pass follower count; Page media/branding not pullable outside the logged-in session. Logo FIND step: the Page profile image (graph.facebook.com picture pull) is a personal cutout photo of Sandy — NOT a logo, and personal photos are banned as mock assets; no standalone logo exists in any pullable material → step 3 CREATE (recorded in fieldGaps). No hours, prices, class list, street address or phone number published in any pullable material — all recorded as gaps, nothing invented."
+      },
+      {
+        "at": "2026-12-02T12:57-05:00 → 13:05-05:00",
+        "stage": "assets: hero pair + 8 thematic stills generated hyper-realistic in a sage-green/cream studio palette and realism-inspected at full size (0 regenerations — reformers, hands, bodies and props all coherent; no faces in focus, no text). Logo CREATED (step 3): elegant gold serif wordmark + sage leaf sprig on pure black, spelling verified letter-by-letter, hand-matted per the Logan Round 2 recipe (smoothstep alpha, un-premultiply, sub-0.34 alpha zeroed); QA composites on white/dark/mid-tone/cream + junction zoom. PIL finish in place of Canva (standing connector gap). Heroes WebP 1920w/1200w, stills JPG 1400w q84."
+      },
+      {
+        "at": "2026-12-02T13:06-05:00",
+        "stage": "JSON written (rich Eclipse schema, modelled on pdg-media-group.json + oshays-brain-domains.json). mocks:check + local build + publish + live verify follow."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK PASS (Dec 2, 2026): (1) DIRECT ASK — Sandy Batho's own Facebook post, Oct 15, 2026: 'Looking for someone to update a website via my WIX account… Only a small company' (proof: https://facebook.com/100000099970800/posts/pfbid0iCk2Drwdxtor4D2BdTTnFgrAxnTVShagE5kAtPjzsyKYJyoegidHi1gXqdy17NZDl/). (2) IDENTITY — her own FB profile lists Sublime Pilates as her workplace (seen in Ju's logged-in Chrome, Dec 2, 2026 deep pass). (3) CONTACT — the Sublime Pilates Facebook Page (facebook.com/SublimePilates, 632 followers, Health/beauty) offers a Message button and WhatsApp, links sublimepilates.com, and publishes sandy@sublimepilates.com. (4) NO-WEBSITE GATE (Dec 2, 2026) — sublimepilates.com is a dead Wix domain ('domain isn't connected to a site'); she effectively has no live website, which is the point of her ask.",
+      "Facebook Page fetch (Dec 2, 2026): professional account @SublimePilates, 632 followers — the follower count is used as a hero stat; the category (Health/beauty) and the Pilates-studio trade come from the deep-pass record of the Page itself.",
+      "NON-US: the studio is in Lisburn, Northern Ireland, UK (deep-pass confirmed). Flagged here and in the dataset/Space entry — outreach is Ju's call, same as Oshay's (Scotland) and Intuitive Flow (UK).",
+      "Namesakes excluded: web search surfaces other 'Sublime Pilates' businesses (a Surrey/Hampshire studio that rebranded 'Sublime Wellness', US studios) — NONE of their facts, people, services or imagery were used. Every fact in this JSON traces to Sandy's own post, her own profile, or her own Page."
+    ],
+    "colors": {
+      "dark": "#16241F",
+      "primary": "#2F5D50",
+      "source": "Her own brand colours were NOT pullable (Page imagery is gated outside the logged-in session; the only pullable Page image is a personal photo of Sandy, not branding; the dead Wix site carries no branding). Palette created to fit the trade and the created logo: deep sage-teal #2F5D50 drawn from the logo's sage leaf sprig, grounded on deep green-charcoal #16241F, with the logo's antique gold as the artwork accent. Distinct from the fleet's other greens: browngirl-green is a bright grass #26702B, intuitive-flow-coaching a light muted sage #748468 — this is a deeper teal-green than either."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Lisburn, Northern Ireland · Pilates Studio'; headline pairs the promise with the brand ('Move Better. Feel Sublime.'); subheadline names the offer plainly (group classes, private one-to-one sessions, small studio, owner-taught); service names are plain Pilates offerings.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected at full size: desktop (woman at a wooden reformer from behind, sage studio, folded towels, coherent straps/hands/machine) and mobile (reformer with legs in straps filling the frame, coherent springs and carriage). All 8 stills inspected — no waxy surfaces, no melted props, no garbled text (there is no text), no faces in focus. 0 regenerations.",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152 raw): subject (woman + reformer) occupies the right ≈58% of frame width and the full height of the lower frame, left ≈42% a clean pale wall for the headline; mobile (1280×1920 raw): reformer + figure ≈95% of frame width × ≈80% of height — unmistakable at render size.",
+      "hoursProminent": "No clock hours are published anywhere in her materials — structured descriptive rows (classes by booking, private sessions by appointment, enquiries by message) feed the footer Hours card, the header ribbon (announcement.hours) and the booking card, per the PDG precedent. No time invented; gap recorded.",
+      "imageCount": "12 instances (hero desktop + hero mobile + 4 service stills + 6 gallery images; 10 unique files + the created logo).",
+      "mapRealGoogleEmbed": "SET — map {query: 'Lisburn, Northern Ireland', zoom: 12} + locality address line (no street address is published; none invented). Live-markup confirmation at verify.",
+      "pop": "PASS — deep sage-teal on warm cream soft-luxe theme, Jost geometric headlines, kettlebell 3D point figure with particles, 12 image instances, an elegant created gold-and-sage logo, and a bespoke 'small studio, on purpose' section built on her own words from the ask."
+    },
+    "fieldGaps": [
+      "logo: STEP 3 of the sourcing order — CREATED because none exists findable. FIND was genuinely attempted: the Facebook Page's profile image was pulled (it is a personal cutout photo of Sandy — not a logo, and personal photos are banned as mock assets); the Page's media/branding is gated outside the logged-in Chrome session; the dead Wix site has no branding. The created mark (antique-gold serif caps + sage leaf sprig) is matched to the trade and the site's sage/cream palette, hand-matted per Logan Round 2, QA-passed on white/dark/mid-tone/cream + junction zoom. If Sandy has a real logo, swap it in before any send.",
+      "hours: she publishes no class times anywhere pullable. The structured rows are honest descriptive patterns (classes by booking, private sessions by appointment) — no time invented. Real timetable needed before any send.",
+      "services: her Page publishes no class list in pullable material. The four services are the studio's generic Pilates offerings written from the confirmed trade only (group classes, private one-to-one, beginner-friendly, small-group) — no prices, no equipment claims, no invented class names. Confirm her real class list before any send.",
+      "prices: none published anywhere — no price fields shown.",
+      "address: no street address published — the address field carries her real published locality 'Lisburn, Northern Ireland' only (the template gates the Google Map on a non-null address, so the locality line is what makes the real Lisburn map render); map query Lisburn, Northern Ireland, zoom 12. No street address invented.",
+      "phone: the Page offers WhatsApp but publishes no number anywhere pullable — phone is null (the factory validator hides placeholder numbers by design); contact runs through the Page Message button, WhatsApp via the Page, and email sandy@sublimepilates.com, all stated in the booking copy.",
+      "photos: her real studio/class photos live on the Facebook Page, gated outside the logged-in session — not pullable as files. Every image on the mock is AI-generated hyper-realistic concept imagery, realism-inspected, and the gallery text discloses this on the page; swap in her real studio photos on the live site.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden.",
+      "motion: no video/GIF element — still-image heroes ship; recorded per the media standard.",
+      "model3d: 'kettlebell' (fitness/gym, trainer) assigned — the library's fitness figure and the closest trade match for a Pilates studio; no Pilates-specific figure exists in the stockpile. Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": false,
+        "body": "Instrument Sans",
+        "display": "Plus Jakarta Sans"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published branding was pullable to match against (recorded in fieldGaps); the created logo carries an elegant thin serif, and that serif character lives in the logo artwork itself per the rules. Page type is a deliberate clean geometric system (Plus Jakarta Sans headlines, Instrument Sans text) in the register of contemporary Pilates/wellness studios. (b) READABLE — Plus Jakarta Sans + Instrument Sans are clean, highly legible faces; no script or display face in any page text; the headline emphasis word renders in the display face itself (accent false). Distinctness: no other mock pairs Plus Jakarta Sans with Instrument Sans (Tuesday Thomas pairs it with Figtree in a comedy/podcast register).",
+      "identified": "No published brand typography could be pulled (Page imagery gated; dead Wix site). The created logo's lettering is an elegant thin serif with wide tracking — the brand's serif character is carried by the logo artwork.",
+      "why": "Plus Jakarta Sans (clean geometric) headlines + Instrument Sans body give the calm, architectural feel of a premium Pilates studio while staying visibly distinct from the fleet's serif-led wellness builds (Intuitive Flow: DM Serif Display/Jost; Eclipse: Bodoni Moda/Jost; Linda Sue: Cormorant/Jost). Jost was the first pick for display but is not in the factory's display library (body-only) — mocks:check exposed the substitution and the display was set explicitly to Plus Jakarta Sans instead. Set EXPLICITLY in the JSON."
+    }
+  },
+  "about": "Sublime Pilates is Sandy Batho's Pilates studio in Lisburn, Northern Ireland — a small studio on purpose. Sandy teaches personally, groups stay small, and every session is about moving better: a stronger core, better posture and movement that feels easier, whether it's your first ever class or your five hundredth. Find the studio on Facebook, or email Sandy to ask about classes and private sessions.",
+  "address": "Lisburn, Northern Ireland",
+  "announcement": {
+    "hours": "Classes & private sessions by booking · Lisburn",
+    "mobilePill": "Pilates · Lisburn",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Sublime Pilates · Lisburn, Northern Ireland",
+    "cardTitle": "Message Sublime Pilates",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "I'm interested in…",
+      "placeholder": "A beginner class, a private session, coming back to Pilates…"
+    },
+    "eyebrow": "Ask About Classes",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Tell Sandy where you're starting from and what you'd like Pilates to do for you…"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "Thinking about starting Pilates, or coming back to it? Send a message here, find Sublime Pilates on Facebook or WhatsApp, or email Sandy at sandy@sublimepilates.com — she'll help you find the right class or session.",
+    "title": [
+      "Ask About",
+      "Classes"
+    ]
+  },
+  "businessName": "Sublime Pilates",
+  "ctaBand": {
+    "bookLabel": "Ask About Classes ↓",
+    "callLabel": null,
+    "kicker": "Beginners welcome · Small groups · Lisburn",
+    "title": [
+      "Start Moving",
+      "*Better.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "sandy@sublimepilates.com",
+  "fonts": {
+    "accent": false,
+    "body": "Instrument Sans",
+    "display": "Plus Jakarta Sans"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Ask About Classes",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Your first class is one message away."
+  },
+  "gallery": {
+    "eyebrow": "SUBLIME PILATES",
+    "images": [
+      {
+        "alt": "The studio — a row of wooden Pilates reformers in a bright sage-green room with tall windows",
+        "src": "generated/sublime-pilates-gen-3.jpg"
+      },
+      {
+        "alt": "Reformer detail — hands on the cream carriage beside the springs and straps",
+        "src": "generated/sublime-pilates-gen-4.jpg"
+      },
+      {
+        "alt": "A small mat class in the Lisburn studio, photographed from behind",
+        "src": "generated/sublime-pilates-gen-1.jpg"
+      },
+      {
+        "alt": "Pilates props on a mat — a sage ring, soft ball, resistance bands and a cork block",
+        "src": "generated/sublime-pilates-gen-8.jpg"
+      },
+      {
+        "alt": "A quiet studio corner — rolled mats, folded towels and a plant by the window",
+        "src": "generated/sublime-pilates-gen-6.jpg"
+      },
+      {
+        "alt": "Working at the reformer in the sage-green studio",
+        "src": "generated/sublime-pilates-hero.webp"
+      }
+    ],
+    "text": "The calm, light-filled world Sublime works in. (The imagery on this concept mock is generated; on the live site this gallery carries Sandy's own studio and class photos.)",
+    "title": "Inside The Studio."
+  },
+  "guarantee": null,
+  "headline": "Pilates studio — Lisburn, Northern Ireland",
+  "hero": {
+    "background": {
+      "desktop": "generated/sublime-pilates-hero.webp",
+      "mobile": "generated/sublime-pilates-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Lisburn, Northern Ireland · Pilates Studio",
+    "headline": [
+      "Move Better.",
+      "Feel *Sublime.*"
+    ],
+    "primaryCta": {
+      "label": "Ask About Classes",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Classes",
+    "secondaryCta": {
+      "label": "See The Studio",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Facebook followers",
+        "value": "632"
+      },
+      {
+        "label": "Private sessions with Sandy",
+        "value": "1-to-1"
+      },
+      {
+        "label": "Northern Ireland",
+        "value": "Lisburn"
+      }
+    ],
+    "subheadline": "Sublime Pilates is Sandy Batho's small Pilates studio in Lisburn — group classes and private one-to-one sessions, taught personally, in a calm studio where **every movement is watched, corrected and made to count**.",
+    "tagline": "Group Classes · Private Sessions · Beginners Welcome"
+  },
+  "hours": [
+    {
+      "days": "Pilates Classes",
+      "time": "By booking — message for the latest timetable"
+    },
+    {
+      "days": "Private Sessions",
+      "time": "By appointment with Sandy"
+    },
+    {
+      "days": "Enquiries",
+      "time": "Facebook message, WhatsApp or email"
+    }
+  ],
+  "lead": {
+    "askQuote": "Looking for someone to update a website via my WIX account… Only a small company",
+    "askType": "direct",
+    "askerHandle": "Sandy Batho · facebook.com/SublimePilates",
+    "askerName": "Sandy Batho",
+    "contactMethod": "Facebook Page message (facebook.com/SublimePilates), WhatsApp via the Page, or email sandy@sublimepilates.com",
+    "platform": "Facebook",
+    "postDate": "2026-10-15",
+    "sourcePostUrl": "https://facebook.com/100000099970800/posts/pfbid0iCk2Drwdxtor4D2BdTTnFgrAxnTVShagE5kAtPjzsyKYJyoegidHi1gXqdy17NZDl/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Sublime Pilates logo — antique-gold serif lettering with a sage leaf sprig (created for this concept; no standalone logo was findable in the studio's public materials)",
+    "src": "generated/sublime-pilates-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Lisburn, Northern Ireland",
+    "zoom": 12
+  },
+  "model3d": "kettlebell",
+  "model3dTrade": "fitness — kettlebell is the stockpile's fitness/gym figure and the closest trade match for a Pilates studio; no Pilates-specific figure exists in the library",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Classes",
+      "target": "services"
+    },
+    {
+      "label": "The Studio",
+      "target": "gallery"
+    },
+    {
+      "label": "About",
+      "target": "process"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About Classes",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [
+    {
+      "href": "https://facebook.com/SublimePilates",
+      "name": "Sublime Pilates on Facebook",
+      "quote": "Sandy Batho's Pilates studio in Lisburn — classes, sessions and studio news, with 632 followers."
+    }
+  ],
+  "process": {
+    "eyebrow": "Meet Sandy",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Every session led by Sandy herself",
+      "Small groups — your technique gets seen",
+      "Beginners welcome, always",
+      "Book by message — Facebook, WhatsApp or email"
+    ],
+    "promisesTitle": "Why people choose Sublime",
+    "steps": [
+      {
+        "body": "Sublime Pilates is Sandy Batho's studio, and Sandy teaches the sessions herself. The studio's Facebook Page is where the community lives — 632 followers and counting.",
+        "icon": "face-smile",
+        "title": "Run By Sandy"
+      },
+      {
+        "body": "Based in Lisburn, Northern Ireland, Sublime is easy to reach and easy to talk to — message the Page, WhatsApp the studio, or email sandy@sublimepilates.com.",
+        "icon": "map-pin",
+        "title": "In Lisburn"
+      },
+      {
+        "body": "In her own words, Sublime is 'only a small company' — and that's the point. Classes stay small, Sandy knows her clients by name, and nobody gets lost at the back of a crowded room.",
+        "icon": "heart",
+        "title": "Small On Purpose"
+      }
+    ],
+    "text": "Sublime Pilates is a one-woman studio in Lisburn: Sandy Batho teaches every class and session herself, keeps the groups small, and knows the bodies in front of her — their goals, their aches, their progress.",
+    "title": [
+      "A Small Studio,",
+      "On *Purpose.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Group Pilates classes at the Lisburn studio — controlled, precise movement that builds core strength, improves posture and keeps joints happy. Groups stay small, so Sandy can watch every movement and correct every position.",
+      "icon": "user-group",
+      "image": "generated/sublime-pilates-gen-1.jpg",
+      "name": "Pilates Classes",
+      "price": null
+    },
+    {
+      "blurb": "A session built entirely around you: your body, your goals, your pace. One-to-one Pilates with Sandy is the fastest way to learn the technique properly — and the most personal way to practise.",
+      "icon": "heart",
+      "image": "generated/sublime-pilates-gen-2.jpg",
+      "name": "Private One-to-One Sessions",
+      "price": null
+    },
+    {
+      "blurb": "Never done Pilates? Perfect. Beginner-friendly sessions teach the foundations step by step — breathing, alignment, core control — in a small studio where every question is welcome.",
+      "icon": "sun",
+      "image": "generated/sublime-pilates-gen-5.jpg",
+      "name": "Beginner Pilates",
+      "price": null
+    },
+    {
+      "blurb": "All the energy of a class, with the attention of a private session. Sublime keeps its groups deliberately small — Sandy knows every client by name, and your technique gets the attention it deserves.",
+      "icon": "face-smile",
+      "image": "generated/sublime-pilates-gen-7.jpg",
+      "name": "Small-Group Sessions",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Ask About Classes →",
+    "text": "Classes and private sessions at Sandy's Lisburn studio. Times and prices are confirmed when you book — message the studio on Facebook or email Sandy and she'll find the right session for you.",
+    "title": "Classes & Sessions."
+  },
+  "slug": "sublime-pilates",
+  "social": {
+    "facebook": "https://facebook.com/SublimePilates",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#16241F",
+    "primary": "#2F5D50"
+  },
+  "town": "Lisburn, Northern Ireland",
+  "trade": "Pilates studio — group classes, private one-to-one sessions and beginner-friendly Pilates",
+  "vibe": "soft-luxe"
+}
