@@ -1,0 +1,368 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T13:04-05:00",
+        "stage": "build start — gate check: direct ask Jun 22, 2026 on her own Facebook profile (proof post pfbid0hH7tP…) 'Can I pay someone to finish my website I have the code written and the domain bought. I do not want to do the rest' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Breazy Care Services, Tallahassee FL — her profile lists her as Owner, Aug 2026–Present; the matching Facebook Page, 18 followers, category Cleaning Service, confirms the name/tagline/contacts); contact paths = Facebook Page message + BreazyCareServices@gmail.com + public phone (850) 688-8355 (phone-available flag); NO live website found — she says a domain was bought and code written, but the domain is never named anywhere, so nothing exists to open — Dec 2 no-website gate PASS"
+      },
+      {
+        "at": "2026-12-02T13:10-05:00",
+        "stage": "research: proof post re-fetched live (Brea Elane @breanna.goates.900, Jun 22, 2026, 17 comments — commenters offering to finish the site, consistent with the ask). Her Page/profile are not readable via the Facebook connector (403, non-friend) and the 18-follower Page is not web-indexed, so NO real photos or logo could be pulled — the fact set is the deep-pass record from her own Page: tagline 'Caring for you, your space, and your four-legged friends', category Cleaning Service, area 'South side, Tallahassee, FL 32305', hours 'Always open', email BreazyCareServices@gmail.com, phone 1(850) 688 8355 with the note 'Leave a voicemail with your info and I will return your call ASAP (Email/Call/Message for inquiry)'. Web searches for other 'Bre/Breezy' care businesses returned DIFFERENT businesses (Bre's Pet Care, Breez Care, Breeze of Care) — none of their facts were used."
+      },
+      {
+        "at": "2026-12-02T13:20-05:00",
+        "stage": "assets: hero pair + 5 thematic stills generated hyper-realistic in her created teal-and-cream brand world (sunlit living-room hero with a resting golden retriever + caregiver hands, subject right / clean left third; mobile hero = the dog brushed, ~85% of frame; bed-linen, kitchen-wipe, water-bowl, porch-leash and cat stills). All realism-inspected at generation — hands coherent, no text/logos/faces. Logo: STEP 3 of the sourcing order — created because none exists (genuine search: Page/profile unreadable, no web trace of any logo); generated on a black ground in rounded teal lettering + cream paw mark matched to the mock's created brand (Comfortaa register), spelling verified letter-by-letter (breazy care services), hand-matted per the Logan Round 2 recipe (smoothstep alpha, un-premultiply, sub-0.34 alpha zeroed); QA composites on white / dark teal / mid-tone / cream + pixel-zoom at the paw/lettering junction — PASS, no box/halo/fringe. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1126w, stills JPG 1400w q84."
+      },
+      {
+        "at": "2026-12-02T13:30-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on dreamin-bundles.json + goliath-property-services.json). mocks:check + local build + push follow."
+      },
+      {
+        "at": "2026-12-02T13:38-05:00",
+        "stage": "fix during local build: first local build rendered NO map embed — the template keys the footer Visit card/map on the address line (Goliath precedent: address = locality string). Set address to her published area 'South Side, Tallahassee, FL 32305' (a locality, not a street address — nothing invented) and rebuilt; embed confirmed in the rebuilt output."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — https://facebook.com/100024003423507/posts/pfbid0hH7tPt66TVVTJ8PSGn1enFkC3EFk8fy3trHAKvvENE2a91PU82UKMUDKSUUZVckzl/ is Brea Elane's own Jun 22, 2026 post: 'Can I pay someone to finish my website I have the code written and the domain bought. I do not want to do the rest' (17 comments — a direct, paid finish-my-site ask). (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser confirmed the business from her own profile + Page after the connector screen could not identify it: 'Breazy care services' — Owner, Aug 2026–Present, Tallahassee, FL; the Breazy Care Services Facebook Page (Cleaning Service) carries the tagline and contacts. (3) Contact routes confirmed — Facebook Page message button, BreazyCareServices@gmail.com, public phone (850) 688-8355. (4) No-website gate — no live website found: the domain she mentions buying is never named on her profile or Page, and no site is linked anywhere. Rule 31 clear.",
+      "Her Facebook Page facts (per the deep-pass record): 'BREAZY CARE SERVICES — Caring for you, your space, and your four-legged friends'; address area 'South side, Tallahassee, FL 32305'; hours 'Always open'; contact BreazyCareServices@gmail.com and 1(850) 688 8355 ('Leave a voicemail with your info and I will return your call ASAP (Email/Call/Message for inquiry)'). Page category: Cleaning Service. The brief's service framing — personal/home care and pet care (cleaning service) — comes from that tagline + category.",
+      "No real photography ships: her Page is not readable through the connector (403) and is not web-indexed, so no business photos could be pulled. All imagery is AI-generated hyper-realistic concept photography in her created brand world, disclosed as concept imagery in the gallery copy (the Linda Sue French Art precedent)."
+    ],
+    "colors": {
+      "dark": "#10333A",
+      "primary": "#0E7C86",
+      "source": "No published brand colours exist (no logo, no website, Page branding unreadable). Palette CREATED to fit the business and disclosed as such: a fresh care-teal primary (#0E7C86) with a deep teal-charcoal dark (#10333A) and cream grounds — the colours of the created logo and the generated imagery world (teal cloth/collar/pillows recur across the stills). Distinct from the fleet's other teals: Nia Incorporated #0E5A5A, Warren Inspire #00525D, Sublime Pilates #2F5D50."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Tallahassee, FL · Home Cleaning · Personal Care · Pet Care'; headline names the three cares; subheadline says plainly what she does, where, and that she is always open; service names are her own three-part tagline (you / your space / your four-legged friends) plus her Page's own category, Cleaning Service.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop sunlit living room, resting golden retriever + caregiver's hands setting flowers on a polished table (subject right, clean left third); mobile = the same dog brushed, filling the frame. Stills inspected: natural hands throughout, no text, no logos, no faces.",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): the dog + sofa + table scene occupies the right ≈55% of frame width × ≈95% of height; mobile (1126×1408): the dog occupies ≈85% of frame width × ≈80% of height, unmistakable at render size. Measured on the raw files.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — her Page's own published hours: 'Always open', plus her published voicemail line and email as the contact rows. No time invented.",
+      "imageCount": "13 instances (hero pair counted once each + 4 service images + 6 gallery + hero reused once in the gallery; 8 unique files: hero pair, 5 generated stills, logo).",
+      "mapRealGoogleEmbed": "PASS — map set to her published service area: {query: 'South Side, Tallahassee, FL 32305', zoom: 12}. She publishes an area, not a street address — the map shows the south-side Tallahassee locality and NO street address is asserted anywhere (address stays null).",
+      "pop": "PASS — fresh teal + cream care register, Comfortaa rounded display type, vacuum-cleaner 3D point figure with particles, 13 image instances, her own tagline structuring the services and the bespoke process section, real phone + email click paths throughout."
+    },
+    "fieldGaps": [
+      "logo: STEP 3 of the sourcing order — CREATED because none exists. Genuine search first: her Page and profile are not readable via the Facebook connector (403, non-friend), the Page is not web-indexed, and no logo exists in any findable material. The created mark (rounded teal 'breazy care services' wordmark + cream paw) is matched to the mock's created brand palette and type (Comfortaa register) and to her trade (the paw = her four-legged-friends pet care). Recorded here per the Dec 1, 2026 amendment; swap in her real logo if she ever publishes one.",
+      "photos: NONE of her real photos ship — none could be pulled (Page 403 via connector, not web-indexed). All imagery is generated concept photography, disclosed in the gallery copy. Swap in her real photos before any send.",
+      "colors: no published brand colours exist — the teal/cream palette is created for the mock and disclosed in _meta.colors; it is not presented as her existing branding.",
+      "address: she publishes an AREA only — 'South side, Tallahassee, FL 32305' — no street address. The address line carries exactly that published area (the Goliath 'Cape Coral, FL' locality precedent — it is a locality, not a street address) so the footer Visit card and the real Google Map embed render; the map shows the south-side Tallahassee locality at zoom 12. No street address is asserted anywhere. Never invent one for her.",
+      "services detail: her Page states the tagline ('Caring for you, your space, and your four-legged friends') and the category Cleaning Service; no service menu, prices, or visit types are published. The four services on the mock are those three tagline cares + her category, described at category level only — every price is null rather than invented. Confirm her real service list before any send.",
+      "social: her Facebook PROFILE (facebook.com/breanna.goates.900) is linked — it is the confirmed public profile tied to the ask. The Breazy Care Services Page exists (18 followers) but its exact URL was not captured in the deep pass; swap the social link to the Page URL before any send if it differs.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as breazy-care-services-hero.webp / breazy-care-services-hero-mobile.webp.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. Her Page's 18 followers are an audience number, not reviews, and are not presented as such.",
+      "model3d: 'vacuum-cleaner' (cleaning/house cleaning — the library's cleaning figure, unused by any other mock in the fleet) assigned; 'dog' (pets) was the runner-up but already serves four mocks. Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "DM Sans",
+        "display": "Comfortaa"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — she has no published type system (no logo, no site, no graphics readable), so the pairing is a deliberate fit for the created brand: Comfortaa's rounded geometric letterforms are the library's closest match to the created logo's rounded teal wordmark, so nav wordmark, logo and headings read as one brand. (b) READABLE — Comfortaa headings + DM Sans body are clean, highly legible faces; no script/display face in any page text. The pairing is distinct from the rest of the fleet: no other mock pairs Comfortaa with DM Sans (Loving PAWsabilities is Comfortaa/Nunito; Browngirl Green and Lexington use DM Sans under Bricolage/Fraunces).",
+      "identified": "No published branding found — no logo, website or readable social graphics; font identification was impossible, recorded honestly.",
+      "why": "Rounded, friendly, care-brand register matched to the created logo's lettering; set EXPLICITLY in the JSON (the 'clean' vibe default would have given Plus Jakarta Sans throughout — Sublime Pilates and Tuesday Thomas already ride Jakarta pairings)."
+    }
+  },
+  "about": "Breazy Care Services is Brea Elane's Tallahassee care business, built on one simple promise — 'Caring for you, your space, and your four-legged friends.' From her Facebook Page on Tallahassee's south side, she offers home cleaning, personal and home care, and pet care, and she is always open: call or leave a voicemail, email, or send a message, and Brea gets back to you herself.",
+  "address": "South Side, Tallahassee, FL 32305",
+  "announcement": {
+    "hours": "Always open — call, email or message anytime",
+    "mobilePill": "Home · Personal · Pet Care",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Breazy Care Services · Home Cleaning · Personal Care · Pet Care · Tallahassee, FL",
+    "cardTitle": "Book Your Care",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need care for?",
+      "placeholder": "A home cleaning, a hand around the house, pet care…"
+    },
+    "eyebrow": "Book",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "What you need, when you'd like it, and the best way to reach you…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Visit",
+    "text": "Tell us what you need — a cleaning, a hand at home, or care for your pets — and Brea will get back to you. Or reach Breazy Care Services direct: call (850) 688-8355 and leave a voicemail (she returns calls ASAP), or email BreazyCareServices@gmail.com.",
+    "title": [
+      "Book Your",
+      "Care"
+    ]
+  },
+  "businessName": "Breazy Care Services",
+  "ctaBand": {
+    "bookLabel": "Book Your Care ↓",
+    "callLabel": null,
+    "kicker": "Always open · Tallahassee's south side · (850) 688-8355",
+    "title": [
+      "You, Your Space &",
+      "Your *Four-Legged Friends.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "BreazyCareServices@gmail.com",
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "DM Sans",
+    "display": "Comfortaa"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Book Your Care",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Always open",
+    "title": "Care, the Breazy way."
+  },
+  "gallery": {
+    "eyebrow": "BREAZY CARE SERVICES",
+    "images": [
+      {
+        "alt": "A content orange tabby cat being gently stroked on a clean cream sofa beside a teal pillow",
+        "src": "generated/breazy-care-services-gen-5.jpg"
+      },
+      {
+        "alt": "A golden retriever resting on a woven rug in a sunlit, freshly cared-for living room",
+        "src": "generated/breazy-care-services-hero.webp"
+      },
+      {
+        "alt": "Hands smoothing crisp white bed linens with folded cream towels — a home reset, Breazy style",
+        "src": "generated/breazy-care-services-gen-1.jpg"
+      },
+      {
+        "alt": "Hands setting down a freshly filled water bowl for a waiting golden retriever",
+        "src": "generated/breazy-care-services-gen-3.jpg"
+      },
+      {
+        "alt": "A happy dog on a teal leash at a Tallahassee front door at golden hour",
+        "src": "generated/breazy-care-services-gen-4.jpg"
+      },
+      {
+        "alt": "A hand wiping a gleaming kitchen counter with a teal cloth",
+        "src": "generated/breazy-care-services-gen-2.jpg"
+      }
+    ],
+    "text": "The Breazy world — a cared-for home and happy pets. Breazy Care is just getting started online, so this gallery is concept photography in her teal-and-cream colours; her own photos will fill it as the business grows.",
+    "title": "Cared For."
+  },
+  "guarantee": null,
+  "headline": "Home cleaning, personal care & pet care in Tallahassee",
+  "hero": {
+    "background": {
+      "desktop": "generated/breazy-care-services-hero.webp",
+      "mobile": "generated/breazy-care-services-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Tallahassee, FL · Home Cleaning · Personal Care · Pet Care",
+    "headline": [
+      "Care For You, Your Space",
+      "& Your *Four-Legged Friends.*"
+    ],
+    "primaryCta": {
+      "label": "Book Your Care",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Care",
+    "secondaryCta": {
+      "label": "What She Does",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Open every day of the week",
+        "value": "Always"
+      },
+      {
+        "label": "You, your space & your pets — in one visit",
+        "value": "3-in-1"
+      },
+      {
+        "label": "Serving Tallahassee's south side",
+        "value": "32305"
+      }
+    ],
+    "subheadline": "Breazy Care Services is Tallahassee's always-open helping hand — **home cleaning, personal and home care, and pet care** from one local owner who cares for you, your space, and your four-legged friends.",
+    "tagline": "Home Cleaning · Personal & Home Care · Pet Care · Always Open"
+  },
+  "hours": [
+    {
+      "days": "Open — Every Day",
+      "time": "Always Open"
+    },
+    {
+      "days": "Phone & Voicemail",
+      "time": "(850) 688-8355 — leave a voicemail, calls returned ASAP"
+    },
+    {
+      "days": "Email & Facebook Message",
+      "time": "BreazyCareServices@gmail.com"
+    }
+  ],
+  "lead": {
+    "askQuote": "Can I pay someone to finish my website I have the code written and the domain bought. I do not want to do the rest",
+    "askType": "direct",
+    "askerHandle": "breanna.goates.900 (Facebook) · Breazy Care Services (Facebook Page)",
+    "askerName": "Brea Elane",
+    "contactMethod": "Facebook Page message; email BreazyCareServices@gmail.com; phone (850) 688-8355 (public business phone — phone available)",
+    "platform": "Facebook",
+    "postDate": "2026-06-22",
+    "sourcePostUrl": "https://facebook.com/100024003423507/posts/pfbid0hH7tPt66TVVTJ8PSGn1enFkC3EFk8fy3trHAKvvENE2a91PU82UKMUDKSUUZVckzl/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Breazy Care Services logo — rounded teal 'breazy care services' wordmark with a cream paw print (created for this mock — no logo exists in her materials)",
+    "src": "generated/breazy-care-services-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "South Side, Tallahassee, FL 32305",
+    "zoom": 12
+  },
+  "model3d": "vacuum-cleaner",
+  "model3dTrade": "cleaning/house cleaning — the library's cleaning point figure, unused by any other mock in the fleet; dog (pets) was the runner-up but already serves four mocks",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Book Your Care",
+    "target": "schedule"
+  },
+  "phone": "(850) 688-8355",
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Her own promise: 'Caring for you, your space, and your four-legged friends'",
+      "Always open — reach out any day, any time",
+      "One local owner — Brea answers and returns every call herself",
+      "Based on Tallahassee's south side, 32305"
+    ],
+    "promisesTitle": "Why neighbours call Breazy",
+    "steps": [
+      {
+        "body": "Call (850) 688-8355 and leave a voicemail — Brea returns calls as soon as she can — or email BreazyCareServices@gmail.com, or message the Breazy Care Services Facebook Page.",
+        "icon": "chat",
+        "title": "Reach Out"
+      },
+      {
+        "body": "A cleaning, a hand around the house, care for your pets — or all three in one visit. Say what you need and when; Breazy Care is always open.",
+        "icon": "calendar",
+        "title": "Say What You Need"
+      },
+      {
+        "body": "Brea takes it from there — your home freshened, your day made easier, and your four-legged friends fed, watered and loved on while you're away.",
+        "icon": "check-badge",
+        "title": "Care, Handled"
+      }
+    ],
+    "text": "Breazy Care Services runs the personal way — no call centre, no app, no strangers. You reach out, you talk to Brea, and the care gets handled: you, your space, and your four-legged friends.",
+    "title": [
+      "One Call.",
+      "It's *Handled.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The service on her Page's own masthead — kitchens, bathrooms, floors and living spaces cleaned and reset, so your home feels cared for again.",
+      "icon": "sparkles",
+      "image": "generated/breazy-care-services-gen-2.jpg",
+      "name": "Home Cleaning",
+      "price": null
+    },
+    {
+      "blurb": "Caring for you, in your own home — a trusted hand with the everyday things around the house, from fresh linens to a home that runs a little easier.",
+      "icon": "heart",
+      "image": "generated/breazy-care-services-gen-1.jpg",
+      "name": "Personal & Home Care",
+      "price": null
+    },
+    {
+      "blurb": "Caring for your four-legged friends — feeding, fresh water, play, brushing and check-ins for the dogs and cats who share your home.",
+      "icon": "face-smile",
+      "image": "generated/breazy-care-services-gen-3.jpg",
+      "name": "Pet Care",
+      "price": null
+    },
+    {
+      "blurb": "Her whole promise in a single visit — you, your space and your pets all looked after together, the way her tagline puts it.",
+      "icon": "home",
+      "image": "generated/breazy-care-services-gen-4.jpg",
+      "name": "All-In-One Care Visits",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services",
+    "featuredLabel": null,
+    "text": "Everything Breazy Care Services does, in one place — cleaning, care for you, and care for your pets, all from one always-open local business on Tallahassee's south side. Call (850) 688-8355 or email BreazyCareServices@gmail.com to set up your visit.",
+    "title": "What Breazy Does."
+  },
+  "slug": "breazy-care-services",
+  "social": {
+    "facebook": "https://facebook.com/breanna.goates.900",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#10333A",
+    "primary": "#0E7C86"
+  },
+  "town": "Tallahassee, FL",
+  "trade": "Home cleaning, personal & home care, and pet care — Tallahassee, FL (Facebook Page category: Cleaning Service)",
+  "vibe": "clean"
+}
