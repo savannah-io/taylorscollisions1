@@ -255,6 +255,13 @@
 .intro__mark--logo .intro__base { background: rgb(var(--p-300) / 0.17); }
 .intro__mark--logo .intro__fill { background: linear-gradient(180deg, #fff 0%, rgb(var(--p-100)) 40%, rgb(var(--p-300)) 100%); }
 .intro__mark { filter: drop-shadow(0 0 22px rgb(var(--p-400) / 0.45)); }
+/* image fill (opt-in, the intro preset's logoFill: "image"): the real artwork instead of a colour
+   silhouette — a dimmed copy of the logo sits underneath and the same clip-path fill reveals the
+   full-brightness logo inside it, so the mark reads at every point of the fill. */
+.intro__mark--logo.intro__mark--img > span { -webkit-mask: none; mask: none; background-image: var(--logo); background-position: center; background-size: contain; background-repeat: no-repeat; }
+.intro__mark--logo.intro__mark--img .intro__base { background-color: transparent; filter: grayscale(0.85) brightness(0.55); opacity: 0.55; }
+.intro__mark--logo.intro__mark--img .intro__fill { background: var(--logo) center / contain no-repeat; }
+.intro__mark--logo.intro__mark--img .intro__shine { background-image: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.95) 50%, transparent 62%); background-size: 260% 100%; }
 .intro__mark--name { white-space: nowrap; line-height: 1.05; }
 .intro__mark--name .intro__base { color: transparent; -webkit-text-stroke: 1px rgb(var(--p-300) / 0.35); }
 .intro__mark--name .intro__fill { position: absolute; inset: 0; color: transparent; background: linear-gradient(180deg, #fff 0%, rgb(var(--p-200)) 55%, rgb(var(--p-400)) 100%); -webkit-background-clip: text; background-clip: text; }

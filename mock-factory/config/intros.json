@@ -44,6 +44,21 @@
       "curtainMs": 800,
       "curtain": "wipe"
     },
+    "ignite-img": {
+      "label": "Ignite (image fill) — the real logo artwork fills in, not a colour silhouette",
+      "bestFor": "opt-in per mock: logos whose shape alone doesn't read (splash / script marks) — same timing as ignite, but the fill reveals the actual logo over a dimmed copy of itself",
+      "fill": "sweep",
+      "fillMs": 1600,
+      "holdMs": 350,
+      "blastMs": 4000,
+      "mode": "radial",
+      "spread": 9,
+      "flash": 0.95,
+      "dolly": 1.22,
+      "curtainMs": 800,
+      "curtain": "wipe",
+      "logoFill": "image"
+    },
     "calm": {
       "label": "Calm — crisp and composed",
       "bestFor": "medical, dental, legal, financial, professional services",

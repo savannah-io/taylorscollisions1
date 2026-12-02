@@ -63,7 +63,7 @@ export default function Preloader({ m }) {
       <div className="intro__flash" />
       <div className="intro__center">
         {useLogo ? (
-          <div ref={markRef} className="intro__mark intro__mark--logo" style={{ aspectRatio: `${L.width} / ${L.height}`, width: `min(64vw, 440px, calc(30vh * ${(L.width / L.height).toFixed(3)}))` }}>
+          <div ref={markRef} className={`intro__mark intro__mark--logo${I.logoFill === 'image' ? ' intro__mark--img' : ''}`} style={{ aspectRatio: `${L.width} / ${L.height}`, width: `min(64vw, 440px, calc(30vh * ${(L.width / L.height).toFixed(3)}))` }}>
             <span className="intro__base" /><span className="intro__fill" /><span className="intro__shine" />
           </div>
         ) : (
