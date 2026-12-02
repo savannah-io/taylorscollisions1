@@ -21,6 +21,14 @@
       {
         "at": "2026-12-02T01:30-05:00",
         "stage": "JSON written (rich Eclipse schema): Cormorant Garamond/Jost/Cormorant Garamond, deliberate gallery palette (terracotta #A44A2A on warm espresso #221812 — no artwork of hers was visible to sample), model3d=paint-palette + particles explicitly true, map null (no locality published — Kash precedent), descriptive hours rows, 13 image placements from 8 unique files, hero render-size shares measured on the finished files (desktop subject 71% W x 100% H; mobile 100% x 100%)."
+      },
+      {
+        "at": "2026-12-02T01:36-05:00",
+        "stage": "local build clean (mocks:check OK for slug; out/ inspected: noindex, exact footer label, Cormorant/Jost fonts, zero Taylor's data, paint-palette points wired, built logo.webp QA-composited clean on white + espresso). Committed 8f56b97 and pushed."
+      },
+      {
+        "at": "2026-12-02T01:57-05:00",
+        "stage": "publish — Vercel deploy queue STALLED: _report.json still at d98bae8 after ~20 min of polling. Live verify OWED (see verify.md owed list). No further polling per the deploy-queue stop rule."
       }
     ],
     "builtFrom": [
