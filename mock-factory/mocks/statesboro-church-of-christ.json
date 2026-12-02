@@ -1,1 +1,372 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T18:34-05:00 → 18:44-05:00","stage":"research + gate (website gate re-checked first-hand: NO website exists — the Places record for the church carries no website field, learnofchrist.com's researched list gives it only a basic listing with no official site, sbschurchofchrist.com is South Brundidge St. church of Christ in Troy AL, and statesboroworship.church is a different congregation — the sheet's 'None' call HOLDS UP, GATE PASSES. Contact routes re-confirmed: phone (912) 764-5269 on the Places record and the sheet; Facebook Page facebook.com/295008207234187. Facts strictly from the church's own materials: its pulpit-minister posting on Faulkner University's ministry board gives the weekly pattern — Sunday Bible class 9:30 AM, worship 10:30 AM, Wednesday Bible study 7:00 PM, congregation averages 30-40 on Sunday mornings — and the Places listing adds the Sunday 6:00-7:00 PM evening block; address 23607 US-80, Statesboro, GA 30461; rating 5.0 rests on ONE review; logo search exhausted — no logo exists anywhere)"},{"at":"2026-12-02T18:44-05:00 → 18:58-05:00","stage":"assets (logo step-3 CREATED — antique-gold line-art open book with a cross rising from its pages + classic serif STATESBORO / CHURCH OF CHRIST lockup, spelling verified letter-by-letter, hand-matted per the Logan Round 2 recipe, QA composites on white/dark/mid/cream + junction zoom + nav-size sim clean; hero pair + 9 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T18:59-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Jost / Cormorant Garamond)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Church of Christ is sheet row 27.","Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Church of Christ — a Church of Christ congregation at 23607 US-80, Statesboro, GA 30461 (Google/Places record, place_id 1317937522068656; coords 32.430533, -81.746554; corroborated by the Joiner-Anderson funeral-home listing); phone (912) 764-5269; mailing PO Box 2913, Statesboro, GA 30459 (the church's own posting). Weekly pattern from the church's OWN pulpit-minister posting on Faulkner University's ministry employment board: Sunday Bible class 9:30 AM, Sunday worship service 10:30 AM, Wednesday night Bible study 7:00 PM, congregation averages 30-40 every Sunday morning, with a stated aim of welcoming young families and college students as it grows. The Places listing's hours blocks (Sunday 9:30-11:30 AM and 6:00-7:00 PM, Wednesday 7:00-8:00 PM) corroborate the pattern and supply the Sunday evening worship time. Website gate: no website exists anywhere for this church (see buildLog) — gate clear.","Services are the congregation's own published weekly gatherings only: Sunday Bible Class, Sunday Morning Worship, Sunday Evening Worship, Wednesday Bible Study — plus a first-visit service and a prayer/questions service built on the two confirmed contact routes, following The Way Apostolic service-list precedent. NO giving element: the church publishes no online giving anywhere, so the booking form is Plan Your Visit / prayer / questions only, with no payment links.","Logo: NO logo exists anywhere for this church (no website; the Facebook Page's content is not readable through the connector) — per sourcing step 3 a logo was CREATED to fit: an antique-gold line-art open book with a cross rising from its pages beside a classic serif lockup of the church's name, matched to the traditional Church of Christ vernacular and the warm wood-and-gold sanctuary imagery. Spelling verified letter-by-letter. Recorded as created-because-none-exists.","Palette: the church publishes no brand colors anywhere. Deep wine #5E1F27 (primary) and near-black plum #26090F (dark) were set as a traditional, reverent church pairing that carries the created logo's antique gold and the warm wooden-pew imagery; gold lives in the logo artwork and the imagery."],"colors":{"dark":"#26090F","primary":"#5E1F27","source":"No published brand palette exists (no website, no logo, no print materials to sample). Palette set deliberately for the church: deep wine #5E1F27 and near-black plum #26090F — a traditional reverent pairing chosen to carry the created wordmark's antique gold and the warm wood tones of the sanctuary imagery. Recorded as a chosen palette, not a sampled one."},"fieldGaps":["email: no church email is published anywhere — the only address on any record is an elder's personal Yahoo address on the church's job-board posting, which is not a church contact and is not used. Email is null; the contact block is carried by the real phone, the Facebook Page and the visit form.","rating/reviews: the Places record shows 5.0 from a single review — too thin to feature (Roscoe Laircey / Long Life precedent: a rating resting on one review is not carried). No rating is featured and the reviews section is omitted; nothing invented.","minister: the congregation is between preachers — its preacher of 32 years died on Nov 12, 2026, and the church's own Faulkner posting seeks a pulpit minister. Deliberately NOT on the mock: no minister is named anywhere on the page, and the vacancy is not presented as a homepage feature.","hours: the structured hours are the church's published GATHERING times only (their own posting: class 9:30 AM, worship 10:30 AM, Wednesday study 7:00 PM; Places listing: Sunday evening block 6:00-7:00 PM). No office hours are published anywhere and none are claimed.","photos: the church has NO usable own images — no website exists and the Facebook Page's content is not readable through the connector (friends/managed pages only). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in the church's real photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (the sunlit wooden pews, windows and cross, right side) ≈62% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean white wall on the left third; mobile slot 390x620 from the portrait file — subject (the open Bible on the pew back under the arched window) ≈90% of width x ~55% of height, unmistakable. Full image audit: hero pair NEW; gen-1 Bible-class table KEPT; gen-2 morning sanctuary wide KEPT; gen-3 dusk sanctuary KEPT; gen-4 Wednesday study table KEPT; gen-5 open entrance doors KEPT; gen-6 fellowship hall KEPT; gen-7 brick church exterior under live oaks KEPT; gen-8 communion tray still life KEPT; gen-9 sunrise over US-80-style country road KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","socials: the Facebook Page (facebook.com/295008207234187) is the church's one confirmed social — set. No Instagram account exists on any record → null rather than guessed.","mailing address: the church's mailing address is PO Box 2913, Statesboro, GA 30459 (its own posting); the page carries the street address (23607 US-80) in all placements, per fleet practice.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Cormorant Garamond","body":"Jost","display":"DM Serif Display"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the church publishes no typography anywhere (no logo existed, no website), so the pairing was matched to the created wordmark's classic serif capitals and the congregation's traditional, Scripture-first character: DM Serif Display carries the same sturdy old-style serif weight. (b) READABLE — DM Serif Display headings at display sizes + Jost body are clean, highly legible faces; no script/display face in page text (the serif character lives in the logo artwork and display headings only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"No published branding typography found — no logo existed and the church has no website or accessible print materials. The created logo uses classic high-contrast serif capitals (traditional church vernacular).","why":"DM Serif Display (display) matches the created wordmark's sturdy traditional serif and the church's plain, classic character; Jost is a clean geometric sans that keeps body text calm and highly legible; Cormorant Garamond italic carries the accent words with a scripture-page feel. Distinct across the fleet: Statesboro Christian Counseling pairs Fraunces with Nunito, The Way Apostolic pairs Fraunces with Jost, Mill Creek pairs Cormorant Garamond with Lato — no other mock pairs DM Serif Display with Jost."}},"about":"Statesboro Church of Christ is a small Church of Christ congregation meeting on US-80 in Statesboro, Georgia. Their week runs on a simple pattern they publish themselves: Bible class at 9:30 and worship at 10:30 on Sunday mornings, worship again at 6:00 on Sunday evenings, and Bible study at 7:00 on Wednesday nights. On a Sunday morning you'll find 30 to 40 neighbors — and a congregation that says plainly it wants to welcome young families and college students as it grows.","address":"23607 US-80, Statesboro, GA 30461","announcement":{"hours":"Sundays — Bible Class 9:30 AM · Worship 10:30 AM · 23607 US-80, Statesboro","mobilePill":"US-80, Statesboro","showAddress":true},"booking":{"cardSubtitle":"23607 US-80 · Statesboro, GA","cardTitle":"Plan Your Visit","closedDays":[],"closedNote":null,"extraField":{"label":"What brings you?","placeholder":"A first visit / a prayer request / a Bible question…"},"eyebrow":"Plan Your Visit","footnote":null,"notesField":{"label":"Anything else?","placeholder":"A prayer request, a question, anything on your heart…"},"slots":null,"submitLabel":"Send The Message","text":"Thinking about visiting, need prayer, or have a question about the Bible? Send a note here — or call the church at (912) 764-5269. Bible class starts Sundays at 9:30 AM and worship at 10:30; come as you are.","title":["Plan Your","Visit"]},"businessName":"Statesboro Church of Christ","ctaBand":{"bookLabel":"Plan Your Visit ↓","callLabel":null,"kicker":"Bible Class 9:30 · Worship 10:30 · Evening Worship 6:00 · Wednesday Study 7:00","title":["Come Sit With Us","*This Sunday.*"]},"ctaText":"Plan Your Visit","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Cormorant Garamond","body":"Jost","display":"DM Serif Display"},"footer":{"about":"A Church of Christ congregation at 23607 US-80, Statesboro — Bible class and worship every Sunday, Bible study every Wednesday.","button":{"label":"Plan Your Visit","target":"schedule"},"extraLink":null,"kicker":"Visitors welcome","title":"There's a seat for you."},"gallery":{"eyebrow":"Statesboro Church of Christ — On US-80 In Statesboro","images":[{"alt":"A small brick church with a white steeple under moss-draped live oaks at golden hour — Statesboro Church of Christ concept imagery","src":"generated/statesboro-church-of-christ-gen-7.jpg"},{"alt":"The fellowship hall set for a shared meal — folding tables, coffee urn and a wooden cross — Statesboro Church of Christ concept imagery","src":"generated/statesboro-church-of-christ-gen-6.jpg"},{"alt":"A communion tray and plate on a worn wooden table beside an open Bible in soft window light","src":"generated/statesboro-church-of-christ-gen-8.jpg"},{"alt":"Sunrise over a two-lane country road lined with live oaks — Sunday morning on the way to worship","src":"generated/statesboro-church-of-christ-gen-9.jpg"},{"alt":"The sanctuary at dusk — wooden pews, lamplight and deep blue windows before evening worship","src":"generated/statesboro-church-of-christ-gen-3.jpg"},{"alt":"Open Bibles and notebooks on the Bible-class table in morning light","src":"generated/statesboro-church-of-christ-gen-1.jpg"}],"text":"Wooden pews, open Bibles, and a congregation of neighbors — the feel of a Sunday on US-80. (Concept imagery for this mock — the church's own photos drop in here on the live site.)","title":"A Quiet Place To Worship."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/statesboro-church-of-christ-hero.jpg","mobile":"generated/statesboro-church-of-christ-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Church of Christ · Bible Class & Worship Every Sunday","headline":["A Small Church Family,","*Grounded In Scripture.*"],"primaryCta":{"label":"Plan Your Visit","target":"schedule"},"scrollCue":"See When We Meet","secondaryCta":{"label":"See When We Meet","target":"services"},"stats":[{"label":"Sunday Bible class","value":"9:30 AM"},{"label":"Sunday morning worship","value":"10:30 AM"},{"label":"Neighbors together on a Sunday morning","value":"30–40"}],"subheadline":"Statesboro Church of Christ is a small congregation on US-80 in Statesboro. We open the Bible together in class at 9:30, worship at 10:30, gather again Sunday evening at 6:00, and study again Wednesday night at 7:00. If you're looking for a church home — or just have questions — there's a seat for you.","tagline":"Bible Class · Morning & Evening Worship · Wednesday Bible Study"},"hours":[{"days":"Sunday — Bible Class","time":"9:30 AM"},{"days":"Sunday — Morning Worship","time":"10:30 AM"},{"days":"Sunday — Evening Worship","time":"6:00 PM"},{"days":"Wednesday — Bible Study","time":"7:00 PM"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 764-5269 · Facebook Page message","platform":"Local Prospects sheet row 27 (source: Google listing)","postDate":null,"sourcePostUrl":null,"tier":null},"logo":{"alt":"Statesboro Church of Christ","src":"generated/statesboro-church-of-christ-logo.png","withName":false},"map":{"query":"23607 US-80, Statesboro, GA 30461","zoom":15},"model3d":"candles","model3dTrade":"church / worship — no church-specific model exists in the assets-3d library; 'candles' assigned for the worship motif (documented trade-match gap, same class as sibling faith mocks)","nav":[{"label":"Home","target":"top"},{"label":"When We Meet","target":"services"},{"label":"The Church","target":"gallery"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Plan Your Visit","target":"schedule"},"phone":"(912) 764-5269","process":{"eyebrow":"Our Story","numbers":[],"numbersTitle":null,"promises":["Bible class at 9:30 and worship at 10:30, every Sunday morning","A second gathering Sunday evening at 6:00, and Bible study Wednesday night at 7:00","A small congregation — 30 to 40 on a Sunday morning — where you'll be known by name","A stated welcome for young families and college students as the congregation grows","Questions welcome any time — call (912) 764-5269 or message the Facebook Page"],"promisesTitle":"What you'll find here","steps":[{"body":"The church building is at 23607 US-80 in Statesboro — out Highway 80, under the live oaks. Mail reaches the congregation at PO Box 2913, Statesboro, GA 30459.","icon":"map-pin","title":"Find Us On US-80"},{"body":"Bible class starts at 9:30 AM and worship at 10:30. There's no dress code and no assigned seat — in a congregation of 30 to 40, a visitor is a neighbor we haven't met yet.","icon":"clock","title":"Come As You Are"},{"body":"Stay in the Word all week: Sunday evening worship at 6:00 PM and Wednesday night Bible study at 7:00 PM — the same open Bibles, the same welcome.","icon":"heart","title":"Grow With Us"}],"text":"The Statesboro Church of Christ is a congregation of neighbors on Highway 80 — families, young people and college students from across Bulloch County, gathered around one book. In their own words, the church operates on Sunday mornings with Bible class at 9:30 and service at 10:30, and Wednesday night Bible study at 7:00 — and they are working to bring in young families and college students as the congregation grows. Small on purpose: at 30 to 40 on a Sunday morning, nobody here is a stranger for long.","title":["Small Church,","*Deep Roots.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":"Google Reviews","button":null,"text":"","title":["What Statesboro","Says."]},"reviewsSource":"google","sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"Sundays at 9:30 AM. The morning starts in the Word — Bible class before worship, in the congregation's own published pattern.","icon":"user-group","image":"generated/statesboro-church-of-christ-gen-1.jpg","name":"Sunday Bible Class"},{"blurb":"Sundays at 10:30 AM. The whole congregation together for worship — singing, prayer, and a message from Scripture, just as the church describes its Sunday service.","icon":"sun","image":"generated/statesboro-church-of-christ-gen-2.jpg","name":"Sunday Morning Worship"},{"blurb":"Sundays at 6:00 PM. A second, quieter gathering to close the Lord's Day — worship and the Word as the light fades over US-80.","icon":"star","image":"generated/statesboro-church-of-christ-gen-3.jpg","name":"Sunday Evening Worship"},{"blurb":"Wednesdays at 7:00 PM. Midweek Bible study around the table — the week's reset in Scripture, in the church's own published rhythm.","icon":"chat","image":"generated/statesboro-church-of-christ-gen-4.jpg","name":"Wednesday Bible Study"},{"blurb":"New to Statesboro, or looking for a church home? You'll find 30 to 40 neighbors on a Sunday morning — and a congregation that says plainly it wants to welcome young families and college students. Come as you are; sit anywhere.","icon":"map-pin","image":"generated/statesboro-church-of-christ-gen-5.jpg","name":"Your First Visit"},{"blurb":"Need prayer, or wrestling with a question about the Bible? Call the church at (912) 764-5269 or send a message through the Facebook Page — someone will get back to you.","icon":"phone","image":"generated/statesboro-church-of-christ-hero-mobile.jpg","name":"Prayer & Questions"}],"servicesSection":{"button":null,"eyebrow":"When We Meet","featuredLabel":"Plan Your Visit →","text":"Everything below is the congregation's own published weekly pattern — Sunday class and worship, Sunday evening worship, and Wednesday night Bible study. Nothing fancier, and everybody's welcome.","title":"Class, Worship & Study — Every Week."},"slug":"statesboro-church-of-christ","social":{"facebook":"https://www.facebook.com/295008207234187","instagram":null},"theme":{"dark":"#26090F","primary":"#5E1F27"},"town":"Statesboro, GA","trade":"Church of Christ","vibe":"clean"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T18:34-05:00 → 18:44-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: NO website exists — the Places record for the church carries no website field, learnofchrist.com's researched list gives it only a basic listing with no official site, sbschurchofchrist.com is South Brundidge St. church of Christ in Troy AL, and statesboroworship.church is a different congregation — the sheet's 'None' call HOLDS UP, GATE PASSES. Contact routes re-confirmed: phone (912) 764-5269 on the Places record and the sheet; Facebook Page facebook.com/295008207234187. Facts strictly from the church's own materials: its pulpit-minister posting on Faulkner University's ministry board gives the weekly pattern — Sunday Bible class 9:30 AM, worship 10:30 AM, Wednesday Bible study 7:00 PM, congregation averages 30-40 on Sunday mornings — and the Places listing adds the Sunday 6:00-7:00 PM evening block; address 23607 US-80, Statesboro, GA 30461; rating 5.0 rests on ONE review; logo search exhausted — no logo exists anywhere)"
+      },
+      {
+        "at": "2026-12-02T18:44-05:00 → 18:58-05:00",
+        "stage": "assets (logo step-3 CREATED — antique-gold line-art open book with a cross rising from its pages + classic serif STATESBORO / CHURCH OF CHRIST lockup, spelling verified letter-by-letter, hand-matted per the Logan Round 2 recipe, QA composites on white/dark/mid/cream + junction zoom + nav-size sim clean; hero pair + 9 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T18:59-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Jost / Cormorant Garamond)"
+      },
+      {
+        "at": "2026-12-02T19:03-05:00",
+        "stage": "publish (mocks:check clean for the slug — fleet 103 OK / 0 errors, only warning the documented model3d trade-match class; commit 124b666 'Add Statesboro Church of Christ mock (Step 2 local prospect, sheet row 27)' — exactly 13 files: JSON + 12 generated assets; pushed bc6d43b..124b666 to origin main on savannah-io/taylorscollisions1)"
+      },
+      {
+        "at": "2026-12-02T19:09-05:00 → 19:48-05:00",
+        "stage": "live verify (production _report.json at commit 124b666: slug LIVE, 0 errors. First-hand checks on https://boro-mocks.vercel.app/statesboro-church-of-christ/ — HTTP 200; exact footer label present; noindex present; declared fonts DM Serif Display / Jost / Cormorant Garamond all present in live markup and Anton = 0 refs — FONT GATE PASS; real Google Map embed with 23607 US-80 in live markup; tel:+19127645269 present; all four gathering times (9:30 / 10:30 / 6:00 / 7:00) in structured placements; all 15 live asset URLs return 200 (hero-desktop, hero-mobile, logo, photo-1..6, service-1..6 webp); LIVE logo.webp re-composited on dark #26090F (crisp gold, spelling exact, no halo) and cream (pale gold, legible; template logo-mono variant referenced in markup covers light surfaces, counseling-sibling precedent); mobile-fit markup present (grid-cols-1 stacked hero CTAs, template fix 19c053d); Taylor's strings = 0; model3d 'candles' referenced in page payload, particles client-side)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Church of Christ is sheet row 27.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Church of Christ — a Church of Christ congregation at 23607 US-80, Statesboro, GA 30461 (Google/Places record, place_id 1317937522068656; coords 32.430533, -81.746554; corroborated by the Joiner-Anderson funeral-home listing); phone (912) 764-5269; mailing PO Box 2913, Statesboro, GA 30459 (the church's own posting). Weekly pattern from the church's OWN pulpit-minister posting on Faulkner University's ministry employment board: Sunday Bible class 9:30 AM, Sunday worship service 10:30 AM, Wednesday night Bible study 7:00 PM, congregation averages 30-40 every Sunday morning, with a stated aim of welcoming young families and college students as it grows. The Places listing's hours blocks (Sunday 9:30-11:30 AM and 6:00-7:00 PM, Wednesday 7:00-8:00 PM) corroborate the pattern and supply the Sunday evening worship time. Website gate: no website exists anywhere for this church (see buildLog) — gate clear.",
+      "Services are the congregation's own published weekly gatherings only: Sunday Bible Class, Sunday Morning Worship, Sunday Evening Worship, Wednesday Bible Study — plus a first-visit service and a prayer/questions service built on the two confirmed contact routes, following The Way Apostolic service-list precedent. NO giving element: the church publishes no online giving anywhere, so the booking form is Plan Your Visit / prayer / questions only, with no payment links.",
+      "Logo: NO logo exists anywhere for this church (no website; the Facebook Page's content is not readable through the connector) — per sourcing step 3 a logo was CREATED to fit: an antique-gold line-art open book with a cross rising from its pages beside a classic serif lockup of the church's name, matched to the traditional Church of Christ vernacular and the warm wood-and-gold sanctuary imagery. Spelling verified letter-by-letter. Recorded as created-because-none-exists.",
+      "Palette: the church publishes no brand colors anywhere. Deep wine #5E1F27 (primary) and near-black plum #26090F (dark) were set as a traditional, reverent church pairing that carries the created logo's antique gold and the warm wooden-pew imagery; gold lives in the logo artwork and the imagery."
+    ],
+    "colors": {
+      "dark": "#26090F",
+      "primary": "#5E1F27",
+      "source": "No published brand palette exists (no website, no logo, no print materials to sample). Palette set deliberately for the church: deep wine #5E1F27 and near-black plum #26090F — a traditional reverent pairing chosen to carry the created wordmark's antique gold and the warm wood tones of the sanctuary imagery. Recorded as a chosen palette, not a sampled one."
+    },
+    "fieldGaps": [
+      "email: no church email is published anywhere — the only address on any record is an elder's personal Yahoo address on the church's job-board posting, which is not a church contact and is not used. Email is null; the contact block is carried by the real phone, the Facebook Page and the visit form.",
+      "rating/reviews: the Places record shows 5.0 from a single review — too thin to feature (Roscoe Laircey / Long Life precedent: a rating resting on one review is not carried). No rating is featured and the reviews section is omitted; nothing invented.",
+      "minister: the congregation is between preachers — its preacher of 32 years died on Nov 12, 2026, and the church's own Faulkner posting seeks a pulpit minister. Deliberately NOT on the mock: no minister is named anywhere on the page, and the vacancy is not presented as a homepage feature.",
+      "hours: the structured hours are the church's published GATHERING times only (their own posting: class 9:30 AM, worship 10:30 AM, Wednesday study 7:00 PM; Places listing: Sunday evening block 6:00-7:00 PM). No office hours are published anywhere and none are claimed.",
+      "photos: the church has NO usable own images — no website exists and the Facebook Page's content is not readable through the connector (friends/managed pages only). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in the church's real photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (the sunlit wooden pews, windows and cross, right side) ≈62% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean white wall on the left third; mobile slot 390x620 from the portrait file — subject (the open Bible on the pew back under the arched window) ≈90% of width x ~55% of height, unmistakable. Full image audit: hero pair NEW; gen-1 Bible-class table KEPT; gen-2 morning sanctuary wide KEPT; gen-3 dusk sanctuary KEPT; gen-4 Wednesday study table KEPT; gen-5 open entrance doors KEPT; gen-6 fellowship hall KEPT; gen-7 brick church exterior under live oaks KEPT; gen-8 communion tray still life KEPT; gen-9 sunrise over US-80-style country road KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "socials: the Facebook Page (facebook.com/295008207234187) is the church's one confirmed social — set. No Instagram account exists on any record → null rather than guessed.",
+      "mailing address: the church's mailing address is PO Box 2913, Statesboro, GA 30459 (its own posting); the page carries the street address (23607 US-80) in all placements, per fleet practice.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Jost",
+        "display": "DM Serif Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the church publishes no typography anywhere (no logo existed, no website), so the pairing was matched to the created wordmark's classic serif capitals and the congregation's traditional, Scripture-first character: DM Serif Display carries the same sturdy old-style serif weight. (b) READABLE — DM Serif Display headings at display sizes + Jost body are clean, highly legible faces; no script/display face in page text (the serif character lives in the logo artwork and display headings only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding typography found — no logo existed and the church has no website or accessible print materials. The created logo uses classic high-contrast serif capitals (traditional church vernacular).",
+      "why": "DM Serif Display (display) matches the created wordmark's sturdy traditional serif and the church's plain, classic character; Jost is a clean geometric sans that keeps body text calm and highly legible; Cormorant Garamond italic carries the accent words with a scripture-page feel. Distinct across the fleet: Statesboro Christian Counseling pairs Fraunces with Nunito, The Way Apostolic pairs Fraunces with Jost, Mill Creek pairs Cormorant Garamond with Lato — no other mock pairs DM Serif Display with Jost."
+    }
+  },
+  "about": "Statesboro Church of Christ is a small Church of Christ congregation meeting on US-80 in Statesboro, Georgia. Their week runs on a simple pattern they publish themselves: Bible class at 9:30 and worship at 10:30 on Sunday mornings, worship again at 6:00 on Sunday evenings, and Bible study at 7:00 on Wednesday nights. On a Sunday morning you'll find 30 to 40 neighbors — and a congregation that says plainly it wants to welcome young families and college students as it grows.",
+  "address": "23607 US-80, Statesboro, GA 30461",
+  "announcement": {
+    "hours": "Sundays — Bible Class 9:30 AM · Worship 10:30 AM · 23607 US-80, Statesboro",
+    "mobilePill": "US-80, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "23607 US-80 · Statesboro, GA",
+    "cardTitle": "Plan Your Visit",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What brings you?",
+      "placeholder": "A first visit / a prayer request / a Bible question…"
+    },
+    "eyebrow": "Plan Your Visit",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "A prayer request, a question, anything on your heart…"
+    },
+    "slots": null,
+    "submitLabel": "Send The Message",
+    "text": "Thinking about visiting, need prayer, or have a question about the Bible? Send a note here — or call the church at (912) 764-5269. Bible class starts Sundays at 9:30 AM and worship at 10:30; come as you are.",
+    "title": [
+      "Plan Your",
+      "Visit"
+    ]
+  },
+  "businessName": "Statesboro Church of Christ",
+  "ctaBand": {
+    "bookLabel": "Plan Your Visit ↓",
+    "callLabel": null,
+    "kicker": "Bible Class 9:30 · Worship 10:30 · Evening Worship 6:00 · Wednesday Study 7:00",
+    "title": [
+      "Come Sit With Us",
+      "*This Sunday.*"
+    ]
+  },
+  "ctaText": "Plan Your Visit",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Jost",
+    "display": "DM Serif Display"
+  },
+  "footer": {
+    "about": "A Church of Christ congregation at 23607 US-80, Statesboro — Bible class and worship every Sunday, Bible study every Wednesday.",
+    "button": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Visitors welcome",
+    "title": "There's a seat for you."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Church of Christ — On US-80 In Statesboro",
+    "images": [
+      {
+        "alt": "A small brick church with a white steeple under moss-draped live oaks at golden hour — Statesboro Church of Christ concept imagery",
+        "src": "generated/statesboro-church-of-christ-gen-7.jpg"
+      },
+      {
+        "alt": "The fellowship hall set for a shared meal — folding tables, coffee urn and a wooden cross — Statesboro Church of Christ concept imagery",
+        "src": "generated/statesboro-church-of-christ-gen-6.jpg"
+      },
+      {
+        "alt": "A communion tray and plate on a worn wooden table beside an open Bible in soft window light",
+        "src": "generated/statesboro-church-of-christ-gen-8.jpg"
+      },
+      {
+        "alt": "Sunrise over a two-lane country road lined with live oaks — Sunday morning on the way to worship",
+        "src": "generated/statesboro-church-of-christ-gen-9.jpg"
+      },
+      {
+        "alt": "The sanctuary at dusk — wooden pews, lamplight and deep blue windows before evening worship",
+        "src": "generated/statesboro-church-of-christ-gen-3.jpg"
+      },
+      {
+        "alt": "Open Bibles and notebooks on the Bible-class table in morning light",
+        "src": "generated/statesboro-church-of-christ-gen-1.jpg"
+      }
+    ],
+    "text": "Wooden pews, open Bibles, and a congregation of neighbors — the feel of a Sunday on US-80. (Concept imagery for this mock — the church's own photos drop in here on the live site.)",
+    "title": "A Quiet Place To Worship."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-church-of-christ-hero.jpg",
+      "mobile": "generated/statesboro-church-of-christ-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Church of Christ · Bible Class & Worship Every Sunday",
+    "headline": [
+      "A Small Church Family,",
+      "*Grounded In Scripture.*"
+    ],
+    "primaryCta": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "scrollCue": "See When We Meet",
+    "secondaryCta": {
+      "label": "See When We Meet",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Sunday Bible class",
+        "value": "9:30 AM"
+      },
+      {
+        "label": "Sunday morning worship",
+        "value": "10:30 AM"
+      },
+      {
+        "label": "Neighbors together on a Sunday morning",
+        "value": "30–40"
+      }
+    ],
+    "subheadline": "Statesboro Church of Christ is a small congregation on US-80 in Statesboro. We open the Bible together in class at 9:30, worship at 10:30, gather again Sunday evening at 6:00, and study again Wednesday night at 7:00. If you're looking for a church home — or just have questions — there's a seat for you.",
+    "tagline": "Bible Class · Morning & Evening Worship · Wednesday Bible Study"
+  },
+  "hours": [
+    {
+      "days": "Sunday — Bible Class",
+      "time": "9:30 AM"
+    },
+    {
+      "days": "Sunday — Morning Worship",
+      "time": "10:30 AM"
+    },
+    {
+      "days": "Sunday — Evening Worship",
+      "time": "6:00 PM"
+    },
+    {
+      "days": "Wednesday — Bible Study",
+      "time": "7:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 764-5269 · Facebook Page message",
+    "platform": "Local Prospects sheet row 27 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Statesboro Church of Christ",
+    "src": "generated/statesboro-church-of-christ-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "23607 US-80, Statesboro, GA 30461",
+    "zoom": 15
+  },
+  "model3d": "candles",
+  "model3dTrade": "church / worship — no church-specific model exists in the assets-3d library; 'candles' assigned for the worship motif (documented trade-match gap, same class as sibling faith mocks)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "When We Meet",
+      "target": "services"
+    },
+    {
+      "label": "The Church",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Visit",
+    "target": "schedule"
+  },
+  "phone": "(912) 764-5269",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Bible class at 9:30 and worship at 10:30, every Sunday morning",
+      "A second gathering Sunday evening at 6:00, and Bible study Wednesday night at 7:00",
+      "A small congregation — 30 to 40 on a Sunday morning — where you'll be known by name",
+      "A stated welcome for young families and college students as the congregation grows",
+      "Questions welcome any time — call (912) 764-5269 or message the Facebook Page"
+    ],
+    "promisesTitle": "What you'll find here",
+    "steps": [
+      {
+        "body": "The church building is at 23607 US-80 in Statesboro — out Highway 80, under the live oaks. Mail reaches the congregation at PO Box 2913, Statesboro, GA 30459.",
+        "icon": "map-pin",
+        "title": "Find Us On US-80"
+      },
+      {
+        "body": "Bible class starts at 9:30 AM and worship at 10:30. There's no dress code and no assigned seat — in a congregation of 30 to 40, a visitor is a neighbor we haven't met yet.",
+        "icon": "clock",
+        "title": "Come As You Are"
+      },
+      {
+        "body": "Stay in the Word all week: Sunday evening worship at 6:00 PM and Wednesday night Bible study at 7:00 PM — the same open Bibles, the same welcome.",
+        "icon": "heart",
+        "title": "Grow With Us"
+      }
+    ],
+    "text": "The Statesboro Church of Christ is a congregation of neighbors on Highway 80 — families, young people and college students from across Bulloch County, gathered around one book. In their own words, the church operates on Sunday mornings with Bible class at 9:30 and service at 10:30, and Wednesday night Bible study at 7:00 — and they are working to bring in young families and college students as the congregation grows. Small on purpose: at 30 to 40 on a Sunday morning, nobody here is a stranger for long.",
+    "title": [
+      "Small Church,",
+      "*Deep Roots.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "",
+    "title": [
+      "What Statesboro",
+      "Says."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Sundays at 9:30 AM. The morning starts in the Word — Bible class before worship, in the congregation's own published pattern.",
+      "icon": "user-group",
+      "image": "generated/statesboro-church-of-christ-gen-1.jpg",
+      "name": "Sunday Bible Class"
+    },
+    {
+      "blurb": "Sundays at 10:30 AM. The whole congregation together for worship — singing, prayer, and a message from Scripture, just as the church describes its Sunday service.",
+      "icon": "sun",
+      "image": "generated/statesboro-church-of-christ-gen-2.jpg",
+      "name": "Sunday Morning Worship"
+    },
+    {
+      "blurb": "Sundays at 6:00 PM. A second, quieter gathering to close the Lord's Day — worship and the Word as the light fades over US-80.",
+      "icon": "star",
+      "image": "generated/statesboro-church-of-christ-gen-3.jpg",
+      "name": "Sunday Evening Worship"
+    },
+    {
+      "blurb": "Wednesdays at 7:00 PM. Midweek Bible study around the table — the week's reset in Scripture, in the church's own published rhythm.",
+      "icon": "chat",
+      "image": "generated/statesboro-church-of-christ-gen-4.jpg",
+      "name": "Wednesday Bible Study"
+    },
+    {
+      "blurb": "New to Statesboro, or looking for a church home? You'll find 30 to 40 neighbors on a Sunday morning — and a congregation that says plainly it wants to welcome young families and college students. Come as you are; sit anywhere.",
+      "icon": "map-pin",
+      "image": "generated/statesboro-church-of-christ-gen-5.jpg",
+      "name": "Your First Visit"
+    },
+    {
+      "blurb": "Need prayer, or wrestling with a question about the Bible? Call the church at (912) 764-5269 or send a message through the Facebook Page — someone will get back to you.",
+      "icon": "phone",
+      "image": "generated/statesboro-church-of-christ-hero-mobile.jpg",
+      "name": "Prayer & Questions"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "When We Meet",
+    "featuredLabel": "Plan Your Visit →",
+    "text": "Everything below is the congregation's own published weekly pattern — Sunday class and worship, Sunday evening worship, and Wednesday night Bible study. Nothing fancier, and everybody's welcome.",
+    "title": "Class, Worship & Study — Every Week."
+  },
+  "slug": "statesboro-church-of-christ",
+  "social": {
+    "facebook": "https://www.facebook.com/295008207234187",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#26090F",
+    "primary": "#5E1F27"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Church of Christ",
+  "vibe": "clean"
+}
