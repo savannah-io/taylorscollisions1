@@ -1,0 +1,383 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T13:36-05:00",
+        "stage": "build start — gate check: direct ask Sep 9, 2026, graphic post 'Need a website designer!' on her own FB profile (proof post pfbid02axp6mM…) — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass from her own profile Work entry ('SSnapShots Photography Talent LLC — Owner and Photographer, 2013 – Present'); contact paths = Facebook Message (facebook.com/BenjiTheActress) + Instagram DM @SSnapShots_Photography_talent + TikTok @benjibeenG; NO website linked anywhere and no business Page — Dec 2 no-website gate PASS. Deep-pass W054 / ask #174."
+      },
+      {
+        "at": "2026-12-02T13:40-05:00",
+        "stage": "research: instagram-cli returned EMPTY for @SSnapShots_Photography_talent and @Benji_somemphis_ladyb (connector lookup gap — accounts confirmed to exist by the deep pass) and browser.open on the IG profile failed upstream, so her real photography could NOT be pulled; web search surfaced only unrelated male 'Benji' photographers — none of that material used. Gallery/services therefore use generated concept stills in her register, disclosed in fieldGaps (the brief's 'where the pipeline allows' condition)."
+      },
+      {
+        "at": "2026-12-02T13:50-05:00",
+        "stage": "assets: hero pair + 6 thematic stills generated hyper-realistic in a warm espresso + champagne-gold register (photographer-from-behind shooting a portrait session; mobile = close camera composition; red carpet; studio portrait silhouette; film set BTS; camera-kit flat lay; LA golden-hour session; church celebration) — all realism-inspected, no faces in focus, no text/logos. A prints-review still was generated twice and REJECTED both times (1: elderly weathered hands off-register; 2: faces in focus in the prints, against the faces rule) and is not used. Logo: STEP 3 CREATE — no real logo exists anywhere reachable (no business Page; social imagery not pullable) — generated an aperture-mark wordmark spelled exactly 'SSnapShots / PHOTOGRAPHY TALENT LLC', hand-matted per the Logan Round 2 recipe; QA composites on white / dark / mid-tone / site background + letterform-junction zoom — PASS, spelling exact. PIL finish in place of Canva (standing connector gap). Heroes WebP 2048w/1408w, stills JPG 1400w q84."
+      },
+      {
+        "at": "2026-12-02T13:55-05:00",
+        "stage": "hero render-size measured (warm/bright content mask on the raw files): desktop 24.5% / mobile 36.5% — the mask undercounts the photographer's dark silhouette against the dark backdrop; visually the session (photographer + model in golden light) spans the centre-right of the desktop frame and the camera fills the mobile frame. Recorded honestly in dec1Checks."
+      },
+      {
+        "at": "2026-12-02T14:00-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on eclipse-studio.json + dreamin-bundles.json + intuitive-flow-coaching.json for the descriptive-hours pattern). mocks:check + local build + push follow."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) proof link live — her own Sep 9, 2026 graphic post 'Need a website designer!' (ask #174). (2) Identity confirmed — the Dec 2, 2026 Chrome deep pass through Ju's logged-in browser read her own FB profile: Work 'SSnapShots Photography Talent LLC — Owner and Photographer, 2013 – Present'; intro also lists film director, community leader, actress, artist, celebrity photographer, screenwriter (faith based). (3) Contact routes confirmed — Facebook Message (facebook.com/BenjiTheActress) + Instagram @SSnapShots_Photography_talent (+ @Benji_somemphis_ladyb, TikTok @benjibeenG); no email or phone published anywhere. (4) No-website gate — no website linked anywhere; no exact business Page found (only unrelated 'Snapshots Photography' pages). Rule 31 clear.",
+      "Town: Los Angeles, CA (from Memphis, TN) — from her own profile materials per the deep pass.",
+      "Services drawn ONLY from her confirmed trade (photography) and her own stated roles: portraits & headshots; celebrity & editorial (her intro: 'celebrity photographer'); events & red carpet; talent portfolios & branding; on-set stills & behind the scenes (her intro: film director / screenwriter — stills only, no film-production service claimed); faith & community stories (her intro: community leader, faith-based screenwriter). 'Since 2013' is from her own Work entry — the only date claim on the page."
+    ],
+    "colors": {
+      "dark": "#171009",
+      "primary": "#9C7C2E",
+      "source": "CREATED with the logo (step 3 — no published branding reachable): the created wordmark's champagne gold samples #FFDEA7 at full strength; primary #9C7C2E is that same gold deepened to antique gold so it stays legible as a site accent on light grounds (the Dreamin/Kash matched-to-register precedent, disclosed). Dark #171009 = the warm espresso of the hero register."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Los Angeles, CA · Photography by Benji'; headline 'Portraits With Presence.'; subheadline says plainly what SSnapShots is, who shoots, and since when; service names are her real categories.",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected at full size: desktop = photographer from behind shooting a portrait session in golden studio light (subject right, clean darker left third); mobile = dedicated close composition, camera + lens filling the frame. No faces in focus, no text, no logos.",
+      "heroRenderSize": "MEASURED — warm/bright content mask on the raws: 24.5% of frame desktop / 36.5% mobile. The mask undercounts the photographer's dark silhouette against the dark backdrop (the Dreamin desktop mask read 27.4% on the same method); visually the session spans the centre-right ≈60% of frame width at full height on desktop, and the camera is unmistakable and frame-filling on mobile. Numbers recorded as measured, not rounded up.",
+      "hoursProminent": "STRUCTURED DESCRIPTIVE ROWS in all 3 placements (intuitive-flow precedent) — hours[] rows ('Sessions — By appointment', 'Booking & Enquiries — Facebook & Instagram messages', 'Based in — Los Angeles, CA') feed the footer Hours card, the header ribbon (announcement.hours) and the booking card text. No clock times exist in her materials and none were invented.",
+      "imageCount": "13 instances (hero pair counted once each + 6 service images + 6 gallery incl. the hero reused once; 9 unique photo files + logo).",
+      "mapRealGoogleEmbed": "PASS — real Google Maps embed of the confirmed locality 'Los Angeles, CA' (map.query). City-level only: no street address is published anywhere, so no premises pin is asserted.",
+      "pop": "PASS — warm espresso + antique-gold register distinct from the fleet, Fraunces display headings, camera 3D point figure with particles, 13 image instances, created aperture wordmark crisp in the nav."
+    },
+    "fieldGaps": [
+      "photos: her REAL photography could not be used — instagram-cli returned empty for both of her accounts and the IG profile fetch failed upstream, so no real photo was obtainable through the pipeline. All imagery is AI-generated hyper-realistic concept photography in her register, disclosed in the gallery copy; swap in her real portfolio shots before any send if they become reachable.",
+      "logo: STEP 3 of the sourcing order — CREATED because no real SSnapShots logo exists anywhere reachable (no business Page; her social imagery is not pullable via the connectors). Aperture-mark wordmark, spelling verified exact ('SSnapShots / PHOTOGRAPHY TALENT LLC'), hand-matted per Logan Round 2; QA PASS on white / dark / mid-tone / site-background composites + junction zoom (pale gold is inherently low-contrast on pure white; the site's nav surfaces are dark).",
+      "colors/fonts: created with the logo (no published brand system reachable) — palette sampled from the created artwork; see _meta.colors and _meta.fonts.",
+      "hours: none published anywhere — descriptive rows only ('By appointment'), no clock times invented.",
+      "address: no street address published — address is null, town is the confirmed city 'Los Angeles, CA', and the map is a locality embed, not a premises pin.",
+      "phone / email: none published anywhere — both null; the validator-hidden placeholder pattern is not used. Contact is Facebook Message / Instagram DM only; the booking section is the factory demo form plus her real DM routes, and the CTA band routes to her Facebook profile.",
+      "pricing: none published anywhere — every service carries price: null; no price appears on the page.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden (null/null/[]).",
+      "Canva finish: the Canva connector cannot open the editor on local files (standing documented gap), so assets were finished locally with PIL (resize/encode + logo hand-matte) — recorded as a gap, as on prior mocks. Finished heroes ship from the lead's canva/ folder as ssnapshots-photography-hero.webp / ssnapshots-photography-hero-mobile.webp.",
+      "model3d: 'camera' (media/photography) — the library's exact trade figure for a photography studio. Two other fleet mocks also use 'camera' (charles-lee-jackson-ii, legacey-media-group); it is the only photography figure in the library, so reuse is a model constraint, not a distinctness failure — the font pairing and palette are unique. Particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Manrope",
+        "display": "Fraunces"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published type system exists (no website, no pullable graphics), so the register is set by the created brand: an elegant high-contrast serif wordmark; Fraunces is the library's warm editorial serif and carries that register into the headings, while the wordmark itself lives only inside the logo artwork (per rule). (b) READABLE — Fraunces headings + Manrope body are clean, highly legible faces; no script/display face in any page text. PAIRING DISTINCTNESS: surveyed all mocks/*.json — Fraunces is paired elsewhere with Lato (browngirl-green), Archivo (fres-taxes), DM Sans (la-casa-toscana) and Open Sans (west-rico-music); Fraunces/Manrope/Instrument Serif is unused. The two other camera-model mocks use Barlow Condensed/Barlow (charles-lee-jackson-ii) and Montserrat/Archivo (legacey-media-group) — no overlap.",
+      "identified": "None published — no website and her social imagery is not pullable via the connectors, so no real type system could be identified; the register was created with the logo (elegant serif wordmark) and disclosed here.",
+      "why": "Warm editorial serif + clean modern sans matched to the created champagne-gold register; set EXPLICITLY in the JSON (vibe defaults silently substitute other faces)."
+    }
+  },
+  "about": "SSnapShots Photography Talent LLC is the Los Angeles photography studio of Benji — owner and photographer since 2013. Memphis-born and LA-based, she shoots portraits, editorial and events across the city. Her wider creative life — acting, directing, faith-based screenwriting and community leadership — is what gives the photography its eye: SSnapShots doesn't just take the picture, it tells the story standing in front of the lens.",
+  "address": null,
+  "announcement": {
+    "hours": "Sessions by appointment — message to book",
+    "mobilePill": "Los Angeles Photography",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "SSnapShots Photography Talent LLC · Photography · Los Angeles, CA",
+    "cardTitle": "Book a Session",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we shooting?",
+      "placeholder": "Portraits, an event, a red carpet, a set…"
+    },
+    "eyebrow": "Book",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Your date, location and what you're planning…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Session",
+    "text": "Tell SSnapShots what you're planning — the date, the place, the story — and Benji will come back to you. Sessions are by appointment, booked by conversation: message on Facebook (facebook.com/BenjiTheActress) or DM @SSnapShots_Photography_talent on Instagram. No published phone or email — messages are how SSnapShots books.",
+    "title": [
+      "Book Your",
+      "*Session.*"
+    ]
+  },
+  "businessName": "SSnapShots Photography Talent LLC",
+  "ctaBand": {
+    "bookLabel": "Book a Session ↓",
+    "callLabel": null,
+    "kicker": "Los Angeles, CA · Sessions by appointment",
+    "title": [
+      "Ready When",
+      "The *Moment* Is."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Manrope",
+    "display": "Fraunces"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Book a Session",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Your moment, photographed properly."
+  },
+  "gallery": {
+    "eyebrow": "SSNAPSHOTS PHOTOGRAPHY",
+    "images": [
+      {
+        "alt": "A portrait session in progress — the photographer at work in warm studio light (concept imagery in SSnapShots' register)",
+        "src": "generated/ssnapshots-photography-hero.webp"
+      },
+      {
+        "alt": "A golden-hour portrait session under palm trees in Los Angeles (concept imagery)",
+        "src": "generated/ssnapshots-photography-5.jpg"
+      },
+      {
+        "alt": "Photographing arrivals on a red carpet at night (concept imagery)",
+        "src": "generated/ssnapshots-photography-1.jpg"
+      },
+      {
+        "alt": "A model in profile under studio lighting against a gold backdrop (concept imagery)",
+        "src": "generated/ssnapshots-photography-2.jpg"
+      },
+      {
+        "alt": "A cinema camera on a film set in warm light and haze (concept imagery)",
+        "src": "generated/ssnapshots-photography-3.jpg"
+      },
+      {
+        "alt": "Photographing a church celebration in golden window light (concept imagery)",
+        "src": "generated/ssnapshots-photography-6.jpg"
+      }
+    ],
+    "text": "The world SSnapShots shoots in — studio portraits, golden-hour location work, red carpets, film sets and celebrations. These frames are concept imagery in the studio's register; Benji's own portfolio takes this wall the moment she's ready to hang it.",
+    "title": "Selected Work."
+  },
+  "guarantee": null,
+  "headline": "Los Angeles photography — portraits, editorial, events & on-set stills",
+  "hero": {
+    "background": {
+      "desktop": "generated/ssnapshots-photography-hero.webp",
+      "mobile": "generated/ssnapshots-photography-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Los Angeles, CA · Photography by Benji",
+    "headline": [
+      "Portraits With",
+      "*Presence.*"
+    ],
+    "primaryCta": {
+      "label": "Book a Session",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Work",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Owner-photographer — Benji, shooting since",
+        "value": "2013"
+      },
+      {
+        "label": "Based in — Memphis roots, LA home",
+        "value": "LA"
+      },
+      {
+        "label": "Sessions — booked by message",
+        "value": "By Appt."
+      }
+    ],
+    "subheadline": "SSnapShots Photography Talent LLC is Benji's Los Angeles photography studio — **portraits, celebrity & editorial work, events and on-set stills** from an owner-photographer who has been behind the camera since 2013.",
+    "tagline": "Portraits · Editorial · Events · On-Set Stills"
+  },
+  "hours": [
+    {
+      "days": "Sessions",
+      "time": "By appointment — message to book"
+    },
+    {
+      "days": "Booking & Enquiries",
+      "time": "Facebook & Instagram messages"
+    },
+    {
+      "days": "Based in",
+      "time": "Los Angeles, CA — shoots on location"
+    }
+  ],
+  "lead": {
+    "askQuote": "Need a website designer!",
+    "askType": "direct",
+    "askerHandle": "BenjiTheActress (Facebook) · @SSnapShots_Photography_talent (Instagram) · @benjibeenG (TikTok)",
+    "askerName": "Benji (Benji TheActress)",
+    "contactMethod": "Facebook Message (facebook.com/BenjiTheActress) or Instagram DM (@SSnapShots_Photography_talent); no email or phone published",
+    "platform": "Facebook",
+    "postDate": "2026-09-09",
+    "sourcePostUrl": "https://www.facebook.com/BenjiTheActress/posts/pfbid02axp6mMZYgq85H6YvbYdYDkZBoWb7zfC8kcEGHJxwsm8m4VY6kg2jpXToyFUvytGQl",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "SSnapShots Photography Talent LLC logo — aperture mark with 'SSnapShots' serif wordmark and 'Photography Talent LLC' tagline (created for this concept — no real logo exists anywhere reachable)",
+    "src": "generated/ssnapshots-photography-logo.webp",
+    "withName": false
+  },
+  "map": {
+    "query": "Los Angeles, CA"
+  },
+  "model3d": "camera",
+  "model3dTrade": "media/photography — the library's camera point figure, the exact trade match for a photography studio",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Process",
+      "target": "process"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Book a Session",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "How Booking Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Owner behind the camera — you book Benji, you get Benji",
+      "Shooting since 2013 — over a decade of photography",
+      "Los Angeles based — studio and on-location shoots",
+      "Faith & community work welcomed"
+    ],
+    "promisesTitle": "The SSnapShots Standard",
+    "steps": [
+      {
+        "body": "Message SSnapShots on Facebook or Instagram with your date and what you're planning — a portrait session, an event, a set, a celebration.",
+        "icon": "chat",
+        "title": "Start the Conversation"
+      },
+      {
+        "body": "Benji works out the concept, location and looks with you before the day, so the shoot itself is all about the moment.",
+        "icon": "camera",
+        "title": "Plan the Shoot"
+      },
+      {
+        "body": "Your session, shot and finished — portraits, coverage or stills, ready to share, post and print.",
+        "icon": "heart",
+        "title": "Get Your Images"
+      }
+    ],
+    "text": "No online calendar — SSnapShots books the way photographers have always booked: a conversation first. One message starts it.",
+    "title": [
+      "Say the Word.",
+      "She'll *Shoot It.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Studio portraits and headshots with direction from a photographer who has been shooting since 2013.",
+      "icon": "face-smile",
+      "image": "generated/ssnapshots-photography-2.jpg",
+      "name": "Portraits & Headshots",
+      "price": null
+    },
+    {
+      "blurb": "Editorial and celebrity photography for talent, brands and features — shot on location around Los Angeles.",
+      "icon": "star",
+      "image": "generated/ssnapshots-photography-5.jpg",
+      "name": "Celebrity & Editorial Photography",
+      "price": null
+    },
+    {
+      "blurb": "Red carpets, premieres and live events — covered as they happen, from arrivals on.",
+      "icon": "sparkles",
+      "image": "generated/ssnapshots-photography-1.jpg",
+      "name": "Events & Red Carpet Coverage",
+      "price": null
+    },
+    {
+      "blurb": "Portfolio sessions that give actors, models and artists images that work as hard as they do.",
+      "icon": "user-group",
+      "image": "generated/ssnapshots-photography-4.jpg",
+      "name": "Talent Portfolios & Branding",
+      "price": null
+    },
+    {
+      "blurb": "Production stills and behind-the-scenes coverage from someone who knows sets from both sides of the camera.",
+      "icon": "camera",
+      "image": "generated/ssnapshots-photography-3.jpg",
+      "name": "On-Set Stills & Behind the Scenes",
+      "price": null
+    },
+    {
+      "blurb": "Churches, ministries and community events photographed with care — rooted in Benji's own faith-based work.",
+      "icon": "heart",
+      "image": "generated/ssnapshots-photography-6.jpg",
+      "name": "Faith & Community Stories",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services",
+    "featuredLabel": "Book a Session →",
+    "text": "One photographer, one standard: images that carry the moment. Every booking starts with a conversation about the story you want told — message on Facebook or Instagram to start it.",
+    "title": "Photography Services."
+  },
+  "slug": "ssnapshots-photography",
+  "social": {
+    "facebook": "https://www.facebook.com/BenjiTheActress",
+    "instagram": "https://www.instagram.com/SSnapShots_Photography_talent",
+    "tiktok": "https://www.tiktok.com/@benjibeenG"
+  },
+  "theme": {
+    "dark": "#171009",
+    "primary": "#9C7C2E"
+  },
+  "town": "Los Angeles, CA",
+  "trade": "Photography — portraits & headshots, celebrity & editorial, events & red carpet, talent portfolios, on-set stills, faith & community",
+  "vibe": "editorial"
+}
