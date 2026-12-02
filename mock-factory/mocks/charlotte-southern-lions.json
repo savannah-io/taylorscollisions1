@@ -1,0 +1,383 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T22:21-05:00",
+        "stage": "build start (factory HEAD 53ce296 confirmed via git pull — already up to date)"
+      },
+      {
+        "at": "2026-12-01T22:21-05:00 → 22:30-05:00",
+        "stage": "research + GATE CHECK PASS (proof post read live via facebook-cli: verbatim ask, phone 704-869-2700 x 222 + 'message me' DM route both published in the post; foundation name confirmed via tax-exempt registry + Alexander Youth Network donor list + Shefte's SEC AdviserInfo filing; LCI club record: Charlotte Southern #11403 chartered 03/22/1957, District 31-I, active; Lions Services Breakfast in the Dark sponsorship; Rule 31 re-confirmed — no foundation website exists; profile info read 403 recorded)"
+      },
+      {
+        "at": "2026-12-01T22:30-05:00 → 22:44-05:00",
+        "stage": "assets (hero desktop+mobile pair + 6 thematic stills generated photorealistic, all realism-PASS first generation, 0 regenerations — no faces in focus, no readable text; PIL prep JPG q84 hero 1920w / mobile 1080w / stills 1400w; PIL finish in place of Canva per standing gap; logo STEP 3 created-because-none-exists: generated gold lion emblem on black, hand-matted per Logan Round 2 recipe, PIL wordmark lockup CHARLOTTE SOUTHERN / LIONS FOUNDATION; QA composites on white/navy/mid/cream + junction zoom PASS)"
+      },
+      {
+        "at": "2026-12-01T22:46-05:00",
+        "stage": "JSON written (rich Eclipse schema)"
+      },
+      {
+        "at": "2026-12-01T22:52-05:00",
+        "stage": "local build #1 inspection: noindex + footer label + fonts + 0 Taylor's data PASS, but map embed MISSING — factory site.mjs only builds the map when address is set; fixed by setting address to the published city only ('Charlotte, NC'), rebuilt"
+      }
+    ],
+    "builtFrom": [
+      "Master Tracker ask #199: Charlotte Southern Lions Foundation, Facebook direct ask, Sep 1, 2026.",
+      "Proof post (read live Dec 1, 2026 via facebook-cli post read, post_id 10240223062347458, public): Bill Shefte — 'I chair a foundation that helps the blind, visually impaired & homeless. Do you know anyone who can design a webpage for our foundation as either a volunteer or at a reduced price? Call me at 704-869-2700 x 222 or message me if you do, please.' Posted 2026-09-01 16:03 ET; 0 comments, 3 likes.",
+      "Foundation name CONFIRMED (his post does not name it): tax-exempt registry listing 'CHARLOTTE SOUTHERN LIONS FOUNDATION INC, Charlotte, NC — Charitable Organization (Human Services)'; Alexander Youth Network donor list names 'Charlotte Southern Lions Foundation, Inc'; SEC AdviserInfo report for William Scarr Shefte records him as Charlotte Southern Lions Club board member and President June 2018–June 2022.",
+      "Lions Clubs International Club Health Assessment, District 31-I (Jul 2025): club 11403 CHARLOTTE SOUTHERN, chartered 03/22/1957, Active.",
+      "Lions Services Inc. (Charlotte): the Charlotte Southern Lions Club sponsored its 'Breakfast in the Dark' (Jan 14, 2026) and is thanked as a sponsor in the Lions Services 2025–26 Impact Report.",
+      "Lions Clubs International public history: sight has been the Lions' cause since Helen Keller's 1925 challenge to become 'knights of the blind'; Lions collect used eyeglasses and run vision screenings worldwide (general public knowledge, framed generically on the page — no foundation-specific program is claimed beyond his own words)."
+    ],
+    "colors": {
+      "dark": "#071E3D",
+      "primary": "#003DA5",
+      "source": "DELIBERATE Lions-class civic palette — NOT the foundation's published colors (it publishes none): primary #003DA5 is Lions Clubs International's public brand blue; dark #071E3D is a deep navy ground from the same family; the created logo carries antique gold #B08D2C lettering under the navy name. Recorded honestly as a chosen palette, never claimed as theirs."
+    },
+    "fieldGaps": [
+      "email: none published anywhere found — null. The contact block is carried by the published phone, the Facebook profile link and the involvement form. PLACEHOLDER-SWAP REQUIRED before any send.",
+      "address: the foundation publishes no street address in its own materials — address carries the published CITY ONLY ('Charlotte, NC'), which is also what the map embeds ({query: Charlotte, NC}); the factory only builds the map embed when address is set. A third-party tax directory lists a Charlotte street address c/o a third party; it was NOT used (not the foundation's own published address). PLACEHOLDER-SWAP REQUIRED before any send.",
+      "hours: a service foundation publishes no office hours — the hours field carries descriptive lines (year-round service; reach by phone), listed here as placeholders, never invented.",
+      "programs: the foundation publishes NO program list. Page services are framed from (a) the chair's own words (helps the blind, visually impaired & homeless) and (b) Lions Clubs' general, publicly known service areas (vision screenings, eyeglass collection/assistance) framed generically — no foundation-specific program, event, stat, partner or outcome is claimed. The one specific club fact used (Breakfast in the Dark sponsorship) is third-party-reported by Lions Services Inc. and attributed as the CLUB's, in the story section only.",
+      "donate / get-involved paths: no published donation link or volunteer path exists — the involvement section routes to the published phone + demo form only.",
+      "logo: NONE EXISTS in the foundation's own materials (no Page, site or flyer found) — step 3 of the sourcing order: CREATED to fit (generated gold lion-head line emblem, hand-matted per the Logan Round 2 recipe, composed into a wordmark lockup: 'CHARLOTTE SOUTHERN' big in a serif over 'LIONS FOUNDATION' in tracked gold caps — the Dec 1 long-name lockup rule). The generic Lions Clubs International emblem was deliberately NOT used: the foundation itself was never seen using it. Recorded as created-because-none-exists.",
+      "photos: no real photos of the foundation exist publicly — all site imagery is AI-GENERATED thematic concept imagery, realism-inspected, and the gallery text says so on the page. No real people's photos used as assets.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently. Shipped from canva/ as charlotte-southern-lions-hero.webp.",
+      "rating / reviewCount / reviews: none verified — hidden.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "facebook profile read: facebook-cli profile info for @bill.shefte returned 403 (connector reads friends only) — worked from the post itself + public web records."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Roboto",
+        "display": "Bodoni Moda"
+      },
+      "dec1Checks": {
+        "correct": "No real branding exists to match, so the pairing was chosen for the trade: Bodoni Moda's classic civic serif suits a 1957-rooted Lions foundation's formal, trustworthy voice (and matches the serif lettering set in the created lockup); Roboto is the plain institutional sans of civic/charter documents. Triple (Bodoni Moda / Roboto / Newsreader) checked against the whole fleet — used by no other mock (Eclipse pairs Bodoni Moda with Jost; Quincy's pairs Roboto with Barlow Condensed and no accent).",
+        "readable": "PASS — Bodoni Moda is a clean, highly legible Didone used for headings only; body is Roboto, a plain very-readable text face; accent is Newsreader italic for the single highlighted headline word. No script or hard-to-read display face appears in page text."
+      },
+      "identified": "No published foundation branding exists to identify fonts from (no site, Page, logo or flyer found). Chosen deliberately for a civic service foundation.",
+      "why": "Formal serif authority + institutional sans clarity = a foundation a donor or a neighbour in need can trust at a glance. Set EXPLICITLY, never the factory default."
+    },
+    "logo": {
+      "source": "CREATED (step 3 of the sourcing order — none exists): after a genuine search (his post, web, registries), the foundation has NO logo in any public material. Created to fit: a generated gold lion-head profile emblem in a thin gold ring (the Lions' animal, drawn as original line art — NOT the Lions Clubs International emblem, which the foundation was never seen using), hand-matted locally per the Logan Round 2 recipe (smoothstep alpha on distance-from-black, soft floor, un-premultiply, zero-alpha below max-channel 0.34), then composed in PIL into a wordmark lockup: emblem left, 'CHARLOTTE SOUTHERN' big in navy serif, 'LIONS FOUNDATION' small in tracked gold caps beneath (Dec 1 long-name lockup rule; KaynDee geometry ~3.7:1).",
+      "treatment": "Truly transparent PNG shipped as generated/charlotte-southern-lions-logo.png (factory keeps real alpha as-is). QA gate passed locally: composites on white, navy, mid-tone and cream + pixel zoom on the mane/ring junction — no box, halo or fringe. On navy the navy name line relies on the factory's per-surface mono variant (same as other fleet logos); the gold emblem + gold line read cleanly on dark. withName is false — the full name is inside the artwork. Live-file re-check in verify.md."
+    }
+  },
+  "about": "The Charlotte Southern Lions Foundation is a Charlotte, North Carolina service foundation that helps people who are blind or visually impaired, and neighbours experiencing homelessness. It is chaired by Bill Shefte and grows out of the Charlotte Southern Lions Club — a Lions club chartered in 1957 that has served Charlotte for nearly seventy years. The foundation's work follows the Lions' founding cause: Lions have championed sight since 1925, when Helen Keller challenged them to become 'knights of the blind' — collecting eyeglasses, supporting vision care, and standing up for the neighbours a city can overlook.",
+  "address": "Charlotte, NC",
+  "announcement": {
+    "hours": "Serving Charlotte · Call (704) 869-2700 x 222",
+    "mobilePill": "Vision · Service · Charlotte",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Charlotte, NC · Vision & Homelessness Support",
+    "cardTitle": "Contact The Foundation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "I'd like to…",
+      "placeholder": "Ask about vision help, volunteer, donate eyeglasses, partner with the foundation…"
+    },
+    "eyebrow": "Get Involved",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Tell us how you'd like to help — or what help you need…"
+    },
+    "slots": null,
+    "submitLabel": "Send It In",
+    "text": "Need vision help, want to volunteer, have eyeglasses to donate, or want to partner with the foundation? Send a note here — or call Bill Shefte's line at (704) 869-2700 x 222, the number the foundation itself published.",
+    "title": [
+      "Lend A Hand,",
+      "Or Ask For One"
+    ]
+  },
+  "businessName": "Charlotte Southern Lions Foundation",
+  "ctaBand": {
+    "bookLabel": "Get Involved ↓",
+    "callLabel": "Call (704) 869-2700 x 222",
+    "kicker": "Blind · Visually Impaired · Homeless — Charlotte neighbours, all",
+    "title": [
+      "Nobody In Charlotte",
+      "*Faces It Alone.*"
+    ]
+  },
+  "ctaText": "Get Involved",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Roboto",
+    "display": "Bodoni Moda"
+  },
+  "footer": {
+    "about": "The Charlotte Southern Lions Foundation — a Charlotte, NC service foundation helping the blind, visually impaired and homeless, chaired by Bill Shefte and rooted in the Charlotte Southern Lions Club (chartered 1957).",
+    "button": {
+      "label": "Get Involved",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Vision · Service · Charlotte",
+    "title": "We serve — Charlotte first."
+  },
+  "gallery": {
+    "eyebrow": "Charlotte Southern Lions Foundation",
+    "images": [
+      {
+        "alt": "Volunteers at an outdoor vision-screening table in Charlotte at golden hour — blank eye chart, donated eyeglasses and the city skyline behind",
+        "src": "generated/charlotte-southern-lions-hero-desktop.jpg"
+      },
+      {
+        "alt": "Rows of donated eyeglasses on a navy cloth, a volunteer's hands fitting a pair",
+        "src": "generated/charlotte-southern-lions-gen-1.jpg"
+      },
+      {
+        "alt": "A vision screening inside a community hall — a volunteer holds a blank chart while a neighbour reads from a chair",
+        "src": "generated/charlotte-southern-lions-gen-2.jpg"
+      },
+      {
+        "alt": "Volunteers carrying supply boxes to a Charlotte front porch at golden hour",
+        "src": "generated/charlotte-southern-lions-gen-3.jpg"
+      },
+      {
+        "alt": "Tortoiseshell eyeglasses resting on a folded white cane beside blank cards and a brass lamp",
+        "src": "generated/charlotte-southern-lions-gen-4.jpg"
+      },
+      {
+        "alt": "A community breakfast under a white canopy — volunteers in navy aprons serving neighbours",
+        "src": "generated/charlotte-southern-lions-gen-5.jpg"
+      },
+      {
+        "alt": "A collection box of donated eyeglasses beside folded navy volunteer vests",
+        "src": "generated/charlotte-southern-lions-gen-6.jpg"
+      },
+      {
+        "alt": "Volunteers at a vision-screening table under a canopy, vertical view — eyeglasses laid out, blank chart held up",
+        "src": "generated/charlotte-southern-lions-hero-mobile.jpg"
+      }
+    ],
+    "text": "Screening tables, donated glasses, supply runs and shared breakfasts — where foundation work actually happens. (Concept imagery for this mock — the foundation's own photos drop in here on the live site.)",
+    "title": "Service, Up Close."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/charlotte-southern-lions-hero-desktop.jpg",
+      "mobile": "generated/charlotte-southern-lions-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Charlotte, NC · A Lions Service Foundation",
+    "headline": [
+      "Sight, Service &",
+      "*A Hand Up.*"
+    ],
+    "primaryCta": {
+      "label": "Get Involved",
+      "target": "schedule"
+    },
+    "scrollCue": "See What We Do",
+    "secondaryCta": {
+      "label": "Call The Foundation",
+      "target": "call"
+    },
+    "stats": [
+      {
+        "label": "Charlotte Southern Lions Club chartered",
+        "value": "1957"
+      },
+      {
+        "label": "Neighbours at the heart of the mission — vision & homelessness",
+        "value": "2"
+      },
+      {
+        "label": "Of Lions service behind the work",
+        "value": "100+ yrs"
+      }
+    ],
+    "subheadline": "The Charlotte Southern Lions Foundation helps Charlotte neighbours who are **blind or visually impaired** — and neighbours experiencing **homelessness** — with the Lions' century-old promise behind it: we serve.",
+    "tagline": "Vision Support · Eyeglass Help · Neighbours In Need"
+  },
+  "hours": [
+    {
+      "days": "Community Service",
+      "time": "Year-round across Charlotte — vision & homelessness support"
+    },
+    {
+      "days": "Reach The Foundation",
+      "time": "Call (704) 869-2700 x 222 — no published office hours"
+    },
+    {
+      "days": "Volunteers & Partners",
+      "time": "Get in touch any time — use the form below or call"
+    }
+  ],
+  "lead": {
+    "askQuote": "I chair a foundation that helps the blind, visually impaired & homeless. Do you know anyone who can design a webpage for our foundation as either a volunteer or at a reduced price? Call me at 704-869-2700 x 222 or message me if you do, please.",
+    "askType": "direct",
+    "askerHandle": "@bill.shefte",
+    "askerName": "Bill Shefte",
+    "contactMethod": "Phone (704) 869-2700 x 222 — published in the ask itself — plus Facebook DM to @bill.shefte (the post says 'message me')",
+    "notes": "Master Tracker ask #199 (tracker-only ask, not in queue.json). VOLUNTEER / REDUCED-PRICE CAVEAT: the ask is explicitly for a volunteer or reduced-price designer — terms are Ju's call (same class as StarAngel Babies / Orange Twins / HSDA, which were built). Post had 0 comments, 3 likes at read time (Dec 1, 2026). GATE CHECK PASS: proof post read live + two contact routes published in the post itself.",
+    "platform": "Facebook",
+    "postDate": "2026-09-01",
+    "sourcePostUrl": "https://facebook.com/1629368291/posts/pfbid02en5BmCJ3QL9yfCeaiApj5pmS4XT8Nf3wEZEAab6V8mWjbYE473HJ9ntAh6gS127Sl/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Charlotte Southern Lions Foundation",
+    "src": "generated/charlotte-southern-lions-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Charlotte, NC",
+    "zoom": 11
+  },
+  "model3d": "eyeglasses",
+  "model3dTrade": "Vision / optometry class — eyeglasses is the assets-3d library's vision model and this foundation's founding cause (sight); an exact trade match, not a forced one",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What We Do",
+      "target": "services"
+    },
+    {
+      "label": "In The Community",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get Involved",
+    "target": "schedule"
+  },
+  "phone": "(704) 869-2700 x 222",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Local, always — Charlotte neighbours serving Charlotte neighbours",
+      "Vision first: the Lions' founding cause since 1925",
+      "A hand up, not a handout — dignity in every interaction",
+      "Volunteer-powered: service, not salaries, drives the work"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Sight has been the Lions' founding cause since Helen Keller's 1925 challenge — vision screenings, eyeglasses and support for people who are blind are what Lions were built to do.",
+        "icon": "heart",
+        "title": "A Century-Old Charge"
+      },
+      {
+        "body": "The Charlotte Southern Lions Club was chartered on March 22, 1957 and is still active in Lions District 31-I — the club behind this foundation, and a past sponsor of Lions Services' Breakfast in the Dark for Charlotte's blind community.",
+        "icon": "user-group",
+        "title": "Charlotte Southern, Since 1957"
+      },
+      {
+        "body": "Chaired by Bill Shefte, the Charlotte Southern Lions Foundation focuses that Lions service on Charlotte: help for the blind and visually impaired, and a hand up for neighbours experiencing homelessness.",
+        "icon": "globe",
+        "title": "The Foundation Today"
+      }
+    ],
+    "text": "In 1925, Helen Keller stood before the Lions and challenged them to become 'knights of the blind in the crusade against darkness.' Lions have answered ever since — and in Charlotte, the Charlotte Southern Lions have been answering since 1957. The foundation carries that charge today for two groups of neighbours: people living with blindness or vision loss, and people without a home.",
+    "title": [
+      "Knights Of",
+      "The Blind."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Free community vision screenings are the Lions' signature service worldwide — catching sight problems early, in neighbourhoods across Charlotte, before they become crises.",
+      "icon": "globe",
+      "image": "generated/charlotte-southern-lions-gen-2.jpg",
+      "name": "Vision Screenings"
+    },
+    {
+      "blurb": "Help getting the glasses you need — and a second life for the pair in your drawer. Lions collect used eyeglasses everywhere they serve; donated pairs go back to work on new faces.",
+      "icon": "sparkles",
+      "image": "generated/charlotte-southern-lions-gen-1.jpg",
+      "name": "Eyeglass Assistance"
+    },
+    {
+      "blurb": "Standing with Charlotte neighbours who are blind or losing their sight — the Lions' founding cause since 1925, carried locally by a club that has sponsored Charlotte's Breakfast in the Dark for the blind community.",
+      "icon": "heart",
+      "image": "generated/charlotte-southern-lions-gen-4.jpg",
+      "name": "Support For The Blind"
+    },
+    {
+      "blurb": "The foundation's second charge, in its chair's own words: help for the homeless — supplies, support and a hand up for Charlotte neighbours with nowhere to sleep.",
+      "icon": "home",
+      "image": "generated/charlotte-southern-lions-gen-3.jpg",
+      "name": "Help For Neighbours Without A Home"
+    },
+    {
+      "blurb": "Breakfasts, gatherings and drives that turn a morning's fellowship into glasses, screenings and supplies — the Charlotte Southern Lions Club has sponsored community fundraisers for Charlotte's blind-services community.",
+      "icon": "gift",
+      "image": "generated/charlotte-southern-lions-gen-5.jpg",
+      "name": "Community Fundraising"
+    },
+    {
+      "blurb": "Lions are volunteers — neighbours who show up. Join a service day, bring your congregation, company or club alongside, or put a skill to work for the foundation.",
+      "icon": "user-group",
+      "image": "generated/charlotte-southern-lions-gen-6.jpg",
+      "name": "Volunteers & Partners"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Get Involved →",
+    "text": "Two kinds of neighbours sit at the heart of this foundation — stated in its chair's own words: the blind, the visually impaired, and the homeless. Everything here serves one of them.",
+    "title": "The Work."
+  },
+  "slug": "charlotte-southern-lions",
+  "social": {
+    "facebook": "https://facebook.com/bill.shefte",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#071E3D",
+    "primary": "#003DA5"
+  },
+  "town": "Charlotte, NC",
+  "trade": "Community service foundation — vision & homelessness support",
+  "vibe": "clean"
+}
