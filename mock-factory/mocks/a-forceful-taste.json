@@ -1,1 +1,357 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T15:44-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 5)"},{"at":"2026-12-02T15:44-05:00 → 15:52-05:00","stage":"research + WEBSITE GATE (his Wix site opened Dec 2, 2026: live but outdated — 'My Site' title, Feb 2021 photo, no menu/prices/ordering, street address contradicts his current flyers per the Dec 1 sheet verification → NOT a complete modern site, gate passes; Google/Meta listing 'A Forceful Taste On Main' read via places — locality only, no street address/phone/hours/rating; menu + hours taken from his own Wix site and his own Food Truck Army listing; real logo pulled from his Wix media)"},{"at":"2026-12-02T15:52-05:00 → 16:05-05:00","stage":"assets (logo = his REAL logo, step 1 FIND from his Wix site media, hand-matted locally by border flood-fill white key so the mascot's enclosed whites survive, QA composites on white/dark/mid/cream PASS, spelling exact; hero pair + 8 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T16:06-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Righteous/Nunito/Fraunces)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: Local Prospects sheet row 5 is the trigger (no ask post). Prospect facts verified Dec 1, 2026 on the sheet and re-verified at build time Dec 2, 2026.","Verified facts: A Forceful Taste — soul food truck & restaurant, Statesboro, GA; owner Vernon/Vernard Littles; phone 912-531-8657 (sheet); Google/Meta listing 'A Forceful Taste On Main' (Food Truck, Statesboro GA, coords 32.435231, -81.785052, no street address published). Menu from his own Wix site ('breakfasts, rib, chicken, boston butt, ham and more!') and his own Food Truck Army listing (signature dish Grilled Ribs and Chicken; BBQ ribs and chicken, corn on the cob, green beans, rib sandwiches, chicken sandwiches, hamburgers & hot dogs). Hours from his own Wix site: Mon–Fri 7–10 AM + 11 AM–4 PM, Sat–Sun 11 AM–4 PM. NO prices published anywhere → none used.","Logo: step 1 FIND — his real logo artwork from his own Wix site media (chef mascot, spoon + spatula, red bow tie, 'A FORCEFUL TASTE' in bold blue block letters). Hand-matted locally (border-connected flood-fill white key + soft edge); QA composites on white, site dark, mid-grey and cream PASS — no box, halo or fringe; spelling verified A F-O-R-C-E-F-U-L T-A-S-T-E. Palette sampled from the artwork: blue #2D71B7 (107,899 px dominant), bow-tie red #EB3223."],"colors":{"dark":"#10222F","primary":"#2D71B7","source":"His own logo: bold blue block lettering #2D71B7 (sampled dominant colour of the real artwork) on white, with the mascot's red bow tie #EB3223 as the accent carried in the artwork itself. Dark is the blue's deep shade for grounds."},"fieldGaps":["address CONFLICT: his outdated Wix site says 140 West Main Street, Statesboro, GA 30458, but the Dec 1, 2026 sheet verification records that address contradicts his own current flyers; his Google listing publishes locality only. The mock therefore shows 'Statesboro, GA' and maps the business listing itself ('A Forceful Taste On Main, Statesboro, GA') — no street address is printed. PLACEHOLDER-SWAP REQUIRED before any send: confirm the current street address / truck spot.","hours: taken from his own (outdated) Wix site — the only hours he publishes anywhere (Google listing carries none). Mon–Fri 7–10 AM breakfast + 11 AM–4 PM; Sat–Sun 11 AM–4 PM. Confirm current hours before any send.","email: no public business email found — null. Contact block is carried by the real phone, the Facebook profile link and the booking form.","rating / reviewCount / reviews: his Google listing shows no rating — null/empty; no reviews section content, nothing invented.","photos: his only pullable own images are the logo (used) and a Feb 2021 Wix photo of a person eating (personal photo — rejected per pipeline rule, never a mock asset). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in his real food photos on the live site.","prices: NO menu prices are published on any of his materials — services carry no prices; none invented.","instagram: his Wix page links an Instagram account but the handle could not be captured from the fetched page — null rather than guessed.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.","hero render-size check MEASURED from the finished files: desktop hero (1920×1280) — the food-truck counter and its ribs/chicken/skillets fill the right ~55% of width × ~90% of height, large under the dimmed gradient's open side, clean soft-focus left third for the headline; mobile hero (1080×1350) — the platter (ribs, grilled chicken, corn, green beans) fills ~95% of width × ~75% of height, unmistakable. Full image audit: hero pair NEW; gen-1 ribs on the smoker KEPT; gen-2 grilled chicken plate KEPT; gen-3 breakfast plate KEPT; gen-4 Boston butt + sliced ham KEPT; gen-5 rib & chicken sandwiches KEPT; gen-6 sides (corn, green beans, mac) KEPT; gen-7 unbranded truck window KEPT (no lettering anywhere); gen-8 Sunday spread KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery)."],"fonts":{"chosen":{"accent":"Fraunces","body":"Nunito","display":"Righteous"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — verified against his actual branding (real logo lettering: heavy, rounded-corner block slab caps; Righteous is the library's closest heavy rounded display match, and the logo image itself carries the exact lettering in the nav). (b) READABLE — Righteous headings + Nunito body are clean, highly legible faces; no script/display face in page text (the mascot lettering lives only inside the logo artwork, which the rule allows). BOTH CHECKS PASS.","identified":"His real logo lettering: extra-bold block slab caps in blue ('A FORCEFUL TASTE'), rounded corners, diner-sign energy. No other published brand typography exists (his only site is the outdated Wix one-pager in default Wix type).","why":"Righteous matches the heavy rounded block of his logo lettering while staying fully legible; Nunito is a warm rounded body face that fits a family soul-food truck; Fraunces italic carries the one accent word. Set EXPLICITLY in the top-level fonts field (the Dec 2 lesson — fonts in _meta prose alone ship the Anton fallback). Distinct across the fleet: Tasties (Archivo Black/DM Sans), Wet Whipz (Barlow Condensed/Archivo), Logan (Fraunces/Lato)."}},"about":"A Forceful Taste is Vernon Littles' soul food truck and restaurant in Statesboro, Georgia — the spot his own site sums up as 'soul food that sells breakfasts, rib, chicken, boston butt, ham and more.' Off the grill: BBQ ribs and chicken (the signature), rib and chicken sandwiches, burgers and hot dogs, with corn on the cob and green beans on the side. Weekday breakfasts from 7 AM, lunch plates through the afternoon — on Main and around town.","address":"Statesboro, GA 30458","announcement":{"hours":"Mon–Fri 7–10 AM & 11 AM–4 PM · Sat–Sun 11 AM–4 PM · Statesboro, GA","mobilePill":"Statesboro, GA","showAddress":true},"booking":{"cardSubtitle":"Statesboro, GA · (912) 531-8657","cardTitle":"Order Ahead","closedDays":[],"closedNote":null,"extraField":{"label":"What are you craving?","placeholder":"Ribs, chicken, a sandwich, breakfast…"},"eyebrow":"Order Ahead","footnote":null,"notesField":{"label":"Anything else?","placeholder":"Pickup time, truck booking, a big order…"},"slots":null,"submitLabel":"Send This Request","text":"Call ahead or send a request — breakfast from 7, lunch plates till 4.","title":["Order","Ahead"]},"businessName":"A Forceful Taste","ctaBand":{"bookLabel":"Order Ahead ↓","callLabel":null,"kicker":"Truck & Restaurant · Statesboro","title":["Come Treat Yourself","To *Soul Food.*"]},"ctaText":"Order Ahead","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Fraunces","body":"Nunito","display":"Righteous"},"footer":{"about":"Soul food truck & restaurant — breakfast, BBQ ribs, grilled chicken, Boston butt, ham and sandwiches. Statesboro, GA. Call (912) 531-8657.","button":{"label":"Order Ahead","target":"schedule"},"extraLink":null,"kicker":"Hungry?","title":"Come treat yourself."},"gallery":{"eyebrow":"A Forceful Taste — Soul Food Truck & Restaurant","images":[{"alt":"The truck window at golden hour, steam trays of BBQ under the string lights — A Forceful Taste concept imagery","src":"generated/a-forceful-taste-gen-7.jpg"},{"alt":"Sunday spread — ribs, sliced ham, green beans, corn on the cob and skillet cornbread","src":"generated/a-forceful-taste-gen-8.jpg"},{"alt":"A full rack of ribs on the smoker, bark dark and sauce glossy","src":"generated/a-forceful-taste-gen-1.jpg"},{"alt":"The sides — buttered corn on the cob, green beans with smoked meat, baked mac and cheese","src":"generated/a-forceful-taste-gen-6.jpg"},{"alt":"Boston butt pulled apart, sliced smoked ham beside it","src":"generated/a-forceful-taste-gen-4.jpg"},{"alt":"Ribs and grilled chicken stacked over the truck counter, skillets of sides steaming","src":"generated/a-forceful-taste-hero.jpg"}],"text":"Ribs off the smoker, chicken off the grill, sides in cast iron — the A Forceful Taste lineup. (Concept imagery for this mock — the truck's own food photos drop in here on the live site.)","title":"Off The Grill."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/a-forceful-taste-hero.jpg","mobile":"generated/a-forceful-taste-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Soul Food Truck & Restaurant","headline":["Soul Food With","*Force.*"],"primaryCta":{"label":"Order Ahead","target":"schedule"},"scrollCue":"See The Menu","secondaryCta":{"label":"See The Food","target":"gallery"},"stats":[{"label":"Weekday breakfast service starts","value":"7 AM"},{"label":"Truck & restaurant — Statesboro, GA","value":"On Main"},{"label":"Ribs · Chicken · Butt · Ham","value":"Off The Grill"}],"subheadline":"A Forceful Taste is Statesboro's soul food truck and restaurant — breakfasts in the morning, then BBQ ribs, grilled chicken, Boston butt, ham and sandwiches till 4. Call (912) 531-8657.","tagline":"Breakfast · BBQ Ribs · Grilled Chicken · Boston Butt · Ham · Sandwiches"},"hours":[{"days":"Monday – Friday","time":"Breakfast 7:00 – 10:00 AM · Lunch 11:00 AM – 4:00 PM"},{"days":"Saturday – Sunday","time":"11:00 AM – 4:00 PM"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":"facebook.com/vernon.littles.98","askerName":"Vernon Littles","contactMethod":"Phone (912) 531-8657 · Facebook profile message — facebook.com/vernon.littles.98 (owner's personal profile; no business Page)","platform":"Local Prospects sheet (Google)","postDate":null,"sourcePostUrl":"https://www.facebook.com/vernon.littles.98/posts/pfbid02qGPCS2NtmrWtjMXGy246bnyCoD5gjdpL84YjM2ry1KouHrY1JshsXkddP9NLAjw6l","tier":null},"logo":{"alt":"A Forceful Taste — Soul Food Truck & Restaurant","src":"generated/a-forceful-taste-logo.png"},"map":{"query":"A Forceful Taste On Main, Statesboro, GA","zoom":15},"model3d":"bbq-grill","model3dTrade":"soul food / BBQ truck — grill (signature: grilled ribs and chicken)","nav":[{"label":"Home","target":"top"},{"label":"Menu","target":"services"},{"label":"The Food","target":"gallery"},{"label":"The Truck","target":"process"}],"navCta":{"label":"Order Ahead","target":"schedule"},"phone":"(912) 531-8657","process":{"eyebrow":"The Truck","numbers":[],"numbersTitle":null,"promises":["Breakfast from 7 AM on weekdays — eggs, grits and biscuits before work","The signature off the grill: BBQ ribs and grilled chicken","Plates, sandwiches, burgers and hot dogs — something for everybody","A real Statesboro truck — call (912) 531-8657 for today's spot"],"promisesTitle":"What you can expect","steps":[{"body":"The truck works Statesboro — on Main and around town. Call (912) 531-8657 or check the Facebook page for where it's set up today.","icon":"map-pin","title":"Find The Truck"},{"body":"Breakfast in the morning, then the grill takes over: ribs, chicken, Boston butt and ham, with corn on the cob and green beans on the side.","icon":"fire","title":"Order At The Window"},{"body":"Plates and sandwiches come off the counter hot — ribs with the bark still crackling, chicken straight off the grill. That's the forceful part.","icon":"face-smile","title":"Eat It Hot"}],"text":"A Forceful Taste runs as a food truck and a restaurant on Main in Statesboro — Vernon Littles cooking the food he describes in one line: breakfasts, rib, chicken, Boston butt, ham and more. Mornings start at 7 with breakfast; by 11 the smoker and grill are doing the talking.","title":["Truck Outside.","Soul Inside."]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The signature, in his own listing's words: grilled ribs and chicken — bark, char and sauce, straight off the smoker and grill.","icon":"fire","image":"generated/a-forceful-taste-gen-1.jpg","name":"Grilled Ribs & Chicken"},{"blurb":"The full plate — ribs, chicken, Boston butt or ham with the sides that make it soul food: corn on the cob, green beans and more.","icon":"heart","image":"generated/a-forceful-taste-gen-2.jpg","name":"Soul Food Plates"},{"blurb":"Breakfasts, Monday to Friday from 7 to 10 AM — the early shift before the grill fires up for lunch.","icon":"sun","image":"generated/a-forceful-taste-gen-3.jpg","name":"Breakfast"},{"blurb":"Smoked Boston butt pulled tender and ham off the bone — two of the staples his own menu names outright.","icon":"star","image":"generated/a-forceful-taste-gen-4.jpg","name":"Boston Butt & Ham"},{"blurb":"Rib sandwiches and chicken sandwiches — the grill's greatest hits on a bun, built for the road.","icon":"shopping-bag","image":"generated/a-forceful-taste-gen-5.jpg","name":"Rib & Chicken Sandwiches"},{"blurb":"Burgers and hot dogs (his menu's 'HB & HD') plus the truck itself, working Statesboro — call (912) 531-8657 for today's spot.","icon":"truck","image":"generated/a-forceful-taste-gen-7.jpg","name":"Burgers, Dogs & The Truck"}],"servicesSection":{"button":null,"eyebrow":"The Menu","featuredLabel":"Call It In →","text":"Straight from his own menu — breakfasts, rib, chicken, Boston butt, ham and more.","title":"What He's Cooking."},"slug":"a-forceful-taste","social":{"facebook":"https://www.facebook.com/vernon.littles.98","instagram":null},"theme":{"dark":"#10222F","primary":"#2D71B7"},"town":"Statesboro, GA","trade":"Soul food truck & restaurant","vibe":"bold"}
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-02T15:44-05:00",
+    "stage": "build start (Step 2 local prospect — Local Prospects sheet row 5)"
+   },
+   {
+    "at": "2026-12-02T15:44-05:00 → 15:52-05:00",
+    "stage": "research + WEBSITE GATE (his Wix site opened Dec 2, 2026: live but outdated — 'My Site' title, Feb 2021 photo, no menu/prices/ordering, street address contradicts his current flyers per the Dec 1 sheet verification → NOT a complete modern site, gate passes; Google/Meta listing 'A Forceful Taste On Main' read via places — locality only, no street address/phone/hours/rating; menu + hours taken from his own Wix site and his own Food Truck Army listing; real logo pulled from his Wix media)"
+   },
+   {
+    "at": "2026-12-02T15:52-05:00 → 16:05-05:00",
+    "stage": "assets (logo = his REAL logo, step 1 FIND from his Wix site media, hand-matted locally by border flood-fill white key so the mascot's enclosed whites survive, QA composites on white/dark/mid/cream PASS, spelling exact; hero pair + 8 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+   },
+   {
+    "at": "2026-12-02T16:06-05:00",
+    "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Righteous/Nunito/Fraunces)"
+   },
+   {
+    "at": "2026-12-02T16:14-05:00 → 16:32-05:00",
+    "stage": "publish + LIVE VERIFY PASS (commit a369ffe; factory report at a369ffe: a-forceful-taste status live, 0 errors, 1 warning = the model3d keyword heuristic only, same class as approved mocks, reasoning in model3dTrade. Live page first-hand: HTTP 200, 113,539 bytes in 0.54s; exact footer label + noindex in LIVE markup; fonts Righteous (12 refs) / Nunito (28) / Fraunces (8) render on the live page with ZERO Anton refs — the Dec 2 top-level-fonts lesson check passes; real Google Map embed (query 'A Forceful Taste On Main, Statesboro, GA', z15); structured hours in announcement bar + booking card + footer Hours card; tel:+19125318657 live; zero Taylor's strings; all 14 referenced assets HTTP 200, total ≈1.49 MB with gallery lazy-loaded; LIVE logo.webp composited on site dark + cream at nav size — clean, spelling exact, no box/halo/fringe. Local build also completed and matched (113,539-byte HTML, same checks). Recorded in dataset LOCAL PROSPECTS section + Space tier P + prospect checkpoint.)"
+   }
+  ],
+  "builtFrom": [
+   "Step 2 of Ju's Dec 2, 2026 mock work order: Local Prospects sheet row 5 is the trigger (no ask post). Prospect facts verified Dec 1, 2026 on the sheet and re-verified at build time Dec 2, 2026.",
+   "Verified facts: A Forceful Taste — soul food truck & restaurant, Statesboro, GA; owner Vernon/Vernard Littles; phone 912-531-8657 (sheet); Google/Meta listing 'A Forceful Taste On Main' (Food Truck, Statesboro GA, coords 32.435231, -81.785052, no street address published). Menu from his own Wix site ('breakfasts, rib, chicken, boston butt, ham and more!') and his own Food Truck Army listing (signature dish Grilled Ribs and Chicken; BBQ ribs and chicken, corn on the cob, green beans, rib sandwiches, chicken sandwiches, hamburgers & hot dogs). Hours from his own Wix site: Mon–Fri 7–10 AM + 11 AM–4 PM, Sat–Sun 11 AM–4 PM. NO prices published anywhere → none used.",
+   "Logo: step 1 FIND — his real logo artwork from his own Wix site media (chef mascot, spoon + spatula, red bow tie, 'A FORCEFUL TASTE' in bold blue block letters). Hand-matted locally (border-connected flood-fill white key + soft edge); QA composites on white, site dark, mid-grey and cream PASS — no box, halo or fringe; spelling verified A F-O-R-C-E-F-U-L T-A-S-T-E. Palette sampled from the artwork: blue #2D71B7 (107,899 px dominant), bow-tie red #EB3223."
+  ],
+  "colors": {
+   "dark": "#10222F",
+   "primary": "#2D71B7",
+   "source": "His own logo: bold blue block lettering #2D71B7 (sampled dominant colour of the real artwork) on white, with the mascot's red bow tie #EB3223 as the accent carried in the artwork itself. Dark is the blue's deep shade for grounds."
+  },
+  "fieldGaps": [
+   "address CONFLICT: his outdated Wix site says 140 West Main Street, Statesboro, GA 30458, but the Dec 1, 2026 sheet verification records that address contradicts his own current flyers; his Google listing publishes locality only. The mock therefore shows 'Statesboro, GA' and maps the business listing itself ('A Forceful Taste On Main, Statesboro, GA') — no street address is printed. PLACEHOLDER-SWAP REQUIRED before any send: confirm the current street address / truck spot.",
+   "hours: taken from his own (outdated) Wix site — the only hours he publishes anywhere (Google listing carries none). Mon–Fri 7–10 AM breakfast + 11 AM–4 PM; Sat–Sun 11 AM–4 PM. Confirm current hours before any send.",
+   "email: no public business email found — null. Contact block is carried by the real phone, the Facebook profile link and the booking form.",
+   "rating / reviewCount / reviews: his Google listing shows no rating — null/empty; no reviews section content, nothing invented.",
+   "photos: his only pullable own images are the logo (used) and a Feb 2021 Wix photo of a person eating (personal photo — rejected per pipeline rule, never a mock asset). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in his real food photos on the live site.",
+   "prices: NO menu prices are published on any of his materials — services carry no prices; none invented.",
+   "instagram: his Wix page links an Instagram account but the handle could not be captured from the fetched page — null rather than guessed.",
+   "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+   "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+   "hero render-size check MEASURED from the finished files: desktop hero (1920×1280) — the food-truck counter and its ribs/chicken/skillets fill the right ~55% of width × ~90% of height, large under the dimmed gradient's open side, clean soft-focus left third for the headline; mobile hero (1080×1350) — the platter (ribs, grilled chicken, corn, green beans) fills ~95% of width × ~75% of height, unmistakable. Full image audit: hero pair NEW; gen-1 ribs on the smoker KEPT; gen-2 grilled chicken plate KEPT; gen-3 breakfast plate KEPT; gen-4 Boston butt + sliced ham KEPT; gen-5 rib & chicken sandwiches KEPT; gen-6 sides (corn, green beans, mac) KEPT; gen-7 unbranded truck window KEPT (no lettering anywhere); gen-8 Sunday spread KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery)."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Fraunces",
+    "body": "Nunito",
+    "display": "Righteous"
+   },
+   "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against his actual branding (real logo lettering: heavy, rounded-corner block slab caps; Righteous is the library's closest heavy rounded display match, and the logo image itself carries the exact lettering in the nav). (b) READABLE — Righteous headings + Nunito body are clean, highly legible faces; no script/display face in page text (the mascot lettering lives only inside the logo artwork, which the rule allows). BOTH CHECKS PASS.",
+   "identified": "His real logo lettering: extra-bold block slab caps in blue ('A FORCEFUL TASTE'), rounded corners, diner-sign energy. No other published brand typography exists (his only site is the outdated Wix one-pager in default Wix type).",
+   "why": "Righteous matches the heavy rounded block of his logo lettering while staying fully legible; Nunito is a warm rounded body face that fits a family soul-food truck; Fraunces italic carries the one accent word. Set EXPLICITLY in the top-level fonts field (the Dec 2 lesson — fonts in _meta prose alone ship the Anton fallback). Distinct across the fleet: Tasties (Archivo Black/DM Sans), Wet Whipz (Barlow Condensed/Archivo), Logan (Fraunces/Lato)."
+  }
+ },
+ "about": "A Forceful Taste is Vernon Littles' soul food truck and restaurant in Statesboro, Georgia — the spot his own site sums up as 'soul food that sells breakfasts, rib, chicken, boston butt, ham and more.' Off the grill: BBQ ribs and chicken (the signature), rib and chicken sandwiches, burgers and hot dogs, with corn on the cob and green beans on the side. Weekday breakfasts from 7 AM, lunch plates through the afternoon — on Main and around town.",
+ "address": "Statesboro, GA 30458",
+ "announcement": {
+  "hours": "Mon–Fri 7–10 AM & 11 AM–4 PM · Sat–Sun 11 AM–4 PM · Statesboro, GA",
+  "mobilePill": "Statesboro, GA",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Statesboro, GA · (912) 531-8657",
+  "cardTitle": "Order Ahead",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you craving?",
+   "placeholder": "Ribs, chicken, a sandwich, breakfast…"
+  },
+  "eyebrow": "Order Ahead",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else?",
+   "placeholder": "Pickup time, truck booking, a big order…"
+  },
+  "slots": null,
+  "submitLabel": "Send This Request",
+  "text": "Call ahead or send a request — breakfast from 7, lunch plates till 4.",
+  "title": [
+   "Order",
+   "Ahead"
+  ]
+ },
+ "businessName": "A Forceful Taste",
+ "ctaBand": {
+  "bookLabel": "Order Ahead ↓",
+  "callLabel": null,
+  "kicker": "Truck & Restaurant · Statesboro",
+  "title": [
+   "Come Treat Yourself",
+   "To *Soul Food.*"
+  ]
+ },
+ "ctaText": "Order Ahead",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Fraunces",
+  "body": "Nunito",
+  "display": "Righteous"
+ },
+ "footer": {
+  "about": "Soul food truck & restaurant — breakfast, BBQ ribs, grilled chicken, Boston butt, ham and sandwiches. Statesboro, GA. Call (912) 531-8657.",
+  "button": {
+   "label": "Order Ahead",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Hungry?",
+  "title": "Come treat yourself."
+ },
+ "gallery": {
+  "eyebrow": "A Forceful Taste — Soul Food Truck & Restaurant",
+  "images": [
+   {
+    "alt": "The truck window at golden hour, steam trays of BBQ under the string lights — A Forceful Taste concept imagery",
+    "src": "generated/a-forceful-taste-gen-7.jpg"
+   },
+   {
+    "alt": "Sunday spread — ribs, sliced ham, green beans, corn on the cob and skillet cornbread",
+    "src": "generated/a-forceful-taste-gen-8.jpg"
+   },
+   {
+    "alt": "A full rack of ribs on the smoker, bark dark and sauce glossy",
+    "src": "generated/a-forceful-taste-gen-1.jpg"
+   },
+   {
+    "alt": "The sides — buttered corn on the cob, green beans with smoked meat, baked mac and cheese",
+    "src": "generated/a-forceful-taste-gen-6.jpg"
+   },
+   {
+    "alt": "Boston butt pulled apart, sliced smoked ham beside it",
+    "src": "generated/a-forceful-taste-gen-4.jpg"
+   },
+   {
+    "alt": "Ribs and grilled chicken stacked over the truck counter, skillets of sides steaming",
+    "src": "generated/a-forceful-taste-hero.jpg"
+   }
+  ],
+  "text": "Ribs off the smoker, chicken off the grill, sides in cast iron — the A Forceful Taste lineup. (Concept imagery for this mock — the truck's own food photos drop in here on the live site.)",
+  "title": "Off The Grill."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/a-forceful-taste-hero.jpg",
+   "mobile": "generated/a-forceful-taste-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Statesboro, GA · Soul Food Truck & Restaurant",
+  "headline": [
+   "Soul Food With",
+   "*Force.*"
+  ],
+  "primaryCta": {
+   "label": "Order Ahead",
+   "target": "schedule"
+  },
+  "scrollCue": "See The Menu",
+  "secondaryCta": {
+   "label": "See The Food",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Weekday breakfast service starts",
+    "value": "7 AM"
+   },
+   {
+    "label": "Truck & restaurant — Statesboro, GA",
+    "value": "On Main"
+   },
+   {
+    "label": "Ribs · Chicken · Butt · Ham",
+    "value": "Off The Grill"
+   }
+  ],
+  "subheadline": "A Forceful Taste is Statesboro's soul food truck and restaurant — breakfasts in the morning, then BBQ ribs, grilled chicken, Boston butt, ham and sandwiches till 4. Call (912) 531-8657.",
+  "tagline": "Breakfast · BBQ Ribs · Grilled Chicken · Boston Butt · Ham · Sandwiches"
+ },
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "Breakfast 7:00 – 10:00 AM · Lunch 11:00 AM – 4:00 PM"
+  },
+  {
+   "days": "Saturday – Sunday",
+   "time": "11:00 AM – 4:00 PM"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+  "askerHandle": "facebook.com/vernon.littles.98",
+  "askerName": "Vernon Littles",
+  "contactMethod": "Phone (912) 531-8657 · Facebook profile message — facebook.com/vernon.littles.98 (owner's personal profile; no business Page)",
+  "platform": "Local Prospects sheet (Google)",
+  "postDate": null,
+  "sourcePostUrl": "https://www.facebook.com/vernon.littles.98/posts/pfbid02qGPCS2NtmrWtjMXGy246bnyCoD5gjdpL84YjM2ry1KouHrY1JshsXkddP9NLAjw6l",
+  "tier": null
+ },
+ "logo": {
+  "alt": "A Forceful Taste — Soul Food Truck & Restaurant",
+  "src": "generated/a-forceful-taste-logo.png"
+ },
+ "map": {
+  "query": "A Forceful Taste On Main, Statesboro, GA",
+  "zoom": 15
+ },
+ "model3d": "bbq-grill",
+ "model3dTrade": "soul food / BBQ truck — grill (signature: grilled ribs and chicken)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Menu",
+   "target": "services"
+  },
+  {
+   "label": "The Food",
+   "target": "gallery"
+  },
+  {
+   "label": "The Truck",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Order Ahead",
+  "target": "schedule"
+ },
+ "phone": "(912) 531-8657",
+ "process": {
+  "eyebrow": "The Truck",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Breakfast from 7 AM on weekdays — eggs, grits and biscuits before work",
+   "The signature off the grill: BBQ ribs and grilled chicken",
+   "Plates, sandwiches, burgers and hot dogs — something for everybody",
+   "A real Statesboro truck — call (912) 531-8657 for today's spot"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "The truck works Statesboro — on Main and around town. Call (912) 531-8657 or check the Facebook page for where it's set up today.",
+    "icon": "map-pin",
+    "title": "Find The Truck"
+   },
+   {
+    "body": "Breakfast in the morning, then the grill takes over: ribs, chicken, Boston butt and ham, with corn on the cob and green beans on the side.",
+    "icon": "fire",
+    "title": "Order At The Window"
+   },
+   {
+    "body": "Plates and sandwiches come off the counter hot — ribs with the bark still crackling, chicken straight off the grill. That's the forceful part.",
+    "icon": "face-smile",
+    "title": "Eat It Hot"
+   }
+  ],
+  "text": "A Forceful Taste runs as a food truck and a restaurant on Main in Statesboro — Vernon Littles cooking the food he describes in one line: breakfasts, rib, chicken, Boston butt, ham and more. Mornings start at 7 with breakfast; by 11 the smoker and grill are doing the talking.",
+  "title": [
+   "Truck Outside.",
+   "Soul Inside."
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The signature, in his own listing's words: grilled ribs and chicken — bark, char and sauce, straight off the smoker and grill.",
+   "icon": "fire",
+   "image": "generated/a-forceful-taste-gen-1.jpg",
+   "name": "Grilled Ribs & Chicken"
+  },
+  {
+   "blurb": "The full plate — ribs, chicken, Boston butt or ham with the sides that make it soul food: corn on the cob, green beans and more.",
+   "icon": "heart",
+   "image": "generated/a-forceful-taste-gen-2.jpg",
+   "name": "Soul Food Plates"
+  },
+  {
+   "blurb": "Breakfasts, Monday to Friday from 7 to 10 AM — the early shift before the grill fires up for lunch.",
+   "icon": "sun",
+   "image": "generated/a-forceful-taste-gen-3.jpg",
+   "name": "Breakfast"
+  },
+  {
+   "blurb": "Smoked Boston butt pulled tender and ham off the bone — two of the staples his own menu names outright.",
+   "icon": "star",
+   "image": "generated/a-forceful-taste-gen-4.jpg",
+   "name": "Boston Butt & Ham"
+  },
+  {
+   "blurb": "Rib sandwiches and chicken sandwiches — the grill's greatest hits on a bun, built for the road.",
+   "icon": "shopping-bag",
+   "image": "generated/a-forceful-taste-gen-5.jpg",
+   "name": "Rib & Chicken Sandwiches"
+  },
+  {
+   "blurb": "Burgers and hot dogs (his menu's 'HB & HD') plus the truck itself, working Statesboro — call (912) 531-8657 for today's spot.",
+   "icon": "truck",
+   "image": "generated/a-forceful-taste-gen-7.jpg",
+   "name": "Burgers, Dogs & The Truck"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The Menu",
+  "featuredLabel": "Call It In →",
+  "text": "Straight from his own menu — breakfasts, rib, chicken, Boston butt, ham and more.",
+  "title": "What He's Cooking."
+ },
+ "slug": "a-forceful-taste",
+ "social": {
+  "facebook": "https://www.facebook.com/vernon.littles.98",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#10222F",
+  "primary": "#2D71B7"
+ },
+ "town": "Statesboro, GA",
+ "trade": "Soul food truck & restaurant",
+ "vibe": "bold"
+}
