@@ -1,0 +1,364 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "slug": "west-rico-music",
+  "businessName": "West Rico",
+  "trade": "Recording artist — music, live shows & bookings",
+  "town": "Online",
+  "vibe": "bold",
+  "theme": {
+    "primary": "#C8102E",
+    "dark": "#140507"
+  },
+  "logo": {
+    "src": "generated/west-rico-music-logo.png",
+    "alt": "West Rico Music"
+  },
+  "phone": null,
+  "email": null,
+  "address": null,
+  "hours": [
+    {
+      "days": "Bookings",
+      "time": "Dates by request — send your date on Facebook"
+    },
+    {
+      "days": "Enquiries",
+      "time": "Anytime on Facebook — West Rico replies around studio and show time"
+    }
+  ],
+  "about": "West Rico is a recording artist building his home on the web. In November 2026 he asked publicly for recommendations on website designers — this page is that home: the music, the live shows, and one clear way to book him, all in one place. Listen, see the world the music is made in, and reach out through the booking form or on Facebook at West Rico Music — features, shows and event bookings start with a message.",
+  "ctaText": "Book West Rico",
+  "announcement": {
+    "hours": "Now booking — dates by request",
+    "mobilePill": "Now Booking",
+    "showAddress": false
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Bookings",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "The Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book West Rico",
+    "target": "schedule"
+  },
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/west-rico-music-hero.jpg",
+      "mobile": "generated/west-rico-music-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "West Rico · Recording Artist · Now Booking",
+    "headline": [
+      "The Music.",
+      "The Shows.",
+      "One *Home.*"
+    ],
+    "tagline": "Recording Artist · Live Shows · Features · Event Bookings",
+    "subheadline": "**West Rico** is a recording artist with a new home on the web: the music, the shows, and one clear way to book him — send your date through the booking form or message West Rico Music on Facebook.",
+    "primaryCta": {
+      "label": "Book West Rico",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See The Bookings",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "value": "Recording Artist",
+        "label": "New music, made in the studio"
+      },
+      {
+        "value": "Live Shows",
+        "label": "Stages, festivals & events"
+      },
+      {
+        "value": "Now Booking",
+        "label": "Dates by request on Facebook"
+      }
+    ],
+    "scrollCue": "Hear The Pitch"
+  },
+  "ctaBand": {
+    "kicker": "Shows · Features · Festivals · Events",
+    "title": [
+      "Your Stage.",
+      "His *Music.*"
+    ],
+    "callLabel": null,
+    "bookLabel": "Book West Rico ↓"
+  },
+  "process": {
+    "eyebrow": "The Story So Far",
+    "title": [
+      "One Artist.",
+      "One *Home.*"
+    ],
+    "text": "West Rico makes music — and in November 2026 he went looking for the website designer who would give that music a proper home. This page is the result.",
+    "steps": [
+      {
+        "icon": "chat",
+        "title": "The Ask",
+        "body": "On November 2, 2026, West Rico posted a simple question: \"Does anyone have recommendations on website designers?\" Hundreds of designers answered — the thread ran to over 300 comments. What an artist needs from that crowd is one page that does the job: the music up front, the shows bookable, and no dead ends."
+      },
+      {
+        "icon": "musical-note",
+        "title": "One Home For The Music",
+        "body": "This page is that home: who West Rico is, the studio world the music is made in, the live shows and bookings on offer, and his own music and photos taking their places here as the page grows. One link an artist can put everywhere."
+      },
+      {
+        "icon": "calendar",
+        "title": "Book The Show",
+        "body": "Booking works the direct way: send your date and your event through the booking form, or message West Rico Music on Facebook — he confirms the show with you directly. No middlemen, no runaround."
+      }
+    ],
+    "numbersTitle": null,
+    "numbers": [],
+    "promisesTitle": "What you can expect",
+    "promises": [
+      "A live set built for your stage — shows, festivals and events",
+      "Features and collaborations, arranged directly with the artist",
+      "One clear booking path — send the date, talk it through, lock it in",
+      "The music and the story, all in one place for promoters and fans"
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book West Rico",
+    "title": [
+      "Start A",
+      "Booking"
+    ],
+    "text": "Tell West Rico about your show or event — or message him directly on Facebook at West Rico Music.",
+    "cardTitle": "Book West Rico",
+    "cardSubtitle": "Shows · Festivals · Features · Events — dates by request",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "What kind of booking?",
+      "placeholder": "A live show, a festival slot, a feature, a private event…"
+    },
+    "notesField": {
+      "label": "Tell West Rico about it",
+      "placeholder": "Your date, your venue, and the night you're planning…"
+    },
+    "submitLabel": "Send My Booking Request",
+    "footnote": null
+  },
+  "guarantee": null,
+  "servicesSection": {
+    "eyebrow": "On Offer",
+    "title": "Book The Music.",
+    "text": "The bookings this page presents for West Rico — send your date and the kind of show you're planning.",
+    "featuredLabel": "Book West Rico →",
+    "button": null
+  },
+  "services": [
+    {
+      "name": "Live Shows & Performances",
+      "icon": "musical-note",
+      "image": "generated/west-rico-music-gen-7.jpg",
+      "blurb": "Full live sets for venues and stages — the headline booking. Send your date and your room, and the show gets built around your crowd."
+    },
+    {
+      "name": "Festivals & Events",
+      "icon": "fire",
+      "image": "generated/west-rico-music-gen-2.jpg",
+      "blurb": "Festival slots and organised events — a set that holds a big stage and a daytime or late-night crowd alike."
+    },
+    {
+      "name": "Features & Collaborations",
+      "icon": "user-group",
+      "image": "generated/west-rico-music-gen-5.jpg",
+      "blurb": "A West Rico feature on your record, or a collaboration built from scratch — arranged directly with the artist, no middlemen."
+    },
+    {
+      "name": "In The Studio",
+      "icon": "star",
+      "image": "generated/west-rico-music-gen-1.jpg",
+      "blurb": "Where the music is made — the writing, the sessions, the sound. Studio work and session enquiries start with a message."
+    },
+    {
+      "name": "The Music",
+      "icon": "globe",
+      "image": "generated/west-rico-music-gen-3.jpg",
+      "blurb": "The records live here as the page grows — the listening links and releases take this slot on the live site, so fans and promoters hear the music before they book it."
+    },
+    {
+      "name": "Private Events & Appearances",
+      "icon": "calendar",
+      "image": "generated/west-rico-music-gen-6.jpg",
+      "blurb": "Private events and appearances by request — tell West Rico the occasion and the date, and he'll confirm directly with you."
+    }
+  ],
+  "gallery": {
+    "eyebrow": "The West Rico World",
+    "title": "Studio & Stage.",
+    "text": "The booth, the desk and the stage — the world West Rico's music is made and played in. Thematic imagery for this concept; West Rico's own photos take these slots on the live site.",
+    "images": [
+      {
+        "src": "generated/west-rico-music-gen-2.jpg",
+        "alt": "A performer silhouetted at a microphone on a festival stage in crimson light, crowd hands raised"
+      },
+      {
+        "src": "generated/west-rico-music-gen-7.jpg",
+        "alt": "From behind the performer — a hooded artist with a microphone facing a warm club crowd"
+      },
+      {
+        "src": "generated/west-rico-music-gen-1.jpg",
+        "alt": "Close-up of a worn condenser studio microphone and pop filter in red light"
+      },
+      {
+        "src": "generated/west-rico-music-gen-3.jpg",
+        "alt": "A mixing desk with worn headphones resting on the faders under warm studio light"
+      },
+      {
+        "src": "generated/west-rico-music-gen-8.jpg",
+        "alt": "Studio monitor speakers and an audio interface on a worn desk in red light"
+      },
+      {
+        "src": "generated/west-rico-music-gen-5.jpg",
+        "alt": "A hand resting on a worn vinyl record on a turntable in warm red light"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviewsSource": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "title": null,
+    "text": null,
+    "button": null
+  },
+  "footer": {
+    "kicker": "Ready when you are",
+    "title": "Let's put your date on the calendar.",
+    "button": {
+      "label": "Book West Rico",
+      "target": "schedule"
+    },
+    "about": "West Rico — a recording artist with a new home on the web. Live shows, features, festivals and events, booked by request through this page or on Facebook.",
+    "extraLink": null
+  },
+  "social": {
+    "instagram": null,
+    "facebook": "https://facebook.com/WestRicoMusic"
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "effects": {
+    "particles": true,
+    "waves": true,
+    "smoothScroll": true,
+    "grain": true,
+    "cursorHalo": true,
+    "cursor": null
+  },
+  "model3d": "acoustic-guitar",
+  "model3dTrade": "music — recording artist; the library's remaining music-class figure (studio-microphone is Drizm's, headphones is DJ MTP's)",
+  "map": null,
+  "lead": {
+    "askQuote": "Does anyone have recommendations on website designers?",
+    "askType": "recommendation",
+    "askerName": "West Rico",
+    "notes": "Master Tracker ask #97, queue lead-0097. Facebook recommendation ask posted 2026-11-02 (20:28 ET) by West Rico (profile facebook.com/WestRicoMusic): asking for website designer recommendations for his artist presence. Proof URL is the queue/brief record verbatim; the post was read and verified this run via facebook-cli (public, 311 comments — sampled comments are all designer pitches; he published no further facts in the thread). Contact route confirmed at gate check: Facebook DM to his public artist profile. No outreach — sending is HELD.",
+    "platform": "Facebook",
+    "postDate": "2026-11-02",
+    "sourcePostUrl": "https://facebook.com/100003956410393/posts/pfbid02Mm9ximipdqASJhBbabuMT1uftC2FXuQD44A9Ur2runLs8wfF3tiP4Lf8bz2sJ4dAl/",
+    "tier": 1
+  },
+  "press": [],
+  "fonts": {
+    "display": "Poppins",
+    "body": "Manrope",
+    "accent": "Newsreader"
+  },
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T21:50-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-12-01T21:50-05:00 → 21:56-05:00",
+        "stage": "gate check + research (GATE PASS — proof post read via facebook-cli: public Facebook post by West Rico, 2026-11-02 20:28 ET, 311 comments, verbatim ask captured; contact route = Facebook DM to his public artist profile facebook.com/WestRicoMusic. Thread comments sampled — every one is a designer pitching; he published no further facts. facebook-cli profile info 403 Profile Not Accessible (non-friend, Logan precedent). Web search found only unrelated artists named Rico — nothing attributed to him (the Drizm lesson: nothing borrowed). No location, genre, releases, email or phone is published in any accessible material — all recorded as gaps)"
+      },
+      {
+        "at": "2026-12-01T21:56-05:00 → 22:05-05:00",
+        "stage": "assets (heroes desktop+mobile generated + realism-inspected — desktop artist+mic large on the right with a clean dark left third, mobile artist+mic fill the frame; 8 thematic stills generated + realism-inspected; wordmark logo created step-3 — none exists in any accessible material — and hand-matted locally per the Logan Round 2 recipe, QA composites on white/dark/mid-tone/cream + junction zoom passed; PIL finish in place of Canva — recorded gap)"
+      },
+      {
+        "at": "2026-12-01T22:06-05:00",
+        "stage": "JSON written"
+      },
+      {
+        "at": "2026-12-01T22:08-05:00",
+        "stage": "local build + inspect (mocks:check clean for slug — 0 errors, only the standard trade-defaults tip also carried by Drizm/DJ MTP; local out/ inspected: hero desktop+mobile, logo, 6 photos + 6 service images present; noindex, exact footer label, Poppins/Manrope fonts, zero Taylor's data, no placeholder phone/email, Facebook profile link verified in built HTML; no map embed — correct, no locality published; built logo.webp composited clean on dark)"
+      }
+    ],
+    "builtFrom": [
+      "Master Tracker ask #97 / queue lead-0097 (queue record authoritative): West Rico — Facebook recommendation ask posted 2026-11-02, proof https://facebook.com/100003956410393/posts/pfbid02Mm9ximipdqASJhBbabuMT1uftC2FXuQD44A9Ur2runLs8wfF3tiP4Lf8bz2sJ4dAl/ — post fetched and verified this run via facebook-cli post read: public post, owner 'West Rico' (profile id 100003956410393, vanity facebook.com/WestRicoMusic), 2026-11-02 20:28 ET, 311 comments. Verbatim ask: 'Does anyone have recommendations on website designers?' The read returned a canonical URL variant (pfbid0J3MmWTpiy24MqB4VYx5EfhRa9zYx7773iHu8wwUYsr8Av1MUtfZbkTu9T7mXfX58l) for the same post; the queue URL is kept as the lead's sourcePostUrl.",
+      "The ask thread (facebook-cli post comments read, sampled): every sampled comment is a web designer pitching him; one commenter asks him to share his design details — he published NO further facts in the sampled thread: no location, no genre, no releases, no links. Nothing from third-party comments is used on the mock.",
+      "His artist identity is carried by his own materials: the profile name 'West Rico' and the vanity handle facebook.com/WestRicoMusic — 'Music' is part of his own artist handle, and the brief's screening records him as a music artist. No genre is claimed anywhere on this mock because none is published in accessible material.",
+      "facebook-cli profile info (100003956410393): 403 'Profile Not Accessible' — the connector reads friends only (Logan precedent). His profile posts, photos and any profile-picture logo could not be pulled.",
+      "Web search for his artist names (this run): results are other, unrelated artists (a Voyage ATL rapper named Rico, Rico Rodriguez, Rico Puestel and others). NOTHING found was attributed to West Rico — no genre, location, releases or links are claimed from search anywhere on this mock."
+    ],
+    "colors": {
+      "primary": "#C8102E",
+      "dark": "#140507",
+      "source": "No published branding of his could be read (profile inaccessible), so the palette is a deliberate recording-artist palette, recorded honestly: crimson red sampled from the created wordmark's bar/sub-line (≈#D92344) deepened to #C8102E so white button text holds contrast; dark #140507 is the near-black maroon of the hero imagery's studio shadows. Cream from the wordmark letters lives in the logo artwork and imagery."
+    },
+    "fonts": {
+      "identified": "No published brand font is identifiable: no existing website, and his profile/social graphics are not readable via the connectors (403). Recorded as a research gap.",
+      "chosen": {
+        "display": "Poppins",
+        "body": "Manrope",
+        "accent": "Newsreader"
+      },
+      "why": "Display Poppins (bold geometric sans — the modern artist/EPK headline voice, echoing the created wordmark's heavy geometric capitals), body Manrope (clean, sturdy, highly readable), accent Newsreader italic for highlighted headline words only. DISTINCT as a pairing from Drizm (Archivo Black/Archivo), DJ MTP (Anton/Barlow), Logan Barnhill (Fraunces/Lato), Eclipse (Bodoni Moda/Jost) and every other mock in the set: no other build pairs Poppins with Manrope.",
+      "dec1Checks": {
+        "branding": "PASS — no published branding of his could be read (profile inaccessible; recorded as a research gap, not a silent default), so the pairing was matched deliberately to the created wordmark and the trade: Poppins' geometric bold capitals echo the wordmark lettering; Manrope carries the same clean geometric character in body text.",
+        "readability": "PASS — Poppins headings and Manrope body are both clean, highly legible faces; no script or hard-to-read display face anywhere in page text.",
+        "rule": "Ju Dec 1, 2026 ruleset — fonts both checks"
+      }
+    },
+    "fieldGaps": [
+      "location / town / map: NO town or city is published in any accessible material — his ask and thread carry none, his profile is not readable via the connector (403), and web search surfaces no attributable listing. town is 'Online' (the Drizm precedent for an artist with no published base), address is null and map is null — NO map embed, per the Kash Odeur precedent and the brief for this lead (never invent a locality to force a map). If he confirms a base before any send, set town/address/map then.",
+      "genre: NO genre is published in any accessible material — not in his ask, not in the sampled thread, not attributable via web search (all search results are unrelated artists named Rico). This mock therefore claims NO genre anywhere: copy says 'recording artist' and 'music' only, which is what his own handle (WestRicoMusic) and the screening record support. Confirm his genre with him before any send and sharpen the copy then.",
+      "releases / songs: NO release, song title, album or streaming link is published in any accessible material, so none is named or linked. The 'The Music' service slot and the story copy present where his releases and listening links will live on the real site — flagged here, never invented.",
+      "phone: NO phone number is published anywhere accessible. phone is null, so no click-to-call renders — documented per the factory phone rule (a placeholder number can never render). The booking form + Facebook DM carry the contact block.",
+      "email: NO email address is published anywhere accessible. email is null (the Tasties precedent — the contact block renders on the booking form + Facebook profile link instead of a placeholder address).",
+      "services / booking types: he publishes NO service or booking list anywhere accessible. The six services on this mock are the standard artist-EPK booking categories presented as page structure (live shows, festivals & events, features & collaborations, studio, the music, private events) — they are NOT claims about his published offer and are flagged here to be confirmed with him before any send. No prices or fees are shown anywhere — he publishes none.",
+      "hours: Artists publish no opening hours. The Hours card carries descriptive booking lines instead ('Bookings — Dates by request — send your date on Facebook'; 'Enquiries — Anytime on Facebook — West Rico replies around studio and show time'). Nothing invented.",
+      "logo: CREATED — sourcing step 3, created-because-none-exists. Genuine search this run: no logo appears in the ask post or sampled thread; his profile picture and any Page/profile artwork are unreachable (facebook-cli profile 403, non-friend); web search found no attributable artwork. The created wordmark — 'WEST RICO' in heavy cream geometric capitals over a crimson bar with 'MUSIC' in spaced crimson capitals beneath — was matched to the deliberate artist palette (crimson + cream on black, the colours of the generated hero set), generated on a black ground and hand-matted locally this run (Logan Round 2 recipe: alpha ramp on max-channel, sub-0.08 floor, un-premultiply, sub-0.34 alpha zeroing). Passed the logo QA gate locally (white / dark / mid-tone / cream composites + bar/sub-line junction pixel zoom — no box, halo or fringe; the cream main line is low-contrast on white surfaces by design, and the factory's per-surface mono/original handling plus this mock's dark theme keep it on dark surfaces). Re-check from the LIVE logo file is recorded in verify.md. The artwork carries the full artist name, so nav = logo alone satisfies NAV = LOGO + NAME.",
+      "photos: NO REAL PHOTOS USED — none of his photos are pullable (profile inaccessible). The entire image set is generated thematic stills in a crimson/amber studio-and-stage world, realism-inspected and disclosed as thematic imagery in the gallery copy; his own photos take these slots on the live site.",
+      "rating / reviewCount / reviews: none published anywhere — the reviews section stays hidden per the no-fake-reviews rule. No stats with numbers are used anywhere on the page.",
+      "Canva finish: the Canva finish cannot run in this environment (standing gap, same as prior builds) — heroes were finished with PIL (crop/composition grade to the hero slot) and the finished file is in canva/ as west-rico-music-hero.webp. Recorded, not skipped silently.",
+      "model3d: 'acoustic-guitar' (music class) is the assets-3d library's remaining music figure — studio-microphone is Drizm's and headphones is DJ MTP's, so the guitar is the distinct music-class match for a recording artist whose genre is unpublished (a generic music read, never a genre claim). effects.particles explicitly true."
+    ]
+  }
+}
