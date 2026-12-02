@@ -1,0 +1,371 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-01T22:05-05:00",
+        "stage": "build start"
+      },
+      {
+        "at": "2026-12-01T22:05-05:00 → 22:12-05:00",
+        "stage": "research + GATE CHECK PASS (proof post fetched live + instagram-cli profile/posts for @hsdadharmiccaucus: bio, 633 followers, 47 posts, E-Board form link; posts read: ask Oct 21 2026, Policy Hackathon save-the-date Nov 30 2026, India voter-roll explainer carousel Oct 10 2026, E-board deadline post Aug 26 2026, AANHPI/Muslim caucus co-post Nov 12 2026; logo found in profile art)"
+      },
+      {
+        "at": "2026-12-01T22:12-05:00 → 22:20-05:00",
+        "stage": "assets (hero pair + 6 thematic stills generated photorealistic, all realism-PASS first generation, 0 regenerations — no faces in focus, no text; PIL prep JPG q84 hero 1920w / mobile 1080w / stills 1400w; PIL finish in place of Canva per standing gap; logo STEP 2 exact recreation in PIL from their 150px profile art — burnt-orange disc #AB5405, cream HSDA lettering, mandala redrawn inside the D, DHARMIC CAUCUS tracked caps; QA composites on white/navy/mid/cream + D-junction zoom PASS)"
+      },
+      {
+        "at": "2026-12-01T22:22-05:00",
+        "stage": "JSON written (rich Eclipse schema)"
+      }
+    ],
+    "builtFrom": [
+      "Master Tracker ask #21, queue lead-0021: HSDA Dharmic Caucus, Instagram direct ask, Oct 21, 2026.",
+      "Proof post (fetched live Dec 1, 2026): https://www.instagram.com/p/DexbQYGOieV/ — graphic text: \"LOOKING FOR A WEBSITE DESIGNER! The Dharmic Caucus is searching for someone skilled who can create and update our website. DM FOR MORE INFORMATION!\" Hashtags #website #opportunity #websitedesigner #hsda; 28 comments.",
+      "instagram-cli profile @hsdadharmiccaucus (Dec 1, 2026): bio \"The official national Dharmic Caucus of @hsdems 🪷\" + chair handles; bio link titled \"Apply for E-Board!\" (Google Form); 633 followers; 47 posts; public business account; country US; no city, email, phone or website published.",
+      "Their own posts: Policy Hackathon with the HSDA First-Gen Caucus — Dec 12, draft a policy proposal from scratch, no experience needed, chance to be published in Katha and get an Instagram spotlight, team sign-ups on Slack (Nov 30, 2026); five-slide explainer carousel on India’s voter-roll revision presenting the Election Commission rationale and critics’ concerns (Oct 10, 2026); E-board application deadline extended to Aug 27 (Aug 26, 2026); co-posted content with the AANHPI Caucus and Muslim Caucus (Nov 12, 2026).",
+      "HSDA national context (used ONLY to confirm what the caucus is, per brief): High School Democrats of America is a student-led organization that seeks to mobilize young people and elect Democrats; its national caucus system represents marginalized communities. The caucus grew out of the earlier Hindu Caucus and broadened to include Buddhism and Sikhism alongside Hinduism (Coppell student media feature on its vice chair)."
+    ],
+    "colors": {
+      "dark": "#33190B",
+      "primary": "#AB5405",
+      "source": "THEIR OWN branding: primary burnt orange #AB5405 sampled directly from their logo disc (their IG profile art); bright orange #EF670F + cream from their ask graphic; dark #33190B is a deep warm brown ground derived from that same orange family for the dark sections. Hex pair matches no other mock."
+    },
+    "fieldGaps": [
+      "phone: none published anywhere found — null. The factory validator hides placeholder numbers by design, so the contact block is carried by the Instagram DM route, the E-Board application link and the involvement form. PLACEHOLDER-SWAP REQUIRED before any send.",
+      "email: none published anywhere found — null (same placeholder note as phone).",
+      "address / locality: national student caucus — no city, state or street address published. address is null (NOT a descriptive line): the factory auto-builds a Google Map embed from any address string, and a map of a descriptive sentence would be a fabricated location. The national scope is carried in copy instead (hero eyebrow, booking card \"National · Online & In Chapters\", footer). PLACEHOLDER-SWAP REQUIRED before any send.",
+      "map: NO map embedded — the caucus publishes no locality (national org), so per the brief there is nothing honest to embed; map is null and this gap is recorded instead of inventing a location.",
+      "hours: a student caucus publishes no office hours — the hours field carries descriptive placeholder lines (school-year programming; the Dec 12 Policy Hackathon from their own post), listed here as placeholders.",
+      "logo: FOUND (step 1) in their IG profile art, but only at 150×150 — shipped as a STEP 2 exact recreation (PIL, 1200px, their sampled disc colour and cream lettering, mandala redrawn inside the D). See _meta.logo.",
+      "photos: no real photos of the caucus are used — it is a student org and its posts are graphics, not photos; per the brief, no people’s personal photos as assets. All site imagery is AI-GENERATED thematic concept imagery, realism-inspected, and the gallery text says so on the page.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated hero this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently.",
+      "rating / reviewCount / reviews: none verified — hidden.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "membership / chapters / endorsements: none published by the caucus — never invented; hero stats use only their published numbers (633 IG followers, 47 posts) and dated facts (Dec 12 hackathon, E-Board applications open).",
+      "officers: the caucus bio names its chair by Instagram handle; no personal names or handles of student officers are used on the mock page — leadership is described generically (\"student-led E-Board\").",
+      "model3d: no capitol/flag/book model exists in the assets-3d library; graduation-cap assigned as the best trade match (a high-school student organization — education). Recorded here per the never-force-a-wrong-trade rule: the match is student/education, which is this org’s actual constituency."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Open Sans",
+        "display": "Montserrat"
+      },
+      "dec1Checks": {
+        "correct": "Their graphics use bold sans caps headlines in orange (the ask graphic) with a friendly rounded body — Montserrat 800 is the library’s bold geometric caps match for that poster lettering; the script signature in their graphics stays out of page text per the Dec 1 rule (script lives only in their own artwork). Triple (Montserrat / Open Sans / Newsreader) checked against the whole fleet — used by no other mock (Montserrat displays elsewhere pair with Archivo, Figtree or Jost bodies and different accents).",
+        "readable": "PASS — Montserrat is a clean, highly legible geometric sans used for headings only; body is Open Sans, a plain very-readable text face; accent is Newsreader italic for the single highlighted headline word. No script or hard-to-read display face appears in page text."
+      },
+      "identified": "Their own graphics: bold sans capital headlines (orange on cream), friendly rounded body text, gold script signature line. No formal brand font published.",
+      "why": "Montserrat’s bold geometric caps echo their poster headlines; Open Sans keeps long policy-explainer copy easy to read; Newsreader italic gives the accent word a calm editorial feel fitting Katha, their publication. Set EXPLICITLY, never the factory default."
+    },
+    "logo": {
+      "source": "FOUND + EXACT RECREATION (steps 1→2 of the sourcing order): their real logo is their Instagram profile art — a burnt-orange disc with cream \"HSDA\" lettering (mandala motif inside the D) over \"DHARMIC CAUCUS\". Only a 150×150 version is public, too low-res to ship, so it was recreated exactly in PIL at 1200px: disc colour sampled from the original (#AB5405), cream lettering in a bold sans matching theirs, mandala redrawn inside the D counter, second line tracked to the same measure. The national HSDA logo was NOT used — this is the caucus’s own mark.",
+      "treatment": "Drawn directly on transparency (no keying needed). QA gate passed locally: composites on white, navy, mid-tone and cream + pixel zoom on the D/mandala junction — no box, halo or fringe. Disc contains the full name, so withName is false (nav = logo only, name inside the artwork). Live-file re-check in verify.md."
+    }
+  },
+  "about": "The HSDA Dharmic Caucus is the official national Dharmic caucus of the High School Democrats of America — a student-led caucus representing Dharmic high school students inside a national organization that mobilizes young people and elects Democrats. It grew out of HSDA’s earlier Hindu Caucus and broadened to include more Dharmic traditions — Buddhism and Sikhism alongside Hinduism. On Instagram the caucus breaks down policy in plain language, runs events with sister caucuses, publishes student policy writing in Katha, and recruits the student officers who run it.",
+  "address": null,
+  "announcement": {
+    "hours": "E-Board applications open · Policy Hackathon — Dec 12",
+    "mobilePill": "Dharmic Students · Policy · Community",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "National · Online & In Chapters",
+    "cardTitle": "Get Involved",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "I’d like to…",
+      "placeholder": "Apply for E-Board, join the hackathon, write for Katha, start something at my school…"
+    },
+    "eyebrow": "Get Involved",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Tell us how you’d like to be part of it…"
+    },
+    "slots": null,
+    "submitLabel": "Send It In",
+    "text": "Want to apply for the E-Board, join the Policy Hackathon, write for Katha, or bring the caucus to your school? Send a note here — or DM @hsdadharmiccaucus on Instagram, the caucus’s own contact route.",
+    "title": [
+      "Join The",
+      "Caucus"
+    ]
+  },
+  "businessName": "HSDA Dharmic Caucus",
+  "ctaBand": {
+    "bookLabel": "Get Involved ↓",
+    "callLabel": null,
+    "kicker": "Hindu · Buddhist · Sikh · Jain Students",
+    "title": [
+      "One Caucus.",
+      "*Every Dharmic Voice.*"
+    ]
+  },
+  "ctaText": "Get Involved",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Open Sans",
+    "display": "Montserrat"
+  },
+  "footer": {
+    "about": "The official national Dharmic caucus of the High School Democrats of America — policy explainers, the Policy Hackathon, Katha, and a home for Dharmic high school students in Democratic politics.",
+    "button": {
+      "label": "Get Involved",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Dharmic Students · Policy · Community",
+    "title": "Your seat at the table."
+  },
+  "gallery": {
+    "eyebrow": "HSDA Dharmic Caucus",
+    "images": [
+      {
+        "alt": "Student organizers on capitol steps at golden hour holding plain blue and orange banners, seen from behind",
+        "src": "generated/hsda-dharmic-caucus-hero-desktop.jpg"
+      },
+      {
+        "alt": "A student team drafting a policy proposal around a cafeteria table — laptops, sticky notes and a big sheet of paper",
+        "src": "generated/hsda-dharmic-caucus-gen-1.jpg"
+      },
+      {
+        "alt": "Students sharing snacks on school steps at golden hour beside a lit brass diya and marigold flowers",
+        "src": "generated/hsda-dharmic-caucus-gen-3.jpg"
+      },
+      {
+        "alt": "A discussion circle of students with notebooks in a school library",
+        "src": "generated/hsda-dharmic-caucus-gen-5.jpg"
+      },
+      {
+        "alt": "A student presenting to classmates in a classroom, blank poster boards on easels",
+        "src": "generated/hsda-dharmic-caucus-gen-2.jpg"
+      },
+      {
+        "alt": "A desk at night — open notebook, a stack of policy papers, laptop and a small potted marigold under a warm lamp",
+        "src": "generated/hsda-dharmic-caucus-gen-4.jpg"
+      },
+      {
+        "alt": "A stack of blank-covered issues of a student publication in cream and orange, with a mug and reading glasses",
+        "src": "generated/hsda-dharmic-caucus-gen-6.jpg"
+      },
+      {
+        "alt": "Student organizers holding plain blue and orange banners on capitol steps, vertical view",
+        "src": "generated/hsda-dharmic-caucus-hero-mobile.jpg"
+      }
+    ],
+    "text": "Capitol steps, classroom tables and library circles — where caucus work actually happens. (Concept imagery for this mock — the caucus’s own photos drop in here on the live site.)",
+    "title": "The Work, Up Close."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/hsda-dharmic-caucus-hero-desktop.jpg",
+      "mobile": "generated/hsda-dharmic-caucus-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "High School Democrats of America · National Caucus",
+    "headline": [
+      "Dharmic Students.",
+      "*Organized & Heard.*"
+    ],
+    "primaryCta": {
+      "label": "Get Involved",
+      "target": "schedule"
+    },
+    "scrollCue": "See What We Do",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Students following the caucus on Instagram",
+        "value": "633"
+      },
+      {
+        "label": "Posts of policy explainers, events & calls to join",
+        "value": "47"
+      },
+      {
+        "label": "Policy Hackathon with the First-Gen Caucus",
+        "value": "Dec 12"
+      }
+    ],
+    "subheadline": "The HSDA Dharmic Caucus is the national home for Dharmic high school students in the High School Democrats of America — explaining policy in plain language, drafting it in hackathons, and publishing it in Katha.",
+    "tagline": "Policy Explainers · Policy Hackathon · Katha"
+  },
+  "hours": [
+    {
+      "days": "Policy Hackathon",
+      "time": "Dec 12 — with the First-Gen Caucus · sign-ups on Slack"
+    },
+    {
+      "days": "E-Board Applications",
+      "time": "Open now — apply through the link in our Instagram bio"
+    },
+    {
+      "days": "Programs & Events",
+      "time": "Through the school year — no published office hours (student org)"
+    }
+  ],
+  "lead": {
+    "askQuote": "LOOKING FOR A WEBSITE DESIGNER! The Dharmic Caucus is searching for someone skilled who can create and update our website. DM FOR MORE INFORMATION!",
+    "askType": "direct",
+    "askerHandle": "@hsdadharmiccaucus",
+    "askerName": "HSDA Dharmic Caucus",
+    "contactMethod": "Instagram DM to @hsdadharmiccaucus — the ask itself says \"DM FOR MORE INFORMATION!\"",
+    "notes": "Master Tracker ask #21, queue lead-0021. CAVEAT (from screening): the ask is for a VOLUNTEER website designer — a student/volunteer-budget ask; terms are Ju’s call (same class as StarAngel Babies / Orange Twins, which were built). 28 comments on the post.",
+    "platform": "Instagram",
+    "postDate": "2026-10-21",
+    "sourcePostUrl": "https://www.instagram.com/p/DexbQYGOieV/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "HSDA Dharmic Caucus",
+    "src": "generated/hsda-dharmic-caucus-logo.png",
+    "withName": false
+  },
+  "map": null,
+  "model3d": "graduation-cap",
+  "model3dTrade": "Student organization — a national caucus of high school students; graduation-cap is the assets-3d library’s education model and the best trade match (no capitol/flag/book model exists in the library — gap recorded in _meta.fieldGaps)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What We Do",
+      "target": "services"
+    },
+    {
+      "label": "In The Community",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get Involved",
+    "target": "schedule"
+  },
+  "phone": null,
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Student-led, start to finish — officers are high school students",
+      "Every Dharmic tradition at the table — Hindu, Buddhist, Sikh, Jain and more",
+      "Policy explained in plain language, both sides on the record",
+      "Open doors: no experience needed to draft, write or lead"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "The caucus began as HSDA’s Hindu Caucus, then broadened into the Dharmic Caucus so more traditions — Buddhism and Sikhism alongside Hinduism — share one seat at the table.",
+        "icon": "heart",
+        "title": "From Hindu Caucus To Dharmic Caucus"
+      },
+      {
+        "body": "Inside the High School Democrats of America, the caucuses represent marginalized communities — the Dharmic Caucus carries Dharmic students’ voices into a national, student-led organization that mobilizes young people and elects Democrats.",
+        "icon": "user-group",
+        "title": "A Seat Inside HSDA"
+      },
+      {
+        "body": "Today the caucus runs on student energy: policy explainer carousels, a Policy Hackathon with the First-Gen Caucus, cross-caucus projects with the AANHPI and Muslim caucuses, Katha — and an E-Board students apply to join.",
+        "icon": "rocket",
+        "title": "Run By Students, Right Now"
+      }
+    ],
+    "text": "HSDA’s caucus system exists so students from marginalized communities hold real power inside the organization — and the Dharmic Caucus is where Dharmic students hold theirs. What started as a Hindu caucus grew wider on purpose: more traditions, more schools, more students who can see themselves in Democratic politics.",
+    "title": [
+      "Built To",
+      "Broaden."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Multi-slide carousels that break down the news in plain language — like the caucus’s five-slide explainer on India’s voter-roll revision, with the Election Commission’s rationale and critics’ concerns both on the record.",
+      "icon": "globe",
+      "image": "generated/hsda-dharmic-caucus-gen-2.jpg",
+      "name": "Policy Explainers"
+    },
+    {
+      "blurb": "Run with the HSDA First-Gen Caucus: on Dec 12, students draft a policy proposal from scratch — no experience needed — for a chance to be published in Katha and spotlighted on Instagram. Team sign-ups run on Slack.",
+      "icon": "clipboard-check",
+      "image": "generated/hsda-dharmic-caucus-gen-1.jpg",
+      "name": "Policy Hackathon"
+    },
+    {
+      "blurb": "Katha is where caucus members’ policy writing gets published — including the winning work from the Policy Hackathon. Student research, student arguments, in print.",
+      "icon": "sparkles",
+      "image": "generated/hsda-dharmic-caucus-gen-6.jpg",
+      "name": "Katha — Student Publication"
+    },
+    {
+      "blurb": "The caucus builds with its sister caucuses — co-posted projects with the AANHPI Caucus and the Muslim Caucus, and the Policy Hackathon with the First-Gen Caucus. Shared faiths, shared work.",
+      "icon": "user-group",
+      "image": "generated/hsda-dharmic-caucus-gen-3.jpg",
+      "name": "Cross-Caucus Collaboration"
+    },
+    {
+      "blurb": "The caucus is run by a student E-Board, and applications open to HSDA students — the current application is linked in the caucus’s Instagram bio. This is where members become officers.",
+      "icon": "rocket",
+      "image": "generated/hsda-dharmic-caucus-gen-5.jpg",
+      "name": "E-Board & Leadership"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Join In →",
+    "text": "Everything the caucus does points the same way: Dharmic high school students who understand policy, write it, and get heard.",
+    "title": "The Work."
+  },
+  "slug": "hsda-dharmic-caucus",
+  "social": {
+    "facebook": null,
+    "instagram": "https://www.instagram.com/hsdadharmiccaucus"
+  },
+  "theme": {
+    "dark": "#33190B",
+    "primary": "#AB5405"
+  },
+  "town": "National",
+  "trade": "Student political caucus — High School Democrats of America",
+  "vibe": "bold"
+}
