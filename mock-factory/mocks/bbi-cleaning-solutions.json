@@ -1,0 +1,344 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T16:57-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 17)"
+      },
+      {
+        "at": "2026-12-02T16:57-05:00 → 17:05-05:00",
+        "stage": "research + gates (website gate RE-OPENED first-hand at build time: bbicleaningsolutions.com is a dated GoDaddy Website Builder site — home page is a tagline, a welcome paragraph and three service teasers; the Services page is an empty heading with one image; the About page is an empty heading; COVID-era disinfecting is still the lead special offer. NOT a complete modern website → Step 2 \"outdated\" premise holds, GATE PASSES. Contact gate: phone (912) 856-6094 on their Google listing (the tracker route) + email sbey.bbiclean@gmail.com published in their Instagram bio + FB Page + IG DM @bbi.clean → PASS, four routes. Facts pulled from their own site (home/FAQ), their Google listing and their Instagram profile/posts)"
+      },
+      {
+        "at": "2026-12-02T17:05-05:00 → 17:12-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION: their real lockup — gold janitor-cart mark + thin navy lettering for the parent brand B&B Industrail Janitorial Services — was pulled from their own site at 1200px; the gold cart mark was extracted from that artwork (gold-only key + un-premultiply per the Logan recipe; a first pass caught navy/black text fragments and was redone gold-only) and the wordmark re-typeset as BBi Cleaning Solutions — the name they trade under on Google, Instagram and their site title — in Josefin Sans Light navy #2B2B88 sampled from the artwork, with their JANITORIAL SERVICES sub-line; spelling verified B-B-i; QA composites on white/navy/mid-tone/cream + junction zoom clean. Hero pair + 4 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; hero render-size sims measured — desktop 1440x640 subject (technician + floor scrubber, right) ≈28% width x ~92% height, clean lobby space on the left third; mobile 390x620 subject ≈62% width x ~88% height, unmistakable. Five of their real Instagram work photos ship (floor scrubber in a client hallway, locker-room corridor, boardroom, rental bedroom, barracks-style room). PIL prep hero 1920w/1080w, stills 1400w, photos 1200w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T17:13-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Poppins / Roboto / Newsreader)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). BBi Cleaning Solutions is sheet row 17.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): BBi Cleaning Solutions — commercial cleaning & janitorial service, 1346 Rabbit Run, Statesboro, GA 30458 (their Google listing); phone (912) 856-6094 (Google listing; two other numbers appear on their own materials — see fieldGaps); email sbey.bbiclean@gmail.com (their Instagram bio); hours Mon–Sat 9:00 AM – 5:00 PM per their Google listing (their IG bio says Mon–Fri — see fieldGaps). Website gate re-checked first-hand: the existing GoDaddy site is dated and thin (empty Services and About pages, COVID-era lead offer) — outdated, not a complete modern website.",
+      "Services are the business's OWN published services: Janitorial Services, government/institutional cleaning (government facilities, barracks, offices, warehouses — their FAQ), Post Construction Clean Up, Disinfectant Services (Clorox® Total 360® electrostatic — their home page), Airbnb / short-term rental cleaning (their FAQ), and eco-friendly green cleaning (their FAQ + home page). Their FAQ states explicitly that they are commercial-only — no residential or maid services — and the mock follows that current positioning. Their own tagline 'Book Today for a Cleaner Tomorrow' is the hero headline. Trust facts are their own published ones: bonded & insured, trained staff, all technicians background checked.",
+      "Logo: step-2 EXACT RECREATION (see buildLog). Brand colours sampled from their real logo artwork: navy #2B2B88 (mean of the artwork’s navy pixels), gold #B1861E (mean of its gold pixels)."
+    ],
+    "colors": {
+      "primary": "#2B2B88",
+      "dark": "#10102E",
+      "gold": "#B1861E",
+      "source": "Their real brand colours sampled from their own logo artwork pulled from their website: navy #2B2B88, gold #B1861E; dark ground deepened from the same navy for the template’s dark surfaces."
+    },
+    "fonts": {
+      "chosen": {
+        "display": "Poppins",
+        "body": "Roboto",
+        "accent": "Newsreader"
+      },
+      "identified": "Their designed brand asset — the logo — is set in a thin, elegant geometric sans (tall light letterforms, navy). Their GoDaddy site template pairs Playfair Display headings with a Roboto body (platform template faces, not a designed brand choice). No other published typography exists.",
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Poppins is the library’s closest clean geometric sans to the thin geometric lettering of their real logo wordmark, and Roboto is the actual body face of their existing website, so the page typography is anchored in two of their own published sources. (b) READABLE — Poppins headings at display sizes + Roboto body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "why": "Poppins (display) carries the geometric, professional character of their logo lettering; Roboto (body) is literally their current site’s body font; Newsreader italic accents warm up the corporate navy/gold. Distinct across the fleet: the other cleaning mock (Cartier All Pro) pairs Montserrat with Nunito; Awards South pairs Playfair Display with Inter — no mock pairs Poppins with Roboto."
+    },
+    "fieldGaps": [
+      "PHONE CONFLICT (confirm before send): three different numbers across their own materials — Google listing (912) 856-6094 (carried on the mock; it is also the tracker’s route), their own website 912-484-1070 (home page, FAQ and their IG flyer), and their Instagram bio (912) 852-6094. One of the 856/852 pair is likely a typo. The mock dials 856-6094 per the Google listing; confirm the primary number before any send.",
+      "HOURS CONFLICT: their Google listing publishes Mon–Sat 9:00 AM – 5:00 PM (carried, all 3 placements, Google-governs precedent); their Instagram bio says Monday–Friday 9am–5pm EST. Sunday is unpublished everywhere → ONE descriptive placeholder row in all 3 placements; swap for real hours before send.",
+      "EMAIL: two published addresses — sbey.bbiclean@gmail.com (their Instagram bio; carried on the mock) and sbey@bbindustrail.com (their Instagram business info, parent-brand domain). Confirm the preferred inbox before send.",
+      "SERVICES ERA CONFLICT: an older Instagram flyer lists residential-era services (deep cleaning, move-in/move-out cleanings) and their home-page welcome mentions homes, but their current FAQ states explicitly: commercial only, no residential or maid services. The mock follows the current FAQ/site positioning; the STR/Airbnb service is FAQ-confirmed and stays.",
+      "logo: step-2 recreation — the found artwork is their real lockup lettered for the parent brand (B&B Industrail Janitorial Services, their own spelling). The gold cart mark is their actual artwork, extracted and cleaned; only the wordmark was re-typeset, to the BBi Cleaning Solutions name they trade under on Google/Instagram/their site title, in the same thin navy style with their JANITORIAL SERVICES sub-line. Original artwork preserved in the lead research/ folder.",
+      "rating: no rating or review count is published on their Google record → NOT featured (rating null, no reviews section) rather than inventing social proof.",
+      "prices: the business publishes no price list anywhere (their own site takes quote requests with property address, frequency and square footage) → no prices invented; the booking section is a quote request mirroring their own form’s fields.",
+      "address: 1346 Rabbit Run is the address on their Google listing and is what the map embed uses; it reads as a home-based address — it is their published listing address, carried as-is.",
+      "photos: their Instagram photos from 2021–2023 are their real work photos and five ship; a Happy New Year graphic, a cartoon laundry illustration and their services flyer were not used as photos. All other imagery is generated concept imagery, disclosed as such in the gallery text.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ]
+  },
+  "about": "BBi Cleaning Solutions is a Statesboro commercial cleaning and janitorial company — in their own words, committed to creating pristine, healthy environments for businesses. Their team cleans government facilities, barracks, office buildings, warehouses and commercial properties across Bulloch County and the surrounding counties, using eco-friendly products and professional equipment. Every technician is background checked, the business is bonded and insured, and the work is backed by regular quality-control checks.",
+  "address": "1346 Rabbit Run, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Sat 9 AM – 5 PM · 1346 Rabbit Run, Statesboro",
+    "mobilePill": "Rabbit Run, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "1346 Rabbit Run · Statesboro, GA",
+    "cardTitle": "Request A Cleaning Quote",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Property type",
+      "placeholder": "Office, warehouse, government facility, rental property…"
+    },
+    "eyebrow": "Get A Quote",
+    "footnote": "Prefer to talk it through? Call (912) 856-6094, Mon–Sat 9 AM – 5 PM, or email sbey.bbiclean@gmail.com.",
+    "notesField": {
+      "label": "What needs cleaning?",
+      "placeholder": "Property address, square footage, how often — daily, weekly or monthly…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Quote",
+    "text": "Tell them about the property and how often it needs cleaning — BBi will assess the space and come back with a detailed estimate based on the scope and frequency. That is exactly how their current site takes requests, too.",
+    "title": [
+      "Get A",
+      "Cleaning Quote"
+    ]
+  },
+  "businessName": "BBi Cleaning Solutions",
+  "ctaBand": {
+    "bookLabel": "Get A Cleaning Quote ↓",
+    "callLabel": null,
+    "kicker": "Janitorial · Government · Post-Construction · Disinfecting · Rentals",
+    "title": [
+      "Your Building,",
+      "*Handled.*"
+    ]
+  },
+  "ctaText": "Get A Cleaning Quote",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "sbey.bbiclean@gmail.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Roboto",
+    "display": "Poppins"
+  },
+  "footer": {
+    "about": "Commercial cleaning and janitorial services based in Statesboro — government facilities, offices, warehouses, post-construction and rental turnovers, bonded & insured with background-checked staff.",
+    "button": {
+      "label": "Get A Cleaning Quote",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Book today for a cleaner tomorrow",
+    "title": "Let's clean it up."
+  },
+  "gallery": {
+    "eyebrow": "BBi Cleaning Solutions — The Work",
+    "images": [
+      {
+        "alt": "A BBi floor scrubber at work in a client hallway — their own photo",
+        "src": "generated/bbi-cleaning-solutions-photo-1.jpg"
+      },
+      {
+        "alt": "A locker-room corridor cleaned and polished by BBi — their own photo",
+        "src": "generated/bbi-cleaning-solutions-photo-2.jpg"
+      },
+      {
+        "alt": "A boardroom left spotless after a BBi clean — their own photo",
+        "src": "generated/bbi-cleaning-solutions-photo-3.jpg"
+      },
+      {
+        "alt": "A barracks-style room cleaned and ready — their own photo",
+        "src": "generated/bbi-cleaning-solutions-photo-5.jpg"
+      },
+      {
+        "alt": "A warehouse aisle gleaming after a professional clean — BBi concept imagery",
+        "src": "generated/bbi-cleaning-solutions-gen-4.jpg"
+      },
+      {
+        "alt": "A short-term rental bedroom turned over and guest-ready — their own photo",
+        "src": "generated/bbi-cleaning-solutions-photo-4.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/bbi-cleaning-solutions-hero.jpg",
+      "mobile": "generated/bbi-cleaning-solutions-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Commercial Cleaning · Janitorial Services",
+    "headline": [
+      "Book Today For A",
+      "*Cleaner Tomorrow.*"
+    ],
+    "primaryCta": {
+      "label": "Get A Cleaning Quote",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Work",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Rabbit Run, Statesboro, GA 30458",
+        "value": "1346"
+      },
+      {
+        "label": "Days a week on the job — 9 AM to 5 PM",
+        "value": "Mon–Sat"
+      },
+      {
+        "label": "Bonded & insured — every technician background checked",
+        "value": "Bonded"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Sunday hours not published — call (912) 856-6094 to check"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 856-6094 · Email sbey.bbiclean@gmail.com · FB Page message · IG DM @bbi.clean",
+    "platform": "Local Prospects sheet row 17 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "http://www.bbicleaningsolutions.com/"
+  },
+  "logo": {
+    "alt": "BBi Cleaning Solutions — Janitorial Services",
+    "src": "generated/bbi-cleaning-solutions-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "1346 Rabbit Run, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "vacuum-cleaner",
+  "model3dTrade": "commercial cleaning & janitorial — vacuum cleaner",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get A Cleaning Quote",
+    "target": "schedule"
+  },
+  "phone": "(912) 856-6094",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Bonded & insured — you are protected from any kind of accident",
+      "Every technician professionally background checked",
+      "Trained staff, held to regular quality-control checks",
+      "Eco-friendly products — green cleaning plans on request",
+      "Daily, weekly or monthly schedules built around your building"
+    ],
+    "promisesTitle": "The BBi standard",
+    "steps": [
+      {
+        "body": "Call (912) 856-6094, email sbey.bbiclean@gmail.com or send the quote form with your property address, square footage and how often it needs cleaning.",
+        "title": "Reach out"
+      },
+      {
+        "body": "BBi assesses your specific needs and comes back with a detailed estimate and a custom cleaning proposal based on the scope of work and frequency required — for government contracts, built to the contract’s requirements and regulations.",
+        "title": "Get your custom proposal"
+      },
+      {
+        "body": "Pick the rhythm that fits your building — daily, weekly or monthly service, customized to your office, warehouse or facility.",
+        "title": "Set the schedule"
+      },
+      {
+        "body": "A trained, background-checked team cleans to a consistent standard, maintained through regular quality-control checks and your feedback — open communication, every visit.",
+        "title": "We clean, we check"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Recurring janitorial cleaning for offices and commercial properties — the wide range of services on their own site, tailored to your requirements and backed by their commitment to customer satisfaction.",
+      "icon": "building",
+      "image": "generated/bbi-cleaning-solutions-photo-1.jpg",
+      "name": "Janitorial Services"
+    },
+    {
+      "blurb": "Government facilities, barracks, office buildings and warehouses — professional, reliable cleaning for institutional properties, with custom proposals and compliance for government contracts.",
+      "icon": "scale",
+      "image": "generated/bbi-cleaning-solutions-photo-2.jpg",
+      "name": "Government & Institutional Cleaning"
+    },
+    {
+      "blurb": "Regular site cleaning, periodic cleaning, last-minute emergency cleaning and deep cleaning — your site left clean and tidy, ready for the ribbon cutting, open house or new opening.",
+      "icon": "wrench",
+      "image": "generated/bbi-cleaning-solutions-gen-1.jpg",
+      "name": "Post-Construction Cleanup"
+    },
+    {
+      "blurb": "Workplace disinfecting delivered routinely or as needed, including the Clorox® Total 360® electrostatic method their site features — a safer space for employees and customers.",
+      "icon": "sparkles",
+      "image": "generated/bbi-cleaning-solutions-gen-2.jpg",
+      "name": "Disinfecting Services"
+    },
+    {
+      "blurb": "Airbnb and short-term rental cleaning — deep cleaning between stays and routine maintenance, so your property is spotless and ready for the next guests.",
+      "icon": "key",
+      "image": "generated/bbi-cleaning-solutions-photo-4.jpg",
+      "name": "Short-Term Rental Turnovers"
+    },
+    {
+      "blurb": "Sustainable, non-toxic cleaning products that are safe for the environment and for your employees and tenants — ask for a green cleaning plan tailored to your property.",
+      "icon": "globe",
+      "image": "generated/bbi-cleaning-solutions-gen-3.jpg",
+      "name": "Eco-Friendly Green Cleaning"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Clean",
+    "featuredLabel": "Get A Cleaning Quote →",
+    "text": "Commercial only — government facilities, offices, warehouses and rental properties across Statesboro, Bulloch County and the surrounding counties. Every service below is one BBi publishes themselves."
+  },
+  "slug": "bbi-cleaning-solutions",
+  "social": {
+    "facebook": "https://www.facebook.com/B&bIndustrailjanitorial",
+    "instagram": "https://www.instagram.com/Bbi.clean"
+  },
+  "theme": {
+    "dark": "#10102E",
+    "primary": "#2B2B88"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Commercial cleaning & janitorial services",
+  "vibe": "clean"
+}
