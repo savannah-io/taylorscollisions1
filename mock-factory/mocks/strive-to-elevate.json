@@ -1,1 +1,386 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T13:54-05:00","stage":"build start — gate check: direct ask Jul 28, 2026 on his own Facebook profile (proof post pfbid028atcEMgJMT6…) 'I need a website asap' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Strive To Elevate / STE, Ky'Wuan Dukes' athlete brand, Statesville NC); contact paths = Facebook Message + published business email dkywuan93@gmail.com + Instagram @strive2elevate.llc; NO website linked anywhere (his brand IG bio carries no link at all) — Dec 2 no-website gate PASS"},{"at":"2026-12-02T13:54-05:00 → 14:02-05:00","stage":"research via connectors: instagram-cli profile for @strive2elevate.llc (142 followers, 41 posts, bio: 'STE Created by KyWuan Dukes — Built to Inspire. Born to Elevate. STE is a way of LIFE, a Movement… that's Elevating BY ALL means. —KD'; NO website, NO bio links). Post thumbnails pulled via hatch-zeitgeist and viewed one by one: the women's-line logo reveal (pink/chrome STE crown mark), the STE Kids Day poster (Statesville NC; ages 8–16; 10–15 spots; free food/snacks/drinks; big sneaker release weekend; commercial-shoot chance; 'DM me to get your child on the list'; STE skull caps + arm sleeves laid out in the photo), the 'Pretty N Poppin' black satin pajama set product shot (front/back, STE pocket logo), the kindergarten guest-author flyer (he reads his children's book at school; 'community leader and influencer from Statesville, North Carolina'; goal: inspire children to dream big), an in-game action photo (local QB wearing the STE arm sleeve — 'in game DRIP spotted on some of your very own stars around the county'), the 'Welcome to the Family' poster (Jaquan Wasson, West Iredell Football, welcomed into STE; STE monogram in green/gold), a screenshot he posted noting his Oprah Rising feature + the first-HBCU NIL Bojangles deal + Johnson C. Smith University (research only — NOT shipped as an asset), and a team tunnel photo in STE 'Be Great' skull caps (not shipped — group photo). Colours sampled from his own Kids Day poster: electric blue #2090F0 and red #F01020 on a black ground."},{"at":"2026-12-02T14:02-05:00 → 14:12-05:00","stage":"assets: LOGO step 2 of the sourcing order — his real STE monogram (interlocking S/T/E serif letters, lightning bolt, arc, 'STRIVE TO ELEVATE' letterspaced beneath) exists as his IG profile image but only at 150px, so an exact recreation was generated from the original as reference (spelling verified letter-by-letter: STRIVE TO ELEVATE), then hand-matted locally (alpha from luminance ramp, faint-alpha floor zeroed) to a truly transparent PNG; QA composites on white / dark / mid-tone / cream + pixel-zoom at the bolt/lettering junction — PASS, no box/halo/fringe. Hero pair generated hyper-realistic (Black athlete from behind, black skull cap + electric-blue arm sleeve, ball in hand, stadium lights at dusk; first desktop take rendered a light-skinned player and was regenerated to match the brand's world). 4 thematic stills generated + realism-inspected (gear flat-lay mirroring his own Kids Day product layout, classroom book reading, sneaker row at golden hour, dawn cleat-tying). 4 of his real brand images ship (pajama product shot, Kids Day poster, in-game drip photo, Welcome to the Family poster), prepped 1400w JPG q84. Canva finish could not run via the connector (standing gap) — PIL finish instead, recorded in fieldGaps."},{"at":"2026-12-02T14:12-05:00","stage":"JSON written in the rich Eclipse schema (modelled on just-greatness.json + breazy-care-services.json). mocks:check + local build + push + live verify follow."}],"builtFrom":["GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) DIRECT ASK — Ky'Wuan Dukes' own Facebook post, Jul 28, 2026: 'I need a website asap' (proof: https://www.facebook.com/kywuan.dukes/posts/pfbid028atcEMgJMT6KHibtyiokkJ4DwvsKw14azphd8i8Dn8oPT2DQtzox4WT6JLtso4DYl). (2) IDENTITY — confirmed by the Dec 2, 2026 Chrome deep pass and re-confirmed via the Instagram connector: the brand account @strive2elevate.llc ('StriveToElevate', 142 followers, 41 posts) states 'STE Created by KyWuan Dukes'; his FB bio carries 'STE CEO' and the published business contact dkywuan93@gmail.com. (3) CONTACT — Facebook Message on his verified profile (6.5K followers), the published email, and Instagram DM. (4) NO-WEBSITE GATE — no website linked anywhere: the brand IG has no bio link and no site exists in any of his materials. Rule 31 clear.","Every fact in this JSON traces to Ky'Wuan's own materials: the motto 'Built to Inspire. Born to Elevate' (brand bio + both posters), 'STE is a way of LIFE, a Movement… Elevating BY ALL means' (brand bio), the Kids Day terms (ages 8–16, 10–15 spots, free food/snacks/drinks, big sneaker release weekend, commercial-shoot chance, DM to get on the list — his own poster), the gear (skull caps + arm sleeves in his poster photo and the in-game drip post), the Pretty N Poppin pajama set + 'Womenswear is currently in the works' (his posts), the children's book + school readings (his post + the school flyer: East Elementary / kindergarten guest-author visit; 'community leader and influencer from Statesville, North Carolina'), the athlete welcome (Jaquan Wasson, West Iredell Football — his poster), and his story (Johnson C. Smith University football; first HBCU athlete to sign an NIL endorsement deal, with Bojangles; featured in Oprah Winfrey's 'Oprah Rising' campaign — from the summary screenshot he posted to his own brand account, consistent with his FB bio's '1st (NIL) HBCU Athlete @bojangles').","Colours sampled from his own STE Kids Day poster (electric blue #2090F0, red #F01020, black ground) — theme primary set to the sampled blue (#1E8FE8, deepened a step for contrast), dark to his graphics' near-black. The green/gold STE variant on the Welcome poster is West Iredell's team colours, not STE's, and was not used as the site palette."],"colors":{"dark":"#0A0A0C","primary":"#1E8FE8","source":"Sampled from the brand's own STE Kids Day poster (Dec 2, 2026): electric blue #2090F0 and red #F01020 brush accents on a black ground; the core logo is black-and-white. Theme primary = the sampled blue deepened one step (#1E8FE8) for contrast on light surfaces; dark = the poster's near-black #0A0A0C."},"dec1Checks":{"clarityAtAGlance":"PASS — eyebrow states 'Statesville, NC · Athlete Brand & Movement'; headline is his own motto; subheadline says plainly what STE is (gear, women's line, Kids Day, school visits) and who runs it; service names are his own lines and events (The Drip, Pretty N Poppin, STE Kids Day, School Visits & the Book, Welcome to the Family).","heroHyperReal":"PASS — generated hyper-realistic hero pair, realism-inspected: desktop = Black athlete from behind under stadium lights, black skull cap + electric-blue STE-style arm sleeve, ball in hand (subject right, clean dark left third); mobile = the same world, player filling the frame. No text, no logos, no faces. The first desktop take (light-skinned player) was rejected and regenerated to match the brand's athletes.","heroRenderSize":"PASS both viewports — desktop (2048×1152): the player occupies the right ≈48% of frame width × ≈100% of height; mobile (1126×1689): the player occupies ≈85% of frame width × ≈95% of height, unmistakable at render size. Measured on the finished files.","hoursProminent":"Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows only (orders by DM, drops announced on Instagram, Kids Day/school visits announced on Instagram), because he publishes no clock hours. No time invented.","imageCount":"13 instances (hero pair + 5 service images + 8 gallery images, with overlap between services and gallery; 11 unique files: hero pair, logo, 4 generated stills, 4 of his real brand images).","mapRealGoogleEmbed":"PASS — map set to his confirmed town: {query: 'Statesville, NC', zoom: 11}. No street address is published or asserted anywhere; the address line carries the locality only (Goliath/Just Greatness precedent).","pop":"PASS — black + electric-blue poster register straight off his own graphics, Bebas Neue poster caps, boxing-glove 3D point figure with particles, 13 image instances, his own motto as the headline and CTA band, his own posters and product shots in the gallery, real email + DM click paths throughout."},"fieldGaps":["logo: STEP 2 of the sourcing order — his real logo EXISTS (the STE monogram is his Instagram profile image) but only at 150×150, too small to ship. An exact recreation was generated from the original image as reference and hand-matted locally; spelling and every element (interlock, bolt, arc, letterspaced wordmark line) verified against the original. Recorded here per the sourcing order; swap in a higher-res original if he supplies one.","phone: he publishes NO phone number anywhere — phone is null (the factory validator hides placeholder numbers at build time, so none can render). Contact is carried by his published email dkywuan93@gmail.com, the Facebook/Instagram DM routes and the booking form.","address: no street address published — the address line carries his confirmed locality 'Statesville, NC' only (the Goliath locality precedent) so the footer Visit card and the real Google Map embed render; the map shows Statesville at zoom 11. Never invent a street address for him.","hours: he publishes no hours — the hours rows are descriptive (DM ordering, Instagram drop announcements, event announcements), each a true statement of how STE runs, listed here as placeholders of form, not of fact.","prices: NO product prices are published anywhere in his materials — every service price is null rather than invented. His posts announce drops and take orders by DM.","children's book title: his caption truncates it ('my children's book \"On…') and no full title appears in any material pulled — the book is referenced on the mock without a title. Never invent one.","photos: 4 of his real brand images ship (Pretty N Poppin product shot, STE Kids Day poster, in-game drip photo, Welcome to the Family poster). The kindergarten flyer and the Oprah/NIL summary screenshot were used as research only and do NOT ship as assets; the team tunnel group photo was also not shipped. 4 generated stills fill the remaining slots and are concept imagery in his brand's world.","Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress/matte) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as strive-to-elevate-hero.webp / strive-to-elevate-hero-mobile.webp.","rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. His 142 IG followers are an audience number, not reviews, and are not presented as such.","model3d: 'boxing-glove' (athlete training/fight figure — the library's closest match for an athlete brand; fleet-unique: no other mock uses it) assigned; particles explicitly true."],"fonts":{"chosen":{"accent":"Instrument Serif","body":"Manrope","display":"Bebas Neue"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — his graphics run on tall condensed poster caps (the Kids Day and Welcome posters' brush-and-block headlines) over a letterspaced classic-serif logo; Bebas Neue is the library's tall athletic poster cap, and the serif character of his brand is carried by the logo artwork itself and the Instrument Serif accent. (b) READABLE — Bebas Neue headings + Manrope body are clean, highly legible faces; no script or brush face in any page text (his brush lettering lives only inside his own poster artwork in the gallery). DISTINCT — the Bebas Neue / Manrope / Instrument Serif trio is used by no other mock (men-at-mowers is Bebas/Barlow, taylors is Bebas/Inter, rdj is Oswald/Manrope).","identified":"Poster display lettering = hand-brushed caps + tall block caps (Kids Day / Welcome to the Family posters); logo wordmark = letterspaced classic serif caps. No standalone brand font files exist; matched from the factory library per Role 1.5.","why":"Bebas Neue carries the poster-caps energy of his own graphics at headline sizes while staying crisp and readable; Manrope gives a clean athletic body; Instrument Serif italic accents echo the serif in his monogram. Set EXPLICITLY in the JSON — never the vibe default."}},"about":"Strive To Elevate — STE — is Ky'Wuan Dukes' athlete brand and movement out of Statesville, NC. Built to Inspire. Born to Elevate. What started as gear — STE skull caps and arm sleeves spotted on players all over the county — is now a women's line (Pretty N Poppin), a free STE Kids Day for Statesville kids, classroom visits where Ky'Wuan reads his children's book, and a family that keeps welcoming local athletes in. STE is a way of life: elevating, by all means.","address":"Statesville, NC","announcement":{"hours":"Statesville, NC · DM or email to reach STE","mobilePill":"Strive To Elevate · Statesville, NC","showAddress":false},"booking":{"cardSubtitle":"Strive To Elevate · Statesville, NC · By DM or email","cardTitle":"Reach STE","closedDays":[],"closedNote":null,"extraField":{"label":"What's it about?","placeholder":"Gear, Kids Day, a school visit, the women's line…"},"eyebrow":"Reach STE","footnote":null,"notesField":{"label":"Your message","placeholder":"What you're after, sizes if it's gear, and the best way to reach you…"},"slots":null,"submitLabel":"Send It to STE","text":"Everything at STE starts with a message. Gear orders, a spot on the Kids Day list, a school visit, the women's line — DM @strive2elevate.llc on Instagram, message Ky'Wuan on Facebook, or email dkywuan93@gmail.com.","title":["Get On","The List"]},"businessName":"Strive To Elevate","ctaBand":{"bookLabel":"Reach STE ↓","callLabel":null,"kicker":"STE · A way of life · Statesville, NC","title":["Built to Inspire.","*Born to Elevate.*"]},"ctaText":null,"effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"dkywuan93@gmail.com","fonts":{"accent":"Instrument Serif","body":"Manrope","display":"Bebas Neue"},"footer":{"about":null,"button":{"label":"Reach STE","target":"schedule"},"extraLink":null,"kicker":"Strive To Elevate · Statesville, NC","title":"Elevating, by all means."},"gallery":{"eyebrow":"STRIVE TO ELEVATE","images":[{"alt":"STE drip in game — a local quarterback wearing the STE arm sleeve under the lights (the brand's own photo)","src":"generated/strive-to-elevate-photo-3.jpg"},{"alt":"The STE Kids Day poster — Statesville, NC, ages 8–16, free food and a big sneaker release weekend (the brand's own poster)","src":"generated/strive-to-elevate-photo-2.jpg"},{"alt":"Welcome to the Family — West Iredell Football's Jaquan Wasson joins STE (the brand's own poster)","src":"generated/strive-to-elevate-photo-4.jpg"},{"alt":"The Pretty N Poppin black satin pajama set, front and back, with the STE mark on the pocket (the brand's own product shot)","src":"generated/strive-to-elevate-photo-1.jpg"},{"alt":"STE-style skull caps and arm sleeves in blue, red, black and neon laid out on the turf beside a football","src":"generated/strive-to-elevate-gen-1.jpg"},{"alt":"Story time — an open picture book read to a circle of kids on a classroom rug","src":"generated/strive-to-elevate-gen-2.jpg"},{"alt":"A row of fresh sneakers lined up on the turf at golden hour — Kids Day sneaker-release energy","src":"generated/strive-to-elevate-gen-3.jpg"},{"alt":"First light, laces tied — an athlete on the bench at dawn, STE skull cap beside him","src":"generated/strive-to-elevate-gen-4.jpg"}],"text":"The movement as it happens — STE gear in real games, the Kids Day and Family posters, the Pretty N Poppin set, and the mornings that built it. Straight from @strive2elevate.llc.","title":["The Movement,","*In Pictures.*"]},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/strive-to-elevate-hero.webp","mobile":"generated/strive-to-elevate-hero-mobile.webp","video":null,"videoMobile":null},"eyebrow":"Statesville, NC · Athlete Brand & Movement","headline":["Built to Inspire.","*Born to Elevate.*"],"primaryCta":{"label":"Reach STE","target":"schedule"},"scrollCue":"See The Movement","secondaryCta":{"label":"What STE Does","target":"services"},"stats":[{"label":"HBCU athlete to sign an NIL endorsement deal — Bojangles","value":"1st"},{"label":"Ages welcomed at STE Kids Day in Statesville","value":"8–16"},{"label":"Posts of drops, drip & family on @strive2elevate.llc","value":"41"}],"subheadline":"Strive To Elevate is **Ky'Wuan Dukes' athlete brand out of Statesville, NC** — STE gear worn under Friday-night lights, the Pretty N Poppin women's line, a free Kids Day for local kids, and school visits with his children's book. A movement, not just merch.","tagline":"Athlete Brand · The Drip · Pretty N Poppin · Kids Day · Statesville, NC"},"hours":[{"days":"Gear & Orders","time":"By DM — Instagram @strive2elevate.llc or email dkywuan93@gmail.com"},{"days":"New Drops","time":"Announced first on Instagram @strive2elevate.llc"},{"days":"Kids Day & School Visits","time":"Announced on Instagram — DM to get your child on the list"}],"lead":{"askQuote":"I need a website asap","askType":"direct","askerHandle":"Ky'Wuan Dukes · facebook.com/kywuan.dukes","askerName":"Ky'Wuan Dukes","contactMethod":"Facebook Message (facebook.com/kywuan.dukes), email dkywuan93@gmail.com, or Instagram DM (@strive2elevate.llc)","platform":"Facebook","postDate":"2026-07-28","sourcePostUrl":"https://www.facebook.com/kywuan.dukes/posts/pfbid028atcEMgJMT6KHibtyiokkJ4DwvsKw14azphd8i8Dn8oPT2DQtzox4WT6JLtso4DYl"},"logo":{"alt":"Strive To Elevate — the STE interlocking serif monogram with lightning bolt and STRIVE TO ELEVATE spelled beneath (faithful recreation of the brand's own logo; the original is a 150px profile image)","src":"generated/strive-to-elevate-logo.png","withName":true},"map":{"query":"Statesville, NC","zoom":11},"model3d":"boxing-glove","model3dTrade":"athlete brand & movement — training/fight figure","nav":[{"label":"Home","target":"top"},{"label":"What STE Does","target":"services"},{"label":"Gallery","target":"gallery"},{"label":"Reach STE","target":"schedule"}],"navCta":{"label":"DM STE","target":"schedule"},"phone":null,"press":[],"process":{"eyebrow":"The Movement","numbers":[],"numbersTitle":null,"promises":["His own words: 'Built to Inspire. Born to Elevate.'","Founded by Ky'Wuan Dukes — Statesville, NC","Featured in Oprah Winfrey's 'Oprah Rising' campaign","Free for the kids: STE Kids Day, ages 8–16"],"promisesTitle":"What STE stands on","steps":[{"body":"At Johnson C. Smith University, Ky'Wuan Dukes became the first HBCU athlete to sign an NIL endorsement deal — with Bojangles. The door he walked through is the one he now holds open.","icon":"bolt","title":"The First NIL Deal"},{"body":"He founded Strive To Elevate: gear first — skull caps and arm sleeves spotted on players all over the county on Friday nights — then a women's line, Pretty N Poppin.","icon":"fire","title":"STE Is Born"},{"body":"Kids Day in Statesville with free food and a sneaker-release weekend, classroom readings of his children's book, local athletes welcomed to the family. A way of life, a movement — elevating, by all means.","icon":"heart","title":"The Movement Gives Back"}],"text":"STE runs the personal way — no store, no middleman. You see the drop on Instagram, you DM, you talk to Ky'Wuan. And when the movement shows up for Statesville's kids, it shows up free.","title":["From Statesville,","*For Statesville.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"button":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The gear that started it — STE skull caps and arm sleeves, spotted in game on players all over the county. Drops land on Instagram; every order starts with a DM.","icon":"bolt","image":"generated/strive-to-elevate-gen-1.jpg","name":"The Drip — STE Gear","price":null},{"blurb":"The ladies' side of STE — the black satin Pretty N Poppin pajama set with the STE mark on the pocket, and womenswear in the works. Watch the drops on @strive2elevate.llc.","icon":"sparkles","image":"generated/strive-to-elevate-photo-1.jpg","name":"Pretty N Poppin — Women's Line","price":null},{"blurb":"A free day Ky'Wuan puts together for Statesville kids, ages 8–16 — free food, snacks and drinks, a big sneaker release weekend, and a shot at being part of a commercial shoot. Only 10–15 spots: DM to get your child on the list.","icon":"gift","image":"generated/strive-to-elevate-photo-2.jpg","name":"STE Kids Day","price":null},{"blurb":"Ky'Wuan visits local classrooms as a guest author, reading his children's book and telling kids straight: dream big, value education, and never let your circumstances decide your future.","icon":"heart","image":"generated/strive-to-elevate-gen-2.jpg","name":"School Visits & His Children's Book","price":null},{"blurb":"STE backs local athletes out loud — like West Iredell Football's Jaquan Wasson, welcomed to the family. Be great: that's the standard, on the field and off it.","icon":"trophy","image":"generated/strive-to-elevate-photo-4.jpg","name":"Welcome to the Family","price":null}],"servicesSection":{"button":null,"eyebrow":"What STE Does","featuredLabel":"Reach STE →","text":"One brand, five ways it shows up — gear, the women's line, Kids Day, school visits, and the family. Everything is announced on Instagram and starts with a DM.","title":"More Than Merch."},"slug":"strive-to-elevate","social":{"facebook":"https://facebook.com/kywuan.dukes","instagram":"https://instagram.com/strive2elevate.llc"},"theme":{"dark":"#0A0A0C","primary":"#1E8FE8"},"town":"Statesville, NC","trade":"Athlete brand & movement — gear, women's line, community","vibe":"street"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T13:54-05:00",
+        "stage": "build start — gate check: direct ask Jul 28, 2026 on his own Facebook profile (proof post pfbid028atcEMgJMT6…) 'I need a website asap' — GATE PASS; identity confirmed by the Dec 2, 2026 Chrome deep pass (Strive To Elevate / STE, Ky'Wuan Dukes' athlete brand, Statesville NC); contact paths = Facebook Message + published business email dkywuan93@gmail.com + Instagram @strive2elevate.llc; NO website linked anywhere (his brand IG bio carries no link at all) — Dec 2 no-website gate PASS"
+      },
+      {
+        "at": "2026-12-02T13:54-05:00 → 14:02-05:00",
+        "stage": "research via connectors: instagram-cli profile for @strive2elevate.llc (142 followers, 41 posts, bio: 'STE Created by KyWuan Dukes — Built to Inspire. Born to Elevate. STE is a way of LIFE, a Movement… that's Elevating BY ALL means. —KD'; NO website, NO bio links). Post thumbnails pulled via hatch-zeitgeist and viewed one by one: the women's-line logo reveal (pink/chrome STE crown mark), the STE Kids Day poster (Statesville NC; ages 8–16; 10–15 spots; free food/snacks/drinks; big sneaker release weekend; commercial-shoot chance; 'DM me to get your child on the list'; STE skull caps + arm sleeves laid out in the photo), the 'Pretty N Poppin' black satin pajama set product shot (front/back, STE pocket logo), the kindergarten guest-author flyer (he reads his children's book at school; 'community leader and influencer from Statesville, North Carolina'; goal: inspire children to dream big), an in-game action photo (local QB wearing the STE arm sleeve — 'in game DRIP spotted on some of your very own stars around the county'), the 'Welcome to the Family' poster (Jaquan Wasson, West Iredell Football, welcomed into STE; STE monogram in green/gold), a screenshot he posted noting his Oprah Rising feature + the first-HBCU NIL Bojangles deal + Johnson C. Smith University (research only — NOT shipped as an asset), and a team tunnel photo in STE 'Be Great' skull caps (not shipped — group photo). Colours sampled from his own Kids Day poster: electric blue #2090F0 and red #F01020 on a black ground."
+      },
+      {
+        "at": "2026-12-02T14:02-05:00 → 14:12-05:00",
+        "stage": "assets: LOGO step 2 of the sourcing order — his real STE monogram (interlocking S/T/E serif letters, lightning bolt, arc, 'STRIVE TO ELEVATE' letterspaced beneath) exists as his IG profile image but only at 150px, so an exact recreation was generated from the original as reference (spelling verified letter-by-letter: STRIVE TO ELEVATE), then hand-matted locally (alpha from luminance ramp, faint-alpha floor zeroed) to a truly transparent PNG; QA composites on white / dark / mid-tone / cream + pixel-zoom at the bolt/lettering junction — PASS, no box/halo/fringe. Hero pair generated hyper-realistic (Black athlete from behind, black skull cap + electric-blue arm sleeve, ball in hand, stadium lights at dusk; first desktop take rendered a light-skinned player and was regenerated to match the brand's world). 4 thematic stills generated + realism-inspected (gear flat-lay mirroring his own Kids Day product layout, classroom book reading, sneaker row at golden hour, dawn cleat-tying). 4 of his real brand images ship (pajama product shot, Kids Day poster, in-game drip photo, Welcome to the Family poster), prepped 1400w JPG q84. Canva finish could not run via the connector (standing gap) — PIL finish instead, recorded in fieldGaps."
+      },
+      {
+        "at": "2026-12-02T14:12-05:00",
+        "stage": "JSON written in the rich Eclipse schema (modelled on just-greatness.json + breazy-care-services.json). mocks:check + local build + push + live verify follow."
+      },
+      {
+        "at": "2026-12-02T14:20-05:00 → 15:24-05:00",
+        "stage": "PUBLISH: mocks:check clean for the slug (one soft model3d trade-string warning, same class as shipped mocks). Local --local build abandoned — 7 sibling batch builds were contending the shared clone (documented fleet condition), so per the fleet fallback the mock was published by git: commit df3ee0d (mocks/strive-to-elevate.json + generated/strive-to-elevate-*), pushed to origin/main. The Vercel deploy queue then stalled fleet-wide ~2 hours (report frozen at sibling commit 9b13370); the page went live with deploy commit 98ab63a at 15:24 EST."
+      },
+      {
+        "at": "2026-12-02T15:24-05:00 → 15:35-05:00",
+        "stage": "LIVE VERIFY PASS against https://boro-mocks.vercel.app/strive-to-elevate/ — factory report: slug status live, errors []. Live HTML: exact footer label, noindex, Bebas Neue / Manrope / Instrument Serif in markup, dkywuan93@gmail.com + FB/IG links present, real Google Maps embed (Statesville, NC), motto headline, Kids Day + Pretty N Poppin sections, zero Taylor's/Statesboro data, no placeholder phone. All 15 served asset URLs 200. Live logo.webp fetched + re-composited — true alpha, monogram + wordmark clean. Bookkeeping: Space send-order entry (rank 54) with proof link + contact route + VERIFIED stamp; dataset #57; deep-pass checkpoint W073 updated. Nobody contacted; sending HELD."
+      }
+    ],
+    "builtFrom": [
+      "GATE CHECK (Dec 1 + Dec 2 rules) PASS Dec 2, 2026: (1) DIRECT ASK — Ky'Wuan Dukes' own Facebook post, Jul 28, 2026: 'I need a website asap' (proof: https://www.facebook.com/kywuan.dukes/posts/pfbid028atcEMgJMT6KHibtyiokkJ4DwvsKw14azphd8i8Dn8oPT2DQtzox4WT6JLtso4DYl). (2) IDENTITY — confirmed by the Dec 2, 2026 Chrome deep pass and re-confirmed via the Instagram connector: the brand account @strive2elevate.llc ('StriveToElevate', 142 followers, 41 posts) states 'STE Created by KyWuan Dukes'; his FB bio carries 'STE CEO' and the published business contact dkywuan93@gmail.com. (3) CONTACT — Facebook Message on his verified profile (6.5K followers), the published email, and Instagram DM. (4) NO-WEBSITE GATE — no website linked anywhere: the brand IG has no bio link and no site exists in any of his materials. Rule 31 clear.",
+      "Every fact in this JSON traces to Ky'Wuan's own materials: the motto 'Built to Inspire. Born to Elevate' (brand bio + both posters), 'STE is a way of LIFE, a Movement… Elevating BY ALL means' (brand bio), the Kids Day terms (ages 8–16, 10–15 spots, free food/snacks/drinks, big sneaker release weekend, commercial-shoot chance, DM to get on the list — his own poster), the gear (skull caps + arm sleeves in his poster photo and the in-game drip post), the Pretty N Poppin pajama set + 'Womenswear is currently in the works' (his posts), the children's book + school readings (his post + the school flyer: East Elementary / kindergarten guest-author visit; 'community leader and influencer from Statesville, North Carolina'), the athlete welcome (Jaquan Wasson, West Iredell Football — his poster), and his story (Johnson C. Smith University football; first HBCU athlete to sign an NIL endorsement deal, with Bojangles; featured in Oprah Winfrey's 'Oprah Rising' campaign — from the summary screenshot he posted to his own brand account, consistent with his FB bio's '1st (NIL) HBCU Athlete @bojangles').",
+      "Colours sampled from his own STE Kids Day poster (electric blue #2090F0, red #F01020, black ground) — theme primary set to the sampled blue (#1E8FE8, deepened a step for contrast), dark to his graphics' near-black. The green/gold STE variant on the Welcome poster is West Iredell's team colours, not STE's, and was not used as the site palette."
+    ],
+    "colors": {
+      "dark": "#0A0A0C",
+      "primary": "#1E8FE8",
+      "source": "Sampled from the brand's own STE Kids Day poster (Dec 2, 2026): electric blue #2090F0 and red #F01020 brush accents on a black ground; the core logo is black-and-white. Theme primary = the sampled blue deepened one step (#1E8FE8) for contrast on light surfaces; dark = the poster's near-black #0A0A0C."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "PASS — eyebrow states 'Statesville, NC · Athlete Brand & Movement'; headline is his own motto; subheadline says plainly what STE is (gear, women's line, Kids Day, school visits) and who runs it; service names are his own lines and events (The Drip, Pretty N Poppin, STE Kids Day, School Visits & the Book, Welcome to the Family).",
+      "heroHyperReal": "PASS — generated hyper-realistic hero pair, realism-inspected: desktop = Black athlete from behind under stadium lights, black skull cap + electric-blue STE-style arm sleeve, ball in hand (subject right, clean dark left third); mobile = the same world, player filling the frame. No text, no logos, no faces. The first desktop take (light-skinned player) was rejected and regenerated to match the brand's athletes.",
+      "heroRenderSize": "PASS both viewports — desktop (2048×1152): the player occupies the right ≈48% of frame width × ≈100% of height; mobile (1126×1689): the player occupies ≈85% of frame width × ≈95% of height, unmistakable at render size. Measured on the finished files.",
+      "hoursProminent": "Structured 3-row hours feeding the footer Hours card, header ribbon (announcement.hours) and booking card row — descriptive rows only (orders by DM, drops announced on Instagram, Kids Day/school visits announced on Instagram), because he publishes no clock hours. No time invented.",
+      "imageCount": "13 instances (hero pair + 5 service images + 8 gallery images, with overlap between services and gallery; 11 unique files: hero pair, logo, 4 generated stills, 4 of his real brand images).",
+      "mapRealGoogleEmbed": "PASS — map set to his confirmed town: {query: 'Statesville, NC', zoom: 11}. No street address is published or asserted anywhere; the address line carries the locality only (Goliath/Just Greatness precedent).",
+      "pop": "PASS — black + electric-blue poster register straight off his own graphics, Bebas Neue poster caps, boxing-glove 3D point figure with particles, 13 image instances, his own motto as the headline and CTA band, his own posters and product shots in the gallery, real email + DM click paths throughout."
+    },
+    "fieldGaps": [
+      "logo: STEP 2 of the sourcing order — his real logo EXISTS (the STE monogram is his Instagram profile image) but only at 150×150, too small to ship. An exact recreation was generated from the original image as reference and hand-matted locally; spelling and every element (interlock, bolt, arc, letterspaced wordmark line) verified against the original. Recorded here per the sourcing order; swap in a higher-res original if he supplies one.",
+      "phone: he publishes NO phone number anywhere — phone is null (the factory validator hides placeholder numbers at build time, so none can render). Contact is carried by his published email dkywuan93@gmail.com, the Facebook/Instagram DM routes and the booking form.",
+      "address: no street address published — the address line carries his confirmed locality 'Statesville, NC' only (the Goliath locality precedent) so the footer Visit card and the real Google Map embed render; the map shows Statesville at zoom 11. Never invent a street address for him.",
+      "hours: he publishes no hours — the hours rows are descriptive (DM ordering, Instagram drop announcements, event announcements), each a true statement of how STE runs, listed here as placeholders of form, not of fact.",
+      "prices: NO product prices are published anywhere in his materials — every service price is null rather than invented. His posts announce drops and take orders by DM.",
+      "children's book title: his caption truncates it ('my children's book \"On…') and no full title appears in any material pulled — the book is referenced on the mock without a title. Never invent one.",
+      "photos: 4 of his real brand images ship (Pretty N Poppin product shot, STE Kids Day poster, in-game drip photo, Welcome to the Family poster). The kindergarten flyer and the Oprah/NIL summary screenshot were used as research only and do NOT ship as assets; the team tunnel group photo was also not shipped. 4 generated stills fill the remaining slots and are concept imagery in his brand's world.",
+      "Canva finish: the Canva connector cannot upload local files (standing documented gap), so generated assets were finished locally with PIL (resize/compress/matte) instead — recorded as a gap, as on prior mocks. The finished heroes ship from the lead's canva/ folder as strive-to-elevate-hero.webp / strive-to-elevate-hero-mobile.webp.",
+      "rating / reviewCount / reviews: no verified customer reviews sourced — sections hidden. His 142 IG followers are an audience number, not reviews, and are not presented as such.",
+      "model3d: 'boxing-glove' (athlete training/fight figure — the library's closest match for an athlete brand; fleet-unique: no other mock uses it) assigned; particles explicitly true."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Manrope",
+        "display": "Bebas Neue"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — his graphics run on tall condensed poster caps (the Kids Day and Welcome posters' brush-and-block headlines) over a letterspaced classic-serif logo; Bebas Neue is the library's tall athletic poster cap, and the serif character of his brand is carried by the logo artwork itself and the Instrument Serif accent. (b) READABLE — Bebas Neue headings + Manrope body are clean, highly legible faces; no script or brush face in any page text (his brush lettering lives only inside his own poster artwork in the gallery). DISTINCT — the Bebas Neue / Manrope / Instrument Serif trio is used by no other mock (men-at-mowers is Bebas/Barlow, taylors is Bebas/Inter, rdj is Oswald/Manrope).",
+      "identified": "Poster display lettering = hand-brushed caps + tall block caps (Kids Day / Welcome to the Family posters); logo wordmark = letterspaced classic serif caps. No standalone brand font files exist; matched from the factory library per Role 1.5.",
+      "why": "Bebas Neue carries the poster-caps energy of his own graphics at headline sizes while staying crisp and readable; Manrope gives a clean athletic body; Instrument Serif italic accents echo the serif in his monogram. Set EXPLICITLY in the JSON — never the vibe default."
+    }
+  },
+  "about": "Strive To Elevate — STE — is Ky'Wuan Dukes' athlete brand and movement out of Statesville, NC. Built to Inspire. Born to Elevate. What started as gear — STE skull caps and arm sleeves spotted on players all over the county — is now a women's line (Pretty N Poppin), a free STE Kids Day for Statesville kids, classroom visits where Ky'Wuan reads his children's book, and a family that keeps welcoming local athletes in. STE is a way of life: elevating, by all means.",
+  "address": "Statesville, NC",
+  "announcement": {
+    "hours": "Statesville, NC · DM or email to reach STE",
+    "mobilePill": "Strive To Elevate · Statesville, NC",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Strive To Elevate · Statesville, NC · By DM or email",
+    "cardTitle": "Reach STE",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What's it about?",
+      "placeholder": "Gear, Kids Day, a school visit, the women's line…"
+    },
+    "eyebrow": "Reach STE",
+    "footnote": null,
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "What you're after, sizes if it's gear, and the best way to reach you…"
+    },
+    "slots": null,
+    "submitLabel": "Send It to STE",
+    "text": "Everything at STE starts with a message. Gear orders, a spot on the Kids Day list, a school visit, the women's line — DM @strive2elevate.llc on Instagram, message Ky'Wuan on Facebook, or email dkywuan93@gmail.com.",
+    "title": [
+      "Get On",
+      "The List"
+    ]
+  },
+  "businessName": "Strive To Elevate",
+  "ctaBand": {
+    "bookLabel": "Reach STE ↓",
+    "callLabel": null,
+    "kicker": "STE · A way of life · Statesville, NC",
+    "title": [
+      "Built to Inspire.",
+      "*Born to Elevate.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "dkywuan93@gmail.com",
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Manrope",
+    "display": "Bebas Neue"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Reach STE",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Strive To Elevate · Statesville, NC",
+    "title": "Elevating, by all means."
+  },
+  "gallery": {
+    "eyebrow": "STRIVE TO ELEVATE",
+    "images": [
+      {
+        "alt": "STE drip in game — a local quarterback wearing the STE arm sleeve under the lights (the brand's own photo)",
+        "src": "generated/strive-to-elevate-photo-3.jpg"
+      },
+      {
+        "alt": "The STE Kids Day poster — Statesville, NC, ages 8–16, free food and a big sneaker release weekend (the brand's own poster)",
+        "src": "generated/strive-to-elevate-photo-2.jpg"
+      },
+      {
+        "alt": "Welcome to the Family — West Iredell Football's Jaquan Wasson joins STE (the brand's own poster)",
+        "src": "generated/strive-to-elevate-photo-4.jpg"
+      },
+      {
+        "alt": "The Pretty N Poppin black satin pajama set, front and back, with the STE mark on the pocket (the brand's own product shot)",
+        "src": "generated/strive-to-elevate-photo-1.jpg"
+      },
+      {
+        "alt": "STE-style skull caps and arm sleeves in blue, red, black and neon laid out on the turf beside a football",
+        "src": "generated/strive-to-elevate-gen-1.jpg"
+      },
+      {
+        "alt": "Story time — an open picture book read to a circle of kids on a classroom rug",
+        "src": "generated/strive-to-elevate-gen-2.jpg"
+      },
+      {
+        "alt": "A row of fresh sneakers lined up on the turf at golden hour — Kids Day sneaker-release energy",
+        "src": "generated/strive-to-elevate-gen-3.jpg"
+      },
+      {
+        "alt": "First light, laces tied — an athlete on the bench at dawn, STE skull cap beside him",
+        "src": "generated/strive-to-elevate-gen-4.jpg"
+      }
+    ],
+    "text": "The movement as it happens — STE gear in real games, the Kids Day and Family posters, the Pretty N Poppin set, and the mornings that built it. Straight from @strive2elevate.llc.",
+    "title": [
+      "The Movement,",
+      "*In Pictures.*"
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/strive-to-elevate-hero.webp",
+      "mobile": "generated/strive-to-elevate-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesville, NC · Athlete Brand & Movement",
+    "headline": [
+      "Built to Inspire.",
+      "*Born to Elevate.*"
+    ],
+    "primaryCta": {
+      "label": "Reach STE",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Movement",
+    "secondaryCta": {
+      "label": "What STE Does",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "HBCU athlete to sign an NIL endorsement deal — Bojangles",
+        "value": "1st"
+      },
+      {
+        "label": "Ages welcomed at STE Kids Day in Statesville",
+        "value": "8–16"
+      },
+      {
+        "label": "Posts of drops, drip & family on @strive2elevate.llc",
+        "value": "41"
+      }
+    ],
+    "subheadline": "Strive To Elevate is **Ky'Wuan Dukes' athlete brand out of Statesville, NC** — STE gear worn under Friday-night lights, the Pretty N Poppin women's line, a free Kids Day for local kids, and school visits with his children's book. A movement, not just merch.",
+    "tagline": "Athlete Brand · The Drip · Pretty N Poppin · Kids Day · Statesville, NC"
+  },
+  "hours": [
+    {
+      "days": "Gear & Orders",
+      "time": "By DM — Instagram @strive2elevate.llc or email dkywuan93@gmail.com"
+    },
+    {
+      "days": "New Drops",
+      "time": "Announced first on Instagram @strive2elevate.llc"
+    },
+    {
+      "days": "Kids Day & School Visits",
+      "time": "Announced on Instagram — DM to get your child on the list"
+    }
+  ],
+  "lead": {
+    "askQuote": "I need a website asap",
+    "askType": "direct",
+    "askerHandle": "Ky'Wuan Dukes · facebook.com/kywuan.dukes",
+    "askerName": "Ky'Wuan Dukes",
+    "contactMethod": "Facebook Message (facebook.com/kywuan.dukes), email dkywuan93@gmail.com, or Instagram DM (@strive2elevate.llc)",
+    "platform": "Facebook",
+    "postDate": "2026-07-28",
+    "sourcePostUrl": "https://www.facebook.com/kywuan.dukes/posts/pfbid028atcEMgJMT6KHibtyiokkJ4DwvsKw14azphd8i8Dn8oPT2DQtzox4WT6JLtso4DYl"
+  },
+  "logo": {
+    "alt": "Strive To Elevate — the STE interlocking serif monogram with lightning bolt and STRIVE TO ELEVATE spelled beneath (faithful recreation of the brand's own logo; the original is a 150px profile image)",
+    "src": "generated/strive-to-elevate-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Statesville, NC",
+    "zoom": 11
+  },
+  "model3d": "boxing-glove",
+  "model3dTrade": "athlete brand & movement — training/fight figure",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What STE Does",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Reach STE",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "DM STE",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "The Movement",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "His own words: 'Built to Inspire. Born to Elevate.'",
+      "Founded by Ky'Wuan Dukes — Statesville, NC",
+      "Featured in Oprah Winfrey's 'Oprah Rising' campaign",
+      "Free for the kids: STE Kids Day, ages 8–16"
+    ],
+    "promisesTitle": "What STE stands on",
+    "steps": [
+      {
+        "body": "At Johnson C. Smith University, Ky'Wuan Dukes became the first HBCU athlete to sign an NIL endorsement deal — with Bojangles. The door he walked through is the one he now holds open.",
+        "icon": "bolt",
+        "title": "The First NIL Deal"
+      },
+      {
+        "body": "He founded Strive To Elevate: gear first — skull caps and arm sleeves spotted on players all over the county on Friday nights — then a women's line, Pretty N Poppin.",
+        "icon": "fire",
+        "title": "STE Is Born"
+      },
+      {
+        "body": "Kids Day in Statesville with free food and a sneaker-release weekend, classroom readings of his children's book, local athletes welcomed to the family. A way of life, a movement — elevating, by all means.",
+        "icon": "heart",
+        "title": "The Movement Gives Back"
+      }
+    ],
+    "text": "STE runs the personal way — no store, no middleman. You see the drop on Instagram, you DM, you talk to Ky'Wuan. And when the movement shows up for Statesville's kids, it shows up free.",
+    "title": [
+      "From Statesville,",
+      "*For Statesville.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The gear that started it — STE skull caps and arm sleeves, spotted in game on players all over the county. Drops land on Instagram; every order starts with a DM.",
+      "icon": "bolt",
+      "image": "generated/strive-to-elevate-gen-1.jpg",
+      "name": "The Drip — STE Gear",
+      "price": null
+    },
+    {
+      "blurb": "The ladies' side of STE — the black satin Pretty N Poppin pajama set with the STE mark on the pocket, and womenswear in the works. Watch the drops on @strive2elevate.llc.",
+      "icon": "sparkles",
+      "image": "generated/strive-to-elevate-photo-1.jpg",
+      "name": "Pretty N Poppin — Women's Line",
+      "price": null
+    },
+    {
+      "blurb": "A free day Ky'Wuan puts together for Statesville kids, ages 8–16 — free food, snacks and drinks, a big sneaker release weekend, and a shot at being part of a commercial shoot. Only 10–15 spots: DM to get your child on the list.",
+      "icon": "gift",
+      "image": "generated/strive-to-elevate-photo-2.jpg",
+      "name": "STE Kids Day",
+      "price": null
+    },
+    {
+      "blurb": "Ky'Wuan visits local classrooms as a guest author, reading his children's book and telling kids straight: dream big, value education, and never let your circumstances decide your future.",
+      "icon": "heart",
+      "image": "generated/strive-to-elevate-gen-2.jpg",
+      "name": "School Visits & His Children's Book",
+      "price": null
+    },
+    {
+      "blurb": "STE backs local athletes out loud — like West Iredell Football's Jaquan Wasson, welcomed to the family. Be great: that's the standard, on the field and off it.",
+      "icon": "trophy",
+      "image": "generated/strive-to-elevate-photo-4.jpg",
+      "name": "Welcome to the Family",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What STE Does",
+    "featuredLabel": "Reach STE →",
+    "text": "One brand, five ways it shows up — gear, the women's line, Kids Day, school visits, and the family. Everything is announced on Instagram and starts with a DM.",
+    "title": "More Than Merch."
+  },
+  "slug": "strive-to-elevate",
+  "social": {
+    "facebook": "https://facebook.com/kywuan.dukes",
+    "instagram": "https://instagram.com/strive2elevate.llc"
+  },
+  "theme": {
+    "dark": "#0A0A0C",
+    "primary": "#1E8FE8"
+  },
+  "town": "Statesville, NC",
+  "trade": "Athlete brand & movement — gear, women's line, community",
+  "vibe": "street"
+}
