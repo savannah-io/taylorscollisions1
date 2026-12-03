@@ -21,6 +21,10 @@
       {
         "at": "2026-12-02T21:38-05:00",
         "stage": "font distinctness correction (body Barlow → Archivo after Statesboro Gun & Pawn landed mid-flight with Archivo Black / Barlow; redeploy + live font re-verification follows)"
+      },
+      {
+        "at": "2026-12-02T21:47-05:00 → 22:05-05:00",
+        "stage": "publish + live verify PASS (publish commit 8a3c11c, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 15 assets staged; mocks:check clean for the slug, 1 advisory warning (model3d — no press model in the stockpile, gap logged). Local build hit the 280s timeout under shared-clone contention and was not retried — verification ran in full against the live deploy per fleet precedent. Deploy queued behind sibling commits and landed at report commit 79a04c3: slug live, 0 errors. Live page HTTP 200, 116,579 bytes; exact footer label + noindex + real Google Map embed (38 N Zetterower Ave) + tel:+19128713233 (phone x19) confirmed in LIVE markup; hours in all 3 placements; 0 Taylor's strings; all 15 asset URLs 200, page total ≈1.33 MB incl. HTML; paint-palette points file live (200); 19c053d overflow-x:clip confirmed in the live CSS bundle; LIVE logo.webp composited on white — their real CMYK lockup clean, spelling exact (dark-surface coverage via the template's mask machinery, present in live markup). FONT DISTINCTNESS CORRECTION + RE-VERIFY: Statesboro Gun & Pawn (LP-42) landed mid-flight with Archivo Black / Barlow / Newsreader — body switched Barlow → Archivo (commit 193f8b6), redeployed, and the live page re-checked: Archivo Black x12 / Archivo x20 / Instrument Serif x8, Barlow 0 refs, Anton 0 refs. Added to dataset as LP-44 + Mock Outreach Order Space LOCAL PROSPECTS section P44 (numbers taken at write time after re-reading both records; LP-1..LP-43 / P1..P43 already taken) + prospect checkpoint entry 48 updated)"
       }
     ],
     "builtFrom": [
