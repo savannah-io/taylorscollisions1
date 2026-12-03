@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T20:06-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Comfortaa / Nunito / Yellowtail)"
+      },
+      {
+        "at": "2026-12-02T20:12-05:00",
+        "stage": "publish (commit dc1154e, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 14 assets staged; mocks:check clean for the slug, 111 OK / 0 errors fleet-wide. Production stalled at 03f263c for ~25 min behind the fleet deploy queue (sibling commits in flight), then deployed dc1154e directly)"
+      },
+      {
+        "at": "2026-12-02T20:38-05:00",
+        "stage": "live verify PASS (production dc1154e; report: animal-attraction live, 0 errors, 0 warnings; live page HTTP 200, 119,406 bytes, ~0.66s, ≈932 KB total incl. assets; exact footer label + noindex + real Google Map embed (20514 E Highway 80, Statesboro, GA 30461, z15) + tel:+19127647090 + structured hours (Mon–Fri 7:30 AM–6:30 PM, Sat 8 AM–5 PM, Sun Closed) in live markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Comfortaa ×8 / Nunito ×32 / Yellowtail ×8, Anton absent (0 refs); 0 Taylor's strings; dog 3D points file live + particles on; all 15 asset URLs 200; LIVE logo.webp (170×160, mode alpha, luma 0.77) re-composited on cream and dark plum — clean; mobile fit: built on the current template — the 19c053d overflow-x:clip rule on html confirmed in the live CSS bundle; headless 390px measurement unavailable in the build sandbox, recorded in verify.md. Added to dataset as LP-30 + Mock Outreach Order Space LOCAL PROSPECTS section P30 (number taken at write time after re-reading dataset + Space — LP-1..LP-29 / P1..P29 taken; nothing renumbered) + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
