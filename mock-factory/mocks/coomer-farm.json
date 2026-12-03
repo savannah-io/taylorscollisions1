@@ -1,0 +1,349 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-03T14:20-05:00 → 14:35-05:00",
+        "stage": "research + gate (direct ask #214, Stephanie Coomer, Facebook Aug 12, 2026 — recommendation ask: 'Anyone know of a good website developer/builder? Not looking for something like Godaddy. An actual person.', 100 comments, proof on file. Identity CONFIRMED by Ju Dec 3, 2026: her business is Coomer Farm, Smithfield, VA — the in-thread 'Vegas Solutions' peer-to-peer mention was NOT her business. Website gate PASS: no standalone website exists (verified in the deep pass; the farm's only web presence is its Facebook Page facebook.com/coomerfarm, 3,991 followers). Contact gate PASS: Facebook Message via the Page. Facts from the farm's own Page description (mirrored verbatim on its directory listing) + Chicken Whisperer Magazine author bio + APA/Cochins International/United Orpington Club show records: small family farm established 2014; raises Large Fowl Exhibition Poultry; NPIP and AI Clean; varieties APA Black & Self Blue (Lavender) Orpingtons, LF Black & Blue Cochins, Bourbon Red Turkeys; Stephanie is a Natural Horsemanship trainer — no training offered currently, lessons on and off site; homemade jams and candles; distributor of Front View Feeds; Stephanie is an APA Master Exhibitor and Grand Master of Black Cochin Large Fowl; show record includes Ohio National 2022 Reserve English (Black Orpington Hen), Ohio National 2023 Reserve Asiatic (Black Cochin Pullet), Cochins International Large Fowl Overall winner, and the 2020 Orpington National Super Grand Champion hen. NO phone, email, street address, hours, or prices are published anywhere found → all null/descriptive placeholders, recorded in fieldGaps. Older directory mirrors list other states (IN/KY) from earlier years — NOT carried; town is Smithfield, VA per Ju's confirmed identification."
+      },
+      {
+        "at": "2026-12-03T14:35-05:00 → 15:05-05:00",
+        "stage": "assets (logo step 3 — CREATED, because none exists: genuine search found NO logo anywhere — the Facebook Page profile picture is a photograph of their Black Cochin hen, not artwork; no website exists. Created badge matched to the farm: gold/cream vintage line-art Cochin hen + horseshoe + COOMER FARM / EST. 2014 lettering (est. year from the farm's own description), generated on pure black and hand-matted locally per the Logan Round 2 recipe (smoothstep alpha 0.05→0.32, soft-floor zeroing, un-premultiply, alpha zeroed below max-channel 0.34); QA composites on white/navy/cream/mid-tone clean — crisp on dark, legible gold on white, no halo or box. The name is inside the artwork → withName=false. Hero pair + 10 thematic stills generated hyper-realistic, realism-inspected (heroes + turkey + horsemanship viewed first-hand — PASS; no waxy surfaces, no garbled text, no extra limbs). The farm's REAL Facebook profile photo of their own Black Cochin hen ships as photo-1 (gallery lead). PIL prep: heroes 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, standing fleet gap, recorded)"
+      }
+    ],
+    "builtFrom": [
+      "Direct ask #214 — Stephanie Coomer, Facebook, Aug 12, 2026: 'Anyone know of a good website developer/builder? Not looking for something like Godaddy. An actual person.' (100 comments). Proof: https://facebook.com/100000455235971/posts/pfbid0qezgVYuQmqyp1FTKe9BVQv2qeYTdCgBo5MPrcwApb5usSMZVKyt4nUCwjYuxGYsHl/",
+      "Identity confirmed by Ju (Dec 3, 2026): Stephanie Coomer's business is Coomer Farm — Smithfield, VA; exhibition poultry & equine; Facebook Page facebook.com/coomerfarm; contact = Facebook Message via the Page; no standalone website.",
+      "Farm facts strictly from the farm's own published Page description: 'Coomer Farm is a small family owned farm… established in 2014. We raise Exhibition Poultry. We are NPIP and AI Clean. Varieties include APA Black & Self Blue (Lavender, not yet APA recognized variety) Orpingtons, LF Black & Blue Cochin, and Bourbon Red Turkeys. Stephanie is also a Natural Horsemanship Trainer. We currently do not offer training, but do offer lessons both on and off site (within reasonable location). We also offer many varieties of homemade jams, and candles. We also are a distributor of Front View Feeds, top of the line Poultry feeds for all varieties and stages of life.'",
+      "Chicken Whisperer Magazine (Stephanie Coomer author bio): 'Stephanie Coomer is an APA Master Exhibitor and Grand Master of Black Cochin Large Fowl… a small farm raising Large Fowl Exhibition Poultry, and Natural Horsemanship.'",
+      "Show record from APA-sanctioned records: Ohio National 2022 — Reserve English, Coomer Farm Black Orpington Hen; Ohio National 2023 — Reserve Asiatic, Coomer Farm Black Cochin Pullet; Cochins International annual awards — Large Fowl Overall, Coomer Farm (Black + Blue); United Orpington Club 2020 National — Stephanie Coomer's Black hen was Best of Breed, Champion English, Champion Large Fowl, Top Orpington of the National Meet and Super Grand Champion of the Mega Show.",
+      "Logo: step 3 CREATED (none exists after genuine search — see buildLog). Palette: deep farm green + antique gold drawn from the created badge (gold #C9A227 family) and the hero's iridescent green-black Cochin plumage; set primary #20503A / dark #0E241A."
+    ],
+    "colors": {
+      "dark": "#0E241A",
+      "primary": "#20503A",
+      "source": "Created-badge antique gold on deep green + the hero Black Cochin's iridescent green-black plumage: primary deep farm green #20503A, dark #0E241A. The farm publishes no brand colours of its own (no logo/website) — palette is a build choice matched to its birds and badge, recorded as such."
+    },
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Manrope",
+        "display": "Fraunces"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the farm has no published typography (no logo/website); the deliberate match is heritage-farm: Fraunces' soft warm serif carries the vintage-badge character of the created logo and the APA show world, with Newsreader italic for accent words. (b) READABLE — Fraunces at display sizes + Manrope body are clean, highly legible faces; no script/display face in page text. Fleet-distinct: Mill Creek Equestrian (the nearest neighbour) runs Cormorant Garamond/Lato/DM Serif Display; Logan runs Fraunces/Lato/Fraunces — body and accent differ here. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field and verified in live markup with Anton = 0 refs."
+    },
+    "fieldGaps": [
+      "phone: the farm publishes NO phone number anywhere found → phone null (factory hides placeholders by design); contact block is carried by the Facebook Page message route + locality + booking form. Swap in the real number before any send.",
+      "email: no business email published anywhere found → email null; the booking form + Facebook Message carry contact. Swap in a real email before any send.",
+      "address: no street address published → address carries the locality only ('Smithfield, VA'); map is locality-level (Smithfield, VA, zoom 12) per spec — never invented.",
+      "hours: the farm publishes NO hours → structured hours carry descriptive rows (by appointment / message the Page / show-season note) in all 3 placements, listed here as placeholders, never presented as real opening hours.",
+      "prices: no prices published for birds, lessons, jam, candles, or feed → no prices shown anywhere on the mock.",
+      "location conflict: older third-party directory mirrors of the Page description list other states (Central Indiana / Gunlock, KY) from earlier years; NOT carried. Town used is Smithfield, VA per Ju's confirmed identification of the business (Dec 3, 2026).",
+      "photos: the farm's only pulled real photo is its Facebook Page profile picture (their own Black Cochin hen on shavings) — shipped as gallery lead photo-1. All other imagery is AI-GENERATED, hyper-realistic and realism-inspected, disclosed as concept imagery in gallery alt text; swap in the farm's real photos on a live build.",
+      "hero render-size check MEASURED from the finished files: desktop hero 1920×1280 — subject (Black Cochin hen, right side) ≈45% of width × ≈85% of height, large and unmistakable under the dimmed gradient's open side, dark barn wall clean on the left third; mobile hero 1080×1620 — subject ≈90% of width × ≈70% of height. Both PASS.",
+      "reviews: no verified review count/rating for the farm was found → rating/reviewCount null, reviews array empty, reviews section hidden — nothing invented. The hero stat uses the Page's real follower count (3,991) instead."
+    ]
+  },
+  "about": "Coomer Farm is a small family farm in Smithfield, Virginia, established in 2014, raising Large Fowl exhibition poultry — and known in the show world for doing it very well. Stephanie Coomer is an APA Master Exhibitor and Grand Master of Black Cochin Large Fowl; her birds have taken class and champion honours at the Ohio National and the Orpington National. The farm is NPIP and AI Clean, and alongside the poultry there's a second calling: natural horsemanship, with lessons on and off site, plus homemade jams and candles and Front View Feeds for poultry keepers.",
+  "address": "Smithfield, VA",
+  "announcement": {
+    "hours": "Exhibition Poultry · Natural Horsemanship Lessons · Smithfield, VA — message the farm on Facebook",
+    "mobilePill": "Smithfield, VA",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Smithfield, VA · via Facebook Message",
+    "cardTitle": "Ask About Birds & Lessons",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you interested in?",
+      "placeholder": "Show birds / horsemanship lessons / feed / jam & candles…"
+    },
+    "eyebrow": "Get In Touch",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "The variety you're after, your timeline, your location…"
+    },
+    "slots": null,
+    "submitLabel": "Send The Message",
+    "text": "Looking for exhibition birds, natural horsemanship lessons, or Front View Feeds? Send a note here — or message Coomer Farm directly on its Facebook Page, which is where the farm answers. Bird availability changes with the season and the show calendar, so ask what's coming up.",
+    "title": [
+      "Ask The",
+      "Farm"
+    ]
+  },
+  "businessName": "Coomer Farm",
+  "ctaBand": {
+    "bookLabel": "Ask The Farm ↓",
+    "callLabel": null,
+    "kicker": "NPIP & AI Clean · APA Master Exhibitor · Est. 2014 · Smithfield, VA",
+    "title": [
+      "Bred To The Standard.",
+      "*Shown To Win."
+    ]
+  },
+  "ctaText": "Ask About Birds & Lessons",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Manrope",
+    "display": "Fraunces"
+  },
+  "footer": {
+    "about": "A small family farm in Smithfield, VA — Large Fowl exhibition poultry (Orpingtons, Cochins, Bourbon Red turkeys), natural horsemanship lessons, homemade jams & candles, and Front View Feeds.",
+    "button": {
+      "label": "Ask The Farm",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Est. 2014 · NPIP & AI Clean",
+    "title": "Good birds take patience."
+  },
+  "gallery": {
+    "eyebrow": "Coomer Farm — Exhibition Poultry & Equine, Smithfield, VA",
+    "images": [
+      {
+        "alt": "Coomer Farm's own Black Cochin hen on clean shavings — the farm's real Facebook Page photo",
+        "src": "generated/coomer-farm-photo-1.jpg"
+      },
+      {
+        "alt": "A Bourbon Red turkey tom in full fan in a grassy paddock at golden hour — Coomer Farm concept imagery",
+        "src": "generated/coomer-farm-gen-2.jpg"
+      },
+      {
+        "alt": "A Self Blue Orpington hen in pasture at golden hour — Coomer Farm concept imagery",
+        "src": "generated/coomer-farm-gen-8.jpg"
+      },
+      {
+        "alt": "A horse at sunrise being led at a relaxed walk across a misty paddock — Coomer Farm concept imagery",
+        "src": "generated/coomer-farm-gen-9.jpg"
+      },
+      {
+        "alt": "Black Cochin chicks with feathered feet under a warm brooder light — Coomer Farm concept imagery",
+        "src": "generated/coomer-farm-gen-10.jpg"
+      },
+      {
+        "alt": "Jars of homemade jam and hand-poured candles on a rustic farm-stand table — Coomer Farm concept imagery",
+        "src": "generated/coomer-farm-gen-5.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Exhibition Poultry, Bred To *The Standard.*",
+  "hero": {
+    "background": {
+      "desktop": "generated/coomer-farm-hero.jpg",
+      "mobile": "generated/coomer-farm-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Smithfield, VA · Exhibition Poultry & Equine · Est. 2014",
+    "headline": [
+      "Exhibition Poultry,",
+      "Bred To *The Standard.*"
+    ],
+    "primaryCta": {
+      "label": "Ask About Birds & Lessons",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Birds",
+    "secondaryCta": {
+      "label": "See The Birds",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Raising exhibition poultry since",
+        "value": "2014"
+      },
+      {
+        "label": "APA Master Exhibitor — Stephanie Coomer",
+        "value": "APA"
+      },
+      {
+        "label": "Followers on the farm's Facebook Page",
+        "value": "3,991"
+      }
+    ],
+    "subheadline": "Coomer Farm is a small family farm in Smithfield, Virginia, raising Large Fowl exhibition poultry — Black and Self Blue Orpingtons, Black and Blue Cochins, and Bourbon Red turkeys — NPIP and AI Clean. Stephanie Coomer is an APA Master Exhibitor and Grand Master of Black Cochin Large Fowl, and the farm's second calling is natural horsemanship, with lessons on and off site.",
+    "tagline": "Orpingtons · Cochins · Bourbon Red Turkeys · Natural Horsemanship"
+  },
+  "hours": [
+    {
+      "days": "Farm visits & lessons",
+      "time": "By appointment"
+    },
+    {
+      "days": "Bird, feed & goods inquiries",
+      "time": "Message us on Facebook"
+    },
+    {
+      "days": "Show season",
+      "time": "See the Facebook Page for dates"
+    }
+  ],
+  "lead": {
+    "askQuote": "Anyone know of a good website developer/builder? Not looking for something like Godaddy. An actual person.",
+    "askType": "Owner (direct) — recommendation ask",
+    "askerHandle": null,
+    "askerName": "Stephanie Coomer",
+    "contactMethod": "Facebook Message via the Coomer Farm Page (facebook.com/coomerfarm)",
+    "platform": "Facebook",
+    "postDate": "2026-08-12",
+    "sourcePostUrl": "https://facebook.com/100000455235971/posts/pfbid0qezgVYuQmqyp1FTKe9BVQv2qeYTdCgBo5MPrcwApb5usSMZVKyt4nUCwjYuxGYsHl/",
+    "tier": 1
+  },
+  "logo": {
+    "alt": "Coomer Farm",
+    "src": "generated/coomer-farm-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Smithfield, VA",
+    "zoom": 12
+  },
+  "model3d": "horse",
+  "model3dTrade": "animals/equestrian, stables — the farm's equine side (natural horsemanship); no poultry model exists in the assets-3d library, 'horse' is the documented best trade match",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Birds & More",
+      "target": "services"
+    },
+    {
+      "label": "The Farm",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Ask The Farm",
+    "target": "schedule"
+  },
+  "phone": null,
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "NPIP and AI Clean — the flock is tested and monitored",
+      "APA Master Exhibitor and Grand Master of Black Cochin Large Fowl",
+      "Champion honours at the Ohio National and the Orpington National",
+      "Natural horsemanship lessons on and off site — no training slots offered",
+      "Front View Feeds distributor — feed for every variety and stage of life"
+    ],
+    "promisesTitle": "What you'll find here",
+    "steps": [
+      {
+        "body": "Coomer Farm started in 2014 as a small family farm with a serious standard: raise Large Fowl exhibition poultry the right way — Orpingtons, Cochins, and Bourbon Red turkeys, NPIP and AI Clean.",
+        "icon": "home",
+        "title": "A Small Farm, A High Standard"
+      },
+      {
+        "body": "The show record followed: Reserve English at the 2022 Ohio National with a Black Orpington hen, Reserve Asiatic in 2023 with a Black Cochin pullet, Cochins International Large Fowl Overall honours, and a Super Grand Champion at the 2020 Orpington National.",
+        "icon": "trophy",
+        "title": "Shown — And Placed"
+      },
+      {
+        "body": "Stephanie is also a natural horsemanship trainer. The farm doesn't offer training slots, but lessons run both on and off site within a reasonable distance — quiet, patient work between horse and rider.",
+        "icon": "heart",
+        "title": "Horses, Handled Quietly"
+      },
+      {
+        "body": "Around the birds and horses: many varieties of homemade jams, hand-poured candles, and Front View Feeds — the farm distributes the feed line for poultry keepers who want top-of-the-line feed for every variety and stage of life.",
+        "icon": "shopping-bag",
+        "title": "From The Farm Table"
+      }
+    ],
+    "title": [
+      "From A Family Farm",
+      "To The *Show Bench.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The farm's foundation breed: APA Black and Self Blue (Lavender) Orpingtons, bred big, round, and true to the Standard — the variety behind the farm's Ohio National Reserve English win.",
+      "icon": "star",
+      "image": "generated/coomer-farm-gen-1.jpg",
+      "name": "Orpingtons — Black & Self Blue"
+    },
+    {
+      "blurb": "Large Fowl Black and Blue Cochins, bred by an APA Grand Master of Black Cochin Large Fowl. Feather-footed, massive, and shown at the top level — Reserve Asiatic at the 2023 Ohio National.",
+      "icon": "trophy",
+      "image": "generated/coomer-farm-photo-1.jpg",
+      "name": "Cochins — Black & Blue Large Fowl"
+    },
+    {
+      "blurb": "Bourbon Red turkeys — the rich chestnut heritage breed — raised on the farm alongside the chicken program.",
+      "icon": "sun",
+      "image": "generated/coomer-farm-gen-2.jpg",
+      "name": "Bourbon Red Turkeys"
+    },
+    {
+      "blurb": "Stephanie is a natural horsemanship trainer offering lessons both on and off site (within a reasonable distance). Training slots are not offered — lessons are the way in.",
+      "icon": "heart",
+      "image": "generated/coomer-farm-gen-3.jpg",
+      "name": "Natural Horsemanship Lessons"
+    },
+    {
+      "blurb": "Coomer Farm distributes Front View Feeds — top-of-the-line poultry feeds for all varieties and stages of life, from the same people who feed a champion string.",
+      "icon": "shopping-bag",
+      "image": "generated/coomer-farm-gen-6.jpg",
+      "name": "Front View Feeds Distributor"
+    },
+    {
+      "blurb": "Many varieties of homemade jams, and hand-poured candles — the farm table side of Coomer Farm, made in small batches.",
+      "icon": "gift",
+      "image": "generated/coomer-farm-gen-5.jpg",
+      "name": "Homemade Jams & Candles"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Birds & More",
+    "featuredLabel": "Ask About Availability →",
+    "text": "Everything below is from the farm's own description of what it does — the exhibition varieties it raises, the lessons it offers, the feed it distributes, and what comes off its farm table. Availability runs with the season and the show calendar; ask the farm what's coming up.",
+    "title": "Show Birds, Horses & The Farm Table."
+  },
+  "slug": "coomer-farm",
+  "social": {
+    "facebook": "https://www.facebook.com/coomerfarm",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0E241A",
+    "primary": "#20503A"
+  },
+  "town": "Smithfield, VA",
+  "trade": "Exhibition Poultry & Equine Farm",
+  "vibe": "warm"
+}
