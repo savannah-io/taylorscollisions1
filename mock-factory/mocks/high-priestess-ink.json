@@ -17,7 +17,11 @@
       {
         "at": "2026-12-02T19:45-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Comfortaa / Jost / Cormorant Garamond)"
-      }
+      },
+      "publish: committed 0a5099c (mocks/high-priestess-ink.json + 13 generated assets staged only); pushed to origin main; production _report.json reached 0a5099c — slug status live, 0 errors (only the documented services-grid warning)",
+      "live-verify: PASS first-hand — HTTP 200, footer label exact, noindex, Taylor strings 0, real Google Map embed (17 Proctor St), tel:+19125319770, email present, hours strings present; DECLARED FONTS CONFIRMED in live markup (Comfortaa x8, Jost x8, Cormorant Garamond x8) with Anton 0 refs; all 15 asset URLs 200; total page weight ~1.17 MB (Logan bar); live logo.webp re-fetched and composited on the site dark green at 4x — full badge, spelling exact, no halo/fringe",
+      "local build note: npm run mock --local hung past its 280s timeout under shared-clone contention (build header only, no output) — verification done entirely against the live deploy per fleet precedent",
+      "records: verify.md written; dataset LP-32 (LP-30/LP-31 taken by sibling builds mid-flight — next free taken at write time after re-reading); Space P32 (sid p32-high-priestess-ink) appended in the local-prospect section, ENTRIES array syntax-checked (104 entries, P32 last); checkpoint entry #36 updated"
     ],
     "builtFrom": [
       "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). High Priestess Ink is sheet row 37.",
