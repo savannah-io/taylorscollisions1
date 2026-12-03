@@ -17,6 +17,11 @@
       {
         "at": "2026-12-02T21:40-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Montserrat / DM Sans / Instrument Serif)"
+      },
+      {
+        "stage": "deployComplete",
+        "at": "2026-12-02 22:19 ET",
+        "note": "LIVE at https://boro-mocks.vercel.app/statesboro-detailing/ (factory report at production commit ee6d72e: slug live, errors [], warnings []; photo weight pass followed as commit a9b5f65, production confirmed there too). Full live checklist passed first-hand (see verify.md): footer label exact, noindex, real Statesboro GA map embed, tel:+19123499652, hours row x3, fonts Montserrat x12 / DM Sans x28 / Instrument Serif x8 with Anton 0 refs, Taylor strings 0, all 15 page assets + points file 200, overflow-x:clip in live CSS, live logo.webp re-composited clean on navy + white. Total served weight ~2.70 MB incl. HTML + points (above fleet norm — their 4 real phone photos; above-the-fold ~304 KB). Local factory build hit the 200s timeout under shared-clone contention and was not retried; verification ran against the live deploy (standing fleet fallback)."
       }
     ],
     "builtFrom": [
