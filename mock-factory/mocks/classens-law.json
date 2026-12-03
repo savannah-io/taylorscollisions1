@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T19:47-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Lato / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T19:56-05:00 → 20:16-05:00",
+        "stage": "publish + live verify PASS (local build hung at 'Building' for the full 280s timeout under shared-clone contention — documented fleet pattern — so verification ran in full against the live deploy per fleet precedent. Publish commit a4dec03, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 13 assets staged; mocks:check clean for the slug (108 OK / 0 errors fleet). Deploy landed after a sibling-commit queue: report commit a4dec03, slug live, 0 errors, 0 warnings, fleet 137 live. Live page HTTP 200, 116,925 bytes, ~0.78s fetch; exact footer label + noindex + real Google Map embed (1 Crescent Ave) + tel:+19122439234 (phone x22) confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — DM Serif Display x8 / Lato x20 / Newsreader x8, Anton refs 0; hours in all 3 placements (8:30 AM x24, weekend placeholder row x3); mobile-fit fix confirmed in live markup (hero CTA row grid-cols-1 stacked) + live CSS bundle (overflow-x: clip); 0 Taylor's strings; all 15 asset URLs 200, total approx 1.10 MB incl. HTML; LIVE logo.webp composited on navy + cream — spelling exact, clean lockup, template logo spec (mode alpha, luma 0.77) present in live page data. Added to dataset as LP-28 + Mock Outreach Order Space LOCAL PROSPECTS section P28 (LP-26/P26 Bobby L. Mikell PC and LP-27/P27 Dudley Bradley Accounting were taken by sibling builds while this deploy was in flight — numbers taken at write time, nothing renumbered) + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
