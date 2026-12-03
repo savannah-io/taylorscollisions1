@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T21:07-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bebas Neue / Manrope / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T21:12-05:00 → 21:35-05:00",
+        "stage": "publish + live verify PASS (publish commit dbb276f, pushed to savannah-io/taylorscollisions1 main — only this slug’s JSON + 14 assets staged; mocks:check clean for the slug, fleet 123 OK / 0 errors. Local build hung under shared-clone contention (no output in ~3.5 min) and was killed — verification ran in full against the live deploy per fleet precedent. Deploy landed after ~12 min in the fleet queue: report commit d580778 includes dbb276f, slug live, 0 errors, 0 warnings. Live page HTTP 200, 113,927 bytes, ~0.53s fetch; exact footer label + noindex + real Google Map embed (430 Northside Dr W Ste 160) + tel:+19127851252 (phone ×16) + customerservice@allinallmoversofgeorgia.com confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Bebas Neue ×12 / Manrope ×17 / Newsreader ×12, Anton refs 0; hours in all 3 placements (Mon–Sat row ×3, Sun row ×3); 0 Taylor’s strings; all 14 asset URLs 200, total page ≈1.62 MB incl. HTML + points file; box-truck points file live (200); 19c053d overflow-x:clip confirmed in the live CSS bundle; LIVE logo.webp composited on navy — clean, spelling exact (white composite: blue line clean, white line low-contrast by design, template mono variant covers light surfaces — R and S precedent). Added to dataset as LP-43 + Mock Outreach Order Space LOCAL PROSPECTS section P43 (numbers taken at write time after re-reading both records; LP-42/P42 went to Statesboro Gun & Pawn while this build was in flight — nothing renumbered) + prospect checkpoint entry 45 updated)"
       }
     ],
     "builtFrom": [
