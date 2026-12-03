@@ -1,0 +1,369 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:41-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 47)"
+      },
+      {
+        "at": "2026-12-02T20:41-05:00 → 20:52-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: the claimed domain mrcashga.com — the Website field on their Places record (place_id 591421909105679) and the sheet's proof link — returns HTTP 404 on both http and https at build time; no other website, storefront or booking site exists for this shop → GATE PASSES, the sheet's 'None (dead domain)' call holds up. Contact gate: phone (912) 623-2800 published on their Places record and the sheet — single route, counts as a valid route under the contact-path rule → PASS. Facts pulled from their Places record (address, hours, categories, offerings), the Georgia Pawnbrokers Association board page (owner Keith Morgan; five Mr. Cash shops) and the chain's own published buy-list materials)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00 → 21:10-05:00",
+        "stage": "assets (logo step-3 CREATED — no logo exists in any accessible material: their domain is dead, their Places record carries no gallery/logo, no FB/IG on record; created lockup = gold coin medallion with dollar sign + gold 'MR CASH' over cream 'PAWN SHOP' on pure black, spelling verified letter-by-letter, hand-matted locally per the Logan recipe (smoothstep key + un-premultiply + substance rule), QA composites on white/dark-green/mid-tone/cream + junction check clean; the cream subline is a dark-surface design — the factory's mono variant covers light surfaces (R and S precedent). Hero pair + 12 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; hero render-size measured from the finished files — desktop 1920x1280 subject (jewelry cases + guitar wall + tool shelves, right two-thirds) ≈65% width x ~95% height with clean darker space on the left third; mobile 1080x1620 subject (gold watch, diamond rings and chains filling the case) ≈90% width x ~80% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:10-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bebas Neue / Barlow / Fraunces)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Mr Cash Pawn Shop is sheet row 47.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Mr Cash Pawn Shop — a pawn shop in Statesboro, GA (Places categories: Pawn Shop, Jewelry/Watches, Electronics, Gun Store). Address 1791 Northside Dr E, Statesboro, GA 30458 (their Places record, place_id 591421909105679); phone (912) 623-2800 (Places record; matches the sheet). Hours from their Places record: Mon–Fri 9:00 AM – 6:00 PM, Sat 9:00 AM – 4:00 PM; Sunday hours are NOT published on the Statesboro record (the chain's own materials print Sunday Closed → descriptive closed row, recorded in fieldGaps). Their listing's published offerings: Diamond appraisals, Jewelry pawning services, Title loans, Layaway plans. Rating: their Places record publishes NO rating (null) → no rating, count or reviews featured anywhere. The shop is one of five Mr. Cash pawn shops across southeast Georgia (Baxley, Brunswick, Jesup, Midway, Statesboro); owner Keith Morgan is owner/operator of the five shops and serves as Vice President on the Georgia Pawnbrokers Association 2024–2026 board of directors (georgiapawnbrokers.org). The chain's own published materials list what Mr. Cash buys: gold and silver, broken jewelry and scrap, coins, watches, diamonds, TVs, laptops, tablets, Apple products, cameras, top-brand tools (Hilti, Makita, Bosch), Xbox/PlayStation/Nintendo consoles, guitars, amplifiers, drums, hunting, fishing and camping gear. Website gate re-checked first-hand: mrcashga.com returns HTTP 404 — no website exists.",
+      "Services are grounded in their own record: pawn loans (their core trade + 'Jewelry pawning services' offering), gold & jewelry buying (their published buy list + Jewelry/Watches category), diamond appraisals (their listing offering, verbatim), title loans (their listing offering, verbatim), layaway plans (their listing offering, verbatim), and in-store resale shopping (Electronics + Gun Store categories + their published buy list). NO prices, loan amounts, rates, terms or fees are published anywhere → none appear on the mock."
+    ],
+    "colors": {
+      "dark": "#0B2E1D",
+      "gold": "#C9A227",
+      "primary": "#1B5E3B",
+      "source": "No published brand colours are accessible anywhere for this business (dead domain, no socials on record, no listing artwork). Palette chosen for the business and recorded as created: deep money green #1B5E3B (primary), dark ground #0B2E1D deepened from it, pawn-gold #C9A227 as the accent (the created logo's coin-gold lettering)."
+    },
+    "fieldGaps": [
+      "logo: step-3 CREATED because none exists in any accessible material — their claimed domain is dead (HTTP 404), their Places record exposes no logo or gallery, and no Facebook/Instagram is on record. Created lockup matched to the trade (gold coin medallion + bold condensed 'MR CASH' / 'PAWN SHOP' lockup) and the mock's green/gold palette; hand-matted, QA gate passed incl. composites. If their storefront signage or FB art carries a real logo, swap it in before send.",
+      "email: the business publishes NO email anywhere (Places record, directories, chain materials) → email null; the booking footnote routes to the phone only.",
+      "social: no Facebook Page or Instagram profile is on record or findable for this shop → social.facebook and social.instagram null.",
+      "prices/terms: the business publishes NO prices, loan amounts, interest rates, loan terms or layaway terms anywhere → none appear on the mock; services are named and described without figures, and the quote form asks what the customer is bringing in, matching how they take work today (in person / by phone).",
+      "reviews: their Places record publishes NO rating (null) and no review texts → rating/reviewCount null and reviews array empty; no trust numbers are invented — the process numbers carry only the verified chain facts (5 shops, association office, 6 days).",
+      "hours: Sunday hours are not published on the Statesboro Places record → the mock carries a descriptive 'Closed' Sunday row, consistent with the chain's own published materials (Sunday Closed); confirm before send.",
+      "photos: NO real business photos are accessible anywhere (Places record returned no gallery; no socials) → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "Barlow",
+        "display": "Bebas Neue"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published brand typography is accessible for this business (dead domain; no socials), so the pairing is a deliberate trade match: Bebas Neue's tall condensed caps echo pawn-shop signage and the created logo's condensed wordmark; Barlow is a clean, sturdy grotesque under it; Fraunces italic accents warm the green/gold. (b) READABLE — Bebas Neue headings + Barlow body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding typography could be identified — the business's claimed website is dead and it has no social profiles on record. Recorded honestly as 'no published branding accessible' rather than guessed.",
+      "why": "Bebas Neue (display) + Barlow (body) + Fraunces (accent). Distinct across the fleet: Bebas Neue was previously paired only with Inter, Manrope or Jost, and never with Barlow/Fraunces; no other mock carries this trio."
+    }
+  },
+  "about": "Mr Cash Pawn Shop is Statesboro's store in a five-shop Georgia family — Mr. Cash locations in Baxley, Brunswick, Jesup, Midway and Statesboro, owned and operated by Keith Morgan, who serves as Vice President of the Georgia Pawnbrokers Association. The Statesboro shop sits at 1791 Northside Dr E and works the full pawn counter: loans on items of value, cash for gold and jewelry, diamond appraisals, title loans and layaway — plus shelves of electronics, tools, instruments and gear priced to move. Bring in the gold chain, the guitar, the drill set or the game console; the chain's standing buy list covers all of it, and the counter will tell you straight what it's worth.",
+  "address": "1791 Northside Dr E, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 9 AM – 6 PM · Sat 9 AM – 4 PM · 1791 Northside Dr E, Statesboro",
+    "mobilePill": "Northside Dr E, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "1791 Northside Dr E · Statesboro, GA",
+    "cardTitle": "Ask About Your Item",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you bringing in?",
+      "placeholder": "Gold chain, guitar, drill set, game console…"
+    },
+    "eyebrow": "Get A Quote",
+    "footnote": "Prefer to talk it through? Call the shop at (912) 623-2800.",
+    "notesField": {
+      "label": "Anything else we should know?",
+      "placeholder": "Condition, brand, what you're hoping to get for it…"
+    },
+    "slots": null,
+    "submitLabel": "Ask About My Item",
+    "text": "Tell the counter what you've got — jewelry, tools, electronics, instruments, gear — and they'll tell you what they can do: pawn it, buy it, or put your find on layaway. Open six days: weekdays 9 to 6, Saturdays 9 to 4."
+  },
+  "businessName": "Mr Cash Pawn Shop",
+  "ctaBand": {
+    "bookLabel": "Ask About An Item ↓",
+    "callLabel": null,
+    "kicker": "Pawn · Sell · Layaway · Statesboro, GA",
+    "title": [
+      "Your stuff is",
+      "*worth something.*"
+    ]
+  },
+  "ctaText": "Get a Quote",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "Barlow",
+    "display": "Bebas Neue"
+  },
+  "footer": {
+    "about": "Statesboro's Mr. Cash — pawn loans, cash for gold and jewelry, diamond appraisals, title loans and layaway, six days a week on Northside Dr E.",
+    "button": {
+      "label": "Get a Quote",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Pawn · Gold Buying · Resale",
+    "title": "Bring it in. Leave with cash."
+  },
+  "gallery": {
+    "eyebrow": "Mr Cash Pawn Shop — In The Shop",
+    "images": [
+      {
+        "alt": "The shop at golden hour: a tidy small-town Georgia storefront with warm light in the windows — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-7.jpg"
+      },
+      {
+        "alt": "The tool wall: cordless drills, saws and socket sets in neat rows on dark pegboard — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-8.jpg"
+      },
+      {
+        "alt": "Guitars on the wall: acoustic and electric guitars under warm spotlights — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-9.jpg"
+      },
+      {
+        "alt": "Inside the jewelry case: diamond rings and gold wedding bands on black velvet — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-10.jpg"
+      },
+      {
+        "alt": "The outdoors corner: fishing rods, tackle boxes and hunting gear on display — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-11.jpg"
+      },
+      {
+        "alt": "Cash across the counter: a fan of dollar bills beside a gold necklace on the glass — concept image",
+        "src": "generated/mr-cash-pawn-shop-gen-12.jpg"
+      }
+    ],
+    "text": "Concept images of the shop, shown the way the counter works it — full jewelry cases, a wall of tools, guitars under the lights, and cash counted out across the glass."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/mr-cash-pawn-shop-hero.jpg",
+      "mobile": "generated/mr-cash-pawn-shop-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Pawn Loans · Gold Buying · Resale",
+    "headline": [
+      "Turn your stuff into",
+      "*cash today.*"
+    ],
+    "primaryCta": {
+      "label": "Get a Quote",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Shop",
+    "secondaryCta": {
+      "label": "See The Shop",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Mr. Cash shops across southeast Georgia",
+        "value": "5"
+      },
+      {
+        "label": "Days a week open in Statesboro",
+        "value": "6"
+      },
+      {
+        "label": "Owner serves as Vice President of the Georgia Pawnbrokers Association",
+        "value": "VP"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 623-2800",
+    "platform": "Local Prospects sheet row 47 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "http://www.mrcashga.com/"
+  },
+  "logo": {
+    "alt": "Mr Cash Pawn Shop",
+    "src": "generated/mr-cash-pawn-shop-logo.png",
+    "style": "auto",
+    "withName": false
+  },
+  "map": {
+    "query": "1791 Northside Dr E, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "engagement-ring",
+  "model3dTrade": "jewelry — engagement ring (stockpile match for their Jewelry/Watches category and diamond-appraisals offering)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "In The Shop",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get a Quote",
+    "target": "schedule"
+  },
+  "phone": "(912) 623-2800",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [
+      {
+        "label": "Mr. Cash pawn shops across southeast Georgia — Baxley, Brunswick, Jesup, Midway, Statesboro",
+        "value": "5"
+      },
+      {
+        "label": "Days a week the Statesboro counter is open",
+        "value": "6"
+      },
+      {
+        "label": "Published ways the shop turns items into cash — pawn, sell, title loan, layaway",
+        "value": "4"
+      }
+    ],
+    "numbersTitle": "A counter that does it all",
+    "promises": [
+      "Part of a five-shop Georgia family — not a fly-by-night counter",
+      "Owner Keith Morgan serves as Vice President of the Georgia Pawnbrokers Association",
+      "Diamond appraisals at the counter — one of their published offerings",
+      "Their standing buy list covers gold, tools, electronics, instruments and outdoor gear",
+      "Open six days — weekdays 9 to 6, Saturdays 9 to 4"
+    ],
+    "promisesTitle": "The Mr. Cash standard",
+    "steps": [
+      {
+        "body": "Jewelry, gold, tools, electronics, instruments, gear — if it's on the chain's buy list, bring it to the counter at 1791 Northside Dr E or call (912) 623-2800 first.",
+        "icon": "shopping-bag",
+        "title": "Bring it in"
+      },
+      {
+        "body": "The counter looks it over with you — diamonds appraised, gold weighed and tested — and tells you straight what it can pay or lend on it.",
+        "icon": "scale",
+        "title": "Get it valued"
+      },
+      {
+        "body": "Pawn it and come back for it, sell it outright, or ask about a title loan — either way you walk out with cash the same visit.",
+        "icon": "currency",
+        "title": "Leave with cash"
+      }
+    ],
+    "title": [
+      "From counter",
+      "*to cash.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": "Google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The heart of the shop — jewelry pawning services are a published offering on their own listing. Bring in an item of value, leave with cash in hand, and come back for it when you're ready.",
+      "icon": "currency",
+      "image": "generated/mr-cash-pawn-shop-gen-1.jpg",
+      "name": "Pawn Loans",
+      "price": null
+    },
+    {
+      "blurb": "The chain's standing buy list leads with gold: chains, rings, bracelets, broken jewelry and scrap, plus silver, coins, watches and diamonds — weighed and tested at the counter while you watch.",
+      "icon": "sparkles",
+      "image": "generated/mr-cash-pawn-shop-gen-2.jpg",
+      "name": "We Buy Gold & Jewelry",
+      "price": null
+    },
+    {
+      "blurb": "Diamond appraisals are printed right on their listing as a house offering. Stones are examined and valued at the counter — bring the ring, the loose stone, or the whole jewelry box.",
+      "icon": "scale",
+      "image": "generated/mr-cash-pawn-shop-gen-3.jpg",
+      "name": "Diamond Appraisals",
+      "price": null
+    },
+    {
+      "blurb": "Title loans are one of the four offerings their listing publishes. Bring your vehicle title to the Northside Dr E counter and ask what your title can do for you.",
+      "icon": "key",
+      "image": "generated/mr-cash-pawn-shop-gen-4.jpg",
+      "name": "Title Loans",
+      "price": null
+    },
+    {
+      "blurb": "Layaway plans are a published offering on their listing. Spot the guitar, the TV or the ring you want in the case and ask the counter to hold it on layaway while you pay it down.",
+      "icon": "calendar",
+      "image": "generated/mr-cash-pawn-shop-gen-5.jpg",
+      "name": "Layaway Plans",
+      "price": null
+    },
+    {
+      "blurb": "Half the fun of a pawn shop is the shelves: TVs, laptops and game consoles, brand-name tools like Hilti, Makita and Bosch, guitars and amps, hunting, fishing and camping gear — priced to move and changing every week.",
+      "icon": "shopping-bag",
+      "image": "generated/mr-cash-pawn-shop-gen-6.jpg",
+      "name": "Shop The Shelves",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Get a Quote →",
+    "text": "Every service below is one Mr. Cash publishes on its own listing or buy list — pawn loans, gold buying, appraisals, title loans, layaway and shelves full of resale finds, all at one Statesboro counter."
+  },
+  "slug": "mr-cash-pawn-shop",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0B2E1D",
+    "primary": "#1B5E3B"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Pawn shop — loans, gold buying & resale",
+  "vibe": "bold"
+}
