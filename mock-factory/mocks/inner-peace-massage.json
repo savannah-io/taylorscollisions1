@@ -1,0 +1,355 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:35-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 63)"
+      },
+      {
+        "at": "2026-12-02T22:35-05:00 → 22:44-05:00",
+        "stage": "research + gate (website gate re-opened first-hand: the listing's Website field points to my-business-100019-109127.square.site — fetched live, it is a Square SECURE CHECKOUT page only (payment-method icons, zero business content) — a checkout page, not a website; GATE PASSES. Facts re-verified via the Places record + the business's own Instagram: 108 S Zetterower Ave Suite A, Statesboro, GA 30458 (their own 'We're Open' graphic prints the same address); phone (912) 682-5736; email innerpeacemassage24@gmail.com (IG business info); hours Mon–Wed 10:00 AM – 6:00 PM per the listing, Thu–Sun not published; rating null on the record; their own description: 'we specialize in therapeutic and neuromuscular massage to help relieve tension, manage chronic pain, and reduce stress'; opened Dec 2024; brand = sea-green teal + rainbow lotus logo from their own graphics)"
+      },
+      {
+        "at": "2026-12-02T22:44-05:00 → 22:53-05:00",
+        "stage": "assets (logo step-1 FOUND — their real rainbow-lotus + script wordmark, cropped from their own 'We're Open' graphic and hand-matted locally: border-connected flood-fill against their flat brand teal, fringe un-premultiplied, enclosed letter counters in the script zone removed, enclosed teal petal regions preserved; QA composites on white/dark/mid/cream + pixel checks clean, spelling I-N-N-E-R P-E-A-C-E M-A-S-S-A-G-E verified; hero pair + 12 thematic stills generated hyper-realistic in their teal/cream world, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T22:54-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Plus Jakarta Sans / Nunito / Cormorant Garamond)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Inner Peace Massage is sheet row 63.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Inner Peace Massage — massage service / massage therapist / spa, 108 S Zetterower Ave Suite A, Statesboro, GA 30458 (Places record, coords 32.445483, -81.778182; their own Instagram 'We're Open' graphic prints the same address and phone); phone (912) 682-5736 (listing + their graphic agree); email innerpeacemassage24@gmail.com (their IG business profile); hours per the listing Mon–Wed 10:00 AM – 6:00 PM (Thu–Sun published nowhere); their own published description: 'At Inner Peace Massage, we specialize in therapeutic and neuromuscular massage to help relieve tension, manage chronic pain, and reduce stress. Our goal is to provide a calming space where you can relax, rejuvenate, and find your inner peace.' IG bio: 'Therapeutic & neuromuscular massage to relieve tension, ease pain, and restore balance.' First post Dec 13, 2024 announced the opening. Website gate: the listing's only website link is a Square checkout page with no business content (fetched first-hand) — no-website confirmed.",
+      "Logo: step-1 FOUND — the business's real logo (rainbow-gradient lotus over a black script 'Inner Peace Massage' wordmark) appears on their own Instagram graphics; cropped from their 1080px 'We're Open' post graphic and hand-matted locally against its flat brand-teal ground. Spelling verified letter-by-letter. Never redesigned — their exact artwork.",
+      "Palette: the business's OWN brand colour, sampled from their graphics — sea-green teal #3E9C84 (sampled at three points: #3F9D85 / #409C85 / #3E9C84), deepened to #2F7D68 for text-safe contrast; dark ground #123B33 is the same teal taken deep. Cream from their graphics' lettering (#F7F3E9 family) informs the imagery."
+    ],
+    "colors": {
+      "dark": "#0C2A24",
+      "primary": "#2F7D68",
+      "source": "The business's own brand teal, sampled from their Instagram graphics (#3E9C84 flat ground behind their lotus logo), deepened to #2F7D68 for contrast; dark ground #123B33 is that same teal taken deep."
+    },
+    "fieldGaps": [
+      "services menu: the business publishes NO accessible service menu or prices anywhere (no website — only a Square checkout page; IG posts are inspirational graphics with no menu). The six services on the mock are a CONCEPT menu built around their two published specialties — therapeutic and neuromuscular massage, named in their own listing description and IG bio — with NO prices and NO durations claimed anywhere. Swap in their real menu before any send.",
+      "hours: the listing publishes Mon–Wed 10:00 AM – 6:00 PM only; Thursday–Sunday hours are not published anywhere — the mock carries a call-to-confirm row ('Hours not published — call (912) 682-5736 to check') in the structured hours, never invented times.",
+      "email choice: their print graphic also publishes a personal-style Gmail (eringobragh.ed@gmail.com) under the phone number; the mock uses the business address from their IG business profile (innerpeacemassage24@gmail.com). Confirm the right inbox before any send.",
+      "rating/reviews: the Places record's rating is null and no review texts were exposed — rating/reviewCount null, reviews section omitted entirely rather than featuring unverified numbers.",
+      "photos: the business's own pullable imagery is its logo and branded text graphics (no room/work photos published). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy says so on the page; the porch image is a concept image of a historic Statesboro house like theirs at 108 S Zetterower — swap in their real photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (therapist's hands working the client's back on the linen-draped table, right side) ≈77% of width x ~61% of the visible band height, right-weighted under the dimmed gradient's open side, clean teal wall on the left third; mobile slot 390x620 from the portrait file — subject (hands across the client's back, table filling the frame) ≈95% of width x ~55% of height, unmistakable. Full image audit: hero pair NEW; gen-1 deep tissue KEPT; gen-2 Swedish leg work KEPT; gen-3 hot stone KEPT; gen-4 neuromuscular neck work KEPT; gen-5 therapeutic lower back KEPT; gen-6 aromatherapy oil KEPT; gen-7 treatment room KEPT; gen-8 towel/candle shelf KEPT; gen-9 foot massage KEPT; gen-10 historic house porch KEPT; gen-11 neck & shoulder KEPT; gen-12 candle & stones KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Nunito",
+        "display": "Plus Jakarta Sans"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business's published typography is its script lotus wordmark (carried in the logo artwork only, per the rules) and the rounded, friendly geometric sans of its social graphics ('We're Open' headline lettering); Plus Jakarta Sans display + Nunito body carry that same rounded geometric character in page text, and Cormorant Garamond italic supplies the calm spa accent. (b) READABLE — Plus Jakarta Sans headings and Nunito body are clean, highly legible faces; no script or display face appears in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their logo wordmark is an elegant black script (logo art only). Their social graphics set headlines in a rounded friendly geometric sans on their brand teal. No website typography exists (checkout page only).",
+      "why": "Plus Jakarta Sans (display) + Nunito (body) echo the rounded geometric lettering of their own graphics while staying crisp at headline sizes; Cormorant Garamond italic is the serene accent. Distinct across the fleet: Statesboro Massage pairs Playfair Display with DM Sans, Long Life Medical Massage pairs Fraunces with Open Sans, Orchid pairs Cormorant Garamond display with Jost — no other mock pairs a Plus Jakarta Sans display with a Nunito body."
+    }
+  },
+  "about": "Inner Peace Massage is a massage and spa studio at 108 S Zetterower Ave in Statesboro — specializing in therapeutic and neuromuscular massage to help relieve tension, manage chronic pain, and reduce stress. Their goal, in their own words, is a calming space where you can relax, rejuvenate, and find your inner peace.",
+  "address": "108 S Zetterower Ave, Suite A, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Wed 10 AM – 6 PM · 108 S Zetterower Ave, Statesboro",
+    "mobilePill": "S Zetterower Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "108 S Zetterower Ave · Statesboro, GA",
+    "cardTitle": "Book A Massage",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we working on?",
+      "placeholder": "Chronic neck pain, stress, everyday aches…"
+    },
+    "eyebrow": "Book A Massage",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Pressure you like, areas to focus on or avoid…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Sessions are booked by phone — call (912) 682-5736, or send a request here and they'll confirm a time that suits you.",
+    "title": [
+      "Book A",
+      "Massage"
+    ]
+  },
+  "businessName": "Inner Peace Massage",
+  "ctaBand": {
+    "bookLabel": "Book A Massage ↓",
+    "callLabel": null,
+    "kicker": "Therapeutic Massage · Neuromuscular Therapy · Deep Tissue · Hot Stone",
+    "title": [
+      "Find Your",
+      "*Inner Peace.*"
+    ]
+  },
+  "ctaText": "Book A Massage",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "innerpeacemassage24@gmail.com",
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Nunito",
+    "display": "Plus Jakarta Sans"
+  },
+  "footer": {
+    "about": "Massage and spa studio at 108 S Zetterower Ave, Statesboro — therapeutic and neuromuscular massage to relieve tension, manage chronic pain, and reduce stress.",
+    "button": {
+      "label": "Book A Massage",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Time to find your peace."
+  },
+  "gallery": {
+    "eyebrow": "Inner Peace Massage — Massage & Spa",
+    "images": [
+      {
+        "alt": "The treatment room — deep teal walls, cream linens, candles and eucalyptus — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-7.jpg"
+      },
+      {
+        "alt": "A white historic house porch on S Zetterower Ave in the morning light — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-10.jpg"
+      },
+      {
+        "alt": "Rolled cream towels, pillar candles and basalt stones on the treatment-room shelf — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-8.jpg"
+      },
+      {
+        "alt": "A foot massage to finish the session, warm towels close by — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-9.jpg"
+      },
+      {
+        "alt": "Focused work at the neck and shoulders, where desk stress lives — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-11.jpg"
+      },
+      {
+        "alt": "Candlelight, basalt stones and eucalyptus on a dark wooden tray — Inner Peace Massage concept imagery",
+        "src": "generated/inner-peace-massage-gen-12.jpg"
+      }
+    ],
+    "text": "A look inside the calm Inner Peace Massage is built around — deep teal walls, warm candlelight, unhurried hands, in a historic house on South Zetterower. (Concept imagery — the real room is even better in person.)",
+    "title": [
+      "Inside The",
+      "*Calm.*"
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/inner-peace-massage-hero.jpg",
+      "mobile": "generated/inner-peace-massage-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Massage Therapy · S Zetterower Ave",
+    "headline": [
+      "Therapeutic &",
+      "Neuromuscular *Massage.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Massage",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Treatments",
+    "secondaryCta": {
+      "label": "See The Studio",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "S Zetterower Ave, Statesboro, GA 30458",
+        "value": "108"
+      },
+      {
+        "label": "Published hours, Monday–Wednesday",
+        "value": "10–6"
+      },
+      {
+        "label": "Every session focused on your pain points",
+        "value": "1-on-1"
+      }
+    ],
+    "subheadline": "Inner Peace Massage is a massage and spa studio on South Zetterower Ave in Statesboro — specializing in therapeutic and neuromuscular massage to help relieve tension, manage chronic pain, and reduce stress.",
+    "tagline": "Therapeutic Massage · Neuromuscular Therapy · Deep Tissue · Hot Stone · Aromatherapy"
+  },
+  "hours": [
+    {
+      "days": "Monday – Wednesday",
+      "time": "10:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Thursday – Sunday",
+      "time": "Hours not published — call (912) 682-5736 to check"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 682-5736 · Email innerpeacemassage24@gmail.com · Instagram DM · Facebook Page message",
+    "platform": "Local Prospects sheet row 63 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/innerpeacemassage24",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Inner Peace Massage",
+    "src": "generated/inner-peace-massage-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "108 S Zetterower Ave, Suite A, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "candles",
+  "model3dTrade": "massage & wellness spa — candles",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Treatments",
+      "target": "services"
+    },
+    {
+      "label": "The Studio",
+      "target": "gallery"
+    },
+    {
+      "label": "Your Visit",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Massage",
+    "target": "schedule"
+  },
+  "phone": "(912) 682-5736",
+  "process": {
+    "eyebrow": "Your Visit",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Therapeutic and neuromuscular massage — the studio's stated specialties",
+      "Work aimed at tension, chronic pain and stress, in their own words",
+      "A calming space to relax and rejuvenate, inside a historic house on S Zetterower",
+      "Book by phone, email, Instagram or Facebook message"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 682-5736 or message on Instagram or Facebook to find a time. The studio's published hours are Monday to Wednesday, 10 AM to 6 PM.",
+        "icon": "phone",
+        "title": "Call To Book"
+      },
+      {
+        "body": "Chronic pain, stress, or everyday aches — say where it lives and the session is built around it, with therapeutic and neuromuscular techniques.",
+        "icon": "chat",
+        "title": "Say What Hurts"
+      },
+      {
+        "body": "Settle onto the table, breathe, and let the room do its work — their goal is a reset for mind, body and spirit.",
+        "icon": "sparkles",
+        "title": "Find Your Peace"
+      }
+    ],
+    "text": "Inner Peace Massage opened in December 2024 in a historic house at 108 S Zetterower Ave — a small, calm studio built around one idea, stated in their own bio: therapeutic and neuromuscular massage to relieve tension, ease pain, and restore balance. Whether you're carrying chronic pain, a stressful season, or everyday aches, the work starts from what you walk in with.",
+    "title": [
+      "Made Around",
+      "*You.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The house specialty, in their own words: therapeutic massage to help relieve tension, manage chronic pain, and reduce stress — pressure, pace and focus set by what you walk in with.",
+      "icon": "heart",
+      "image": "generated/inner-peace-massage-gen-5.jpg",
+      "name": "Therapeutic Massage"
+    },
+    {
+      "blurb": "The other half of the specialty: focused neuromuscular work on the trigger points and holding patterns behind chronic pain — neck, shoulders and back.",
+      "icon": "hand-thumb-up",
+      "image": "generated/inner-peace-massage-gen-4.jpg",
+      "name": "Neuromuscular Massage"
+    },
+    {
+      "blurb": "Slow, firm work for the knots that keep coming back — forearms and thumbs into the deep layers of the back, shoulders and legs.",
+      "icon": "hand-thumb-up",
+      "image": "generated/inner-peace-massage-gen-1.jpg",
+      "name": "Deep Tissue Massage"
+    },
+    {
+      "blurb": "Long, gliding strokes and a steady rhythm — the classic full-body reset for stress, sleep and general aches.",
+      "icon": "sparkles",
+      "image": "generated/inner-peace-massage-gen-2.jpg",
+      "name": "Swedish Relaxation Massage"
+    },
+    {
+      "blurb": "Warm basalt stones rest along the spine and melt tension loose before hands even start — deep warmth for tight, cold muscles.",
+      "icon": "sun",
+      "image": "generated/inner-peace-massage-gen-3.jpg",
+      "name": "Hot Stone Massage"
+    },
+    {
+      "blurb": "Your session with warmed aromatherapy oils in the room — eucalyptus-calm from the first breath to the last stroke.",
+      "icon": "beaker",
+      "image": "generated/inner-peace-massage-gen-6.jpg",
+      "name": "Aromatherapy Massage"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Treatments",
+    "featuredLabel": "Book A Massage →",
+    "text": "Every session at Inner Peace Massage starts from the same promise — therapeutic and neuromuscular massage to relieve tension, ease pain, and restore balance. Call (912) 682-5736 to talk through what you need and confirm the current menu.",
+    "title": "Work That Fits Your Body."
+  },
+  "slug": "inner-peace-massage",
+  "social": {
+    "facebook": "https://www.facebook.com/470676469469410",
+    "instagram": "https://www.instagram.com/innerpeacemassage24"
+  },
+  "theme": {
+    "dark": "#0C2A24",
+    "primary": "#2F7D68"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Massage therapy & spa",
+  "vibe": "soft-luxe"
+}
