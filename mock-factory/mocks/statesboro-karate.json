@@ -1,1 +1,398 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T22:02-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 61)"},{"at":"2026-12-02T22:02-05:00 → 22:06-05:00","stage":"research + gates (WEBSITE GATE re-opened first-hand: statesborokarate.com is a 2022 WordPress/Phlox site — homepage stat counters all render 0, Programs page carries no program details, class schedule or tuition, Contact page repeats its blocks three times, no booking engine — a dated, incomplete site, NOT a complete modern website under the Blue Phoenix / Super Kids / All in All Movers dated-site standard → BUILD as a REDESIGN pitch; the records state plainly they DO have a website. CONTACT GATE PASS: phone (912) 690-5425 and email bull4kicks2000@yahoo.com confirmed on the school's own contact page AND its Instagram business profile; address 977 Northside Drive E, Statesboro, GA 30458 on both. Places record: 4.9★ / 23 reviews with front-desk hours. Logo FOUND on their own site (ATSD badge). IG profile @statesboro_karate confirmed: bio 'American Tang Soo Do, Brazilian Jiu Jitsu, and Krav Maga', 275 followers)"},{"at":"2026-12-02T22:06-05:00 → 22:20-05:00","stage":"assets (logo step-2 UPSCALE of their real badge — kicking figure over a red torii gate with Tang Soo Do characters, sourced from their own site files at 215×216, upscaled 4× Lanczos + unsharp, QA composites on white/dark/mid clean, mono variant covers dark surfaces per factory luma machinery; hero pair + 7 thematic stills generated hyper-realistic, ALL realism-PASS first generation — form, Krav Maga pad drill, BJJ grappling, kids class from behind, board break, dojo interior, uniform flat-lay; PIL prep hero 1920w / mobile 1080w / stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T22:21-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Barlow Condensed / Inter / DM Serif Display)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Karate is sheet row 61.","Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Karate, Krav Maga, & Jiu Jitsu (Boro Martial Art Centers Inc. DBA Statesboro Karate) — martial arts school, 977 Northside Drive E, Statesboro, GA 30458; phone (912) 690-5425 and email bull4kicks2000@yahoo.com published on the school's own contact page and Instagram business profile; Google/Places rating 4.9 across 23 reviews; front-desk hours per their Places listing Mon 10 AM–9 PM, Tue 10 AM–2 PM, Wed 10 AM–9 PM, Thu 10 AM–1:30 PM + 6–9 PM, Fri 10 AM–7 PM, Sat–Sun closed. Programs per their own site and bio: American Tang Soo Do, Krav Maga, Brazilian Jiu Jitsu; free trial class for any program; programs can be combined at a discount; every instructor has over a decade of martial arts experience (their site). Founded over 25 years ago by Clay and Debra Pierson in Brooklet, GA; American Tang Soo Do lineage through Grandmaster Mark Cox and Grandmaster Dennis Ichikawa (American Tang Soo Do Alliance), back to Chuck Norris and Pat Johnson; sister schools in Richmond Hill and Twin City, GA (their About page).","Website gate: statesborokarate.com EXISTS but is a dated 2022 WordPress site — broken stat counters (all render 0), an essentially empty Programs page (no program details, schedule or tuition), a Contact page whose blocks repeat three times, and no booking engine. Judged NOT a complete modern website (Blue Phoenix / Super Kids / All in All Movers dated-site standard) — this mock is a REDESIGN pitch; never claim the school has no website.","Logo: FOUND (sourcing step 1) on the school's own website files — their circular ATSD badge: a black kicking figure over a red torii gate with the Korean characters for Tang Soo Do. At 215×216 it was upscaled (step 2) 4× with Lanczos + unsharp mask; spelling/artwork is the school's own, unchanged. It is a badge with no Latin lettering, so the nav carries the business name in text beside it (withName).","Palette from the school's own logo and uniforms: torii red #ED1C24 sampled directly from the logo file (RGB 237,28,36) over warm black #161311 — the same black-with-red-trim as their uniforms."],"colors":{"dark":"#161311","primary":"#ED1C24","source":"The school's own logo: torii-gate red sampled from ATSD_Black.png (237, 28, 36) and the black of the kicking figure and their black-with-red-trim uniforms; warm black #161311 as the ground."},"fieldGaps":["photos: the school's only website photo is a personal portrait of the owners in uniform (rejected per the pipeline's no-personal-photo rule) and no other pullable business photos exist — all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real class photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subjects (kicker + shield holder, right side) ≈44% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean dark dojo wall on the left third; mobile slot 390x620 from the portrait file — subject (high side-kick) ≈85% of width x ~80% of height, unmistakable. Full image audit: hero pair NEW; gen-1 Tang Soo Do form KEPT; gen-2 Krav Maga pad drill KEPT; gen-3 BJJ grappling KEPT; gen-4 kids class KEPT; gen-5 board break KEPT; gen-6 dojo interior KEPT; gen-7 uniform flat-lay KEPT — all realism-PASS on first generation, none rejected. Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","hours: the school's own website publishes NO hours — the hours carried are the front-desk hours on its Google/Places listing (the business's own listing record). A directory mirror prints slightly different Tuesday/Thursday times (Tue 10–1:30, Thu 10–1:30 only); the Places record (Tue 10–2, Thu split 10–1:30 + 6–9) was carried. The mirror also notes these are front-desk hours and class times can differ — the booking footnote says so. Confirm the exact class schedule before any send.","prices: NO tuition or prices are published anywhere for this school — every service row is unpriced rather than invented. Their published offers carried instead: first trial class free, and programs can be combined at a discount (their Programs page).","email: bull4kicks2000@yahoo.com is the contact email on the school's own contact page and Instagram business profile — carried. Their Terms page separately lists rhkarate1@gmail.com for messaging support; the public contact address was used.","reviews: three verbatim review texts are featured exactly as published in the Google-reviews widget on the school's own homepage; the widget exposes no per-review authors — none invented. Rating 4.9 / 23 is the Places record figure.","facebook: the school's site and contact page reference messaging them on Facebook, but no verifiable Facebook Page URL was captured — social.facebook is null rather than guessed.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"DM Serif Display","body":"Inter","display":"Barlow Condensed"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the school's Latin-letter branding is its own site header, which stacks the three art names in tall condensed capitals ('KARATE | KRAV MAGA | JIU JITSU'); Barlow Condensed's tall athletic caps match that vernacular directly. Their logo is a graphic badge whose only lettering is Korean characters, carried in the artwork itself. (b) READABLE — Barlow Condensed headings at display sizes + Inter body are clean, highly legible faces; no script/display face in page text; the DM Serif Display accent is a clean serif italic for the highlighted headline word. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"No Latin-letter wordmark exists (the logo is a graphic badge with Korean Tang Soo Do characters). Their website's headings are the Phlox theme's generic sans; their own header treatment stacks the art names in condensed capitals.","why":"Barlow Condensed (display) echoes the tall condensed capitals of the school's own site header; Inter is a neutral, highly legible body that lets the red/black palette carry the brand; DM Serif Display italic gives the highlighted headline word a traditional counterpoint to the athletic caps. Distinct across the fleet: Wet Whipz pairs Barlow Condensed with Archivo — different body and accent here; no other mock uses this trio."}},"about":"Statesboro Karate, Krav Maga, & Jiu Jitsu is a family-run martial arts school at 977 Northside Drive E in Statesboro. Clay and Debra Pierson founded their first program over 25 years ago in a small trailer in Brooklet, GA; today the school teaches American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu to kids and adults, with sister schools in Richmond Hill and Twin City — and your first class is free.","address":"977 Northside Drive E, Statesboro, GA 30458","announcement":{"hours":"Open Mon–Fri from 10 AM · Sat–Sun Closed · 977 Northside Dr E, Statesboro","mobilePill":"Northside Dr E, Statesboro","showAddress":true},"booking":{"cardSubtitle":"977 Northside Dr E · Statesboro, GA","cardTitle":"Book Your Free Trial","closedDays":[],"closedNote":null,"extraField":{"label":"Program","placeholder":"Tang Soo Do, Krav Maga, Jiu Jitsu…"},"eyebrow":"Book Your Free Trial","footnote":"Hours shown are the school's front-desk hours from its Google listing — class times vary by program. The school is closed Saturdays and Sundays.","notesField":{"label":"Anything we should know?","placeholder":"First time, bringing the kids, a past injury…"},"slots":null,"submitLabel":"Request My Free Trial","text":"Call or send a request and the school will set up your free trial class in any program — Tang Soo Do, Krav Maga or Jiu Jitsu, for you or your kids.","title":["Book Your","Free Trial"]},"businessName":"Statesboro Karate","ctaBand":{"bookLabel":"Book Your Free Trial ↓","callLabel":null,"kicker":"Tang Soo Do · Krav Maga · Jiu Jitsu · Kids & Family Classes · Free Trial","title":["Your First Class","Is *Free.*"]},"ctaText":"Book Your Free Trial","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"bull4kicks2000@yahoo.com","fonts":{"accent":"DM Serif Display","body":"Inter","display":"Barlow Condensed"},"footer":{"about":"Martial arts school at 977 Northside Dr E, Statesboro — American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu for kids and adults, family-run for over 25 years.","button":{"label":"Book Your Free Trial","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Come try a class on us."},"gallery":{"eyebrow":"Statesboro Karate — Training At 977 Northside Dr E","images":[{"alt":"The training floor — dark mats, red beams and racked kicking shields, Statesboro Karate concept imagery","src":"generated/statesboro-karate-gen-6.jpg"},{"alt":"A Tang Soo Do form performed under a single spotlight, back to camera","src":"generated/statesboro-karate-gen-1.jpg"},{"alt":"Kids in black uniforms practicing front kicks toward their instructor's pads","src":"generated/statesboro-karate-gen-4.jpg"},{"alt":"A bare foot smashing through a wooden breaking board, splinters in the air","src":"generated/statesboro-karate-gen-5.jpg"},{"alt":"Two Jiu Jitsu practitioners working a guard position on the mats","src":"generated/statesboro-karate-gen-3.jpg"},{"alt":"A folded black uniform with red trim, a coiled black belt and kicking paddles on the mats","src":"generated/statesboro-karate-gen-7.jpg"}],"text":"Forms under the spotlight, boards breaking and kids earning their belts — the daily rhythm at 977 Northside Dr E. (Concept imagery for this mock — the school's own class photos drop in here on the live site.)","title":"Inside The Dojo."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/statesboro-karate-hero.jpg","mobile":"generated/statesboro-karate-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Karate · Krav Maga · Jiu Jitsu","headline":["Real Self-Defense.","For The *Real World.*"],"primaryCta":{"label":"Book Your Free Trial","target":"schedule"},"scrollCue":"See The Programs","secondaryCta":{"label":"See The Dojo","target":"gallery"},"stats":[{"label":"Google rating — 23 reviews","value":"4.9★"},{"label":"Years teaching — founded by Clay & Debra Pierson","value":"25+"},{"label":"Martial arts — Tang Soo Do · Krav Maga · Jiu Jitsu","value":"3"}],"subheadline":"Statesboro Karate teaches American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu at 977 Northside Dr E — a family-run school founded by Clay and Debra Pierson over 25 years ago. Kids and adults train here, and your first class is free.","tagline":"American Tang Soo Do · Krav Maga · Brazilian Jiu Jitsu · Kids & Adults · Free Trial Class"},"hours":[{"days":"Monday","time":"10:00 AM – 9:00 PM"},{"days":"Tuesday","time":"10:00 AM – 2:00 PM"},{"days":"Wednesday","time":"10:00 AM – 9:00 PM"},{"days":"Thursday","time":"10:00 AM – 1:30 PM · 6:00 PM – 9:00 PM"},{"days":"Friday","time":"10:00 AM – 7:00 PM"},{"days":"Saturday","time":"Closed"},{"days":"Sunday","time":"Closed"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 690-5425 · Email bull4kicks2000@yahoo.com · Instagram DM","platform":"Local Prospects sheet row 61 (source: Instagram)","postDate":null,"sourcePostUrl":"https://www.instagram.com/statesboro_karate/","tier":null},"logo":{"alt":"Statesboro Karate","src":"generated/statesboro-karate-logo.png","withName":true},"map":{"query":"977 Northside Drive E, Statesboro, GA 30458","zoom":15},"model3d":"boxing-glove","model3dTrade":"martial arts — boxing glove","nav":[{"label":"Home","target":"top"},{"label":"Programs","target":"services"},{"label":"The Dojo","target":"gallery"},{"label":"Reviews","target":"reviews"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Free Trial Class","target":"schedule"},"phone":"(912) 690-5425","process":{"eyebrow":"Our Story","numbers":[],"numbersTitle":null,"promises":["First class free — try any program","Combine programs at a discount","Kids, teens and adults — all ages welcome","Every instructor has over a decade of experience","Sister schools in Richmond Hill & Twin City"],"promisesTitle":"What you can expect","steps":[{"body":"Clay and Debra Pierson founded their first martial arts program over 25 years ago in a small trailer in Brooklet, GA — a way to give back to the community. It has grown into an organization serving multiple cities across Coastal Georgia.","icon":"trophy","title":"Founded Over 25 Years Ago"},{"body":"Master Clay Pierson's American Tang Soo Do runs through Grandmaster Mark Cox and Grandmaster Dennis Ichikawa, head of the American Tang Soo Do Alliance — a line that traces back to Chuck Norris and Pat Johnson.","icon":"globe","title":"A Lineage Back To The Source"},{"body":"Tang Soo Do is the core, with Krav Maga, Combat Hapkido and Jiu Jitsu woven in for a well-rounded self-defense experience — and the whole Pierson family holds master rank or above.","icon":"heart","title":"One School, Three Arts"}],"text":"Through strong foundations and hands-on teaching, Statesboro Karate has produced quality black belts for over 20 years. The school was founded by Clay and Debra Pierson to give local kids self-defense and life skills, and every student is treated as having the potential to succeed — the instructors' passion is helping them meet it.","title":["Started In A Trailer.","Built On *Family.*"]},"rating":4.9,"reviewCount":23,"reviews":[{"text":"Dropped in on a BJJ class while in town for business. Phenomenal course. Quinten is a GREAT coach and the students were all welcoming and had a good range of experience. If you've been looking for a BJJ course look no further."},{"text":"Wonderful, family-oriented karate studio. My four kids and I all went up to black belt there and only left because we moved. The instructors are very high-ranking, knowledgeable, kind and able to teach all ages effectively. Can't recommend this school enough!"},{"text":"Wonderful Karate school! We love this place! Great teachers. Positive atmosphere!"}],"reviewsSection":{"badge":"Google Reviews","button":null,"text":"Real reviews from Statesboro Karate's Google profile — 4.9 stars across 23 reviews.","title":["What Students","Say."]},"reviewsSource":"google","sections":["hero","ctaBand","services","gallery","reviews","process","booking"],"services":[{"blurb":"The school's core art — traditional Korean striking, forms and self-defense, taught down the Pierson lineage. It's the art behind Cobra Kai, and it's been taught here for over 20 years.","icon":"trophy","image":"generated/statesboro-karate-gen-1.jpg","name":"American Tang Soo Do"},{"blurb":"Practical self-defense for a real world — the Krav Maga concepts the Piersons integrated into the curriculum under Grandmaster Mark Cox, drilled until they hold up under pressure.","icon":"bolt","image":"generated/statesboro-karate-gen-2.jpg","name":"Krav Maga"},{"blurb":"Grappling and ground defense on the mats — drop-ins call the BJJ coaching phenomenal, and students train alongside a welcoming range of experience levels.","icon":"shield-check","image":"generated/statesboro-karate-gen-3.jpg","name":"Brazilian Jiu Jitsu"},{"blurb":"A family-oriented school where parents and kids earn belts together — whole families have gone all the way to black belt on these mats.","icon":"user-group","image":"generated/statesboro-karate-gen-4.jpg","name":"Kids & Family Classes"},{"blurb":"Not sure where to start? Come try a free class in any program and find the right fit — no commitment, just an honest first session on the mats.","icon":"hand-thumb-up","image":"generated/statesboro-karate-gen-6.jpg","name":"Free Trial Class"},{"blurb":"Track your progress with consistent tests and measurable goals — belt testing, board breaking and a clear path from your first class to black belt.","icon":"check-badge","image":"generated/statesboro-karate-gen-5.jpg","name":"Belt Testing & Progression"}],"servicesSection":{"button":null,"eyebrow":"The Programs","featuredLabel":"Book Your Free Trial →","text":"Three martial arts under one roof on Northside Dr E — focus on one, or combine programs at a discount for a more well-rounded self-defense experience. Every instructor has over a decade of martial arts experience.","title":"Three Arts. One School."},"slug":"statesboro-karate","social":{"facebook":null,"instagram":"https://www.instagram.com/statesboro_karate/"},"theme":{"dark":"#161311","primary":"#ED1C24"},"town":"Statesboro, GA","trade":"Martial arts school","vibe":"street"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:02-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 61)"
+      },
+      {
+        "at": "2026-12-02T22:02-05:00 → 22:06-05:00",
+        "stage": "research + gates (WEBSITE GATE re-opened first-hand: statesborokarate.com is a 2022 WordPress/Phlox site — homepage stat counters all render 0, Programs page carries no program details, class schedule or tuition, Contact page repeats its blocks three times, no booking engine — a dated, incomplete site, NOT a complete modern website under the Blue Phoenix / Super Kids / All in All Movers dated-site standard → BUILD as a REDESIGN pitch; the records state plainly they DO have a website. CONTACT GATE PASS: phone (912) 690-5425 and email bull4kicks2000@yahoo.com confirmed on the school's own contact page AND its Instagram business profile; address 977 Northside Drive E, Statesboro, GA 30458 on both. Places record: 4.9★ / 23 reviews with front-desk hours. Logo FOUND on their own site (ATSD badge). IG profile @statesboro_karate confirmed: bio 'American Tang Soo Do, Brazilian Jiu Jitsu, and Krav Maga', 275 followers)"
+      },
+      {
+        "at": "2026-12-02T22:06-05:00 → 22:20-05:00",
+        "stage": "assets (logo step-2 UPSCALE of their real badge — kicking figure over a red torii gate with Tang Soo Do characters, sourced from their own site files at 215×216, upscaled 4× Lanczos + unsharp, QA composites on white/dark/mid clean, mono variant covers dark surfaces per factory luma machinery; hero pair + 7 thematic stills generated hyper-realistic, ALL realism-PASS first generation — form, Krav Maga pad drill, BJJ grappling, kids class from behind, board break, dojo interior, uniform flat-lay; PIL prep hero 1920w / mobile 1080w / stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T22:21-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Barlow Condensed / Inter / DM Serif Display)"
+      },
+      {
+        "at": "2026-12-02T22:12-05:00 → 22:20-05:00",
+        "stage": "publish + live verify PASS (build commit 58b5550 pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 10 assets staged; local factory build hit the 240s timeout under shared-clone contention and was not retried, verification ran on the LIVE page per fleet precedent; production verified at 30104dc which includes 58b5550: slug live, 0 errors, 0 warnings, fleet 164 live; live page HTTP 200, 127,529 bytes; exact footer label + noindex + real Google Map embed (977 Northside Drive E, z15) + tel:+19126905425 + Places-listing hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Barlow Condensed x12 / DM Serif Display x8, Anton 0 refs; 19c053d overflow-x:clip confirmed in the live CSS bundle; 0 Taylor's strings; all 15 asset URLs + boxing-glove points file 200, total ≈1.27 MB incl. HTML + points; LIVE logo.webp re-composited on cream — clean, artwork exact. Added to dataset as LP-54 + Mock Outreach Order Space LOCAL PROSPECTS section P54 + prospect checkpoint updated. LP-53/P53 (Charlie's Funky Junk Shop) landed mid-flight — numbers taken at write time, nothing renumbered)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Karate is sheet row 61.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Karate, Krav Maga, & Jiu Jitsu (Boro Martial Art Centers Inc. DBA Statesboro Karate) — martial arts school, 977 Northside Drive E, Statesboro, GA 30458; phone (912) 690-5425 and email bull4kicks2000@yahoo.com published on the school's own contact page and Instagram business profile; Google/Places rating 4.9 across 23 reviews; front-desk hours per their Places listing Mon 10 AM–9 PM, Tue 10 AM–2 PM, Wed 10 AM–9 PM, Thu 10 AM–1:30 PM + 6–9 PM, Fri 10 AM–7 PM, Sat–Sun closed. Programs per their own site and bio: American Tang Soo Do, Krav Maga, Brazilian Jiu Jitsu; free trial class for any program; programs can be combined at a discount; every instructor has over a decade of martial arts experience (their site). Founded over 25 years ago by Clay and Debra Pierson in Brooklet, GA; American Tang Soo Do lineage through Grandmaster Mark Cox and Grandmaster Dennis Ichikawa (American Tang Soo Do Alliance), back to Chuck Norris and Pat Johnson; sister schools in Richmond Hill and Twin City, GA (their About page).",
+      "Website gate: statesborokarate.com EXISTS but is a dated 2022 WordPress site — broken stat counters (all render 0), an essentially empty Programs page (no program details, schedule or tuition), a Contact page whose blocks repeat three times, and no booking engine. Judged NOT a complete modern website (Blue Phoenix / Super Kids / All in All Movers dated-site standard) — this mock is a REDESIGN pitch; never claim the school has no website.",
+      "Logo: FOUND (sourcing step 1) on the school's own website files — their circular ATSD badge: a black kicking figure over a red torii gate with the Korean characters for Tang Soo Do. At 215×216 it was upscaled (step 2) 4× with Lanczos + unsharp mask; spelling/artwork is the school's own, unchanged. It is a badge with no Latin lettering, so the nav carries the business name in text beside it (withName).",
+      "Palette from the school's own logo and uniforms: torii red #ED1C24 sampled directly from the logo file (RGB 237,28,36) over warm black #161311 — the same black-with-red-trim as their uniforms."
+    ],
+    "colors": {
+      "dark": "#161311",
+      "primary": "#ED1C24",
+      "source": "The school's own logo: torii-gate red sampled from ATSD_Black.png (237, 28, 36) and the black of the kicking figure and their black-with-red-trim uniforms; warm black #161311 as the ground."
+    },
+    "fieldGaps": [
+      "photos: the school's only website photo is a personal portrait of the owners in uniform (rejected per the pipeline's no-personal-photo rule) and no other pullable business photos exist — all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real class photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subjects (kicker + shield holder, right side) ≈44% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean dark dojo wall on the left third; mobile slot 390x620 from the portrait file — subject (high side-kick) ≈85% of width x ~80% of height, unmistakable. Full image audit: hero pair NEW; gen-1 Tang Soo Do form KEPT; gen-2 Krav Maga pad drill KEPT; gen-3 BJJ grappling KEPT; gen-4 kids class KEPT; gen-5 board break KEPT; gen-6 dojo interior KEPT; gen-7 uniform flat-lay KEPT — all realism-PASS on first generation, none rejected. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "hours: the school's own website publishes NO hours — the hours carried are the front-desk hours on its Google/Places listing (the business's own listing record). A directory mirror prints slightly different Tuesday/Thursday times (Tue 10–1:30, Thu 10–1:30 only); the Places record (Tue 10–2, Thu split 10–1:30 + 6–9) was carried. The mirror also notes these are front-desk hours and class times can differ — the booking footnote says so. Confirm the exact class schedule before any send.",
+      "prices: NO tuition or prices are published anywhere for this school — every service row is unpriced rather than invented. Their published offers carried instead: first trial class free, and programs can be combined at a discount (their Programs page).",
+      "email: bull4kicks2000@yahoo.com is the contact email on the school's own contact page and Instagram business profile — carried. Their Terms page separately lists rhkarate1@gmail.com for messaging support; the public contact address was used.",
+      "reviews: three verbatim review texts are featured exactly as published in the Google-reviews widget on the school's own homepage; the widget exposes no per-review authors — none invented. Rating 4.9 / 23 is the Places record figure.",
+      "facebook: the school's site and contact page reference messaging them on Facebook, but no verifiable Facebook Page URL was captured — social.facebook is null rather than guessed.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "DM Serif Display",
+        "body": "Inter",
+        "display": "Barlow Condensed"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the school's Latin-letter branding is its own site header, which stacks the three art names in tall condensed capitals ('KARATE | KRAV MAGA | JIU JITSU'); Barlow Condensed's tall athletic caps match that vernacular directly. Their logo is a graphic badge whose only lettering is Korean characters, carried in the artwork itself. (b) READABLE — Barlow Condensed headings at display sizes + Inter body are clean, highly legible faces; no script/display face in page text; the DM Serif Display accent is a clean serif italic for the highlighted headline word. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No Latin-letter wordmark exists (the logo is a graphic badge with Korean Tang Soo Do characters). Their website's headings are the Phlox theme's generic sans; their own header treatment stacks the art names in condensed capitals.",
+      "why": "Barlow Condensed (display) echoes the tall condensed capitals of the school's own site header; Inter is a neutral, highly legible body that lets the red/black palette carry the brand; DM Serif Display italic gives the highlighted headline word a traditional counterpoint to the athletic caps. Distinct across the fleet: Wet Whipz pairs Barlow Condensed with Archivo — different body and accent here; no other mock uses this trio."
+    }
+  },
+  "about": "Statesboro Karate, Krav Maga, & Jiu Jitsu is a family-run martial arts school at 977 Northside Drive E in Statesboro. Clay and Debra Pierson founded their first program over 25 years ago in a small trailer in Brooklet, GA; today the school teaches American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu to kids and adults, with sister schools in Richmond Hill and Twin City — and your first class is free.",
+  "address": "977 Northside Drive E, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Open Mon–Fri from 10 AM · Sat–Sun Closed · 977 Northside Dr E, Statesboro",
+    "mobilePill": "Northside Dr E, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "977 Northside Dr E · Statesboro, GA",
+    "cardTitle": "Book Your Free Trial",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Program",
+      "placeholder": "Tang Soo Do, Krav Maga, Jiu Jitsu…"
+    },
+    "eyebrow": "Book Your Free Trial",
+    "footnote": "Hours shown are the school's front-desk hours from its Google listing — class times vary by program. The school is closed Saturdays and Sundays.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "First time, bringing the kids, a past injury…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Free Trial",
+    "text": "Call or send a request and the school will set up your free trial class in any program — Tang Soo Do, Krav Maga or Jiu Jitsu, for you or your kids.",
+    "title": [
+      "Book Your",
+      "Free Trial"
+    ]
+  },
+  "businessName": "Statesboro Karate",
+  "ctaBand": {
+    "bookLabel": "Book Your Free Trial ↓",
+    "callLabel": null,
+    "kicker": "Tang Soo Do · Krav Maga · Jiu Jitsu · Kids & Family Classes · Free Trial",
+    "title": [
+      "Your First Class",
+      "Is *Free.*"
+    ]
+  },
+  "ctaText": "Book Your Free Trial",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "bull4kicks2000@yahoo.com",
+  "fonts": {
+    "accent": "DM Serif Display",
+    "body": "Inter",
+    "display": "Barlow Condensed"
+  },
+  "footer": {
+    "about": "Martial arts school at 977 Northside Dr E, Statesboro — American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu for kids and adults, family-run for over 25 years.",
+    "button": {
+      "label": "Book Your Free Trial",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Come try a class on us."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Karate — Training At 977 Northside Dr E",
+    "images": [
+      {
+        "alt": "The training floor — dark mats, red beams and racked kicking shields, Statesboro Karate concept imagery",
+        "src": "generated/statesboro-karate-gen-6.jpg"
+      },
+      {
+        "alt": "A Tang Soo Do form performed under a single spotlight, back to camera",
+        "src": "generated/statesboro-karate-gen-1.jpg"
+      },
+      {
+        "alt": "Kids in black uniforms practicing front kicks toward their instructor's pads",
+        "src": "generated/statesboro-karate-gen-4.jpg"
+      },
+      {
+        "alt": "A bare foot smashing through a wooden breaking board, splinters in the air",
+        "src": "generated/statesboro-karate-gen-5.jpg"
+      },
+      {
+        "alt": "Two Jiu Jitsu practitioners working a guard position on the mats",
+        "src": "generated/statesboro-karate-gen-3.jpg"
+      },
+      {
+        "alt": "A folded black uniform with red trim, a coiled black belt and kicking paddles on the mats",
+        "src": "generated/statesboro-karate-gen-7.jpg"
+      }
+    ],
+    "text": "Forms under the spotlight, boards breaking and kids earning their belts — the daily rhythm at 977 Northside Dr E. (Concept imagery for this mock — the school's own class photos drop in here on the live site.)",
+    "title": "Inside The Dojo."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-karate-hero.jpg",
+      "mobile": "generated/statesboro-karate-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Karate · Krav Maga · Jiu Jitsu",
+    "headline": [
+      "Real Self-Defense.",
+      "For The *Real World.*"
+    ],
+    "primaryCta": {
+      "label": "Book Your Free Trial",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Programs",
+    "secondaryCta": {
+      "label": "See The Dojo",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Google rating — 23 reviews",
+        "value": "4.9★"
+      },
+      {
+        "label": "Years teaching — founded by Clay & Debra Pierson",
+        "value": "25+"
+      },
+      {
+        "label": "Martial arts — Tang Soo Do · Krav Maga · Jiu Jitsu",
+        "value": "3"
+      }
+    ],
+    "subheadline": "Statesboro Karate teaches American Tang Soo Do, Krav Maga and Brazilian Jiu Jitsu at 977 Northside Dr E — a family-run school founded by Clay and Debra Pierson over 25 years ago. Kids and adults train here, and your first class is free.",
+    "tagline": "American Tang Soo Do · Krav Maga · Brazilian Jiu Jitsu · Kids & Adults · Free Trial Class"
+  },
+  "hours": [
+    {
+      "days": "Monday",
+      "time": "10:00 AM – 9:00 PM"
+    },
+    {
+      "days": "Tuesday",
+      "time": "10:00 AM – 2:00 PM"
+    },
+    {
+      "days": "Wednesday",
+      "time": "10:00 AM – 9:00 PM"
+    },
+    {
+      "days": "Thursday",
+      "time": "10:00 AM – 1:30 PM · 6:00 PM – 9:00 PM"
+    },
+    {
+      "days": "Friday",
+      "time": "10:00 AM – 7:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "Closed"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 690-5425 · Email bull4kicks2000@yahoo.com · Instagram DM",
+    "platform": "Local Prospects sheet row 61 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/statesboro_karate/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Statesboro Karate",
+    "src": "generated/statesboro-karate-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "977 Northside Drive E, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "boxing-glove",
+  "model3dTrade": "martial arts — boxing glove",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Programs",
+      "target": "services"
+    },
+    {
+      "label": "The Dojo",
+      "target": "gallery"
+    },
+    {
+      "label": "Reviews",
+      "target": "reviews"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Free Trial Class",
+    "target": "schedule"
+  },
+  "phone": "(912) 690-5425",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "First class free — try any program",
+      "Combine programs at a discount",
+      "Kids, teens and adults — all ages welcome",
+      "Every instructor has over a decade of experience",
+      "Sister schools in Richmond Hill & Twin City"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Clay and Debra Pierson founded their first martial arts program over 25 years ago in a small trailer in Brooklet, GA — a way to give back to the community. It has grown into an organization serving multiple cities across Coastal Georgia.",
+        "icon": "trophy",
+        "title": "Founded Over 25 Years Ago"
+      },
+      {
+        "body": "Master Clay Pierson's American Tang Soo Do runs through Grandmaster Mark Cox and Grandmaster Dennis Ichikawa, head of the American Tang Soo Do Alliance — a line that traces back to Chuck Norris and Pat Johnson.",
+        "icon": "globe",
+        "title": "A Lineage Back To The Source"
+      },
+      {
+        "body": "Tang Soo Do is the core, with Krav Maga, Combat Hapkido and Jiu Jitsu woven in for a well-rounded self-defense experience — and the whole Pierson family holds master rank or above.",
+        "icon": "heart",
+        "title": "One School, Three Arts"
+      }
+    ],
+    "text": "Through strong foundations and hands-on teaching, Statesboro Karate has produced quality black belts for over 20 years. The school was founded by Clay and Debra Pierson to give local kids self-defense and life skills, and every student is treated as having the potential to succeed — the instructors' passion is helping them meet it.",
+    "title": [
+      "Started In A Trailer.",
+      "Built On *Family.*"
+    ]
+  },
+  "rating": 4.9,
+  "reviewCount": 23,
+  "reviews": [
+    {
+      "text": "Dropped in on a BJJ class while in town for business. Phenomenal course. Quinten is a GREAT coach and the students were all welcoming and had a good range of experience. If you've been looking for a BJJ course look no further."
+    },
+    {
+      "text": "Wonderful, family-oriented karate studio. My four kids and I all went up to black belt there and only left because we moved. The instructors are very high-ranking, knowledgeable, kind and able to teach all ages effectively. Can't recommend this school enough!"
+    },
+    {
+      "text": "Wonderful Karate school! We love this place! Great teachers. Positive atmosphere!"
+    }
+  ],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "Real reviews from Statesboro Karate's Google profile — 4.9 stars across 23 reviews.",
+    "title": [
+      "What Students",
+      "Say."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "reviews",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The school's core art — traditional Korean striking, forms and self-defense, taught down the Pierson lineage. It's the art behind Cobra Kai, and it's been taught here for over 20 years.",
+      "icon": "trophy",
+      "image": "generated/statesboro-karate-gen-1.jpg",
+      "name": "American Tang Soo Do"
+    },
+    {
+      "blurb": "Practical self-defense for a real world — the Krav Maga concepts the Piersons integrated into the curriculum under Grandmaster Mark Cox, drilled until they hold up under pressure.",
+      "icon": "bolt",
+      "image": "generated/statesboro-karate-gen-2.jpg",
+      "name": "Krav Maga"
+    },
+    {
+      "blurb": "Grappling and ground defense on the mats — drop-ins call the BJJ coaching phenomenal, and students train alongside a welcoming range of experience levels.",
+      "icon": "shield-check",
+      "image": "generated/statesboro-karate-gen-3.jpg",
+      "name": "Brazilian Jiu Jitsu"
+    },
+    {
+      "blurb": "A family-oriented school where parents and kids earn belts together — whole families have gone all the way to black belt on these mats.",
+      "icon": "user-group",
+      "image": "generated/statesboro-karate-gen-4.jpg",
+      "name": "Kids & Family Classes"
+    },
+    {
+      "blurb": "Not sure where to start? Come try a free class in any program and find the right fit — no commitment, just an honest first session on the mats.",
+      "icon": "hand-thumb-up",
+      "image": "generated/statesboro-karate-gen-6.jpg",
+      "name": "Free Trial Class"
+    },
+    {
+      "blurb": "Track your progress with consistent tests and measurable goals — belt testing, board breaking and a clear path from your first class to black belt.",
+      "icon": "check-badge",
+      "image": "generated/statesboro-karate-gen-5.jpg",
+      "name": "Belt Testing & Progression"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Programs",
+    "featuredLabel": "Book Your Free Trial →",
+    "text": "Three martial arts under one roof on Northside Dr E — focus on one, or combine programs at a discount for a more well-rounded self-defense experience. Every instructor has over a decade of martial arts experience.",
+    "title": "Three Arts. One School."
+  },
+  "slug": "statesboro-karate",
+  "social": {
+    "facebook": null,
+    "instagram": "https://www.instagram.com/statesboro_karate/"
+  },
+  "theme": {
+    "dark": "#161311",
+    "primary": "#ED1C24"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Martial arts school",
+  "vibe": "street"
+}
