@@ -1,0 +1,361 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:19-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 42, worklist #41)"
+      },
+      {
+        "at": "2026-12-02T20:19-05:00 → 20:30-05:00",
+        "stage": "research + gates (WEBSITE GATE re-checked first-hand: her Places record (place_id 251104251020631) carries links: [] — no website, no socials; candidate domains prettyasapicturephotography.com / prettyasapicturebyamy.com / prettyasapicturephotographybyamy.com / prettyasapicturega.com all dead (curl 000); no Pixieset/SmugMug/ShootProof/Zenfolio under her control exists — search hits were other photographers named Amy in other states; the only web artifact of hers is a 'Services & Rates' PDF hosted on Wix's file CDN, a leftover file from an old Wix site that no longer resolves — a hosted file, not a live website. GATE PASSES. CONTACT GATE PASSES with ONE route: phone (912) 486-0515 on her Places record + directory listing (single route, valid; no fallback — the worklist flag). DIRECTORY CONTAMINATION CAUGHT: bestprosintown's page for this listing merges in a same-named Canadian boudoir business (Emma, Stony Plain/Drumheller, Alberta) and a UK craft seller — ALL of its reviews and all 4 of its photos belong to them, NOT to the Statesboro business; the photos were downloaded, inspected, identified as foreign, deleted, and NOTHING from them is used. FACTS from her own materials only: portrait photographer at 2430 Walden Way, Statesboro, GA 30458 (Places record + directory); services + prices from her OWN published 'Services & Rates' sheet (the Wix-hosted PDF): Portrait/Model $150, Baby/Child $125, Family/Large Group $150 (up to 15), Senior $175, Wedding from $700, Engagement $125; every booked session includes a USB drive + CD option, full printing rights, no sitting fee. Hours published NOWHERE (Places opening_hours empty) → descriptive by-appointment placeholder. Rating null on her record → none featured; no verbatim reviews of hers exist anywhere reachable → reviews empty. Email none published → null."
+      },
+      {
+        "at": "2026-12-02T20:30-05:00 → 20:38-05:00",
+        "stage": "assets (logo step 3 — CREATED, none exists anywhere: elegant ivory script 'Pretty as a Picture' + letterspaced serif 'PHOTOGRAPHY BY AMY' + rose-gold camera-aperture-and-floral mark, generated on a black ground and hand-matted locally per the Logan recipe (max-channel smoothstep ramp 0.05→0.32, floor cut, un-premultiply) — QA composites on white/cream/plum/rose + 3x junction zoom CLEAN, spelling exact; the name is inside the mark → withName false; the factory's luma-based mono variant covers light surfaces. Hero pair + 7 thematic stills generated hyper-realistic, ALL realism-PASS on first generation (family session under mossy live oaks with the photographer in frame; over-the-shoulder mobile composition; newborn by a window; senior with her cap in an oak alley; bride + groom from behind; engagement silhouette at sunset; cream studio interior with camera + portrait wall; toddler with a worn teddy; three-generation group under the oaks). NO real photos of hers are pullable (Places gallery empty; directory photos are the Canadian business's) → all imagery is generated concept imagery, disclosed as such in the gallery copy. PIL prep: hero 1920w, mobile hero 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded. Hero render-size check MEASURED by object-cover simulation: desktop 1920x1280 in a 1440x640 slot — the session scene (family + photographer) ≈57% W x ~60-88% H, right-weighted under the gradient's open side with bright clean space on the left; mobile 1280x1920 in a 390x620 slot — mother + daughter + camera ≈95% W x ~85% H — subjects large and unmistakable in both viewports, PASS)"
+      },
+      {
+        "at": "2026-12-02T20:40-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Figtree / Fraunces)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Pretty As A Picture Photography by Amy is sheet row 42 (worklist #41).",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Pretty As A Picture Photography by Amy — portrait photographer at 2430 Walden Way, Statesboro, GA 30458 (Places record place_id 251104251020631: Primary Category Photographer, coords 32.436378, -81.837954; directory listing agrees). Phone (912) 486-0515 — her listing's only published contact route.",
+      "Her website situation is the gate evidence for building: no website exists — her Places record carries no website link (links: []), all candidate domains are dead, no portfolio platform under her control exists, and the only remnant of an old Wix site is a hosted Services & Rates PDF file.",
+      "Services and prices are her own published rate card verbatim in substance (her 'Services & Rates' sheet): Portrait/Model $150 (up to 3 hr, up to 2 locations), Baby/Child $125 (up to 2 hr, unlimited clothing changes, customized photo collage), Family/Large Group $150 (up to 15 people, up to 3 hr, up to 3 locations, large-format collage), Senior $175 (up to 6 hr, up to 5 locations, 3 large-format collages, free phone consultation), Wedding from $700 (2 photographers, full coverage, up to 12 hr), Engagement $125 (up to 2 hr, collage, optional invitation template); all sessions include a USB drive + CD option, full printing rights, no sitting fee.",
+      "Logo: none exists anywhere for this business — created to fit (step 3 of the sourcing order): ivory calligraphy script + letterspaced serif subline + rose-gold aperture/floral mark, matched to the portrait trade and the mock's blush palette.",
+      "Palette: no published branding exists to sample — a deliberate trade fit, recorded as such: dusty rose #9C4A5B (the blush of her portrait world, deepened for button/text contrast) and deep plum #3B2430 for dark surfaces, on warm cream grounds (vibe warm)."
+    ],
+    "colors": {
+      "dark": "#3B2430",
+      "primary": "#9C4A5B",
+      "source": "No published brand colours exist for this business (no site, no socials, no logo). Deliberate trade fit: dusty rose #9C4A5B + deep plum #3B2430, drawn from the warm blush/cream palette of the portrait imagery built for the mock and the rose-gold of the created logo."
+    },
+    "fieldGaps": [
+      "photos: NONE of the business's own photos are pullable — her Places gallery is empty and the only directory photos attached to her listing belong to a same-named Canadian business (verified first-hand, deleted, not used). The hero pair + 7 stills are generated concept imagery and the gallery copy discloses exactly that. Image audit: hero pair NEW; gen-1 newborn KEPT; gen-2 senior KEPT; gen-3 wedding KEPT; gen-4 engagement KEPT; gen-5 studio KEPT; gen-6 toddler KEPT; gen-7 three-generation group KEPT (gallery scenic; the group is distant by design there — the Family service slot carries the close hero instead). Hero render-size check MEASURED by object-cover simulation from the finished files: desktop 1920x1280 in a 1440x640 slot — session scene ≈57% of width x ~60-88% of height, right-weighted; mobile 1280x1920 in a 390x620 slot — subjects ≈95% W x ~85% H. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "prices: the prices shown ARE the business's own published rates — from her 'Services & Rates' sheet hosted on Wix's file CDN. The sheet appears to date from ~2013 (search-index age), so rates may have changed: CONFIRM current pricing with Amy before any send. No price was invented; every figure and inclusion traces to that sheet.",
+      "rating/reviews: her Places record rating is null and no verbatim reviews of the Statesboro business exist anywhere reachable (the directory's review texts belong to a same-named Canadian business) → rating null, reviews list empty, nothing featured.",
+      "hours: published NOWHERE (Places opening_hours is empty; no site or socials) — the hours rows read 'Sessions by appointment — call (912) 486-0515' as a descriptive placeholder in all 3 placements, NOT published hours; confirm real hours before any send.",
+      "contact: phone (912) 486-0515 is the ONLY route (no email, no socials published anywhere) — if it fails at send time there is no fallback; the number was re-confirmed on her Places record and her directory listing at build time.",
+      "about/bio: nothing personal about Amy is published anywhere reachable — the mock's copy sticks to her published offer (services, inclusions, address, phone) and invents no biography, tenure, or credentials.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "Figtree",
+        "display": "DM Serif Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business publishes no text faces anywhere (no site/socials/logo), so the pairing is matched to her trade register: DM Serif Display's classic single-weight serif is the traditional portrait-studio register; Figtree's warm humanist sans keeps the rate-card copy friendly and plain; Fraunces italic softens the one highlighted headline word. (b) READABLE — all three are clean, highly legible faces; no script/display face is used in page text (the script lives only inside the created logo artwork). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding exists to identify fonts from — no website, no social profiles, no logo. Recorded as such; the pairing is a deliberate trade match (see why).",
+      "why": "DM Serif Display (display) gives a Statesboro portrait studio its classic, trustworthy register; Figtree (body) keeps her plain-spoken rate card readable; Fraunces (accent) carries the romantic highlight word. Distinct across the fleet and from the other Statesboro photographers in particular: Lori Grice pairs Bodoni Moda/Montserrat/Cormorant Garamond, Chrissy's Creations pairs Playfair Display/Jost/Newsreader — no other mock uses DM Serif Display/Figtree/Fraunces."
+    }
+  },
+  "about": "Pretty As A Picture Photography by Amy is a portrait studio at 2430 Walden Way in Statesboro, GA. Amy photographs babies and children, families and large groups, high school seniors, engagements and weddings — with set published session prices, your images on a USB drive, full printing rights, and no sitting fee.",
+  "address": "2430 Walden Way, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Sessions by appointment · Call (912) 486-0515",
+    "mobilePill": "Walden Way, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "2430 Walden Way · Statesboro, GA",
+    "cardTitle": "Book A Session",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Session Type",
+      "placeholder": "Baby, family, senior, engagement, wedding…"
+    },
+    "eyebrow": "Book A Session",
+    "footnote": "The studio is at 2430 Walden Way, Statesboro, GA 30458.",
+    "notesField": {
+      "label": "Tell us about your portrait",
+      "placeholder": "Who's in it, where you'd like it, and when you're hoping for…"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "Call (912) 486-0515 to book — sessions run by appointment at the Walden Way studio and on location around Statesboro. Every booked session includes a USB drive, full printing rights, and no sitting fee.",
+    "title": [
+      "Book Your",
+      "Session"
+    ]
+  },
+  "businessName": "Pretty As A Picture Photography by Amy",
+  "ctaBand": {
+    "bookLabel": "Book A Session ↓",
+    "callLabel": null,
+    "kicker": "Babies · Families · Seniors · Engagements · Weddings",
+    "title": [
+      "Every Session,",
+      "No *Sitting Fee.*"
+    ]
+  },
+  "ctaText": "Book A Session",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "Figtree",
+    "display": "DM Serif Display"
+  },
+  "footer": {
+    "about": "Portrait studio in Statesboro — babies, children, families, seniors, engagements and weddings, with set session prices and no sitting fee.",
+    "button": {
+      "label": "Book A Session",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Sessions by appointment",
+    "title": "Start Your Portrait."
+  },
+  "gallery": {
+    "eyebrow": "Pretty As A Picture — The World She Shoots In",
+    "images": [
+      {
+        "alt": "A family portrait session under the live oaks at golden hour — concept imagery",
+        "src": "generated/pretty-as-a-picture-hero.jpg"
+      },
+      {
+        "alt": "Three generations posed together under the moss-draped oaks — concept imagery",
+        "src": "generated/pretty-as-a-picture-gen-7.jpg"
+      },
+      {
+        "alt": "A mother cradling her swaddled newborn by a bright studio window — concept imagery",
+        "src": "generated/pretty-as-a-picture-gen-1.jpg"
+      },
+      {
+        "alt": "A bride and groom walking hand in hand beneath the live oaks — concept imagery",
+        "src": "generated/pretty-as-a-picture-gen-3.jpg"
+      },
+      {
+        "alt": "Inside the portrait studio — camera, cream backdrop and a wall of framed portraits — concept imagery",
+        "src": "generated/pretty-as-a-picture-gen-5.jpg"
+      },
+      {
+        "alt": "A senior holding her graduation cap in a golden oak alley — concept imagery",
+        "src": "generated/pretty-as-a-picture-gen-2.jpg"
+      }
+    ],
+    "text": "Amy's own portfolio isn't published online, so this gallery is concept imagery in her world — the moss-draped oaks, the golden light, the cream-and-blush studio. Call (912) 486-0515 and ask to see her real work.",
+    "title": "The Sessions."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/pretty-as-a-picture-hero.jpg",
+      "mobile": "generated/pretty-as-a-picture-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Portrait Photographer",
+    "headline": [
+      "Your People,",
+      "Pretty as a *Picture.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Session",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Sessions",
+    "secondaryCta": {
+      "label": "See Session Prices",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Sessions from — baby & child portraits",
+        "value": "$125"
+      },
+      {
+        "label": "Family & large-group sessions seat up to",
+        "value": "15"
+      },
+      {
+        "label": "Sitting fee — on every session, always",
+        "value": "$0"
+      }
+    ],
+    "subheadline": "Pretty As A Picture Photography by Amy is a portrait studio in Statesboro — baby and child portraits, family sessions, seniors, engagements and weddings, with set published prices, your images on a USB drive, full printing rights, and no sitting fee.",
+    "tagline": "Babies · Children · Families · Seniors · Engagements · Weddings"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "Sessions by appointment — call (912) 486-0515"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Sessions by appointment — call (912) 486-0515"
+    }
+  ],
+  "imageUrls": [
+    "generated/pretty-as-a-picture-hero.jpg",
+    "generated/pretty-as-a-picture-hero-mobile.jpg",
+    "generated/pretty-as-a-picture-gen-1.jpg",
+    "generated/pretty-as-a-picture-gen-2.jpg",
+    "generated/pretty-as-a-picture-gen-3.jpg",
+    "generated/pretty-as-a-picture-gen-4.jpg",
+    "generated/pretty-as-a-picture-gen-5.jpg",
+    "generated/pretty-as-a-picture-gen-6.jpg",
+    "generated/pretty-as-a-picture-gen-7.jpg",
+    "generated/pretty-as-a-picture-logo.png"
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 486-0515",
+    "platform": "Local Prospects sheet row 42 (worklist #41; source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.bestprosintown.com/ga/statesboro/pretty-as-a-picture-photography-by-amy-/comments/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Pretty As A Picture Photography by Amy — script logo with a rose-gold camera aperture",
+    "src": "generated/pretty-as-a-picture-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "2430 Walden Way, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "camera",
+  "model3dTrade": "photography, portrait studio, camera",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Sessions",
+      "target": "services"
+    },
+    {
+      "label": "The Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Session",
+    "target": "schedule"
+  },
+  "phone": "(912) 486-0515",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "No sitting fee — ever",
+      "Full printing rights included",
+      "USB drive with every session",
+      "Groups of up to 15",
+      "Studio + on-location sessions"
+    ],
+    "promisesTitle": "Every session includes",
+    "steps": [
+      {
+        "body": "Call (912) 486-0515 and plan it — who's in the portrait, studio or on location, and what to wear. Senior sessions include a free phone consultation first, and weddings start with a pre-consultation for every question.",
+        "icon": "chat",
+        "title": "Call & Plan"
+      },
+      {
+        "body": "Sessions run at the studio on Walden Way or out on location around Statesboro — up to 2 to 5 locations depending on your session, with unlimited clothing changes on most.",
+        "icon": "camera",
+        "title": "Your Session"
+      },
+      {
+        "body": "Every booked session ends with your images on a customized USB drive (CD optional) with full printing rights — and a customized photo collage on baby, family and engagement sessions.",
+        "icon": "gift",
+        "title": "Your Pictures"
+      }
+    ],
+    "text": "Pretty As A Picture Photography by Amy is a portrait studio at 2430 Walden Way in Statesboro. Her published rate card is refreshingly plain: set session prices, generous session times and locations, your images delivered on a USB drive with full printing rights, and no sitting fee — portrait photography the straightforward way.",
+    "title": [
+      "Simple Rates,",
+      "Honest *Portraits.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "$150 · up to 3 hours, up to 2 locations. A customized USB drive of your images (CD optional) — and, like every session here, full printing rights and no sitting fee.",
+      "icon": "camera",
+      "image": "generated/pretty-as-a-picture-gen-5.jpg",
+      "name": "Portrait & Model Sessions"
+    },
+    {
+      "blurb": "$125 · up to 2 hours with unlimited clothing changes and a customized photo collage of the day — your images on a customized USB drive.",
+      "icon": "face-smile",
+      "image": "generated/pretty-as-a-picture-gen-6.jpg",
+      "name": "Baby & Child Portraits"
+    },
+    {
+      "blurb": "$150 · groups of up to 15, up to 3 hours and up to 3 locations. USB drive plus up to 2 CD copies and a large-format photo collage of the whole crew.",
+      "icon": "user-group",
+      "image": "generated/pretty-as-a-picture-hero.jpg",
+      "name": "Family & Large Group"
+    },
+    {
+      "blurb": "$175 · up to 6 hours and up to 5 locations, inside and out. USB drive, up to 2 CD copies, 3 large-format collages, unlimited props and clothing changes — and a free phone consultation first.",
+      "icon": "star",
+      "image": "generated/pretty-as-a-picture-gen-2.jpg",
+      "name": "Senior Portraits"
+    },
+    {
+      "blurb": "Starting at $700 · two photographers and full-wedding coverage, up to 12 hours of shoot time. Two USB drives, up to 3 CD copies, and a pre-consultation before the day.",
+      "icon": "heart",
+      "image": "generated/pretty-as-a-picture-gen-3.jpg",
+      "name": "Weddings"
+    },
+    {
+      "blurb": "$125 · up to 2 hours with unlimited clothing changes, a customized photo collage, and an optional card invitation template made from your session.",
+      "icon": "sparkles",
+      "image": "generated/pretty-as-a-picture-gen-4.jpg",
+      "name": "Engagement Sessions"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Session Menu",
+    "featuredLabel": "Book A Session →",
+    "text": "These are Amy's own published session rates — set prices, generous hours, and every session delivered on a USB drive with full printing rights and no sitting fee. Call (912) 486-0515 to book yours.",
+    "title": "Portrait Sessions & Published Prices."
+  },
+  "slug": "pretty-as-a-picture",
+  "social": null,
+  "subHeadline": null,
+  "theme": {
+    "dark": "#3B2430",
+    "primary": "#9C4A5B"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Portrait Photographer",
+  "vibe": "warm"
+}
