@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T19:33-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fredoka / Manrope / Pacifico; validator note: Fredoka is not an available ACCENT font, Pacifico substituted per the Lucky Break precedent)"
+      },
+      {
+        "at": "2026-12-02T19:38-05:00 → 20:05-05:00",
+        "stage": "publish (commit f15cbb1, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 15 assets staged; mocks:check clean for the slug — the only note is the benign no-trade-default tip, overridden by the explicit ctaText \"Plan Your Visit\". Local factory build skipped per fleet precedent (shared-clone contention with concurrent builders); verification ran on the LIVE page)"
+      },
+      {
+        "at": "2026-12-02T20:05-05:00 → 20:20-05:00",
+        "stage": "live verify PASS (production reached a4dec03, past f15cbb1; report: dirty-paws-pet-wash live, 0 errors, 0 warnings; live page HTTP 200, 113,548 bytes; exact footer label \"Free mock concept by Boro Websites — not a live website.\" + noindex/nofollow + real Google Map embed (18 E Cherry St, Statesboro, GA 30458, z16) + tel:+19125366468 + structured 24-hour hours (Monday – Sunday / Open 24 Hours) in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Fredoka ×8 / Manrope ×12 / Pacifico ×8 in CSS vars + @font-face, Anton absent (0 refs); 0 Taylor's strings; dog 3D points file live (/_points/dog.bin 200) + particles on; all 15 asset URLs 200, total ≈1.02 MB incl. HTML; LIVE logo.webp re-composited on white and brand sky — clean, spelling exact, real alpha kept (mode alpha, luma 0.07); mobile fit: built on the current template — the 19c053d overflow-x clip rule confirmed present in the live CSS bundle; headless 390px measurement unavailable in the build sandbox, recorded in verify.md. Added to dataset as LP-29 + Mock Outreach Order Space LOCAL PROSPECTS section P29 (LP-26 Bobby L. Mikell, LP-27 Dudley Bradley and LP-28 Classens Law were taken by sibling builds while this build was in flight — number taken at write time after re-reading dataset + Space; nothing renumbered) + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
