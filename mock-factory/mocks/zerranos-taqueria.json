@@ -4,7 +4,8 @@
     "buildLog": [
       "2026-12-02 21:10 ET build start",
       "2026-12-02 ~21:14 research + website/contact gates complete (research-notes.md): no website exists (Places website field is the usmaporo directory page itself); phone re-confirmed on Places record + their own sign art",
-      "2026-12-02 ~21:20 assets complete: logo step-1 FOUND (their real sign wordmark), yellow ground hand-matted, QA gate PASS; hero pair render-size sims PASS after desktop crop fix; 10 stills + 1 real photo realism PASS first generation"
+      "2026-12-02 ~21:20 assets complete: logo step-1 FOUND (their real sign wordmark), yellow ground hand-matted, QA gate PASS; hero pair render-size sims PASS after desktop crop fix; 10 stills + 1 real photo realism PASS first generation",
+      "2026-12-02 ~21:45 live verify PASS first-hand: production commit = 120a9b8, slug live 0 errors/0 warnings, page 200 in 0.67s, footer label exact, noindex, Righteous/Lato/Yellowtail in live markup (Anton 0 refs), real map embed, hours rows x3 in all placements, tel:+19122599805 live, 15/15 asset URLs 200, live logo.webp composited clean on white + dark, total weight ~1.46 MB. Records: dataset LP-46, Space P46, prospect checkpoint, verify.md. Nobody contacted; sending HELD."
     ],
     "builtFrom": [
       "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Zerrano's Taqueria is sheet row 51.",
