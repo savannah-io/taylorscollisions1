@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T21:10-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bebas Neue / Barlow / Fraunces)"
+      },
+      {
+        "at": "2026-12-02T21:16-05:00 → 21:30-05:00",
+        "stage": "publish + live verify PASS (publish commit 3abae52, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 15 assets staged; mocks:check clean for the slug, no warnings, fleet 121 OK / 0 errors. Local build not attempted per fleet precedent (shared-clone contention) — verification ran in full against the live deploy. Deploy landed after ~6 min in the fleet queue: report commit 3abae52, slug live, 0 errors, 0 warnings. Live page HTTP 200, 116,467 bytes, ~0.79s fetch; exact footer label + noindex + real Google Map embed (1791 Northside Dr E) + tel:+19126232800 (phone x16) confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Bebas Neue x12 / Barlow x20 / Fraunces x8, Anton refs 0; hours in all 3 placements; 0 Taylor's strings; all 15 asset URLs 200, total served assets ≈1.22 MB, page total ≈1.34 MB incl. HTML; engagement-ring points file live (200); 19c053d overflow-x:clip confirmed in the live CSS bundle; LIVE logo.webp composited on the dark green — clean, spelling exact (cream composite: gold clean, cream subline low-contrast by design, template mono variant covers light surfaces — R and S precedent). Added to dataset as LP-41 + Mock Outreach Order Space LOCAL PROSPECTS section P41 (numbers taken at write time after re-reading both records; LP-1..LP-40 / P1..P40 already taken) + prospect checkpoint entry 46 updated)"
       }
     ],
     "builtFrom": [
