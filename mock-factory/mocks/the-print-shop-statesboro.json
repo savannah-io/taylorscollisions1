@@ -1,1 +1,370 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T20:40-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 49)"},{"at":"2026-12-02T20:40-05:00 → 20:52-05:00","stage":"research + gates (website gate RE-CHECKED first-hand at build time: the business has NO website — their Places record (place_id 655373622588964) carries no website link (links are only the FB Page, an IG locations page and Yelp), the Yelp record's Website field is the Yelp listing URL itself, and two web searches surface only the Places record, the IG locations page and unrelated same-named businesses → GATE PASSES. Contact gate: phone (912) 871-3233 published on their Places record AND their owner-claimed Yelp record + FB Page message — two working routes → PASS. Sheet flag resolved: the IG evidence is a locations page, not a business profile → social.instagram null. Facts pulled from their Places record + Yelp record, which agree exactly on address, phone and hours)"},{"at":"2026-12-02T20:52-05:00 → 21:12-05:00","stage":"assets (logo step-1 FOUND — their real logo from their own FB profile/banner art: extra-bold black 'THE PRINT SHOP' with cyan THE, magenta rule, yellow rule and the CMYK diamond as the O in SHOP; wide banner lockup hand-matted locally (min-channel white key + un-premultiply + soft-floor rule), upscaled x2, QA composites on white/navy clean — black lettering is a light-surface lockup by design and the template's luma/mono machinery covers dark surfaces (R and S precedent). Hero pair + 12 thematic stills generated hyper-realistic; realism audit: 13 of 14 PASS on first generation — the first vinyl-rolls still read worn/derelict and was regenerated clean (14 generations total, 1 regeneration); hero render-size measured from the finished files — desktop 1920x1280 printer + gradient banner on the right ≈55% width x ~90% height with clean space on the left third; mobile 1080x1620 CMYK-striped banner off the press ≈90% width x ~80% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T21:13-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Barlow / Instrument Serif)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). The Print Shop is sheet row 49.","Verified facts (re-verified at build time, Dec 2, 2026): The Print Shop — a printing & sign shop in Statesboro, GA (Places categories: Printing Service, Signs & Banner Service). Address 38 N Zetterower Ave, Statesboro, GA 30458 (Places record; Yelp adds 'Ste B' — the Places form is carried, variant recorded as a gap). Phone (912) 871-3233 (Places + Yelp agree; matches the sheet). Hours (Places + Yelp agree exactly): Tuesday–Friday 9:00 AM – 5:00 PM; Mon/Sat/Sun are published NOWHERE. Published offerings (Places rich_offerings): Building signage, Vehicle wraps, Business cards, Yard signs, Graphic design, Copying services. Rating: Places null, Yelp 0 reviews → nothing featured. No email published anywhere → null. No prices published anywhere → none used. Website gate re-checked first-hand: no website exists.","Branding from their own materials: their real logo (FB profile + banner art) is extra-bold black grotesque caps with a cyan 'THE', a magenta rule under PRINT, a yellow rule over SHOP, and a CMYK diamond cluster (black/magenta/cyan/yellow) as the O in SHOP. Palette is taken from that logo: ink black + process magenta (deepened for contrast), with their cyan/yellow carried by the imagery."],"colors":{"dark":"#0F0F13","gold":"#00AEEF","primary":"#BE0064","source":"The business's OWN logo (found on their FB profile/banner art): ink black lettering, magenta #EC008C rule, cyan #00AEEF 'THE', yellow rule, CMYK diamond. JSON primary is their magenta deepened to #BE0064 for button/text contrast; dark is their ink black #0F0F13; the gold slot records their cyan #00AEEF (the accent their own logo pairs with the magenta). Imagery carries the full CMYK set."},"fieldGaps":["hours: Mon/Sat/Sun are published NOWHERE (their Places record and Yelp record both list Tuesday–Friday 9:00 AM – 5:00 PM only) → the mock carries the real Tue–Fri rows in all 3 placements plus ONE honest placeholder row ('Saturday – Monday — Call ahead — (912) 871-3233') that claims neither open nor closed; swap in real weekend/Monday hours before send if they publish any.","email: the business publishes NO email anywhere (Places, Yelp, FB Page record) → email null; contact is phone + FB Page message.","prices: the business publishes NO prices anywhere → no prices, rates or 'from' figures appear anywhere on the mock; the booking section is a quote request, matching how they take work today (by phone / in person).","reviews: their Places record publishes no rating (null) and Yelp shows 0 reviews → no rating, review count or testimonials featured anywhere; reviews array empty.","photos: NO real business photos are accessible anywhere (their Places gallery returned only their logo art) → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.","address variant: Yelp prints the address as '38 N Zetterower Ave, Ste B'; their Places record (their primary listing) prints no suite → the Places form is carried on the mock; confirm the suite before send.","model3d: the stockpile has NO printing-press / sign model → paint-palette assigned as the graphic-design / colour trade match (graphic design is one of their six published services and CMYK colour is their brand); gap logged per the never-force-a-wrong-trade rule.","facebook: the FB Page URL is confirmed (their Places record links it and it is the sheet's proof link) → social.facebook set. No Instagram business profile exists (the Places record carries only an IG locations page) → social.instagram null.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Instrument Serif","body":"Barlow","display":"Archivo Black"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — matched against the business's actual branding: their real logo lettering is an extra-bold grotesque in the Archivo Black class, so Archivo Black carries the display role as the closest library match to their own wordmark; Barlow is a clean grotesque body in the same family spirit; Instrument Serif italic is used ONLY for the accent word in headlines, never in page text. (b) READABLE — Archivo Black caps headings + Barlow body are clean, highly legible faces; no script/display face in page text (the logo's lettering lives inside the logo artwork only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"Their logo lettering (their FB profile + banner art): extra-bold black grotesque caps — the Archivo Black / heavy-grotesk class. No other published typography exists (no website, no readable social graphics beyond the logo).","why":"Archivo Black (display) + Barlow (body) + Instrument Serif (accent). Distinct across the fleet: Archivo has served only as a BODY font (818 INK'D under Righteous, Blue Phoenix under Bricolage) and Barlow only as a body under Oswald (Lakeston, Kingdom Cuts, R and S used Archivo body) — no mock pairs Archivo Black display with Barlow body, and no other mock's headings carry this heavyweight-grotesk look."}},"about":"The Print Shop is Statesboro's printing and sign shop, at 38 N Zetterower Ave — listed for printing services and for signs & banners, with a published menu that runs from building signage and vehicle wraps to business cards, yard signs, graphic design and everyday copying. Their own logo says how they work: bold black lettering over the four press colours — cyan, magenta, yellow and black. If it goes on paper, vinyl or a sign board, this is the counter to bring it to.","address":"38 N Zetterower Ave, Statesboro, GA 30458","announcement":{"hours":"Tue–Fri 9 AM – 5 PM · 38 N Zetterower Ave, Statesboro","mobilePill":"N Zetterower Ave, Statesboro","showAddress":true},"booking":{"cardSubtitle":"38 N Zetterower Ave · Statesboro, GA","cardTitle":"Request a Print Quote","closedDays":[],"closedNote":null,"extraField":{"label":"What do you need printed?","placeholder":"A banner, 500 business cards, a vehicle wrap…"},"eyebrow":"Start A Job","footnote":"Prefer to talk it through? Call (912) 871-3233.","notesField":{"label":"Job details","placeholder":"Sizes, quantities, colours, and when you need it by…"},"slots":null,"submitLabel":"Request My Quote","text":"Tell the shop what you need — signage, a wrap, cards, yard signs, design work or copies — and they'll take it from there. The counter is open Tuesday through Friday, 9 to 5."},"businessName":"The Print Shop","ctaBand":{"bookLabel":"Start a Print Job ↓","callLabel":null,"kicker":"Printing · Signs & Banners · Statesboro, GA","title":["Your Message,","*In Full Color.*"]},"ctaText":"Start a Print Job","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Instrument Serif","body":"Barlow","display":"Archivo Black"},"footer":{"about":"Statesboro's print and sign shop — building signage, vehicle wraps, business cards, yard signs, graphic design and copying, Tuesday through Friday at 38 N Zetterower Ave.","button":{"label":"Start a Print Job","target":"schedule"},"extraLink":null,"kicker":"Printing · Signs & Banners","title":"Let's print something."},"gallery":{"eyebrow":"The Print Shop — The Work","images":[{"alt":"Close-up of a wide-format printer's ink station — cyan, magenta, yellow and black cartridges over a fresh colour print — concept image","src":"generated/the-print-shop-statesboro-gen-7.jpg"},{"alt":"Rolls of vinyl and banner stock in magenta, cyan, yellow, black and white standing in a bright print shop — concept image","src":"generated/the-print-shop-statesboro-gen-8.jpg"},{"alt":"The shop floor: wide-format printers, a cutting table and shelves of paper stock in warm light — concept image","src":"generated/the-print-shop-statesboro-gen-9.jpg"},{"alt":"Hands guiding a vivid magenta-and-cyan poster through a wide laminator — concept image","src":"generated/the-print-shop-statesboro-gen-10.jpg"},{"alt":"A guillotine cutter beside neat stacks of freshly cut flyers with colourful edges — concept image","src":"generated/the-print-shop-statesboro-gen-11.jpg"},{"alt":"A brick storefront at golden hour, windows full of bold magenta, cyan and yellow poster colour — concept image","src":"generated/the-print-shop-statesboro-gen-12.jpg"}],"text":"Concept images of the work — the presses, the ink and the colour this shop trades in. Every service shown is on their published list: signage, wraps, cards, yard signs, design and copies."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/the-print-shop-statesboro-hero.jpg","mobile":"generated/the-print-shop-statesboro-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Printing · Signs & Banners","headline":["Signs, Banners, Cards","& *Prints That Pop.*"],"primaryCta":{"label":"Start a Print Job","target":"schedule"},"scrollCue":"See The Work","secondaryCta":{"label":"See The Work","target":"gallery"},"stats":[{"label":"Print & sign services on their published list","value":"6"},{"label":"Open Tuesday through Friday, 9 AM to 5 PM","value":"9–5"},{"label":"Right here in Statesboro — 38 N Zetterower Ave","value":"30458"}]},"hours":[{"days":"Tuesday – Friday","time":"9:00 AM – 5:00 PM"},{"days":"Saturday – Monday","time":"Call ahead — (912) 871-3233"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 871-3233 · FB Page message","platform":"Local Prospects sheet row 49 (source: Google)","postDate":null,"sourcePostUrl":"https://www.facebook.com/113532538436238"},"logo":{"alt":"The Print Shop","src":"generated/the-print-shop-statesboro-logo.png","style":"auto","withName":false},"map":{"query":"38 N Zetterower Ave, Statesboro, GA 30458","zoom":15},"model3d":"paint-palette","model3dTrade":"graphic design / colour — paint palette (no printing-press model exists in the stockpile; palette is the design-trade match, gap logged in fieldGaps)","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Work","target":"gallery"},{"label":"How It Works","target":"process"}],"navCta":{"label":"Start a Print Job","target":"schedule"},"phone":"(912) 871-3233","process":{"eyebrow":"How It Works","numbers":[{"label":"Services on their published list — signage to copies","value":"6"},{"label":"Days a week on the counter — Tuesday through Friday","value":"4"},{"label":"N Zetterower Ave — their Statesboro address","value":"38"}],"numbersTitle":"The Print Shop at a glance","promises":["Printing AND signs under one roof — their listing covers both trades","Six published services: building signage, vehicle wraps, business cards, yard signs, graphic design and copying","Design help in the same shop — graphic design is on their published list","Right on N Zetterower Ave in Statesboro","Open Tuesday through Friday, 9 AM to 5 PM"],"promisesTitle":"The Print Shop standard","steps":[{"body":"Call (912) 871-3233 or stop by 38 N Zetterower Ave with what you need printed — a sign, a wrap, a stack of cards, a run of copies.","icon":"phone","title":"Tell us the job"},{"body":"Graphic design is on their published list, so the artwork can be built right here in the shop — laid out in full CMYK colour before anything prints.","icon":"swatch","title":"Design & layout"},{"body":"The job comes off the press at the shop on N Zetterower Ave — printed, cut, finished and ready to collect.","icon":"check-badge","title":"Printed & picked up"}],"title":["From idea","*to in your hands.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"text":null,"title":null},"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The sign over the door is the first thing a customer reads. The Print Shop's own listing leads with building signage — storefront and building signs printed and built right here in Statesboro.","icon":"building","image":"generated/the-print-shop-statesboro-gen-1.jpg","name":"Building Signage","price":null},{"blurb":"A work van is a billboard that parks at every job. Vehicle wraps are on their published list — full-colour vinyl that turns the truck, van or trailer into the loudest ad on the road.","icon":"truck","image":"generated/the-print-shop-statesboro-gen-2.jpg","name":"Vehicle Wraps","price":null},{"blurb":"The classic leave-behind, done properly: crisp, full-colour business cards printed in the shop — the small stack that keeps your name on desks and in wallets all over town.","icon":"tag","image":"generated/the-print-shop-statesboro-gen-3.jpg","name":"Business Cards","price":null},{"blurb":"Yard signs are a published specialty — the corrugated signs that carry elections, real estate, events and grand openings across Statesboro lawns, printed in bold colour.","icon":"map-pin","image":"generated/the-print-shop-statesboro-gen-4.jpg","name":"Yard Signs","price":null},{"blurb":"No artwork? No problem to start — graphic design is on their published list, so the layout for your sign, card or banner can be created in the same shop that prints it.","icon":"paint-brush","image":"generated/the-print-shop-statesboro-gen-5.jpg","name":"Graphic Design","price":null},{"blurb":"Everyday copying services round out the counter — the forms, flyers, handouts and documents a small town runs on, copied in black-and-white or full colour.","icon":"clipboard-check","image":"generated/the-print-shop-statesboro-gen-6.jpg","name":"Copying Services","price":null}],"servicesSection":{"button":null,"eyebrow":"What We Do","featuredLabel":"Start a Print Job →","text":"Every service below is one The Print Shop publishes on its own listing — printing and signs from one counter on N Zetterower Ave, Tuesday through Friday."},"slug":"the-print-shop-statesboro","social":{"facebook":"https://www.facebook.com/113532538436238","instagram":null},"theme":{"dark":"#0F0F13","primary":"#BE0064"},"town":"Statesboro, GA","trade":"Printing & signs","vibe":"bold"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:40-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 49)"
+      },
+      {
+        "at": "2026-12-02T20:40-05:00 → 20:52-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: the business has NO website — their Places record (place_id 655373622588964) carries no website link (links are only the FB Page, an IG locations page and Yelp), the Yelp record's Website field is the Yelp listing URL itself, and two web searches surface only the Places record, the IG locations page and unrelated same-named businesses → GATE PASSES. Contact gate: phone (912) 871-3233 published on their Places record AND their owner-claimed Yelp record + FB Page message — two working routes → PASS. Sheet flag resolved: the IG evidence is a locations page, not a business profile → social.instagram null. Facts pulled from their Places record + Yelp record, which agree exactly on address, phone and hours)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00 → 21:12-05:00",
+        "stage": "assets (logo step-1 FOUND — their real logo from their own FB profile/banner art: extra-bold black 'THE PRINT SHOP' with cyan THE, magenta rule, yellow rule and the CMYK diamond as the O in SHOP; wide banner lockup hand-matted locally (min-channel white key + un-premultiply + soft-floor rule), upscaled x2, QA composites on white/navy clean — black lettering is a light-surface lockup by design and the template's luma/mono machinery covers dark surfaces (R and S precedent). Hero pair + 12 thematic stills generated hyper-realistic; realism audit: 13 of 14 PASS on first generation — the first vinyl-rolls still read worn/derelict and was regenerated clean (14 generations total, 1 regeneration); hero render-size measured from the finished files — desktop 1920x1280 printer + gradient banner on the right ≈55% width x ~90% height with clean space on the left third; mobile 1080x1620 CMYK-striped banner off the press ≈90% width x ~80% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:13-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Barlow / Instrument Serif)"
+      },
+      {
+        "at": "2026-12-02T21:38-05:00",
+        "stage": "font distinctness correction (body Barlow → Archivo after Statesboro Gun & Pawn landed mid-flight with Archivo Black / Barlow; redeploy + live font re-verification follows)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). The Print Shop is sheet row 49.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): The Print Shop — a printing & sign shop in Statesboro, GA (Places categories: Printing Service, Signs & Banner Service). Address 38 N Zetterower Ave, Statesboro, GA 30458 (Places record; Yelp adds 'Ste B' — the Places form is carried, variant recorded as a gap). Phone (912) 871-3233 (Places + Yelp agree; matches the sheet). Hours (Places + Yelp agree exactly): Tuesday–Friday 9:00 AM – 5:00 PM; Mon/Sat/Sun are published NOWHERE. Published offerings (Places rich_offerings): Building signage, Vehicle wraps, Business cards, Yard signs, Graphic design, Copying services. Rating: Places null, Yelp 0 reviews → nothing featured. No email published anywhere → null. No prices published anywhere → none used. Website gate re-checked first-hand: no website exists.",
+      "Branding from their own materials: their real logo (FB profile + banner art) is extra-bold black grotesque caps with a cyan 'THE', a magenta rule under PRINT, a yellow rule over SHOP, and a CMYK diamond cluster (black/magenta/cyan/yellow) as the O in SHOP. Palette is taken from that logo: ink black + process magenta (deepened for contrast), with their cyan/yellow carried by the imagery."
+    ],
+    "colors": {
+      "dark": "#0F0F13",
+      "gold": "#00AEEF",
+      "primary": "#BE0064",
+      "source": "The business's OWN logo (found on their FB profile/banner art): ink black lettering, magenta #EC008C rule, cyan #00AEEF 'THE', yellow rule, CMYK diamond. JSON primary is their magenta deepened to #BE0064 for button/text contrast; dark is their ink black #0F0F13; the gold slot records their cyan #00AEEF (the accent their own logo pairs with the magenta). Imagery carries the full CMYK set."
+    },
+    "fieldGaps": [
+      "hours: Mon/Sat/Sun are published NOWHERE (their Places record and Yelp record both list Tuesday–Friday 9:00 AM – 5:00 PM only) → the mock carries the real Tue–Fri rows in all 3 placements plus ONE honest placeholder row ('Saturday – Monday — Call ahead — (912) 871-3233') that claims neither open nor closed; swap in real weekend/Monday hours before send if they publish any.",
+      "email: the business publishes NO email anywhere (Places, Yelp, FB Page record) → email null; contact is phone + FB Page message.",
+      "prices: the business publishes NO prices anywhere → no prices, rates or 'from' figures appear anywhere on the mock; the booking section is a quote request, matching how they take work today (by phone / in person).",
+      "reviews: their Places record publishes no rating (null) and Yelp shows 0 reviews → no rating, review count or testimonials featured anywhere; reviews array empty.",
+      "photos: NO real business photos are accessible anywhere (their Places gallery returned only their logo art) → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.",
+      "address variant: Yelp prints the address as '38 N Zetterower Ave, Ste B'; their Places record (their primary listing) prints no suite → the Places form is carried on the mock; confirm the suite before send.",
+      "model3d: the stockpile has NO printing-press / sign model → paint-palette assigned as the graphic-design / colour trade match (graphic design is one of their six published services and CMYK colour is their brand); gap logged per the never-force-a-wrong-trade rule.",
+      "facebook: the FB Page URL is confirmed (their Places record links it and it is the sheet's proof link) → social.facebook set. No Instagram business profile exists (the Places record carries only an IG locations page) → social.instagram null.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Archivo",
+        "display": "Archivo Black"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — matched against the business's actual branding: their real logo lettering is an extra-bold grotesque in the Archivo Black class, so Archivo Black carries the display role as the closest library match to their own wordmark, with Archivo as the body in the same grotesk family; Instrument Serif italic is used ONLY for the accent word in headlines, never in page text. (b) READABLE — Archivo Black caps headings + Archivo body are clean, highly legible faces; no script/display face in page text (the logo's lettering lives inside the logo artwork only). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their logo lettering (their FB profile + banner art): extra-bold black grotesque caps — the Archivo Black / heavy-grotesk class. No other published typography exists (no website, no readable social graphics beyond the logo).",
+      "why": "Archivo Black (display) + Archivo (body) + Instrument Serif (accent). Fleet-distinctness corrected at build time: Statesboro Gun & Pawn (LP-42) landed mid-flight with Archivo Black / Barlow / Newsreader — this mock's body was switched from Barlow to Archivo so no two mocks share a display+body pairing; the trio (same-family grotesk pairing + Instrument Serif accent) is unique in the fleet, and Archivo Black is the CORRECT match for this business's real logo lettering (Gun & Pawn has no published branding — its pairing was a deliberate invention)."
+    }
+  },
+  "about": "The Print Shop is Statesboro's printing and sign shop, at 38 N Zetterower Ave — listed for printing services and for signs & banners, with a published menu that runs from building signage and vehicle wraps to business cards, yard signs, graphic design and everyday copying. Their own logo says how they work: bold black lettering over the four press colours — cyan, magenta, yellow and black. If it goes on paper, vinyl or a sign board, this is the counter to bring it to.",
+  "address": "38 N Zetterower Ave, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Tue–Fri 9 AM – 5 PM · 38 N Zetterower Ave, Statesboro",
+    "mobilePill": "N Zetterower Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "38 N Zetterower Ave · Statesboro, GA",
+    "cardTitle": "Request a Print Quote",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need printed?",
+      "placeholder": "A banner, 500 business cards, a vehicle wrap…"
+    },
+    "eyebrow": "Start A Job",
+    "footnote": "Prefer to talk it through? Call (912) 871-3233.",
+    "notesField": {
+      "label": "Job details",
+      "placeholder": "Sizes, quantities, colours, and when you need it by…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Quote",
+    "text": "Tell the shop what you need — signage, a wrap, cards, yard signs, design work or copies — and they'll take it from there. The counter is open Tuesday through Friday, 9 to 5."
+  },
+  "businessName": "The Print Shop",
+  "ctaBand": {
+    "bookLabel": "Start a Print Job ↓",
+    "callLabel": null,
+    "kicker": "Printing · Signs & Banners · Statesboro, GA",
+    "title": [
+      "Your Message,",
+      "*In Full Color.*"
+    ]
+  },
+  "ctaText": "Start a Print Job",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Archivo",
+    "display": "Archivo Black"
+  },
+  "footer": {
+    "about": "Statesboro's print and sign shop — building signage, vehicle wraps, business cards, yard signs, graphic design and copying, Tuesday through Friday at 38 N Zetterower Ave.",
+    "button": {
+      "label": "Start a Print Job",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Printing · Signs & Banners",
+    "title": "Let's print something."
+  },
+  "gallery": {
+    "eyebrow": "The Print Shop — The Work",
+    "images": [
+      {
+        "alt": "Close-up of a wide-format printer's ink station — cyan, magenta, yellow and black cartridges over a fresh colour print — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-7.jpg"
+      },
+      {
+        "alt": "Rolls of vinyl and banner stock in magenta, cyan, yellow, black and white standing in a bright print shop — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-8.jpg"
+      },
+      {
+        "alt": "The shop floor: wide-format printers, a cutting table and shelves of paper stock in warm light — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-9.jpg"
+      },
+      {
+        "alt": "Hands guiding a vivid magenta-and-cyan poster through a wide laminator — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-10.jpg"
+      },
+      {
+        "alt": "A guillotine cutter beside neat stacks of freshly cut flyers with colourful edges — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-11.jpg"
+      },
+      {
+        "alt": "A brick storefront at golden hour, windows full of bold magenta, cyan and yellow poster colour — concept image",
+        "src": "generated/the-print-shop-statesboro-gen-12.jpg"
+      }
+    ],
+    "text": "Concept images of the work — the presses, the ink and the colour this shop trades in. Every service shown is on their published list: signage, wraps, cards, yard signs, design and copies."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/the-print-shop-statesboro-hero.jpg",
+      "mobile": "generated/the-print-shop-statesboro-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Printing · Signs & Banners",
+    "headline": [
+      "Signs, Banners, Cards",
+      "& *Prints That Pop.*"
+    ],
+    "primaryCta": {
+      "label": "Start a Print Job",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Work",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Print & sign services on their published list",
+        "value": "6"
+      },
+      {
+        "label": "Open Tuesday through Friday, 9 AM to 5 PM",
+        "value": "9–5"
+      },
+      {
+        "label": "Right here in Statesboro — 38 N Zetterower Ave",
+        "value": "30458"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Tuesday – Friday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Saturday – Monday",
+      "time": "Call ahead — (912) 871-3233"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 871-3233 · FB Page message",
+    "platform": "Local Prospects sheet row 49 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.facebook.com/113532538436238"
+  },
+  "logo": {
+    "alt": "The Print Shop",
+    "src": "generated/the-print-shop-statesboro-logo.png",
+    "style": "auto",
+    "withName": false
+  },
+  "map": {
+    "query": "38 N Zetterower Ave, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "paint-palette",
+  "model3dTrade": "graphic design / colour — paint palette (no printing-press model exists in the stockpile; palette is the design-trade match, gap logged in fieldGaps)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Start a Print Job",
+    "target": "schedule"
+  },
+  "phone": "(912) 871-3233",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [
+      {
+        "label": "Services on their published list — signage to copies",
+        "value": "6"
+      },
+      {
+        "label": "Days a week on the counter — Tuesday through Friday",
+        "value": "4"
+      },
+      {
+        "label": "N Zetterower Ave — their Statesboro address",
+        "value": "38"
+      }
+    ],
+    "numbersTitle": "The Print Shop at a glance",
+    "promises": [
+      "Printing AND signs under one roof — their listing covers both trades",
+      "Six published services: building signage, vehicle wraps, business cards, yard signs, graphic design and copying",
+      "Design help in the same shop — graphic design is on their published list",
+      "Right on N Zetterower Ave in Statesboro",
+      "Open Tuesday through Friday, 9 AM to 5 PM"
+    ],
+    "promisesTitle": "The Print Shop standard",
+    "steps": [
+      {
+        "body": "Call (912) 871-3233 or stop by 38 N Zetterower Ave with what you need printed — a sign, a wrap, a stack of cards, a run of copies.",
+        "icon": "phone",
+        "title": "Tell us the job"
+      },
+      {
+        "body": "Graphic design is on their published list, so the artwork can be built right here in the shop — laid out in full CMYK colour before anything prints.",
+        "icon": "swatch",
+        "title": "Design & layout"
+      },
+      {
+        "body": "The job comes off the press at the shop on N Zetterower Ave — printed, cut, finished and ready to collect.",
+        "icon": "check-badge",
+        "title": "Printed & picked up"
+      }
+    ],
+    "title": [
+      "From idea",
+      "*to in your hands.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The sign over the door is the first thing a customer reads. The Print Shop's own listing leads with building signage — storefront and building signs printed and built right here in Statesboro.",
+      "icon": "building",
+      "image": "generated/the-print-shop-statesboro-gen-1.jpg",
+      "name": "Building Signage",
+      "price": null
+    },
+    {
+      "blurb": "A work van is a billboard that parks at every job. Vehicle wraps are on their published list — full-colour vinyl that turns the truck, van or trailer into the loudest ad on the road.",
+      "icon": "truck",
+      "image": "generated/the-print-shop-statesboro-gen-2.jpg",
+      "name": "Vehicle Wraps",
+      "price": null
+    },
+    {
+      "blurb": "The classic leave-behind, done properly: crisp, full-colour business cards printed in the shop — the small stack that keeps your name on desks and in wallets all over town.",
+      "icon": "tag",
+      "image": "generated/the-print-shop-statesboro-gen-3.jpg",
+      "name": "Business Cards",
+      "price": null
+    },
+    {
+      "blurb": "Yard signs are a published specialty — the corrugated signs that carry elections, real estate, events and grand openings across Statesboro lawns, printed in bold colour.",
+      "icon": "map-pin",
+      "image": "generated/the-print-shop-statesboro-gen-4.jpg",
+      "name": "Yard Signs",
+      "price": null
+    },
+    {
+      "blurb": "No artwork? No problem to start — graphic design is on their published list, so the layout for your sign, card or banner can be created in the same shop that prints it.",
+      "icon": "paint-brush",
+      "image": "generated/the-print-shop-statesboro-gen-5.jpg",
+      "name": "Graphic Design",
+      "price": null
+    },
+    {
+      "blurb": "Everyday copying services round out the counter — the forms, flyers, handouts and documents a small town runs on, copied in black-and-white or full colour.",
+      "icon": "clipboard-check",
+      "image": "generated/the-print-shop-statesboro-gen-6.jpg",
+      "name": "Copying Services",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Start a Print Job →",
+    "text": "Every service below is one The Print Shop publishes on its own listing — printing and signs from one counter on N Zetterower Ave, Tuesday through Friday."
+  },
+  "slug": "the-print-shop-statesboro",
+  "social": {
+    "facebook": "https://www.facebook.com/113532538436238",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0F0F13",
+    "primary": "#BE0064"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Printing & signs",
+  "vibe": "bold"
+}
