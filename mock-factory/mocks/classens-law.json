@@ -1,0 +1,362 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:12-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 31)"
+      },
+      {
+        "at": "2026-12-02T19:12-05:00 → 19:24-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: web searches surface ONLY directory listings — Google/Places, lawyers.com, Justia, experience.com; the firm's Places record carries links: [] (no website on their own listing); candidate domains probed directly — classenslaw.com / classenslawfirm.com / theclassenslawfirm.com / classenslawga.com / michaelclassens.com all dead (000), classens.com is an unrelated parked-domain lander. NO firm website exists → GATE PASSES. Contact gate: phone (912) 243-9234 published on the firm's Google listing, Justia profile and lawyers.com → PASS, single route. Facts from the firm's own Places listing (address 1 Crescent Ave #1, Statesboro, GA 30458; hours Mon–Thu 8:30–5:30, Fri 8:30–12:30; offerings: general litigation, wrongful death, criminal defense, personal injury, mediation, domestic relations) + attorney's claimed Justia profile (Michael J. Classens, 41 years of experience, University of Tennessee College of Law) + lawyers.com (Partner) + Georgia Bar Journal pro bono honor roll mentions (2010, 2012))"
+      },
+      {
+        "at": "2026-12-02T19:24-05:00 → 19:44-05:00",
+        "stage": "assets (logo step-3 CREATED — no logo exists anywhere for this firm (no site, no socials): generated gold scales-of-justice emblem + CLASSENS LAW classical serif wordmark on pure black, spelling verified C-L-A-S-S-E-N-S L-A-W, then hand-matted locally per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 alpha kill) — QA composites on white/navy/mid-tone/cream + junction zoom all clean, no box/halo/fringe; the template's mono variant covers contrast per surface. Hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on inspection (gen-2 hands checked at full size — natural anatomy), 0 regenerations; hero render-size sims measured — desktop 1440x640 subject (shelves/lamp/desk) ≈58% width x ~100% height right-weighted with clean dark paneling on the left third, mobile 390x620 scales ≈100% width x ~95% height, unmistakable. PIL prep heroes 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T19:47-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Lato / Newsreader)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Classens Law is sheet row 31.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Classens Law — law firm at 1 Crescent Ave #1, Statesboro, GA 30458 (the firm's own Google/Places listing; directories also print a mailing form, 1 Crescent Avenue, PO Box 2808, Statesboro, GA 30459); phone (912) 243-9234 published on the firm's listing, Justia and lawyers.com; hours Mon–Thu 8:30 AM – 5:30 PM, Fri 8:30 AM – 12:30 PM per the firm's listing. Practice areas are the firm's OWN published listing offerings: General litigation, Wrongful death, Criminal defense, Personal injury, Mediation, Domestic relations. Attorney: Michael J. Classens — Partner (lawyers.com); 41 years of experience and University of Tennessee College of Law per his claimed Justia profile; named on the State Bar of Georgia Pro Bono Honor Roll in the Georgia Bar Journal (June 2010 and June 2012). Website gate re-checked first-hand: no firm website exists anywhere — only directory listings; candidate domains are dead or parked (see buildLog).",
+      "Logo: step-3 CREATED (no logo exists anywhere — no website, no socials, no signage photos). Designed to fit a classical small-firm legal identity: antique-gold scales-of-justice emblem over a CLASSENS LAW wordmark in classical Roman serif capitals, on the firm's created palette (deep ink navy + antique gold). Hand-matted locally per the Logan recipe; QA gate passed (see buildLog).",
+      "Colors: no published branding exists → palette CREATED to fit the trade and recorded as created: deep ink navy primary #1B2A4A / dark #0C1424 with antique gold carried in the logo artwork — deliberately darker and more ink-toned than Awards South's brand navy #1A4671 so the two Statesboro professional-services mocks never read as the same firm."
+    ],
+    "colors": {
+      "dark": "#0C1424",
+      "primary": "#1B2A4A",
+      "source": "CREATED (no published branding exists): deep ink navy + antique gold, the classical small-firm legal pairing, matched to the created logo artwork; dark ground deepened from the same navy for the template's dark surfaces."
+    },
+    "fieldGaps": [
+      "email: no email address is published anywhere for the firm (listing, Justia, lawyers.com all carry phone only) → email null; contact is carried by phone, address and the consultation form.",
+      "socials: no Facebook Page or Instagram account exists for the firm → social links null.",
+      "weekend hours: the firm's listing publishes Mon–Fri only → ONE descriptive placeholder row ('Hours not published — call (912) 243-9234') in all 3 placements; swap for real hours before send.",
+      "rating: the firm's Places record carries rating null; a third-party aggregator (lawfirmsranked) reports Google 5.0 stars from 5 reviews but no verbatim review texts were pulled → NOT featured (rating null, no reviews section) rather than dressing the page in an unverified small-count score.",
+      "prices/fees: the firm publishes no fees anywhere (standard for a law practice) → none invented; the booking section is a consultation request. No 'free consultation' claim is made — the firm has never published one.",
+      "process: the firm publishes no intake process or policies → the process section is framed as neutral visitor steps (call, office, facts, move forward) plus a factual attorney profile from his claimed Justia listing; no firm policy, timeline or outcome claims anywhere on the page. No case results or testimonials are stated or implied.",
+      "mailing address: directories print '1 Crescent Avenue, PO Box 2808, Statesboro, GA 30459' (mailing form) while the firm's own Places listing gives the street address '1 Crescent Ave #1, Statesboro, GA 30458' — the mock carries the Places street address in the address, map and copy.",
+      "photos: the firm publishes no photos anywhere → ALL imagery is generated concept imagery, disclosed as such in the gallery text; no photo is presented as the firm's real office.",
+      "logo: step-3 CREATED because none exists (see builtFrom); matched to a classical legal identity in the firm's created navy/gold palette.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Lato",
+        "display": "DM Serif Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the firm publishes no typography anywhere (no site, no socials, no logo), so there is no brand face to match; the pairing was chosen deliberately for a classical small-firm legal identity: DM Serif Display's sturdy single-weight Roman serif is the library's closest match to the created wordmark's classical capitals, so page and logo agree. (b) READABLE — DM Serif Display at display sizes + Lato body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published typography exists for this business (no website, no social profiles, no logo). Recorded as such per Role 1.5.",
+      "why": "DM Serif Display (display) carries the weight and formality of a law firm's wordmark; Lato keeps body text warm and crisp against it; Newsreader italic accents give the editorial, brief-like feel. Distinct across the fleet: DM Serif Display appears elsewhere only with Open Sans, Nunito, Figtree, Jost or Manrope bodies — no other mock pairs it with Lato, and none uses this trio."
+    }
+  },
+  "about": "Classens Law is a Statesboro law firm at 1 Crescent Avenue, led by attorney Michael J. Classens. The firm's own listing publishes six practice areas — general litigation, criminal defense, personal injury, wrongful death, mediation and domestic relations — practiced from a single Statesboro office, with office hours Monday through Friday.",
+  "address": "1 Crescent Ave #1, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Thu 8:30 AM – 5:30 PM · Fri 8:30 AM – 12:30 PM · 1 Crescent Ave, Statesboro",
+    "mobilePill": "Crescent Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "1 Crescent Ave #1 · Statesboro, GA",
+    "cardTitle": "Request A Consultation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What kind of matter?",
+      "placeholder": "A criminal charge, an injury claim, a dispute, a family matter…"
+    },
+    "eyebrow": "Request A Consultation",
+    "footnote": "Prefer to talk it through? Call (912) 243-9234, Mon–Thu 8:30 AM – 5:30 PM or Fri 8:30 AM – 12:30 PM.",
+    "notesField": {
+      "label": "Briefly, what happened?",
+      "placeholder": "Dates, court papers and deadlines help — a few lines is fine…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Request",
+    "text": "Send the basics of your matter and the office will take it from there — or call (912) 243-9234 during office hours.",
+    "title": [
+      "Tell Us About",
+      "*Your Matter.*"
+    ]
+  },
+  "businessName": "Classens Law",
+  "ctaBand": {
+    "bookLabel": "Request A Consultation ↓",
+    "callLabel": null,
+    "kicker": "General Litigation · Criminal Defense · Personal Injury · Mediation",
+    "title": [
+      "Let's Talk About",
+      "*Your Case.*"
+    ]
+  },
+  "ctaText": "Request A Consultation",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Lato",
+    "display": "DM Serif Display"
+  },
+  "footer": {
+    "about": "Statesboro law firm at 1 Crescent Ave — general litigation, criminal defense, personal injury, wrongful death, mediation and domestic relations, led by Michael J. Classens.",
+    "button": {
+      "label": "Request A Consultation",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Classens Law · Statesboro, Georgia",
+    "title": "Let's talk about your case."
+  },
+  "gallery": {
+    "eyebrow": "Classens Law — Statesboro, GA",
+    "images": [
+      {
+        "alt": "The firm's office world — a long mahogany conference table, leather chairs and shelves of law books — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-10.jpg"
+      },
+      {
+        "alt": "Leather-bound legal volumes with gilt bands on dark wood shelves — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-7.jpg"
+      },
+      {
+        "alt": "White courthouse columns against an evening sky — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-9.jpg"
+      },
+      {
+        "alt": "A fountain pen on a blank legal pad beside worn leather-bound books — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-8.jpg"
+      },
+      {
+        "alt": "Courthouse steps at dusk with a leather briefcase — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-1.jpg"
+      },
+      {
+        "alt": "A conference table set for a mediation meeting — Classens Law concept imagery",
+        "src": "generated/classens-law-gen-5.jpg"
+      }
+    ],
+    "text": "The world of the firm — the library, the desk, the courthouse steps. The firm publishes no photographs of its own, so every image here is concept imagery created for this mock.",
+    "title": "The Office & The Work."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/classens-law-hero.jpg",
+      "mobile": "generated/classens-law-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Litigation · Criminal Defense · Personal Injury",
+    "headline": [
+      "Criminal Defense &",
+      "*Personal Injury* Law."
+    ],
+    "primaryCta": {
+      "label": "Request A Consultation",
+      "target": "schedule"
+    },
+    "scrollCue": "Practice Areas",
+    "secondaryCta": {
+      "label": "See Practice Areas",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Years of experience — Michael J. Classens (Justia profile)",
+        "value": "41"
+      },
+      {
+        "label": "Practice areas published on the firm's own listing",
+        "value": "6"
+      },
+      {
+        "label": "Crescent Ave, Statesboro, GA 30458",
+        "value": "1"
+      }
+    ],
+    "subheadline": "Classens Law is a Statesboro law firm led by Michael J. Classens — general litigation, criminal defense, personal injury, wrongful death, mediation and domestic relations, practiced from one office on Crescent Avenue.",
+    "tagline": "Litigation · Criminal Defense · Personal Injury · Wrongful Death · Mediation"
+  },
+  "hours": [
+    {
+      "days": "Monday – Thursday",
+      "time": "8:30 AM – 5:30 PM"
+    },
+    {
+      "days": "Friday",
+      "time": "8:30 AM – 12:30 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Hours not published — call (912) 243-9234"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 243-9234",
+    "platform": "Local Prospects sheet row 31 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "https://meta.ai?place_id=435676258576448",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Classens Law — gold scales of justice over the Classens Law wordmark",
+    "src": "generated/classens-law-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "1 Crescent Ave, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "scales-of-justice",
+  "model3dTrade": "professional/law — scales of justice",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Practice Areas",
+      "target": "services"
+    },
+    {
+      "label": "The Office",
+      "target": "gallery"
+    },
+    {
+      "label": "Your Attorney",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Request A Consultation",
+    "target": "schedule"
+  },
+  "phone": "(912) 243-9234",
+  "process": {
+    "eyebrow": "Meet Your Attorney",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "One office — 1 Crescent Ave, Statesboro",
+      "41 years of experience (per his Justia profile)",
+      "Six practice areas on the firm's own listing",
+      "Office hours Mon–Thu 8:30–5:30 · Fri 8:30–12:30",
+      "Named to the State Bar of Georgia Pro Bono Honor Roll (2010 & 2012)"
+    ],
+    "promisesTitle": "The Classens Law facts",
+    "steps": [
+      {
+        "body": "Call (912) 243-9234 during office hours — Mon–Thu 8:30 AM – 5:30 PM, Fri 8:30 AM – 12:30 PM — and say what kind of matter you have.",
+        "icon": "phone",
+        "title": "Call The Office"
+      },
+      {
+        "body": "The firm's office is at 1 Crescent Ave #1 in Statesboro. Bring whatever paperwork you have — court dates, letters, reports.",
+        "icon": "map-pin",
+        "title": "Come To Crescent Ave"
+      },
+      {
+        "body": "Sit down with Mr. Classens and go over the facts, the deadlines and the options — court, negotiation or the mediation table — in plain terms.",
+        "icon": "clipboard-check",
+        "title": "Map The Case"
+      },
+      {
+        "body": "From the first filing to the final hearing, the matter is handled from the same Statesboro office by the same attorney.",
+        "icon": "check-badge",
+        "title": "Move Forward"
+      }
+    ],
+    "text": "Classens Law is the Statesboro practice of Michael J. Classens — partner at the firm, a University of Tennessee College of Law graduate with 41 years of experience per his Justia profile, and a name on the State Bar of Georgia's Pro Bono Honor Roll in the Georgia Bar Journal (2010 and 2012). One attorney, one office, and a practice that covers the matters a small-town firm is built for.",
+    "title": [
+      "Michael J.",
+      "*Classens.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Civil disputes in and out of the courtroom — the lawsuits, claims and disagreements that make up a general litigation practice, handled from the Crescent Avenue office.",
+      "icon": "scale",
+      "image": "generated/classens-law-gen-4.jpg",
+      "name": "General Litigation"
+    },
+    {
+      "blurb": "Defense for people facing criminal charges — from the first court date forward, in the courts of Bulloch County and the Statesboro area.",
+      "icon": "shield-check",
+      "image": "generated/classens-law-gen-1.jpg",
+      "name": "Criminal Defense"
+    },
+    {
+      "blurb": "Representation for people hurt through someone else's negligence — wreck and injury claims taken from the first call through resolution.",
+      "icon": "clipboard-check",
+      "image": "generated/classens-law-gen-2.jpg",
+      "name": "Personal Injury"
+    },
+    {
+      "blurb": "Counsel for families who have lost a loved one — wrongful death claims handled with care, patience and discretion.",
+      "icon": "heart",
+      "image": "generated/classens-law-gen-3.jpg",
+      "name": "Wrongful Death"
+    },
+    {
+      "blurb": "A way to settle a dispute at the table instead of at trial — mediation for matters that can be resolved by agreement.",
+      "icon": "chat",
+      "image": "generated/classens-law-gen-5.jpg",
+      "name": "Mediation"
+    },
+    {
+      "blurb": "Family law matters — divorce, custody and the domestic relations cases that come with them — handled locally in Statesboro.",
+      "icon": "home",
+      "image": "generated/classens-law-gen-6.jpg",
+      "name": "Domestic Relations"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Practice Areas",
+    "featuredLabel": "Request A Consultation →",
+    "text": "Every practice area published on the firm's own listing — nothing added, nothing dressed up. Call the office to talk through your matter.",
+    "title": "The Work Of The Firm."
+  },
+  "slug": "classens-law",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0C1424",
+    "primary": "#1B2A4A"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Law firm — litigation, criminal defense & personal injury",
+  "vibe": "editorial"
+}
