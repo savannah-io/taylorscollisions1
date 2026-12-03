@@ -1,0 +1,356 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:57-05:00 \u2192 23:10-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: bbcboro.org IS live but is a dated GoDaddy brochure \u2014 \u00a9 2023 footer, thin homepage (Welcome Home + three cards + a newsletter signup), a text-only Im-new page, GoDaddy's default PWA logo in the header, and NO service times anywhere on the homepage \u2192 NOT a complete modern website under the Blue Phoenix / Super Kids / Charlie's Funky Junk dated-site standard \u2192 BUILD as a REDESIGN pitch; all records state plainly the church HAS a site. Contact gate PASS \u2014 4 routes re-confirmed: phone (912) 764-5615 (their own site footer + Places record), email pastorchris@bbcboro.org (published in the church's own Places description), Facebook Page facebook.com/bbcstatesboro, Instagram DM @bbcstatesboro. Facts strictly from the church's own materials: address 889 Georgia Hwy 24, Statesboro, GA 30461 (their site footer + Places record); weekly pattern from the church's OWN Places description \u2014 Sunday Life Groups 10:00 AM, Morning Worship 11:00 AM, Evening Worship 6:00 PM; Wednesday Teens 6:30 PM, Life Groups 7:00 PM, Awana 7:00 PM, Jr Teens 7:00 PM; their site motto 'Love God. Love others. Serve Both.'; their Im-new page promises verse-by-verse, chapter-by-chapter Bible teaching; the church's Christian academy (Bible Baptist Christian Academy) shares the campus per its own Places record. Pastor: Dr. Chris Holden, named in the church's own Places description with his email. SENSITIVITY CHECK: targeted search found NO obituary or vacancy for Pastor Chris Holden \u2014 a July 2024 Statesboro funeral notice shows him officiating at this church, and the church's current materials still name him \u2014 he is named as pastor. Rating 4.9 from 58 reviews on the Places record. Logo search: the website carries NO logo (GoDaddy default), the Instagram profile art is a names-of-God word cloud (not a logo) \u2014 but the church's FACEBOOK PAGE profile picture IS its real logo: a navy hexagon enclosing a cross-and-B monogram with BIBLE BAPTIST lettering, sourced at 1259px from the Page's own profile art (logo step 1, FOUND)."
+      },
+      {
+        "at": "2026-12-02T23:10-05:00 \u2192 23:25-05:00",
+        "stage": "assets (logo step-1 FOUND \u2014 the church's real navy hexagon cross/B monogram from its own Facebook Page profile art, cropped to the badge and hand-matted locally per the Logan Round 2 recipe: white-distance keying + un-premultiply + soft-floor zeroing; QA composites on white/navy/cream/mid-tone + junction zoom all clean, no halo or box; badge has no lettering in the crop, so withName=true per the small-logo nav rule. Hero pair + 10 thematic stills generated hyper-realistic; ALL realism-PASS on first generation except gen-11 (robed choir in a stone cathedral \u2014 reads Anglican, wrong for a Georgia Baptist church) which was DROPPED, leaving 12 distinct images / 14 instances. PIL prep: heroes 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ \u2014 Canva connector finish impossible, standing fleet gap, recorded)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet \u2014 the sheet is the trigger (no ask post). Bible Baptist Church is sheet row 66.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Bible Baptist Church \u2014 a Baptist church at 889 Georgia Hwy 24, Statesboro, GA 30461 (their own site footer and Places record agree). Phone (912) 764-5615; email pastorchris@bbcboro.org (published in the church's own Places description). Weekly pattern from the church's OWN Places description: Sundays \u2014 Life Groups 10:00 AM, Morning Worship 11:00 AM, Evening Worship 6:00 PM; Wednesdays \u2014 Teens 6:30 PM, Life Groups 7:00 PM, Awana 7:00 PM, Jr Teens 7:00 PM. Pastor Dr. Chris Holden (their own description; sensitivity check clear \u2014 see buildLog). Their site motto: 'Love God. Love others. Serve Both.' Their Im-new page: expect to feel welcomed and loved, Christ-centered worship, and the Bible taught verse by verse, chapter by chapter. Bible Baptist Christian Academy shares the campus (the church's Places record carries the academy name and school categories; academy hours Mon\u2013Fri 7:30 AM\u20136:00 PM). Rating 4.9 from 58 Google reviews (Places record). Website gate: bbcboro.org exists but is a dated GoDaddy brochure (\u00a9 2023, no service times on the homepage, default GoDaddy logo) \u2014 built as a REDESIGN pitch under the dated-site standard; never claim they have no site.",
+      "Services are the church's own published gatherings and ministries only: Sunday Morning Worship, Life Groups, Awana & Teens, Sunday Evening Worship, Bible Baptist Christian Academy, and Watch Services Online (their site's own WATCH page). Their site also has a Give page (tithes and offerings) \u2014 no giving platform URL was captured, so the mock carries no giving link; the booking form is Plan Your Visit / prayer / questions only.",
+      "Logo: step 1 FOUND \u2014 the church's real mark (navy hexagon, cross-and-B monogram) is its Facebook Page profile picture, pulled at 1259px, cropped to the badge (the BIBLE BAPTIST lettering sits below the badge in the full lockup) and hand-matted to transparency. The badge alone carries no lettering, so the nav sets withName=true and the church's name renders beside it in the matched display font (small-logo nav rule).",
+      "Palette: sampled from the church's own logo \u2014 the monogram navy measures #1C3450 (dominant opaque pixel), set as primary #1C3450 with dark #0F2237 deepened for web contrast. Imagery leans on that navy against warm golden-hour light."
+    ],
+    "colors": {
+      "dark": "#0F2237",
+      "primary": "#1C3450",
+      "source": "Sampled from the church's own logo artwork (Facebook Page profile picture): the hexagon/monogram navy measures #1C3450 as the dominant opaque pixel. Set as primary #1C3450; dark #0F2237 is the same navy deepened for web contrast."
+    },
+    "fonts": {
+      "chosen": {
+        "accent": "Fraunces",
+        "body": "Open Sans",
+        "display": "Montserrat"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT \u2014 the church's own branding is a modern geometric sans: its logo's BIBLE BAPTIST lettering is bold geometric-sans capitals and its website headlines are clean sans; Montserrat carries exactly that geometric-sans character for the display/name lockup, and the script character of faith copy is left to the accent role only. (b) READABLE \u2014 Montserrat at display sizes + Open Sans body are clean, highly legible faces; no script/display face in page text. Fleet-distinct from the other church mocks (Whitesville = Bodoni Moda/Lato/Cormorant Garamond; Statesboro Church of Christ = DM Serif Display/Jost/Cormorant Garamond). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified in live markup with Anton = 0 refs."
+    },
+    "fieldGaps": [
+      "photos: the church publishes NO usable own photos \u2014 its website images are GoDaddy stock and personal-style photos and its Instagram art is a word-cloud graphic (personal/stock material is barred as a mock asset). All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery alt text says so on the page; swap in the church's real photos on the live site.",
+      "giving: the church's current site has a Give page (tithes, special offerings), but no direct giving-platform URL was captured at build time, so the mock shows no giving link or payment element \u2014 add their real giving link on the live site.",
+      "office hours: the church's site lists office hours Mon\u2013Fri 9:00 AM\u20135:00 PM and its academy listing runs Mon\u2013Fri 7:30 AM\u20136:00 PM; per the Dec 1 church precedent the mock's structured hours carry the published GATHERING schedule (Sundays + Wednesdays) in all 3 placements instead.",
+      "hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1600x1000 \u2014 subject (white church + steeple, right side) \u224833% of width x ~95% of height, full-height and unmistakable under the dimmed gradient's open side, clean sky/lawn on the left third; mobile slot 780x1050 from the portrait file \u2014 subject \u224895% of width x ~90% of height. Both PASS (subject large and unmistakable in both viewports).",
+      "reviews: rating 4.9 / 58 featured as numbers only from the church's Places record; no verbatim review texts were pulled, so the reviews array is empty and no testimonial wording is invented."
+    ]
+  },
+  "about": "Bible Baptist Church is a Baptist congregation on Georgia Highway 24 in Statesboro, led by Pastor Chris Holden. The church's own motto says how it tries to live: Love God. Love others. Serve Both. Sundays run from Life Groups at 10:00 through morning worship at 11:00 to evening worship at 6:00, and Wednesday nights bring the church back together \u2014 teens at 6:30, then Life Groups and Awana at 7:00. In the church's own words, whoever walks through the doors can expect to feel welcomed and loved, and to hear the Bible taught verse by verse, chapter by chapter.",
+  "address": "889 Georgia Hwy 24, Statesboro, GA 30461",
+  "announcement": {
+    "hours": "Sundays \u2014 Life Groups 10:00 AM \u00b7 Worship 11:00 AM \u00b7 889 Georgia Hwy 24, Statesboro",
+    "mobilePill": "Hwy 24, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "889 Georgia Hwy 24 \u00b7 Statesboro, GA",
+    "cardTitle": "Plan Your Visit",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What brings you?",
+      "placeholder": "A first visit / a prayer request / a question\u2026"
+    },
+    "eyebrow": "Plan Your Visit",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "A prayer request, a question, anything on your heart\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Send The Message",
+    "text": "Thinking about visiting, need prayer, or have a question? Send a note here \u2014 or call the church at (912) 764-5615 or email Pastor Chris at pastorchris@bbcboro.org. Life Groups start Sundays at 10:00 AM and worship at 11:00; come as you are.",
+    "title": [
+      "Plan Your",
+      "Visit"
+    ]
+  },
+  "businessName": "Bible Baptist Church",
+  "ctaBand": {
+    "bookLabel": "Plan Your Visit \u2193",
+    "callLabel": null,
+    "kicker": "Life Groups Sun 10:00 \u00b7 Worship Sun 11:00 \u00b7 Evening Sun 6:00 \u00b7 Wed Night 6:30 & 7:00",
+    "title": [
+      "The Doors Are Open",
+      "*This Sunday At 11.*"
+    ]
+  },
+  "ctaText": "Plan Your Visit",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "pastorchris@bbcboro.org",
+  "fonts": {
+    "accent": "Fraunces",
+    "body": "Open Sans",
+    "display": "Montserrat"
+  },
+  "footer": {
+    "about": "A Baptist church at 889 Georgia Hwy 24, Statesboro \u2014 worship Sunday morning and evening, Life Groups and Awana on Wednesdays.",
+    "button": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Visitors welcome",
+    "title": "There's a seat for you."
+  },
+  "gallery": {
+    "eyebrow": "Bible Baptist Church \u2014 On Georgia Highway 24 In Statesboro",
+    "images": [
+      {
+        "alt": "An open Bible on a wooden pew in soft window light \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-7.jpg"
+      },
+      {
+        "alt": "A white steeple and cross against a deep blue Georgia sky, framed by Spanish moss \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-8.jpg"
+      },
+      {
+        "alt": "Coffee urns and biscuits on the fellowship-hall table while the church family talks after the service \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-9.jpg"
+      },
+      {
+        "alt": "A baptism in the baptistry, the church family looking on \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-10.jpg"
+      },
+      {
+        "alt": "The congregation from behind during Sunday morning worship, light streaming through the tall windows \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-1.jpg"
+      },
+      {
+        "alt": "A Life Group around the table with open Bibles and coffee \u2014 Bible Baptist Church concept imagery",
+        "src": "generated/bible-baptist-church-gen-2.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Love God. Love Others. *Serve Both.*",
+  "hero": {
+    "background": {
+      "desktop": "generated/bible-baptist-church-hero.jpg",
+      "mobile": "generated/bible-baptist-church-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA \u00b7 Baptist Church \u00b7 Worship Sundays At 11 AM",
+    "headline": [
+      "Love God. Love Others.",
+      "*Serve Both.*"
+    ],
+    "primaryCta": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "scrollCue": "See When We Meet",
+    "secondaryCta": {
+      "label": "See When We Meet",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Sunday morning worship",
+        "value": "11:00 AM"
+      },
+      {
+        "label": "Gatherings every week",
+        "value": "5"
+      },
+      {
+        "label": "Google rating from 58 reviews",
+        "value": "4.9"
+      }
+    ],
+    "subheadline": "Bible Baptist Church is a Baptist congregation at 889 Georgia Highway 24 in Statesboro, led by Pastor Chris Holden. Sundays start with Life Groups at 10:00, worship at 11:00, and evening worship at 6:00 \u2014 and Wednesday nights the whole family is back for teens, Life Groups, and Awana. If you're looking for a church home \u2014 or just have questions \u2014 there's a seat for you.",
+    "tagline": "Sunday Worship \u00b7 Life Groups \u00b7 Awana & Teens"
+  },
+  "hours": [
+    {
+      "days": "Sunday \u2014 Life Groups",
+      "time": "10:00 AM"
+    },
+    {
+      "days": "Sunday \u2014 Morning Worship",
+      "time": "11:00 AM"
+    },
+    {
+      "days": "Sunday \u2014 Evening Worship",
+      "time": "6:00 PM"
+    },
+    {
+      "days": "Wednesday \u2014 Teens",
+      "time": "6:30 PM"
+    },
+    {
+      "days": "Wednesday \u2014 Life Groups & Awana",
+      "time": "7:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect \u2014 Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 764-5615 \u00b7 Email pastorchris@bbcboro.org \u00b7 Facebook Page message \u00b7 Instagram DM",
+    "platform": "Local Prospects sheet row 66 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "http://bbcboro.org/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Bible Baptist Church",
+    "src": "generated/bible-baptist-church-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "889 Georgia Hwy 24, Statesboro, GA 30461",
+    "zoom": 15
+  },
+  "model3d": "candles",
+  "model3dTrade": "church / worship \u2014 no church-specific model exists in the assets-3d library; 'candles' assigned for the worship motif (documented trade-match gap, same class as sibling faith mocks)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "When We Meet",
+      "target": "services"
+    },
+    {
+      "label": "The Church",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Visit",
+    "target": "schedule"
+  },
+  "phone": "(912) 764-5615",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Worship twice every Sunday \u2014 11:00 AM and 6:00 PM \u2014 with Life Groups at 10:00",
+      "Wednesday nights for the whole family: teens at 6:30, Life Groups and Awana at 7:00",
+      "The Bible taught verse by verse, chapter by chapter \u2014 the church's own description of its preaching",
+      "Bible Baptist Christian Academy on the same campus, weekdays 7:30 AM\u20136:00 PM",
+      "Questions welcome any time \u2014 call (912) 764-5615 or email pastorchris@bbcboro.org"
+    ],
+    "promisesTitle": "What you'll find here",
+    "steps": [
+      {
+        "body": "The church building is at 889 Georgia Highway 24 in Statesboro \u2014 the address printed in the church's own site footer. Life Groups start at 10:00 on Sunday mornings, worship at 11:00.",
+        "icon": "map-pin",
+        "title": "Find Us On Highway 24"
+      },
+      {
+        "body": "In the church's own words, when you walk through the doors you can expect to feel welcomed and loved \u2014 no matter what you've been through or what questions you have about God and faith.",
+        "icon": "clock",
+        "title": "Come As You Are"
+      },
+      {
+        "body": "Come back Wednesday night: teens meet at 6:30, and Life Groups and Awana start at 7:00. Sunday evening worship at 6:00 closes the week.",
+        "icon": "heart",
+        "title": "Grow With Us"
+      }
+    ],
+    "text": "Bible Baptist Church worships on Georgia Highway 24 in Statesboro under Pastor Chris Holden, and its own welcome page makes the promise plain: no matter what you've been through or what questions you might have about God and faith, this is a place where you'll find the love, grace, and forgiveness Jesus gives to everyone. Worship is Christ-centered, the teaching goes through the Bible verse by verse and chapter by chapter, and the church's Christian academy shares the campus through the week.",
+    "title": [
+      "A Church That Feels",
+      "*Like Home.*"
+    ]
+  },
+  "rating": 4.9,
+  "reviewCount": 58,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "",
+    "title": [
+      "What Statesboro",
+      "Says."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Sundays at 11:00 AM. The whole church together for worship and the Word \u2014 taught verse by verse, chapter by chapter, just as the church describes its preaching.",
+      "icon": "sun",
+      "image": "generated/bible-baptist-church-gen-1.jpg",
+      "name": "Sunday Morning Worship"
+    },
+    {
+      "blurb": "Sundays at 10:00 AM and Wednesdays at 7:00 PM. Smaller circles that open the Bible together before the service and in the middle of the week.",
+      "icon": "user-group",
+      "image": "generated/bible-baptist-church-gen-2.jpg",
+      "name": "Life Groups"
+    },
+    {
+      "blurb": "Wednesday nights are for the young ones: Teens at 6:30 PM, then Awana and Jr Teens at 7:00 PM \u2014 the church's own published Wednesday pattern.",
+      "icon": "star",
+      "image": "generated/bible-baptist-church-gen-3.jpg",
+      "name": "Awana & Teens"
+    },
+    {
+      "blurb": "Sundays at 6:00 PM. The church gathers again to close the Lord's Day with worship and preaching.",
+      "icon": "musical-note",
+      "image": "generated/bible-baptist-church-gen-4.jpg",
+      "name": "Sunday Evening Worship"
+    },
+    {
+      "blurb": "The church's Christian school shares the Highway 24 campus through the week \u2014 its listing runs Monday to Friday, 7:30 AM to 6:00 PM.",
+      "icon": "building",
+      "image": "generated/bible-baptist-church-gen-5.jpg",
+      "name": "Bible Baptist Christian Academy"
+    },
+    {
+      "blurb": "Can't be there in person? The church posts its services to watch online \u2014 its own site carries a Watch page for services and messages.",
+      "icon": "globe",
+      "image": "generated/bible-baptist-church-gen-6.jpg",
+      "name": "Watch Services Online"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "When We Meet",
+    "featuredLabel": "Plan Your Visit \u2192",
+    "text": "Everything below is the church's own published weekly pattern \u2014 Sunday Life Groups and worship morning and evening, and a Wednesday night built for the whole family. Nothing fancier, and everybody's welcome.",
+    "title": "Worship, Groups & Family Night \u2014 Every Week."
+  },
+  "slug": "bible-baptist-church",
+  "social": {
+    "facebook": "https://www.facebook.com/bbcstatesboro",
+    "instagram": "https://www.instagram.com/bbcstatesboro"
+  },
+  "theme": {
+    "dark": "#0F2237",
+    "primary": "#1C3450"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Baptist Church",
+  "vibe": "clean"
+}
