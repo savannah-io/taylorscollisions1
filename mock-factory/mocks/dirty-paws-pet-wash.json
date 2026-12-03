@@ -1,0 +1,364 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:12-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 33, worklist #32)"
+      },
+      {
+        "at": "2026-12-02T19:12-05:00 → 19:20-05:00",
+        "stage": "research + gates (WEBSITE GATE re-checked first-hand: Places record links are FB Page, IG location page and Yelp only — NO website link; targeted searches surface only same-named businesses in San Diego CA / Long Beach CA / Acworth GA — GATE PASSES, no website exists. CONTACT GATE PASSES: phone (912) 536-6468 published on the Google listing, their station door and their Nov 28, 2026 FB promo; FB Page @dirtypawsboro active (583 followers, posted Nov 28, 2026); business email dirtypawspetwash@gmail.com printed on their current promo graphic. Facts confirmed: Dirty Paws Pet Wash LLC, self-serve pet wash station, 18 E Cherry St, Statesboro, GA 30458 (coords 32.446427, -81.781073), right at the Statesboro City Dog Park; their own current materials advertise OPEN 24/7 Mon–Sun (updated door lettering + Nov 2026 promo + caption \"OPEN 24/7 · NO APPOINTMENT NEEDED\"); opened March 2023 (George-Anne, First Friday Doggie Paw Walk opening day); station step chart documents shampoo / conditioner / rinse cycles + blow-dry + vacuum; \"doggy treats for good baths\" on the door; oat shampoo per their directory description)"
+      },
+      {
+        "at": "2026-12-02T19:21-05:00 → 19:32-05:00",
+        "stage": "assets (logo step-2 EXACT EXTRACTION from their real artwork — the hand-lettered DIRTY PAWS PET WASH wordmark with paw-print A was keyed out of their own FB cover art (near-black lettering on their solid sky blue), alpha from a max-channel ramp, cover border line trimmed; QA composites on white/sky/navy/cream + 2.5x paw-junction zoom CLEAN, spelling verified D-I-R-T-Y P-A-W-S P-E-T W-A-S-H letter-by-letter. Hero pair + 6 thematic stills generated hyper-realistic, all realism-PASS first try; 6 of their REAL photos shipped (station front, wash bay, wash in action, welcome door, a regular, station side). PIL prep: hero 1920w, mobile hero 1080w, stills/photos 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T19:33-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Fredoka / Manrope / Pacifico; validator note: Fredoka is not an available ACCENT font, Pacifico substituted per the Lucky Break precedent)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Dirty Paws Pet Wash is sheet row 33 (worklist #32).",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Dirty Paws Pet Wash LLC — a clean, climate-controlled SELF-SERVE pet wash station (their own description) at 18 E Cherry St, Statesboro, GA 30458, beside the Statesboro City Dog Park (Visit Statesboro's dog-friendly guide places it at the Downtown/Statesboro City Dog Park). Phone (912) 536-6468 — published on the Google listing, painted on the station door and printed on their November 2026 promo. Email dirtypawspetwash@gmail.com — printed on their current (Nov 28, 2026) Facebook promo graphic. Hours: OPEN 24/7, Monday–Sunday — the business's own current door lettering (\"HOURS OF OPERATION: MON–SUN: 24/7\"), its Nov 28, 2026 promo (\"Statesboro's Only 24/7 Self Serve Pet Wash\") and its post caption (\"OPEN 24/7 · NO APPOINTMENT NEEDED\") all agree; an older station photo shows 8 AM–10 PM door vinyl, superseded by the current signage. Opened March 2023 (The George-Anne: opening day at the First Friday Doggie Paw Walk, Mar 3, 2023). Tagline is the business's own: \"Clean Pets... Happy Pets!\"",
+      "Services are taken ONLY from the business's own materials: the station's photographed step chart (select wash → shampoo lather → conditioner massage → optional treatment → blow-dry → vacuum/cleanup) and wall signs (\"PLEASE RINSE TUB AFTER USE\"), the door (\"DOGGY TREATS FOR GOOD BATHS — PICK UP YOUR TREATS HERE\"), its published description (clean, climate-controlled self-serve station; allergy-friendly oat shampoos) and Visit Statesboro (equipped with all necessary supplies; self-service facility). The sheet's 'grooming, boarding, vets' line was NOT used — nothing in the business's own materials offers boarding or vet services; it is a self-serve wash station only.",
+      "Logo: REAL logo artwork exists — the hand-lettered wordmark used on their station sign and FB cover. Per sourcing step 2 it was extracted exactly from their cover art (no recreation, no invention): near-black lettering keyed from their solid sky-blue with a smooth alpha ramp; the paw print that forms the A in PAWS is part of the original art. Spelling verified letter-by-letter; QA composites clean on light, brand-blue and dark grounds.",
+      "Palette sampled from the business's own materials: sky blue #00B9F1 is the dominant colour of their cover art (sampled pixel-exact); the station sign red samples #CC1E37–#D52D51. Theme primary #009BD8 is their sky blue deepened one step for button/text contrast; dark #06324A is a deep navy drawn from the same blue family for dark surfaces."
+    ],
+    "colors": {
+      "primary": "#009BD8",
+      "dark": "#06324A",
+      "source": "Sampled from the business's own artwork: cover-art sky blue #00B9F1 (pixel-sampled, dominant colour) deepened one step to #009BD8 for contrast; deep navy #06324A from the same family for dark grounds; their station-sign red (#CC1E37 sampled) appears in the logo's home photos and generated art direction."
+    },
+    "fieldGaps": [
+      "photos: SIX of the business's own real photos ship (station front with OPEN neon, the wash bay interior, a wash in action, the welcome door, one of their regulars, the station from E Cherry St) — downloaded from its Google/Facebook/Yelp gallery via the Places record. The generated hero pair + 6 stills are concept imagery (the gallery captions say which are which); swap in more real wash photos on the live site if the owner prefers. Image audit: hero pair NEW; gen-1 lather rinse KEPT; gen-2 blow-dry KEPT; gen-3 treats jar KEPT; gen-4 muddy dog-park dog KEPT; gen-5 shake-off KEPT; gen-6 puppy bubbles KEPT; photo-1..photo-6 REAL business photos KEPT (photo-6 shows a shampoo display table from an event day). Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (spaniel in the raised tub under the sprayer, right side) ≈40% of width x ~55% of height, right-weighted under the dimmed gradient's open side, clean pale-blue wall on the left third; mobile slot 390x620 from the portrait file — subject (spaniel face-on in the tub) ≈85% of width x ~75% of height, unmistakable. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "rating/reviews: NOT featured. The Places record returns no rating and no review texts, and directory mirrors conflict (dogwashfinder 4.5 with no count; usadoggrooming's Google scrape 4.3 / 146) — per fleet precedent for conflicting directory figures, no rating is shown and no review text is invented. Pull the live Google rating + verbatim reviews before any send if a reviews section is wanted.",
+      "prices: the business publishes NO prices anywhere (listing, door, posts all checked) — the mock shows no prices and says so in the services intro rather than inventing a wash price; the station's payment panel shows the current price on site.",
+      "hours: current business materials (door lettering photographed Nov 2026, Nov 28 2026 promo + caption, Google-derived directory) all say OPEN 24/7 Mon–Sun and the mock carries that; an older station photo shows 8 AM–10 PM vinyl — if the 24/7 change was promotional, confirm before send.",
+      "email: dirtypawspetwash@gmail.com is read from the business's own current promo graphic (Nov 2026); an older door photo prints dirtypawspetwashllc@yahoo.com — the Gmail is the current published address; confirm before any send.",
+      "instagram: the business has NO Instagram profile — its listing's IG link is a locations page, and @dirtypawsboro resolves to an empty unrelated personal account (0 posts), so no Instagram link is carried. Facebook Page (@dirtypawsboro, 583 followers, active Nov 2026) is the social route.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Fredoka",
+        "body": "Manrope",
+        "accent": "Pacifico"
+      },
+      "identified": "The business's branding IS hand-lettered: chunky rounded hand-drawn capitals (their station sign and cover art, extracted as the logo). The factory library carries no hand-lettered face; the closest rounded, friendly display face is Fredoka.",
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Fredoka's rounded bold letterforms are the nearest library match to the business's own chunky hand-lettered signage (the real hand-lettering itself ships in the extracted wordmark logo), and Pacifico's bouncy brush lettering carries the same playful hand-done energy for the highlighted headline words; Manrope is a clean neutral body that lets the display face and logo lead. (b) READABLE — Fredoka at display sizes + Manrope body are clean, highly legible faces; Pacifico appears ONLY as the large italic-style highlight word in headlines (the Lucky Break Grill precedent — an approved standard), never in body copy. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "why": "Fredoka (display) mirrors the rounded, chunky, friendly lettering of the Dirty Paws sign; Pacifico (accent) gives the highlighted headline word the same hand-painted bounce as their door lettering; Manrope keeps body copy crisp and modern against both. Distinct across the fleet: Oshay's pairs Fredoka with Nunito, Curves Ixonia with Figtree, Custom Marine with Barlow, Lucky Break pairs Pacifico with Lato — no other mock combines Fredoka with Manrope and Pacifico."
+    }
+  },
+  "about": "Dirty Paws Pet Wash is a self-service pet wash station at 18 E Cherry St in downtown Statesboro — Statesboro's only 24/7 self-serve pet wash. The clean, climate-controlled station puts a raised wash tub, warm water, shampoo, conditioner and a dryer in your hands around the clock, right beside the Statesboro City Dog Park — so the post-park cleanup happens before the mud ever reaches your car.",
+  "address": "18 E Cherry St, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Open 24/7 · 18 E Cherry St, Statesboro",
+    "mobilePill": "E Cherry St, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "18 E Cherry St · Statesboro, GA",
+    "cardTitle": "Ask The Station",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Your Dog",
+      "placeholder": "Breed, size, mud level…"
+    },
+    "eyebrow": "Plan Your Visit",
+    "footnote": "Dirty Paws is a self-serve station — you wash your own dog, any hour of the day or night, right by the City Dog Park.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "First wash, a nervous pup, a lost collar…"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "No appointment is ever needed — the station is open 24/7. Questions about the wash, the station, or something you left behind? Send a note or call (912) 536-6468.",
+    "title": [
+      "Plan Your",
+      "Visit"
+    ]
+  },
+  "businessName": "Dirty Paws Pet Wash",
+  "ctaBand": {
+    "bookLabel": "Plan Your Visit ↓",
+    "callLabel": null,
+    "kicker": "Self-Serve Wash · Open 24/7 · No Appointment · Dog Park Next Door",
+    "title": [
+      "Clean Pets.",
+      "*Happy Pets.*"
+    ]
+  },
+  "ctaText": "Plan Your Visit",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "dirtypawspetwash@gmail.com",
+  "fonts": {
+    "accent": "Pacifico",
+    "body": "Manrope",
+    "display": "Fredoka"
+  },
+  "footer": {
+    "about": "Self-serve pet wash station at 18 E Cherry St, Statesboro — open 24/7 beside the City Dog Park. Clean pets... happy pets!",
+    "button": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Open right now — it's 24/7",
+    "title": "Bring Us Your Muddiest."
+  },
+  "gallery": {
+    "eyebrow": "Dirty Paws — The Station & Its Dogs",
+    "images": [
+      {
+        "alt": "The welcome door at 18 E Cherry St — Dirty Paws' own photo of the station",
+        "src": "generated/dirty-paws-pet-wash-photo-4.jpg"
+      },
+      {
+        "alt": "A wash in progress in the raised tub — Dirty Paws' own photo",
+        "src": "generated/dirty-paws-pet-wash-photo-3.jpg"
+      },
+      {
+        "alt": "Fresh from the wash, one of the station's regulars — Dirty Paws' own photo",
+        "src": "generated/dirty-paws-pet-wash-photo-5.jpg"
+      },
+      {
+        "alt": "The station from E Cherry St, shampoos at the ready — Dirty Paws' own photo",
+        "src": "generated/dirty-paws-pet-wash-photo-6.jpg"
+      },
+      {
+        "alt": "The post-bath shake, water flying — concept imagery",
+        "src": "generated/dirty-paws-pet-wash-gen-5.jpg"
+      },
+      {
+        "alt": "Bubble trouble in the tub — concept imagery",
+        "src": "generated/dirty-paws-pet-wash-gen-6.jpg"
+      }
+    ],
+    "text": "The station itself at 18 E Cherry St and its wash bays in action are Dirty Paws' own photos; the last two are concept art of the dogs it serves.",
+    "title": "Bath Time, Statesboro Style."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/dirty-paws-pet-wash-hero.jpg",
+      "mobile": "generated/dirty-paws-pet-wash-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Self-Serve Pet Wash · Open 24/7",
+    "headline": [
+      "Clean Pets.",
+      "*Happy Pets.*"
+    ],
+    "primaryCta": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "scrollCue": "See How It Works",
+    "secondaryCta": {
+      "label": "See The Station",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Open every hour — Monday to Sunday",
+        "value": "24/7"
+      },
+      {
+        "label": "E Cherry St, Statesboro, GA 30458",
+        "value": "18"
+      },
+      {
+        "label": "Washing Statesboro dogs since",
+        "value": "2023"
+      }
+    ],
+    "subheadline": "Dirty Paws is Statesboro's only 24/7 self-serve pet wash — a clean, climate-controlled wash station at 18 E Cherry St, right by the City Dog Park. No appointment and no groomer's schedule: walk in any hour of the day or night and wash your dog yourself, start to finish.",
+    "tagline": "Self-Serve Wash · Shampoo & Conditioner · Blow-Dry · Treats · Open 24/7"
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "Open 24 Hours"
+    }
+  ],
+  "imageUrls": [
+    "generated/dirty-paws-pet-wash-hero.jpg",
+    "generated/dirty-paws-pet-wash-hero-mobile.jpg",
+    "generated/dirty-paws-pet-wash-gen-1.jpg",
+    "generated/dirty-paws-pet-wash-gen-2.jpg",
+    "generated/dirty-paws-pet-wash-gen-3.jpg",
+    "generated/dirty-paws-pet-wash-gen-4.jpg",
+    "generated/dirty-paws-pet-wash-gen-5.jpg",
+    "generated/dirty-paws-pet-wash-gen-6.jpg",
+    "generated/dirty-paws-pet-wash-photo-1.jpg",
+    "generated/dirty-paws-pet-wash-photo-2.jpg",
+    "generated/dirty-paws-pet-wash-photo-3.jpg",
+    "generated/dirty-paws-pet-wash-photo-4.jpg",
+    "generated/dirty-paws-pet-wash-photo-5.jpg",
+    "generated/dirty-paws-pet-wash-photo-6.jpg",
+    "generated/dirty-paws-pet-wash-logo.png"
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 536-6468 · Facebook Page message · Email dirtypawspetwash@gmail.com",
+    "platform": "Local Prospects sheet row 33 (worklist #32; source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.facebook.com/dirtypawsboro/posts/pfbid02KVSud7sXBVFbrgKQKeHv9iVnKqVMDCAhHxszfZWvr9BcyRDQ52UZc4MkGUdPbDpRl",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Dirty Paws Pet Wash",
+    "src": "generated/dirty-paws-pet-wash-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "18 E Cherry St, Statesboro, GA 30458",
+    "zoom": 16
+  },
+  "model3d": "dog",
+  "model3dTrade": "pets/dog grooming, vet, training",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Wash",
+      "target": "services"
+    },
+    {
+      "label": "The Station",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Visit",
+    "target": "schedule"
+  },
+  "phone": "(912) 536-6468",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Open 24/7 — Monday through Sunday",
+      "Clean, climate-controlled station",
+      "No appointment — walk in any time",
+      "Shampoo & conditioner built into every wash",
+      "Right beside the Statesboro City Dog Park"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "No appointment, any hour. Settle your dog into the raised wash tub and select your wash on the station's panel.",
+        "icon": "sparkles",
+        "title": "Walk In & Tub Up"
+      },
+      {
+        "body": "Work through the built-in cycles — shampoo, a massage-in conditioner and a rinse — following the step chart on the wall, start to finish.",
+        "icon": "beaker",
+        "title": "Lather, Condition, Rinse"
+      },
+      {
+        "body": "Blow-dry the coat, vacuum up the loose hair and water, rinse the tub for the next dog — and collect a treat for a bath well taken.",
+        "icon": "check-badge",
+        "title": "Dry, Vacuum & Treat"
+      }
+    ],
+    "text": "Dirty Paws opened in March 2023 beside the Statesboro City Dog Park with a simple idea: dog owners shouldn't need an appointment, a groomer's schedule or their own bathtub to get a muddy dog clean. The climate-controlled station at 18 E Cherry St runs itself — you bring the dog, the station provides everything else, day or night.",
+    "title": [
+      "Wash Your Dog",
+      "In *Three Steps.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Raised wash tubs with warm water and a handheld sprayer, sized for everything from puppies to big muddy retrievers — you wash, they splash, and nobody's bathroom pays for it.",
+      "icon": "sparkles",
+      "image": "generated/dirty-paws-pet-wash-photo-2.jpg",
+      "name": "Self-Serve Wash Tubs"
+    },
+    {
+      "blurb": "Every wash runs the station's own cycles: a shampoo lather, a massage-in conditioner and rinse options — including the allergy-friendly oat shampoo the station is known for.",
+      "icon": "beaker",
+      "image": "generated/dirty-paws-pet-wash-gen-1.jpg",
+      "name": "Shampoo, Conditioner & Coat Care"
+    },
+    {
+      "blurb": "Finish with the blow dryer for a fluffy, dry coat, then vacuum up the loose hair and water — the station cleans up in minutes, not your car seats.",
+      "icon": "sun",
+      "image": "generated/dirty-paws-pet-wash-gen-2.jpg",
+      "name": "Blow-Dry & Vacuum Finish"
+    },
+    {
+      "blurb": "The door is open around the clock, Monday through Sunday. Midnight mud emergency or a 6 AM pre-road-trip bath — no booking, no waiting, just walk in.",
+      "icon": "clock",
+      "image": "generated/dirty-paws-pet-wash-photo-1.jpg",
+      "name": "Open 24/7 — No Appointment"
+    },
+    {
+      "blurb": "Good baths earn a reward: pick up a doggy treat at the station when the wash is done — the house rule is printed right on the door.",
+      "icon": "gift",
+      "image": "generated/dirty-paws-pet-wash-gen-3.jpg",
+      "name": "Treats For Good Baths"
+    },
+    {
+      "blurb": "The station sits right by the Statesboro City Dog Park on E Cherry St — play hard, walk straight over, and head home with a clean dog.",
+      "icon": "map-pin",
+      "image": "generated/dirty-paws-pet-wash-gen-4.jpg",
+      "name": "Steps From The Dog Park"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Station",
+    "featuredLabel": "Plan Your Visit →",
+    "text": "One self-serve station with everything in it — tub, shampoo, conditioner, dryer, vacuum and treats — open 24/7 at 18 E Cherry St. Dirty Paws doesn't publish a price list; the station's payment panel shows the current wash price when you walk in.",
+    "title": "Everything The Wash Includes."
+  },
+  "slug": "dirty-paws-pet-wash",
+  "social": {
+    "facebook": "https://www.facebook.com/dirtypawsboro",
+    "instagram": null
+  },
+  "subHeadline": null,
+  "theme": {
+    "dark": "#06324A",
+    "primary": "#009BD8"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Self-serve dog wash",
+  "vibe": "warm"
+}
