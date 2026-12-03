@@ -1,0 +1,375 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:31-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 35, worklist #34)"
+      },
+      {
+        "at": "2026-12-02T19:31-05:00 → 19:45-05:00",
+        "stage": "research + gates (WEBSITE GATE re-checked first-hand: the listing Website field points at animalpetsalon.top — opened live, it is a one-page DogRb directory-network page (page title \"Animal Attraction – DogRb\", identical content served at dogrb.com/explore/animal-attraction/, generic AI prose that even calls Statesboro \"Savannah\", no navigation, no services pages, no photos, no booking, no business-controlled content) — a directory listing page, NOT a complete modern website; targeted searches surface no other site of theirs (an old Wix pricing PDF that ranks for the name belongs to Sara's Classy Cuts, a different business — verified from the PDF header and NOT used). GATE PASSES. CONTACT GATE PASSES: phone (912) 764-7090 on the Places record + every directory mirror; Facebook Page (facebook.com/146908855353688) message route. TRADE VERIFIED from the business's own listing record: categories are Pet Groomer / Pet Service / Groomer ONLY — the sheet's \"grooming, boarding, vets\" is NOT supported by any of their materials; no boarding and no vet services are claimed anywhere on the mock. Facts: full-service grooming salon for dogs and cats, 20514 E Highway 80, Statesboro, GA 30461; hours Mon–Fri 7:30 AM–6:30 PM, Sat 8 AM–5 PM, Sun closed (Places record + two directory mirrors agree); rating 5.0 / 11 reviews on the listing record, mirrors agree, no verbatim review texts published anywhere → rating featured, reviews list empty)"
+      },
+      {
+        "at": "2026-12-02T19:45-05:00 → 20:05-05:00",
+        "stage": "assets (logo step-2 RECREATION of their real mark: no standalone logo file exists anywhere — the business's brand mark in the wild is the pink-and-white NEON POODLE SIGN photographed as its own Facebook profile picture. The sign's poodle (white outline, hot-pink pom-poms + bow) was recreated as flat artwork on black from that photo, then hand-matted locally (Logan recipe: max-channel alpha ramp, un-premultiply, shadow cutoff, 2px alpha erosion + softening) — QA composites on white/pink/dark-plum/cream + 3x bow-junction zoom CLEAN after two matte passes. Hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on inspection (bath, haircut, de-shed, nails, teeth, cat groom, salon interior with neon poodle, two-dog portrait, puppy first groom, blow-dry); ONE of their REAL photos ships (the neon sign photo, gallery). PIL prep: hero 1920w, mobile hero 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T20:06-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Comfortaa / Nunito / Yellowtail)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Animal Attraction is sheet row 35 (worklist #34).",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Animal Attraction — a full-service pet grooming salon for dogs and cats at 20514 E Highway 80, Statesboro, GA 30461 (Places record: 20514 E Highway 80; coords 32.4107, -81.702723). Phone (912) 764-7090 — the Places record and every directory mirror agree. Hours: Monday–Friday 7:30 AM–6:30 PM, Saturday 8:00 AM–5:00 PM, Sunday closed — Places opening_hours and both directory write-ups agree. Listing categories: Pet Groomer, Pet Service, Groomer. Rating 5.0 from 11 reviews on the listing record.",
+      "Services are the standard full-service grooming set that BOTH directory write-ups of this business publish (bathing, haircuts, nail trimming, ear cleaning, de-shedding, teeth cleaning) — the sheet's boarding/vets line was NOT used: nothing in the business's own materials offers boarding or veterinary services.",
+      "Logo: no logo file exists anywhere for this business. Its brand mark in the wild is the neon poodle sign on its own Facebook profile photo (white neon poodle outline, hot-pink pom-poms and bow, on the salon's wood wall). Per sourcing step 2 the mark was recreated from that photo as clean flat artwork and hand-matted; it is the same poodle, not a new invention. The name is NOT inside the mark, so the nav carries the business name in text beside it (withName, small-logo rule).",
+      "Palette sampled from the business's own sign photo: the neon tube colour is a hot magenta-pink (cores clip to white in the photo; the saturated tube reads ≈#F43F9F); theme primary #C9187F is that pink deepened for button/text contrast; dark #2B101D is the deep plum-brown of the sign's wood-wall shadows."
+    ],
+    "colors": {
+      "primary": "#C9187F",
+      "dark": "#2B101D",
+      "source": "Sampled from the business's own neon sign (its Facebook profile photo): hot magenta-pink neon ≈#F43F9F deepened to #C9187F for contrast on light grounds; deep plum-brown #2B101D from the wood wall shadows behind the sign for dark surfaces."
+    },
+    "fieldGaps": [
+      "photos: ONE of the business's own real photos ships — its neon poodle sign (its Facebook profile picture), in the gallery with an honest caption. The FB Page itself is not readable through the connector (403, friends-only precedent) and the listing gallery could not be pulled, so no further real photos were obtainable; the hero pair + 10 stills are generated concept imagery and the gallery captions say so. Swap in real groom photos on the live site if the owner prefers. Image audit: hero pair NEW; gen-1 bath KEPT; gen-2 haircut KEPT; gen-3 de-shed KEPT; gen-4 nails KEPT; gen-5 teeth KEPT; gen-6 cat groom KEPT; gen-7 salon interior KEPT; gen-8 two-dog portrait KEPT; gen-9 puppy first groom KEPT; gen-10 blow-dry KEPT; photo-1 REAL (their neon sign) KEPT. Hero render-size check MEASURED from the finished files: desktop 1920x1280 in a 1440x640 object-cover slot — subject (groomed white poodle on the table, right side) ≈46% of width x ~85% of height after the cover crop, right-weighted under the gradient's open side, clean cream wall on the left third; mobile portrait 1080x2160 in a 390x620 slot — subject (face-on poodle) ≈88% of width x ~80% of height, unmistakable. Image instances: 13 (hero 1 + 6 service images + 6 gallery: photo-1 + gen-7, gen-8, gen-9, gen-10, gen-1).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "prices: the business publishes NO price list anywhere reachable (listing, directories, FB profile all checked; the only pricing PDF that ranks under grooming searches for this name belongs to Sara's Classy Cuts, a different business, and was NOT used) — the mock shows no prices and says grooming is priced by breed/coat/condition rather than inventing figures.",
+      "rating/reviews: rating 5.0 / 11 reviews IS featured — it comes from the business's own Places/listing record and both directory mirrors agree (Sugar Coat / All Clean precedent). No verbatim review texts are published anywhere reachable, so the reviews list is empty and no review text is invented.",
+      "email: the business publishes no email address anywhere found → email is null; phone + Facebook Page message are the contact routes.",
+      "instagram: the business has NO Instagram profile — its listing's IG link is an explore/locations page only → no Instagram link carried (Dirty Paws precedent).",
+      "services sourcing: the service list follows the two directory write-ups of this business's listing (dogdog.org + DogRb), which agree service-for-service; the business's own page content was not readable (FB 403). Confirm the exact menu (e.g. flea/tick add-ons, which the write-ups mention but the mock leaves out) with the salon before any send.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Comfortaa",
+        "body": "Nunito",
+        "accent": "Yellowtail"
+      },
+      "identified": "The business has no wordmark typography in the wild: its only branding is the neon poodle sign (tubular, rounded, playful) and plain listing text. No published font exists to match letter-for-letter; the match is therefore to the SIGN's character — rounded, bubbly, friendly.",
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Comfortaa's rounded geometric letterforms echo the bent-tube curves of their neon sign; Nunito's rounded terminals keep the same friendly register in body copy; Yellowtail's brush script carries the playful boutique energy for the single highlighted headline word only. (b) READABLE — Comfortaa at display sizes + Nunito body are clean, highly legible faces; Yellowtail appears ONLY as the large highlight word in headlines (Lucky Break precedent), never in body copy. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "why": "Comfortaa (display) mirrors the rounded neon-tube curves of the salon's poodle sign; Nunito (body) is the rounded, friendly, highly legible text face that sits naturally under it; Yellowtail (accent) gives the highlighted headline word a hand-done boutique bounce. Distinct across the fleet: Dirty Paws pairs Fredoka/Manrope/Pacifico, Sugar Coat pairs Bodoni Moda/Figtree/Playfair Display, Salon 3:23 pairs Cormorant Garamond/Jost — no other mock uses Comfortaa/Nunito/Yellowtail."
+    }
+  },
+  "about": "Animal Attraction is a full-service pet grooming salon at 20514 E Highway 80 in Statesboro — the shop with the pink neon poodle in the window. Dogs and cats of all breeds and sizes come in for baths, haircuts, de-shedding, nail and ear care and teeth brushing, and head home looking show-ready.",
+  "address": "20514 E Highway 80, Statesboro, GA 30461",
+  "announcement": {
+    "hours": "Mon–Fri 7:30 AM – 6:30 PM · Sat 8 AM – 5 PM · 20514 E Highway 80, Statesboro",
+    "mobilePill": "E Highway 80, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "20514 E Highway 80 · Statesboro, GA",
+    "cardTitle": "Book A Groom",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Your Pet",
+      "placeholder": "Breed, size, coat…"
+    },
+    "eyebrow": "Book A Visit",
+    "footnote": "Animal Attraction is at 20514 E Highway 80 in Statesboro — look for the pink neon poodle.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "First groom, a nervous pet, a matted coat…"
+    },
+    "slots": null,
+    "submitLabel": "Send Message",
+    "text": "Call (912) 764-7090 to book, or send a note here and the salon will get back to you. Grooming is priced by breed, coat and condition — the salon will quote your pet when you book.",
+    "title": [
+      "Book A",
+      "Groom"
+    ]
+  },
+  "businessName": "Animal Attraction",
+  "ctaBand": {
+    "bookLabel": "Book A Groom ↓",
+    "callLabel": null,
+    "kicker": "Baths · Haircuts · De-Shedding · Nails · Dogs & Cats",
+    "title": [
+      "Send Them Home",
+      "*Strutting.*"
+    ]
+  },
+  "ctaText": "Book A Groom",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Yellowtail",
+    "body": "Nunito",
+    "display": "Comfortaa"
+  },
+  "footer": {
+    "about": "Full-service pet grooming salon at 20514 E Highway 80, Statesboro — baths, haircuts, de-shedding, nails, ears and teeth for dogs and cats.",
+    "button": {
+      "label": "Book A Groom",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Open Monday – Saturday",
+    "title": "Book Their Spa Day."
+  },
+  "gallery": {
+    "eyebrow": "Animal Attraction — The Salon & Its Dogs",
+    "images": [
+      {
+        "alt": "The salon's own pink neon poodle sign on its wood wall — Animal Attraction's own photo",
+        "src": "generated/animal-attraction-photo-1.jpg"
+      },
+      {
+        "alt": "Inside the salon — grooming tables under the neon poodle glow — concept imagery",
+        "src": "generated/animal-attraction-gen-7.jpg"
+      },
+      {
+        "alt": "Two regulars fresh from the table, bow and all — concept imagery",
+        "src": "generated/animal-attraction-gen-8.jpg"
+      },
+      {
+        "alt": "A puppy's first bath in the grooming sink — concept imagery",
+        "src": "generated/animal-attraction-gen-9.jpg"
+      },
+      {
+        "alt": "The blow-dry finish, coat billowing — concept imagery",
+        "src": "generated/animal-attraction-gen-10.jpg"
+      },
+      {
+        "alt": "Bubble trouble in the tub — concept imagery",
+        "src": "generated/animal-attraction-gen-1.jpg"
+      }
+    ],
+    "text": "The neon poodle sign is the salon's own photo — it hangs over the real shop on E Highway 80. The rest are concept images of the grooms the salon does every day.",
+    "title": "Fresh From The Table."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/animal-attraction-hero.jpg",
+      "mobile": "generated/animal-attraction-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Pet Grooming Salon · Dogs & Cats",
+    "headline": [
+      "Full Grooming for",
+      "Dogs *& Cats.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Groom",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Menu",
+    "secondaryCta": {
+      "label": "See The Salon",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Google rating · 11 reviews",
+        "value": "5.0★"
+      },
+      {
+        "label": "E Highway 80, Statesboro, GA 30461",
+        "value": "20514"
+      },
+      {
+        "label": "Open Monday – Saturday",
+        "value": "6 Days"
+      }
+    ],
+    "subheadline": "Animal Attraction is a full-service pet grooming salon on E Highway 80 in Statesboro — baths, haircuts, de-shedding, nails, ears and teeth for dogs and cats of every breed and size, finished with the bow on top.",
+    "tagline": "Baths · Haircuts · De-Shedding · Nails · Ears · Teeth · Dogs & Cats"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "7:30 AM – 6:30 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "8:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "imageUrls": [
+    "generated/animal-attraction-hero.jpg",
+    "generated/animal-attraction-hero-mobile.jpg",
+    "generated/animal-attraction-gen-1.jpg",
+    "generated/animal-attraction-gen-2.jpg",
+    "generated/animal-attraction-gen-3.jpg",
+    "generated/animal-attraction-gen-4.jpg",
+    "generated/animal-attraction-gen-5.jpg",
+    "generated/animal-attraction-gen-6.jpg",
+    "generated/animal-attraction-gen-7.jpg",
+    "generated/animal-attraction-gen-8.jpg",
+    "generated/animal-attraction-gen-9.jpg",
+    "generated/animal-attraction-gen-10.jpg",
+    "generated/animal-attraction-photo-1.jpg",
+    "generated/animal-attraction-logo.png"
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 764-7090 · Facebook Page message",
+    "platform": "Local Prospects sheet row 35 (worklist #34; source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://animalpetsalon.top/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Animal Attraction — neon poodle logo, recreated from the salon's own neon sign",
+    "src": "generated/animal-attraction-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "20514 E Highway 80, Statesboro, GA 30461",
+    "zoom": 15
+  },
+  "model3d": "dog",
+  "model3dTrade": "pets/dog grooming, vet, training",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Menu",
+      "target": "services"
+    },
+    {
+      "label": "The Salon",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Groom",
+    "target": "schedule"
+  },
+  "phone": "(912) 764-7090",
+  "process": {
+    "eyebrow": "How A Groom Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Dogs and cats welcome",
+      "All breeds and sizes",
+      "Open Monday – Saturday",
+      "Book by phone — (912) 764-7090",
+      "On E Highway 80 in Statesboro"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 764-7090 to book. At check-in, tell the salon about your pet's coat, skin and temperament so the groom is paced the way your pet needs.",
+        "icon": "clipboard-check",
+        "title": "Book & Check In"
+      },
+      {
+        "body": "Bath and conditioning first, then the cut, de-shedding, nails, ears and teeth — the full service, done in the salon's own order for a calm pet and a clean finish.",
+        "icon": "scissors",
+        "title": "Bath, Cut & Detail"
+      },
+      {
+        "body": "A high-velocity blow-dry and brush-out leaves the coat fluffy and show-ready — finished, in true Animal Attraction style, with a bow.",
+        "icon": "gift",
+        "title": "Dry, Fluff & Bow"
+      }
+    ],
+    "text": "Animal Attraction grooms from its salon at 20514 E Highway 80 in Statesboro — the shop with the pink neon poodle glowing in the window. It is a full-service salon: dogs and cats of every breed and size, from a puppy's first bath to a full show-style poodle clip, all under one roof.",
+    "title": [
+      "In For A Groom,",
+      "Out *Strutting.*"
+    ]
+  },
+  "rating": 5.0,
+  "reviewCount": 11,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Breed-standard cuts and custom styles shaped to your pet's coat — from full poodle clips to tidy teddy-bear trims, finished by hand with scissors.",
+      "icon": "scissors",
+      "image": "generated/animal-attraction-gen-2.jpg",
+      "name": "Full Haircut & Style"
+    },
+    {
+      "blurb": "A full bath with conditioning, then a high-velocity blow-dry that leaves the coat clean, soft and fluffy — the foundation of every groom at the salon.",
+      "icon": "sparkles",
+      "image": "generated/animal-attraction-gen-1.jpg",
+      "name": "Bath & Blow-Dry"
+    },
+    {
+      "blurb": "Undercoat-removing brush-outs and de-shedding baths that pull the loose coat out at the salon instead of all over your sofa.",
+      "icon": "sun",
+      "image": "generated/animal-attraction-gen-3.jpg",
+      "name": "De-Shedding & Brush-Out"
+    },
+    {
+      "blurb": "Nail trimming and filing plus a paw tidy-up — safer floors, quieter steps, and no more click-clack across the kitchen tiles.",
+      "icon": "check-badge",
+      "image": "generated/animal-attraction-gen-4.jpg",
+      "name": "Nails & Paw Care"
+    },
+    {
+      "blurb": "Gentle ear cleaning and teeth brushing with pet-safe products — the detail work that keeps them healthy, not just handsome.",
+      "icon": "face-smile",
+      "image": "generated/animal-attraction-gen-5.jpg",
+      "name": "Ears & Teeth Detail"
+    },
+    {
+      "blurb": "Cats are clients too — gentle grooming and brushing for long-haired cats, handled at the cat's pace in the same calm salon.",
+      "icon": "heart",
+      "image": "generated/animal-attraction-gen-6.jpg",
+      "name": "Cat Grooming"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Salon Menu",
+    "featuredLabel": "Book A Groom →",
+    "text": "Animal Attraction grooms dogs and cats of all breeds and sizes at 20514 E Highway 80. The salon doesn't publish a price list — grooming is priced by breed, coat and condition, so call (912) 764-7090 for a quote on your pet.",
+    "title": "Everything A Good Groom Includes."
+  },
+  "slug": "animal-attraction",
+  "social": {
+    "facebook": "https://www.facebook.com/146908855353688",
+    "instagram": null
+  },
+  "subHeadline": null,
+  "theme": {
+    "dark": "#2B101D",
+    "primary": "#C9187F"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Pet Groomer",
+  "vibe": "warm"
+}
