@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T20:37-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Poppins / Nunito / Pacifico)"
+      },
+      {
+        "at": "2026-12-02T20:41-05:00",
+        "stage": "publish (commit ddc0c1c — JSON + 14 asset files; local build failed on the shared-clone public/ ENOTEMPTY race with sibling builds in flight and was not retried, per fleet precedent; production confirmed at ddc0c1c via _report.json after the deploy queue drained: slug live, 0 errors, 0 warnings)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00",
+        "stage": "live verify PASS (full checklist against the live deploy — HTTP 200, 118,612 B HTML, 0.66 s; footer label exact; noindex; TOP-LEVEL fonts rendering in live markup Poppins x8 / Nunito x32 / Pacifico x8, Anton 0 refs; real Google Map embed for 21 Coach Lee Hill Blvd; tel:+19127642726; hours 6:30 AM x12 / 6:30 PM x12 across all 3 placements; Taylor strings 0; model3d teddy-bear + particles in markup; all 15 asset URLs 200; total page weight approx 1.42 MB incl HTML; live logo.webp re-composited clean on white + navy, mono mask variant present in markup; live CSS bundle carries the 19c053d overflow-x:clip mobile-fit rule)"
       }
     ],
     "builtFrom": "Public evidence only: the business's own website superkidschild.com (home + contact pages, read Dec 2, 2026 — philosophy, Quality Rated, USDA food program, CAPS, address, phone, hours Mon–Fri 6:30 AM–6:30 PM); their Google Places record (place_id 600022821558908, pulled via Places details Dec 2, 2026 — categories Child Care Service/Day Care, offerings, hours, FB Page link, rating null, their own description \"serving the community for 17 years\"); their own logo file and building photo served from their website. Full sourcing in research/research-notes.md.",
