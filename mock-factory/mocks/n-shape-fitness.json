@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T22:59-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Archivo / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T23:03-05:00 → 23:20-05:00",
+        "stage": "publish + live verify PASS (build commit bb0f501 pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 10 assets staged; local factory build hit the 280s timeout under shared-clone contention (a sibling build in flight) and was not retried, verification ran on the LIVE page per fleet precedent; production verified at bb0f501: slug live, 0 errors, 0 warnings, fleet 166 live; live page HTTP 200, 122,683 bytes, 0.72s; exact footer label + noindex + real Google Map embed (3333 Northside Drive West, z15) + tel:+19124897115 + email + Open 24 Hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — DM Serif Display x8 / Archivo x12 / Newsreader x8, Anton 0 refs; 19c053d overflow-x:clip confirmed in the live CSS bundle; 0 Taylor's strings; all 16 asset URLs + kettlebell points file 200, total page weight ~1.21 MB incl. HTML + points; LIVE logo.webp re-composited on cream — clean, artwork exact, mono-mask variant present in live markup for dark surfaces. Records (dataset LP / Space P) appended at write time after re-reading both files — see verify.md)"
       }
     ],
     "builtFrom": [
