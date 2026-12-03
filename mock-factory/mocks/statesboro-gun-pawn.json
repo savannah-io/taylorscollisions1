@@ -1,1 +1,374 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T20:40-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 48)"},{"at":"2026-12-02T20:40-05:00 → 20:46-05:00","stage":"research + gates (website gate RE-CHECKED first-hand at build time: the business has NO standalone website — their Places record (place_id 753952829171663) lists its Website field as their own Facebook Page URL, and searches surface only the FB Page, directory listings and ATF FFL dealer listings; no domain, online store or GunBroker storefront exists → GATE PASSES. Contact gate: phone (912) 681-7296 published on their Places record AND the ATF FFL listings + FB Page message — two working routes → PASS. Facts pulled from their Places record (address, hours, categories, offerings, their own published description) and the ATF FFL dealer listings (legal name Statesboro Gun & Pawn LLC, Suite 300, Type 02 pawnbroker licence). Rating on their Places record is NULL → nothing featured)"},{"at":"2026-12-02T20:46-05:00 → 21:00-05:00","stage":"assets (logo step-3 CREATED — no logo exists in any accessible material: their FB Page is unreachable (facebook-cli profile info 404 on the vanity, 403 on the page id — friends-only connector, standing fleet gap) and their Places record returned no gallery/photos; created lockup = brass pawnbroker three-sphere mark over brass 'STATESBORO' + cream 'GUN & PAWN' on pure black, hand-matted locally per the Logan recipe (smoothstep key + un-premultiply + substance rule), QA composites on white/gunmetal/mid-tone/cream + junction zoom clean; the cream subline is a dark-surface design — the factory's mono variant covers light surfaces (R and S precedent). Hero pair + 11 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; hero render-size measured from the finished files — desktop subject (gun wall + display cases + jewelry case, right side) ≈60% width x ~100% height with clean darker floor space on the left third; mobile subject (rifle wall + jewelry case) ≈95% width x ~85% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copy in lead canva/ — Canva connector finish impossible, recorded)"},{"at":"2026-12-02T21:00-05:00","stage":"JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Barlow / Newsreader)"}],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Gun & Pawn is sheet row 48.","Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Gun & Pawn — legal Statesboro Gun & Pawn LLC — a pawn shop / gun store / jewelry & watches store in Statesboro, GA (Places categories: Pawn Shop, Gun Store, Jewelry & Watches Store). Address 606 S Zetterower Ave, Suite 300, Statesboro, GA 30458 (Places record street address + ATF FFL listings' Suite 300); phone (912) 681-7296 (Places record + FFL listings agree; matches the sheet). Hours from their Places record: Mon–Fri 9:00 AM – 6:00 PM, Sat 9:00 AM – 4:00 PM, Sunday not published. Their own published description: 'Statesboro Pawn is a brick and mortar Federal and State licensed FFL dealer and local business in Statesboro, GA, specializing in firearms and pawn services' — FFL Type 02 (pawnbroker) per the ATF listings. Published offerings (Places record): Firearms, Pawn loans, Jewelry & gold, Electronics & computers, Tools & equipment. Their listing's summary: owner Bobby, a licensed FFL dealer, runs the shop; customers describe knowledgeable, fair, straightforward dealing. Rating on the Places record is NULL and no verbatim review texts are exposed → no rating/reviews featured. NO prices published anywhere → no prices used. Website gate re-checked first-hand: no standalone website exists — the Places Website field is their own Facebook Page URL.","Services are grounded in their own record: firearms (their Gun Store category + their own FFL description), pawn loans (their published offering), gold buying (their published 'Jewelry & gold' offering), jewelry & watches (their published category), electronics & computers (their published offering), tools & equipment (their published offering)."],"colors":{"dark":"#14181D","gold":"#C9A227","primary":"#37424E","source":"No published brand colours are accessible anywhere for this business (FB Page unreachable, no website). Palette chosen for the business and recorded as created: gunmetal slate #37424E (primary — blued steel), near-black gunmetal ground #14181D deepened from it, pawnshop brass #C9A227 as the accent (the created logo's brass lettering and the trade's gold-buying counter)."},"fieldGaps":["logo: step-3 CREATED because none exists in any accessible material — their Facebook Page cannot be read (facebook-cli profile info 404 on the vanity username, 403 on the page id; friends-only connector) and their Places record returned no gallery or photos. Created lockup matched to the trade (brass pawnbroker three-sphere mark + brass STATESBORO / cream GUN & PAWN wordmark) and the mock's gunmetal/brass palette; hand-matted, QA gate passed incl. composites. If their FB Page art carries a real logo, swap it in before send.","email: the business publishes NO email anywhere (Places record, FFL listings, directories) → email null; contact routes are phone + FB Page message only.","sunday hours: their Places record publishes Mon–Sat only → Sunday is carried as a Closed row in all three placements; confirm before send.","prices: the business publishes NO prices anywhere → no prices, loan amounts or 'from' figures appear anywhere on the mock; the booking section is an ask-the-shop form, matching how they take enquiries today (by phone / in person).","rating/reviews: their Places record publishes a NULL rating and exposes no verbatim review texts → rating null, reviews array empty, no reviews section; their listing summary's characterisations (knowledgeable, fair, straightforward) are carried as attributed summary copy in the process section, never as fabricated verbatim reviews.","owner name: 'Bobby' comes from the business's own Places-record summary ('Owner Bobby, a licensed FFL dealer') — used once in the process promises; no surname is published anywhere → none used.","photos: NO real business photos are accessible anywhere (FB Page unreachable; Places record returned no gallery) → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.","facebook: the FB Page URL is confirmed (their Places record links it and it is the sheet's proof link) → social.facebook set. No Instagram business profile exists (the Places record carries only an IG locations page) → social.instagram null.","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Newsreader","body":"Barlow","display":"Archivo Black"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — no published brand typography is accessible for this business (no website; FB Page unreachable), so the pairing is a deliberate trade match: Archivo Black's heavy slab-like caps echo pawnshop/gun-counter signage and the created logo's bold wordmark; Barlow is a sturdy grotesque under it; Newsreader italic accents keep it from reading cold. (b) READABLE — Archivo Black headings + Barlow body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"No published branding typography could be identified — the business has no website and its Facebook Page is not readable through any available route. Recorded honestly as 'no published branding accessible' rather than guessed.","why":"Archivo Black (display) + Barlow (body) + Newsreader (accent). Distinct across the fleet: Archivo Black appears only once before (paired with Inter / Instrument Serif) and Barlow as a body only under Bebas Neue / Oswald — no mock pairs Archivo Black with Barlow."}},"about":"Statesboro Gun & Pawn is a brick-and-mortar pawn shop and gun store on South Zetterower Avenue in Statesboro — in their own words, a 'Federal and State licensed FFL dealer and local business in Statesboro, GA, specializing in firearms and pawn services.' Under one roof: a wall of rifles and shotguns, handguns in the case, gold and jewelry, electronics and tools — plus pawn loans when you need cash and would rather keep what you own. Their listing describes owner Bobby, a licensed FFL dealer, behind the counter, and customers who call the dealing knowledgeable, fair and straightforward.","address":"606 S Zetterower Ave, Suite 300, Statesboro, GA 30458","announcement":{"hours":"Mon–Fri 9 AM – 6 PM · Sat 9 AM – 4 PM · 606 S Zetterower Ave, Statesboro","mobilePill":"S Zetterower Ave, Statesboro","showAddress":true},"booking":{"cardSubtitle":"606 S Zetterower Ave · Statesboro, GA","cardTitle":"Ask the Shop","closedDays":[],"closedNote":null,"extraField":{"label":"What have you got?","placeholder":"A firearm, gold jewelry, tools, electronics…"},"eyebrow":"Pawn · Sell · Ask","footnote":"Prefer to talk it through? Call (912) 681-7296 during shop hours.","notesField":{"label":"Tell us about it","placeholder":"What it is, its condition, and whether you're thinking loan or just want to know what it's worth…"},"slots":null,"submitLabel":"Ask the Shop","text":"Thinking about a pawn loan, or wondering what something's worth? Send it over — or bring it by the counter at 606 S Zetterower Ave and get a straight answer in person."},"businessName":"Statesboro Gun & Pawn","ctaBand":{"bookLabel":"Ask the Shop ↓","callLabel":null,"kicker":"Firearms · Pawn Loans · Gold · Electronics · Tools","title":["Bring It In.","*Walk Out With Cash.*"]},"ctaText":"Ask the Shop","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Newsreader","body":"Barlow","display":"Archivo Black"},"footer":{"about":"Statesboro's pawn shop and gun store on S Zetterower Ave — a licensed FFL dealer for firearms and pawn services, buying gold and loaning cash against what you own, six days a week.","button":{"label":"Ask the Shop","target":"schedule"},"extraLink":null,"kicker":"Firearms · Pawn · Gold & Jewelry","title":"Come see what's in the case."},"gallery":{"eyebrow":"Statesboro Gun & Pawn — The Shop","images":[{"alt":"The storefront at golden hour, window full of merchandise and a pickup out front — concept image","src":"generated/statesboro-gun-pawn-gen-7.jpg"},{"alt":"Crossed lever-action rifles on the dark wood wall above the counter — concept image","src":"generated/statesboro-gun-pawn-gen-9.jpg"},{"alt":"Down the aisle: shelves of merchandise running the length of the shop — concept image","src":"generated/statesboro-gun-pawn-gen-8.jpg"},{"alt":"Pawned items tagged and shelved in the secure back room until their owners return — concept image","src":"generated/statesboro-gun-pawn-gen-10.jpg"},{"alt":"The tool wall: drills, saws, wrenches and a guitar on the pegboard — concept image","src":"generated/statesboro-gun-pawn-gen-6.jpg"},{"alt":"A pawn ticket and pen slid across the worn wooden counter — concept image","src":"generated/statesboro-gun-pawn-gen-11.jpg"}],"text":"Concept images of the shop, shown the way their listing describes it — firearms on the wall, gold in the case, and pawned items tagged and kept safe until their owners come back for them."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/statesboro-gun-pawn-hero.jpg","mobile":"generated/statesboro-gun-pawn-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Firearms · Pawn Loans · Gold & Jewelry","headline":["Guns, Gold &","*Fair Cash Loans.*"],"primaryCta":{"label":"Ask the Shop","target":"schedule"},"scrollCue":"See The Shop","secondaryCta":{"label":"See The Shop","target":"gallery"},"stats":[{"label":"Federal firearms licence — pawnbroker","value":"Type 02"},{"label":"Departments under one roof — firearms, loans, gold, electronics, tools","value":"5"},{"label":"Days a week the shop is open","value":"6"}]},"hours":[{"days":"Monday – Friday","time":"9:00 AM – 6:00 PM"},{"days":"Saturday","time":"9:00 AM – 4:00 PM"},{"days":"Sunday","time":"Closed"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 681-7296 · FB Page message","platform":"Local Prospects sheet row 48 (source: Google)","postDate":null,"sourcePostUrl":"https://www.facebook.com/statesboropawn/"},"logo":{"alt":"Statesboro Gun & Pawn","src":"generated/statesboro-gun-pawn-logo.png","style":"auto","withName":false},"map":{"query":"606 S Zetterower Ave, Statesboro, GA 30458","zoom":15},"model3d":"engagement-ring","model3dTrade":"retail/jewelry — engagement ring (their Jewelry & Watches Store category + published 'Jewelry & gold' offering; the stockpile carries no firearms model)","nav":[{"label":"Home","target":"top"},{"label":"Services","target":"services"},{"label":"The Shop","target":"gallery"},{"label":"How It Works","target":"process"}],"navCta":{"label":"Ask the Shop","target":"schedule"},"phone":"(912) 681-7296","process":{"eyebrow":"How Pawning Works","numbers":[{"label":"Federal firearms licence type — pawnbroker","value":"Type 02"},{"label":"Published departments — firearms, pawn loans, jewelry & gold, electronics, tools","value":"5"},{"label":"Days open each week — Monday through Saturday","value":"6"}],"numbersTitle":"The shop, in short","promises":["Federal and state licensed FFL dealer — in their own words, 'specializing in firearms and pawn services'","Owner Bobby behind the counter — their listing calls him a licensed FFL dealer who knows the items he sells","Dealing their customers describe as fair and straightforward, with fair pricing","Pawned items tagged and stored until you come back for them","Open six days a week — weekdays 9 to 6, Saturdays 9 to 4"],"promisesTitle":"The Statesboro Gun & Pawn standard","steps":[{"body":"Bring what you've got by the shop at 606 S Zetterower Ave — a firearm, gold, tools, electronics — or call (912) 681-7296 first and describe it.","icon":"phone","title":"Bring it to the counter"},{"body":"The shop looks it over and tells you plainly what it can loan against it or what it's worth — the dealing their listing's customers call knowledgeable and straightforward.","icon":"chat","title":"Get a straight answer"},{"body":"Take the cash and a pawn ticket; your item is tagged and stored safely until you come back for it. Rather sell? That's on the table too — it's a pawn shop.","icon":"key","title":"Cash in hand, item kept safe"}],"title":["Short on cash?","*Pawn it, don't sell it.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"text":null,"title":null},"reviewsSource":"Google","sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"In their own words, a 'Federal and State licensed FFL dealer… specializing in firearms.' Rifles and shotguns on the wall, handguns in the case — new and pre-owned, sold the legal way, across the counter.","icon":"shield-check","image":"generated/statesboro-gun-pawn-gen-1.jpg","name":"Firearms","price":null},{"blurb":"Need cash but don't want to part with what you own? Bring it in, take a loan against it, and your item is tagged and stored until you come back for it. That's the pawn side of the shop — it's in the name.","icon":"currency","image":"generated/statesboro-gun-pawn-gen-2.jpg","name":"Pawn Loans","price":null},{"blurb":"Chains, rings, coins — gold is weighed and tested right at the counter and priced on the spot. One of the shop's published offerings, and the oldest trade in the pawn business.","icon":"sparkles","image":"generated/statesboro-gun-pawn-gen-3.jpg","name":"We Buy Gold","price":null},{"blurb":"Gold necklaces, diamond rings and wristwatches in the case — one of the shop's three listed departments. Estate pieces and everyday finds alike, at pawn-shop prices instead of mall prices.","icon":"clock","image":"generated/statesboro-gun-pawn-gen-4.jpg","name":"Jewelry & Watches","price":null},{"blurb":"Laptops, TVs, game consoles and speakers on the shelf — one of the shop's published offerings. Pre-owned and priced to move, and they'll take yours in on pawn or trade.","icon":"bolt","image":"generated/statesboro-gun-pawn-gen-5.jpg","name":"Electronics & Computers","price":null},{"blurb":"Drills, saws, wrenches and the rest of the pegboard wall — tools and equipment are a published offering here, whether you're gearing up for a job or clearing out the garage.","icon":"wrench-screwdriver","image":"generated/statesboro-gun-pawn-gen-6.jpg","name":"Tools & Equipment","price":null}],"servicesSection":{"button":null,"eyebrow":"What We Do","featuredLabel":"Ask the Shop →","text":"Every service below is one Statesboro Gun & Pawn publishes on its own listing — firearms, pawn loans, gold, jewelry, electronics and tools, all under one roof on S Zetterower Ave."},"slug":"statesboro-gun-pawn","social":{"facebook":"https://www.facebook.com/statesboropawn/","instagram":null},"theme":{"dark":"#14181D","primary":"#37424E"},"town":"Statesboro, GA","trade":"Pawn shop · Gun store · Jewelry & watches","vibe":"bold"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:40-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 48)"
+      },
+      {
+        "at": "2026-12-02T20:40-05:00 → 20:46-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: the business has NO standalone website — their Places record (place_id 753952829171663) lists its Website field as their own Facebook Page URL, and searches surface only the FB Page, directory listings and ATF FFL dealer listings; no domain, online store or GunBroker storefront exists → GATE PASSES. Contact gate: phone (912) 681-7296 published on their Places record AND the ATF FFL listings + FB Page message — two working routes → PASS. Facts pulled from their Places record (address, hours, categories, offerings, their own published description) and the ATF FFL dealer listings (legal name Statesboro Gun & Pawn LLC, Suite 300, Type 02 pawnbroker licence). Rating on their Places record is NULL → nothing featured)"
+      },
+      {
+        "at": "2026-12-02T20:46-05:00 → 21:00-05:00",
+        "stage": "assets (logo step-3 CREATED — no logo exists in any accessible material: their FB Page is unreachable (facebook-cli profile info 404 on the vanity, 403 on the page id — friends-only connector, standing fleet gap) and their Places record returned no gallery/photos; created lockup = brass pawnbroker three-sphere mark over brass 'STATESBORO' + cream 'GUN & PAWN' on pure black, hand-matted locally per the Logan recipe (smoothstep key + un-premultiply + substance rule), QA composites on white/gunmetal/mid-tone/cream + junction zoom clean; the cream subline is a dark-surface design — the factory's mono variant covers light surfaces (R and S precedent). Hero pair + 11 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; hero render-size measured from the finished files — desktop subject (gun wall + display cases + jewelry case, right side) ≈60% width x ~100% height with clean darker floor space on the left third; mobile subject (rifle wall + jewelry case) ≈95% width x ~85% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copy in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:00-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Archivo Black / Barlow / Newsreader)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00 → 20:59-05:00",
+        "stage": "publish + live verify PASS (publish commit d580778, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 14 assets staged; mocks:check clean for the slug, no warnings, fleet 122 OK / 0 errors. Local build hit the 280s timeout under shared-clone contention (sibling builds in flight) and was not retried — verification ran in full against the live deploy per fleet precedent. Deploy landed after ~7 min in the fleet queue: report commit d580778, slug live, 0 errors, 0 warnings. Live page HTTP 200, 118,832 bytes, ~1.05s fetch; exact footer label + noindex + real Google Map embed (606 S Zetterower Ave) + tel:+19126817296 (phone x16, address x23) confirmed in LIVE markup; DECLARED FONTS CONFIRMED RENDERING in live markup — Archivo Black x12 / Barlow x20 / Newsreader x8, Anton refs 0; hours in all 3 placements (Mon-Fri row x3, Sat row x3, Sun Closed row x3); 0 Taylor's strings; rating null on their record so nothing featured; all 15 asset URLs 200, total served assets ~1,385 KB, page total ~1.50 MB incl. HTML; engagement-ring points file live (200); 19c053d overflow-x:clip confirmed in the live CSS bundle; LIVE logo.webp composited on gunmetal — clean, spelling exact (white composite: brass clean, cream subline low-contrast by design, template mono variant covers light surfaces). Added to dataset as LP-42 + Mock Outreach Order Space LOCAL PROSPECTS section P42 (numbers taken at write time after re-reading both records; LP-1..LP-41 / P1..P41 already taken; Space ENTRIES syntax-checked — 114 entries, no dup sids, count line updated to 114 = 72 send + 42 local) + prospect checkpoint entry 47 updated)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Gun & Pawn is sheet row 48.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Gun & Pawn — legal Statesboro Gun & Pawn LLC — a pawn shop / gun store / jewelry & watches store in Statesboro, GA (Places categories: Pawn Shop, Gun Store, Jewelry & Watches Store). Address 606 S Zetterower Ave, Suite 300, Statesboro, GA 30458 (Places record street address + ATF FFL listings' Suite 300); phone (912) 681-7296 (Places record + FFL listings agree; matches the sheet). Hours from their Places record: Mon–Fri 9:00 AM – 6:00 PM, Sat 9:00 AM – 4:00 PM, Sunday not published. Their own published description: 'Statesboro Pawn is a brick and mortar Federal and State licensed FFL dealer and local business in Statesboro, GA, specializing in firearms and pawn services' — FFL Type 02 (pawnbroker) per the ATF listings. Published offerings (Places record): Firearms, Pawn loans, Jewelry & gold, Electronics & computers, Tools & equipment. Their listing's summary: owner Bobby, a licensed FFL dealer, runs the shop; customers describe knowledgeable, fair, straightforward dealing. Rating on the Places record is NULL and no verbatim review texts are exposed → no rating/reviews featured. NO prices published anywhere → no prices used. Website gate re-checked first-hand: no standalone website exists — the Places Website field is their own Facebook Page URL.",
+      "Services are grounded in their own record: firearms (their Gun Store category + their own FFL description), pawn loans (their published offering), gold buying (their published 'Jewelry & gold' offering), jewelry & watches (their published category), electronics & computers (their published offering), tools & equipment (their published offering)."
+    ],
+    "colors": {
+      "dark": "#14181D",
+      "gold": "#C9A227",
+      "primary": "#37424E",
+      "source": "No published brand colours are accessible anywhere for this business (FB Page unreachable, no website). Palette chosen for the business and recorded as created: gunmetal slate #37424E (primary — blued steel), near-black gunmetal ground #14181D deepened from it, pawnshop brass #C9A227 as the accent (the created logo's brass lettering and the trade's gold-buying counter)."
+    },
+    "fieldGaps": [
+      "logo: step-3 CREATED because none exists in any accessible material — their Facebook Page cannot be read (facebook-cli profile info 404 on the vanity username, 403 on the page id; friends-only connector) and their Places record returned no gallery or photos. Created lockup matched to the trade (brass pawnbroker three-sphere mark + brass STATESBORO / cream GUN & PAWN wordmark) and the mock's gunmetal/brass palette; hand-matted, QA gate passed incl. composites. If their FB Page art carries a real logo, swap it in before send.",
+      "email: the business publishes NO email anywhere (Places record, FFL listings, directories) → email null; contact routes are phone + FB Page message only.",
+      "sunday hours: their Places record publishes Mon–Sat only → Sunday is carried as a Closed row in all three placements; confirm before send.",
+      "prices: the business publishes NO prices anywhere → no prices, loan amounts or 'from' figures appear anywhere on the mock; the booking section is an ask-the-shop form, matching how they take enquiries today (by phone / in person).",
+      "rating/reviews: their Places record publishes a NULL rating and exposes no verbatim review texts → rating null, reviews array empty, no reviews section; their listing summary's characterisations (knowledgeable, fair, straightforward) are carried as attributed summary copy in the process section, never as fabricated verbatim reviews.",
+      "owner name: 'Bobby' comes from the business's own Places-record summary ('Owner Bobby, a licensed FFL dealer') — used once in the process promises; no surname is published anywhere → none used.",
+      "photos: NO real business photos are accessible anywhere (FB Page unreachable; Places record returned no gallery) → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.",
+      "facebook: the FB Page URL is confirmed (their Places record links it and it is the sheet's proof link) → social.facebook set. No Instagram business profile exists (the Places record carries only an IG locations page) → social.instagram null.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Barlow",
+        "display": "Archivo Black"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — no published brand typography is accessible for this business (no website; FB Page unreachable), so the pairing is a deliberate trade match: Archivo Black's heavy slab-like caps echo pawnshop/gun-counter signage and the created logo's bold wordmark; Barlow is a sturdy grotesque under it; Newsreader italic accents keep it from reading cold. (b) READABLE — Archivo Black headings + Barlow body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No published branding typography could be identified — the business has no website and its Facebook Page is not readable through any available route. Recorded honestly as 'no published branding accessible' rather than guessed.",
+      "why": "Archivo Black (display) + Barlow (body) + Newsreader (accent). Distinct across the fleet: Archivo Black appears only once before (paired with Inter / Instrument Serif) and Barlow as a body only under Bebas Neue / Oswald — no mock pairs Archivo Black with Barlow."
+    }
+  },
+  "about": "Statesboro Gun & Pawn is a brick-and-mortar pawn shop and gun store on South Zetterower Avenue in Statesboro — in their own words, a 'Federal and State licensed FFL dealer and local business in Statesboro, GA, specializing in firearms and pawn services.' Under one roof: a wall of rifles and shotguns, handguns in the case, gold and jewelry, electronics and tools — plus pawn loans when you need cash and would rather keep what you own. Their listing describes owner Bobby, a licensed FFL dealer, behind the counter, and customers who call the dealing knowledgeable, fair and straightforward.",
+  "address": "606 S Zetterower Ave, Suite 300, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 9 AM – 6 PM · Sat 9 AM – 4 PM · 606 S Zetterower Ave, Statesboro",
+    "mobilePill": "S Zetterower Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "606 S Zetterower Ave · Statesboro, GA",
+    "cardTitle": "Ask the Shop",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What have you got?",
+      "placeholder": "A firearm, gold jewelry, tools, electronics…"
+    },
+    "eyebrow": "Pawn · Sell · Ask",
+    "footnote": "Prefer to talk it through? Call (912) 681-7296 during shop hours.",
+    "notesField": {
+      "label": "Tell us about it",
+      "placeholder": "What it is, its condition, and whether you're thinking loan or just want to know what it's worth…"
+    },
+    "slots": null,
+    "submitLabel": "Ask the Shop",
+    "text": "Thinking about a pawn loan, or wondering what something's worth? Send it over — or bring it by the counter at 606 S Zetterower Ave and get a straight answer in person."
+  },
+  "businessName": "Statesboro Gun & Pawn",
+  "ctaBand": {
+    "bookLabel": "Ask the Shop ↓",
+    "callLabel": null,
+    "kicker": "Firearms · Pawn Loans · Gold · Electronics · Tools",
+    "title": [
+      "Bring It In.",
+      "*Walk Out With Cash.*"
+    ]
+  },
+  "ctaText": "Ask the Shop",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Barlow",
+    "display": "Archivo Black"
+  },
+  "footer": {
+    "about": "Statesboro's pawn shop and gun store on S Zetterower Ave — a licensed FFL dealer for firearms and pawn services, buying gold and loaning cash against what you own, six days a week.",
+    "button": {
+      "label": "Ask the Shop",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Firearms · Pawn · Gold & Jewelry",
+    "title": "Come see what's in the case."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Gun & Pawn — The Shop",
+    "images": [
+      {
+        "alt": "The storefront at golden hour, window full of merchandise and a pickup out front — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-7.jpg"
+      },
+      {
+        "alt": "Crossed lever-action rifles on the dark wood wall above the counter — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-9.jpg"
+      },
+      {
+        "alt": "Down the aisle: shelves of merchandise running the length of the shop — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-8.jpg"
+      },
+      {
+        "alt": "Pawned items tagged and shelved in the secure back room until their owners return — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-10.jpg"
+      },
+      {
+        "alt": "The tool wall: drills, saws, wrenches and a guitar on the pegboard — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-6.jpg"
+      },
+      {
+        "alt": "A pawn ticket and pen slid across the worn wooden counter — concept image",
+        "src": "generated/statesboro-gun-pawn-gen-11.jpg"
+      }
+    ],
+    "text": "Concept images of the shop, shown the way their listing describes it — firearms on the wall, gold in the case, and pawned items tagged and kept safe until their owners come back for them."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-gun-pawn-hero.jpg",
+      "mobile": "generated/statesboro-gun-pawn-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Firearms · Pawn Loans · Gold & Jewelry",
+    "headline": [
+      "Guns, Gold &",
+      "*Fair Cash Loans.*"
+    ],
+    "primaryCta": {
+      "label": "Ask the Shop",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Shop",
+    "secondaryCta": {
+      "label": "See The Shop",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Federal firearms licence — pawnbroker",
+        "value": "Type 02"
+      },
+      {
+        "label": "Departments under one roof — firearms, loans, gold, electronics, tools",
+        "value": "5"
+      },
+      {
+        "label": "Days a week the shop is open",
+        "value": "6"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 681-7296 · FB Page message",
+    "platform": "Local Prospects sheet row 48 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.facebook.com/statesboropawn/"
+  },
+  "logo": {
+    "alt": "Statesboro Gun & Pawn",
+    "src": "generated/statesboro-gun-pawn-logo.png",
+    "style": "auto",
+    "withName": false
+  },
+  "map": {
+    "query": "606 S Zetterower Ave, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "engagement-ring",
+  "model3dTrade": "retail/jewelry — engagement ring (their Jewelry & Watches Store category + published 'Jewelry & gold' offering; the stockpile carries no firearms model)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Shop",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Ask the Shop",
+    "target": "schedule"
+  },
+  "phone": "(912) 681-7296",
+  "process": {
+    "eyebrow": "How Pawning Works",
+    "numbers": [
+      {
+        "label": "Federal firearms licence type — pawnbroker",
+        "value": "Type 02"
+      },
+      {
+        "label": "Published departments — firearms, pawn loans, jewelry & gold, electronics, tools",
+        "value": "5"
+      },
+      {
+        "label": "Days open each week — Monday through Saturday",
+        "value": "6"
+      }
+    ],
+    "numbersTitle": "The shop, in short",
+    "promises": [
+      "Federal and state licensed FFL dealer — in their own words, 'specializing in firearms and pawn services'",
+      "Owner Bobby behind the counter — their listing calls him a licensed FFL dealer who knows the items he sells",
+      "Dealing their customers describe as fair and straightforward, with fair pricing",
+      "Pawned items tagged and stored until you come back for them",
+      "Open six days a week — weekdays 9 to 6, Saturdays 9 to 4"
+    ],
+    "promisesTitle": "The Statesboro Gun & Pawn standard",
+    "steps": [
+      {
+        "body": "Bring what you've got by the shop at 606 S Zetterower Ave — a firearm, gold, tools, electronics — or call (912) 681-7296 first and describe it.",
+        "icon": "phone",
+        "title": "Bring it to the counter"
+      },
+      {
+        "body": "The shop looks it over and tells you plainly what it can loan against it or what it's worth — the dealing their listing's customers call knowledgeable and straightforward.",
+        "icon": "chat",
+        "title": "Get a straight answer"
+      },
+      {
+        "body": "Take the cash and a pawn ticket; your item is tagged and stored safely until you come back for it. Rather sell? That's on the table too — it's a pawn shop.",
+        "icon": "key",
+        "title": "Cash in hand, item kept safe"
+      }
+    ],
+    "title": [
+      "Short on cash?",
+      "*Pawn it, don't sell it.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": "Google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "In their own words, a 'Federal and State licensed FFL dealer… specializing in firearms.' Rifles and shotguns on the wall, handguns in the case — new and pre-owned, sold the legal way, across the counter.",
+      "icon": "shield-check",
+      "image": "generated/statesboro-gun-pawn-gen-1.jpg",
+      "name": "Firearms",
+      "price": null
+    },
+    {
+      "blurb": "Need cash but don't want to part with what you own? Bring it in, take a loan against it, and your item is tagged and stored until you come back for it. That's the pawn side of the shop — it's in the name.",
+      "icon": "currency",
+      "image": "generated/statesboro-gun-pawn-gen-2.jpg",
+      "name": "Pawn Loans",
+      "price": null
+    },
+    {
+      "blurb": "Chains, rings, coins — gold is weighed and tested right at the counter and priced on the spot. One of the shop's published offerings, and the oldest trade in the pawn business.",
+      "icon": "sparkles",
+      "image": "generated/statesboro-gun-pawn-gen-3.jpg",
+      "name": "We Buy Gold",
+      "price": null
+    },
+    {
+      "blurb": "Gold necklaces, diamond rings and wristwatches in the case — one of the shop's three listed departments. Estate pieces and everyday finds alike, at pawn-shop prices instead of mall prices.",
+      "icon": "clock",
+      "image": "generated/statesboro-gun-pawn-gen-4.jpg",
+      "name": "Jewelry & Watches",
+      "price": null
+    },
+    {
+      "blurb": "Laptops, TVs, game consoles and speakers on the shelf — one of the shop's published offerings. Pre-owned and priced to move, and they'll take yours in on pawn or trade.",
+      "icon": "bolt",
+      "image": "generated/statesboro-gun-pawn-gen-5.jpg",
+      "name": "Electronics & Computers",
+      "price": null
+    },
+    {
+      "blurb": "Drills, saws, wrenches and the rest of the pegboard wall — tools and equipment are a published offering here, whether you're gearing up for a job or clearing out the garage.",
+      "icon": "wrench-screwdriver",
+      "image": "generated/statesboro-gun-pawn-gen-6.jpg",
+      "name": "Tools & Equipment",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Ask the Shop →",
+    "text": "Every service below is one Statesboro Gun & Pawn publishes on its own listing — firearms, pawn loans, gold, jewelry, electronics and tools, all under one roof on S Zetterower Ave."
+  },
+  "slug": "statesboro-gun-pawn",
+  "social": {
+    "facebook": "https://www.facebook.com/statesboropawn/",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#14181D",
+    "primary": "#37424E"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Pawn shop · Gun store · Jewelry & watches",
+  "vibe": "bold"
+}
