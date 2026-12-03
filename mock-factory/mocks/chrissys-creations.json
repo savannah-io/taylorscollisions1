@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T20:10-05:00",
         "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly)"
+      },
+      {
+        "at": "2026-12-02T20:10-05:00 → 20:2x-05:00",
+        "stage": "publish (factory commit b1db700; production confirmed at commit, slug live, 0 errors, 0 warnings)"
+      },
+      {
+        "at": "2026-12-02T20:2x-05:00",
+        "stage": "live verify PASS (all Dec 1 checklist items first-hand on the live page: footer label, noindex, fonts Playfair/Jost/Newsreader rendering with Anton 0 refs, Statesboro-locality map embed, hours x3, tel link, 15/15 assets 200, live logo re-QA clean) — records: dataset LP-34, Space P34, checkpoint #40, verify.md. Nobody contacted; sending HELD"
       }
     ],
     "fieldGaps": [
