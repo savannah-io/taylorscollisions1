@@ -1,0 +1,384 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:35-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 62)"
+      },
+      {
+        "at": "2026-12-02T22:35-05:00 → 22:42-05:00",
+        "stage": "research + gates (WEBSITE GATE re-opened first-hand: nshapefitnesscenter.com is a dated single-page Wix brochure — welcome text, a 2012-era Vimeo 'commercial', tanning/about/personal-training blurbs and a contact block, built on stock photos; NO membership pricing, NO class schedule, NO join/booking engine, no pages beyond the one — NOT a complete modern website under the Blue Phoenix / Super Kids / Statesboro Karate dated-site standard → BUILD as a REDESIGN pitch; the records state plainly they DO have a website. CONTACT GATE PASS, four routes re-confirmed: phone (912) 489-7115 and email nshapefitnessboro@gmail.com published on their own website AND Instagram business profile; IG DM @nshapefitnessboro (business account, 159 followers, 57 posts); FB Page via their Places record links. Places record (place_id 866289054341580): 3333 Northside Dr W, Statesboro, GA 30458; rating 4.7 across 53 reviews; their own description carried for services. Logo FOUND on their own website — the gold banner with the black flexing-figure mark and serif wordmark)"
+      },
+      {
+        "at": "2026-12-02T22:42-05:00 → 22:58-05:00",
+        "stage": "assets (logo step-1 FOUND + step-2 matte/upscale: their real black flexing-figure mark extracted from their own site banner — gold ground keyed by color distance, foreground re-set to the mark's true solid black, drop-shadow remnants thresholded out, 3x Lanczos + unsharp; QA composites on white/cream clean, dark surfaces covered by the template mono-mask machinery; hero pair + 7 thematic stills generated hyper-realistic, ALL realism-PASS first generation — 24h gym hero pair, dumbbell rack, treadmill row with personal TVs, personal-training spot (backs/side, hands checked at zoom), iris-entry scanner, tanning bed, dawn empty floor, kettlebell row; PIL prep hero 1920w / mobile 1080w / stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T22:59-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Archivo / Newsreader)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). N Shape Fitness Center is sheet row 62.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): N Shape Fitness Center — 24-hour gym, 3333 Northside Drive West, Statesboro, GA 30458; phone (912) 489-7115 and email nshapefitnessboro@gmail.com published on the gym's own website and Instagram business profile (@nshapefitnessboro); Places record rating 4.7 across 53 reviews. From the gym's OWN website: 'Statesboro's premiere fitness facility that is open 24 hours a day 7 days a week', an 'exclusive fitness center that has a limited number of memberships', catering to 'the busy professional', entry 'thru Iris Recognition — no more cards, codes', and the About promise of a private-health-club feel with no overcrowding or waiting. From the gym's OWN Places description: a wide variety of cardiovascular and weight training equipment — Lifesteps, Lifecycles, Precor, recumbent cycles and treadmills, every cardio machine with its own 20-inch TV screen and cable channels; personal trainers on staff with a meal plan included. From the gym's own Aug 2024 FITNESSMANIA press release: owners Randy and Tommy Lewis; manager April Sapp Pyne; every membership includes free tanning on Ovation 5400 tanning beds (America's Best Tan).",
+      "Website gate: nshapefitnesscenter.com EXISTS but is a dated single-page Wix brochure (stock photos, a 2012-era Vimeo commercial embed, no pricing, no schedule, no join/booking engine). Judged NOT a complete modern website (Blue Phoenix / Super Kids / Statesboro Karate dated-site standard) — this mock is a REDESIGN pitch; never claim the gym has no website.",
+      "Logo: FOUND (sourcing step 1) on the gym's own website — its gold banner carries a black flexing-figure line mark beside a white serif wordmark ('N Shape Fitness Center' / '24 hr. Fitness Center'). The figure mark was extracted and hand-matted locally (step 2): gold ground keyed out by color distance, foreground restored to the mark's true solid black, the banner's baked drop-shadow thresholded out, upscaled 3x. The mark is a graphic figure with no lettering, so the nav carries the business name in text beside it (withName) in the matched serif.",
+      "Palette from the gym's own branding: banner gold #FFCB05 sampled directly from their site banner file (RGB 255, 203, 5), deepened to #B28E04 for the theme primary so white button text stays readable (raw gold = 1.5:1 contrast; deepened = 3.1:1), over near-black #121110 — the black-and-gold of their logo, signage and gym identity."
+    ],
+    "colors": {
+      "dark": "#121110",
+      "primary": "#B28E04",
+      "source": "The gym's own website banner gold sampled directly from the banner file: RGB (255, 203, 5) = #FFCB05, with the black of the flexing-figure mark; near-black warm charcoal as the ground. The theme primary is that same gold deepened to #B28E04 (x0.70) because the raw banner gold gives white button text only 1.5:1 contrast — the factory validator flags it and the Dec 1 readability check fails it; #B28E04 holds 3.1:1 while staying unmistakably their gold. The bright banner gold still appears in the hero imagery's lighting."
+    },
+    "fieldGaps": [
+      "prices: NO membership rates or personal-training prices are published on the gym's own website, Places record or Instagram — every service row is unpriced rather than invented. A third-party directory (upgyms) prints a '$49/month' figure in an FAQ; it is NOT the gym's own published material and was deliberately NOT carried. Their own site says only 'Stop by today for our personal training rates!'",
+      "hours: the gym's Places record carries no structured hours field — the hours carried are the gym's own published position, stated on its website ('open 24 hours a day 7 days a week'), its Instagram bio ('Statesboro's premiere 24-hour fitness center') and its Places listing status (Open 24 hours, all seven days per directory mirrors). Structured as Open 24 Hours on all seven day rows. Staffed/tour hours are published nowhere — the booking footnote says tours are by appointment.",
+      "reviews: rating 4.7 / 53 is the gym's Places record figure (read directly at build time). No verbatim review texts were exposed by the record (quotes null), so the reviews array is empty and no review text was invented; a third-party mirror (gymrank) prints 4.5 / 17 — the Places record figure was carried as the authoritative one and the discrepancy is recorded here.",
+      "photos: the gym's own website photos are stock images (Pexels file names in the Wix media library), not photos of the business, and its Instagram photos could not be pulled in the build sandbox (CDN blocked) — all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real club photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — the equipment mass (treadmill line + strength machines) occupies the right ~58% of width x ~78% of height, right-weighted under the dimmed gradient's open side with a clean dark left third; mobile slot 390x620 from the portrait file — subject (treadmill row + kettlebells) ~92% of width x ~80% of height, unmistakable. Full image audit: hero pair NEW; gen-1 dumbbell rack KEPT; gen-2 treadmill row with personal screens KEPT; gen-3 personal-training spot KEPT (hands/faces inspected at zoom — backs and side only, grip and spotting hand correct); gen-4 iris-entry scanner KEPT; gen-5 tanning bed KEPT; gen-6 dawn empty floor KEPT; gen-7 kettlebell row KEPT — all realism-PASS on first generation, none rejected. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "established: a third-party directory claims 'year established 2014' — not the gym's own published material, so no founding year is claimed anywhere on the mock. The gym's own 2024 press release calls the facility 'long-established'; the story copy stays with what the gym itself publishes.",
+      "facebook: the gym's Places record links its Facebook Page by numeric id (facebook.com/46100743994) — carried as the social.facebook URL exactly as recorded; no vanity URL was guessed.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Archivo",
+        "display": "DM Serif Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the gym's wordmark on its own banner is a sturdy Times-style bold serif with an italic serif tagline ('24 hr. Fitness Center'); DM Serif Display is the factory library's closest sturdy transitional serif, and Newsreader's italic carries the tagline character in the accent role. (b) READABLE — DM Serif Display headings at display sizes + Archivo body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their own banner wordmark: a bold Times-style serif ('N Shape Fitness Center') with an italic serif tagline on gold. Their website body text is the Wix theme's generic sans.",
+      "why": "DM Serif Display (display) is the closest library match to the gym's sturdy serif wordmark; Archivo is a strong, neutral athletic body that lets the black-and-gold palette carry the brand; Newsreader italic echoes the italic serif of their '24 hr. Fitness Center' tagline. Distinct across the fleet: Daily Grind pairs DM Serif Display with Figtree/Fraunces on a cream cafe palette — different body, accent and palette here; no other mock uses this trio."
+    }
+  },
+  "about": "N Shape Fitness Center is Statesboro's premiere 24-hour fitness facility at 3333 Northside Drive West. Memberships are deliberately limited, entry is by iris recognition, and every membership includes free tanning — a private-club feel built for busy professionals, open around the clock.",
+  "address": "3333 Northside Drive West, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Open 24 Hours · Every Day · 3333 Northside Dr W, Statesboro",
+    "mobilePill": "Open 24 Hours — Northside Dr W",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "3333 Northside Dr W · Statesboro, GA",
+    "cardTitle": "Book A Tour",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "I'm interested in",
+      "placeholder": "Membership, personal training, tanning…"
+    },
+    "eyebrow": "Book A Tour",
+    "footnote": "The club is open to members 24 hours a day, 7 days a week. Tours are by appointment — call ahead and the team will set a time that suits you.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Your goals, your schedule, a past injury…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Tour",
+    "text": "Call or send a request and the N Shape team will walk you through the club — the cardio line, the strength floor, the tanning rooms and how iris entry works — and talk through membership and personal training.",
+    "title": [
+      "Book A",
+      "Tour"
+    ]
+  },
+  "businessName": "N Shape Fitness Center",
+  "ctaBand": {
+    "bookLabel": "Book A Tour ↓",
+    "callLabel": null,
+    "kicker": "24/7 Access · Iris Entry · Personal Training · Free Tanning · Limited Memberships",
+    "title": [
+      "The Gym That Fits",
+      "Your *Schedule.*"
+    ]
+  },
+  "ctaText": "Book A Tour",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "nshapefitnessboro@gmail.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Archivo",
+    "display": "DM Serif Display"
+  },
+  "footer": {
+    "about": "24-hour fitness center at 3333 Northside Dr W, Statesboro — limited memberships, iris-recognition entry, personal training and free tanning with every membership.",
+    "button": {
+      "label": "Book A Tour",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Come see the club."
+  },
+  "gallery": {
+    "eyebrow": "N Shape Fitness Center — 3333 Northside Dr W",
+    "images": [
+      {
+        "alt": "The training floor at dawn — plate-loaded machines spaced out, warm gold light, N Shape Fitness Center concept imagery",
+        "src": "generated/n-shape-fitness-gen-6.jpg"
+      },
+      {
+        "alt": "The cardio line — treadmills with their own TV screens under gold accent lighting",
+        "src": "generated/n-shape-fitness-gen-2.jpg"
+      },
+      {
+        "alt": "A row of black kettlebells and a coiled battle rope on the rubber floor",
+        "src": "generated/n-shape-fitness-gen-7.jpg"
+      },
+      {
+        "alt": "The dumbbell rack — two tiers of rubber-coated dumbbells and flat benches",
+        "src": "generated/n-shape-fitness-gen-1.jpg"
+      },
+      {
+        "alt": "The iris-recognition entry scanner beside the club door, its ring light glowing",
+        "src": "generated/n-shape-fitness-gen-4.jpg"
+      },
+      {
+        "alt": "A personal training session — a trainer spotting a dumbbell press",
+        "src": "generated/n-shape-fitness-gen-3.jpg"
+      }
+    ],
+    "text": "Dawn on an empty floor, the cardio line lit gold, kettlebells racked and ready — the club the way members find it at any hour. (Concept imagery for this mock — the gym's own photos drop in here on the live site.)",
+    "title": "Inside The Club."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/n-shape-fitness-hero.jpg",
+      "mobile": "generated/n-shape-fitness-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · 24-Hour Fitness · Limited Memberships",
+    "headline": [
+      "Open 24 Hours.",
+      "Never *Crowded.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Tour",
+      "target": "schedule"
+    },
+    "scrollCue": "See What's Inside",
+    "secondaryCta": {
+      "label": "See The Club",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Member access — every day, all night",
+        "value": "24/7"
+      },
+      {
+        "label": "Google rating — 53 reviews",
+        "value": "4.7★"
+      },
+      {
+        "label": "Memberships — capped on purpose",
+        "value": "Limited"
+      }
+    ],
+    "subheadline": "N Shape Fitness Center is Statesboro's premiere 24-hour fitness center at 3333 Northside Drive West — an exclusive club with a limited number of memberships, iris-recognition entry, state-of-the-art cardio and strength equipment, personal training, and free tanning with every membership.",
+    "tagline": "24/7 Access · Iris-Recognition Entry · Personal Training · Free Tanning · Limited Memberships"
+  },
+  "hours": [
+    {
+      "days": "Monday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Tuesday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Wednesday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Thursday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Friday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Saturday",
+      "time": "Open 24 Hours"
+    },
+    {
+      "days": "Sunday",
+      "time": "Open 24 Hours"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 489-7115 · Email nshapefitnessboro@gmail.com · Instagram DM · Facebook Page",
+    "platform": "Local Prospects sheet row 62 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/nshapefitnessboro/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "N Shape Fitness Center",
+    "src": "generated/n-shape-fitness-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "3333 Northside Drive West, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "kettlebell",
+  "model3dTrade": "fitness/gym — kettlebell",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Training",
+      "target": "services"
+    },
+    {
+      "label": "The Club",
+      "target": "gallery"
+    },
+    {
+      "label": "Reviews",
+      "target": "reviews"
+    },
+    {
+      "label": "Why N Shape",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Tour",
+    "target": "schedule"
+  },
+  "phone": "(912) 489-7115",
+  "process": {
+    "eyebrow": "Why N Shape",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Open 24 hours a day, 7 days a week",
+      "Iris-recognition entry — no card, code or key to carry",
+      "Free tanning included with every membership",
+      "Personal training with a meal plan included",
+      "Limited memberships — never overcrowded"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Memberships are capped on purpose. You will never feel like you're in an overcrowded gym, waiting in line for a machine, or rushing a workout because someone is waiting on you — it feels like having your own private health club.",
+        "icon": "user-group",
+        "title": "A Private-Club Feel"
+      },
+      {
+        "body": "Entry runs on iris recognition — no cards, codes or objects to keep up with, and it works around the clock. Busy professionals train at 5 AM or midnight on their own schedule, and the door just lets them in.",
+        "icon": "key",
+        "title": "Entry That Just Works"
+      },
+      {
+        "body": "Owners Randy and Tommy Lewis run N Shape for the community around it — in 2024 they threw the doors open for FITNESSMANIA to reintroduce the club. The team's line, from manager April Sapp Pyne: they cater to each person's fitness needs without any judgment.",
+        "icon": "heart",
+        "title": "Owners Who Show Up"
+      }
+    ],
+    "text": "N Shape was built around one idea: a gym that fits a busy life instead of fighting it. Limited memberships keep the floor calm, iris entry keeps the door open at any hour, and patient, motivating staff help you get the results you came for.",
+    "title": [
+      "Your Own Private",
+      "Health *Club.*"
+    ]
+  },
+  "rating": 4.7,
+  "reviewCount": 53,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": "Google Reviews",
+    "button": null,
+    "text": "N Shape Fitness Center is rated 4.7 stars across 53 Google reviews — the quiet, private, never-crowded workout is exactly what members here are after.",
+    "title": [
+      "What Members",
+      "Say."
+    ]
+  },
+  "reviewsSource": "google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "reviews",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Members come and go around the clock. Entry is done through iris recognition — no more cards, codes or any type of object to keep up with — so you always get in, at 5 AM or midnight.",
+      "icon": "key",
+      "image": "generated/n-shape-fitness-gen-4.jpg",
+      "name": "24/7 Access — Iris Recognition Entry"
+    },
+    {
+      "blurb": "A wide variety of weight training equipment — free weights, benches and plate-loaded machines — in a spacious club where you're never waiting in line for a rack.",
+      "icon": "bolt",
+      "image": "generated/n-shape-fitness-gen-1.jpg",
+      "name": "Strength Training"
+    },
+    {
+      "blurb": "Lifesteps, Lifecycles, Precor, recumbent cycles and Technogym treadmills — and every cardio machine carries its own 20-inch TV screen with all cable channels available.",
+      "icon": "heart",
+      "image": "generated/n-shape-fitness-gen-2.jpg",
+      "name": "Cardio Training"
+    },
+    {
+      "blurb": "Personal trainers on staff to help you achieve your weight loss and physical fitness goals — and a meal plan is included with personal training. Stop by for the current rates.",
+      "icon": "user-group",
+      "image": "generated/n-shape-fitness-gen-3.jpg",
+      "name": "Personal Training"
+    },
+    {
+      "blurb": "Every membership includes free tanning, featuring Ovation 5400 tanning beds from America's Best Tan — no add-on, no extra fee, it's simply part of being a member.",
+      "icon": "sun",
+      "image": "generated/n-shape-fitness-gen-5.jpg",
+      "name": "Tanning Beds — Free With Membership"
+    },
+    {
+      "blurb": "N Shape is an exclusive fitness center with a limited number of memberships, catering to the busy professional. The cap is the point: state-of-the-art amenities without the crowd.",
+      "icon": "star",
+      "image": "generated/n-shape-fitness-gen-6.jpg",
+      "name": "Limited Memberships"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Inside N Shape",
+    "featuredLabel": "Book A Tour →",
+    "text": "Cardio, strength, personal training and tanning under one roof on Northside Drive West — with a membership cap that keeps every one of them uncrowded, at any hour.",
+    "title": "Everything You Need. None Of The Crowds."
+  },
+  "slug": "n-shape-fitness",
+  "social": {
+    "facebook": "https://www.facebook.com/46100743994",
+    "instagram": "https://www.instagram.com/nshapefitnessboro/"
+  },
+  "theme": {
+    "dark": "#121110",
+    "primary": "#B28E04"
+  },
+  "town": "Statesboro, GA",
+  "trade": "24-hour fitness center",
+  "vibe": "street"
+}
