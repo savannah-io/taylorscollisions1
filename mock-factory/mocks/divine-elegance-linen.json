@@ -1,1 +1,352 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T22:56-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 67, worklist #66)"},{"at":"2026-12-02T22:56-05:00 → 23:05-05:00","stage":"research + gates (website gate RE-CHECKED first-hand at build time: the business's own IG profile @linenscakes carries website = its YouTube channel only; its Places record (place_id 2244666945698691, 'Divine Elegance Desserts and More') links only FB Page / IG / TripAdvisor — no website field; two web searches for a business website or storefront surfaced only press profiles (Discovering Bulloch, Voyage Savannah) — no domain, no Shopify/Square storefront exists → GATE PASSES, no website. Contact gate: phone (912) 687-9378 on their Places record AND email DivineElegance19@yahoo.com published in her own Voyage Savannah contact info + IG DM @linenscakes + FB Page — four working routes. TRADE VERIFIED from her own IG bio: 'Full Catering Company that specializes in Charcuterie, MockTail, and Divine Dessert Experiences. Located in Statesboro, Ga.' — the sheet's 'wedding & event venues' is wrong: she is a caterer, not a venue. Facts from her own materials: address 8330 Black Creek Church Rd, Brooklet, GA 30415 + hours Tue–Sat 9 AM–5 PM from her Places record; offerings (charcuterie cones, signature mocktails, strawberry cheesecake, dessert shooter cups, banana pudding cups) from her Places record; story (grandmother Janie Key's table, Linen's Cakes & Catering → Divine Elegance, team of 14 'Divine Diamonds') from the Discovering Bulloch profile of the business; IG 85,503 followers. Places rating is null → no rating featured)"},{"at":"2026-12-02T23:05-05:00 → 23:25-05:00","stage":"assets (logo step-2 EXACT RECREATION of her real script branding — her brand lettering is the burgundy calligraphic script on her own 'Divine Charcuterie' product labels/graphics; no standalone logo file exists anywhere (IG profile pic is a personal photo, barred), so the 'Divine Elegance / BY LISA LINEN' wordmark was regenerated in that exact script style from her label as reference, spelling verified letter-by-letter, hand-matted locally per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 cut), QA composites on white/navy/mid/cream + junction zoom clean. Hero pair + 5 thematic stills generated hyper-realistic, ALL realism-inspected — photoreal, no faces, no text/logos, PASS on first generation. 5 of her real work photos ship (grand charcuterie spread, labelled charcuterie cups, pink cones, red grazing table, table close-up); 3 posts rejected (personal gym selfie, guests' faces in focus, staff portrait with text overlay). PIL prep: hero 1920w q80, stills 1400w q84, photos ≤1400w q84. Canva finish could not run via the connector (standing fleet gap) — assets finished locally per the Logan recipe, recorded not skipped)"},{"at":"2026-12-02T23:25-05:00","stage":"JSON written (rich Eclipse schema; top-level fonts field set explicitly)"}],"fieldGaps":["founded year: the Discovering Bulloch profile says the business began in 2005 as Linen's Cakes and Catering and evolved into Divine Elegance by 2015; her older Voyage Savannah interview says she decided to start Linen's Cakes in 2009 and incorporated the Divine Elegance concept in 2017. The mock carries the local paper's 2005 founding (the fuller, more recent profile) — confirm the year with Lisa before any send.","hours: Monday and Sunday hours are published nowhere (her Places record lists Tue–Sat 9 AM–5 PM only) — the mock carries honest 'Call ahead — (912) 687-9378' rows for Mon/Sun rather than invented times or a claimed closure. A caterer books events by consultation on any day; confirm the real office hours before send.","prices: no prices are published anywhere for any service → all six services are presented WITHOUT prices. Swap in her real menu/packages before any send.","rating/reviews: her Places record carries a null rating → rating null, reviews section omitted, nothing invented (press praise is paraphrased nowhere as a review).","address/town: her Places record publishes the street address 8330 Black Creek Church Rd, Brooklet, GA 30415 while her own IG bio says 'Located in Statesboro, Ga' — the mock carries the published street address for the map/visit block and Statesboro, GA as the town (her own stated base, ~10 minutes away in the same county). Confirm which address she wants public before send.","logo: step-2 EXACT RECREATION of her real script branding (burgundy calligraphic script, as on her own 'Divine Charcuterie' labels and feed graphics) — no standalone logo file exists; her IG profile picture is a personal photo and is barred as an asset. Recorded per the Dec 1, 2026 logo amendment.","hero render-size check (composition-measured from the finished files): desktop hero 1920×1080 — subject (cascading charcuterie + dessert grazing table, right side) ≈62% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark space on the left third; mobile hero 1280×1706 — subject (tiered gold dessert tower) ≈88% of width × ~97% of height, unmistakable. Both PASS the Dec 1 render-size rule.","photos: 5 of the business's real Instagram work photos ship (their own charcuterie work); 3 posts were rejected (a personal selfie, a photo with guests' faces in focus, a staff portrait with a text overlay) per the personal-photo rule. Generated imagery is disclosed as concept imagery in the gallery alt text where used."],"fonts":{"chosen":{"accent":"Great Vibes","body":"Figtree","display":"Playfair Display"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — her real branding is a flowing burgundy calligraphic script (her own product labels and feed graphics) over elegant serif capitals; Playfair Display's high-contrast editorial serif matches that luxury register for headings, Figtree keeps body text clean and warm, and the Great Vibes accent echoes her script hand in the highlighted headline words only — script never appears in page body text. (b) READABLE — Playfair Display and Figtree are clean, highly legible faces at every size. DISTINCTNESS: the Playfair Display / Figtree / Great Vibes trio is used by no other fleet mock (Heavenly Boutique is Bodoni Moda / Jost / Great Vibes — different display + body; Chrissy's Creations is Playfair Display / Jost / Newsreader — different body + accent)."}},"about":"Divine Elegance by Lisa Linen is a full-service luxury catering company based in Statesboro, Georgia. What began as Linen's Cakes and Catering is today a team of 14 — Lisa's Divine Diamonds — serving weddings, corporate events and celebrations with charcuterie experiences, signature mocktails, gourmet desserts and fruit designs. Every detail is intentional, and every event is treated like an important moment in somebody's life.","address":"8330 Black Creek Church Rd, Brooklet, GA 30415","announcement":{"hours":"Tue–Sat 9 AM – 5 PM · Events Booked By Consultation","mobilePill":"Statesboro, GA","showAddress":true},"booking":{"cardSubtitle":"8330 Black Creek Church Rd, Brooklet · (912) 687-9378","cardTitle":"Plan Your Event","closedDays":[],"closedNote":null,"extraField":{"label":"What are you celebrating?","placeholder":"A wedding, a corporate lunch, a graduation…"},"eyebrow":"Plan Your Event","footnote":"Events book by consultation — call (912) 687-9378 or send a request, and Lisa's team will walk you through menus and dates.","notesField":{"label":"Tell us about your event","placeholder":"The date, guest count, the experience you're dreaming of…"},"slots":null,"submitLabel":"Request Your Date","text":"Call, email or send a request — tell us the occasion and the date, and we'll take it from there.","title":["Plan Your","Event"]},"businessName":"Divine Elegance by Lisa Linen","ctaBand":{"bookLabel":"Plan Your Event ↓","callLabel":null,"kicker":"Weddings · Corporate Events · Graduations · Celebrations Of Every Kind","title":["Your Event,","*Divinely Elegant.*"]},"ctaText":"Plan Your Event","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"DivineElegance19@yahoo.com","fonts":{"accent":"Great Vibes","body":"Figtree","display":"Playfair Display"},"footer":{"about":"Divine Elegance by Lisa Linen is a Statesboro, GA full-service catering company — charcuterie, signature mocktails and divine dessert experiences, Tuesday to Saturday.","button":{"label":"Plan Your Event","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Let's set your table."},"gallery":{"eyebrow":"Divine Elegance — From Our Tables","images":[{"alt":"A Divine Elegance charcuterie grazing spread — cured meats, cheeses, grapes and berries on gold serveware — the business's own photo","src":"generated/divine-elegance-linen-photo-1.jpg"},{"alt":"Divine Charcuterie cups with the business's own labels on a gold tray — the business's own photo","src":"generated/divine-elegance-linen-photo-2.jpg"},{"alt":"Pink Divine charcuterie cones with gold-dusted treats — the business's own photo","src":"generated/divine-elegance-linen-photo-3.jpg"},{"alt":"A Divine Charcuterie Experience table in red and gold — the business's own photo","src":"generated/divine-elegance-linen-photo-4.jpg"},{"alt":"A Divine Charcuterie Experience table close-up with roses and greenery — the business's own photo","src":"generated/divine-elegance-linen-photo-5.jpg"},{"alt":"A divine dessert bar with shooter cups, banana pudding cups and chocolate strawberries — Divine Elegance concept imagery","src":"generated/divine-elegance-linen-gen-1.jpg"}]},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/divine-elegance-linen-hero.jpg","mobile":"generated/divine-elegance-linen-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Full-Service Catering · Charcuterie, Mocktails & Divine Desserts","headline":["Luxury Catering,","*Divinely Done.*"],"primaryCta":{"label":"Plan Your Event","target":"schedule"},"scrollCue":"See The Table","secondaryCta":{"label":"See The Experiences","target":"services"},"stats":[{"label":"Founded in Statesboro as Linen's Cakes & Catering","value":"2005"},{"label":"Divine Diamonds on Lisa's catering team","value":"14"},{"label":"Followers following the table on Instagram","value":"85K+"}],"subheadline":"Divine Elegance by Lisa Linen is Statesboro's full-service catering company — charcuterie experiences, signature mocktail bars and divine dessert tables for weddings, corporate events and celebrations of every kind. One call starts it: (912) 687-9378."},"hours":[{"days":"Tuesday – Saturday","time":"9:00 AM – 5:00 PM"},{"days":"Monday","time":"Call ahead — (912) 687-9378"},{"days":"Sunday","time":"Call ahead — (912) 687-9378"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 687-9378 · Email DivineElegance19@yahoo.com · IG DM @linenscakes · FB Page","platform":"Local Prospects sheet row 67 (source: Instagram)","postDate":null,"sourcePostUrl":"https://www.instagram.com/linenscakes/"},"logo":{"alt":"Divine Elegance by Lisa Linen","src":"generated/divine-elegance-linen-logo.png","withName":false},"map":{"query":"8330 Black Creek Church Rd, Brooklet, GA 30415","zoom":14},"model3d":"food-cloche","model3dTrade":"food/restaurant — general, catering (food cloche)","nav":[{"label":"Home","target":"top"},{"label":"Experiences","target":"services"},{"label":"Gallery","target":"gallery"},{"label":"Our Story","target":"process"}],"navCta":{"label":"Plan Your Event","target":"schedule"},"phone":"(912) 687-9378","process":{"eyebrow":"The Divine Elegance Story","numbers":[],"numbersTitle":null,"promises":["Full-service — food, desserts & drinks for all occasions","A team of 14 — Lisa's Divine Diamonds","Weddings, corporate & community celebrations","One call starts it — (912) 687-9378"],"promisesTitle":"What you can expect","steps":[{"body":"It started at a family table in Statesboro, where Lisa's grandmother Janie Key turned her kitchen into a classroom — full-course meals, and the lesson that serving is an expression of love.","icon":"heart","title":"Her Grandmother's Table"},{"body":"Lisa builds the business as Linen's Cakes and Catering — an event catering company providing food, desserts and drinks for all occasions.","icon":"cake","title":"Linen's Cakes & Catering"},{"body":"The company grows into Divine Elegance — 'Divine' for God's presence and direction, 'Elegance' for the elevated beauty brought to every experience. Its first paid event: a high school graduation celebration.","icon":"sparkles","title":"Divine Elegance Is Born"},{"body":"Today a team of 14 Divine Diamonds carries the standard — entrusted with weddings, corporate events for executives, gospel artists' celebrations and Bulloch County's own tables.","icon":"user-group","title":"The Divine Diamonds"}]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":null,"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"Weddings, corporate events and celebrations from intimate gatherings to hundreds of guests — full-course menus planned, prepared and served by Lisa and her team of 14 Divine Diamonds.","icon":"sparkles","image":"generated/divine-elegance-linen-gen-5.jpg","name":"Full-Service Event Catering","price":null},{"blurb":"The signature. Boards, grazing tables, cones and cups — savory meats and cheeses, fresh fruit and gourmet accompaniments, every detail curated for your guests.","icon":"heart","image":"generated/divine-elegance-linen-photo-1.jpg","name":"Divine Charcuterie Experiences","price":null},{"blurb":"Dessert bars and tables built like artwork — dessert shooter cups, strawberry cheesecake, banana pudding cups, sweet potato cake and DivineMade peanut brittle.","icon":"cake","image":"generated/divine-elegance-linen-gen-1.jpg","name":"Divine Dessert Experiences","price":null},{"blurb":"Signature mocktails poured with all the ceremony of a fine bar — crafted, garnished and alcohol-free, the Divine Elegance way.","icon":"star","image":"generated/divine-elegance-linen-gen-2.jpg","name":"Signature Mocktail Bars","price":null},{"blurb":"Corporate-style catering that specialises in brunch and lunch — for offices, executives and working celebrations across the Statesboro area.","icon":"sun","image":"generated/divine-elegance-linen-gen-3.jpg","name":"Corporate Brunches & Lunches","price":null},{"blurb":"Where it all began. Custom cakes and carved fruit designs, and dessert styling for weddings, anniversaries, birthdays and every celebration in between.","icon":"gift","image":"generated/divine-elegance-linen-gen-4.jpg","name":"Custom Cakes & Fruit Designs","price":null}],"servicesSection":{"button":null,"eyebrow":"The Experiences","featuredLabel":"Plan Your Event →","text":"Everything below is a Divine Elegance experience — charcuterie, desserts, mocktails and full-service catering for your occasion. Tell us the date and the dream, and we'll design the table.","title":"A Table They'll Talk About Long After."},"slug":"divine-elegance-linen","social":{"facebook":"https://www.facebook.com/556709534802803","instagram":"https://www.instagram.com/linenscakes"},"theme":{"dark":"#180A0E","primary":"#7A1E2E"},"town":"Statesboro, GA","trade":"Full-service luxury catering — charcuterie, mocktails & dessert experiences","vibe":"luxury"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:56-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 67, worklist #66)"
+      },
+      {
+        "at": "2026-12-02T22:56-05:00 → 23:05-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: the business's own IG profile @linenscakes carries website = its YouTube channel only; its Places record (place_id 2244666945698691, 'Divine Elegance Desserts and More') links only FB Page / IG / TripAdvisor — no website field; two web searches for a business website or storefront surfaced only press profiles (Discovering Bulloch, Voyage Savannah) — no domain, no Shopify/Square storefront exists → GATE PASSES, no website. Contact gate: phone (912) 687-9378 on their Places record AND email DivineElegance19@yahoo.com published in her own Voyage Savannah contact info + IG DM @linenscakes + FB Page — four working routes. TRADE VERIFIED from her own IG bio: 'Full Catering Company that specializes in Charcuterie, MockTail, and Divine Dessert Experiences. Located in Statesboro, Ga.' — the sheet's 'wedding & event venues' is wrong: she is a caterer, not a venue. Facts from her own materials: address 8330 Black Creek Church Rd, Brooklet, GA 30415 + hours Tue–Sat 9 AM–5 PM from her Places record; offerings (charcuterie cones, signature mocktails, strawberry cheesecake, dessert shooter cups, banana pudding cups) from her Places record; story (grandmother Janie Key's table, Linen's Cakes & Catering → Divine Elegance, team of 14 'Divine Diamonds') from the Discovering Bulloch profile of the business; IG 85,503 followers. Places rating is null → no rating featured)"
+      },
+      {
+        "at": "2026-12-02T23:05-05:00 → 23:25-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION of her real script branding — her brand lettering is the burgundy calligraphic script on her own 'Divine Charcuterie' product labels/graphics; no standalone logo file exists anywhere (IG profile pic is a personal photo, barred), so the 'Divine Elegance / BY LISA LINEN' wordmark was regenerated in that exact script style from her label as reference, spelling verified letter-by-letter, hand-matted locally per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 cut), QA composites on white/navy/mid/cream + junction zoom clean. Hero pair + 5 thematic stills generated hyper-realistic, ALL realism-inspected — photoreal, no faces, no text/logos, PASS on first generation. 5 of her real work photos ship (grand charcuterie spread, labelled charcuterie cups, pink cones, red grazing table, table close-up); 3 posts rejected (personal gym selfie, guests' faces in focus, staff portrait with text overlay). PIL prep: hero 1920w q80, stills 1400w q84, photos ≤1400w q84. Canva finish could not run via the connector (standing fleet gap) — assets finished locally per the Logan recipe, recorded not skipped)"
+      },
+      {
+        "at": "2026-12-02T23:25-05:00",
+        "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly)"
+      },
+      {
+        "step": "publish",
+        "note": "Committed as ab79c95 (14 files) and pushed; production _report.json reached ab79c95 — slug live, 0 errors, 0 warnings, fleet 168 live.",
+        "at": "2026-12-02"
+      },
+      {
+        "step": "verify",
+        "note": "LIVE VERIFIED first-hand: HTTP 200 (HTML 119,669 B, 0.68s); footer label exact; noindex; real map embed; tel:+19126879378; hours in all 3 placements; 0 Taylor strings; all 15 asset URLs 200 (points file 360,016 B); fonts CONFIRMED in live markup — Playfair Display x12, Figtree x12, Great Vibes x8, Anton 0 refs; live logo.webp re-composited clean on cream + navy; overflow-x:clip in the live CSS bundle. Dataset LP-60, Space P60 (sid p60-divine-elegance-linen). Nobody contacted; sending HELD.",
+        "at": "2026-12-02"
+      }
+    ],
+    "fieldGaps": [
+      "founded year: the Discovering Bulloch profile says the business began in 2005 as Linen's Cakes and Catering and evolved into Divine Elegance by 2015; her older Voyage Savannah interview says she decided to start Linen's Cakes in 2009 and incorporated the Divine Elegance concept in 2017. The mock carries the local paper's 2005 founding (the fuller, more recent profile) — confirm the year with Lisa before any send.",
+      "hours: Monday and Sunday hours are published nowhere (her Places record lists Tue–Sat 9 AM–5 PM only) — the mock carries honest 'Call ahead — (912) 687-9378' rows for Mon/Sun rather than invented times or a claimed closure. A caterer books events by consultation on any day; confirm the real office hours before send.",
+      "prices: no prices are published anywhere for any service → all six services are presented WITHOUT prices. Swap in her real menu/packages before any send.",
+      "rating/reviews: her Places record carries a null rating → rating null, reviews section omitted, nothing invented (press praise is paraphrased nowhere as a review).",
+      "address/town: her Places record publishes the street address 8330 Black Creek Church Rd, Brooklet, GA 30415 while her own IG bio says 'Located in Statesboro, Ga' — the mock carries the published street address for the map/visit block and Statesboro, GA as the town (her own stated base, ~10 minutes away in the same county). Confirm which address she wants public before send.",
+      "logo: step-2 EXACT RECREATION of her real script branding (burgundy calligraphic script, as on her own 'Divine Charcuterie' labels and feed graphics) — no standalone logo file exists; her IG profile picture is a personal photo and is barred as an asset. Recorded per the Dec 1, 2026 logo amendment.",
+      "hero render-size check (composition-measured from the finished files): desktop hero 1920×1080 — subject (cascading charcuterie + dessert grazing table, right side) ≈62% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark space on the left third; mobile hero 1280×1706 — subject (tiered gold dessert tower) ≈88% of width × ~97% of height, unmistakable. Both PASS the Dec 1 render-size rule.",
+      "photos: 5 of the business's real Instagram work photos ship (their own charcuterie work); 3 posts were rejected (a personal selfie, a photo with guests' faces in focus, a staff portrait with a text overlay) per the personal-photo rule. Generated imagery is disclosed as concept imagery in the gallery alt text where used."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Great Vibes",
+        "body": "Figtree",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — her real branding is a flowing burgundy calligraphic script (her own product labels and feed graphics) over elegant serif capitals; Playfair Display's high-contrast editorial serif matches that luxury register for headings, Figtree keeps body text clean and warm, and the Great Vibes accent echoes her script hand in the highlighted headline words only — script never appears in page body text. (b) READABLE — Playfair Display and Figtree are clean, highly legible faces at every size. DISTINCTNESS: the Playfair Display / Figtree / Great Vibes trio is used by no other fleet mock (Heavenly Boutique is Bodoni Moda / Jost / Great Vibes — different display + body; Chrissy's Creations is Playfair Display / Jost / Newsreader — different body + accent)."
+    }
+  },
+  "about": "Divine Elegance by Lisa Linen is a full-service luxury catering company based in Statesboro, Georgia. What began as Linen's Cakes and Catering is today a team of 14 — Lisa's Divine Diamonds — serving weddings, corporate events and celebrations with charcuterie experiences, signature mocktails, gourmet desserts and fruit designs. Every detail is intentional, and every event is treated like an important moment in somebody's life.",
+  "address": "8330 Black Creek Church Rd, Brooklet, GA 30415",
+  "announcement": {
+    "hours": "Tue–Sat 9 AM – 5 PM · Events Booked By Consultation",
+    "mobilePill": "Statesboro, GA",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "8330 Black Creek Church Rd, Brooklet · (912) 687-9378",
+    "cardTitle": "Plan Your Event",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you celebrating?",
+      "placeholder": "A wedding, a corporate lunch, a graduation…"
+    },
+    "eyebrow": "Plan Your Event",
+    "footnote": "Events book by consultation — call (912) 687-9378 or send a request, and Lisa's team will walk you through menus and dates.",
+    "notesField": {
+      "label": "Tell us about your event",
+      "placeholder": "The date, guest count, the experience you're dreaming of…"
+    },
+    "slots": null,
+    "submitLabel": "Request Your Date",
+    "text": "Call, email or send a request — tell us the occasion and the date, and we'll take it from there.",
+    "title": [
+      "Plan Your",
+      "Event"
+    ]
+  },
+  "businessName": "Divine Elegance by Lisa Linen",
+  "ctaBand": {
+    "bookLabel": "Plan Your Event ↓",
+    "callLabel": null,
+    "kicker": "Weddings · Corporate Events · Graduations · Celebrations Of Every Kind",
+    "title": [
+      "Your Event,",
+      "*Divinely Elegant.*"
+    ]
+  },
+  "ctaText": "Plan Your Event",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "DivineElegance19@yahoo.com",
+  "fonts": {
+    "accent": "Great Vibes",
+    "body": "Figtree",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Divine Elegance by Lisa Linen is a Statesboro, GA full-service catering company — charcuterie, signature mocktails and divine dessert experiences, Tuesday to Saturday.",
+    "button": {
+      "label": "Plan Your Event",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's set your table."
+  },
+  "gallery": {
+    "eyebrow": "Divine Elegance — From Our Tables",
+    "images": [
+      {
+        "alt": "A Divine Elegance charcuterie grazing spread — cured meats, cheeses, grapes and berries on gold serveware — the business's own photo",
+        "src": "generated/divine-elegance-linen-photo-1.jpg"
+      },
+      {
+        "alt": "Divine Charcuterie cups with the business's own labels on a gold tray — the business's own photo",
+        "src": "generated/divine-elegance-linen-photo-2.jpg"
+      },
+      {
+        "alt": "Pink Divine charcuterie cones with gold-dusted treats — the business's own photo",
+        "src": "generated/divine-elegance-linen-photo-3.jpg"
+      },
+      {
+        "alt": "A Divine Charcuterie Experience table in red and gold — the business's own photo",
+        "src": "generated/divine-elegance-linen-photo-4.jpg"
+      },
+      {
+        "alt": "A Divine Charcuterie Experience table close-up with roses and greenery — the business's own photo",
+        "src": "generated/divine-elegance-linen-photo-5.jpg"
+      },
+      {
+        "alt": "A divine dessert bar with shooter cups, banana pudding cups and chocolate strawberries — Divine Elegance concept imagery",
+        "src": "generated/divine-elegance-linen-gen-1.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/divine-elegance-linen-hero.jpg",
+      "mobile": "generated/divine-elegance-linen-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Full-Service Catering · Charcuterie, Mocktails & Divine Desserts",
+    "headline": [
+      "Luxury Catering,",
+      "*Divinely Done.*"
+    ],
+    "primaryCta": {
+      "label": "Plan Your Event",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Table",
+    "secondaryCta": {
+      "label": "See The Experiences",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Founded in Statesboro as Linen's Cakes & Catering",
+        "value": "2005"
+      },
+      {
+        "label": "Divine Diamonds on Lisa's catering team",
+        "value": "14"
+      },
+      {
+        "label": "Followers following the table on Instagram",
+        "value": "85K+"
+      }
+    ],
+    "subheadline": "Divine Elegance by Lisa Linen is Statesboro's full-service catering company — charcuterie experiences, signature mocktail bars and divine dessert tables for weddings, corporate events and celebrations of every kind. One call starts it: (912) 687-9378."
+  },
+  "hours": [
+    {
+      "days": "Tuesday – Saturday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Monday",
+      "time": "Call ahead — (912) 687-9378"
+    },
+    {
+      "days": "Sunday",
+      "time": "Call ahead — (912) 687-9378"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 687-9378 · Email DivineElegance19@yahoo.com · IG DM @linenscakes · FB Page",
+    "platform": "Local Prospects sheet row 67 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/linenscakes/"
+  },
+  "logo": {
+    "alt": "Divine Elegance by Lisa Linen",
+    "src": "generated/divine-elegance-linen-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "8330 Black Creek Church Rd, Brooklet, GA 30415",
+    "zoom": 14
+  },
+  "model3d": "food-cloche",
+  "model3dTrade": "food/restaurant — general, catering (food cloche)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Experiences",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Event",
+    "target": "schedule"
+  },
+  "phone": "(912) 687-9378",
+  "process": {
+    "eyebrow": "The Divine Elegance Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Full-service — food, desserts & drinks for all occasions",
+      "A team of 14 — Lisa's Divine Diamonds",
+      "Weddings, corporate & community celebrations",
+      "One call starts it — (912) 687-9378"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "It started at a family table in Statesboro, where Lisa's grandmother Janie Key turned her kitchen into a classroom — full-course meals, and the lesson that serving is an expression of love.",
+        "icon": "heart",
+        "title": "Her Grandmother's Table"
+      },
+      {
+        "body": "Lisa builds the business as Linen's Cakes and Catering — an event catering company providing food, desserts and drinks for all occasions.",
+        "icon": "cake",
+        "title": "Linen's Cakes & Catering"
+      },
+      {
+        "body": "The company grows into Divine Elegance — 'Divine' for God's presence and direction, 'Elegance' for the elevated beauty brought to every experience. Its first paid event: a high school graduation celebration.",
+        "icon": "sparkles",
+        "title": "Divine Elegance Is Born"
+      },
+      {
+        "body": "Today a team of 14 Divine Diamonds carries the standard — entrusted with weddings, corporate events for executives, gospel artists' celebrations and Bulloch County's own tables.",
+        "icon": "user-group",
+        "title": "The Divine Diamonds"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Weddings, corporate events and celebrations from intimate gatherings to hundreds of guests — full-course menus planned, prepared and served by Lisa and her team of 14 Divine Diamonds.",
+      "icon": "sparkles",
+      "image": "generated/divine-elegance-linen-gen-5.jpg",
+      "name": "Full-Service Event Catering",
+      "price": null
+    },
+    {
+      "blurb": "The signature. Boards, grazing tables, cones and cups — savory meats and cheeses, fresh fruit and gourmet accompaniments, every detail curated for your guests.",
+      "icon": "heart",
+      "image": "generated/divine-elegance-linen-photo-1.jpg",
+      "name": "Divine Charcuterie Experiences",
+      "price": null
+    },
+    {
+      "blurb": "Dessert bars and tables built like artwork — dessert shooter cups, strawberry cheesecake, banana pudding cups, sweet potato cake and DivineMade peanut brittle.",
+      "icon": "cake",
+      "image": "generated/divine-elegance-linen-gen-1.jpg",
+      "name": "Divine Dessert Experiences",
+      "price": null
+    },
+    {
+      "blurb": "Signature mocktails poured with all the ceremony of a fine bar — crafted, garnished and alcohol-free, the Divine Elegance way.",
+      "icon": "star",
+      "image": "generated/divine-elegance-linen-gen-2.jpg",
+      "name": "Signature Mocktail Bars",
+      "price": null
+    },
+    {
+      "blurb": "Corporate-style catering that specialises in brunch and lunch — for offices, executives and working celebrations across the Statesboro area.",
+      "icon": "sun",
+      "image": "generated/divine-elegance-linen-gen-3.jpg",
+      "name": "Corporate Brunches & Lunches",
+      "price": null
+    },
+    {
+      "blurb": "Where it all began. Custom cakes and carved fruit designs, and dessert styling for weddings, anniversaries, birthdays and every celebration in between.",
+      "icon": "gift",
+      "image": "generated/divine-elegance-linen-gen-4.jpg",
+      "name": "Custom Cakes & Fruit Designs",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Experiences",
+    "featuredLabel": "Plan Your Event →",
+    "text": "Everything below is a Divine Elegance experience — charcuterie, desserts, mocktails and full-service catering for your occasion. Tell us the date and the dream, and we'll design the table.",
+    "title": "A Table They'll Talk About Long After."
+  },
+  "slug": "divine-elegance-linen",
+  "social": {
+    "facebook": "https://www.facebook.com/556709534802803",
+    "instagram": "https://www.instagram.com/linenscakes"
+  },
+  "theme": {
+    "dark": "#180A0E",
+    "primary": "#7A1E2E"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Full-service luxury catering — charcuterie, mocktails & dessert experiences",
+  "vibe": "luxury"
+}
