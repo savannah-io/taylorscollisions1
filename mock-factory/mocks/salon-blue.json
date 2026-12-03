@@ -17,6 +17,10 @@
       {
         "at": "2026-12-02T21:57-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Playfair Display / Montserrat / Playfair Display)"
+      },
+      {
+        "at": "2026-12-02T22:24-05:00",
+        "stage": "publish + live verify PASS (build commit 0119e15 pushed; production deploy queue drained through sibling commits and reached 0119e15 — report: slug live, 0 errors, 0 warnings, fleet 160 live / 0 errors. Live page HTTP 200, 120,410 bytes HTML; exact footer label + noindex + real Google Map embed (106 S Zetterower Ave) + tel:+19122439007 + structured Places hours in all 3 placements confirmed in LIVE markup; DECLARED FONTS CONFIRMED in live markup — Playfair Display / Montserrat, Anton 0 refs; 0 Taylor's strings; all 15 asset URLs 200, total ≈1.13 MB incl. HTML; LIVE logo.webp composited on navy + 3x junction zoom — clean; live CSS bundle carries the 19c053d overflow-x:clip mobile-fit fix. Local --local build failed/timed out twice under shared-clone contention (ENOENT .next rename race, then 240s timeout) and was not retried further — verification ran in full against the live deploy per fleet precedent. Added to dataset as LP-52 + Mock Outreach Order Space LOCAL PROSPECTS section P52 + prospect checkpoint updated. Nobody contacted; sending HELD.)"
       }
     ],
     "builtFrom": [
