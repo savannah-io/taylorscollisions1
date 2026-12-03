@@ -1,0 +1,341 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      "2026-12-02 21:10 ET build start",
+      "2026-12-02 ~21:14 research + website/contact gates complete (research-notes.md): no website exists (Places website field is the usmaporo directory page itself); phone re-confirmed on Places record + their own sign art",
+      "2026-12-02 ~21:20 assets complete: logo step-1 FOUND (their real sign wordmark), yellow ground hand-matted, QA gate PASS; hero pair render-size sims PASS after desktop crop fix; 10 stills + 1 real photo realism PASS first generation"
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Zerrano's Taqueria is sheet row 51.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Zerrano's Taqueria — Mexican restaurant / taco restaurant, 2855 Northside Dr W, Statesboro, GA 30458 (Places record place_id 727140759882698; coords 32.459335, -81.791269); phone (912) 259-9805 — published on the Places record AND printed on the business's own sign; hours Monday–Saturday 11:00 AM – 10:00 PM, Sunday 9:00 AM – 5:00 PM (Places record); categories Mexican Restaurant / Taco Restaurant / Restaurant / Diner. Website gate: the Places record's only website link is the usmaporo.org directory page itself — no business website exists (opened/checked Dec 2, 2026).",
+      "Their world (from the business's own listing summary): a family-owned taqueria tucked inside the Five Points convenience store / Chevron off Hwy 80 — 'Blink and you'll miss it!' — patrons rave about the birria tacos and Texas fajita nachos, and one reviewer drives 30 minutes out of the way for the tacos. The mock's story section is built on this.",
+      "Menu: NO published menu or prices could be verified for this business (a name-less Wix-hosted PDF menu found in search could not be attributed to Zerrano's and was NOT used). Services are only the items evidenced in their own materials: birria tacos, fajita nachos, fajitas and tamales (Places known-for offerings), tacos al pastor (named in their listing's review excerpts), and tacos/tortas/queso (their own sign's headline line). NO prices anywhere on the mock.",
+      "Logo: step-1 FOUND — their real sign art (Facebook profile image): 'ZERRANOS' in dark green chunky display lettering with avocado and sombrero motifs over 'MEXICAN TAQUERIA' in red on a bright yellow ground. The wordmark lockup was cropped from the sign photo and the flat yellow ground hand-matted out locally (distance-from-yellow alpha, un-premultiply, 1px erosion, despill); spelling verified letter-by-letter (Z-E-R-R-A-N-O-S / MEXICAN TAQUERIA); QA gate passed on white/dark/mid-tone/cream + 3x junction zoom.",
+      "Palette from their real sign: bright yellow #F5D914 (artwork accent), lettering green deepened to #1C5B2E for theme primary, dark green-charcoal #16241A."
+    ],
+    "colors": {
+      "dark": "#16241A",
+      "primary": "#1C5B2E",
+      "source": "The business's own sign: dark green chunky lettering (#1C5B2E deepened for contrast) and red on bright yellow #F5D914; dark is a green-charcoal drawn from the sign's deep green."
+    },
+    "fieldGaps": [
+      "rating / reviewCount / reviews: NOT featured — the Places record carries a null rating and directory mirrors conflict (restaurantji 4.8 on 19 vs usmaporo 5.0 on 2). Conflicting/thin signals → no star rating, no testimonials, nothing invented (Garry's / Big Ma's precedent). Patron lines used ('blink and you'll miss it', the 30-minute drive) come from the business's own listing summary of patron comments, attributed to patrons/reviewers in copy.",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, the Facebook Page, Instagram and the booking form.",
+      "menu + prices: the business publishes no verifiable menu or prices anywhere (the unattributed PDF menu found in search was rejected as unverifiable). Services are their evidenced items only, with NO prices — swap in their real menu and prices on the live site.",
+      "instagram: the worklist records the business profile @zerranos_taqueria (Dec 1, 2026); the Places record links only an IG locations page. The profile URL from the worklist is carried as the social/contact route; confirm the handle before any send.",
+      "photos: the business has exactly two pullable own images — their sign art (used as the logo source) and one food photo (their menudo, shipped in the gallery as their real photo). All other site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real food photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (birria tacos + consommé bowl) ≈55% of width x ~75% of height, right-weighted under the dimmed gradient's open side, left third clean dark green for the headline (the raw desktop hero read small on first sim and was cropped tighter before shipping); mobile slot 390x620 from the portrait file — subject (cheese-pull birria tacos + consommé) ≈100% of width x ~85% of height, unmistakable. Full image audit: hero pair NEW (desktop cropped once for render size); gen-1 tacos al pastor trompo KEPT; gen-2 Texas fajita nachos KEPT; gen-3 sizzling fajitas KEPT; gen-4 tamales KEPT; gen-5 torta KEPT; gen-6 queso fundido KEPT; gen-7 birria tacos dipping KEPT; gen-8 taqueria counter interior KEPT (blank menu board, no fake signage); gen-9 salsa trio KEPT; gen-10 aguas frescas KEPT; photo-1 their real menudo KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Yellowtail",
+        "body": "Lato",
+        "display": "Righteous"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business's only published typography is its sign's chunky, rounded, hand-painted display lettering; Righteous is the library's closest match to that lettering, Lato is a clean neutral body, and Yellowtail carries the sign-painter script character for the single accent word only. (b) READABLE — Righteous headings + Lato body are clean, highly legible faces; the script accent is used only on the highlighted headline word, never in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their real sign lettering: chunky rounded display caps in dark green ('ZERRANOS') and red ('MEXICAN TAQUERIA') on bright yellow, with avocado and sombrero motifs — the lettering itself ships inside the logo artwork.",
+      "why": "Righteous (display) matches the sign's chunky rounded caps; Lato (body) is warm and highly legible; Yellowtail (accent) echoes hand-painted taqueria signage. Distinct across the fleet: Cindy Lou's Dos (Righteous/Nunito/Fraunces), 818 INK'D (Righteous/Archivo/Newsreader) — no other mock pairs Righteous display with Lato body + Yellowtail accent."
+    }
+  },
+  "about": "Zerrano's Taqueria is a family-owned Mexican taqueria tucked inside the Five Points convenience store at 2855 Northside Dr W in Statesboro — the back right side of the Chevron off Hwy 80. Birria tacos, tacos al pastor, Texas fajita nachos, fajitas and tamales, seven days a week.",
+  "address": "2855 Northside Dr W, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Sat 11 AM – 10 PM · Sun 9 AM – 5 PM",
+    "mobilePill": "Northside Dr W, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "2855 Northside Dr W · Statesboro, GA",
+    "cardTitle": "Call In Your Order",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Pickup time",
+      "placeholder": "e.g. Today, 12:30 PM…"
+    },
+    "eyebrow": "Call Ahead For Takeout",
+    "footnote": null,
+    "notesField": {
+      "label": "Your order",
+      "placeholder": "Tacos, tortas, queso…"
+    },
+    "slots": null,
+    "submitLabel": "Send Order Request",
+    "text": "Call (912) 259-9805 to order ahead and your tacos will be hot when you pull up — or send the counter a note here.",
+    "title": [
+      "Order",
+      "Takeout"
+    ]
+  },
+  "businessName": "Zerrano's Taqueria",
+  "ctaBand": {
+    "bookLabel": "Order Takeout ↓",
+    "callLabel": null,
+    "kicker": "Tacos · Tortas · Queso",
+    "title": [
+      "Blink And",
+      "You'll *Miss It.*"
+    ]
+  },
+  "ctaText": "Order Takeout",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Yellowtail",
+    "body": "Lato",
+    "display": "Righteous"
+  },
+  "footer": {
+    "about": "Family-owned Mexican taqueria inside the Five Points Chevron — 2855 Northside Dr W, Statesboro, GA.",
+    "button": {
+      "label": "See The Menu",
+      "target": "services"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Hungry?"
+  },
+  "gallery": {
+    "eyebrow": "Zerrano's Taqueria — Statesboro, GA",
+    "images": [
+      {
+        "alt": "A bowl of menudo with radish, cilantro and lime — Zerrano's own photo",
+        "src": "generated/zerranos-taqueria-photo-1.jpg"
+      },
+      {
+        "alt": "Queso fundido bubbling in a cast-iron dish with a basket of tortilla chips — Zerrano's concept imagery",
+        "src": "generated/zerranos-taqueria-gen-6.jpg"
+      },
+      {
+        "alt": "Inside a small family taqueria — the order counter and steam table, warm yellow and green walls — Zerrano's concept imagery",
+        "src": "generated/zerranos-taqueria-gen-8.jpg"
+      },
+      {
+        "alt": "Red salsa, salsa verde and pico de gallo with warm tortilla chips — Zerrano's concept imagery",
+        "src": "generated/zerranos-taqueria-gen-9.jpg"
+      },
+      {
+        "alt": "Horchata and jamaica agua fresca beside a plate of tacos — Zerrano's concept imagery",
+        "src": "generated/zerranos-taqueria-gen-10.jpg"
+      },
+      {
+        "alt": "Tamales unwrapped from their corn husks with red and green salsa — Zerrano's concept imagery",
+        "src": "generated/zerranos-taqueria-gen-4.jpg"
+      }
+    ],
+    "text": "Birria steam, salsas made fresh and a counter that regulars seek out on purpose — one photo here is the taqueria's own (the menudo); the rest is concept imagery for this mock, and their real food photos drop in on the live site.",
+    "title": "From The Counter."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/zerranos-taqueria-hero.jpg",
+      "mobile": "generated/zerranos-taqueria-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Mexican Taqueria",
+    "headline": [
+      "Statesboro's Hidden",
+      "*Taqueria.*"
+    ],
+    "primaryCta": {
+      "label": "See The Menu",
+      "target": "services"
+    },
+    "scrollCue": "See The Menu",
+    "secondaryCta": {
+      "label": "The Food",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Northside Dr W, Statesboro, GA 30458",
+        "value": "2855"
+      },
+      {
+        "label": "Open every day of the week",
+        "value": "7 Days"
+      },
+      {
+        "label": "Mon–Sat hours · Sun 9 AM – 5 PM",
+        "value": "11–10"
+      }
+    ],
+    "subheadline": "Zerrano's Taqueria is a family-owned Mexican taqueria tucked inside the Five Points Chevron at 2855 Northside Dr W in Statesboro — birria tacos, tacos al pastor and Texas fajita nachos worth hunting for.",
+    "tagline": "Tacos · Tortas · Queso"
+  },
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "11:00 AM – 10:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "9:00 AM – 5:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 259-9805 · Instagram DM @zerranos_taqueria · Facebook Page message",
+    "platform": "Local Prospects sheet row 51 (source: Instagram — https://www.instagram.com/zerranos_taqueria)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Zerrano's Taqueria",
+    "src": "generated/zerranos-taqueria-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "2855 Northside Dr W, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "taco",
+  "model3dTrade": "mexican restaurant — tacos",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Menu",
+      "target": "services"
+    },
+    {
+      "label": "The Food",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Order Takeout",
+    "target": "schedule"
+  },
+  "phone": "(912) 259-9805",
+  "process": {
+    "eyebrow": "How Zerrano's Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Family-owned and run — a real local taqueria",
+      "Birria tacos and Texas fajita nachos, the dishes patrons name",
+      "Open 7 days a week — Sundays too",
+      "Inside the Five Points Chevron at 2855 Northside Dr W — call (912) 259-9805"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Find Zerrano's at 2855 Northside Dr W in Statesboro, tucked in the back right of the Five Points Chevron off Hwy 80 — or call (912) 259-9805 for takeout. Open seven days a week.",
+        "icon": "map-pin",
+        "title": "Find The Counter"
+      },
+      {
+        "body": "Birria tacos with consommé for dipping, tacos al pastor off the trompo, Texas fajita nachos, sizzling fajitas, tamales, tortas and queso — order at the counter.",
+        "icon": "clipboard-check",
+        "title": "Pick Your Plate"
+      },
+      {
+        "body": "Eat in or take it home. As one patron puts it, they'll drive 30 minutes out of the way for these tacos.",
+        "icon": "face-smile",
+        "title": "Eat Like A Regular"
+      }
+    ],
+    "text": "Blink and you'll miss it — that's what patrons say about Zerrano's, the family-owned taqueria hidden inside the Five Points convenience store. Those who find it come back for the birria tacos and the Texas fajita nachos.",
+    "title": [
+      "Tucked Inside",
+      "The *Chevron.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The dish patrons name first: slow-braised birria folded into crispy, cheese-crusted tortillas, with a rich consommé for dipping, onion, cilantro and lime.",
+      "icon": "trophy",
+      "image": "generated/zerranos-taqueria-gen-7.jpg",
+      "name": "Birria Tacos"
+    },
+    {
+      "blurb": "Marinated pork shaved off the trompo with charred pineapple, onion and cilantro on warm corn tortillas — the pastor is the regulars' favorite.",
+      "icon": "fire",
+      "image": "generated/zerranos-taqueria-gen-1.jpg",
+      "name": "Tacos Al Pastor"
+    },
+    {
+      "blurb": "A platter of crisp chips under melted queso, grilled steak and chicken, peppers, onions and pico de gallo — the Texas fajita nachos patrons rave about.",
+      "icon": "sparkles",
+      "image": "generated/zerranos-taqueria-gen-2.jpg",
+      "name": "Texas Fajita Nachos"
+    },
+    {
+      "blurb": "Steak and chicken fajitas served sizzling on cast iron with charred peppers and onions, warm tortillas, guacamole and salsa on the side.",
+      "icon": "sun",
+      "image": "generated/zerranos-taqueria-gen-3.jpg",
+      "name": "Fajitas"
+    },
+    {
+      "blurb": "Traditional tamales steamed in corn husks — open one up and the seasoned filling is still steaming. Red and green salsa on the side.",
+      "icon": "heart",
+      "image": "generated/zerranos-taqueria-gen-4.jpg",
+      "name": "Tamales"
+    },
+    {
+      "blurb": "A hearty torta on a toasted telera roll, layered with grilled meat, avocado, tomato, lettuce, onion and crema — with pickled jalapeños alongside.",
+      "icon": "cake",
+      "image": "generated/zerranos-taqueria-gen-5.jpg",
+      "name": "Tortas"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Menu",
+    "featuredLabel": "Start With A Call →",
+    "text": "Birria tacos, pastor off the trompo, Texas fajita nachos and tamales — the food Statesboro regulars hunt down inside the Five Points Chevron.",
+    "title": "Worth Hunting For."
+  },
+  "slug": "zerranos-taqueria",
+  "social": {
+    "facebook": "https://www.facebook.com/529216060272610",
+    "instagram": "https://www.instagram.com/zerranos_taqueria"
+  },
+  "theme": {
+    "dark": "#16241A",
+    "primary": "#1C5B2E"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Mexican taqueria",
+  "vibe": "warm"
+}
