@@ -1,0 +1,367 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:31-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 37)"
+      },
+      {
+        "at": "2026-12-02T19:31-05:00 → 19:36-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: the shop's only web presence is its Square booking/checkout page — services list + Square checkout, no business website content; booking pages are listings, not websites (Salon 3:23 / IvyBeautyBar2 precedent) — GATE PASSES. Places record for the shop (place_id 1832803003862071) re-pulled at build time: 17 Proctor St, Statesboro, GA 30458; phone (912) 531-9770 re-confirmed; hours Tue–Wed 1–8 PM, Thu–Sat 12–8 PM, Sun–Mon closed; the record's links surface the shop's FB Page (facebook.com/222530380934178) and IG @high.priestess.ink99, which the sheet did not carry — IG business profile adds the published email high.priestess.ink99@gmail.com. Contact gate PASSES with 4 routes: phone · email · IG DM · FB Page message. Logo step 1 FOUND: their real logo is the FB profile artwork — cream line-art candle with vines in an oval frame, HIGH PRIESTESS INK arched above, EST. 2024 below, on deep green #32483B.)"
+      },
+      {
+        "at": "2026-12-02T19:36-05:00 → 19:44-05:00",
+        "stage": "assets (logo hand-matted locally per the Logan Round 2 recipe — luminance-ramp alpha on the max channel, un-premultiplied against the sampled ground green; QA composites on white/dark/mid/cream + junction zoom clean; spelling H-I-G-H P-R-I-E-S-T-E-S-S I-N-K verified letter-by-letter. Hero pair + 3 thematic stills generated hyper-realistic, all realism-PASS on first generation; 7 real photos prepped from the shop's own FB/IG (4-panel blackwork collage + 2 panel crops, healed beetle piece, flash sketchbook, birth-flower flash sheet, flash wall). PIL prep: hero 1920w, mobile hero 1080w, stills/photos 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded.)"
+      },
+      {
+        "at": "2026-12-02T19:45-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Comfortaa / Jost / Cormorant Garamond)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). High Priestess Ink is sheet row 37.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): High Priestess Ink — tattoo & piercing shop, 17 Proctor St, Statesboro, GA 30458 (Places record + the shop's own IG post of its address agree; coords 32.449537, -81.78421); phone (912) 531-9770 — confirmed on the live listing and the worklist; email high.priestess.ink99@gmail.com published on the shop's Instagram business profile; hours per the Google listing Tue–Wed 1:00 PM – 8:00 PM, Thu–Sat 12:00 PM – 8:00 PM, Sunday and Monday closed. Website gate: no business website exists — the only web presence is the Square booking/checkout page (high-priestess-ink.square.site), which carries the service list and Square checkout only.",
+      "Services are the shop's OWN Square booking list, verbatim: Consultation, Extra Small Tattoo, Small Tattoo, Medium Tattoo, Large Tattoo, Extra Large Tattoo, All Day Session, Touch Up. The styles are the shop's own published description (Google listing + IG bio): 'Illustrative and Engraver/Blackwork Tattoos'. Est. 2024 is printed in the shop's own logo. No prices are published in the Square page's public data, so no service carries a price.",
+      "Logo: step 1 FOUND — the shop's real logo (FB profile artwork): cream line art of a candle with leafy vines inside an oval frame, HIGH PRIESTESS INK in rounded capitals arched above, EST. 2024 below, on deep green. Hand-matted to transparency locally; never redesigned.",
+      "Palette sampled from the shop's real logo at build time: ground green #32483B, cream line art #EDF5EE. Theme dark deepens the ground (#17251D); primary is a sage tint of the same green (#86A98F)."
+    ],
+    "colors": {
+      "dark": "#17251D",
+      "primary": "#86A98F",
+      "source": "Sampled from the business's real logo (FB profile artwork): ground #32483B, cream art #EDF5EE. Theme dark #17251D deepens their ground green for page surfaces; primary #86A98F is a sage tint of the same green."
+    },
+    "fieldGaps": [
+      "photos: the shop publishes strong real WORK photos (used: their FB blackwork collage + panel crops, healed beetle piece, flash sketchbook page, birth-flower flash sheet, flash wall) but no studio-interior photos — the hero pair and 3 thematic stills are AI-GENERATED concept imagery in the shop's green/candlelit world, realism-inspected, and the gallery text discloses the mix. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (workstation, chair and framed flash wall, right side) ≈55% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean dark green wall on the left third; mobile slot 390x620 from the portrait file — subject (tattoo chair + flash wall) ≈95% of width x ~85% of height, unmistakable. Full image audit: hero pair NEW; gen-1 machine + ink caps + flash sheet KEPT; gen-2 candle + framed botanical engraving KEPT (echoes their candle logo); gen-3 fresh botanical blackwork forearm KEPT; photo-1 White Rabbit panel crop KEPT; photo-2 dragon panel crop KEPT; photo-3 healed beetle KEPT; photo-4 sketchbook KEPT; photo-5 birth-flower flash KEPT; photo-6 flash wall KEPT; photo-7 full 4-panel collage KEPT. Rejected: IG flash promo sheets carrying past promo prices ($60 / 2-for-$100 — not current published pricing), a DM screenshot post, and a market-day photo of the artist (personal photo / face — pipeline rule). Image instances: 15 (hero 1 + 8 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "rating/reviews: the shop's Places record carries NO rating and no reviews (null) — the reviews section is omitted rather than invented; a Google rating, once it exists on the listing, would fill it.",
+      "prices: the Square booking page's public page data publishes the service list without prices — every service row is unpriced rather than invented; their live price list would fill them.",
+      "booking status: the shop's IG bio currently ends with the word 'CLOSED' (read as books-closed at build time) — the mock does not state booking is open or closed; it routes to the shop's published booking paths (Square page, phone, email, DM). Confirm books status before any send.",
+      "piercing: the listing category is 'Tattoo & Piercing Shop', but the shop's own published description, bio and booking list cover tattoos only — no piercing services are claimed on the mock; if the shop publishes piercing services they can be added.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "services grid: the factory renders the first 6 services in the grid (validate.mjs slice) — the JSON carries the shop's full 8-service Square list in ladder order (Consultation, Extra Small, Small, Medium, Large, Extra Large, All Day Session, Touch Up); All Day Session and Touch Up are named in the services-section and booking copy so no published service is invisible."
+    ],
+    "fonts": {
+      "identified": "The shop's logo lettering is a rounded geometric sans set in capitals (arched HIGH PRIESTESS INK, EST. 2024) — no other published type exists in their materials (Square page and socials carry no distinct typography).",
+      "chosen": "display Comfortaa — the library's rounded geometric sans, the closest match to their logo lettering; body Jost — clean geometric sans, highly legible; accent Cormorant Garamond italic — carries the engraver/print character of their blackwork for highlighted words.",
+      "checks": "CORRECT: display face echoes the actual logo lettering (rounded geometric caps) rather than a generic default. READABLE: Jost body and Comfortaa headings are clean sans faces; no script/display face is used in page text — the only lettering-as-art is inside their real logo. Distinct from neighbouring mocks (Statesboro Massage Playfair/DM Sans; Under Pressure Montserrat/Barlow)."
+    }
+  },
+  "about": "High Priestess Ink is a tattoo studio at 17 Proctor St in downtown Statesboro, GA. In the studio's own words, it is an illustrative and engraver/blackwork tattoo studio — fine-line, hatched blackwork and illustrative pieces, from extra-small flash tattoos to all-day custom sessions, booked by size through its Square page.",
+  "address": "17 Proctor St, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Tue–Wed 1 PM – 8 PM · Thu–Sat 12 PM – 8 PM · Sun–Mon Closed · 17 Proctor St, Statesboro",
+    "mobilePill": "Proctor St, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "17 Proctor St · Statesboro, GA",
+    "cardTitle": "Book A Tattoo",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you thinking?",
+      "placeholder": "A small botanical piece, a flash design from the wall…"
+    },
+    "eyebrow": "Book A Tattoo",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Size, placement, reference pictures you love…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Appointments are booked on the studio's Square page — high-priestess-ink.square.site — or by phone at (912) 531-9770. Send a request here and the studio will confirm your time.",
+    "title": [
+      "Book A",
+      "Tattoo"
+    ]
+  },
+  "businessName": "High Priestess Ink",
+  "ctaBand": {
+    "bookLabel": "Book A Tattoo ↓",
+    "callLabel": null,
+    "kicker": "Consultations · Flash · Custom Blackwork · Touch Ups",
+    "title": [
+      "Your Next Piece",
+      "*Starts Here.*"
+    ]
+  },
+  "ctaText": "Book A Tattoo",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "high.priestess.ink99@gmail.com",
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Jost",
+    "display": "Comfortaa"
+  },
+  "footer": {
+    "about": "Tattoo studio at 17 Proctor St, downtown Statesboro — illustrative and engraver-style blackwork tattoos, booked by size, since 2024.",
+    "button": {
+      "label": "Book A Tattoo",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Wear the art."
+  },
+  "gallery": {
+    "eyebrow": "High Priestess Ink — Blackwork, Illustrative & Flash",
+    "images": [
+      {
+        "alt": "The White Rabbit in engraver-style blackwork — real work from the studio",
+        "src": "generated/high-priestess-ink-photo-1.jpg"
+      },
+      {
+        "alt": "An engraver-style dragon in fine blackwork — real work from the studio",
+        "src": "generated/high-priestess-ink-photo-2.jpg"
+      },
+      {
+        "alt": "A healed blackwork beetle with botanical leaves — real work from the studio",
+        "src": "generated/high-priestess-ink-photo-3.jpg"
+      },
+      {
+        "alt": "Hand-drawn flash in the studio sketchbook",
+        "src": "generated/high-priestess-ink-photo-4.jpg"
+      },
+      {
+        "alt": "The flash wall at 17 Proctor St — designs ready to claim",
+        "src": "generated/high-priestess-ink-photo-6.jpg"
+      },
+      {
+        "alt": "Four blackwork pieces in the engraver style — real work from the studio",
+        "src": "generated/high-priestess-ink-photo-7.jpg"
+      }
+    ],
+    "text": "Real pieces and hand-drawn flash from the studio's own pages — with a few concept images of the studio's green, candlelit world mixed in.",
+    "title": "The Work."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/high-priestess-ink-hero.jpg",
+      "mobile": "generated/high-priestess-ink-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Tattoo Studio · Illustrative & Engraver Blackwork",
+    "headline": [
+      "Blackwork & Illustrative",
+      "*Tattoos.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Tattoo",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Proctor St, Statesboro, GA 30458",
+        "value": "17"
+      },
+      {
+        "label": "Est. — downtown Statesboro",
+        "value": "2024"
+      },
+      {
+        "label": "Open Tuesday through Saturday",
+        "value": "Tue–Sat"
+      }
+    ],
+    "subheadline": "High Priestess Ink is a tattoo studio at 17 Proctor St in downtown Statesboro — illustrative and engraver-style blackwork tattoos, from extra-small flash pieces to all-day custom work.",
+    "tagline": "Illustrative · Engraver / Blackwork · Flash Designs · Custom Pieces · Est. 2024"
+  },
+  "hours": [
+    {
+      "days": "Tuesday – Wednesday",
+      "time": "1:00 PM – 8:00 PM"
+    },
+    {
+      "days": "Thursday – Saturday",
+      "time": "12:00 PM – 8:00 PM"
+    },
+    {
+      "days": "Sunday – Monday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 531-9770 · Email high.priestess.ink99@gmail.com · Instagram DM @high.priestess.ink99 · Facebook Page message",
+    "platform": "Local Prospects sheet row 37 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://high-priestess-ink.square.site/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "High Priestess Ink",
+    "src": "generated/high-priestess-ink-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "17 Proctor St, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "tattoo-machine",
+  "model3dTrade": "tattoo & piercing — tattoo machine",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Tattoo",
+    "target": "schedule"
+  },
+  "phone": "(912) 531-9770",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Illustrative and engraver-style blackwork — the house specialty",
+      "Flash designs on the wall, ready to claim",
+      "Custom pieces drawn for your size and placement",
+      "Book by Square, phone, email or DM",
+      "A small studio at 17 Proctor St, downtown Statesboro"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "The studio is at 17 Proctor St in downtown Statesboro, GA — its candle mark has marked the door since 2024.",
+        "icon": "map-pin",
+        "title": "Downtown Statesboro"
+      },
+      {
+        "body": "The house styles, in the studio's own words: illustrative tattoos and engraver/blackwork — hatched, etched linework like prints pulled from an old book.",
+        "icon": "paint-brush",
+        "title": "Illustrative & Engraver Blackwork"
+      },
+      {
+        "body": "Appointments run from consultations and extra-small tattoos to all-day sessions, booked by size through the studio's Square page or by phone.",
+        "icon": "calendar",
+        "title": "Booked By Size"
+      }
+    ],
+    "text": "High Priestess Ink opened in downtown Statesboro in 2024 — 'Est. 2024' is written right into the studio's candle logo. The work is illustrative tattooing and engraver-style blackwork: fine lines and hatched shading, beetles and botanicals, dragons and storybook creatures, drawn like etchings. Pieces are booked by size on the studio's Square page, from extra-small flash off the wall to all-day custom sessions.",
+    "title": [
+      "Drawn Like",
+      "*An Engraving.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Start with a conversation about your idea — size, placement and design — before anything is booked.",
+      "icon": "chat",
+      "image": "generated/high-priestess-ink-photo-6.jpg",
+      "name": "Consultation"
+    },
+    {
+      "blurb": "Tiny fine-line pieces and small flash — the quickest way into the studio's blackwork.",
+      "icon": "sparkles",
+      "image": "generated/high-priestess-ink-photo-5.jpg",
+      "name": "Extra Small Tattoo"
+    },
+    {
+      "blurb": "Small custom or flash designs in the studio's illustrative, engraver style.",
+      "icon": "star",
+      "image": "generated/high-priestess-ink-photo-3.jpg",
+      "name": "Small Tattoo"
+    },
+    {
+      "blurb": "Mid-size pieces with room for detail — botanicals, creatures and illustrative work.",
+      "icon": "paint-brush",
+      "image": "generated/high-priestess-ink-gen-3.jpg",
+      "name": "Medium Tattoo"
+    },
+    {
+      "blurb": "Larger custom work drawn for your placement, in blackwork and illustrative styles.",
+      "icon": "fire",
+      "image": "generated/high-priestess-ink-photo-2.jpg",
+      "name": "Large Tattoo"
+    },
+    {
+      "blurb": "The biggest pieces — full illustrative scenes built in the engraver style.",
+      "icon": "trophy",
+      "image": "generated/high-priestess-ink-photo-7.jpg",
+      "name": "Extra Large Tattoo"
+    },
+    {
+      "blurb": "A full day in the chair for big projects and multi-piece work.",
+      "icon": "sun",
+      "image": "generated/high-priestess-ink-gen-1.jpg",
+      "name": "All Day Session"
+    },
+    {
+      "blurb": "Refresh and sharpen an existing piece so the lines stay crisp.",
+      "icon": "check-badge",
+      "image": "generated/high-priestess-ink-gen-2.jpg",
+      "name": "Touch Up"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book Your Session →",
+    "text": "Every service is on the studio's Square booking page, booked by size — extra-small to extra-large — plus consultations, all-day sessions and touch ups.",
+    "title": "Booked By Size, Drawn By Hand."
+  },
+  "slug": "high-priestess-ink",
+  "social": {
+    "facebook": "https://www.facebook.com/222530380934178",
+    "instagram": "https://www.instagram.com/high.priestess.ink99"
+  },
+  "theme": {
+    "dark": "#17251D",
+    "primary": "#86A98F"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Tattoo studio — illustrative & engraver blackwork",
+  "vibe": "studio"
+}
