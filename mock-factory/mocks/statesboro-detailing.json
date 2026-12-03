@@ -1,0 +1,351 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T21:09-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 53)"
+      },
+      {
+        "at": "2026-12-02T21:09-05:00 → 21:16-05:00",
+        "stage": "research + gate (IG profile pulled first-hand via connector: 'Statesboro Detailing LLC | Mobile Detailing Service', bio states insured + 'We Come To You' + phone (912) 349-9652 + email StatesboroDetailing@gmail.com + serving the Statesboro GA area; 54 posts read. Website gate: IG website field is their own Facebook Page URL, no domain/booking site anywhere — NO website exists, GATE PASSES. Contact gate: phone + email + IG DM + FB Page = 4 routes. Their published price sheet pulled from their own IG post 'Current price sheet July 2026' — Monthly from $150/$175/$200 by size, Executive from $250, Platinum from $500 + 8 named add-ons)"
+      },
+      {
+        "at": "2026-12-02T21:16-05:00 → 21:38-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION — step-1 found logo is their real mark but only exists as a 150px JPEG whose letterforms erode under every matte; recreation generated FROM their own artwork, spelling verified letter-by-letter STATESBORO DETAILING / DETAILING AT YOUR DOOR, hand-matted per the Logan recipe (black-ground smoothstep key + un-premultiply + substance rule), QA composites on white/navy/mid/cream + junction zoom clean. Hero pair + 6 thematic stills generated hyper-realistic — ALL realism-PASS on first generation, 0 regenerations; hero render-size measured from object-cover sims of the finished files: desktop 1440x640 subject (blue sedan under foam) ≈52% width x ~100% height, right-weighted, clean darker left third; mobile 390x620 subject ≈100% width x ~75% height, unmistakable. 4 of their REAL work photos prepped (Porsche Panamera GTS, Volvo XC90, Jeep Wagoneer shine close-up, Porsche 911 with their 'Before' label cropped off the frame bottom). PIL prep heroes 1920w/1080w, stills+photos 1200w JPG q80; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:40-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Montserrat / DM Sans / Instrument Serif)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Statesboro Detailing LLC is sheet row 53.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Statesboro Detailing LLC — MOBILE auto detailing service, Statesboro, GA area. Their IG bio (@statesborodetailing, 117 followers, 54 posts): 'Auto Detailing Business • We Are Insured! • We Come To You • 912-349-9652 • StatesboroDetailing@gmail.com • Serving The Statesboro Ga Area!' FB Page (profile.php?id=61574977037600) is their bio link and their IG 'website' field — no standalone website exists. Website gate re-checked at build time: PASS (no site).",
+      "Services and prices are held strictly to their own published price sheet (their IG post 'Current price sheet July 2026', post DbW-vV7Dis5): MONTHLY — exterior wash and basic interior wipe down & vac, from $150/mo small cars, $175 mid-size, $200 SUVs/trucks; EXECUTIVE — upgraded exterior wash and interior detailing, from $250; PLATINUM — top of the line interior & exterior detail + clay paint decontamination + ceramic paint sealant, from $500; UPGRADES & ADD ONS — ceramic spray sealant, tree sap & tar removal, black trim restoration, clay paint decontamination, chrome polishing, wheel deep cleaning, water spot removal (if possible), glass water repellant; 'Heavily soiled vehicles and exotics may be higher.' Their sheet tagline: 'Experience the art of automotive renewal.' Scratch removal (buffing/polishing, their post DbE6fDhGo-z) and mold/mildew removal treatments (multiple captions) are their published add-ons. Most of their 54 posts are Executive Details — Porsches, trucks, SUVs, a Chevelle SS and a C4 Corvette prepped for the Amelia Island Concours d'Elegance.",
+      "Logo: step-2 EXACT RECREATION of their real logo (blue car silhouette + water splash + bubbles over STATESBORO DETAILING with the blue 'DETAILING AT YOUR DOOR' ribbon bar). The found original is a 150×150 JPEG profile image; its letterforms erode under matting (two matte attempts failed the QA gate on dark surfaces), so the artwork was regenerated from their own image at high resolution, spelling verified, and hand-matted. The lockup contains the business name, satisfying the nav rule as-is (withName false).",
+      "Palette sampled from THEIR branding: logo blue #1A8DE8 sampled pixel-for-pixel from their real logo file; deep navy #002A7C sampled from their published price-sheet background."
+    ],
+    "colors": {
+      "primary": "#1A8DE8",
+      "dark": "#001233",
+      "source": "Sampled from the business's own branding: bright blue #1A8DE8 is the dominant colour of their real logo artwork; deep navy #001233 is the deep end of the navy gradient on their published price sheet (mid-tone #002A7C), deepened to the sheet's own darkest tone for hero contrast."
+    },
+    "fieldGaps": [
+      "hours: NO hours are published anywhere (IG bio, posts, price sheet, FB link) — the hours field carries ONE descriptive row ('By appointment — call or text (912) 349-9652 to book') so structured hours render in the footer Hours card, the header bar and the booking card. PLACEHOLDER-SWAP REQUIRED before any send: confirm real availability windows.",
+      "address: no street address is published — this is a MOBILE service ('We Come To You', detailed at the customer's home or office). Address carried as 'Statesboro, GA' (their stated service area) and the map is the Statesboro locality at zoom 12 — no-address handling per fleet precedent (Chrissy's Creations). Never invent a shop address for this business.",
+      "rating / reviewCount / reviews: NOT featured — no verified rating exists in the records pulled (no Places record on file for this lead; their IG publishes no rating). No stars, no testimonials, nothing invented.",
+      "prices: package starting prices are from their own published price sheet (IG, July 2026) and are shown exactly as published (Monthly by vehicle size; Executive $250; Platinum $500). The sheet publishes NO prices for the add-ons, so none are shown. Their sheet's own caveat — heavily soiled vehicles and exotics may be higher — is carried in the services copy.",
+      "trade note: the Local Prospects sheet/checkpoint described the trade as 'auto repair & detailing' — their own materials show DETAILING ONLY (no repair service anywhere in 54 posts, the price sheet, or the bio). The mock claims mobile auto detailing only; auto repair was NOT carried onto the page (Maverick's precedent).",
+      "photos: 4 of the 13 shipped images are their REAL work photos from their own IG (Porsche Panamera GTS at a customer's home, Volvo XC90, Jeep Wagoneer mirror-shine close-up, Porsche 911 — their 'Before' text label cropped off the bottom of that frame; the car itself is presented neutrally as a car they detailed, which their caption states). Several other posts are before/after carousels whose pulled frame is a labelled 'Before' shot or carries a visible licence plate — those were NOT shipped. The hero pair + 6 service stills are AI-GENERATED concept imagery, hyper-realistic and realism-inspected (all PASS on first generation); the gallery copy discloses the mix on the page.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "Facebook Page: the Page (id 61574977037600) is their published contact route (their IG bio link + website field); the friends-only FB connector could not read its contents — all facts were taken from their IG, which is their active surface (posted within the current season). Contact routes on the mock: phone, email, IG DM, FB Page message.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Montserrat",
+        "body": "DM Sans",
+        "accent": "Instrument Serif"
+      },
+      "identified": "Their real logo wordmark is a clean, bold, geometric sans in capitals (sampled from their logo file); their published price sheet headlines are a heavy italic grotesque in white with blue glow. No script or serif appears anywhere in their branding.",
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — Montserrat at its 800 weight is the factory library's closest match to their logo's bold geometric caps wordmark; the price sheet's italic-grotesque energy has no italic display face in the library, so it is carried by the Instrument Serif italic accent instead of a mismatched display face. (b) READABLE — Montserrat headings + DM Sans body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page (Anton — the factory fallback — confirmed absent).",
+      "why": "The pairing is fleet-distinct: the other detailing/auto mocks run Anton/Barlow (CarWasHero), Archivo Black/Figtree (Ron Miller's), Bebas Neue/Jost (Maverick's), Barlow Condensed/Archivo (Wet Whipz), Oswald/Barlow (Lakeston). Montserrat/DM Sans/Instrument Serif matches THIS business's bright-blue, clean, modern branding — a young mobile service, not a legacy shop."
+    }
+  },
+  "about": "Statesboro Detailing LLC is a mobile auto detailing service serving the Statesboro, GA area. The promise is right on their logo: detailing at your door. They come to your home or office, they're insured, and their published packages run from a Monthly maintenance plan to the top-of-the-line Platinum Detail with clay decontamination and ceramic sealant. Their recent work runs from daily drivers and work trucks to a Porsche 911, a Panamera GTS and a classic Chevelle.",
+  "address": "Statesboro, GA",
+  "announcement": {
+    "hours": "Mobile detailing — we come to you · Serving the Statesboro, GA area",
+    "mobilePill": "We come to you · Statesboro, GA",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Mobile service · Statesboro, GA area",
+    "cardTitle": "Book A Detail",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Vehicle",
+      "placeholder": "Year, make & model…"
+    },
+    "eyebrow": "Book A Detail",
+    "footnote": "Prefer to talk? Call or text (912) 349-9652, or email StatesboroDetailing@gmail.com.",
+    "notesField": {
+      "label": "What does it need?",
+      "placeholder": "Full detail, scratch removal, mold treatment, ceramic sealant…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Detail",
+    "text": "Tell them what you drive and where it sits — home or office — and they'll come to you.",
+    "title": [
+      "Book Your",
+      "Detail"
+    ]
+  },
+  "businessName": "Statesboro Detailing LLC",
+  "ctaBand": {
+    "bookLabel": "Book A Detail ↓",
+    "callLabel": null,
+    "kicker": "Cars · Trucks · SUVs · Exotics",
+    "title": [
+      "Experience The Art Of",
+      "*Automotive Renewal.*"
+    ]
+  },
+  "ctaText": "Book A Detail",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "StatesboroDetailing@gmail.com",
+  "fonts": {
+    "display": "Montserrat",
+    "body": "DM Sans",
+    "accent": "Instrument Serif"
+  },
+  "footer": {
+    "about": "Mobile auto detailing in the Statesboro, GA area — insured, and it comes to your home or office. Monthly, Executive and Platinum packages, published prices.",
+    "button": {
+      "label": "Book A Detail",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Detailing at your door."
+  },
+  "gallery": {
+    "eyebrow": "Statesboro Detailing — Recent Work",
+    "title": "Detailed Where They Sit.",
+    "text": "Real cars from their own Instagram — a Panamera GTS, a Volvo XC90, a Wagoneer and a 911, all detailed at their owners' homes — alongside concept imagery of the work itself.",
+    "images": [
+      {
+        "alt": "A Porsche Panamera GTS detailed at its owner's home — Statesboro Detailing comes to you",
+        "src": "generated/statesboro-detailing-photo-1.jpg"
+      },
+      {
+        "alt": "A white Volvo XC90 gleaming after its detail in the Statesboro sun",
+        "src": "generated/statesboro-detailing-photo-2.jpg"
+      },
+      {
+        "alt": "Mirror shine on a black Jeep Wagoneer — the deep-gloss finish of a fresh detail",
+        "src": "generated/statesboro-detailing-photo-3.jpg"
+      },
+      {
+        "alt": "A Porsche 911 that got the Executive Detail",
+        "src": "generated/statesboro-detailing-photo-4.jpg"
+      },
+      {
+        "alt": "Foam-cannon wash on a truck in a customer's driveway (concept image)",
+        "src": "generated/statesboro-detailing-gen-3.jpg"
+      },
+      {
+        "alt": "Water beading tight on ceramic-sealed paint (concept image)",
+        "src": "generated/statesboro-detailing-gen-4.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/statesboro-detailing-hero.jpg",
+      "mobile": "generated/statesboro-detailing-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Mobile Detailing · We Come To You",
+    "headline": [
+      "Detailing At",
+      "*Your Door.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Detail",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Packages",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Monthly maintenance plans from — per month",
+        "value": "$150"
+      },
+      {
+        "label": "Executive Detail from — wash & full interior",
+        "value": "$250"
+      },
+      {
+        "label": "Platinum Detail from — clay + ceramic sealant",
+        "value": "$500"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "By appointment — call or text (912) 349-9652 to book"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 349-9652 · Email StatesboroDetailing@gmail.com · Instagram DM @statesborodetailing · Facebook Page message",
+    "platform": "Local Prospects sheet row 53 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/statesborodetailing",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Statesboro Detailing LLC",
+    "src": "generated/statesboro-detailing-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Statesboro, GA",
+    "zoom": 12
+  },
+  "model3d": "car-concept-ev",
+  "model3dTrade": "mobile auto detailing — car",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Packages",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Detail",
+    "target": "schedule"
+  },
+  "phone": "(912) 349-9652",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Fully insured — stated on their own profile",
+      "Home or office — serving the Statesboro, GA area",
+      "Published packages with starting prices — no guessing",
+      "Add-ons from their own sheet: ceramic spray sealant, clay decontamination, black trim restoration, chrome polishing, wheel deep cleaning, water spot removal, glass water repellant, tree sap & tar removal"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call or text (912) 349-9652, or email StatesboroDetailing@gmail.com. Pick your level — Monthly, Executive or Platinum — and say where the vehicle will be.",
+        "icon": "phone",
+        "title": "Call Or Text"
+      },
+      {
+        "body": "It's the name on the logo: detailing at your door. The detail happens in your driveway or at your office, anywhere in the Statesboro area — no drop-off, no waiting room.",
+        "icon": "truck",
+        "title": "We Come To You"
+      },
+      {
+        "body": "Exterior, interior, and the add-ons you picked — clay, ceramic sealant, scratch or mold removal — finished to the level you booked. Heavily soiled vehicles and exotics may run higher, per their sheet.",
+        "icon": "check-badge",
+        "title": "You Get The Shine"
+      }
+    ],
+    "text": "No shop to drive to and no car to drop off — Statesboro Detailing is built around your driveway. Three published packages, a sheet of add-ons, and a crew that has detailed everything from work trucks to a concours-bound Corvette.",
+    "title": "A Detail Shop That Comes To You."
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The top of the line: a full interior & exterior detail, plus clay paint decontamination and a ceramic paint sealant. Built for cars that haven't been detailed recently — or that deserve the top level. It enhances the paint and leaves a longer-lasting protectant.",
+      "icon": "sparkles",
+      "image": "generated/statesboro-detailing-gen-1.jpg",
+      "name": "Platinum Detail",
+      "price": "From $500"
+    },
+    {
+      "blurb": "An upgraded exterior wash with full interior detailing — the package behind most of the cars on their Instagram, from a Porsche 911 and a Panamera GTS to F-250s and Wagoneers.",
+      "icon": "trophy",
+      "image": "generated/statesboro-detailing-gen-2.jpg",
+      "name": "Executive Detail",
+      "price": "From $250"
+    },
+    {
+      "blurb": "Stay clean on a plan: an exterior wash and a basic interior wipe-down & vacuum, every month. $150 for small cars, $175 mid-size, $200 for SUVs & trucks — priced by size on their own sheet.",
+      "icon": "calendar",
+      "image": "generated/statesboro-detailing-gen-3.jpg",
+      "name": "Monthly Maintenance",
+      "price": "From $150/mo"
+    },
+    {
+      "blurb": "One of the upgrades on their service sheet — a ceramic spray sealant (or spray coating, as on their Chevelle and X5 posts) for longer-lasting paint protection and tight water beading.",
+      "icon": "beaker",
+      "image": "generated/statesboro-detailing-gen-4.jpg",
+      "name": "Ceramic Spray Sealant",
+      "price": null
+    },
+    {
+      "blurb": "An add-on from their own posts: by buffing and polishing with their proven system, the team can greatly diminish or remove many surface scratches — potentially saving a trip to the paint shop.",
+      "icon": "paint-brush",
+      "image": "generated/statesboro-detailing-gen-5.jpg",
+      "name": "Scratch Removal",
+      "price": null
+    },
+    {
+      "blurb": "A removal treatment for interiors that have sat too long — the add-on behind several of their transformations, on everything from daily drivers to garage-kept classics.",
+      "icon": "shield-check",
+      "image": "generated/statesboro-detailing-gen-6.jpg",
+      "name": "Mold & Mildew Removal",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Packages",
+    "featuredLabel": "Book A Detail →",
+    "text": "Straight off their published price sheet — three levels, priced by where your car starts, plus the add-ons below. Heavily soiled vehicles and exotics may be higher.",
+    "title": "Pick Your Level Of Clean."
+  },
+  "slug": "statesboro-detailing",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61574977037600",
+    "instagram": "https://www.instagram.com/statesborodetailing"
+  },
+  "theme": {
+    "dark": "#001233",
+    "primary": "#1A8DE8"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Mobile auto detailing",
+  "vibe": "bold"
+}
