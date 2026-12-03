@@ -5,7 +5,11 @@
       "2026-12-02 21:09 ET build start",
       "2026-12-02 ~21:15 research + gates complete (research/research-notes.md): website gate PASS (only web presence is her Bakesy ordering page — an ordering platform, not a website); contact gate PASS (phone + email + IG DM); CONTAMINATION TRAP avoided — the proof post's co-author @ksweets128 is a different business (K-Sweets of Joy, Rincon GA) and none of its facts were used",
       "2026-12-02 ~21:25 assets complete: logo step-3 created, hand-matted per Logan recipe, QA gate PASS on white/dark/cream/mid-tone + junction zoom; hero pair + 12 stills realism-inspected (gen-4 cinnamon rolls regenerated once — levitating roll tell); hero render-size sims PASS",
-      "2026-12-02 ~21:30 JSON written"
+      "2026-12-02 ~21:30 JSON written",
+      "2026-12-02 ~21:33 mocks:check clean for the slug (125 OK / 0 errors fleet-wide, no warning on this slug)",
+      "2026-12-02 ~21:38 local build hung under shared-clone contention (270s, zero output) and was killed — not retried; verification ran in full against the live deploy (standing fleet fallback)",
+      "2026-12-02 ~21:40 published commit b25d7bd (JSON + 15 assets only) -> deploy landed ~21:52 (report commit b25d7bd, slug live, 0 errors). First live pass found the footer map missing: the factory only builds the map when address is non-null — fixed per the fleet no-address precedent (Chrissy's Creations): address set to the locality 'Statesboro, GA', commit 9c7fa70, redeployed and re-verified",
+      "2026-12-02 ~22:05 LIVE VERIFY PASS first-hand on the final deploy (report commit 9c7fa70): page 200 in 0.70s, 112,581 bytes HTML, ~1.07 MB total incl. all images; footer label exact; noindex; Fredoka x8 / Manrope x12 / Pacifico x8 in live markup, Anton 0 refs; real Google Map embed maps.google.com/maps?q=Statesboro,%20GA with output=embed; tel:+19125157745 live; hours rows x3 placements each; 15/15 asset URLs 200; live logo.webp (452x160, alpha) composited clean on dark + white; cupcake points file 200; live CSS bundle carries the 19c053d overflow-x:clip mobile-fit rule. Records: dataset LP-47, Space P47, prospect checkpoint, verify.md. Nobody contacted; sending HELD."
     ],
     "builtFrom": [
       "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). K-Sweets is sheet row 52.",
