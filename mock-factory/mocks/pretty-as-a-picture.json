@@ -17,6 +17,14 @@
       {
         "at": "2026-12-02T20:40-05:00",
         "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — DM Serif Display / Figtree / Fraunces)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00",
+        "stage": "publish (commit d0ac56b, pushed to savannah-io/taylorscollisions1 main — only this slug's JSON + 10 assets staged; mocks:check clean for the slug, 119 OK / 0 errors fleet-wide. Local --local build hit the 240s timeout under shared-clone contention and was killed — verification ran in full against the live deploy, the standing fleet fallback. Production worked through the fleet deploy queue (d2e1a2c → c0138b8 → ddc0c1c) for ~10 min before d0ac56b deployed)"
+      },
+      {
+        "at": "2026-12-02T21:02-05:00",
+        "stage": "live verify PASS (production d0ac56b; report: pretty-as-a-picture live, 0 errors, 0 warnings; live page HTTP 200, 114,874 bytes, ~0.52s fetch, ≈1.43 MB total incl. assets; exact footer label + noindex + real Google Map embed (2430 Walden Way, Statesboro, GA 30458, z15) + tel:+19124860515 + hours placeholder in all 3 placements + her published prices rendering; DECLARED FONTS CONFIRMED RENDERING in live markup — DM Serif Display ×8 / Figtree ×12 / Fraunces ×8, Anton absent (0 refs); 0 Taylor's strings; camera 3D points file live + particles on; all 15 asset URLs 200; LIVE logo.webp (451×160, real alpha) re-composited on cream + plum — clean, spelling exact; mobile fit: built on the current template — the 19c053d overflow-x:clip rule confirmed present in the live CSS bundle; headless 390px measurement unavailable in the build sandbox, recorded in verify.md. Added to dataset as LP-39 + Mock Outreach Order Space LOCAL PROSPECTS section P39 (number taken at write time after re-reading dataset + Space — LP-37/P37 R and S Packing and LP-38/P38 Super Kids landed mid-flight; nothing renumbered) + prospect checkpoint updated)"
       }
     ],
     "builtFrom": [
