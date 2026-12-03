@@ -1,0 +1,367 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:41-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 46)"
+      },
+      {
+        "at": "2026-12-02T20:41-05:00 → 20:52-05:00",
+        "stage": "research + gates (website gate RE-OPENED first-hand at build time: allinallmoversofgeorgia.com is a 2018/2019 MotoCMS template site (mt-1497 template assets) full of unedited template leftovers — a renovation/construction FAQ on a mover’s site, three identical testimonials under three names including “JOHN DOE”, placeholder phone numbers “1234567890” / “+112233445566”, template counters (“689 HELD SHARES”) and a typo’d “OCALL US TODAY” → NOT a complete modern website → BUILD under the Blue Phoenix / Super Kids dated-site standard. Contact gate: phone (912) 785-1252 published on their own site AND their Places record (place_id 27133237066302244) + email customerservice@allinallmoversofgeorgia.com published on their own site — two routes → PASS. Facts pulled from their Places record, their own website and moveBuddha’s published analysis of their Google listing)"
+      },
+      {
+        "at": "2026-12-02T20:52-05:00 → 21:06-05:00",
+        "stage": "assets (logo step-3 CREATED — the only “logo” files on their site are the MotoCMS template’s generic stock truck icon (mt-1497-home-logo.png, 87×78 template art), not a business logo, and no logo exists on any listing or record; created lockup = white “ALL IN ALL” over sky-blue “MOVERS” with blue speed lines on pure black, hand-matted locally per the Logan recipe (smoothstep key + un-premultiply + substance rule), QA composites on white/navy/mid-tone/cream + junction zoom clean; the white line is a dark-surface design — the factory mono variant covers light surfaces (R and S precedent). Hero pair + 11 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; hero render-size measured from the finished files — desktop 1920×1080 subject (blue box truck + two movers carrying the blanket-wrapped sofa, right side) ≈65% width × ~100% height with clean space on the left third; mobile 1080×2160 subject (mover + hand truck stacked with boxes at the truck ramp) ≈90% width × ~85% height, unmistakable. PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:07-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bebas Neue / Manrope / Newsreader)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju’s Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). All in All Movers is sheet row 46.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): All in All Movers — a moving & storage company in Statesboro, GA (Places primary category: Moving & Storage Service). Address 430 Northside Dr W Ste 160, Statesboro, GA 30458 (their Places record, place_id 27133237066302244); phone (912) 785-1252 (their Places record AND their own website agree; matches the sheet); email customerservice@allinallmoversofgeorgia.com (published on their own website). Hours carried from their Places record: Mon–Sat 7:00 AM – 8:00 PM, Sun 8:30 AM – 8:00 PM (their own website prints different, older hours — see fieldGaps). Rating 4.9★ across 45 Google reviews per moveBuddha’s published analysis of their Google listing (updated Oct 2026); one verbatim Google review (Mike Swayne, 5★) republished there with attribution is carried word for word. Their own website publishes: services Residential/Local, Commercial/Office, Box Delivery (packing supplies incl. boxes for clothes and pictures, packing tape), Loading/Unloading, packing equipment/instructions/labor; claims FREE ESTIMATE and FLAT RATE FEES; “SERVING GEORGIA”. Website gate re-judged first-hand: the site is a dated template build full of placeholder content → not a complete modern website → mock built.",
+      "Services are grounded in their own published site list: residential/local moving, commercial/office moving, packing services (their packing team + equipment/labor copy), box delivery & packing supplies (their published box-delivery copy, verbatim subjects), loading & unloading, and Georgia-wide moves (their “SERVING GEORGIA” line). NO prices are published anywhere (free estimates + flat rate fees only) → no prices used."
+    ],
+    "colors": {
+      "accent": "#14B5F0",
+      "dark": "#062840",
+      "primary": "#0B5FA5",
+      "source": "Their own website’s template art carries a bright sky blue — sampled #14B5F0 as the dominant colour of their site’s truck icon art. Palette built from it: royal blue primary #0B5FA5, deep navy ground #062840, and their sky blue #14B5F0 as the accent (and the created logo’s second line). Distinct from the R and S navy/amber palette used for the other Statesboro mover."
+    },
+    "fieldGaps": [
+      "logo: step-3 CREATED because no business logo exists — the only logo files on their website are the MotoCMS template’s generic stock truck icon (mt-1497-home-logo.png / -footer.png, 87×78 template art), which is template clip-art, not their mark, and no logo appears on any listing or record. Created lockup matched to their site’s sky blue and condensed truck-lettering style; hand-matted, QA gate passed incl. composites. The white “ALL IN ALL” line is low-contrast on white/cream BY DESIGN (dark-surface lockup; the factory’s mono variant covers light surfaces — the R and S precedent). Swap in a real logo before send if one surfaces.",
+      "hours CONFLICT: their Places record (carried on the mock) says Mon–Sat 7:00 AM – 8:00 PM, Sun 8:30 AM – 8:00 PM; their own website says Mon–Sat 7 AM – 11 PM, Sun 7:30 AM – 9:30 PM (and also claims “24/7 SERVICES”). The website is a 2019 template and reads stale; the Places hours are the current consumer-facing record. Confirm the true hours before any send.",
+      "website: their site exists but is a dated, half-finished template (renovation FAQ, “JOHN DOE” testimonial, placeholder phone numbers, template counters) — recorded here because the mock is a redesign pitch as much as a first site; the pitch should reference the placeholder content, not claim they have no site.",
+      "prices: the business publishes NO prices anywhere (free estimates + flat rate fees only) → no prices, rates or “from” figures appear anywhere on the mock; the booking section is a free-estimate request, matching how they take work today.",
+      "reviews: rating 4.9★ / 45 is their Google aggregate as analyzed by moveBuddha (Oct 2026). One verbatim Google review (Mike Swayne) was republished with attribution and is carried word for word; two further verbatim texts visible via the aggregator carried no author name → NOT used. The testimonials on their own website are template stock (the identical quote under three names, one of them “JOHN DOE”) → NOT used.",
+      "photos: NO real business photos exist — their website’s imagery is MotoCMS template stock photography, not their crew or trucks → all 13 image instances are generated concept imagery, disclosed as such in the gallery text.",
+      "socials: no Facebook Page or Instagram profile is on record for this business and none was found → social.facebook and social.instagram are null.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Manrope",
+        "display": "Bebas Neue"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — their only published typography is the MotoCMS template’s default sans (their name set as plain template type; no distinctive brand typeface exists to match), so the pairing is a deliberate trade match: Bebas Neue’s tall condensed caps echo moving-truck side lettering and the created logo’s condensed wordmark; Manrope is a clean modern grotesque under it; Newsreader italic accents soften the industrial blue. (b) READABLE — Bebas Neue headings + Manrope body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "No distinctive published brand typography — their website sets “ALL in ALL MOVERS” in the MotoCMS template’s default type and no other branded material exists. Recorded honestly rather than guessed.",
+      "why": "Bebas Neue (display) + Manrope (body) + Newsreader (accent). Distinct across the fleet: Bebas Neue was previously paired only with Inter (Fit by Bzee, Taylor’s) and Jost (Maverick’s); Manrope appears as body under Bricolage/Righteous/Fraunces displays — no mock pairs Bebas Neue with Manrope, and the pairing is visibly different from the other Statesboro mover’s Oswald/Archivo."
+    }
+  },
+  "about": "All in All Movers is a moving & storage company based at 430 Northside Dr W in Statesboro, GA, serving all of Georgia. Their Google listing carries 4.9 stars across 45 reviews, and their own site leads with free estimates and flat rate fees. Their published services cover the whole move — residential and commercial moving, a packing team with all the equipment and supplies, box delivery, and loading & unloading help — seven days a week. Reviewers describe prompt responses, fair quotes, and crews that arrive on time, work efficiently, and keep you informed at every step.",
+  "address": "430 Northside Dr W Ste 160, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Sat 7 AM – 8 PM · Sun 8:30 AM – 8 PM · 430 Northside Dr W, Statesboro",
+    "mobilePill": "Northside Dr W, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "430 Northside Dr W, Ste 160 · Statesboro, GA",
+    "cardTitle": "Get My Free Estimate",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are we moving?",
+      "placeholder": "Whole house, an office, just the big pieces…"
+    },
+    "eyebrow": "Free Estimates · Flat Rate Fees",
+    "footnote": "Prefer to talk it through? Call (912) 785-1252, or email customerservice@allinallmoversofgeorgia.com.",
+    "notesField": {
+      "label": "Tell us about the move",
+      "placeholder": "Where you’re moving from and to, and the dates you’re looking at…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Free Estimate",
+    "text": "Tell them what you’re moving and where it’s going — All in All will come back with your free estimate. Open seven days: Monday to Saturday 7 to 8, Sundays 8:30 to 8."
+  },
+  "businessName": "All in All Movers",
+  "ctaBand": {
+    "bookLabel": "Get My Free Estimate ↓",
+    "callLabel": null,
+    "kicker": "Moving & Storage · Statesboro, GA",
+    "title": [
+      "Ready When",
+      "*You Are.*"
+    ]
+  },
+  "ctaText": "Get A Free Estimate",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "customerservice@allinallmoversofgeorgia.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Manrope",
+    "display": "Bebas Neue"
+  },
+  "footer": {
+    "about": "Statesboro moving & storage with a 4.9-star Google rating — free estimates, flat rate fees, and a crew on the road seven days a week.",
+    "button": {
+      "label": "Get A Free Estimate",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Moving & Storage",
+    "title": "Your move starts here."
+  },
+  "gallery": {
+    "eyebrow": "All in All Movers — The Work",
+    "images": [
+      {
+        "alt": "Inside the truck: furniture and boxes loaded tight, padded and strapped in orderly rows — concept image",
+        "src": "generated/all-in-all-movers-gen-7.jpg"
+      },
+      {
+        "alt": "A mover wheeling a tall stack of sealed boxes up the walkway to a brick Statesboro home — concept image",
+        "src": "generated/all-in-all-movers-gen-8.jpg"
+      },
+      {
+        "alt": "Settled in: a sofa placed in position in a bright new living room, last box waiting — concept image",
+        "src": "generated/all-in-all-movers-gen-9.jpg"
+      },
+      {
+        "alt": "Two movers guiding a blanket-wrapped dresser through a front doorway on a furniture dolly — concept image",
+        "src": "generated/all-in-all-movers-gen-10.jpg"
+      },
+      {
+        "alt": "The truck at dusk outside a Statesboro craftsman home, porch light on — concept image",
+        "src": "generated/all-in-all-movers-gen-11.jpg"
+      }
+    ],
+    "text": "Concept images of the work, shown the way their reviewers describe it — crews that arrive on time, pack carefully, and keep you informed until the last box is placed."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/all-in-all-movers-hero.jpg",
+      "mobile": "generated/all-in-all-movers-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Moving & Storage",
+    "headline": [
+      "We Handle",
+      "*The Whole Move.*"
+    ],
+    "primaryCta": {
+      "label": "Get My Free Estimate",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Work",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Average rating across 45 Google reviews",
+        "value": "4.9★"
+      },
+      {
+        "label": "Days a week the crew is on the road",
+        "value": "7"
+      },
+      {
+        "label": "Estimates — with flat rate fees",
+        "value": "Free"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "7:00 AM – 8:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "8:30 AM – 8:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 785-1252 · Email customerservice@allinallmoversofgeorgia.com",
+    "platform": "Local Prospects sheet row 46 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": "http://allinallmoversofgeorgia.com/"
+  },
+  "logo": {
+    "alt": "All in All Movers",
+    "src": "generated/all-in-all-movers-logo.png",
+    "style": "auto",
+    "withName": false
+  },
+  "map": {
+    "query": "430 Northside Dr W Ste 160, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "box-truck",
+  "model3dTrade": "moving / logistics — box truck (exact stockpile trade match)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get A Free Estimate",
+    "target": "schedule"
+  },
+  "phone": "(912) 785-1252",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [
+      {
+        "label": "Google rating across 45 reviews on their listing",
+        "value": "4.9★"
+      },
+      {
+        "label": "Days a week — open every day, from 7 AM Mon–Sat",
+        "value": "7"
+      },
+      {
+        "label": "Estimates — and flat rate fees, published on their own site",
+        "value": "Free"
+      }
+    ],
+    "numbersTitle": "The numbers check out",
+    "promises": [
+      "Free estimates and flat rate fees — published on their own site",
+      "Open seven days — Mon–Sat 7 AM – 8 PM, Sun 8:30 AM – 8 PM",
+      "A crew their customers call fast, efficient, clean and respectful",
+      "Packing team, supplies and box delivery under one roof",
+      "Based at 430 Northside Dr W, serving Statesboro and all of Georgia"
+    ],
+    "promisesTitle": "The All in All standard",
+    "steps": [
+      {
+        "body": "Call (912) 785-1252 or send the estimate form. All in All publishes free estimates and flat rate fees — and reviewers say the response is prompt and the quote fair.",
+        "icon": "phone",
+        "title": "Call for your free estimate"
+      },
+      {
+        "body": "Their packing team arrives on time with the equipment and supplies — boxes for clothes and pictures included — and packs efficiently, keeping you informed as they go.",
+        "icon": "gift",
+        "title": "They pack & prep"
+      },
+      {
+        "body": "The crew loads, hauls and unloads, and places everything at the new address. One reviewer’s crew had them moved in 110-degree heat and “couldn’t ask for more.”",
+        "icon": "truck",
+        "title": "Move day, handled"
+      }
+    ],
+    "title": [
+      "From first call",
+      "to *settled in.*"
+    ]
+  },
+  "rating": 4.9,
+  "reviewCount": 45,
+  "reviews": [
+    {
+      "text": "Great experience all around. Ms. Coren communicated with me, let me know when they arrived, were early, and the guys worked hard with 110 degree heat index. Couldn’t ask for more",
+      "author": "Mike Swayne",
+      "rating": 5
+    }
+  ],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": "Google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Home moves across Statesboro and Bulloch County — packing equipment, tips, and the labor and support to make your move efficient, in their own words.",
+      "icon": "home",
+      "image": "generated/all-in-all-movers-gen-1.jpg",
+      "name": "Residential & Local Moving",
+      "price": null
+    },
+    {
+      "blurb": "Whether it’s just moving floors or across the country, their movers are experienced and trained to handle office moves effectively — their site’s own description.",
+      "icon": "building",
+      "image": "generated/all-in-all-movers-gen-2.jpg",
+      "name": "Commercial & Office Moving",
+      "price": null
+    },
+    {
+      "blurb": "A packing team that arrives on time and works incredibly efficiently — customers say they were kept informed at every step of the process.",
+      "icon": "gift",
+      "image": "generated/all-in-all-movers-gen-3.jpg",
+      "name": "Packing Services",
+      "price": null
+    },
+    {
+      "blurb": "All the packing supplies, delivered: boxes specifically for clothes and pictures, packing tape and paper — straight from their published service list.",
+      "icon": "shopping-bag",
+      "image": "generated/all-in-all-movers-gen-4.jpg",
+      "name": "Box Delivery & Supplies",
+      "price": null
+    },
+    {
+      "blurb": "Just need the crew? Their team loads and unloads your truck, container or storage unit with the same care as a full-service move.",
+      "icon": "truck",
+      "image": "generated/all-in-all-movers-gen-5.jpg",
+      "name": "Loading & Unloading",
+      "price": null
+    },
+    {
+      "blurb": "Serving Georgia from their Northside Dr base in Statesboro — across town, or across the state.",
+      "icon": "globe",
+      "image": "generated/all-in-all-movers-gen-6.jpg",
+      "name": "Moves Across Georgia",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Do",
+    "featuredLabel": "Get My Free Estimate →",
+    "text": "Every service below is one All in All publishes on its own site — residential and commercial moving, packing, box delivery and loading help from a Statesboro crew, seven days a week."
+  },
+  "slug": "all-in-all-movers",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#062840",
+    "primary": "#0B5FA5"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Moving & storage",
+  "vibe": "bold"
+}
