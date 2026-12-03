@@ -1,0 +1,370 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:31-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 36)"
+      },
+      {
+        "at": "2026-12-02T19:31-05:00 → 19:40-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: the shop's Instagram business profile carries website = null and its only bio link is its own Facebook share link; the Google/Places record carries NO website link; no standalone site, booking site or domain for this shop exists — GATE PASSES, no website. Facts from the shop's own materials: 19 Courtland St, Statesboro, GA 30458 (IG bio + Places record agree; coords 32.4497, -81.7828); phone/text (605) 413-2373 RE-VERIFIED — the 605 number is the shop's own published DM/TEXT line in its Instagram bio and on its Google listing (flag resolved: it is their number, kept as published); business email 818INKDofboro@gmail.com published on the IG business profile; hours per the Google listing — Mon, Tue, Thu, Fri, Sat, Sun 2:00 PM – 10:00 PM, Wednesday not listed (read as closed, flagged); their own description: 'a female owned and operated Tattoo and Piercing shop located downtown Statesboro, Georgia'; artists tagged on the shop profile: @whit_okcink (tattoos) and @thelivingdeadthings (piercings & tattoos); logo FOUND — their real blackletter 818 INK'D logo is the shop's Instagram profile image)"
+      },
+      {
+        "at": "2026-12-02T19:40-05:00 → 19:52-05:00",
+        "stage": "assets (logo step 1 FOUND + step 2 finish: real blackletter logo keyed from its white ground by hand per the Logan recipe — luminance matte with floor cut + despeckle, 6x upscale; v1 matte REJECTED (JPEG mottling survived as grey smudge on light composites) and re-matted tighter; v2 QA composites on white/dark/mid/cream + 2x junction zoom clean, spelling 8-1-8 I-N-K-'-D verified; hero pair + 4 thematic stills generated hyper-realistic, all realism-PASS on inspection; 6 of the shop's own Instagram work photos pulled and shipped (fine-line lily, flash board, industrial piercing, tiny script, jewelry stands, butterflies) — the Friday 13th Jason-mask piece was pulled but deliberately NOT shipped (stylised bloody blade — kept out under the no-graphic-imagery direction for this build, file stays in research/); PIL prep heroes 1920w/1080w, stills + photos 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T19:53-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Righteous / Archivo / Newsreader)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). 818 INK'D is sheet row 36.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): 818 INK'D — tattoo & piercing shop, 19 Courtland St, Statesboro, GA 30458 (the shop's Instagram bio and its Google/Places record agree). Phone/text (605) 413-2373 — published by the shop itself as its 'DM/TEXT' line in its Instagram bio and carried on its Google listing; the sheet's non-GA area-code flag was re-checked and the number is the shop's own. Email 818INKDofboro@gmail.com from the IG business profile. Hours from the Google listing: 2:00 PM – 10:00 PM Sunday, Monday, Tuesday, Thursday, Friday, Saturday; Wednesday absent from the listing (treated as closed, flagged in fieldGaps). Website gate: NO website exists — IG business profile website field is null, its bio link is its own Facebook page, the Places record carries no website link, and no domain or booking-platform site for this shop exists.",
+      "Services are taken ONLY from the shop's own published materials: custom tattoos, fine-line and colour work, tiny script and lettering, piercings (industrial, nose, conch and vertical labret all posted by the shop), flash tattoos (the shop's in-store flash board — 'We add new ones all the time' — and its Friday the 13th flash events) and body jewelry ('We got some cutie jewelry, including some floating navels'). Walk-ins: the shop's own post — 'We are taking walk-ins!' No prices are published anywhere for this shop, so no service carries a price. Artists are named exactly as the shop tags them: Whit @whit_okcink and @thelivingdeadthings; no personal names are published on the shop profile, so handles are used.",
+      "Logo: step 1 FOUND — the shop's real logo (stacked blackletter '818 / INK'D' with its monogram inside the D) is its Instagram profile image; step 2 finish — hand-matted from the 150px source (white ground keyed by luminance with a floor cut and despeckle after v1 kept JPEG mottling) and upscaled 6x. It is a wide-name lockup containing the full business name, so the nav carries the logo itself (withName false).",
+      "Palette: the shop's brand is ink black on white (its real logo). The mock ground is ink black #101014 and the single accent is classic tattoo crimson #C8102E — the red that runs through the shop's own posted work (the Friday 13th pieces, the red-lily fine-line tattoo, the red lamp glow of its downtown corner) — recorded as a design accent drawn from their work, not a sampled logo colour (the logo has none)."
+    ],
+    "colors": {
+      "dark": "#101014",
+      "primary": "#C8102E",
+      "source": "Brand black-and-white from the shop's real logo (pure black lettering on white). Ink-black #101014 ground; crimson #C8102E accent drawn from the red running through the shop's own posted work (Friday 13th pieces, red fine-line lily, crimson lamp in its photos)."
+    },
+    "fieldGaps": [
+      "hours: the Google listing publishes six days (Sun, Mon, Tue, Thu, Fri, Sat 2:00 PM – 10:00 PM) and lists NO Wednesday hours — read as closed Wednesdays and flagged here; confirm with the shop before any send.",
+      "prices: the shop publishes no prices anywhere (Instagram, Facebook, Google) — every service row is unpriced rather than invented; a price list would fill them.",
+      "rating/reviews: NO verified rating is carried — the only review widget found naming Statesboro tattoo artists names different artists (Belle, Chris) and could not be attributed to 818 INK'D, so rating is null, the reviews section is omitted and nothing was invented.",
+      "photos: six of the shop's own Instagram photos ship (fine-line lily, the flash board, an industrial piercing, tiny script, the jewelry stands in the shop window, fine-line butterflies). A seventh pulled photo — their Friday 13th Jason-mask piece — was deliberately NOT shipped (stylised bloody blade; no-graphic-imagery direction for this build) and stays in research/. The hero pair and four stills are AI-GENERATED, hyper-realistic, realism-inspected, and the gallery text discloses the concept interior shot on the page. Full image audit: hero pair NEW (desktop subject — gloved hands tattooing a fine-line floral forearm, right side — measured from object-cover sims of the finished files: desktop slot 1440x640 subject ≈55% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile slot 390x620 from the portrait file — subject ≈95% of width x ~85% of height, unmistakable); gen-1 rotary pen over ink caps KEPT (Custom Tattoos); gen-2 studio interior with flash walls KEPT (gallery); gen-3 jewelry tray with floating navel KEPT (gallery); gen-4 hands drawing flash at a light table KEPT (gallery). Image instances: 16 (hero 1 + 6 service images + 9 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "artists: the shop publishes its artists by Instagram handle only (@whit_okcink, @thelivingdeadthings) — no personal names appear on the shop profile, so the mock uses the handles exactly as published.",
+      "facebook: the social link uses the sheet's recorded Page URL (facebook.com/1193014733892580); the shop's IG bio links the same page through a share URL.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Archivo",
+        "display": "Righteous"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the shop's actual branding is blackletter (its real logo, carried as artwork — script/display lettering lives only inside the logo per the ruleset); the factory library has no blackletter, so the page pairing echoes the poster's vintage sign-painter energy with Righteous, a bold retro display face, while the logo itself carries the true blackletter. (b) READABLE — Righteous is used only at display sizes, Archivo is a clean grotesque body, Newsreader italic accents the highlighted word; no script or display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Blackletter / old-english lettering — the shop's real logo (stacked '818 INK'D' blackletter with monogram) is its only published typography; its posts use plain platform type.",
+      "why": "Righteous (display) is the closest readable echo of vintage tattoo-parlour sign lettering in the factory library; Archivo keeps body text clean against the heavy logo; Newsreader italic gives the accent word a print-shop note. Distinct across the fleet: no other mock pairs Righteous with Archivo (Starling used Archivo Black/Inter, Kingdom Cuts Oswald/Barlow, Wet Whipz Barlow Condensed/Archivo)."
+    }
+  },
+  "about": "818 INK'D is a female owned and operated tattoo and piercing shop in downtown Statesboro, Georgia — the shop's own words. At 19 Courtland St you'll find custom tattoos, fine-line and tiny script work, piercings and a flash board that keeps growing, from Whit (@whit_okcink) and @thelivingdeadthings. Walk-ins are welcome, and the fastest way in is a DM or a text to (605) 413-2373.",
+  "address": "19 Courtland St, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Open 2 PM – 10 PM · Closed Wednesdays · 19 Courtland St, Downtown Statesboro",
+    "mobilePill": "Courtland St, Downtown",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "19 Courtland St · Statesboro, GA",
+    "cardTitle": "Book Tattoos & Piercings",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you getting?",
+      "placeholder": "Custom piece, flash design, a piercing…"
+    },
+    "eyebrow": "Book A Session",
+    "footnote": "The shop is closed Wednesdays. Walk-ins are welcome when chairs are open — DM or text (605) 413-2373 to check today's chairs.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Reference photos, placement, size…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Session",
+    "text": "Send a request, DM the shop on Instagram or text (605) 413-2373 — bring your idea or pick a design off the flash board when you get here.",
+    "title": [
+      "Book Your",
+      "Session"
+    ]
+  },
+  "businessName": "818 INK'D",
+  "ctaBand": {
+    "bookLabel": "Book Your Session ↓",
+    "callLabel": null,
+    "kicker": "Custom Tattoos · Fine-Line · Script · Piercings · Flash · Jewelry",
+    "title": [
+      "Walk In.",
+      "Get *Ink'D.*"
+    ]
+  },
+  "ctaText": "Book Your Session",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "818INKDofboro@gmail.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Archivo",
+    "display": "Righteous"
+  },
+  "footer": {
+    "about": "Tattoo & piercing shop at 19 Courtland St in downtown Statesboro — custom tattoos, fine-line work, piercings and flash, female owned and operated.",
+    "button": {
+      "label": "Book Your Session",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Get inked downtown."
+  },
+  "gallery": {
+    "eyebrow": "818 INK'D — Fresh Work & The Shop",
+    "images": [
+      {
+        "alt": "Fine-line lilies in soft pink on an upper arm — tattoo by the 818 INK'D team, from the shop's Instagram",
+        "src": "generated/818-inkd-photo-1.jpg"
+      },
+      {
+        "alt": "The shop's flash board — hand-drawn designs pinned up and ready to tattoo, from the shop's Instagram",
+        "src": "generated/818-inkd-photo-2.jpg"
+      },
+      {
+        "alt": "A fresh industrial piercing with crystal ends, from the shop's Instagram",
+        "src": "generated/818-inkd-photo-3.jpg"
+      },
+      {
+        "alt": "Tiny script lettering on a forearm — 'all for His glory' — from the shop's Instagram",
+        "src": "generated/818-inkd-photo-4.jpg"
+      },
+      {
+        "alt": "Two fine-line butterflies on a hip, from the shop's Instagram",
+        "src": "generated/818-inkd-photo-6.jpg"
+      },
+      {
+        "alt": "Body jewelry stands in the shop's Courtland St window, from the shop's Instagram",
+        "src": "generated/818-inkd-photo-5.jpg"
+      },
+      {
+        "alt": "Inside the studio — black stations, walls of framed flash and the jewelry case — 818 INK'D concept imagery",
+        "src": "generated/818-inkd-gen-2.jpg"
+      },
+      {
+        "alt": "Drawing tomorrow’s flash at the light table — balloon dogs and shells in fine line — 818 INK’D concept imagery",
+        "src": "generated/818-inkd-gen-4.jpg"
+      },
+      {
+        "alt": "Gem ends and a floating navel piece on black velvet in the jewelry case — 818 INK’D concept imagery",
+        "src": "generated/818-inkd-gen-3.jpg"
+      }
+    ],
+    "text": "Fresh fine-line work, the flash board, piercings and the jewelry case — straight from the shop’s own Instagram. (The studio scenes are concept imagery for this mock; the work photos are the shop’s own.)",
+    "title": "The Work."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/818-inkd-hero.jpg",
+      "mobile": "generated/818-inkd-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Downtown Statesboro, GA · Tattoos & Piercings · Walk-Ins Welcome",
+    "headline": [
+      "Custom Tattoos.",
+      "Clean *Piercings.*"
+    ],
+    "primaryCta": {
+      "label": "Book Your Session",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Courtland St — downtown Statesboro, GA 30458",
+        "value": "19"
+      },
+      {
+        "label": "Days a week — 2 PM to 10 PM, closed Wednesdays",
+        "value": "6"
+      },
+      {
+        "label": "Artists tagged on the shop's Instagram",
+        "value": "2"
+      }
+    ],
+    "subheadline": "818 INK'D is a female owned and operated tattoo & piercing shop at 19 Courtland St in downtown Statesboro — custom tattoos, fine-line and tiny script work, piercings, and a flash board that never stops growing. Walk-ins welcome; DM or text (605) 413-2373 to book.",
+    "tagline": "Custom Tattoos · Fine-Line & Script · Piercings · Flash Board · Body Jewelry"
+  },
+  "hours": [
+    {
+      "days": "Monday – Tuesday",
+      "time": "2:00 PM – 10:00 PM"
+    },
+    {
+      "days": "Wednesday",
+      "time": "Closed"
+    },
+    {
+      "days": "Thursday – Sunday",
+      "time": "2:00 PM – 10:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Instagram DM @818inkd · Text/phone (605) 413-2373 · Email 818INKDofboro@gmail.com · Facebook Page message",
+    "platform": "Local Prospects sheet row 36 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/p/DeIAXBvKC2a/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "818 INK'D — Tattoo & Piercing, Statesboro GA",
+    "src": "generated/818-inkd-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "19 Courtland St, Statesboro, GA 30458",
+    "zoom": 16
+  },
+  "model3d": "tattoo-machine",
+  "model3dTrade": "tattoo & piercing — tattoo machine",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "The Shop",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book Your Session",
+    "target": "schedule"
+  },
+  "phone": "(605) 413-2373",
+  "process": {
+    "eyebrow": "The Shop",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Walk-ins welcome when chairs are open",
+      "DM or text (605) 413-2373 to book",
+      "Downtown at 19 Courtland St, by the courthouse square",
+      "Piercing specials — watch the shop's Instagram",
+      "New flash pinned to the board all the time"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "In the shop's own words: 'We are a female owned and operated Tattoo and Piercing shop located downtown Statesboro, Georgia.' That welcome runs through everything at 19 Courtland St.",
+        "icon": "user-group",
+        "title": "Female Owned & Operated"
+      },
+      {
+        "body": "Whit — @whit_okcink — tattoos: horror pieces, clean colour and the tiny script the shop is known for. @thelivingdeadthings handles piercings — industrials, conch, nose and vertical labrets — and tattoos too. Follow both from the shop's bio.",
+        "icon": "paint-brush",
+        "title": "The Artists"
+      },
+      {
+        "body": "The shop keeps a flash board on the wall and adds new designs all the time — pick one and get it the same day. On Friday the 13th the shop opens at 10 AM and runs pre-sized flash designs all day.",
+        "icon": "fire",
+        "title": "The Flash Board"
+      },
+      {
+        "body": "'We are taking walk-ins!' — when a chair is open, it's yours. Afternoons from 2 PM, six days a week; the shop rests on Wednesdays.",
+        "icon": "clock",
+        "title": "Walk-Ins Welcome"
+      }
+    ],
+    "text": "818 INK'D sits at 19 Courtland St in the middle of downtown Statesboro — a female owned and operated shop built around clean work and a friendly chair. Custom pieces, fine-line favourites, piercings and flash: the shop posts its fresh work on Instagram almost daily, runs piercing specials on weekends, and turns Friday the 13th into an all-day flash event.",
+    "title": [
+      "Downtown Ink,",
+      "Done *Friendly.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Your idea, drawn for you — horror pieces, bold designs and one-off work built with Whit (@whit_okcink) from sketch to finished tattoo.",
+      "icon": "paint-brush",
+      "image": "generated/818-inkd-gen-1.jpg",
+      "name": "Custom Tattoos"
+    },
+    {
+      "blurb": "Delicate lines and clean colour are the shop's signature — the fine-line lilies and florals all over its Instagram come from this chair.",
+      "icon": "swatch",
+      "image": "generated/818-inkd-photo-1.jpg",
+      "name": "Fine-Line & Colour Tattoos"
+    },
+    {
+      "blurb": "'We absolutely love small script around here' — tiny lettering, names and phrases in a steady fine line, the shop's most-requested style.",
+      "icon": "sparkles",
+      "image": "generated/818-inkd-photo-4.jpg",
+      "name": "Script & Lettering"
+    },
+    {
+      "blurb": "Industrials, nose, conch and vertical labrets by @thelivingdeadthings — clean work, and piercing specials pop up on the shop's Instagram.",
+      "icon": "star",
+      "image": "generated/818-inkd-photo-3.jpg",
+      "name": "Piercings"
+    },
+    {
+      "blurb": "The board on the wall keeps growing — 'We add new ones all the time so come in and check em out!' Friday the 13th means pre-sized flash, all day.",
+      "icon": "fire",
+      "image": "generated/818-inkd-photo-2.jpg",
+      "name": "Flash Tattoos & Friday 13th"
+    },
+    {
+      "blurb": "Jewelry in the shop, including the floating navels the shop just stocked — swap your healed piercing into something cuter.",
+      "icon": "shopping-bag",
+      "image": "generated/818-inkd-photo-5.jpg",
+      "name": "Body Jewelry"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book Your Session →",
+    "text": "Tattoos and piercings under one roof at 19 Courtland St — custom work, fine-line favourites, flash off the board and jewelry in the case. No prices are posted online; DM or text the shop for a quote on your idea.",
+    "title": "Ink & Piercings, One Shop."
+  },
+  "slug": "818-inkd",
+  "social": {
+    "facebook": "https://www.facebook.com/1193014733892580",
+    "instagram": "https://www.instagram.com/818inkd"
+  },
+  "theme": {
+    "dark": "#101014",
+    "primary": "#C8102E"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Tattoo & piercing shop",
+  "vibe": "bold"
+}
