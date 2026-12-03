@@ -1,1 +1,349 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":[{"at":"2026-12-02T22:02-05:00","stage":"build start (Step 2 local prospect — Local Prospects sheet row 59, worklist #58)"},{"at":"2026-12-02T22:02-05:00 → 22:14-05:00","stage":"research + gates (website gate RE-CHECKED first-hand at build time: the only website link on record — heavenlyboutiquellc.org, from their IG bio — is DEAD: DNS resolves but the server returns an empty reply on http and https, no page loads; searches for a Shopify/CommentSold/storefront for THIS Statesboro business surface only same-named businesses in other states (Mount Vernon KY, Kankakee IL, Puerto Rico) — none of their facts used → GATE PASSES, no website/storefront exists. Contact gate: phone (912) 677-6381 AND email HeavenlyBoutique03@gmail.com both published in the business's own Instagram business info + IG DM @heave_nlyboutique — three working routes. Facts confirmed from their own materials: trade = women's clothing store / boutique (their Places record, place_id 771557388487004: Women's Clothing Store; offerings Handbags, Jewelry, Accessories, Women's apparel); hours Mon–Fri 8:00 AM – 6:00 PM, Sat 10:00 AM – 3:00 PM per their Places record (Sun unpublished); NO street address published anywhere (Places gives locality Statesboro, GA + coordinates only); bio 'Fearfully and Wonderfully Made by God' + payment methods Sezzle and Afterpay; IG 569 followers / 1,198 posts; no rating on the Places record → none featured)"},{"at":"2026-12-02T22:14-05:00 → 22:38-05:00","stage":"assets (logo step-2 EXACT RECREATION — their real logo exists only as a 150×150 IG profile image (gold ring badge: woman silhouette, 'Heavenly' wordmark, 'BOUTIQUE L.L.C.', tagline, floral flourish); a ×6 upscale of the original was tried first and FAILED the QA gate (JPEG speckle, melted figure), so the logo was regenerated from the original as reference at 1600px, the generator's duplicated bottom tagline strip cropped out, hand-matted locally per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 cut), spelling verified letter-by-letter, QA composites on white/navy/mid/cream + junction zoom clean; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-inspected on a contact sheet — photoreal, no faces, no text/logos, natural hands in the one hands still; PIL prep + weight pass: hero 1920w q80, stills 1280w q80. Canva finish could not run via the connector (standing fleet gap) — assets finished locally per the Logan recipe, recorded not skipped)"},{"at":"2026-12-02T22:38-05:00","stage":"JSON written (rich Eclipse schema; top-level fonts field set explicitly)"}],"fieldGaps":["address: NO street address is published anywhere for this business (their Places record gives locality 'Statesboro, GA' + coordinates only; their IG business info carries no street address) — the mock uses the documented no-address handling: address field carries the locality, announcement showAddress=false, and the map embeds the business name + locality query (never an invented street address). Swap in the real address before any send if one surfaces.","hours: Sunday hours are not published anywhere (their Places record lists Mon–Sat only) — the mock carries the honest row 'Call ahead — (912) 677-6381' rather than invented times or a claimed closure.","services: the business publishes category-level offerings only (their Places record: Women's apparel, Handbags, Jewelry, Accessories) and NO item menu or prices anywhere — the six shop sections are built strictly on those published categories plus their own feed's evidenced Sunday/church-attire focus, presented WITHOUT prices or product-specific claims. Swap in the real product list before any send.","rating/reviews: no rating is published on their Places record → rating null, reviews section omitted, nothing invented.","photos: the business's own Instagram feed is overwhelmingly personal/church content (personal photos are barred as mock assets) and carries no pullable product photography — all site imagery is AI-GENERATED, hyper-realistic, realism-inspected, and disclosed as concept imagery in the gallery alt text; swap in their real product photos on the live site.","logo: step-2 EXACT RECREATION (their real logo exists only at 150×150; the direct upscale failed QA) — regenerated from the original artwork as reference, matched element-for-element (gold ring, woman silhouette, wordmark, 'BOUTIQUE L.L.C.', tagline, floral flourish); recorded per the Dec 1, 2026 logo amendment.","hero render-size check (composition-measured from the finished files): desktop hero 1920×1280 — subject (dress rack + gowned dress form + handbag shelves, right side) ≈58% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile hero 1280×1920 — subject (champagne gown on dress form, centre-frame) ≈85% of width × ~95% of height, unmistakable. Both PASS the Dec 1 render-size rule."],"fonts":{"chosen":{"accent":"Great Vibes","body":"Jost","display":"Bodoni Moda"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — their real branding is an elegant gold script wordmark over spaced serif capitals ('BOUTIQUE L.L.C.') on black; Bodoni Moda's fashion didone is the library's closest match to that editorial serif register, Jost's geometric elegance keeps body text boutique-clean, and the Great Vibes script accent echoes their script wordmark in the highlighted headline words only. (b) READABLE — Bodoni Moda and Jost are clean, highly legible faces; script is confined to the accent highlights and the logo artwork itself, never body text. DISTINCTNESS: no other fleet mock uses Great Vibes anywhere, and the Bodoni/Jost/Great Vibes trio differs from the nearest neighbours (Lori Grice Bodoni Moda/Montserrat/Cormorant Garamond; Chrissy's Playfair Display/Jost/Newsreader) on body + accent."}},"about":"Heavenly Boutique L.L.C. is a women's boutique in Statesboro, Georgia — dresses and women's apparel, handbags, jewelry and accessories, chosen with one promise over the door: fearfully and wonderfully made. The shop is open Monday to Saturday, and Sezzle and Afterpay are both welcome, so the piece you love can go home with you today.","address":"Statesboro, GA","announcement":{"hours":"Mon–Fri 8 AM – 6 PM · Sat 10 AM – 3 PM · Statesboro, GA","mobilePill":"Statesboro, GA","showAddress":false},"booking":{"cardSubtitle":"Statesboro, GA · (912) 677-6381","cardTitle":"Plan Your Visit","closedDays":[],"closedNote":null,"extraField":{"label":"What are you shopping for?","placeholder":"A Sunday dress, a handbag, a gift…"},"eyebrow":"Plan Your Visit","footnote":"Shopping for Sunday, a wedding or a special occasion? Call ahead and we'll point you to the right rack.","notesField":{"label":"Anything we should know?","placeholder":"The occasion, your size, the date you need it…"},"slots":null,"submitLabel":"Request This Visit","text":"Call, email or send a request — tell us what you're shopping for and when you'd like to come by, and we'll take it from there.","title":["Plan Your","Visit"]},"businessName":"Heavenly Boutique L.L.C.","ctaBand":{"bookLabel":"Plan Your Visit ↓","callLabel":null,"kicker":"Dresses · Handbags · Jewelry · Accessories · Sunday Best","title":["Fearfully And","*Wonderfully Made.*"]},"ctaText":"Plan Your Visit","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":"HeavenlyBoutique03@gmail.com","fonts":{"accent":"Great Vibes","body":"Jost","display":"Bodoni Moda"},"footer":{"about":"Heavenly Boutique L.L.C. is a Statesboro, GA women's boutique — apparel, handbags, jewelry and accessories, Monday to Saturday.","button":{"label":"Plan Your Visit","target":"schedule"},"extraLink":null,"kicker":"Ready when you are","title":"Say hello."},"gallery":{"eyebrow":"Heavenly Boutique — Inside The Shop","images":[{"alt":"Inside the boutique — racks of cream and blush dresses under a chandelier — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-8.jpg"},{"alt":"An ivory lace dress with a gold sash on a dress form in golden window light — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-10.jpg"},{"alt":"Elegant heels in nude, blush and gold on tiered shelves — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-7.jpg"},{"alt":"Scarves, a belt and a clutch styled on a boutique table — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-4.jpg"},{"alt":"A gold bracelet fastened over a cream silk sleeve — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-9.jpg"},{"alt":"Structured handbags with gold clasps on glass shelves — Heavenly Boutique concept imagery","src":"generated/heavenly-boutique-gen-2.jpg"}]},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/heavenly-boutique-hero.jpg","mobile":"generated/heavenly-boutique-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Women's Boutique · Apparel, Handbags & Jewelry","headline":["Beautifully Dressed,","*Wonderfully Made.*"],"primaryCta":{"label":"Plan Your Visit","target":"schedule"},"scrollCue":"See The Shop","secondaryCta":{"label":"Browse The Racks","target":"services"},"stats":[{"label":"Days a week — Monday to Saturday","value":"6"},{"label":"Ways to shop — apparel, handbags, jewelry, accessories","value":"4"},{"label":"Pay-later options — Sezzle & Afterpay","value":"2"}],"subheadline":"Heavenly Boutique L.L.C. is a Statesboro women's boutique — dresses and apparel, handbags, jewelry and accessories, picked to help you walk in covered in grace. Open Monday to Saturday; one call starts it: (912) 677-6381."},"hours":[{"days":"Monday – Friday","time":"8:00 AM – 6:00 PM"},{"days":"Saturday","time":"10:00 AM – 3:00 PM"},{"days":"Sunday","time":"Call ahead — (912) 677-6381"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 677-6381 · Email HeavenlyBoutique03@gmail.com · IG DM @heave_nlyboutique","platform":"Local Prospects sheet row 59 (source: Instagram)","postDate":null,"sourcePostUrl":"https://www.instagram.com/heave_nlyboutique/"},"logo":{"alt":"Heavenly Boutique L.L.C.","src":"generated/heavenly-boutique-logo.png","withName":false},"map":{"query":"Heavenly Boutique, Statesboro, GA","zoom":15},"model3d":"dress-form","model3dTrade":"retail/fashion, boutique — dress form","nav":[{"label":"Home","target":"top"},{"label":"Shop","target":"services"},{"label":"Gallery","target":"gallery"},{"label":"How It Works","target":"process"}],"navCta":{"label":"Plan Your Visit","target":"schedule"},"phone":"(912) 677-6381","process":{"eyebrow":"How Shopping Works","numbers":[],"numbersTitle":null,"promises":["Apparel, handbags, jewelry & accessories under one roof","Sezzle & Afterpay both welcome","Open Monday to Saturday","One call starts it — (912) 677-6381"],"promisesTitle":"What you can expect","steps":[{"body":"Call (912) 677-6381 or message @heave_nlyboutique — tell us the occasion and what you're dreaming of wearing to it.","icon":"phone","title":"Say Hello"},{"body":"Dresses and everyday pieces, Sunday best, handbags, jewelry and the finishing touches — browse it all in one stop.","icon":"shopping-bag","title":"Browse The Racks"},{"body":"Pay in full, or split it up — the boutique takes Sezzle and Afterpay, so the right piece doesn't have to wait.","icon":"tag","title":"Pay Your Way"},{"body":"Leave dressed for the occasion — fearfully and wonderfully made, and feeling every bit of it.","icon":"heart","title":"Leave Wonderfully Made"}]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":null,"reviewsSource":null,"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"The heart of the shop — dresses and women's pieces for every day and every occasion, in the creams, blushes and golds the boutique is known for.","icon":"shopping-bag","image":"generated/heavenly-boutique-gen-1.jpg","name":"Women's Dresses & Apparel","price":null},{"blurb":"Sunday morning is this boutique's home turf — modest, classy pieces for church, revivals and every service on the calendar.","icon":"sun","image":"generated/heavenly-boutique-gen-10.jpg","name":"Sunday & Church Attire","price":null},{"blurb":"Structured handbags and purses with gold hardware — the finishing piece that carries the whole outfit, and everything in it.","icon":"tag","image":"generated/heavenly-boutique-gen-2.jpg","name":"Handbags & Purses","price":null},{"blurb":"Gold necklaces, earrings and bracelets that catch the light — layered up for Sunday or kept simple for every day.","icon":"sparkles","image":"generated/heavenly-boutique-gen-3.jpg","name":"Jewelry","price":null},{"blurb":"Hats, scarves, belts and the little extras — the details that take an outfit from nice to unforgettable.","icon":"heart","image":"generated/heavenly-boutique-gen-5.jpg","name":"Hats & Accessories","price":null},{"blurb":"Birthdays, Mother's Day, just-because — a beautiful piece, bagged and bowed, ready to hand to somebody you love.","icon":"gift","image":"generated/heavenly-boutique-gen-6.jpg","name":"Gifts & Special Occasions","price":null}],"servicesSection":{"button":null,"eyebrow":"The Shop","featuredLabel":"Plan Your Visit →","text":"Everything below is on the racks in Statesboro — apparel, handbags, jewelry and accessories. Come browse, or call ahead and tell us the occasion.","title":"Everything A Woman Needs To Shine."},"slug":"heavenly-boutique","social":{"facebook":null,"instagram":"https://www.instagram.com/heave_nlyboutique"},"theme":{"dark":"#16100A","primary":"#A87F2D"},"town":"Statesboro, GA","trade":"Women's boutique — apparel, handbags, jewelry & accessories","vibe":"soft-luxe"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T22:02-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 59, worklist #58)"
+      },
+      {
+        "at": "2026-12-02T22:02-05:00 → 22:14-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: the only website link on record — heavenlyboutiquellc.org, from their IG bio — is DEAD: DNS resolves but the server returns an empty reply on http and https, no page loads; searches for a Shopify/CommentSold/storefront for THIS Statesboro business surface only same-named businesses in other states (Mount Vernon KY, Kankakee IL, Puerto Rico) — none of their facts used → GATE PASSES, no website/storefront exists. Contact gate: phone (912) 677-6381 AND email HeavenlyBoutique03@gmail.com both published in the business's own Instagram business info + IG DM @heave_nlyboutique — three working routes. Facts confirmed from their own materials: trade = women's clothing store / boutique (their Places record, place_id 771557388487004: Women's Clothing Store; offerings Handbags, Jewelry, Accessories, Women's apparel); hours Mon–Fri 8:00 AM – 6:00 PM, Sat 10:00 AM – 3:00 PM per their Places record (Sun unpublished); NO street address published anywhere (Places gives locality Statesboro, GA + coordinates only); bio 'Fearfully and Wonderfully Made by God' + payment methods Sezzle and Afterpay; IG 569 followers / 1,198 posts; no rating on the Places record → none featured)"
+      },
+      {
+        "at": "2026-12-02T22:14-05:00 → 22:38-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION — their real logo exists only as a 150×150 IG profile image (gold ring badge: woman silhouette, 'Heavenly' wordmark, 'BOUTIQUE L.L.C.', tagline, floral flourish); a ×6 upscale of the original was tried first and FAILED the QA gate (JPEG speckle, melted figure), so the logo was regenerated from the original as reference at 1600px, the generator's duplicated bottom tagline strip cropped out, hand-matted locally per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 cut), spelling verified letter-by-letter, QA composites on white/navy/mid/cream + junction zoom clean; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-inspected on a contact sheet — photoreal, no faces, no text/logos, natural hands in the one hands still; PIL prep + weight pass: hero 1920w q80, stills 1280w q80. Canva finish could not run via the connector (standing fleet gap) — assets finished locally per the Logan recipe, recorded not skipped)"
+      },
+      {
+        "at": "2026-12-02T22:38-05:00",
+        "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly)"
+      },
+      {
+        "at": "2026-12-02T22:38-05:00 → 23:19-05:00",
+        "stage": "publish (factory commit 30104dc; deploy queued behind sibling commits, production confirmed at commit 30104dc — slug live, 0 errors, 0 warnings)"
+      },
+      {
+        "at": "2026-12-02T23:19-05:00",
+        "stage": "live verify PASS (all Dec 1 checklist items first-hand on the live page: footer label exact, noindex, fonts Bodoni Moda/Jost/Great Vibes rendering with Anton 0 refs, business-name + locality map embed, hours x3 placements, tel link, 15/15 assets + dress-form points file 200, live logo.webp re-QA clean on cream + navy, overflow-x:clip in live CSS bundle) — records: dataset LP-55, Space P55, checkpoint #58, verify.md. Nobody contacted; sending HELD"
+      }
+    ],
+    "fieldGaps": [
+      "address: NO street address is published anywhere for this business (their Places record gives locality 'Statesboro, GA' + coordinates only; their IG business info carries no street address) — the mock uses the documented no-address handling: address field carries the locality, announcement showAddress=false, and the map embeds the business name + locality query (never an invented street address). Swap in the real address before any send if one surfaces.",
+      "hours: Sunday hours are not published anywhere (their Places record lists Mon–Sat only) — the mock carries the honest row 'Call ahead — (912) 677-6381' rather than invented times or a claimed closure.",
+      "services: the business publishes category-level offerings only (their Places record: Women's apparel, Handbags, Jewelry, Accessories) and NO item menu or prices anywhere — the six shop sections are built strictly on those published categories plus their own feed's evidenced Sunday/church-attire focus, presented WITHOUT prices or product-specific claims. Swap in the real product list before any send.",
+      "rating/reviews: no rating is published on their Places record → rating null, reviews section omitted, nothing invented.",
+      "photos: the business's own Instagram feed is overwhelmingly personal/church content (personal photos are barred as mock assets) and carries no pullable product photography — all site imagery is AI-GENERATED, hyper-realistic, realism-inspected, and disclosed as concept imagery in the gallery alt text; swap in their real product photos on the live site.",
+      "logo: step-2 EXACT RECREATION (their real logo exists only at 150×150; the direct upscale failed QA) — regenerated from the original artwork as reference, matched element-for-element (gold ring, woman silhouette, wordmark, 'BOUTIQUE L.L.C.', tagline, floral flourish); recorded per the Dec 1, 2026 logo amendment.",
+      "hero render-size check (composition-measured from the finished files): desktop hero 1920×1280 — subject (dress rack + gowned dress form + handbag shelves, right side) ≈58% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile hero 1280×1920 — subject (champagne gown on dress form, centre-frame) ≈85% of width × ~95% of height, unmistakable. Both PASS the Dec 1 render-size rule."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Great Vibes",
+        "body": "Jost",
+        "display": "Bodoni Moda"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — their real branding is an elegant gold script wordmark over spaced serif capitals ('BOUTIQUE L.L.C.') on black; Bodoni Moda's fashion didone is the library's closest match to that editorial serif register, Jost's geometric elegance keeps body text boutique-clean, and the Great Vibes script accent echoes their script wordmark in the highlighted headline words only. (b) READABLE — Bodoni Moda and Jost are clean, highly legible faces; script is confined to the accent highlights and the logo artwork itself, never body text. DISTINCTNESS: no other fleet mock uses Great Vibes anywhere, and the Bodoni/Jost/Great Vibes trio differs from the nearest neighbours (Lori Grice Bodoni Moda/Montserrat/Cormorant Garamond; Chrissy's Playfair Display/Jost/Newsreader) on body + accent."
+    }
+  },
+  "about": "Heavenly Boutique L.L.C. is a women's boutique in Statesboro, Georgia — dresses and women's apparel, handbags, jewelry and accessories, chosen with one promise over the door: fearfully and wonderfully made. The shop is open Monday to Saturday, and Sezzle and Afterpay are both welcome, so the piece you love can go home with you today.",
+  "address": "Statesboro, GA",
+  "announcement": {
+    "hours": "Mon–Fri 8 AM – 6 PM · Sat 10 AM – 3 PM · Statesboro, GA",
+    "mobilePill": "Statesboro, GA",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Statesboro, GA · (912) 677-6381",
+    "cardTitle": "Plan Your Visit",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you shopping for?",
+      "placeholder": "A Sunday dress, a handbag, a gift…"
+    },
+    "eyebrow": "Plan Your Visit",
+    "footnote": "Shopping for Sunday, a wedding or a special occasion? Call ahead and we'll point you to the right rack.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "The occasion, your size, the date you need it…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Visit",
+    "text": "Call, email or send a request — tell us what you're shopping for and when you'd like to come by, and we'll take it from there.",
+    "title": [
+      "Plan Your",
+      "Visit"
+    ]
+  },
+  "businessName": "Heavenly Boutique L.L.C.",
+  "ctaBand": {
+    "bookLabel": "Plan Your Visit ↓",
+    "callLabel": null,
+    "kicker": "Dresses · Handbags · Jewelry · Accessories · Sunday Best",
+    "title": [
+      "Fearfully And",
+      "*Wonderfully Made.*"
+    ]
+  },
+  "ctaText": "Plan Your Visit",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "HeavenlyBoutique03@gmail.com",
+  "fonts": {
+    "accent": "Great Vibes",
+    "body": "Jost",
+    "display": "Bodoni Moda"
+  },
+  "footer": {
+    "about": "Heavenly Boutique L.L.C. is a Statesboro, GA women's boutique — apparel, handbags, jewelry and accessories, Monday to Saturday.",
+    "button": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Say hello."
+  },
+  "gallery": {
+    "eyebrow": "Heavenly Boutique — Inside The Shop",
+    "images": [
+      {
+        "alt": "Inside the boutique — racks of cream and blush dresses under a chandelier — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-8.jpg"
+      },
+      {
+        "alt": "An ivory lace dress with a gold sash on a dress form in golden window light — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-10.jpg"
+      },
+      {
+        "alt": "Elegant heels in nude, blush and gold on tiered shelves — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-7.jpg"
+      },
+      {
+        "alt": "Scarves, a belt and a clutch styled on a boutique table — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-4.jpg"
+      },
+      {
+        "alt": "A gold bracelet fastened over a cream silk sleeve — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-9.jpg"
+      },
+      {
+        "alt": "Structured handbags with gold clasps on glass shelves — Heavenly Boutique concept imagery",
+        "src": "generated/heavenly-boutique-gen-2.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/heavenly-boutique-hero.jpg",
+      "mobile": "generated/heavenly-boutique-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Women's Boutique · Apparel, Handbags & Jewelry",
+    "headline": [
+      "Beautifully Dressed,",
+      "*Wonderfully Made.*"
+    ],
+    "primaryCta": {
+      "label": "Plan Your Visit",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Shop",
+    "secondaryCta": {
+      "label": "Browse The Racks",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Days a week — Monday to Saturday",
+        "value": "6"
+      },
+      {
+        "label": "Ways to shop — apparel, handbags, jewelry, accessories",
+        "value": "4"
+      },
+      {
+        "label": "Pay-later options — Sezzle & Afterpay",
+        "value": "2"
+      }
+    ],
+    "subheadline": "Heavenly Boutique L.L.C. is a Statesboro women's boutique — dresses and apparel, handbags, jewelry and accessories, picked to help you walk in covered in grace. Open Monday to Saturday; one call starts it: (912) 677-6381."
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "8:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "10:00 AM – 3:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Call ahead — (912) 677-6381"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 677-6381 · Email HeavenlyBoutique03@gmail.com · IG DM @heave_nlyboutique",
+    "platform": "Local Prospects sheet row 59 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/heave_nlyboutique/"
+  },
+  "logo": {
+    "alt": "Heavenly Boutique L.L.C.",
+    "src": "generated/heavenly-boutique-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Heavenly Boutique, Statesboro, GA",
+    "zoom": 15
+  },
+  "model3d": "dress-form",
+  "model3dTrade": "retail/fashion, boutique — dress form",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Shop",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Plan Your Visit",
+    "target": "schedule"
+  },
+  "phone": "(912) 677-6381",
+  "process": {
+    "eyebrow": "How Shopping Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Apparel, handbags, jewelry & accessories under one roof",
+      "Sezzle & Afterpay both welcome",
+      "Open Monday to Saturday",
+      "One call starts it — (912) 677-6381"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 677-6381 or message @heave_nlyboutique — tell us the occasion and what you're dreaming of wearing to it.",
+        "icon": "phone",
+        "title": "Say Hello"
+      },
+      {
+        "body": "Dresses and everyday pieces, Sunday best, handbags, jewelry and the finishing touches — browse it all in one stop.",
+        "icon": "shopping-bag",
+        "title": "Browse The Racks"
+      },
+      {
+        "body": "Pay in full, or split it up — the boutique takes Sezzle and Afterpay, so the right piece doesn't have to wait.",
+        "icon": "tag",
+        "title": "Pay Your Way"
+      },
+      {
+        "body": "Leave dressed for the occasion — fearfully and wonderfully made, and feeling every bit of it.",
+        "icon": "heart",
+        "title": "Leave Wonderfully Made"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The heart of the shop — dresses and women's pieces for every day and every occasion, in the creams, blushes and golds the boutique is known for.",
+      "icon": "shopping-bag",
+      "image": "generated/heavenly-boutique-gen-1.jpg",
+      "name": "Women's Dresses & Apparel",
+      "price": null
+    },
+    {
+      "blurb": "Sunday morning is this boutique's home turf — modest, classy pieces for church, revivals and every service on the calendar.",
+      "icon": "sun",
+      "image": "generated/heavenly-boutique-gen-10.jpg",
+      "name": "Sunday & Church Attire",
+      "price": null
+    },
+    {
+      "blurb": "Structured handbags and purses with gold hardware — the finishing piece that carries the whole outfit, and everything in it.",
+      "icon": "tag",
+      "image": "generated/heavenly-boutique-gen-2.jpg",
+      "name": "Handbags & Purses",
+      "price": null
+    },
+    {
+      "blurb": "Gold necklaces, earrings and bracelets that catch the light — layered up for Sunday or kept simple for every day.",
+      "icon": "sparkles",
+      "image": "generated/heavenly-boutique-gen-3.jpg",
+      "name": "Jewelry",
+      "price": null
+    },
+    {
+      "blurb": "Hats, scarves, belts and the little extras — the details that take an outfit from nice to unforgettable.",
+      "icon": "heart",
+      "image": "generated/heavenly-boutique-gen-5.jpg",
+      "name": "Hats & Accessories",
+      "price": null
+    },
+    {
+      "blurb": "Birthdays, Mother's Day, just-because — a beautiful piece, bagged and bowed, ready to hand to somebody you love.",
+      "icon": "gift",
+      "image": "generated/heavenly-boutique-gen-6.jpg",
+      "name": "Gifts & Special Occasions",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Shop",
+    "featuredLabel": "Plan Your Visit →",
+    "text": "Everything below is on the racks in Statesboro — apparel, handbags, jewelry and accessories. Come browse, or call ahead and tell us the occasion.",
+    "title": "Everything A Woman Needs To Shine."
+  },
+  "slug": "heavenly-boutique",
+  "social": {
+    "facebook": null,
+    "instagram": "https://www.instagram.com/heave_nlyboutique"
+  },
+  "theme": {
+    "dark": "#16100A",
+    "primary": "#A87F2D"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Women's boutique — apparel, handbags, jewelry & accessories",
+  "vibe": "soft-luxe"
+}
