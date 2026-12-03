@@ -1,1 +1,353 @@
-{"$schema":"../schema/site-schema.json","_meta":{"buildLog":["2026-12-02 21:09 ET build start","2026-12-02 ~21:12 research + website/contact gates complete (research/research-notes.md)","2026-12-02 ~21:20 assets complete: logo step-1 FOUND, step-2 exact recreation, hand-matted, QA gate PASS; hero pair + 6 stills generated, realism PASS first generation; 6 of their real IG photos pulled (2 rejected: styrofoam takeout shot, personal photo)"],"builtFrom":["Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Orchid Asian Restaurant is sheet row 50 (worklist #49).","Verified facts (re-verified first-hand at build time, Dec 2, 2026): Orchid Asian Restaurant — Asian fusion restaurant (sushi & sashimi, hibachi, Vietnamese pho, pineapple rice), 1525 Fair Rd #104, Statesboro, GA 30458 (their Google Places record place_id 3325770027705703 + their IG business profile; coords 32.410966, -81.766376); phone (912) 243-9101 — confirmed on the Places record, their IG business profile, DoorDash and directories at build time; hours Monday Closed, Tuesday–Thursday 11:00 AM – 8:30 PM, Friday–Saturday 11:00 AM – 9:00 PM, Sunday 12:00 PM – 8:00 PM (Places record, corroborated line-for-line by restaurantji). Website gate: the Places record's website field is the business's own Facebook Page URL, their IG business profile carries website null, and the orchidasianrestaurant.com domain referenced by an old menu mirror does not resolve to any live site — no business website exists (opened/checked Dec 2, 2026). DoorDash/Uber Eats pages are ordering platforms, not websites.","Their own words: listing description — 'Orchid Asian Restaurant is a simple, yet refined establishment that provides excellence in service'; IG bio tagline — 'Quality Food | Quality Service | Quality Community'; listing patron summary — 'Our South Georgia Roll is a one of a kind sushi roll you have to try.' Award: Best Japanese Food, 2021 Readers Choice Awards (Discovering Bulloch).","Menu: dishes and prices are from the restaurant's own published DoorDash menu ('Prices on this menu are set directly by the Merchant', fetched Dec 2, 2026) plus the Places record's own offerings list and restaurantji's customers'-favorites list. Prices used: Chicken Pho $15.50, Beef Pho $16.95, Chicken Hibachi $14.95, Ribeye Steak Hibachi $16.50, Sushi Deluxe $21.95, Sashimi Deluxe $27.95, Orchid Special Combination $27.95, Love Boat (for 2) $65.95, Georgia Roll $12.95, Yummy Roll $12.95, Crazy Roll $8.95, Gyoza $8.50, Crab Rangoon (8 pc) $9.50, Edamame $6.50, Shrimp Tempura $9.95, Miso Soup $3.50. Entrées served with miso soup or salad and hibachi with fried rice & vegetables per the menu's own section notes. Confirm prices before any send (delivery-platform prices can differ from in-house).","Logo: step-1 FOUND — the business's real logo (black elegant Didone-serif 'Orchid' wordmark with calligraphic swash O and a coral orchid flower, 'Asian Restaurant' in letter-spaced serif caps beneath, on cream) is their IG/FB profile artwork. The largest file the IG CDN serves is 150x150, so per sourcing step 2 an EXACT RECREATION of that same logo was generated at high resolution from the original as reference (first attempt rendered the wrong typeface — a bold sans — and was rejected; the second matches the original's thin high-contrast serif, spelling verified letter-by-letter: O-R-C-H-I-D / Asian Restaurant). Hand-matted locally (min-channel white key + un-premultiply, per the Logan recipe's white-ground mirror), QA gate passed on white/dark/coral/cream + 3x junction zoom; factory-style luma 0.216, so light surfaces take the original colours and dark surfaces take the template's mono mask with counters cut correctly.","Palette from the business's own logo: primary = the logo flower's coral (sampled median RGB 205,113,102 ≈ #CD7166) deepened to #A8402F for contrast; dark = warm near-black #1E1815 drawn from the logo's black lettering."],"colors":{"dark":"#1E1815","primary":"#A8402F","source":"Sampled from the business's own logo artwork (their IG/FB profile logo): the orchid flower's coral, median RGB (205,113,102) ≈ #CD7166, deepened to #A8402F for contrast; warm near-black drawn from the logo's black serif lettering."},"fieldGaps":["HOURS CONFLICT: their Instagram bio prints 'Monday-Thursday 11-8:30 / Friday-Saturday 11-9' — implying Monday open and omitting Sunday entirely. Their Google Places record and restaurantji agree exactly: Monday Closed, Tue–Thu 11:00 AM – 8:30 PM, Fri–Sat 11:00 AM – 9:00 PM, Sun 12:00 PM – 8:00 PM. The mock carries the Places hours in all 3 placements. Confirm true hours before any send.","rating / reviewCount / reviews: NOT featured — the Places record prints 4.5 stars on 192 reviews while restaurantji prints 4.0 on 230 ratings. Conflicting signals → no star rating, no testimonials, nothing invented (Big Ma's / Garry's precedent).","email: no public business email published anywhere — null. Contact block is carried by the real phone, the Facebook Page, the Instagram profile and the booking form.","photos: 6 of the business's OWN Instagram photos ship (sashimi platter, pineapple presentation, sashimi roses + rolls, specialty roll, shrimp pho cropped to exclude a branded sauce bottle at frame right, and their Asian porkchop plate cropped to remove their graphic text banner). Two pulled photos were rejected: a styrofoam takeout-container shot (unflattering) and a personal photo of two people (hard rule). All other imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy discloses which frames are concept imagery. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — the spread (sushi/sashimi platter, pho bowl, hibachi plate) ≈58% of width x ~90% of height, right-weighted under the dimmed gradient's open side, left third clean dark table for the headline; mobile slot 390x620 from the portrait file — the sashimi platter ≈92% of width x ~62% of height, unmistakable. Full image audit: hero pair NEW; photo-1..6 REAL (theirs, kept); gen-1 hibachi steak & shrimp KEPT; gen-2 gyoza + crab rangoon KEPT; gen-3 chicken teriyaki KEPT; gen-4 dining room with chandelier + orchid centerpieces KEPT (their real room is described in print as modern with a central chandelier); gen-5 plaza storefront at dusk, sign board blank KEPT; gen-6 green tea cheesecake KEPT (cheesecake is on their menu per the menulist mirror; a patron review names the green tea cheesecake). Image instances: 13 (hero 1 + 6 service images + 6 gallery).","Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.","menu prices: from the restaurant's own published DoorDash menu (merchant-set). Delivery-platform prices can differ from in-house menu prices — confirm current prices with the business before any send.","motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."],"fonts":{"chosen":{"accent":"Instrument Serif","body":"Jost","display":"Cormorant Garamond"},"dec1Checks":"DEC 1 BOTH CHECKS: (a) CORRECT — the business's only published typography is its logo: a thin, high-contrast Didone serif wordmark with a calligraphic swash O and letter-spaced serif caps beneath. Cormorant Garamond is the library's refined high-contrast serif and the closest readable match to that lettering; Jost is a clean geometric body that sits quietly under it; Instrument Serif italic carries the single accent word. (b) READABLE — all three are clean, highly legible faces; no script/display face in page text (the calligraphic character lives only inside the logo artwork). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.","identified":"Logo wordmark: thin high-contrast Didone serif (Playfair-like) with a calligraphic swash capital O; sub-line in letter-spaced serif capitals. No other published typography exists (no website, no menu PDF of their own).","why":"Cormorant Garamond (display) matches the logo's refined Didone serif; Jost (body) is the quiet geometric counterpoint; Instrument Serif (accent) echoes the logo's sub-line italics register. Distinct across the fleet: no other mock uses Cormorant Garamond as display; Jost body appears elsewhere only under Fraunces display (Zetterower) and Instrument Serif accent only under Archivo Black display (The Print Shop) — the trio is unique."}},"about":"Orchid Asian Restaurant is an Asian fusion restaurant at 1525 Fair Rd #104 in Statesboro — sushi and sashimi, hibachi combinations, Vietnamese pho and pineapple rice under one roof. In their own words, 'a simple, yet refined establishment,' run on a simple promise from their own bio: Quality Food, Quality Service, Quality Community.","address":"1525 Fair Rd #104, Statesboro, GA 30458","announcement":{"hours":"Tue–Thu 11 AM – 8:30 PM · Fri–Sat 11 AM – 9 PM · Sun 12 – 8 PM · Closed Mondays","mobilePill":"Fair Rd, Statesboro","showAddress":true},"booking":{"cardSubtitle":"1525 Fair Rd #104 · Statesboro, GA","cardTitle":"Call Ahead","closedDays":["Monday"],"closedNote":"Closed Mondays — the kitchen reopens Tuesday at 11 AM.","extraField":{"label":"Pickup time","placeholder":"e.g. Today, 6:30 PM…"},"eyebrow":"Dine In · Takeout","footnote":null,"notesField":{"label":"Your order","placeholder":"Rolls, hibachi, pho…"},"slots":null,"submitLabel":"Send Order Request","text":"Call (912) 243-9101 to order ahead or book the table — or send the kitchen a note here and they'll have it ready.","title":["Call In","Your *Order*"]},"businessName":"Orchid Asian Restaurant","ctaBand":{"bookLabel":"Call Ahead ↓","callLabel":null,"kicker":"Dine In · Takeout · Delivery","title":["Sushi Night,","Done *Right.*"]},"ctaText":"Call Ahead","effects":{"cursor":null,"cursorHalo":true,"grain":true,"particles":true,"smoothScroll":true,"waves":true},"email":null,"fonts":{"accent":"Instrument Serif","body":"Jost","display":"Cormorant Garamond"},"footer":{"about":"Sushi, hibachi, pho and pineapple rice — 1525 Fair Rd #104, Statesboro, GA.","button":{"label":"See The Menu","target":"services"},"extraLink":null,"kicker":"Ready when you are","title":"Come hungry."},"gallery":{"eyebrow":"Orchid Asian Restaurant — Statesboro, GA","images":[{"alt":"Sashimi carved into roses with California rolls on a glass plate — Orchid's own photo","src":"generated/orchid-asian-restaurant-photo-3.jpg"},{"alt":"Orchid's Asian porkchop plate with rice and broccoli — Orchid's own photo","src":"generated/orchid-asian-restaurant-photo-6.jpg"},{"alt":"Chicken teriyaki over rice with broccoli and carrots — Orchid concept imagery","src":"generated/orchid-asian-restaurant-gen-3.jpg"},{"alt":"A refined dining room with a chandelier and orchid centerpieces — Orchid concept imagery","src":"generated/orchid-asian-restaurant-gen-4.jpg"},{"alt":"The restaurant at dusk, windows glowing — Orchid concept imagery","src":"generated/orchid-asian-restaurant-gen-5.jpg"},{"alt":"Green tea cheesecake with a cup of hot tea — Orchid concept imagery","src":"generated/orchid-asian-restaurant-gen-6.jpg"}],"text":"Salmon roses, specialty rolls and the porkchop plate are Orchid's own photos, straight from their kitchen; the dining-room, storefront and dessert frames are concept imagery for this mock — the restaurant's real photos drop in on the live site.","title":"From The Sushi Bar."},"guarantee":null,"headline":null,"hero":{"background":{"desktop":"generated/orchid-asian-restaurant-hero.jpg","mobile":"generated/orchid-asian-restaurant-hero-mobile.jpg","video":null,"videoMobile":null},"eyebrow":"Statesboro, GA · Asian Fusion · Sushi · Hibachi · Pho","headline":["Quality Food.","Quality *Service.*"],"primaryCta":{"label":"See The Menu","target":"services"},"scrollCue":"See The Menu","secondaryCta":{"label":"The Food","target":"gallery"},"stats":[{"label":"Fair Rd, Statesboro, GA 30458","value":"1525"},{"label":"Readers Choice — Best Japanese Food","value":"2021"},{"label":"Open Tuesday – Sunday · Closed Mondays","value":"6 Days"}],"subheadline":"Orchid Asian Restaurant serves sushi and sashimi, hibachi combinations, Vietnamese pho and pineapple rice at 1525 Fair Rd in Statesboro — a simple, yet refined room where the South Georgia Roll is one of a kind. Dine in, or call ahead for takeout.","tagline":"Sushi & Sashimi · Hibachi · Vietnamese Pho · Pineapple Rice"},"hours":[{"days":"Monday","time":"Closed"},{"days":"Tuesday – Thursday","time":"11:00 AM – 8:30 PM"},{"days":"Friday – Saturday","time":"11:00 AM – 9:00 PM"},{"days":"Sunday","time":"12:00 PM – 8:00 PM"}],"lead":{"askQuote":null,"askType":"Local prospect — Step 2 (Local Prospects sheet)","askerHandle":null,"askerName":null,"contactMethod":"Phone (912) 243-9101 · Facebook Page message · Instagram DM @orchid_statesboro","platform":"Local Prospects sheet row 50 (source: Instagram — https://www.instagram.com/orchid_statesboro)","postDate":null,"sourcePostUrl":null,"tier":null},"logo":{"alt":"Orchid Asian Restaurant","src":"generated/orchid-asian-restaurant-logo.png","withName":false},"map":{"query":"1525 Fair Rd #104, Statesboro, GA 30458","zoom":15},"model3d":"food-cloche","model3dTrade":"asian fusion restaurant — sushi, hibachi, pho","nav":[{"label":"Home","target":"top"},{"label":"Menu","target":"services"},{"label":"The Food","target":"gallery"},{"label":"The Orchid Way","target":"process"}],"navCta":{"label":"Call Ahead","target":"schedule"},"phone":"(912) 243-9101","process":{"eyebrow":"The Orchid Way","numbers":[],"numbersTitle":null,"promises":["Dine in or takeout at 1525 Fair Rd #104","Delivery through DoorDash and Uber Eats","Open 6 days a week — closed Mondays","2021 Readers Choice — Best Japanese Food"],"promisesTitle":"What you can expect","steps":[{"body":"Find Orchid at 1525 Fair Rd #104 in Statesboro, or call (912) 243-9101 ahead for takeout. Open Tuesday–Sunday — closed Mondays.","icon":"map-pin","title":"Come By Or Call"},{"body":"Sashimi cut to order, specialty rolls like the South Georgia and the Volcano, and entrées that arrive with miso soup or salad.","icon":"sparkles","title":"Start At The Sushi Bar"},{"body":"Hibachi combinations with fried rice and vegetables, or a steaming bowl of chicken or beef pho — dine in, take out, or get it delivered.","icon":"face-smile","title":"Finish With Grill Or Bowl"}],"text":"In their own words, Orchid is 'a simple, yet refined establishment that provides excellence in service.' Statesboro agreed — readers voted it Best Japanese Food in the 2021 Discovering Bulloch Readers Choice Awards.","title":["Simple, Yet","*Refined.*"]},"rating":null,"reviewCount":null,"reviews":[],"reviewsSection":{"badge":null,"text":null,"title":null},"sections":["hero","ctaBand","services","gallery","process","booking"],"services":[{"blurb":"Cut to order and served with miso soup or salad — Sushi Deluxe $21.95, Sashimi Deluxe $27.95, and the Orchid Special Combination at $27.95. Feeding a date? The Love Boat serves two for $65.95.","icon":"star","image":"generated/orchid-asian-restaurant-photo-1.jpg","name":"Sushi & Sashimi Entrées"},{"blurb":"The rolls Statesboro talks about — the one-of-a-kind South Georgia Roll, the Volcano Roll, the Yummy Roll and the Georgia Roll at $12.95, and the Crazy Roll at $8.95.","icon":"sparkles","image":"generated/orchid-asian-restaurant-photo-4.jpg","name":"Orchid Special Rolls"},{"blurb":"Off the grill with fried rice and vegetables, plus miso soup or salad — Chicken Hibachi $14.95 and Ribeye Steak Hibachi $16.50.","icon":"fire","image":"generated/orchid-asian-restaurant-gen-1.jpg","name":"Hibachi Combinations"},{"blurb":"The bowl regulars swear by — Chicken Pho $15.50 and Beef Pho $16.95. The chicken pho is the single most-ordered dish on Orchid's delivery menu.","icon":"heart","image":"generated/orchid-asian-restaurant-photo-5.jpg","name":"Vietnamese Pho"},{"blurb":"Orchid's signature presentation — pineapple rice bowls and steak pineapple fried rice, a customer favorite: sweet, savory and piled high.","icon":"sun","image":"generated/orchid-asian-restaurant-photo-2.jpg","name":"Pineapple Rice"},{"blurb":"Start the table off right — Gyoza $8.50, Crab Rangoon (8 pieces) $9.50, Edamame $6.50 and Shrimp Tempura $9.95, with Miso Soup at $3.50.","icon":"user-group","image":"generated/orchid-asian-restaurant-gen-2.jpg","name":"Appetizers & Small Plates"}],"servicesSection":{"button":null,"eyebrow":"The Menu","featuredLabel":"Call To Order →","text":"Sushi and sashimi cut to order, hibachi off the grill, pho by the bowl and the pineapple rice Statesboro keeps coming back for — lunch and dinner, Tuesday through Sunday.","title":"From The Sushi Bar *& Beyond.*"},"slug":"orchid-asian-restaurant","social":{"facebook":"https://www.facebook.com/orchidasianrestaurant/","instagram":"https://www.instagram.com/orchid_statesboro"},"theme":{"dark":"#1E1815","primary":"#A8402F"},"town":"Statesboro, GA","trade":"Asian fusion restaurant — sushi, hibachi & pho","vibe":"soft-luxe"}
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      "2026-12-02 21:09 ET build start",
+      "2026-12-02 ~21:12 research + website/contact gates complete (research/research-notes.md)",
+      "2026-12-02 ~21:20 assets complete: logo step-1 FOUND, step-2 exact recreation, hand-matted, QA gate PASS; hero pair + 6 stills generated, realism PASS first generation; 6 of their real IG photos pulled (2 rejected: styrofoam takeout shot, personal photo)",
+      "2026-12-02 ~21:35 published: factory commit c5bc1c5 (JSON + 15 generated assets only); local build hit the 280s timeout under shared-clone contention and was killed — verification ran in full against the live deploy (standing fleet fallback)",
+      "2026-12-02 ~21:47 LIVE VERIFIED first-hand: production _report.json at commit c5bc1c5, slug live, 0 errors / 0 warnings; HTTP 200; footer label 'Free mock concept by Boro Websites — not a live website.' (current template wording, trailing period = known factory quirk); noindex; declared fonts render in live markup (Cormorant Garamond x8, Jost x12, Instrument Serif x8), Anton 0 refs; real Google Map embed (1525 Fair Rd #104); tel:+19122439101; hours in all 3 placements; FB + IG links live; Taylor strings 0; all 15 asset URLs 200 + points file 200; live logo.webp re-composited QA clean; total page weight ~1.51 MB incl. HTML + points; mobile fit — 19c053d overflow-x:clip + grain -8% confirmed in the live CSS bundle, headless 390px measurement unavailable in the build sandbox (proxy tunnel failures, recorded in verify.md)",
+      "2026-12-02 recorded: dataset LP-45, Space P45 (sid p45-orchid-asian-restaurant), checkpoint #49 updated. Nobody contacted; sending HELD."
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Orchid Asian Restaurant is sheet row 50 (worklist #49).",
+      "Verified facts (re-verified first-hand at build time, Dec 2, 2026): Orchid Asian Restaurant — Asian fusion restaurant (sushi & sashimi, hibachi, Vietnamese pho, pineapple rice), 1525 Fair Rd #104, Statesboro, GA 30458 (their Google Places record place_id 3325770027705703 + their IG business profile; coords 32.410966, -81.766376); phone (912) 243-9101 — confirmed on the Places record, their IG business profile, DoorDash and directories at build time; hours Monday Closed, Tuesday–Thursday 11:00 AM – 8:30 PM, Friday–Saturday 11:00 AM – 9:00 PM, Sunday 12:00 PM – 8:00 PM (Places record, corroborated line-for-line by restaurantji). Website gate: the Places record's website field is the business's own Facebook Page URL, their IG business profile carries website null, and the orchidasianrestaurant.com domain referenced by an old menu mirror does not resolve to any live site — no business website exists (opened/checked Dec 2, 2026). DoorDash/Uber Eats pages are ordering platforms, not websites.",
+      "Their own words: listing description — 'Orchid Asian Restaurant is a simple, yet refined establishment that provides excellence in service'; IG bio tagline — 'Quality Food | Quality Service | Quality Community'; listing patron summary — 'Our South Georgia Roll is a one of a kind sushi roll you have to try.' Award: Best Japanese Food, 2021 Readers Choice Awards (Discovering Bulloch).",
+      "Menu: dishes and prices are from the restaurant's own published DoorDash menu ('Prices on this menu are set directly by the Merchant', fetched Dec 2, 2026) plus the Places record's own offerings list and restaurantji's customers'-favorites list. Prices used: Chicken Pho $15.50, Beef Pho $16.95, Chicken Hibachi $14.95, Ribeye Steak Hibachi $16.50, Sushi Deluxe $21.95, Sashimi Deluxe $27.95, Orchid Special Combination $27.95, Love Boat (for 2) $65.95, Georgia Roll $12.95, Yummy Roll $12.95, Crazy Roll $8.95, Gyoza $8.50, Crab Rangoon (8 pc) $9.50, Edamame $6.50, Shrimp Tempura $9.95, Miso Soup $3.50. Entrées served with miso soup or salad and hibachi with fried rice & vegetables per the menu's own section notes. Confirm prices before any send (delivery-platform prices can differ from in-house).",
+      "Logo: step-1 FOUND — the business's real logo (black elegant Didone-serif 'Orchid' wordmark with calligraphic swash O and a coral orchid flower, 'Asian Restaurant' in letter-spaced serif caps beneath, on cream) is their IG/FB profile artwork. The largest file the IG CDN serves is 150x150, so per sourcing step 2 an EXACT RECREATION of that same logo was generated at high resolution from the original as reference (first attempt rendered the wrong typeface — a bold sans — and was rejected; the second matches the original's thin high-contrast serif, spelling verified letter-by-letter: O-R-C-H-I-D / Asian Restaurant). Hand-matted locally (min-channel white key + un-premultiply, per the Logan recipe's white-ground mirror), QA gate passed on white/dark/coral/cream + 3x junction zoom; factory-style luma 0.216, so light surfaces take the original colours and dark surfaces take the template's mono mask with counters cut correctly.",
+      "Palette from the business's own logo: primary = the logo flower's coral (sampled median RGB 205,113,102 ≈ #CD7166) deepened to #A8402F for contrast; dark = warm near-black #1E1815 drawn from the logo's black lettering."
+    ],
+    "colors": {
+      "dark": "#1E1815",
+      "primary": "#A8402F",
+      "source": "Sampled from the business's own logo artwork (their IG/FB profile logo): the orchid flower's coral, median RGB (205,113,102) ≈ #CD7166, deepened to #A8402F for contrast; warm near-black drawn from the logo's black serif lettering."
+    },
+    "fieldGaps": [
+      "HOURS CONFLICT: their Instagram bio prints 'Monday-Thursday 11-8:30 / Friday-Saturday 11-9' — implying Monday open and omitting Sunday entirely. Their Google Places record and restaurantji agree exactly: Monday Closed, Tue–Thu 11:00 AM – 8:30 PM, Fri–Sat 11:00 AM – 9:00 PM, Sun 12:00 PM – 8:00 PM. The mock carries the Places hours in all 3 placements. Confirm true hours before any send.",
+      "rating / reviewCount / reviews: NOT featured — the Places record prints 4.5 stars on 192 reviews while restaurantji prints 4.0 on 230 ratings. Conflicting signals → no star rating, no testimonials, nothing invented (Big Ma's / Garry's precedent).",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, the Facebook Page, the Instagram profile and the booking form.",
+      "photos: 6 of the business's OWN Instagram photos ship (sashimi platter, pineapple presentation, sashimi roses + rolls, specialty roll, shrimp pho cropped to exclude a branded sauce bottle at frame right, and their Asian porkchop plate cropped to remove their graphic text banner). Two pulled photos were rejected: a styrofoam takeout-container shot (unflattering) and a personal photo of two people (hard rule). All other imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery copy discloses which frames are concept imagery. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — the spread (sushi/sashimi platter, pho bowl, hibachi plate) ≈58% of width x ~90% of height, right-weighted under the dimmed gradient's open side, left third clean dark table for the headline; mobile slot 390x620 from the portrait file — the sashimi platter ≈92% of width x ~62% of height, unmistakable. Full image audit: hero pair NEW; photo-1..6 REAL (theirs, kept); gen-1 hibachi steak & shrimp KEPT; gen-2 gyoza + crab rangoon KEPT; gen-3 chicken teriyaki KEPT; gen-4 dining room with chandelier + orchid centerpieces KEPT (their real room is described in print as modern with a central chandelier); gen-5 plaza storefront at dusk, sign board blank KEPT; gen-6 green tea cheesecake KEPT (cheesecake is on their menu per the menulist mirror; a patron review names the green tea cheesecake). Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "menu prices: from the restaurant's own published DoorDash menu (merchant-set). Delivery-platform prices can differ from in-house menu prices — confirm current prices with the business before any send.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Jost",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business's only published typography is its logo: a thin, high-contrast Didone serif wordmark with a calligraphic swash O and letter-spaced serif caps beneath. Cormorant Garamond is the library's refined high-contrast serif and the closest readable match to that lettering; Jost is a clean geometric body that sits quietly under it; Instrument Serif italic carries the single accent word. (b) READABLE — all three are clean, highly legible faces; no script/display face in page text (the calligraphic character lives only inside the logo artwork). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Logo wordmark: thin high-contrast Didone serif (Playfair-like) with a calligraphic swash capital O; sub-line in letter-spaced serif capitals. No other published typography exists (no website, no menu PDF of their own).",
+      "why": "Cormorant Garamond (display) matches the logo's refined Didone serif; Jost (body) is the quiet geometric counterpoint; Instrument Serif (accent) echoes the logo's sub-line italics register. Distinct across the fleet: no other mock uses Cormorant Garamond as display; Jost body appears elsewhere only under Fraunces display (Zetterower) and Instrument Serif accent only under Archivo Black display (The Print Shop) — the trio is unique."
+    }
+  },
+  "about": "Orchid Asian Restaurant is an Asian fusion restaurant at 1525 Fair Rd #104 in Statesboro — sushi and sashimi, hibachi combinations, Vietnamese pho and pineapple rice under one roof. In their own words, 'a simple, yet refined establishment,' run on a simple promise from their own bio: Quality Food, Quality Service, Quality Community.",
+  "address": "1525 Fair Rd #104, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Tue–Thu 11 AM – 8:30 PM · Fri–Sat 11 AM – 9 PM · Sun 12 – 8 PM · Closed Mondays",
+    "mobilePill": "Fair Rd, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "1525 Fair Rd #104 · Statesboro, GA",
+    "cardTitle": "Call Ahead",
+    "closedDays": [
+      "Monday"
+    ],
+    "closedNote": "Closed Mondays — the kitchen reopens Tuesday at 11 AM.",
+    "extraField": {
+      "label": "Pickup time",
+      "placeholder": "e.g. Today, 6:30 PM…"
+    },
+    "eyebrow": "Dine In · Takeout",
+    "footnote": null,
+    "notesField": {
+      "label": "Your order",
+      "placeholder": "Rolls, hibachi, pho…"
+    },
+    "slots": null,
+    "submitLabel": "Send Order Request",
+    "text": "Call (912) 243-9101 to order ahead or book the table — or send the kitchen a note here and they'll have it ready.",
+    "title": [
+      "Call In",
+      "Your *Order*"
+    ]
+  },
+  "businessName": "Orchid Asian Restaurant",
+  "ctaBand": {
+    "bookLabel": "Call Ahead ↓",
+    "callLabel": null,
+    "kicker": "Dine In · Takeout · Delivery",
+    "title": [
+      "Sushi Night,",
+      "Done *Right.*"
+    ]
+  },
+  "ctaText": "Call Ahead",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Jost",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": "Sushi, hibachi, pho and pineapple rice — 1525 Fair Rd #104, Statesboro, GA.",
+    "button": {
+      "label": "See The Menu",
+      "target": "services"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Come hungry."
+  },
+  "gallery": {
+    "eyebrow": "Orchid Asian Restaurant — Statesboro, GA",
+    "images": [
+      {
+        "alt": "Sashimi carved into roses with California rolls on a glass plate — Orchid's own photo",
+        "src": "generated/orchid-asian-restaurant-photo-3.jpg"
+      },
+      {
+        "alt": "Orchid's Asian porkchop plate with rice and broccoli — Orchid's own photo",
+        "src": "generated/orchid-asian-restaurant-photo-6.jpg"
+      },
+      {
+        "alt": "Chicken teriyaki over rice with broccoli and carrots — Orchid concept imagery",
+        "src": "generated/orchid-asian-restaurant-gen-3.jpg"
+      },
+      {
+        "alt": "A refined dining room with a chandelier and orchid centerpieces — Orchid concept imagery",
+        "src": "generated/orchid-asian-restaurant-gen-4.jpg"
+      },
+      {
+        "alt": "The restaurant at dusk, windows glowing — Orchid concept imagery",
+        "src": "generated/orchid-asian-restaurant-gen-5.jpg"
+      },
+      {
+        "alt": "Green tea cheesecake with a cup of hot tea — Orchid concept imagery",
+        "src": "generated/orchid-asian-restaurant-gen-6.jpg"
+      }
+    ],
+    "text": "Salmon roses, specialty rolls and the porkchop plate are Orchid's own photos, straight from their kitchen; the dining-room, storefront and dessert frames are concept imagery for this mock — the restaurant's real photos drop in on the live site.",
+    "title": "From The Sushi Bar."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/orchid-asian-restaurant-hero.jpg",
+      "mobile": "generated/orchid-asian-restaurant-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Asian Fusion · Sushi · Hibachi · Pho",
+    "headline": [
+      "Quality Food.",
+      "Quality *Service.*"
+    ],
+    "primaryCta": {
+      "label": "See The Menu",
+      "target": "services"
+    },
+    "scrollCue": "See The Menu",
+    "secondaryCta": {
+      "label": "The Food",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Fair Rd, Statesboro, GA 30458",
+        "value": "1525"
+      },
+      {
+        "label": "Readers Choice — Best Japanese Food",
+        "value": "2021"
+      },
+      {
+        "label": "Open Tuesday – Sunday · Closed Mondays",
+        "value": "6 Days"
+      }
+    ],
+    "subheadline": "Orchid Asian Restaurant serves sushi and sashimi, hibachi combinations, Vietnamese pho and pineapple rice at 1525 Fair Rd in Statesboro — a simple, yet refined room where the South Georgia Roll is one of a kind. Dine in, or call ahead for takeout.",
+    "tagline": "Sushi & Sashimi · Hibachi · Vietnamese Pho · Pineapple Rice"
+  },
+  "hours": [
+    {
+      "days": "Monday",
+      "time": "Closed"
+    },
+    {
+      "days": "Tuesday – Thursday",
+      "time": "11:00 AM – 8:30 PM"
+    },
+    {
+      "days": "Friday – Saturday",
+      "time": "11:00 AM – 9:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "12:00 PM – 8:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 243-9101 · Facebook Page message · Instagram DM @orchid_statesboro",
+    "platform": "Local Prospects sheet row 50 (source: Instagram — https://www.instagram.com/orchid_statesboro)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Orchid Asian Restaurant",
+    "src": "generated/orchid-asian-restaurant-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "1525 Fair Rd #104, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "food-cloche",
+  "model3dTrade": "asian fusion restaurant — sushi, hibachi, pho",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Menu",
+      "target": "services"
+    },
+    {
+      "label": "The Food",
+      "target": "gallery"
+    },
+    {
+      "label": "The Orchid Way",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Call Ahead",
+    "target": "schedule"
+  },
+  "phone": "(912) 243-9101",
+  "process": {
+    "eyebrow": "The Orchid Way",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Dine in or takeout at 1525 Fair Rd #104",
+      "Delivery through DoorDash and Uber Eats",
+      "Open 6 days a week — closed Mondays",
+      "2021 Readers Choice — Best Japanese Food"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Find Orchid at 1525 Fair Rd #104 in Statesboro, or call (912) 243-9101 ahead for takeout. Open Tuesday–Sunday — closed Mondays.",
+        "icon": "map-pin",
+        "title": "Come By Or Call"
+      },
+      {
+        "body": "Sashimi cut to order, specialty rolls like the South Georgia and the Volcano, and entrées that arrive with miso soup or salad.",
+        "icon": "sparkles",
+        "title": "Start At The Sushi Bar"
+      },
+      {
+        "body": "Hibachi combinations with fried rice and vegetables, or a steaming bowl of chicken or beef pho — dine in, take out, or get it delivered.",
+        "icon": "face-smile",
+        "title": "Finish With Grill Or Bowl"
+      }
+    ],
+    "text": "In their own words, Orchid is 'a simple, yet refined establishment that provides excellence in service.' Statesboro agreed — readers voted it Best Japanese Food in the 2021 Discovering Bulloch Readers Choice Awards.",
+    "title": [
+      "Simple, Yet",
+      "*Refined.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Cut to order and served with miso soup or salad — Sushi Deluxe $21.95, Sashimi Deluxe $27.95, and the Orchid Special Combination at $27.95. Feeding a date? The Love Boat serves two for $65.95.",
+      "icon": "star",
+      "image": "generated/orchid-asian-restaurant-photo-1.jpg",
+      "name": "Sushi & Sashimi Entrées"
+    },
+    {
+      "blurb": "The rolls Statesboro talks about — the one-of-a-kind South Georgia Roll, the Volcano Roll, the Yummy Roll and the Georgia Roll at $12.95, and the Crazy Roll at $8.95.",
+      "icon": "sparkles",
+      "image": "generated/orchid-asian-restaurant-photo-4.jpg",
+      "name": "Orchid Special Rolls"
+    },
+    {
+      "blurb": "Off the grill with fried rice and vegetables, plus miso soup or salad — Chicken Hibachi $14.95 and Ribeye Steak Hibachi $16.50.",
+      "icon": "fire",
+      "image": "generated/orchid-asian-restaurant-gen-1.jpg",
+      "name": "Hibachi Combinations"
+    },
+    {
+      "blurb": "The bowl regulars swear by — Chicken Pho $15.50 and Beef Pho $16.95. The chicken pho is the single most-ordered dish on Orchid's delivery menu.",
+      "icon": "heart",
+      "image": "generated/orchid-asian-restaurant-photo-5.jpg",
+      "name": "Vietnamese Pho"
+    },
+    {
+      "blurb": "Orchid's signature presentation — pineapple rice bowls and steak pineapple fried rice, a customer favorite: sweet, savory and piled high.",
+      "icon": "sun",
+      "image": "generated/orchid-asian-restaurant-photo-2.jpg",
+      "name": "Pineapple Rice"
+    },
+    {
+      "blurb": "Start the table off right — Gyoza $8.50, Crab Rangoon (8 pieces) $9.50, Edamame $6.50 and Shrimp Tempura $9.95, with Miso Soup at $3.50.",
+      "icon": "user-group",
+      "image": "generated/orchid-asian-restaurant-gen-2.jpg",
+      "name": "Appetizers & Small Plates"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Menu",
+    "featuredLabel": "Call To Order →",
+    "text": "Sushi and sashimi cut to order, hibachi off the grill, pho by the bowl and the pineapple rice Statesboro keeps coming back for — lunch and dinner, Tuesday through Sunday.",
+    "title": "From The Sushi Bar *& Beyond.*"
+  },
+  "slug": "orchid-asian-restaurant",
+  "social": {
+    "facebook": "https://www.facebook.com/orchidasianrestaurant/",
+    "instagram": "https://www.instagram.com/orchid_statesboro"
+  },
+  "theme": {
+    "dark": "#1E1815",
+    "primary": "#A8402F"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Asian fusion restaurant — sushi, hibachi & pho",
+  "vibe": "soft-luxe"
+}
