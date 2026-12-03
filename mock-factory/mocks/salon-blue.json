@@ -1,0 +1,364 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T21:40-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 55)"
+      },
+      {
+        "at": "2026-12-02T21:40-05:00 → 21:47-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: salonbluestatesboro.square.site opened live — a Square BOOKING/checkout site (logo + team pages + secure checkout), not a complete modern website — GATE PASSES per brief; contact gate: phone (912) 243-9007 re-confirmed on their live Instagram bio AND their Places record, IG DM + FB Page also live — PASS. Facts from Places record place_id 608772650597400 + their Square team pages + their Instagram: 106 S Zetterower Ave, Statesboro, GA 30458; hours Tue–Fri 9–6, Sat 8–2, Mon/Sun no hours published; 8 named stylists; esthetician Shayla Phillips bio; nail tech Dana Driggers via their IG post)"
+      },
+      {
+        "at": "2026-12-02T21:47-05:00 → 21:56-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION — their real logo exists (white script Salon Blue + Full Service Salon + gold scissors on a navy watercolor splash, served from their Square site) but only as a full square graphic with baked-in background; recreated their exact wordmark + gold scissors/comb on pure black per the Eclipse/Logan method, spelling verified S-A-L-O-N B-L-U-E + FULL SERVICE SALON letter-by-letter, hand-matted per Logan Round 2 recipe (alpha ramp 0.05→0.32, floor 0.08, un-premultiply, ground-zero cutoff 0.30), QA composites on white/navy/mid/cream clean — white lettering is their real design for dark surfaces, template mono variant covers light surfaces; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; PIL prep hero 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:57-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Playfair Display / Montserrat / Playfair Display)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Salon Blue is sheet row 55.",
+      "Verified facts (re-verified at build time, Dec 2, 2026): Salon Blue — hair salon / beauty salon, 106 S Zetterower Ave, Statesboro, GA 30458 (Places record + their own Instagram posts agree; coords 32.445664, -81.778235); phone (912) 243-9007 — published in their Instagram bio and their Places record; hours per their Places record Tue–Fri 9 AM – 6 PM, Sat 8 AM – 2 PM (Mon & Sun carry no published hours — carried as Closed). Website gate: their only web presence is a Square booking/checkout site (salonbluestatesboro.square.site) — a booking listing, not a complete standalone website (gate clear, Salon 3:23/GlossGenius precedent).",
+      "Team and services are taken ONLY from the salon's own materials: their Square site's team pages name stylists Katie Long, Charli Hendley, Angie DuBois, Sissy Salter, Jana Scott, Kayleigh Bishop, Heather Caveny and Falan Stephens, and licensed esthetician Shayla Phillips (esthetician since 2017, Ogeechee Tech graduate, joined the salon in 2023; brows, lashes, facials); their Instagram announces nail tech Dana Driggers (nails & pedicures); their Square site carries a Massage Therapist page (no name published); their Places offerings list balayage, dimensional colour, lived-in colour, butterfly layers, curtain bangs, halo extensions, brow lamination, brow wax, lash lift & tint and blowouts. Their own published description: 'A quality experience to accomodate all your needs, so you feel and look your absolute best.' NO PRICES are published anywhere for this salon — the priced menus that surface in search belong to other businesses named Salon Blue (Australia; 'Salon Blue By Cara' on Vagaro) and were NOT used.",
+      "Logo: their REAL logo exists (step 1 found — white script wordmark + 'Full Service Salon' + gold scissors over a navy watercolor splash, from their Square site uploads) but ships only as a square graphic with the background baked in, unusable as a clean header mark — per sourcing step 2 an EXACT RECREATION of that same logo was generated on pure black and hand-matted to transparency. Spelling verified letter-by-letter against the original. Recorded as a step-2 recreation of their real logo, not a redesign.",
+      "Palette from their real logo: deep navy sampled from the logo's splash (#152941 family — most-common navy pixels #152941/#142841/#162A42), dark navy #0E1B2E for depth; the gold of their scissors is carried through the imagery and accents. Their Square site's theme colour (#8198FF periwinkle) was noted but the logo's navy/gold is their stronger, guest-facing brand mark and governs."
+    ],
+    "colors": {
+      "dark": "#0E1B2E",
+      "primary": "#152941",
+      "source": "Sampled from the business's own real logo (Square site uploads): the navy watercolor splash's dominant pixels (#152941 / #142841 / #162A42), deepened to #0E1B2E for the dark surface; gold scissors in the logo set the accent carried through the imagery."
+    },
+    "fieldGaps": [
+      "prices: the salon publishes NO prices anywhere (Square booking site lists team + booking only; no menu with prices exists for this business). The priced 'Salon Blue' menus found in web search belong to unrelated same-named salons (an Australian salon's GoDaddy PDF; 'Salon Blue By Cara' on Vagaro; Timely/Acuity salons) and were deliberately NOT used. Services carry no prices; the services section copy tells guests prices are quoted by their stylist at booking. Swap in their real menu before any send.",
+      "rating/reviews: their Places record carries NO rating and no review count (avg_rating null, num_rating null) — rating and reviewCount are null and no reviews are featured, rather than inventing numbers. Verbatim review texts exist on the listing (guests name Shayla, CJ and Charly) but with no verified rating/count attached they are not presented as a rated reviews section.",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, Instagram DM, the Facebook Page, the address and the booking form.",
+      "hours: Mon and Sun carry no published hours on their Places record — carried as 'Closed' rows in all 3 placements (the salon's IG bio says walk-ins welcome; if they open Mondays seasonally, confirm before any send).",
+      "massage: their Square site carries a Massage Therapist page but names no therapist and lists no massage menu — massage is referenced only as an on-team service in the story/promises copy, never priced or named.",
+      "photos: the business's own Instagram holds 200 posts of real client work, but the connector's compact post format carries no downloadable image URLs and the posts pulled are client/personal photos — per pipeline rules no personal photos ship as mock assets. All site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real work photos on the live site. Hero render-size check MEASURED from object-cover sims of the finished files: desktop slot 1440x640 — subject (stylist blow-drying the client's balayage, right side) ≈45% of width x ~100% of height, right-weighted under the dimmed gradient's open side, clean navy wall on the left third; mobile slot 390x620 from the portrait file — subject (foils being woven through long hair, hands + gold scissors) ≈95% of width x ~90% of height, unmistakable. Full image audit: hero pair NEW; gen-1 balayage painting KEPT; gen-2 layered cut finish KEPT; gen-3 halo extension application KEPT; gen-4 facial treatment KEPT; gen-5 lash lift / brow lamination macro KEPT; gen-6 manicure KEPT; gen-7 salon interior KEPT; gen-8 balayage waves finish KEPT; gen-9 product shelf (blank labels) KEPT; gen-10 gold tools flat lay KEPT. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "Montserrat",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business's real branding is an elegant white script wordmark (their logo) over deep navy with gold; script lettering lives ONLY inside the logo artwork per the ruleset, so the page pairing was matched to the brand's refined editorial character: Playfair Display's high-contrast Didone serifs echo the logo's elegance without imitating the script. (b) READABLE — Playfair Display headings at display sizes + Montserrat body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their real logo (Square site uploads + Instagram profile) is an elegant flowing script wordmark in white over a navy watercolor splash with gold scissors — the script IS their typography. Their Square booking site otherwise uses the platform default.",
+      "why": "Playfair Display (display + accent italic) carries the same refined, high-contrast elegance as their script wordmark in a readable face; Montserrat is a clean geometric body that keeps the page light against the navy/gold palette. Distinct across the fleet: Salon 3:23 pairs Cormorant Garamond with Jost, Sugar Coat Bodoni Moda with Figtree, Luxury Nails DM Serif Display with Nunito — no other mock pairs Playfair Display with Montserrat."
+    }
+  },
+  "about": "Salon Blue is a full-service salon at 106 S Zetterower Ave in Statesboro — eight stylists, a licensed esthetician and a nail tech under one roof. Balayage and lived-in colour are the house signatures, alongside cuts, halo extensions, facials, brows, lashes, nails and massage. In the salon's own words, the goal is a quality experience that accommodates all your needs, so you feel and look your absolute best.",
+  "address": "106 S Zetterower Ave, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Tue–Fri 9 AM – 6 PM · Sat 8 AM – 2 PM · 106 S Zetterower Ave, Statesboro",
+    "mobilePill": "S Zetterower Ave, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "106 S Zetterower Ave · Statesboro, GA",
+    "cardTitle": "Book An Appointment",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Service",
+      "placeholder": "Balayage, haircut, facial, nails…"
+    },
+    "eyebrow": "Book An Appointment",
+    "footnote": "Salon Blue books by phone and DM — (912) 243-9007. A few stylists take phone bookings only; the salon will point you to the right chair.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Have a stylist in mind? Tell them who…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Call or DM the salon and they'll get you in a chair — or send a request here and they'll come back to you.",
+    "title": [
+      "Book An",
+      "Appointment"
+    ]
+  },
+  "businessName": "Salon Blue",
+  "ctaBand": {
+    "bookLabel": "Book An Appointment ↓",
+    "callLabel": null,
+    "kicker": "Hair · Skin · Nails · Massage — One Stop",
+    "title": [
+      "Your One-Stop",
+      "*Salon.*"
+    ]
+  },
+  "ctaText": "Book An Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Montserrat",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Full-service salon at 106 S Zetterower Ave, Statesboro — balayage, cuts, extensions, facials, brows, lashes, nails and massage.",
+    "button": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's get you booked."
+  },
+  "gallery": {
+    "eyebrow": "Salon Blue — Colour, Cuts & Calm",
+    "images": [
+      {
+        "alt": "The salon floor — cream styling chairs, round gold mirrors and deep navy panelling — Salon Blue concept imagery",
+        "src": "generated/salon-blue-gen-7.jpg"
+      },
+      {
+        "alt": "Glossy dimensional balayage waves with a mirror shine, fresh from the chair",
+        "src": "generated/salon-blue-gen-8.jpg"
+      },
+      {
+        "alt": "Balayage being hand-painted onto foil, section by section",
+        "src": "generated/salon-blue-gen-1.jpg"
+      },
+      {
+        "alt": "A facial treatment in the calm of the treatment room",
+        "src": "generated/salon-blue-gen-4.jpg"
+      },
+      {
+        "alt": "Hair care lined up on the salon shelf against the navy wall, ready to take home",
+        "src": "generated/salon-blue-gen-9.jpg"
+      },
+      {
+        "alt": "Gold shears, comb, clips and a round brush laid out on navy linen — the tools of the trade",
+        "src": "generated/salon-blue-gen-10.jpg"
+      }
+    ],
+    "text": "Colour painting, foils stacking, facials unwinding and fresh sets of nails — the daily rhythm at 106 S Zetterower. (Concept imagery for this mock — the salon's own guest photos drop in here on the live site.)",
+    "title": "In The Chair."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/salon-blue-hero.jpg",
+      "mobile": "generated/salon-blue-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Full-Service Salon · Hair, Skin & Nails",
+    "headline": [
+      "Look Your",
+      "*Absolute Best.*"
+    ],
+    "primaryCta": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "S Zetterower Ave, Statesboro, GA 30458",
+        "value": "106"
+      },
+      {
+        "label": "Stylists, esthetician & nail tech on one team",
+        "value": "10"
+      },
+      {
+        "label": "Open five days a week — walk-ins welcome",
+        "value": "Tue–Sat"
+      }
+    ],
+    "subheadline": "Salon Blue is a full-service salon on South Zetterower Ave in Statesboro — balayage and lived-in colour, cuts, extensions, facials, brows, lashes and nails, all under one roof. Call or DM to book — walk-ins welcome.",
+    "tagline": "Balayage · Lived-In Colour · Cuts · Facials · Brows & Lashes · Nails"
+  },
+  "hours": [
+    {
+      "days": "Monday",
+      "time": "Closed"
+    },
+    {
+      "days": "Tuesday – Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "8:00 AM – 2:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 243-9007 · Instagram DM @salonbluestatesboro · Facebook Page message",
+    "platform": "Local Prospects sheet row 55 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/salonbluestatesboro/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Salon Blue",
+    "src": "generated/salon-blue-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "106 S Zetterower Ave, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "salon-chair",
+  "model3dTrade": "hair salon — salon chair",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book An Appointment",
+    "target": "schedule"
+  },
+  "phone": "(912) 243-9007",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Eight stylists to choose from — Katie, Charli, Angie, Sissy, Jana, Kayleigh, Heather & Falan",
+      "Licensed esthetician on the team — facials, brows, lashes & sugaring with Shayla",
+      "Nails & pedicures in-house with Dana — a true one-stop shop",
+      "Massage therapy on the team, too",
+      "Walk-ins welcome — call or DM to book"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 243-9007 or DM the salon. Appointments keep your chair ready — and walk-ins are welcome when a chair opens up.",
+        "icon": "calendar",
+        "title": "Book Your Chair"
+      },
+      {
+        "body": "Bring pictures of what you're picturing — they help your stylist match the colour, cut or style exactly.",
+        "icon": "chat",
+        "title": "Talk It Through"
+      },
+      {
+        "body": "Unwind while the team works, then head out feeling and looking your absolute best — their words, and their goal for every guest.",
+        "icon": "sparkles",
+        "title": "Leave Glowing"
+      }
+    ],
+    "text": "Salon Blue set out to be Statesboro's one-stop salon: a quality experience that accommodates all your needs, so you feel and look your absolute best. Eight stylists — Katie Long, Charli Hendley, Angie DuBois, Sissy Salter, Jana Scott, Kayleigh Bishop, Heather Caveny and Falan Stephens — cover colour, cuts and extensions; licensed esthetician Shayla Phillips, an Ogeechee Tech graduate who has practised since 2017, runs facials, brows and lashes; nail tech Dana Driggers has joined for nails and pedicures; and a massage therapist rounds out the team.",
+    "title": [
+      "A Quality Experience,",
+      "*Start To Finish.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": "Google",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Hand-painted balayage, dimensional colour and lived-in colour that grows out softly — the services Salon Blue is known for. Call (912) 243-9007 to book your chair.",
+      "icon": "paint-brush",
+      "image": "generated/salon-blue-gen-1.jpg",
+      "name": "Balayage & Lived-In Colour"
+    },
+    {
+      "blurb": "Precision cuts, butterfly layers, curtain bangs and blowouts — finished so you leave feeling and looking your absolute best.",
+      "icon": "scissors",
+      "image": "generated/salon-blue-gen-2.jpg",
+      "name": "Cuts & Styling"
+    },
+    {
+      "blurb": "Halo extensions for length and fullness without the long-term commitment — colour-matched and blended by your stylist.",
+      "icon": "sparkles",
+      "image": "generated/salon-blue-gen-3.jpg",
+      "name": "Halo Extensions"
+    },
+    {
+      "blurb": "Facials with licensed esthetician Shayla Phillips — practising since 2017 and part of the Salon Blue team since 2023. Always accepting new clients.",
+      "icon": "face-smile",
+      "image": "generated/salon-blue-gen-4.jpg",
+      "name": "Facials & Skin"
+    },
+    {
+      "blurb": "Brow lamination, brow waxing, lash lift & tint and sugaring — Shayla's specialty menu of finishing touches.",
+      "icon": "star",
+      "image": "generated/salon-blue-gen-5.jpg",
+      "name": "Brows, Lashes & Sugaring"
+    },
+    {
+      "blurb": "Manicures and pedicures with Dana Driggers — the newest addition to the team, and the piece that makes Salon Blue a true one-stop shop.",
+      "icon": "heart",
+      "image": "generated/salon-blue-gen-6.jpg",
+      "name": "Nails & Pedicures"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book Your Chair →",
+    "text": "Eight stylists, a licensed esthetician and a nail tech at 106 S Zetterower Ave. Prices are quoted by your stylist at booking — call (912) 243-9007 or DM the salon.",
+    "title": "Hair, Skin & Nails — One Roof."
+  },
+  "slug": "salon-blue",
+  "social": {
+    "facebook": "https://www.facebook.com/582064808871084",
+    "instagram": "https://www.instagram.com/salonbluestatesboro/"
+  },
+  "theme": {
+    "dark": "#0E1B2E",
+    "primary": "#152941"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Hair salon",
+  "vibe": "soft-luxe"
+}
