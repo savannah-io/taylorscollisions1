@@ -1,0 +1,341 @@
+{
+  "$schema": "../schema/business-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T20:19-05:00",
+        "stage": "build start (Step 2 local prospect #43 — Local Prospects sheet row 44)"
+      },
+      {
+        "at": "2026-12-02T20:19-05:00 → 20:27-05:00",
+        "stage": "research + gates (website gate RE-CHECKED first-hand at build time: superkidschild.com opened live — a dated GoDaddy TWO-PAGE brochure (Home/About + Contact Us form), no programs/services pages, no enrollment or booking engine, one building photo → NOT a complete modern website under the Archive/Garage/Janitorial/Pure Wellness hold precedents → BUILD per the Blue Phoenix dated-site standard; the Dec 1 sheet \"Outdated\" call holds. Contact gate: phone (912) 764-2726 published on their own site + Places record + logo artwork, FB Page facebook.com/SuperKidsCC linked from their own site → PASS, two routes. Facts from their own materials only: 21 Coach Lee Hill Blvd, Statesboro, GA 30458; hours Mon–Fri 6:30 AM–6:30 PM stated on their own Contact page AND Places record, weekend unpublished; Quality Rated (Bright from the Start / GA DECAL); USDA Child and Adult Food Program participant; CAPS accepted; \"serving the community for 17 years\"; offerings per their Places record: infant, toddler, preschool, kindergarten, drop-in care, free meals; Places rating NULL → nothing featured)"
+      },
+      {
+        "at": "2026-12-02T20:27-05:00 → 20:36-05:00",
+        "stage": "assets (logo step-1 FOUND on their own website files — hand-drawn red \"Super Kids\" lettering, blue star, three cape kids, CHILD CARE CENTER line; the source file's blue bar carries the OLD address \"21 LESTER RD.\" → cropped out; white ground hand-keyed locally (Logan recipe inverted for white: min-channel smoothstep ramp 150→230, 0.08 floor, 1px alpha erosion, un-premultiply vs white, crop inside the old sign frame); spelling verified S-U-P-E-R K-I-D-S / CHILD CARE CENTER; QA composites on white/navy/cream clean, no box/halo. Hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS first generation, 0 regenerations; NO photos of identifiable children pulled from anywhere — their ONE real business photo (the center building, from their own site) ships in the gallery. Hero render-size sims measured — desktop 1440x640 cover: classroom subject ≈54% width x ~90% height, right-weighted under the gradient open side, clean cream wall left third; mobile 390x620 cover: reading nook ≈95% width x ~85% height, unmistakable. PIL prep heroes 1920w/1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible (standing fleet gap), recorded)"
+      },
+      {
+        "at": "2026-12-02T20:37-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Poppins / Nunito / Pacifico)"
+      }
+    ],
+    "builtFrom": "Public evidence only: the business's own website superkidschild.com (home + contact pages, read Dec 2, 2026 — philosophy, Quality Rated, USDA food program, CAPS, address, phone, hours Mon–Fri 6:30 AM–6:30 PM); their Google Places record (place_id 600022821558908, pulled via Places details Dec 2, 2026 — categories Child Care Service/Day Care, offerings, hours, FB Page link, rating null, their own description \"serving the community for 17 years\"); their own logo file and building photo served from their website. Full sourcing in research/research-notes.md.",
+    "colors": {
+      "primary": "#BA2636",
+      "dark": "#0D2A4A",
+      "source": "Sampled numerically from the business's OWN logo (pulled from their website): lettering red mean RGB (186,38,54) → primary #BA2636; the logo's blue bar mean (41,93,143) deepened to a hero-safe navy → dark #0D2A4A. Sunny yellow/green live in the logo artwork and imagery. Distinct across the fleet: no other mock runs this superhero red + royal blue pairing."
+    },
+    "fieldGaps": [
+      "tuition/prices: published NOWHERE (site, listing, socials) → no prices shown anywhere on the mock; the inquiry form asks age + days needed only. Swap in their real rates before any send.",
+      "hours: Mon–Fri 6:30 AM – 6:30 PM comes from their own Contact page AND their Places record; Saturday/Sunday are NOT published → the weekend row is a descriptive closed/call line, never invented hours. CONFIRM before send.",
+      "rating: their Places record carries NO rating (null) → no rating, review count or testimonials featured anywhere on the mock; nothing invented.",
+      "email: none published on their site or FB Page → email null; contact is carried by phone, FB Page and the inquiry form. (A 2022 DECAL licensing PDF lists superkidschild@frontiernet.net — a stale third-party state record, deliberately NOT used.)",
+      "ages served: their materials name infant / toddler / preschool / kindergarten care but publish no exact age ranges → the mock names the programs without age cutoffs. CONFIRM age ranges before send.",
+      "logo: step-1 FOUND (their real logo, from their own website files) — the source artwork's blue bar carries their OLD address (21 Lester Rd) and was cropped out; the shipped logo is their lettering + kids + CHILD CARE CENTER line only, white ground hand-keyed to transparency.",
+      "imagery: generated concept imagery throughout (disclosed on the page) except ONE real photo — their center building, pulled from their own website. No photos of identifiable children were pulled from any source, per the lead rule."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Poppins",
+        "body": "Nunito",
+        "accent": "Pacifico"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — their only published typography is the logo's chunky hand-drawn rounded lettering; Poppins bold is the library's closest rounded-geometric match for headings, and Pacifico carries the hand-lettered character in the single accent position only. (b) READABLE — Poppins + Nunito are clean, highly legible faces; no script/display face appears in body text (Pacifico is accent-only, Lucky Break / Dirty Paws precedent). BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only) and verified rendering on the live page.",
+      "identified": "Their logo lettering (hand-drawn rounded red caps) is their only brand typography — no website/social font system exists. Pairing is distinct across the fleet: Dirty Paws runs Fredoka/Manrope/Pacifico, Animal Attraction Comfortaa/Nunito/Yellowtail — no sibling shares this Poppins/Nunito/Pacifico combination."
+    }
+  },
+  "about": "Super Kids Child Care Center is a Quality Rated child care center at 21 Coach Lee Hill Blvd in Statesboro, serving local families for 17 years. Their philosophy is simple: children are active learners, creating knowledge through their daily experiences with materials and people — and every child is an individual with unique strengths, interests and personality. The center provides a loving, nurturing and safe environment for children of every background, participates in the USDA Child and Adult Food Program, and accepts CAPS child care assistance.",
+  "address": "21 Coach Lee Hill Blvd, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 6:30 AM – 6:30 PM · 21 Coach Lee Hill Blvd, Statesboro",
+    "mobilePill": "Coach Lee Hill Blvd, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "21 Coach Lee Hill Blvd · Statesboro, GA",
+    "cardTitle": "Ask About Openings",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Your child's age",
+      "placeholder": "Infant, toddler, preschool, kindergarten…"
+    },
+    "eyebrow": "Ask About Openings",
+    "footnote": "Prefer to talk? Call (912) 764-2726 — open Mon–Fri 6:30 AM – 6:30 PM at 21 Coach Lee Hill Blvd.",
+    "notesField": {
+      "label": "Anything else they should know?",
+      "placeholder": "Days you need care, when you want to start, questions…"
+    },
+    "slots": null,
+    "submitLabel": "Send Inquiry",
+    "text": "Tell them your child's age and the care you are looking for. Openings change as classes fill, so the center will tell you exactly what is available right now.",
+    "title": [
+      "Ask About",
+      "Openings"
+    ]
+  },
+  "businessName": "Super Kids Child Care Center",
+  "ctaBand": {
+    "bookLabel": "Ask About Openings ↓",
+    "callLabel": null,
+    "kicker": "Infants · Toddlers · Preschool · Kindergarten",
+    "title": [
+      "Looking For Child Care?",
+      "Call *Super Kids.*"
+    ]
+  },
+  "ctaText": "Ask About Openings",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Poppins",
+    "body": "Nunito",
+    "accent": "Pacifico"
+  },
+  "footer": {
+    "about": "Quality Rated child care at 21 Coach Lee Hill Blvd in Statesboro — loving, nurturing care for infants through kindergarten-age children, weekdays 6:30 AM to 6:30 PM.",
+    "button": {
+      "label": "Ask About Openings",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Child care & early learning — Statesboro, GA",
+    "title": "Little kids. Super starts."
+  },
+  "gallery": {
+    "eyebrow": "Inside Super Kids",
+    "images": [
+      {
+        "alt": "The Super Kids Child Care Center building at 21 Coach Lee Hill Blvd, Statesboro — the center's own photo",
+        "src": "generated/super-kids-child-care-photo-1.jpg"
+      },
+      {
+        "alt": "A playground with a red slide and blue climbing panels under a big oak — Super Kids concept imagery",
+        "src": "generated/super-kids-child-care-gen-7.jpg"
+      },
+      {
+        "alt": "Finger paints, chunky brushes and joyful swirls of paint on paper — Super Kids concept imagery",
+        "src": "generated/super-kids-child-care-gen-8.jpg"
+      },
+      {
+        "alt": "A quiet nap room with little cots, colorful blankets and a teddy bear — Super Kids concept imagery",
+        "src": "generated/super-kids-child-care-gen-9.jpg"
+      },
+      {
+        "alt": "A wooden train, building blocks and a rainbow stacker on a woven rug — Super Kids concept imagery",
+        "src": "generated/super-kids-child-care-gen-10.jpg"
+      },
+      {
+        "alt": "Chunky crayons, knob puzzles and a bead abacus on a preschool table — Super Kids concept imagery",
+        "src": "generated/super-kids-child-care-gen-3.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/super-kids-child-care-hero.jpg",
+      "mobile": "generated/super-kids-child-care-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Child Care & Early Learning",
+    "headline": [
+      "Child Care That Helps",
+      "Little Kids Feel *Super.*"
+    ],
+    "primaryCta": {
+      "label": "Ask About Openings",
+      "target": "schedule"
+    },
+    "scrollCue": "Our Programs",
+    "secondaryCta": {
+      "label": "See The Programs",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Years serving Statesboro families",
+        "value": "17"
+      },
+      {
+        "label": "Open Monday – Friday",
+        "value": "6:30–6:30"
+      },
+      {
+        "label": "Call to ask about openings",
+        "value": "(912) 764-2726"
+      }
+    ],
+    "subheadline": "Super Kids Child Care Center is a Quality Rated child care center in Statesboro for infants through kindergarten-age kids — a loving, nurturing, safe place where children learn actively, through play, materials and people. Open weekdays at 21 Coach Lee Hill Blvd.",
+    "tagline": "Infants · Toddlers · Preschool · Kindergarten Care"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "6:30 AM – 6:30 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Closed — call (912) 764-2726 to ask about openings"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 764-2726 · FB Page message",
+    "platform": "Local Prospects sheet row 44 (source: Google)",
+    "postDate": null,
+    "sourcePostUrl": null,
+    "tier": null
+  },
+  "logo": {
+    "alt": "Super Kids Child Care Center",
+    "src": "generated/super-kids-child-care-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "21 Coach Lee Hill Blvd, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "teddy-bear",
+  "model3dTrade": "Child care / early learning — teddy bear",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Programs",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Philosophy",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About Openings",
+    "target": "schedule"
+  },
+  "phone": "(912) 764-2726",
+  "process": {
+    "eyebrow": "Our Philosophy",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Quality Rated through Bright from the Start — Georgia Department of Early Care and Learning",
+      "A loving, nurturing and safe environment for children of every background",
+      "Children learn actively — through daily experiences with materials and people",
+      "Every child an individual, with unique strengths, interests and personality"
+    ],
+    "promisesTitle": "The Super Kids way",
+    "steps": [
+      {
+        "body": "Call (912) 764-2726 and tell them your child's age and the days you need. They will tell you honestly what is open right now.",
+        "icon": "phone",
+        "title": "Call The Center"
+      },
+      {
+        "body": "Visit the center at 21 Coach Lee Hill Blvd — see the classrooms, the reading corners and the playground for yourself.",
+        "icon": "map-pin",
+        "title": "Come See It"
+      },
+      {
+        "body": "Complete the enrollment paperwork with the office. Super Kids accepts CAPS assistance and participates in the USDA Child and Adult Food Program.",
+        "icon": "clipboard-check",
+        "title": "Enroll"
+      },
+      {
+        "body": "Your child learns the Super Kids way — actively, through play and daily experiences, growing at their own pace.",
+        "icon": "heart",
+        "title": "Watch Them Grow"
+      }
+    ],
+    "text": "From their own philosophy statement: children are active learners, creating knowledge through their daily experiences with materials and people — and learning is most meaningful in the context of a child's everyday life.",
+    "title": "Learning Through Play, Every Day."
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "A calm, nurturing room for the littlest Super Kids — cribs, rocking chairs and caregivers who treat your baby like their own.",
+      "icon": "heart",
+      "image": "generated/super-kids-child-care-gen-1.jpg",
+      "name": "Infant Care"
+    },
+    {
+      "blurb": "Soft climbing blocks, stacking toys and room to toddle, explore and learn through play every single day.",
+      "icon": "face-smile",
+      "image": "generated/super-kids-child-care-gen-2.jpg",
+      "name": "Toddler Care"
+    },
+    {
+      "blurb": "Crayons, puzzles and hands-on activities that build early skills — because children learn best by doing.",
+      "icon": "sparkles",
+      "image": "generated/super-kids-child-care-gen-3.jpg",
+      "name": "Preschool Care"
+    },
+    {
+      "blurb": "A classroom of their own — desks, cubbies and story time that build the skills and confidence kids need for big school.",
+      "icon": "rocket",
+      "image": "generated/super-kids-child-care-gen-4.jpg",
+      "name": "Kindergarten Care"
+    },
+    {
+      "blurb": "Need care for just a day? Call ahead and ask about drop-in openings for the day you need.",
+      "icon": "clock",
+      "image": "generated/super-kids-child-care-gen-5.jpg",
+      "name": "Drop-In Care"
+    },
+    {
+      "blurb": "Healthy meals are part of the day — Super Kids participates in the USDA Child and Adult Food Program, and CAPS assistance is accepted.",
+      "icon": "cake",
+      "image": "generated/super-kids-child-care-gen-6.jpg",
+      "name": "Meals Included"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Programs & Care",
+    "featuredLabel": "Ask About Openings →",
+    "text": "The programs on Super Kids' own listing: care for infants, toddlers, preschoolers and kindergarten-age kids, plus drop-in care and meals — all in one loving, Quality Rated center.",
+    "title": "Care For Every Little *Stage.*"
+  },
+  "slug": "super-kids-child-care",
+  "social": {
+    "facebook": "https://www.facebook.com/SuperKidsCC",
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0D2A4A",
+    "primary": "#BA2636"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Child care & early learning",
+  "vibe": "warm"
+}
