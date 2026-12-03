@@ -1,0 +1,336 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T19:54-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 41, worklist #40)"
+      },
+      {
+        "at": "2026-12-02T19:54-05:00 → 19:58-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: the business's own listing record — place_id 796775242087581, the worklist proof record — carries NO website field; targeted searches for a domain, FB Page, IG or Etsy/Shopify storefront tied to this Statesboro business + phone (912) 314-4664 return only the listing — GATE PASSES, no website/storefront exists; contact route re-confirmed: phone (912) 314-4664 published on the listing — single route, valid. TRADE VERIFIED from the business's own listing: Primary Category 'Photographer' — the sheet's 'Photography studios' is correct for THIS record; many same-named businesses exist (Atlanta custom apparel/Etsy, Princeton NC beadwork, 30A FL and Cumming GA photographers) and NONE of their facts were used. Facts confirmed: Statesboro, GA (no street address published); hours Mon–Fri 10:00 AM – 5:00 PM per the listing; Sat/Sun unpublished; no email, socials, services, prices, rating or reviews published anywhere)"
+      },
+      {
+        "at": "2026-12-02T19:58-05:00 → 20:10-05:00",
+        "stage": "assets (logo step-3 CREATED — no logo exists anywhere for this business: cream script 'Chrissy's' over spaced serif 'CREATIONS' with a terracotta camera-aperture mark, generated on a pure black ground, spelling verified letter-by-letter, hand-matted per the Logan Round 2 recipe (smoothstep alpha ramp, un-premultiply, sub-0.34 alpha cut), QA composites on white/dark/mid/cream + 3x junction zoom clean — cream lettering is low-contrast on white/cream by design and the template mono variant covers light surfaces, per fleet precedent; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-inspected on contact sheets — photoreal, no faces in focus, no text/logos, natural hands/camera; PIL prep + weight pass: hero 1920w q80, stills 1280w q80. Canva finish could not run via the connector (standing fleet gap) — assets finished locally per the Logan recipe, recorded not skipped)"
+      },
+      {
+        "at": "2026-12-02T20:10-05:00",
+        "stage": "JSON written (rich Eclipse schema; top-level fonts field set explicitly)"
+      }
+    ],
+    "fieldGaps": [
+      "address: NO street address is published anywhere for this business (listing gives locality 'Statesboro, GA' only) — the mock uses the documented no-address handling: address field carries the locality, announcement showAddress=false, and the map embeds the Statesboro, GA locality (never an invented street address). Swap in the real address before any send if one surfaces.",
+      "services: the business publishes NO services list, session menu or prices anywhere reachable — the six session types shown are the standard offerings of a portrait photographer presented WITHOUT prices, durations or business-specific claims (documented concept set, Statesboro Massage precedent). Swap in the real menu before any send.",
+      "hours: Saturday/Sunday hours are not published — the mock carries the honest row 'By appointment — call (912) 314-4664' rather than invented times. Mon–Fri 10 AM – 5 PM is the listing's own published schedule.",
+      "email: none published anywhere → email null; phone (912) 314-4664 is the ONLY contact route (single-route flag from the worklist stands — no fallback if it fails at send time).",
+      "social: no Facebook Page, Instagram or any social profile could be found for this business → social null.",
+      "rating/reviews: none published on the listing record → rating null, reviews section omitted, nothing invented.",
+      "photos: the business has NO usable own images anywhere (no site, no socials, listing carries no pullable photos) — all site imagery is AI-GENERATED, hyper-realistic, realism-inspected, and disclosed as concept imagery in the gallery alt text; swap in their real portfolio photos on the live site.",
+      "logo: step-3 CREATED (none exists) — matched to the photography trade (camera aperture mark) and the mock's warm terracotta/cream palette; recorded per the Dec 1, 2026 logo amendment.",
+      "hero render-size check (composition-measured from the finished files): desktop hero 1920x1280 — subjects (photographer + family group, right side) ≈55% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean soft-focus greenery on the left third; mobile hero 1000x2000 — subjects (couple, centre-frame) ≈90% of width x ~62% of height, unmistakable. Both PASS the Dec 1 render-size rule."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Jost",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the business has NO published typography (no site, no logo, no socials), so the pairing was matched to the trade: Playfair Display's classic editorial serif is the portrait-photography register and echoes the created logo's serif capitals; Jost's geometric sans keeps body text fresh and modern; Newsreader italic carries the accent words with a soft editorial warmth. (b) READABLE — all three are clean, highly legible faces; no script/display face is used in page text (script lives only inside the created logo artwork). DISTINCTNESS: differs from the other photography mock SSnapShots (Fraunces/Manrope/Instrument Serif) on all three roles, and from Awards South (Playfair/Inter/Cormorant Garamond) on body + accent."
+    }
+  },
+  "about": "Chrissy's Creations is a photographer in Statesboro, Georgia — portraits for families, seniors, couples and little ones, shot on location around town, from moss-draped oak alleys to golden-hour fields. Sessions run Monday to Friday, and every booking starts with one call to (912) 314-4664.",
+  "address": "Statesboro, GA",
+  "announcement": {
+    "hours": "Mon–Fri 10 AM – 5 PM · Statesboro, GA",
+    "mobilePill": "Statesboro, GA",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Statesboro, GA · (912) 314-4664",
+    "cardTitle": "Book A Session",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Type of session",
+      "placeholder": "Family, senior, maternity…"
+    },
+    "eyebrow": "Book A Session",
+    "footnote": "Weekday sessions book first — calling a little ahead gives you the best pick of dates.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Who's coming, where you're thinking, your date…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Session",
+    "text": "Call or send a request — tell us the session you're dreaming of and the date you have in mind, and we'll take it from there.",
+    "title": [
+      "Book Your",
+      "Session"
+    ]
+  },
+  "businessName": "Chrissy's Creations",
+  "ctaBand": {
+    "bookLabel": "Book A Session ↓",
+    "callLabel": null,
+    "kicker": "Families · Seniors · Couples · Maternity · Milestones · Events",
+    "title": [
+      "Let's Make",
+      "*Your Portraits.*"
+    ]
+  },
+  "ctaText": "Book A Session",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Jost",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Chrissy's Creations is a Statesboro, GA photographer — portraits and sessions on location, Monday to Friday, 10 AM to 5 PM.",
+    "button": {
+      "label": "Book A Session",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Say hello."
+  },
+  "gallery": {
+    "eyebrow": "Chrissy's Creations — The Gallery",
+    "images": [
+      {
+        "alt": "A mother and daughter holding hands in a golden wildflower field — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-9.jpg"
+      },
+      {
+        "alt": "A woman in a terracotta dress in a wheat field at sunset — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-10.jpg"
+      },
+      {
+        "alt": "Behind the scenes — hands holding the camera at golden hour — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-7.jpg"
+      },
+      {
+        "alt": "Bridal details — an ivory dress and bouquet by a bright window — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-8.jpg"
+      },
+      {
+        "alt": "An engaged couple's hands holding a wildflower bouquet — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-3.jpg"
+      },
+      {
+        "alt": "A family walking the oak alley at golden hour — Chrissy's Creations concept imagery",
+        "src": "generated/chrissys-creations-gen-1.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/chrissys-creations-hero.jpg",
+      "mobile": "generated/chrissys-creations-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Statesboro, GA · Photographer · Portraits & Sessions",
+    "headline": [
+      "Statesboro Portrait",
+      "*Photography.*"
+    ],
+    "primaryCta": {
+      "label": "Book A Session",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Sessions",
+    "secondaryCta": {
+      "label": "See The Gallery",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Days a week — Monday to Friday",
+        "value": "5"
+      },
+      {
+        "label": "Session types — families to first birthdays",
+        "value": "6"
+      },
+      {
+        "label": "Weekday hours — 10 AM to 5 PM",
+        "value": "10–5"
+      }
+    ],
+    "subheadline": "Chrissy's Creations is a Statesboro photographer for families, seniors, couples and little ones — relaxed sessions on location around Bulloch County, Monday to Friday. One call starts it: (912) 314-4664."
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "10:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "By appointment — call (912) 314-4664"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 314-4664",
+    "platform": "Local Prospects sheet row 41 (source: Google listing)",
+    "postDate": null,
+    "sourcePostUrl": "https://meta.ai?place_id=796775242087581"
+  },
+  "logo": {
+    "alt": "Chrissy's Creations",
+    "src": "generated/chrissys-creations-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Statesboro, GA",
+    "zoom": 12
+  },
+  "model3d": "camera",
+  "model3dTrade": "photography — camera",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Sessions",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book A Session",
+    "target": "schedule"
+  },
+  "phone": "(912) 314-4664",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Sessions on location around Statesboro",
+      "Weekday booking, Monday to Friday",
+      "Gentle direction — no stiff posing",
+      "One call books it — (912) 314-4664"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (912) 314-4664, Monday to Friday between 10 and 5 — tell us who's in front of the camera and what you're celebrating.",
+        "icon": "phone",
+        "title": "Say Hello"
+      },
+      {
+        "body": "Pick the spot together — a mossy oak alley, a field at golden hour, your own front porch — and sort outfits and timing before the day.",
+        "icon": "map-pin",
+        "title": "Plan The Session"
+      },
+      {
+        "body": "A relaxed session with gentle direction — plenty of candids between the posed frames, and no stiff smiles required.",
+        "icon": "camera",
+        "title": "Shoot Day"
+      },
+      {
+        "body": "Your finished photographs, edited and ready to download, print and share with the whole family.",
+        "icon": "sparkles",
+        "title": "Your Gallery"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "The whole crew together in one frame — relaxed outdoor sessions around Statesboro where the kids can be themselves and nobody has to hold a stiff pose.",
+      "icon": "user-group",
+      "image": "generated/chrissys-creations-gen-1.jpg",
+      "name": "Family Portraits",
+      "price": null
+    },
+    {
+      "blurb": "A session built around your senior — their style, their school, their next chapter — shot on location at the spots that mean something to them.",
+      "icon": "face-smile",
+      "image": "generated/chrissys-creations-gen-2.jpg",
+      "name": "Senior Portraits",
+      "price": null
+    },
+    {
+      "blurb": "Golden-hour sessions for two — engagement announcements, anniversaries, or just because this chapter deserves more than a phone photo.",
+      "icon": "heart",
+      "image": "generated/chrissys-creations-gen-3.jpg",
+      "name": "Couples & Engagement",
+      "price": null
+    },
+    {
+      "blurb": "Quiet, gentle sessions for the season before baby arrives and the first days after — unhurried, soft light, and no rushing anyone.",
+      "icon": "sparkles",
+      "image": "generated/chrissys-creations-gen-4.jpg",
+      "name": "Maternity & Newborn",
+      "price": null
+    },
+    {
+      "blurb": "First birthdays, cake smashes and every big little milestone — a setup styled for your theme and a gallery full of the good stuff.",
+      "icon": "cake",
+      "image": "generated/chrissys-creations-gen-5.jpg",
+      "name": "Milestones & Cake Smash",
+      "price": null
+    },
+    {
+      "blurb": "Showers, reunions, birthdays and small gatherings — the moments everyone else is too busy enjoying to photograph.",
+      "icon": "calendar",
+      "image": "generated/chrissys-creations-gen-6.jpg",
+      "name": "Small Events & Celebrations",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Sessions",
+    "featuredLabel": "Book A Session →",
+    "text": "From first birthdays to senior year, every session below is shot on location around Statesboro — pick the one that fits your chapter, then call to plan it.",
+    "title": "Portraits For Every Chapter."
+  },
+  "slug": "chrissys-creations",
+  "social": null,
+  "theme": {
+    "dark": "#211511",
+    "primary": "#B4654A"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Photographer — portraits & sessions",
+  "vibe": "studio"
+}
