@@ -1,0 +1,351 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-02T21:39-05:00",
+        "stage": "build start (Step 2 local prospect — Local Prospects sheet row 54)"
+      },
+      {
+        "at": "2026-12-02T21:39-05:00 → 21:47-05:00",
+        "stage": "research + gate (website gate re-checked first-hand: IG business record website=null, only bio link is a Google review shortlink, no domain or booking page exists — GATE PASSES; contact gate: phone (912) 430-2288 re-confirmed on IG bio + Places record + their storefront glass, IG DM @parrish.salon — PASSES; facts via IG profile/posts + Places record + their Constant Contact feature: 36 W Main St, Statesboro, GA 30458; hours Mon–Fri 9–6, Sat 10–4; no attributable prices, no verifiable rating)"
+      },
+      {
+        "at": "2026-12-02T21:47-05:00 → 21:58-05:00",
+        "stage": "assets (logo step-2 EXACT RECREATION of their real blade-sign mark from their own sign photo, spelling verified P-a-r-r-i-s-h, hand-matted white-key per Logan recipe, QA composites white/dark/mid/cream + 3x zoom clean; hero pair + 5 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations; 5 of their real IG photos kept, 2 rejected as face-forward/personal; PIL prep hero 1920w/1080w, stills+photos 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-02T21:59-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bodoni Moda / Manrope / Bodoni Moda)"
+      }
+    ],
+    "builtFrom": [
+      "Step 2 of Ju's Dec 2, 2026 mock work order: mocks for ALL local prospects on the Local Prospects sheet — the sheet is the trigger (no ask post). Parrish Salon is sheet row 54.",
+      "Verified facts (re-verified first-hand at build time, Dec 2, 2026): Parrish Salon — luxury boutique hair salon, 36 W Main St, Statesboro, GA 30458 (their Instagram business record + Google Places record, place_id 1658684234675619, agree); phone (912) 430-2288 — published in their IG bio, their Places record and printed on their storefront glass; hours per their Places record Mon–Fri 9 AM – 6 PM, Sat 10 AM – 4 PM (Sunday not published — carried Closed). Specialties per their own bio + Places offerings: custom colour, Bellami extensions, keratin treatments, balayage, bleach & tone, blowout, grey coverage. Accepting new clients; appointments required. WEBSITE GATE: no website exists — their IG business record's website field is null and their only bio link is a Google review shortlink; no domain, no booking-platform page found. GATE PASSES. CONTACT GATE: phone + IG DM (@parrish.salon, 708 followers, 76 posts, active) — PASSES.",
+      "Story facts are from the salon's own Constant Contact feature (Spring 2025): owner Amanda, in the beauty industry since 2008; 'Parrish' is her mother's maiden name; the salon relocated to 36 W Main St in January 2025; the slogan 'P.S. You Are Beautiful' comes from the initials P.S. Team stylists appear in their post tags (@hair__alc, @courtneydeloach.hair, @hairxcharlyjackson); Regan (@hair.x.reganelizabeth) left in Nov 2025 per their own post and is not featured.",
+      "Logo: their REAL logo exists — the white oval blade sign on W Main St ('Parrish' in Didone serif over spaced 'SALON' capitals inside a thin double ring). No standalone logo file exists anywhere (their IG profile picture is a team photo), so per sourcing step 2 an EXACT RECREATION was generated from their own sign photograph, spelling verified letter-by-letter (P-a-r-r-i-s-h / S-A-L-O-N), hand-matted locally with a white-key (Logan recipe inverted), widened ~12% to the sign's oval proportions; QA composites on white/dark/mid/cream + 3x junction zoom clean.",
+      "Palette from their own materials: deep sage green (their velvet chairs + dark sage walls) and charcoal-on-cream (their sign): dark #262B21, primary #5C6B57."
+    ],
+    "colors": {
+      "dark": "#262B21",
+      "primary": "#5C6B57",
+      "source": "Sampled from the business’s own materials: the deep sage-green velvet chairs and dark sage walls in their Instagram photos, the brass lamp/mirror tones, and the charcoal-on-cream blade sign. Dark #262B21 (deep sage-charcoal), primary #5C6B57 (sage)."
+    },
+    "fieldGaps": [
+      "prices: NO price list could be attributed to Parrish Salon — booking-form price menus found in search could not be verified as theirs, so no prices are shown anywhere on the mock (services carry descriptions only, and the services intro says pricing is quoted per guest at consultation). Swap in their real menu before any send.",
+      "email: no public business email published anywhere — null. Contact block is carried by the real phone, Instagram DM, the address and the booking form.",
+      "rating/reviews: no verifiable Google rating or review count could be confirmed at build time (the Places mirror exposes neither, and no review texts were pulled) — rating null, reviews section omitted rather than invented.",
+      "hours: Sunday is not published on their Places record (Mon–Sat only) — the mock carries Sunday as Closed; confirm before any send.",
+      "facebook: the salon's feature article says 'Follow Parrish on Instagram and Facebook', but no Facebook Page URL could be verified first-hand — social.facebook is null rather than guessed.",
+      "photos: 5 of the salon's own Instagram photos ship (extension work, summer blondes, rich brunette, the waiting-corner detail, and their W Main St blade sign). Two further real photos were REJECTED per the pipeline: their team portrait and a face-forward balayage client shot (personal/face-forward photos are not mock assets). The remaining imagery is AI-GENERATED, hyper-realistic, realism-inspected and disclosed on the page. Hero render-size check MEASURED from the finished files against the template slots: desktop 1440x640 — subject (stylist blow-drying the client's long balayage hair, right side) ≈55% of width x ~95% of height, right-weighted under the dimmed gradient's open side, clean cream wall on the left third; mobile 390x620 from the portrait file — subject (long balayage waves from behind) ≈85% of width x ~90% of height, unmistakable. Full image audit: hero pair NEW; gen-1 colour painting KEPT; gen-2 keratin flat-iron KEPT; gen-3 platinum waves KEPT; gen-4 salon interior KEPT; gen-5 shampoo bowl KEPT; photo-1 extensions KEPT (real); photo-2 blondes KEPT (real); photo-3 brunette KEPT (real); photo-4 waiting corner KEPT (real); photo-5 blade sign KEPT (real). Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally per the recipe instead; recorded as a gap, not skipped silently.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Bodoni Moda",
+        "body": "Manrope",
+        "display": "Bodoni Moda"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — the salon’s real wordmark (their W Main St blade sign) is a high-contrast Didone serif with wide letter spacing; Bodoni Moda is the factory library’s Didone and matches it directly. (b) READABLE — Bodoni Moda at display sizes + Manrope body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field and verified rendering on the live page.",
+      "identified": "Their blade-sign wordmark: elegant high-contrast Didone serif (“Parrish”, letterspaced) over letterspaced sans capitals (“SALON”). Social graphics use the same editorial Didone voice (“book the hair appointment” graphic).",
+      "why": "Bodoni Moda (display + accent italic) is the direct match for their Didone sign lettering; Manrope is a clean, warm body sans that keeps the minimal-luxe feel. Distinct across the fleet: Salon 3:23 pairs Cormorant Garamond with Jost, Lori Grice pairs Bodoni Moda with Montserrat/Cormorant — no other mock pairs Bodoni Moda with Manrope."
+    }
+  },
+  "about": "Parrish Salon is a luxury boutique hair salon in downtown Statesboro, specialising in custom colour, Bellami extensions and keratin treatments. Owner Amanda has been in the beauty industry since 2008, and she named the salon Parrish — her mother's maiden name. Since relocating to 36 W Main Street in January 2025, the salon has welcomed walk-ins and new clients into a minimal, sophisticated space built around one idea, in Amanda's words: “P.S. You Are Beautiful.”",
+  "address": "36 W Main St, Statesboro, GA 30458",
+  "announcement": {
+    "hours": "Mon–Fri 9 AM – 6 PM · Sat 10 AM – 4 PM · 36 W Main St, Statesboro",
+    "mobilePill": "W Main St, Statesboro",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "36 W Main St · Statesboro, GA",
+    "cardTitle": "Book An Appointment",
+    "closedDays": [
+      "Sunday"
+    ],
+    "closedNote": null,
+    "extraField": {
+      "label": "Service",
+      "placeholder": "Custom colour, balayage, extensions, keratin…"
+    },
+    "eyebrow": "Book An Appointment",
+    "footnote": "Appointments are how the salon runs — call (912) 430-2288 or message @parrish.salon on Instagram and the team will find your chair.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Bring inspiration pictures — they help your stylist nail it…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Appointment",
+    "text": "Accepting new clients — tell the salon what you’re dreaming of and they’ll get you in a chair.",
+    "title": [
+      "Book An",
+      "Appointment"
+    ]
+  },
+  "businessName": "Parrish Salon",
+  "ctaBand": {
+    "bookLabel": "Book An Appointment ↓",
+    "callLabel": null,
+    "kicker": "Custom Colour · Extensions · Keratin · Accepting New Clients",
+    "title": [
+      "Your Chair Is",
+      "*Waiting.*"
+    ]
+  },
+  "ctaText": "Book An Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Bodoni Moda",
+    "body": "Manrope",
+    "accent": "Bodoni Moda"
+  },
+  "footer": {
+    "about": "Luxury boutique hair salon at 36 W Main St, downtown Statesboro — custom colour, Bellami extensions and keratin treatments. P.S. You are beautiful.",
+    "button": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let’s get you glowing."
+  },
+  "gallery": {
+    "eyebrow": "Parrish Salon — Colour, Extensions & The Space",
+    "images": [
+      {
+        "alt": "The salon floor — sage velvet chairs, round brass mirrors and warm wood in the downtown space — Parrish Salon concept imagery",
+        "src": "generated/parrish-salon-gen-4.jpg"
+      },
+      {
+        "alt": "Fresh Bellami extension work — long blonde waves from behind, photographed at Parrish Salon",
+        "src": "generated/parrish-salon-photo-1.jpg"
+      },
+      {
+        "alt": "The salon’s own blade sign on W Main Street, downtown Statesboro",
+        "src": "generated/parrish-salon-photo-5.jpg"
+      },
+      {
+        "alt": "A rich brunette finish with soft dimension, photographed at Parrish Salon",
+        "src": "generated/parrish-salon-photo-3.jpg"
+      },
+      {
+        "alt": "At the bowl — the rinse is part of the ritual — Parrish Salon concept imagery",
+        "src": "generated/parrish-salon-gen-5.jpg"
+      },
+      {
+        "alt": "Salon details — coffee table books and a game of tic-tac-toe in the waiting corner, photographed at Parrish Salon",
+        "src": "generated/parrish-salon-photo-4.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/parrish-salon-hero.jpg",
+      "mobile": "generated/parrish-salon-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Downtown Statesboro, GA · Luxury Hair Salon · Custom Colour, Extensions & Keratin",
+    "headline": [
+      "P.S.",
+      "*You Are Beautiful.*"
+    ],
+    "primaryCta": {
+      "label": "Book An Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "W Main Street, downtown Statesboro, GA 30458",
+        "value": "36"
+      },
+      {
+        "label": "The year Amanda started in the beauty industry",
+        "value": "2008"
+      },
+      {
+        "label": "House specialties — colour, extensions, keratin",
+        "value": "3"
+      }
+    ],
+    "subheadline": "Parrish Salon is a luxury boutique salon on W Main Street in downtown Statesboro — custom colour, Bellami extensions and keratin treatments in a minimal, sophisticated space, now accepting new clients.",
+    "tagline": "Custom Colour · Bellami Extensions · Keratin Treatments · Balayage · Blowouts"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "10:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Local prospect — Step 2 (Local Prospects sheet)",
+    "askerHandle": null,
+    "askerName": null,
+    "contactMethod": "Phone (912) 430-2288 · Instagram DM @parrish.salon",
+    "platform": "Local Prospects sheet row 54 (source: Instagram)",
+    "postDate": null,
+    "sourcePostUrl": "https://www.instagram.com/parrish.salon/",
+    "tier": null
+  },
+  "logo": {
+    "alt": "Parrish Salon",
+    "src": "generated/parrish-salon-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "36 W Main St, Statesboro, GA 30458",
+    "zoom": 15
+  },
+  "model3d": "salon-chair",
+  "model3dTrade": "hair salon — salon chair",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Our Story",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book An Appointment",
+    "target": "schedule"
+  },
+  "phone": "(912) 430-2288",
+  "process": {
+    "eyebrow": "Our Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Custom colour, Bellami extensions and keratin treatments — the house specialties",
+      "Accepting new clients — appointments are how the salon runs",
+      "A minimal, sophisticated boutique space in the heart of downtown",
+      "“P.S. You Are Beautiful” — the note the salon wants every guest to leave with"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "icon": "calendar",
+        "title": "Book The Appointment",
+        "body": "Call (912) 430-2288 or message @parrish.salon on Instagram. In the salon’s own words: booking the appointment is showing up for yourself."
+      },
+      {
+        "icon": "camera",
+        "title": "Bring Your Inspiration",
+        "body": "Come with the colour, length or finish you’re picturing — the team builds the service around your hair and your goal."
+      },
+      {
+        "icon": "sparkles",
+        "title": "Leave Beautiful",
+        "body": "Unwind in the chair, relax at the bowl, and head back onto W Main Street with hair that turns heads — P.S. You are beautiful."
+      }
+    ],
+    "text": "Parrish is owner Amanda’s mother’s maiden name — and the salon she built around it. Amanda has been in the beauty industry since 2008; in January 2025 she brought Parrish downtown to 36 W Main Street, into a fun, fresh boutique space with a minimalistic yet sophisticated aesthetic. The initials became the promise: P.S. You Are Beautiful — what Amanda wants everyone to feel when they leave."
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "reviews",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Custom Colour",
+      "icon": "paint-brush",
+      "image": "generated/parrish-salon-gen-1.jpg",
+      "blurb": "The house specialty — colour designed around you, from all-over colour and grey coverage to dimensional blondes and brunettes, painted by hand in the chair."
+    },
+    {
+      "name": "Balayage & Lived-In Colour",
+      "icon": "swatch",
+      "image": "generated/parrish-salon-photo-2.jpg",
+      "blurb": "Soft, sun-kissed dimension that grows out gracefully — the balayage and lived-in colour work the salon’s feed is full of."
+    },
+    {
+      "name": "Bellami Extensions",
+      "icon": "sparkles",
+      "image": "generated/parrish-salon-photo-1.jpg",
+      "blurb": "Bellami extensions for length and fullness, colour-matched and blended until they disappear into your own hair."
+    },
+    {
+      "name": "Keratin Treatments",
+      "icon": "sun",
+      "image": "generated/parrish-salon-gen-2.jpg",
+      "blurb": "Smoothing keratin treatments for glassy, frizz-free hair that behaves — sealed in with a mirror finish."
+    },
+    {
+      "name": "Bleach & Tone",
+      "icon": "star",
+      "image": "generated/parrish-salon-gen-3.jpg",
+      "blurb": "Clean, bright blondes — bleach and tone work finished to an icy, polished shine."
+    },
+    {
+      "name": "Blowout & Finish",
+      "icon": "heart",
+      "image": "generated/parrish-salon-photo-3.jpg",
+      "blurb": "The full finish — a bouncy, glossy blowout that makes the colour read exactly the way it was designed to."
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book Your Chair →",
+    "text": "Colour is the house specialty at 36 W Main — custom colour, balayage and bleach & tone, alongside Bellami extensions, keratin treatments and blowouts. Call or message the salon to book; pricing is quoted per guest at consultation.",
+    "title": "Colour, Extensions & Everything Between."
+  },
+  "slug": "parrish-salon",
+  "social": {
+    "facebook": null,
+    "instagram": "https://www.instagram.com/parrish.salon/"
+  },
+  "theme": {
+    "dark": "#262B21",
+    "primary": "#5C6B57"
+  },
+  "town": "Statesboro, GA",
+  "trade": "Hair salon",
+  "vibe": "soft-luxe"
+}
