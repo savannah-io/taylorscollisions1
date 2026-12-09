@@ -1,0 +1,326 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T13:11-05:00",
+        "stage": "build start (Lead #23 — has-website direct ask, REDESIGN mock; next in redesign queue after Alpaca Movers)"
+      },
+      {
+        "at": "2026-12-09T13:12-05:00",
+        "stage": "research (their live site ewelec.com fetched first-hand this run; packet at hidden_files/mock-assets/ew-electrical/research-packet.md)"
+      },
+      {
+        "at": "2026-12-09T13:13-05:00",
+        "stage": "assets (hero + 3 stills generated hyper-realistic, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+      }
+    ],
+    "builtFrom": [
+      "Lead #23: has-website direct ask, asker Stacey Hawley — proof: https://www.facebook.com/stacey.hawley.7/posts/pfbid02eq1bDngSUsUBetC1zB7XRhNopB2uwVsQedo1RzJMhMk6Gvm57nqt1c4V8TdHUzPul . Business already has ewelec.com, so this is a REDESIGN mock under Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+      "Verified facts (their own live site, fetched Dec 9, 2026): E&W Electrical Solutions, Paris TN; since 1980; phone (800) 698-0662; addresses 94 Ashli Ln Paris TN 38242, 2260 East Wood St Paris TN 38242, 91 Northstar Dr Jackson TN 38305 (primary map = 94 Ashli Ln as listed first); hours Mon-Thu 7:00 AM-4:00 PM, Fri 7:00 AM-3:30 PM, Sat-Sun closed, 24/7 emergency services; services: electrical, commercial, panel upgrades, generators, EV chargers, surge protection, outlets/switches, lighting; serves TN & KY incl. campgrounds/marinas; socials FB people/EW-Electrical-Solutions-LLC/61554335492625, IG @ewelectricalsolutions, LinkedIn company page (from their site links).",
+      "Current-site notes: complete and current, long service copy, three addresses listed without a single clear service-request path above the fold. Redesign direction: request-first hero, services in plain cards, 24/7 emergency + hours prominent, real Google Map for 94 Ashli Ln."
+    ],
+    "colors": {
+      "dark": "#101820",
+      "primary": "#B77900",
+      "source": "CHOSEN trade palette (charcoal + warm amber, matching generated hero light) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+    },
+    "fieldGaps": [
+      "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+      "brand colours: chosen palette, not sampled — verify before send.",
+      "email: none published on fetched homepage — email null; contact carried by phone + booking form.",
+      "reviews: no verified rating/count captured — null/empty, no fake reviews.",
+      "images: 4 unique (hero + 3 stills), 11 instances — top up sprinkle before send; all generated concept imagery, disclosed in gallery text.",
+      "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+      "Hero render-size: desktop 1920w — subject (electrician + panel, right) ~40% width x ~95% height, large and unmistakable, clean left third; mobile right-crop 1080x1350 — subject ~90% width."
+    ],
+    "fonts": {
+      "identified": "No published font branding captured in text fetch.",
+      "chosen": "display Bebas Neue / body Inter / accent Instrument Serif — tall condensed trade caps, highly legible body; distinct from alpaca-movers (Barlow) and south-east-coast-electric (Oswald/Archivo). Both checks: CORRECT (deliberate trade match, recorded) + READABLE."
+    }
+  },
+  "about": "E&W Electrical Solutions is a Paris, Tennessee electrical company serving homes and businesses across Tennessee and Kentucky since 1980 — installations, repairs, panel upgrades, generators and EV chargers, with 24/7 emergency service. Call (800) 698-0662.",
+  "address": "94 Ashli Ln, Paris, TN 38242",
+  "announcement": {
+    "hours": "Mon–Thu 7 AM–4 PM · Fri 7 AM–3:30 PM · 24/7 Emergency Service",
+    "mobilePill": "Paris, TN",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Paris & Jackson, TN · TN & KY",
+    "cardTitle": "Request Service",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need?",
+      "placeholder": "Panel upgrade, generator, EV charger, repair, lighting…"
+    },
+    "eyebrow": "Request Service",
+    "footnote": "For no-power emergencies, calling (800) 698-0662 is fastest — 24/7 emergency service.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Home or business, Paris or Jackson area, timing…"
+    },
+    "slots": null,
+    "submitLabel": "Request Service",
+    "text": "Call or send a request and the E&W team will scope your job — residential or commercial, installation, repair or upgrade.",
+    "title": [
+      "Request",
+      "Service"
+    ]
+  },
+  "businessName": "E&W Electrical Solutions",
+  "ctaBand": {
+    "bookLabel": "Request Service ↓",
+    "callLabel": null,
+    "kicker": "Residential · Commercial · Panels · Generators · EV Chargers",
+    "title": [
+      "Power Out?",
+      "*Handled.*"
+    ]
+  },
+  "ctaText": "Request Service",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Bebas Neue",
+    "body": "Inter",
+    "accent": "Instrument Serif"
+  },
+  "footer": {
+    "about": "Electrical company in Paris, TN serving Tennessee and Kentucky since 1980 — residential and commercial services, panel upgrades, generators and EV chargers, with 24/7 emergency service.",
+    "button": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's get your power right."
+  },
+  "gallery": {
+    "eyebrow": "E&W Electrical — On The Job",
+    "images": [
+      {
+        "alt": "Electrician from behind wiring a modern breaker panel in warm light",
+        "src": "generated/ew-electrical-hero.jpg"
+      },
+      {
+        "alt": "Standby generator beside a brick home at dusk, gloved hands checking connections",
+        "src": "generated/ew-electrical-gen-1.jpg"
+      },
+      {
+        "alt": "EV charger in a garage at night",
+        "src": "generated/ew-electrical-gen-2.jpg"
+      },
+      {
+        "alt": "Bright commercial interior with new LED lighting",
+        "src": "generated/ew-electrical-gen-3.jpg"
+      }
+    ],
+    "text": "Panels, generators, chargers and commercial lighting — across Paris, Jackson and the Tennessee–Kentucky line. (Concept imagery for this mock — the team's own job photos drop in here on the live site.)",
+    "title": "On The Job"
+  },
+  "guarantee": null,
+  "headline": "Electricians in Paris & Jackson — Power, Done Right.",
+  "hero": {
+    "background": {
+      "desktop": "generated/ew-electrical-hero.jpg",
+      "mobile": "generated/ew-electrical-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Paris & Jackson, TN · Electrician · Since 1980",
+    "headline": [
+      "Electricians in Paris.",
+      "Power, *Done Right.*"
+    ],
+    "primaryCta": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Serving Paris & Jackson — since",
+        "value": "1980"
+      },
+      {
+        "label": "Emergency service, every day",
+        "value": "24/7"
+      },
+      {
+        "label": "Locations in Paris & Jackson",
+        "value": "3"
+      }
+    ],
+    "subheadline": "E&W Electrical Solutions handles residential and commercial electrical work across Tennessee and Kentucky — panel upgrades, generators, EV chargers, lighting, repairs and new service builds — from a family-oriented team in Paris, TN.",
+    "tagline": "Panel Upgrades · Generators · EV Chargers · Commercial · Lighting · 24/7 Emergency"
+  },
+  "hours": [
+    {
+      "days": "Monday – Thursday",
+      "time": "7:00 AM – 4:00 PM"
+    },
+    {
+      "days": "Friday",
+      "time": "7:00 AM – 3:30 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "Closed · 24/7 Emergency Service"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Direct ask — has-website tier (redesign)",
+    "askerHandle": null,
+    "askerName": "Stacey Hawley",
+    "contactMethod": "Facebook DM",
+    "platform": "Facebook",
+    "postDate": null,
+    "sourcePostUrl": "https://www.facebook.com/stacey.hawley.7/posts/pfbid02eq1bDngSUsUBetC1zB7XRhNopB2uwVsQedo1RzJMhMk6Gvm57nqt1c4V8TdHUzPul",
+    "tier": "Has-website (redesign, Dec 9 gate lift)"
+  },
+  "logo": null,
+  "map": {
+    "query": "94 Ashli Ln, Paris, TN 38242",
+    "zoom": 14
+  },
+  "model3d": "light-bulb",
+  "model3dTrade": "electrician, lighting",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get a Quote",
+    "target": "schedule"
+  },
+  "phone": "(800) 698-0662",
+  "process": {
+    "eyebrow": "Since 1980",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Paris & Jackson, Tennessee — serving TN & KY",
+      "Family-oriented team, customers treated like family",
+      "Transparent pricing and prompt service",
+      "24/7 emergency service",
+      "One number for every job — (800) 698-0662"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (800) 698-0662 and tell the team what is happening — a repair, an upgrade, a new build, or no power at all.",
+        "icon": "phone",
+        "title": "One Call"
+      },
+      {
+        "body": "Industry-trained electricians scope the work — installation, repair, upgrade or maintenance — and price it transparently.",
+        "icon": "clipboard-check",
+        "title": "Scoped & Priced Clearly"
+      },
+      {
+        "body": "The work is done safely and to modern standards, for a home or business that runs reliably long after the visit.",
+        "icon": "shield-check",
+        "title": "Done Safely"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Electrical Services",
+      "blurb": "Comprehensive residential electrical services — installations, repairs, upgrades and maintenance, from flickering lights to complete rewiring. No job too big or too small.",
+      "icon": "bolt",
+      "image": "generated/ew-electrical-hero.jpg"
+    },
+    {
+      "name": "Panel Upgrades",
+      "blurb": "Upgrade your electrical panel to handle increased power demands, improve safety and meet modern electrical standards.",
+      "icon": "clipboard-check",
+      "image": "generated/ew-electrical-hero.jpg"
+    },
+    {
+      "name": "Generator Services",
+      "blurb": "Keep the power on during outages — reliable generator installation, maintenance and repair for homes and businesses.",
+      "icon": "shield-check",
+      "image": "generated/ew-electrical-gen-1.jpg"
+    },
+    {
+      "name": "EV Charger Services",
+      "blurb": "Professional installation and maintenance of EV chargers, for convenient, efficient charging at home or at work.",
+      "icon": "bolt",
+      "image": "generated/ew-electrical-gen-2.jpg"
+    },
+    {
+      "name": "Commercial Services",
+      "blurb": "Distribution, upgrades, troubleshooting and new service builds for businesses — including campgrounds and marinas.",
+      "icon": "building",
+      "image": "generated/ew-electrical-gen-3.jpg"
+    },
+    {
+      "name": "Lighting, Outlets & Surge Protection",
+      "blurb": "Lighting solutions, outlet and switch installations, and whole-home surge protection — the everyday list, handled room by room.",
+      "icon": "wrench",
+      "image": "generated/ew-electrical-gen-3.jpg"
+    }
+  ],
+  "servicesSection": {
+    "eyebrow": "What We Do",
+    "title": [
+      "Electrical Work,",
+      "*Done Right.*"
+    ],
+    "text": "Residential and commercial electrical services throughout Tennessee and Kentucky — installations, maintenance, repairs and consultations."
+  },
+  "slug": "ew-electrical",
+  "social": {
+    "facebook": "https://www.facebook.com/people/EW-Electrical-Solutions-LLC/61554335492625/",
+    "instagram": "https://www.instagram.com/ewelectricalsolutions/"
+  },
+  "theme": {
+    "dark": "#101820",
+    "primary": "#B77900"
+  },
+  "town": "Paris, TN",
+  "trade": "Electrician",
+  "vibe": "bold"
+}
