@@ -1,0 +1,365 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T12:10-05:00",
+        "stage": "build start (Lead #459 — direct ask, HAS-WEBSITE tier / redesign mock under the Dec 9, 2026 gate lift; FB Wix Community group post Sep 9, 2026)"
+      },
+      {
+        "at": "2026-12-09T12:10-05:00 → 12:12-05:00",
+        "stage": "research + gates (business identified: Iron Trail Junk Solutions LLC, owner Josue Morales — FL Sunbiz filing L26000445036, filed Aug 24, 2026, Merritt Island, FL. Proof link: FB Wix Community group post. Contact gate PASS: phone 407-409-4220 published on their own site irontrailjunksolutions.com. Facts taken ONLY from their live site, fetched Dec 9, 2026 — services, 3-step process, why-us, service area Titusville to Palm Bay, FAQs, tagline 'JUNK GONE. PROBLEM SOLVED.' Site situation: HAS a live Wix site → REDESIGN mock. No street address, email, hours or ratings published → gaps recorded, never invented; Sunbiz filing address NOT used as a venue address)"
+      },
+      {
+        "at": "2026-12-09T12:12-05:00 → 12:20-05:00",
+        "stage": "assets (logo step-1 FOUND — their real logo from their own site file (Wix media f5acb5_fcb1…~mv2.png): black/orange/silver mountain badge, 'IRON TRAIL / JUNK SOLUTIONS / HAUL IT. SOLVE IT. DONE.', already transparent RGBA (corner alpha 0), spelling verified letter-by-letter; QA composites on white/navy/mid-tone/cream + mountain-lettering junction zoom all clean, no box/halo/fringe. Hero pair + 9 thematic stills generated hyper-realistic; realism audit: ALL 11 PASS on first generation, 0 regenerations — no faces in focus, no text/logos, hero plate blank. Hero render-size: desktop 1440x640 sim — crew+trailer+SUV subject right-weighted ≈55% width x ~90% height, clean street/sky left third; mobile portrait — worker+sofa+trailer ≈90% width x ~85% height, unmistakable. PIL prep: hero 1920w, hero-mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded)"
+      },
+      {
+        "at": "2026-12-09T12:20-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Anton / Barlow / Newsreader)"
+      },
+      {
+        "at": "2026-12-09T12:21-05:00 → 12:32-05:00",
+        "stage": "local build + verify (per task instruction: NO git push this run — files left in working tree). mocks:check clean for the slug (0 errors, 0 warnings; one generic trade-defaults tip only). Local build npm run mock -- mocks/iron-trail-junk-solutions.json --local took ~18 min under multi-builder shared-clone contention (prepare.mjs CPU-active throughout, sibling builds in flight) and finished: report lists slug LIVE, 0 errors, 0 warnings; 173 live / 0 not built overall. out/iron-trail-junk-solutions/ inspected: index.html 113,151 bytes; hero-desktop.webp + hero-mobile.webp + logo.webp + 6 gallery photos + 6 service images all present; total out dir ≈1.9 MB. Markup greps: exact footer label present, noindex present, real Google Map embed (maps.google.com, query Merritt Island, FL) present, tel:+14074094220 x12, phone display x11, hours placeholder in 3 placements, declared fonts rendering (Anton x20 / Barlow / Newsreader refs), box-truck points model referenced, ZERO Taylor's strings. Built logo.webp composited on cream — their real badge clean, spelling exact. NOT published to Vercel this run (no push) — live URL https://boro-mocks.vercel.app/iron-trail-junk-solutions/ goes live on the next push of this clone."
+      }
+    ],
+    "builtFrom": [
+      "Lead #459 from the hunt backlog: Josue Morales (Iron Trail Junk Solutions LLC) posted in the Facebook Wix Community group on Sep 9, 2026 asking for an experienced Wix designer to complete the business's site — a DIRECT ask. Proof: https://www.facebook.com/groups/1098970751008629/?multi_permalinks=2092230901682604",
+      "Dec 9, 2026 gate lift: the business HAS a website (irontrailjunksolutions.com, Wix) → this is a REDESIGN mock; outreach must reference completing/redesigning their existing site, never claim they have none.",
+      "Verified facts (from their own live site only, fetched Dec 9, 2026): local junk removal, Brevard County, FL; tagline 'JUNK GONE. PROBLEM SOLVED.'; phone CALL OR TEXT 407-409-4220; services Residential Junk Removal, Furniture Removal, Appliance Removal, Property Cleanouts, Yard & Project Debris, Commercial Hauling; process 1 Contact Us (call/text/form, send photos) 2 Get Your Quote (price confirmed before loading) 3 We Haul It; why: locally owned, heavy lifting included, upfront pricing (volume/material/access/labor), respect for property, donate/recycle eligible items when practical; service area Titusville to Palm Bay incl. Melbourne, Palm Bay, West Melbourne, Viera, Rockledge, Cocoa, Merritt Island, Cocoa Beach, Satellite Beach, Indian Harbour Beach, Indialantic, Melbourne Beach, Cape Canaveral, Grant-Valkaria; FAQs: cost by volume/weight/material/access/labor/disposal, free quotes, no need to move items outside, single items OK, same/next-day may be available, donation/recycling.",
+      "Branding from their own materials: their real logo is a black badge with silver mountain/lettering and orange 'JUNK SOLUTIONS' + orange outline (sampled orange #FE7102, badge black #060606); their site hero shows a black off-road SUV + trailer at sunset — the mock's generated hero echoes that exact setup (black SUV + black utility trailer, golden hour, palms)."
+    ],
+    "colors": {
+      "dark": "#0B0B0D",
+      "gold": "#FE7102",
+      "primary": "#D95D00",
+      "source": "The business's OWN logo (their site's logo file): orange sampled directly #FE7102, deepened to #D95D00 as the JSON primary for button/text contrast; dark is the badge black #060606 lifted slightly to #0B0B0D. The factory 'gold' slot records the brand orange."
+    },
+    "fieldGaps": [
+      "address: NO street address for customers is published on their site → address null; the map field is set to the real locality 'Merritt Island, FL' (their Sunbiz principal locality / central service-area town) and the service area is carried in copy. The Sunbiz filing address was NOT used as a venue address. PLACEHOLDER-SWAP: add a street address only if the business publishes one.",
+      "hours: NO hours are published anywhere on their site → the hours field carries ONE descriptive placeholder row ('Hours not published — call or text (407) 409-4220…'), so structured hours still render in the footer Hours card, header bar and booking card. PLACEHOLDER — never presented as real hours; confirm real hours before send.",
+      "email: no public business email published on their site → null. Contact block is carried by the real phone (call/text), the service-area line and the booking form.",
+      "rating / reviewCount / reviews: no ratings or reviews published on their site → null/empty; no star rating, no testimonials, nothing invented.",
+      "prices: no prices published (pricing is per-quote, confirmed before loading) → no prices appear anywhere on the mock; the pricing factors their site publishes (volume, material, access, labor, disposal) are carried in copy.",
+      "photos: the business's own site hero photo (black SUV + trailer at sunset) was pulled into the research packet as a branding reference only; all site imagery on the mock is AI-GENERATED hyper-realistic concept imagery, realism-inspected, and the gallery text says so on the page.",
+      "model3d: best stockpile match for junk hauling is box-truck (logistics/moving, delivery) — assigned with effects.particles=true explicitly.",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently, and NOT claimed as Canva-done.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Barlow",
+        "display": "Anton"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — matched against the business's actual branding: their real logo lettering is heavy condensed industrial capitals (silver 'IRON TRAIL', orange 'JUNK SOLUTIONS'); Anton is the library's heavy condensed face, the closest readable match to that wordmark. (b) READABLE — Anton caps headings + Barlow body are clean, highly legible faces; no script/display face in page text; the accent is Newsreader italic for the single highlighted headline word only. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only).",
+      "identified": "Their logo lettering (their own site logo file): heavy condensed industrial sans capitals with a brushed-metal fill. Their Wix site body type is a builder default, not a brand choice — the logo is the brand.",
+      "why": "Anton (display) + Barlow (body) + Newsreader (accent). Fleet-distinctness: Garry's Radiator pairs Barlow Condensed/Inter/Instrument Serif and Charlie's pairs Barlow Condensed/Archivo/Yellowtail — no other mock pairs Anton with Barlow + Newsreader."
+    }
+  },
+  "about": "Iron Trail Junk Solutions LLC is Brevard County's local junk removal crew — 'JUNK GONE. PROBLEM SOLVED.' From one unwanted item to a complete property cleanout, they handle the lifting, loading, hauling and cleanup for homes, businesses and properties from Titusville to Palm Bay. Locally owned, with clear upfront pricing confirmed before any loading begins, careful respect for your property, and donation or recycling of eligible items whenever practical.",
+  "address": null,
+  "announcement": {
+    "hours": "Call or Text (407) 409-4220 · Serving Brevard County, FL",
+    "mobilePill": "Brevard County, FL",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Brevard County, FL",
+    "cardTitle": "Get Your Free Quote",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What needs to go?",
+      "placeholder": "A sofa, a fridge, a whole garage…"
+    },
+    "eyebrow": "Free Quote",
+    "footnote": "Fastest estimate: text photos of your junk to (407) 409-4220.",
+    "notesField": {
+      "label": "Access details",
+      "placeholder": "Stairs, gate, driveway — anything we should know…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Quote",
+    "text": "Call, text or send the form — and send clear photos of everything you need removed. Iron Trail reviews the items and explains your estimate before any loading begins; you approve the price, then they haul it.",
+    "title": [
+      "Get Your",
+      "Free Quote"
+    ]
+  },
+  "businessName": "Iron Trail Junk Solutions",
+  "ctaBand": {
+    "bookLabel": "Get a Free Quote ↓",
+    "callLabel": null,
+    "kicker": "Residential · Commercial · Cleanouts — Brevard County, FL",
+    "title": [
+      "Junk Gone.",
+      "*Problem Solved.*"
+    ]
+  },
+  "ctaText": "Get a Free Quote",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Barlow",
+    "display": "Anton"
+  },
+  "footer": {
+    "about": "Local junk removal for Brevard County, FL — residential, furniture, appliances, cleanouts, debris and commercial hauling. Call or text (407) 409-4220.",
+    "button": {
+      "label": "Get a Free Quote",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Junk Gone. Problem Solved.",
+    "title": "Ready to clear the clutter?"
+  },
+  "gallery": {
+    "eyebrow": "Iron Trail — On The Job",
+    "images": [
+      {
+        "alt": "A fully loaded, strapped-down trailer of furniture, boxes and appliances ready to haul away — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-7.jpg"
+      },
+      {
+        "alt": "Gently used furniture and boxed household goods sorted for donation beside the trailer — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-8.jpg"
+      },
+      {
+        "alt": "A garage swept completely clean after a junk removal job, late-afternoon light — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-9.jpg"
+      },
+      {
+        "alt": "A property cleanout in progress — furniture and boxes carried out to the trailer — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-4.jpg"
+      },
+      {
+        "alt": "A cluttered garage being cleared out, boxes and a bicycle carried to the trailer — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-1.jpg"
+      },
+      {
+        "alt": "Storm and yard debris being loaded onto the trailer in a Florida backyard — concept image",
+        "src": "generated/iron-trail-junk-solutions-gen-5.jpg"
+      }
+    ],
+    "text": "Loaded trailers, sorted donations and swept-clean garages — the daily work of a Brevard County junk crew. (Concept imagery for this mock — Iron Trail's own job photos drop in here on the live site.)",
+    "title": "The Work."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/iron-trail-junk-solutions-hero.jpg",
+      "mobile": "generated/iron-trail-junk-solutions-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Brevard County, FL · Local Junk Removal",
+    "headline": [
+      "Junk Gone.",
+      "*Problem Solved.*"
+    ],
+    "primaryCta": {
+      "label": "Get a Free Quote",
+      "target": "schedule"
+    },
+    "scrollCue": "See What We Haul",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Titusville to Palm Bay — and every town between",
+        "value": "Brevard"
+      },
+      {
+        "label": "Contact, quote, haul — price confirmed before loading",
+        "value": "3 Steps"
+      },
+      {
+        "label": "Call, text or form — photos get the fastest estimate",
+        "value": "Free Quotes"
+      }
+    ],
+    "subheadline": "Fast, dependable hauling for homes, businesses and properties throughout Brevard County — you point, Iron Trail lifts, loads, hauls and cleans up.",
+    "tagline": "Residential Junk · Furniture · Appliances · Cleanouts · Debris · Commercial"
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "Hours not published — call or text (407) 409-4220; same-day or next-day may be available"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Direct ask — has-website tier (redesign mock, Dec 9, 2026 gate lift)",
+    "askerHandle": null,
+    "askerName": "Josue Morales",
+    "contactMethod": "Phone call/text (407) 409-4220 (published on their own site)",
+    "platform": "Facebook — Wix Community group",
+    "postDate": "2026-09-09",
+    "sourcePostUrl": "https://www.facebook.com/groups/1098970751008629/?multi_permalinks=2092230901682604",
+    "tier": "Has-website (redesign)"
+  },
+  "logo": {
+    "alt": "Iron Trail Junk Solutions",
+    "src": "generated/iron-trail-junk-solutions-logo.png",
+    "style": "auto",
+    "withName": false
+  },
+  "map": {
+    "query": "Merritt Island, FL",
+    "zoom": 10
+  },
+  "model3d": "box-truck",
+  "model3dTrade": "logistics/moving & hauling — box truck is the stockpile's best junk-hauling match",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "What We Haul",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get a Free Quote",
+    "target": "schedule"
+  },
+  "phone": "(407) 409-4220",
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Locally owned — serving communities throughout Brevard County",
+      "Heavy lifting included — you point, they lift, load, haul and clean up",
+      "Upfront pricing — based on volume, material, access and labor, confirmed before loading",
+      "Respect for your property — careful around walls, floors, doors and landscaping",
+      "Responsible removal — usable items donated, eligible materials recycled when practical",
+      "Single items welcome — and free quotes by call, text or form"
+    ],
+    "promisesTitle": "Why Iron Trail",
+    "steps": [
+      {
+        "body": "Call, text or complete the form. Send clear photos of everything you need removed — photos get the fastest estimate.",
+        "icon": "phone",
+        "title": "Contact Us"
+      },
+      {
+        "body": "Iron Trail reviews the items and explains your estimate before any loading begins. Pricing is based on volume, weight, material type, accessibility, labor and disposal.",
+        "icon": "currency",
+        "title": "Get Your Quote"
+      },
+      {
+        "body": "You approve the price. They load, clean the work area and haul it away — and whenever practical, usable items are donated and eligible materials recycled.",
+        "icon": "truck",
+        "title": "We Haul It"
+      }
+    ],
+    "text": "Getting unwanted items out of your way should not be complicated. From Titusville to Palm Bay and the beachside communities in between — Melbourne, Viera, Rockledge, Cocoa, Merritt Island, Cocoa Beach, Satellite Beach, Indialantic, Melbourne Beach, Cape Canaveral and Grant-Valkaria — one call clears it.",
+    "title": [
+      "Haul It. Solve It.",
+      "*Done.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Household clutter, bulky items and unwanted belongings from homes, apartments, garages and patios — from one item to a full load.",
+      "icon": "home",
+      "image": "generated/iron-trail-junk-solutions-gen-1.jpg",
+      "name": "Residential Junk Removal",
+      "price": null
+    },
+    {
+      "blurb": "Sofas, mattresses, tables, dressers, bed frames, entertainment centers and other heavy furniture — lifted and loaded for you.",
+      "icon": "truck",
+      "image": "generated/iron-trail-junk-solutions-gen-2.jpg",
+      "name": "Furniture Removal",
+      "price": null
+    },
+    {
+      "blurb": "Refrigerators, washers, dryers, stoves, freezers and dishwashers — heavy appliances out without the strain or the scratches.",
+      "icon": "cog",
+      "image": "generated/iron-trail-junk-solutions-gen-3.jpg",
+      "name": "Appliance Removal",
+      "price": null
+    },
+    {
+      "blurb": "Complete or partial cleanouts for homes, rentals, estates, garages, storage units and move-outs.",
+      "icon": "building",
+      "image": "generated/iron-trail-junk-solutions-gen-4.jpg",
+      "name": "Property Cleanouts",
+      "price": null
+    },
+    {
+      "blurb": "Branches, brush, storm debris and approved construction or remodeling materials, cleared and hauled.",
+      "icon": "sun",
+      "image": "generated/iron-trail-junk-solutions-gen-5.jpg",
+      "name": "Yard & Project Debris",
+      "price": null
+    },
+    {
+      "blurb": "Reliable removal for offices, retail spaces, landlords, contractors and property managers.",
+      "icon": "clipboard-check",
+      "image": "generated/iron-trail-junk-solutions-gen-6.jpg",
+      "name": "Commercial Hauling",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What We Haul",
+    "featuredLabel": "Get a Free Quote →",
+    "text": "From one unwanted item to a complete property cleanout, Iron Trail handles the lifting, loading, hauling and cleanup. Don't see your item? Text a picture to (407) 409-4220 and they'll let you know.",
+    "title": "Junk Removal Made Simple."
+  },
+  "slug": "iron-trail-junk-solutions",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "dark": "#0B0B0D",
+    "primary": "#D95D00"
+  },
+  "town": "Brevard County, FL",
+  "trade": "Junk removal & hauling",
+  "vibe": "bold"
+}
