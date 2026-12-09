@@ -1,0 +1,311 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-09T13:48-05:00",
+    "stage": "build start (Lead #208 — has-website direct ask, REDESIGN mock; next in redesign queue after E&W Electrical)"
+   },
+   {
+    "at": "2026-12-09T13:50-05:00",
+    "stage": "research (live saveasmilefoundation.org fetched first-hand this run + How To Apply / goals pages via search; packet at hidden_files/mock-assets/save-a-smile/research-packet.md)"
+   },
+   {
+    "at": "2026-12-09T13:52-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #208: has-website direct ask, asker Nate Rohr — proof: https://facebook.com/100001294053615/posts/pfbid0351d1FrLgGPkYe7woU96T8ujHvYiSqgfo5jPNGVA5hJ15McqpEicjXKd5Lw2ws7drl/ . Business already has saveasmilefoundation.org, so this is a REDESIGN mock under Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Verified facts (their own live site, fetched Dec 9, 2026): Save A Smile Foundation, an Ohio nonprofit corporation; founder Nathanial Rohr; contact nate@saveasmilefoundation.org, (330) 949-7020 (their site states only the founder contacts applicants, from that email/number); they fund complete and partial dentures, dental implants and essential dental care for people who cannot afford it, at no cost to approved applicants (not purely cosmetic); application process = submission & review, compassionate waitlist, coordinator consultation matched with a partner dental practice, final approval by the partner dentist; eligibility weighed case-by-case (seniors 65+, permanently disabled, medically necessary care, financial hardship); partner dentists nationwide volunteer via Join As A Dentist; donations fund treatments; Dental Education Center covers denture care, implants, oral hygiene, nutrition, emotional wellness; socials IG @saveasmilefoundation, FB profile.php?id=61590810330016 (from their site).",
+   "Current-site notes: homepage renders as one thin section — the service headings repeat (Dentures / Dental Implants / Dental Education) and no contact or donate path is visible above the fold (re-checked Dec 2, 2026; confirmed thin Dec 9). Redesign direction: apply/donate/partner paths up front, the three programs in plain cards, the 4-step application process as the bespoke section, founder contact prominent."
+  ],
+  "colors": {
+   "dark": "#062A2E",
+   "primary": "#0E7C86",
+   "source": "CHOSEN palette (deep teal + warm clinic teal, matching generated hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "address: none published — address null; map uses locality Ohio only, never invented.",
+   "hours: none published (nonprofit, application-based) — descriptive placeholder line used, listed here; never presented as real hours.",
+   "reviews: no verified rating/count — null/empty, no fake reviews.",
+   "images: 4 unique (hero + 3 stills), 11 instances — top up sprinkle before send; all generated concept imagery, disclosed in gallery text.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w — subject (patient + clinician + dental chair, right) ~45% width x ~90% height, large and unmistakable, clean left third; mobile right-crop 1080x1350 — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Fraunces / body Nunito / accent Fraunces — warm soft serif + friendly rounded sans, highly legible; distinct from ew-electrical (Bebas/Inter) and alpaca-movers (Barlow). Both checks: CORRECT (deliberate charity/warmth match, recorded) + READABLE."
+  }
+ },
+ "about": "Save A Smile Foundation is an Ohio nonprofit that funds dentures, dental implants and essential dental care for people who can't afford it — connecting approved applicants with partner dental practices, at no cost to them. Founded by Nathanial Rohr. Contact nate@saveasmilefoundation.org or (330) 949-7020.",
+ "address": null,
+ "announcement": {
+  "hours": "Applications reviewed case-by-case · No fee to apply or receive help",
+  "mobilePill": "Ohio Nonprofit",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Ohio nonprofit · Partner practices nationwide",
+  "cardTitle": "Apply for Help",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What care do you need?",
+   "placeholder": "Dentures, implants, essential care, education…"
+  },
+  "eyebrow": "Apply for Help",
+  "footnote": "Only founder Nathanial Rohr contacts applicants — from nate@saveasmilefoundation.org or (330) 949-7020. Save A Smile never asks for money, bank details or passwords.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Your situation, age, financial hardship, timing…"
+  },
+  "slots": null,
+  "submitLabel": "Start Application",
+  "text": "Tell us what you need. Every application is reviewed case-by-case — severity of need, age and financial circumstances all count.",
+  "title": [
+   "Apply for",
+   "Help"
+  ]
+ },
+ "businessName": "Save A Smile Foundation",
+ "ctaBand": {
+  "bookLabel": "Apply for Help ↓",
+  "callLabel": null,
+  "kicker": "Dentures · Implants · Education · No Fee to Apply",
+  "title": [
+   "Need Dental Care?",
+   "*Apply Today.*"
+  ]
+ },
+ "ctaText": "Apply for Help",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "nate@saveasmilefoundation.org",
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Nunito",
+  "accent": "Fraunces"
+ },
+ "footer": {
+  "about": "Ohio nonprofit funding dentures, dental implants and essential dental care for people who can't afford it — plus dental education for healthier communities.",
+  "button": {
+   "label": "Apply for Help",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Every smile matters",
+  "title": "Let's bring your smile back."
+ },
+ "gallery": {
+  "eyebrow": "Save A Smile — In The Clinic",
+  "images": [
+   {
+    "alt": "Patient welcomed by a clinician in a bright dental clinic",
+    "src": "generated/save-a-smile-hero.jpg"
+   },
+   {
+    "alt": "Gloved hands holding a natural-looking denture over a clinic tray",
+    "src": "generated/save-a-smile-gen-1.jpg"
+   },
+   {
+    "alt": "Dental implant model and implant post beside dental tools",
+    "src": "generated/save-a-smile-gen-2.jpg"
+   },
+   {
+    "alt": "Community dental education session with a tooth model demonstration",
+    "src": "generated/save-a-smile-gen-3.jpg"
+   }
+  ],
+  "text": "Dentures, implants and education in partner practices and community rooms. Concept imagery shown — the foundation's real photos belong here."
+ },
+ "guarantee": null,
+ "headline": "Free Dental Care for Those in Need — Dentures, Implants & Education.",
+ "hero": {
+  "background": {
+   "desktop": "generated/save-a-smile-hero.jpg",
+   "mobile": "generated/save-a-smile-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Ohio Nonprofit · Free Dental Care · Dentures · Implants · Education",
+  "headline": [
+   "A Smile Shouldn't",
+   "Wait on *Money.*"
+  ],
+  "primaryCta": {
+   "label": "Apply for Help",
+   "target": "schedule"
+  },
+  "scrollCue": "See What We Fund",
+  "secondaryCta": {
+   "label": "Donate",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Cost to approved applicants",
+    "value": "$0"
+   },
+   {
+    "label": "Programs — dentures, implants, education",
+    "value": "3"
+   },
+   {
+    "label": "Steps from application to care",
+    "value": "4"
+   }
+  ],
+  "subheadline": "Save A Smile funds complete and partial dentures, dental implants and essential dental care for people who can't afford treatment — matched with partner dental practices, at no cost to approved applicants.",
+  "tagline": "Dentures · Dental Implants · Dental Education · Partner Dentists · Donate"
+ },
+ "hours": [
+  {
+   "days": "Applications",
+   "time": "Reviewed case-by-case — no published office hours"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Nate Rohr",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": null,
+  "sourcePostUrl": "https://facebook.com/100001294053615/posts/pfbid0351d1FrLgGPkYe7woU96T8ujHvYiSqgfo5jPNGVA5hJ15McqpEicjXKd5Lw2ws7drl/",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "Ohio",
+  "zoom": 7
+ },
+ "model3d": "molar-tooth",
+ "model3dTrade": "health/dental",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Fund",
+   "target": "services"
+  },
+  {
+   "label": "In The Clinic",
+   "target": "gallery"
+  },
+  {
+   "label": "How To Apply",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Apply for Help",
+  "target": "schedule"
+ },
+ "phone": "(330) 949-7020",
+ "process": {
+  "eyebrow": "How To Apply",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "No fee to apply or receive help — ever",
+   "Every application reviewed case-by-case",
+   "Only founder Nathanial Rohr contacts applicants",
+   "Matched with a partner dental practice in your area",
+   "Status update within one month of submitting"
+  ],
+  "promisesTitle": "What you can expect",
+  "steps": [
+   {
+    "body": "Fill out the application form (about 15–20 minutes). Our team reviews it against our general eligibility guidelines.",
+    "icon": "clipboard-check",
+    "title": "Submit & Review"
+   },
+   {
+    "body": "If you meet the preliminary criteria, you join the compassionate waitlist in the order received. Placement does not guarantee approval.",
+    "icon": "clock",
+    "title": "The Waitlist"
+   },
+   {
+    "body": "A Save A Smile coordinator contacts you for a detailed review and matches you with a partner dental practice for an initial consultation.",
+    "icon": "phone",
+    "title": "Coordination & Consultation"
+   },
+   {
+    "body": "Final approval is determined by the partner dentist after your consultation — then treatment is provided at no cost.",
+    "icon": "shield-check",
+    "title": "Final Acceptance"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Dentures",
+   "blurb": "We fund complete and partial dentures for people who can't afford them — restoring the ability to eat, speak and smile with confidence.",
+   "icon": "face-smile",
+   "image": "generated/save-a-smile-gen-1.jpg"
+  },
+  {
+   "name": "Dental Implants",
+   "blurb": "We help fund dental implants to restore smiles and confidence, through partner dental practices matched to each approved applicant.",
+   "icon": "shield-check",
+   "image": "generated/save-a-smile-gen-2.jpg"
+  },
+  {
+   "name": "Dental Education",
+   "blurb": "Oral health education to empower communities with lasting healthy habits — denture care, implant care, oral hygiene, nutrition and emotional wellness.",
+   "icon": "user-group",
+   "image": "generated/save-a-smile-gen-3.jpg"
+  },
+  {
+   "name": "Essential Dental Care",
+   "blurb": "Comprehensive, medically necessary dental treatment at no cost to approved applicants. We do not provide purely cosmetic treatments.",
+   "icon": "heart",
+   "image": "generated/save-a-smile-hero.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "What We Offer",
+  "title": [
+   "What We Fund,",
+   "*Plainly.*"
+  ],
+  "text": "Dentures, dental implants, essential care and education — for people who can't afford treatment. Every application is reviewed case-by-case."
+ },
+ "slug": "save-a-smile",
+ "social": {
+  "facebook": "https://www.facebook.com/profile.php?id=61590810330016",
+  "instagram": "https://www.instagram.com/saveasmilefoundation/"
+ },
+ "theme": {
+  "dark": "#062A2E",
+  "primary": "#0E7C86"
+ },
+ "town": "Ohio",
+ "trade": "Dental charity — free dental care foundation",
+ "vibe": "warm"
+}
