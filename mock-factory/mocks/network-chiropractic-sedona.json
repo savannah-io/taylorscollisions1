@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-09T17:52-05:00",
+    "stage": "build start (Lead #95 \u2014 has-website direct ask, REDESIGN mock; last buildable in redesign queue)"
+   },
+   {
+    "at": "2026-12-09T17:55-05:00",
+    "stage": "research (live networkchiropracticsedona.com fetched first-hand this run; packet at hidden_files/mock-assets/network-chiropractic-sedona/research-packet.md)"
+   },
+   {
+    "at": "2026-12-09T18:00-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run \u2014 in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #95: has-website direct ask \u2014 Lori Krauss, Facebook, posted 2026-04-20, proof https://facebook.com/780648025/posts/pfbid0hdyh5MbwwDWpwULiqAeGgWryW7ib3ikjmsW4KbvHtw3NkGmsKmpodXjVXWkyqbVGl/ , contact route Facebook DM per holding sheet. This is a REDESIGN mock under the Dec 9, 2026 gate lift \u2014 a redesign concept, not a finished version of their ask.",
+   "Verified facts (their own live site, fetched Dec 9, 2026): Network Chiropractic Center of Sedona, Dr. Lori Krauss, 2940 Southwest Drive, Sedona, AZ 86336-3717 (footer contact line; contact block also shows West Sedona, AZ 86336), phone (970) 310-9049, Facebook facebook.com/networkchiropractic, core work Network Spinal Analysis in three movements \u2014 Discover Your Body, Transform Your Mind, Awaken Your Soul \u2014 gentle touch to specific areas of the spine in a unique sequence. Three client testimonials are published on their own site (Kristina V., Anastarr M., Celinha H.) \u2014 used verbatim-shortened only as published; no rating/count published, so rating null.",
+   "Current-site notes: long single scroll \u2014 the three-stage explanation is strong but buried, contact/address appears twice in inconsistent forms, no clear call-to-schedule path above the fold, hours not published. Redesign direction: the three stages as plain service cards first, Dr. Lori's approach as bespoke section, address/phone/map prominent, call-to-schedule form prominent."
+  ],
+  "colors": {
+   "dark": "#2B211C",
+   "primary": "#9A4A2A",
+   "source": "CHOSEN palette (warm Sedona terracotta / deep brown, matching generated hero) \u2014 their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run \u2014 logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled \u2014 verify before send.",
+   "email: none published on their site (site says call or email to schedule but lists no address) \u2014 null.",
+   "hours: none published on their site \u2014 hours rows say call to schedule, never invented.",
+   "prices: none published \u2014 none used, never invented.",
+   "reviews: three testimonials published on their own site are used; no verified rating/count \u2014 rating/reviewCount null.",
+   "images: 4 unique (hero + 3 stills), 11 instances \u2014 all generated concept imagery, disclosed in gallery text; their real practice photos belong here before any send.",
+   "Canva finish: not run \u2014 PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920x823 panoramic \u2014 subject (treatment table + practitioner, right) ~55% width x ~100% height, large and unmistakable, clean left wall third; mobile right-crop 1080w \u2014 subject ~80% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Playfair Display / body Manrope / accent Instrument Serif \u2014 warm editorial serif + clean humanist sans, highly legible; distinct from artsy-fartsy (Righteous/Poppins), jennifer-malone (Cormorant/Jost), seaview-403 (Bodoni/Plus Jakarta), save-a-smile (Fraunces/Nunito), ew-electrical (Bebas/Inter) and alpaca-movers (Barlow). Both checks: CORRECT (deliberate calm-wellness match, recorded) + READABLE."
+  }
+ },
+ "about": "Network Chiropractic Center of Sedona is Dr. Lori Krauss's practice in West Sedona. Its core work is Network Spinal Analysis: gentle touch to very specific areas of the spine, in a unique sequence, allowing the brain and nervous system to unlock areas of stress and create safety, relaxation, and breath.",
+ "address": "2940 Southwest Drive, Sedona, AZ 86336",
+ "announcement": {
+  "hours": "Call to Schedule \u00b7 (970) 310-9049",
+  "mobilePill": "Sedona, AZ",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Sedona, AZ \u00b7 2940 Southwest Drive",
+  "cardTitle": "Call to Schedule",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What brings you in?",
+   "placeholder": "Back pain, stress, sleep, a life transition\u2026"
+  },
+  "eyebrow": "Book a Visit",
+  "footnote": "Appointments are scheduled by phone \u2014 call (970) 310-9049.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "What you're hoping care will help with\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell Dr. Lori what brings you in. Care at the center is scheduled by phone, so call (970) 310-9049 to book.",
+  "title": [
+   "Call to",
+   "Schedule"
+  ]
+ },
+ "businessName": "Network Chiropractic Center of Sedona",
+ "ctaBand": {
+  "bookLabel": "Call to Schedule \u2193",
+  "callLabel": "Call the Center",
+  "kicker": "Network Spinal Analysis \u00b7 West Sedona, AZ",
+  "title": [
+   "Your Body Knows",
+   "*How to Heal.*"
+  ]
+ },
+ "ctaText": "Call to Schedule",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Manrope",
+  "accent": "Instrument Serif"
+ },
+ "footer": {
+  "about": "Network Spinal Analysis in West Sedona \u2014 gentle, specific spinal care with Dr. Lori Krauss.",
+  "button": {
+   "label": "Call to Schedule",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Discover \u00b7 Transform \u00b7 Awaken",
+  "title": "Tap into the healing within you."
+ },
+ "gallery": {
+  "eyebrow": "Network Chiropractic \u2014 Inside the Practice",
+  "images": [
+   {
+    "alt": "Practitioner giving a gentle spinal treatment with Sedona red rocks through the window",
+    "src": "generated/network-chiropractic-sedona-hero.jpg"
+   },
+   {
+    "alt": "Gentle hands making light contact along a patient's spine",
+    "src": "generated/network-chiropractic-sedona-gen-1.jpg"
+   },
+   {
+    "alt": "Calm treatment room with a chiropractic table facing the red rocks",
+    "src": "generated/network-chiropractic-sedona-gen-2.jpg"
+   },
+   {
+    "alt": "Patient sitting upright and relaxed on a treatment table after care",
+    "src": "generated/network-chiropractic-sedona-gen-3.jpg"
+   }
+  ],
+  "text": "The treatment room, the gentle touch, and the red rocks outside. Concept imagery shown \u2014 the center's real practice photos belong here."
+ },
+ "guarantee": null,
+ "headline": "Network Spinal Analysis in Sedona \u2014 Gentle Chiropractic Care.",
+ "hero": {
+  "background": {
+   "desktop": "generated/network-chiropractic-sedona-hero.jpg",
+   "mobile": "generated/network-chiropractic-sedona-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "West Sedona, Arizona \u00b7 Network Chiropractic \u00b7 Dr. Lori Krauss",
+  "headline": [
+   "Your Body Knows",
+   "*How to Heal.*"
+  ],
+  "primaryCta": {
+   "label": "Call to Schedule",
+   "target": "schedule"
+  },
+  "scrollCue": "How It Works",
+  "secondaryCta": {
+   "label": "How It Works",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Core method",
+    "value": "Network Spinal"
+   },
+   {
+    "label": "Care stages",
+    "value": "3 Stages"
+   },
+   {
+    "label": "In",
+    "value": "West Sedona"
+   }
+  ],
+  "subheadline": "Gentle touch to very specific areas of your spine, in a unique sequence \u2014 so your brain and nervous system can unlock stress, create safety and breath, and transform tension into usable energy.",
+  "tagline": "Discover Your Body \u00b7 Transform Your Mind \u00b7 Awaken Your Soul"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Tuesday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Wednesday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Thursday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Friday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Saturday",
+   "time": "Call to schedule"
+  },
+  {
+   "days": "Sunday",
+   "time": "Call to schedule"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask \u2014 has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Lori Krauss",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-04-20",
+  "sourcePostUrl": "https://facebook.com/780648025/posts/pfbid0hdyh5MbwwDWpwULiqAeGgWryW7ib3ikjmsW4KbvHtw3NkGmsKmpodXjVXWkyqbVGl/",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "2940 Southwest Drive, Sedona, AZ 86336",
+  "zoom": 15
+ },
+ "model3d": "stethoscope",
+ "model3dTrade": "chiropractic, health and wellness",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "How It Works",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About Dr. Lori",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Call to Schedule",
+  "target": "schedule"
+ },
+ "phone": "(970) 310-9049",
+ "process": {
+  "eyebrow": "About Dr. Lori",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Gentle, specific touch \u2014 no forceful cracking",
+   "Care for body, mind and emotional stress",
+   "West Sedona practice"
+  ],
+  "steps": [
+   {
+    "text": "Network Spinal Analysis works through gentle touch to very specific areas of the spine, in a unique sequence. Over time, areas of tension in the body experience more ease, and you become more aware of what diminishes your energy and what enhances it.",
+    "title": "A different kind of chiropractic care"
+   },
+   {
+    "text": "As deeper tension patterns in the nervous system are accessed, that tension is transformed into usable energy. Clients on the center's own site describe feeling more aligned physically, mentally, spiritually and emotionally.",
+    "title": "From tension to usable energy"
+   },
+   {
+    "text": "The center's own site lists people helped with body and back pain, headaches, fatigue, poor sleep, anxiety, emotional stress and life transitions, among much more \u2014 care aimed at the whole person, not one symptom.",
+    "title": "Whole-person care in Sedona"
+   }
+  ],
+  "text": "Dr. Lori Krauss leads care at Network Chiropractic Center of Sedona, at 2940 Southwest Drive in West Sedona.",
+  "title": "Meet Dr. Lori Krauss"
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [
+  {
+   "name": "Kristina V.",
+   "text": "I am so grateful I found and can trust Dr. Lori for my chiropractic needs! Not only do I feel more aligned on the physical level, I feel it on a mental, spiritual and emotional level as well! The care is genuine.",
+   "source": "Published on networkchiropracticsedona.com"
+  },
+  {
+   "name": "Anastarr M.",
+   "text": "Dr. Lori is a true miracle worker! Each time I feel a significant leap forward in my healing journey. From the emotional to the physical, she is so tuned in and knows exactly what needs to be addressed.",
+   "source": "Published on networkchiropracticsedona.com"
+  },
+  {
+   "name": "Celinha H.",
+   "text": "Dr. Lori Krauss was mindful, attentive and very considerate as she helped me move through some issues I was dealing with, making helpful suggestions and giving me useful tools to integrate into my life.",
+   "source": "Published on networkchiropracticsedona.com"
+  }
+ ],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Discover Your Body",
+   "blurb": "Gentle touch to specific areas of the spine, in a unique sequence, lets the nervous system unlock stress and create safety, relaxation and breath.",
+   "icon": "heart",
+   "image": "generated/network-chiropractic-sedona-gen-1.jpg"
+  },
+  {
+   "name": "Transform Your Mind",
+   "blurb": "Deeper tension patterns are transformed into usable energy \u2014 you connect with what needs to change, and transformation happens with more ease.",
+   "icon": "sparkles",
+   "image": "generated/network-chiropractic-sedona-gen-3.jpg"
+  },
+  {
+   "name": "Awaken Your Soul",
+   "blurb": "The heart speaks more loudly: more genuine love, joy and gratitude, and awakening to the authentic truth of who you are.",
+   "icon": "sun",
+   "image": "generated/network-chiropractic-sedona-gen-2.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "Network Spinal Analysis",
+  "title": [
+   "Discover. Transform.",
+   "*Awaken.*"
+  ],
+  "text": "Three movements of one method \u2014 gentle, specific spinal care at the center in West Sedona."
+ },
+ "slug": "network-chiropractic-sedona",
+ "social": {
+  "facebook": "https://www.facebook.com/networkchiropractic",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#2B211C",
+  "primary": "#9A4A2A"
+ },
+ "town": "Sedona, AZ",
+ "trade": "Chiropractic care \u2014 Network Spinal Analysis",
+ "vibe": "warm"
+}
