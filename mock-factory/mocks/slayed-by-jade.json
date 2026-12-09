@@ -1,0 +1,352 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T13:49-05:00",
+        "stage": "Run 3 (shopping category builder): category research completed for the 7 remaining queued leads in Ju's signed-in Chrome \u2014 6 HELD with specific reasons, #387 Jade M. Baeey BUILDABLE as Slayed By JADE."
+      },
+      {
+        "at": "2026-12-09T13:57-05:00",
+        "stage": "Research (this run): Instagram connector pull for @theslayedbyjade (bio facts, 10,942 followers, booking link) + Acuity booking page categories (Face Slays / Classes / Simple Slays)."
+      },
+      {
+        "at": "2026-12-09T14:02-05:00",
+        "stage": "Assets: heroes (desktop + mobile compositions) + flat-lay still generated with Muse media tools, all realism-inspected PASS (desktop subject right / clean left third; mobile subject ~85% of frame height); 3 detail crops prepped with PIL; wordmark logo generated on black, hand-matted (Logan recipe), QA composites PASS."
+      },
+      {
+        "at": "2026-12-09T14:05-05:00",
+        "stage": "JSON written (rich Eclipse schema): model3d=lipstick, particles=true explicitly, map set (Jacksonville, FL, z12), fonts Cormorant Garamond/Jost recorded with both Dec-1 checks."
+      }
+    ],
+    "builtFrom": [
+      "Hunt log #387 (FB group post, Dec 1, 2026, 12 comments): 'needs somebody to make her a Shopify site'",
+      "Browser research in Ju's signed-in Chrome, Dec 9, 2026 (this run): Slayed By JADE \u2014 beauty/cosmetic & personal care, professional Jacksonville FL MUA; phone (904) 999-8745; IG @theslayedbyjade; booking https://theslayedbyjade.as.me/; FB Page facebook.com/slayedbyjade904; work at Slayed By JADE since Aug 30, 2019",
+      "Instagram connector pull, Dec 9, 2026: @theslayedbyjade \u2014 'Jax,Fl Pro 24/7 MUA', 'Click Sunday Slay for Sundays', 'No Children @ appt', 'Same Day Appts +$25', 'Traveling MUA', 'Contact Me About Weddings'; 10,942 followers, 439 posts; bio link = theslayedbyjade.as.me",
+      "Acuity booking page (theslayedbyjade.as.me, fetched Dec 9, 2026): service categories Face Slays, Classes, Simple Slays"
+    ],
+    "colors": {
+      "dark": "#17100E",
+      "primary": "#9C5A44",
+      "source": "Her glam identity: black ground with rose-gold across her social branding and vanity aesthetic; primary is the rose-gold bronze of that identity, dark is its charcoal-black ground."
+    },
+    "fieldGaps": [
+      "email: none published anywhere \u2014 email stays null; contact runs through phone, IG DM, FB Page and her booking page.",
+      "street address: none published \u2014 Jacksonville, FL is the only published locality; map query is 'Jacksonville, FL'. No invented address.",
+      "hours: no clock hours published \u2014 her own words are 'Pro 24/7 MUA' and the Sunday Slay; hours rows are descriptive lines in her words, not invented opening hours.",
+      "prices: none published except her same-day appointment fee (+$25, from her IG bio) \u2014 services carry no prices.",
+      "rating/reviews: none verified \u2014 rating null, reviews empty, section hidden.",
+      "existing Shopify URL: none \u2014 she is asking for a Shopify site to be built; her current booking link is Acuity (theslayedbyjade.as.me), linked in booking copy.",
+      "logo: no standalone logo file could be pulled (IG profile image download failed; FB Page artwork not retrievable via connector) \u2014 wordmark recreated in her glam rose-gold script style on black and hand-matted per the Logan recipe (sourcing step 2/3, recorded); QA composites on white/dark/mid PASS.",
+      "Canva finish: Canva connector step not run \u2014 PIL prep used (peer precedent in this category, recorded honestly); heroes are the Muse-generated files, colour/contrast as generated."
+    ],
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "Jost",
+      "accent": "Cormorant Garamond",
+      "identified": "No published wordmark font could be pulled (her IG profile image would not download); her brand voice is glam script + clean caps on socials.",
+      "chosen": "Cormorant Garamond display/accent (refined high-contrast serif \u2014 the factory's beauty/bridal face) + Jost body (clean geometric sans). CORRECT check: matches her black + rose-gold glam positioning and differs from the other beauty mocks (Bodoni Moda/Poppins, Playfair/Poppins). READABLE check: both are clean, highly legible Google Fonts; script lives only inside the logo artwork."
+    }
+  },
+  "about": "Slayed By JADE is a professional makeup artist in Jacksonville, Florida \u2014 a traveling MUA offering full Face Slays, Simple Slays and the Sunday Slay, plus makeup classes and wedding bookings. Jade has worked under the Slayed By JADE name since 2019, books through her online booking page, and takes same-day appointments when the chair is open.",
+  "address": "Jacksonville, FL \u2014 traveling MUA, she comes to you",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Book Your Slay",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Face Slays \u00b7 Simple Slays \u00b7 Sunday Slay",
+    "cardTitle": "Book Your Slay",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Which slay?",
+      "placeholder": "Face Slay, Simple Slay, Sunday Slay, class, wedding\u2026"
+    },
+    "eyebrow": "Online Booking",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything Jade should know?",
+      "placeholder": "Date, occasion, inspiration photos\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Request My Slot",
+    "text": "Book the chair the way Jade already works \u2014 online, through her booking page at theslayedbyjade.as.me \u2014 or start here and she'll confirm your slot. Same-day? Call (904) 999-8745; same-day appointments are +$25.",
+    "title": [
+      "Book the",
+      "Chair"
+    ]
+  },
+  "businessName": "Slayed By JADE",
+  "ctaBand": {
+    "bookLabel": "Book Your Slay \u2193",
+    "callLabel": null,
+    "kicker": "Face Slays \u00b7 Simple Slays \u00b7 Sunday Slay \u00b7 Classes \u00b7 Weddings",
+    "title": [
+      "Get",
+      "Slayed."
+    ]
+  },
+  "ctaText": "Book Your Appointment",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Jost",
+    "accent": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Book Your Slay",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Jacksonville, FL",
+    "title": "Slayed By JADE."
+  },
+  "gallery": {
+    "eyebrow": "SLAYED BY JADE",
+    "images": [
+      {
+        "alt": "Soft-glam makeup at a lit rose-gold vanity, Jacksonville MUA",
+        "src": "generated/slayed-by-jade-hero.jpg"
+      },
+      {
+        "alt": "Close-up soft glam with lashes beside a vanity mirror",
+        "src": "generated/slayed-by-jade-hero-mobile.jpg"
+      },
+      {
+        "alt": "Rose-gold brushes, foundation, palette and lipsticks on black velvet",
+        "src": "generated/slayed-by-jade-gen-1.jpg"
+      },
+      {
+        "alt": "Vanity detail \u2014 brushes and foundations at the glam station",
+        "src": "generated/slayed-by-jade-gen-2.jpg"
+      },
+      {
+        "alt": "Eyeshadow palette detail in warm rose-gold tones",
+        "src": "generated/slayed-by-jade-gen-3.jpg"
+      },
+      {
+        "alt": "Makeup brushes in a rose-gold cup at the vanity",
+        "src": "generated/slayed-by-jade-gen-4.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Jacksonville Glam, Slayed by Jade",
+  "hero": {
+    "background": {
+      "desktop": "generated/slayed-by-jade-hero.jpg",
+      "mobile": "generated/slayed-by-jade-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Professional MUA \u00b7 Jacksonville, FL",
+    "headline": [
+      "Jacksonville Glam,",
+      "Slayed",
+      "*by Jade*"
+    ],
+    "primaryCta": {
+      "label": "Book Your Appointment",
+      "target": "schedule"
+    },
+    "scrollCue": "See the Slays",
+    "secondaryCta": {
+      "label": "Call Jade",
+      "target": "call"
+    },
+    "stats": [
+      {
+        "label": "Instagram followers",
+        "value": "10.9K"
+      },
+      {
+        "label": "Slaying since",
+        "value": "2019"
+      },
+      {
+        "label": "Pro MUA \u2014 her words",
+        "value": "24/7"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Appointments",
+      "time": "Pro MUA, 24/7 by appointment \u2014 her own booking words"
+    },
+    {
+      "days": "Sunday Slay",
+      "time": "Sundays \u2014 see the Sunday Slay on her booking page"
+    },
+    {
+      "days": "Same-Day",
+      "time": "Same-day appointments +$25 \u2014 call (904) 999-8745"
+    }
+  ],
+  "lead": {
+    "askQuote": "I need somebody to make me a Shopify (hunt-log / post summary, Dec 1, 2026)",
+    "askType": "shopping",
+    "askerName": "Jade M. Baeey",
+    "notes": "Shopping / how-to-buy ask (Q8): owner wants a Shopify site made. Hunt log #387, FB group post Dec 1, 2026, 12 comments. Business verified Dec 9, 2026 in Ju's signed-in Chrome: Slayed By JADE, Jacksonville FL MUA, phone (904) 999-8745, IG @theslayedbyjade, booking theslayedbyjade.as.me, FB Page slayedbyjade904. Type=shopping, tone=clear-process.",
+    "platform": "Facebook",
+    "postDate": "2026-12-01",
+    "sourceUrl": "https://www.facebook.com/groups/1537223897023741/?multi_permalinks=2398104917602297&hoisted_section_header_type=recently_seen",
+    "sourcePostUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02y27txYovRtZBi8breB9xyueBQjkwVh8ZskE4qRrj6dAnkTTsRipVFPA1HbFbbbAwl&id=61596307977946"
+  },
+  "logo": {
+    "alt": "Slayed By JADE",
+    "src": "generated/slayed-by-jade-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Jacksonville, FL",
+    "zoom": 12
+  },
+  "model3d": "lipstick",
+  "model3dTrade": "beauty/makeup, cosmetics",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Book Now",
+    "target": "schedule"
+  },
+  "phone": "(904) 999-8745",
+  "press": null,
+  "process": {
+    "eyebrow": "How booking works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Professional MUA in Jacksonville, FL \u2014 slaying since 2019",
+      "Traveling MUA \u2014 she comes to you",
+      "Same-day appointments available, +$25 (her published rate)",
+      "No children at appointments \u2014 her published studio rule"
+    ],
+    "promisesTitle": "The Jade standard",
+    "steps": [
+      {
+        "body": "Pick your slay \u2014 Face Slay, Simple Slay, Sunday Slay, a class or wedding glam \u2014 and grab your slot on her booking page.",
+        "icon": "calendar",
+        "title": "Book Online"
+      },
+      {
+        "body": "Questions first? Call (904) 999-8745 or message @theslayedbyjade on Instagram.",
+        "icon": "chat",
+        "title": "Call or DM"
+      },
+      {
+        "body": "Jade travels to you in Jacksonville, kit in hand \u2014 you just bring the face.",
+        "icon": "map-pin",
+        "title": "She Comes to You"
+      },
+      {
+        "body": "Walk out slayed \u2014 and shop the products behind the look right here in her store.",
+        "icon": "sparkles",
+        "title": "Get Slayed"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Face Slays",
+      "blurb": "The full glam \u2014 her signature complete face for nights out, photos and events, booked through her Face Slays menu.",
+      "icon": "sparkles",
+      "image": "generated/slayed-by-jade-hero-mobile.jpg"
+    },
+    {
+      "name": "Simple Slays",
+      "blurb": "A softer, simpler slay \u2014 polished and pretty without the full glam, from her Simple Slays booking menu.",
+      "icon": "star",
+      "image": "generated/slayed-by-jade-gen-4.jpg"
+    },
+    {
+      "name": "The Sunday Slay",
+      "blurb": "Her Sunday special \u2014 her Instagram bio says it plainly: click \u201cSunday Slay\u201d for Sundays.",
+      "icon": "sun",
+      "image": "generated/slayed-by-jade-hero.jpg"
+    },
+    {
+      "name": "Makeup Classes",
+      "blurb": "Learn the slay yourself \u2014 makeup classes are a standing category on her booking page.",
+      "icon": "heart",
+      "image": "generated/slayed-by-jade-gen-1.jpg"
+    },
+    {
+      "name": "Weddings",
+      "blurb": "Getting married? Her bio invites you directly: contact her about weddings \u2014 bridal glam for your day.",
+      "icon": "gift",
+      "image": "generated/slayed-by-jade-gen-2.jpg"
+    },
+    {
+      "name": "Traveling MUA",
+      "blurb": "Jade travels to you \u2014 a traveling makeup artist across Jacksonville. Same-day appointments run +$25, her published rate.",
+      "icon": "map-pin",
+      "image": "generated/slayed-by-jade-gen-3.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Booking Menu",
+    "featuredLabel": "Book Your Slay \u2192",
+    "text": "Face Slays, Simple Slays, the Sunday Slay, classes and weddings \u2014 every service on her real booking menu, with online booking and a Shopify storefront to shop the look.",
+    "title": "Pick Your Slay."
+  },
+  "slug": "slayed-by-jade",
+  "social": {
+    "facebook": "https://www.facebook.com/slayedbyjade904",
+    "instagram": "https://instagram.com/theslayedbyjade"
+  },
+  "theme": {
+    "primary": "#9C5A44",
+    "dark": "#17100E"
+  },
+  "town": "Jacksonville, FL",
+  "trade": "Makeup Artist",
+  "vibe": "soft-luxe"
+}
