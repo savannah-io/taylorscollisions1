@@ -1,0 +1,349 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-09T16:52-05:00",
+    "stage": "build start (Lead #11 — has-website direct ask, REDESIGN mock; next in redesign queue after Jennifer Malone Paintings)"
+   },
+   {
+    "at": "2026-12-09T16:55-05:00",
+    "stage": "research (live artsyfartsycreativelab.com fetched first-hand this run; packet at hidden_files/mock-assets/artsy-fartsy/research-packet.md)"
+   },
+   {
+    "at": "2026-12-09T17:00-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #11: has-website direct ask — Artsy Fartsy Creative Laboratory, Carmel, IN, current site artsyfartsycreativelab.com, proof https://www.instagram.com/p/De5GjtdjzhD/ , contact route Instagram DM per holding sheet. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Verified facts (their own live site, fetched Dec 9, 2026): Carmel studio in the Turner Jeffrey Building, 1030 South Rangeline Road, Suite #220, Carmel, IN 46032; phone (317) 690-9435 (Contact Us section); email artsyfartsycreativelab@gmail.com; weekly classes Mon–Sat 4:00–6:00 PM — Mixed Media Monday (junk journaling, collage, fodder & ephemera), Tone & Theory Tuesday (color mixing, bold contrasts & paint play), Whimsy Wednesday (die cuts & paper creations), Texture Thursday (print making, fabric art, clay & impasto), Famous Artist Friday (Van Gogh, Frida, Picasso), Studio Saturday (open studio); plus adult workshops and special events; hands-on playful art exploration designed by educators, open-ended process-based discovery.",
+   "Current-site notes: single-page scroll — the weekly schedule, its strongest content, sits below the hero with no day cards up front, contact block repeated three times, no clear join path above the fold. Redesign direction: schedule as plain day cards first, studio story as bespoke section, visit/contact prominent, class enquiry form prominent."
+  ],
+  "colors": {
+   "dark": "#2E2226",
+   "primary": "#C2432B",
+   "source": "CHOSEN palette (warm plum-brown + coral-red, matching generated studio hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "phone discrepancy on their own site: Contact Us lists (317) 690-9435 (used); a Message Us line lists 3175670477 — confirm which is primary before any send.",
+   "prices: none published — none used, never invented.",
+   "social handles: Instagram proof post known, handle not captured — null.",
+   "reviews: no verified rating/count — null/empty, no fake reviews.",
+   "hours: only class times published (Mon–Sat 4–6 PM classes); no general studio/office hours published — hours rows are the class schedule only, Sunday row says no classes listed, never invented.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text; their real studio photos belong here before any send.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920x640 panoramic — subject (art table with paints, brushes, drying paintings, right) ~62% width x ~100% height, large and unmistakable, clean left wall third; mobile right-crop 1080x1350 — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Righteous / body Poppins / accent Newsreader — playful rounded display + clean geometric sans, highly legible; distinct from jennifer-malone (Cormorant/Jost), seaview-403 (Bodoni/Plus Jakarta), save-a-smile (Fraunces/Nunito), ew-electrical (Bebas/Inter) and alpaca-movers (Barlow). Both checks: CORRECT (deliberate playful-educator match, recorded) + READABLE."
+  }
+ },
+ "about": "Artsy Fartsy Creative Laboratory is a Carmel art studio honoring the wonder of creating, the beauty of the process, and the learning along the way. Its hands-on, playful art exploration is thoughtfully designed by educators to spark open-ended, process-based discovery — with weekly classes, adult workshops, and special events.",
+ "address": "1030 South Rangeline Road, Suite #220, Carmel, IN 46032",
+ "announcement": {
+  "hours": "Weekly Classes Mon–Sat · 4:00–6:00 PM",
+  "mobilePill": "Carmel, IN",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Carmel, IN · Turner Jeffrey Building, Suite #220",
+  "cardTitle": "Ask About a Class",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Which class or workshop?",
+   "placeholder": "Mixed Media Monday, an adult workshop, a special event…"
+  },
+  "eyebrow": "Join a Class",
+  "footnote": "Enquiries go to Artsy Fartsy through this form on the full site — or call (317) 690-9435.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Who's coming, ages, timing…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell Artsy Fartsy which weekly class, adult workshop or special event you're interested in. Every weekly class runs 4:00–6:00 PM at the Carmel studio.",
+  "title": [
+   "Ask About",
+   "a Class"
+  ]
+ },
+ "businessName": "Artsy Fartsy Creative Laboratory",
+ "ctaBand": {
+  "bookLabel": "Ask About a Class ↓",
+  "callLabel": "Call the Studio",
+  "kicker": "Weekly Classes · Adult Workshops · Special Events · Carmel, IN",
+  "title": [
+   "Make Something.",
+   "*Every Week.*"
+  ]
+ },
+ "ctaText": "Ask About a Class",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "artsyfartsycreativelab@gmail.com",
+ "fonts": {
+  "display": "Righteous",
+  "body": "Poppins",
+  "accent": "Newsreader"
+ },
+ "footer": {
+  "about": "Carmel art studio for weekly classes, adult workshops and special events — hands-on, process-based art exploration designed by educators.",
+  "button": {
+   "label": "Ask About a Class",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "The wonder of creating",
+  "title": "Come make something."
+ },
+ "gallery": {
+  "eyebrow": "Artsy Fartsy — Inside the Studio",
+  "images": [
+   {
+    "alt": "Art studio table covered in paints, brushes, clay and drying paintings",
+    "src": "generated/artsy-fartsy-hero.jpg"
+   },
+   {
+    "alt": "Junk journals layered with collage, ephemera and washi tape",
+    "src": "generated/artsy-fartsy-gen-1.jpg"
+   },
+   {
+    "alt": "Printmaking brayers, carved blocks, fabric and clay on a studio table",
+    "src": "generated/artsy-fartsy-gen-2.jpg"
+   },
+   {
+    "alt": "Student paintings in the style of Van Gogh drying on a studio wall",
+    "src": "generated/artsy-fartsy-gen-3.jpg"
+   }
+  ],
+  "text": "The studio table, the journals, the print blocks and the drying wall. Concept imagery shown — Artsy Fartsy's real studio photos belong here."
+ },
+ "guarantee": null,
+ "headline": "Weekly Art Classes in Carmel — Hands-On & Process-Based.",
+ "hero": {
+  "background": {
+   "desktop": "generated/artsy-fartsy-hero.jpg",
+   "mobile": "generated/artsy-fartsy-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Carmel, Indiana · Art Studio · Weekly Classes Mon–Sat 4–6 PM",
+  "headline": [
+   "Art Classes Where",
+   "*The Process Is the Point.*"
+  ],
+  "primaryCta": {
+   "label": "Ask About a Class",
+   "target": "schedule"
+  },
+  "scrollCue": "See the Week",
+  "secondaryCta": {
+   "label": "See the Week",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Weekly classes",
+    "value": "6 Days"
+   },
+   {
+    "label": "Every class",
+    "value": "4–6 PM"
+   },
+   {
+    "label": "In the",
+    "value": "Turner Jeffrey Building"
+   }
+  ],
+  "subheadline": "Fun-filled weekly classes, adult workshops and special events at our Carmel studio — hands-on playful art exploration thoughtfully designed by educators to spark open-ended, process-based discovery.",
+  "tagline": "Mixed Media · Color Theory · Paper Creations · Print & Clay · Famous Artists · Open Studio"
+ },
+ "hours": [
+  {
+   "days": "Monday — Mixed Media",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Tuesday — Tone & Theory",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Wednesday — Whimsy",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Thursday — Texture",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Friday — Famous Artist",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Saturday — Studio Saturday",
+   "time": "4:00 PM – 6:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "No classes listed"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": null,
+  "contactMethod": "Instagram DM",
+  "platform": "Instagram",
+  "postDate": null,
+  "sourcePostUrl": "https://www.instagram.com/p/De5GjtdjzhD/",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "1030 South Rangeline Road, Suite #220, Carmel, IN 46032",
+  "zoom": 15
+ },
+ "model3d": "paint-palette",
+ "model3dTrade": "arts/art classes, studio",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The Week",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About the Studio",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Join a Class",
+  "target": "schedule"
+ },
+ "phone": "(317) 690-9435",
+ "process": {
+  "eyebrow": "About the Studio",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Designed by educators",
+   "Open-ended, process-based discovery",
+   "Weekly classes six days a week",
+   "Adult workshops and special events too",
+   "In the Turner Jeffrey Building, Carmel"
+  ],
+  "promisesTitle": "Good to know",
+  "steps": [
+   {
+    "body": "Artsy Fartsy honors the wonder of creating, the beauty of the process, and the learning along the way — the finished piece is only part of it.",
+    "icon": "sparkles",
+    "title": "The Wonder of Creating"
+   },
+   {
+    "body": "Every class is hands-on playful art exploration, thoughtfully designed by educators to spark open-ended, process-based discovery.",
+    "icon": "check-badge",
+    "title": "Designed by Educators"
+   },
+   {
+    "body": "Six themed days a week — mixed media, color theory, paper, texture, famous artists and open studio — each running 4:00 to 6:00 PM.",
+    "icon": "clock",
+    "title": "A Different Art Every Day"
+   },
+   {
+    "body": "Beyond the weekly schedule, the studio runs adult workshops and special events at 1030 South Rangeline Road, Suite #220 in Carmel.",
+    "icon": "user-group",
+    "title": "Workshops & Events"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Mixed Media Monday",
+   "blurb": "Junk journaling, collage, fodder & ephemera — layer, tear and build a page that's entirely yours. Mondays 4:00–6:00 PM.",
+   "icon": "paint-brush",
+   "image": "generated/artsy-fartsy-gen-1.jpg"
+  },
+  {
+   "name": "Tone & Theory Tuesday",
+   "blurb": "Color mixing, bold contrasts & paint play — learn what color actually does, by doing it. Tuesdays 4:00–6:00 PM.",
+   "icon": "sparkles",
+   "image": "generated/artsy-fartsy-hero.jpg"
+  },
+  {
+   "name": "Whimsy Wednesday",
+   "blurb": "Die cuts & paper creations — playful paper work, cut, folded and built by hand. Wednesdays 4:00–6:00 PM.",
+   "icon": "clipboard-check",
+   "image": "generated/artsy-fartsy-gen-1.jpg"
+  },
+  {
+   "name": "Texture Thursday",
+   "blurb": "Print making, fabric art, clay & impasto — the day for surfaces you can feel. Thursdays 4:00–6:00 PM.",
+   "icon": "paint-brush",
+   "image": "generated/artsy-fartsy-gen-2.jpg"
+  },
+  {
+   "name": "Famous Artist Friday",
+   "blurb": "Modern masters — Van Gogh, Frida, Picasso — explored in their spirit, in your own hand. Fridays 4:00–6:00 PM.",
+   "icon": "sparkles",
+   "image": "generated/artsy-fartsy-gen-3.jpg"
+  },
+  {
+   "name": "Studio Saturday",
+   "blurb": "Open studio — bring your curiosity and work at your own pace in the Carmel studio. Saturdays 4:00–6:00 PM.",
+   "icon": "user-group",
+   "image": "generated/artsy-fartsy-hero.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "The Week at Artsy Fartsy",
+  "title": [
+   "A Different Art,",
+   "*Every Day.*"
+  ],
+  "text": "Six weekly classes, each 4:00–6:00 PM — plus adult workshops and special events at the Carmel studio."
+ },
+ "slug": "artsy-fartsy",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#2E2226",
+  "primary": "#C2432B"
+ },
+ "town": "Carmel, Indiana",
+ "trade": "Art studio — weekly classes, workshops & events",
+ "vibe": "warm"
+}
