@@ -1,0 +1,354 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T12:19-05:00",
+        "stage": "Run start (shopping category builder): category reconciled — 18 shopping asks; budget-first order applied."
+      },
+      {
+        "at": "2026-12-09T12:22-05:00",
+        "stage": "Research: facebook-cli post reads + web search on budget leads; browser research in Ju's signed-in Chrome on top 8 — Lizzie's craft corner verified buildable (this lead), Off-Duty verified buildable (queued next), 6 held with reasons."
+      },
+      {
+        "at": "2026-12-09T12:30-05:00",
+        "stage": "Assets: heroes (desktop + mobile compositions) + 4 thematic stills generated with Muse media tools, all realism-inspected PASS; logo recreation hand-matted, QA composites PASS; PIL prep into factory generated/."
+      },
+      {
+        "at": "2026-12-09T12:40-05:00",
+        "stage": "JSON written (rich Eclipse schema): model3d=dress-form, particles=true explicitly, map set (Toccoa, GA, z12), fonts Fredoka/Nunito recorded with both Dec-1 checks."
+      }
+    ],
+    "builtFrom": [
+      "Hunt log #380 (FB group post, Dec 6, 2026): Shopify storefront setup ask, ASAP, 26 comments",
+      "Browser research in Ju's signed-in Chrome, Dec 9, 2026: her Page (facebook.com/profile.php?id=100089243730327) — exact name 'Lizzie's craft corner', Toccoa, GA, categories Home decor / Women's clothing store / Crafts, 157 followers, bio + cover service list, tagline 'Custom Creations for Every Occasion!', phone (706) 963-0241, email lizziescraftcorner1@outlook.com, IG lizzyharrison87 — all facts from the business's own Page",
+      "Brand from her Page as seen in Chrome research: purple script logo with sunflowers; colours purple, sunflower yellow, white/cream"
+    ],
+    "colors": {
+      "dark": "#3B2A4A",
+      "primary": "#8A5BA6",
+      "source": "Her brand colours from her Page branding (purple script logo with sunflowers, purple/yellow/cream) as recorded in Chrome research, Dec 9, 2026; primary sampled to the logo purple family, dark = deep purple-charcoal pairing ground."
+    },
+    "fieldGaps": [
+      "hours: none published — hours rows are descriptive order-by-request lines (Logan precedent), recorded here, not presented as real opening hours.",
+      "address: no street address published — town only (Toccoa, GA); map query is the locality.",
+      "prices: none published anywhere — services carry no prices.",
+      "rating/reviews: her Page shows 4 reviews but no verified star value was captured — rating stays null, reviews section hidden.",
+      "domain: she states she bought a domain for the Shopify store; its name is not published — not used.",
+      "Canva finish: hero generated with Muse media tools and PIL-prepped (resize/grade) in the lead folder; the Canva connector finish step was not run this run — recorded honestly per Dec 9 peer-builder precedent.",
+      "logo: RECREATION (step 2) matched to her real logo as described from her Page (purple script lettering + sunflowers) — her Page profile image file could not be pulled through the connectors (profile reads are friends-only, HTTP 403), so the wordmark was generated in her lettering style/colours and hand-matted locally (Logan recipe); QA composites on cream/navy/purple PASS, spelling verified letter by letter."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Nunito",
+        "display": "Fredoka"
+      },
+      "identified": "Her logo lettering is a flowing purple script (script lives in the logo artwork only, per Dec 1 rule 1). No other published brand typography found.",
+      "why": "CORRECT: no published heading/body typography exists to match, so a deliberate trade fit was chosen — Fredoka's rounded, friendly letterforms suit a handmade craft brand and echo the softness of her script without putting a script face in page text. READABLE: both faces are clean, highly legible Google Fonts from the factory library. Distinct from neighbouring mocks' pairings (Bodoni/Jost, Fraunces/Lato, DM Serif/Nunito-display). Accent (headline highlight word) set to Newsreader italic — a readable serif, no script face in page text."
+    }
+  },
+  "about": "Lizzie's craft corner is a Toccoa, Georgia craft business making custom creations for every occasion: vinyl decals and shirts, sublimation shirts and tumblers, snow globe and lava cups, custom blankets, and DTF transfers — individual, bundles and gang sheets — for customers and other makers alike, plus memorial and personalized designs made with care.",
+  "address": "Toccoa, GA",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Custom Creations",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Made to order · Toccoa, GA",
+    "cardTitle": "Request a Custom Order",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What would you like made?",
+      "placeholder": "A custom tumbler, a hoodie, a blanket…"
+    },
+    "eyebrow": "Start a Custom Order",
+    "footnote": null,
+    "notesField": {
+      "label": "Design details",
+      "placeholder": "Colours, names, dates, the occasion…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Request",
+    "text": "Tell Lizzie what you'd like made — she'll confirm the details with you directly.",
+    "title": [
+      "Start Your",
+      "Order"
+    ]
+  },
+  "businessName": "Lizzie's craft corner",
+  "ctaBand": {
+    "bookLabel": "Start an Order ↓",
+    "callLabel": null,
+    "kicker": "Shirts, tumblers, blankets, decals & more",
+    "title": [
+      "Your Idea,",
+      "Made Custom."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "lizziescraftcorner1@outlook.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Nunito",
+    "display": "Fredoka"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Start an Order",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Custom creations for every occasion."
+  },
+  "gallery": {
+    "eyebrow": "Lizzie's craft corner",
+    "images": [
+      {
+        "alt": "Craft table with custom tumblers, a snow-globe cup, folded apparel and a heat press",
+        "src": "generated/lizzies-craft-corner-hero.jpg"
+      },
+      {
+        "alt": "Purple hoodie with a fresh floral DTF design under the heat press",
+        "src": "generated/lizzies-craft-corner-gen-1.jpg"
+      },
+      {
+        "alt": "Custom floral and sunflower tumblers lined up on the craft table",
+        "src": "generated/lizzies-craft-corner-photo-1.jpg"
+      },
+      {
+        "alt": "DTF transfer gang sheets with sunflower and floral designs, ready to press",
+        "src": "generated/lizzies-craft-corner-gen-3.jpg"
+      },
+      {
+        "alt": "Folded custom blankets with floral embroidery and sunflowers",
+        "src": "generated/lizzies-craft-corner-gen-2.jpg"
+      },
+      {
+        "alt": "Folded custom apparel with sunflower floral prints",
+        "src": "generated/lizzies-craft-corner-photo-2.jpg"
+      },
+      {
+        "alt": "A memorial keepsake arrangement with a framed floral print, tumbler and sunflowers",
+        "src": "generated/lizzies-craft-corner-gen-4.jpg"
+      }
+    ],
+    "text": "Custom apparel, tumblers, blankets and transfers — made to order in Toccoa, GA.",
+    "title": "Fresh Off the Press."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/lizzies-craft-corner-hero.jpg",
+      "mobile": "generated/lizzies-craft-corner-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Toccoa, GA · Custom Crafts & DTF Transfers",
+    "headline": [
+      "Custom Creations",
+      "for Every",
+      "*Occasion*"
+    ],
+    "primaryCta": {
+      "label": "Start an Order",
+      "target": "schedule"
+    },
+    "scrollCue": "See What's Made",
+    "secondaryCta": {
+      "label": "Call Now",
+      "target": "call"
+    },
+    "stats": [
+      {
+        "label": "Made to order",
+        "value": "Custom"
+      },
+      {
+        "label": "Transfers & gang sheets",
+        "value": "DTF"
+      },
+      {
+        "label": "Toccoa, GA",
+        "value": "Local"
+      }
+    ],
+    "subheadline": "Lizzie's craft corner in Toccoa, GA makes **custom shirts, tumblers, blankets and decals** to order — and DTF transfers for other makers, too.",
+    "tagline": "Custom apparel · Tumblers · DTF transfers · Memorial & personalized designs"
+  },
+  "hours": [
+    {
+      "days": "Custom Orders",
+      "time": "By request — message the Facebook Page, call or email any time"
+    },
+    {
+      "days": "Made to Order",
+      "time": "Every piece is made for you — reach out to start yours"
+    }
+  ],
+  "lead": {
+    "askQuote": "Recommendations for someone to set up her Shopify storefront and complete the website, ASAP (hunt-log summary of her group post)",
+    "askType": "shopping",
+    "askerName": "Lizz Hack",
+    "notes": "Shopping / how-to-buy ask (Q8): wants a Shopify storefront set up for her existing craft business. Hunt log #380, filed Dec 7, 2026 run; group post Dec 6, 2026, 26 comments. Business verified in Ju's signed-in Chrome Dec 9, 2026: her own Page 'Lizzie's craft corner', Toccoa, GA.",
+    "platform": "Facebook",
+    "postDate": "2026-12-06",
+    "sourcePostUrl": "https://www.facebook.com/groups/230265209614964/?multi_permalinks=1141508578490618&hoisted_section_header_type=recently_seen"
+  },
+  "logo": {
+    "alt": "Lizzie's craft corner",
+    "src": "generated/lizzies-craft-corner-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Toccoa, GA",
+    "zoom": 12
+  },
+  "model3d": "dress-form",
+  "model3dTrade": "retail/fashion, boutique, apparel",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Shop",
+      "target": "services"
+    },
+    {
+      "label": "Work",
+      "target": "gallery"
+    },
+    {
+      "label": "Order",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Start an Order",
+    "target": "schedule"
+  },
+  "phone": "(706) 963-0241",
+  "press": [],
+  "process": {
+    "eyebrow": "How ordering works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Custom creations for every occasion",
+      "Apparel, tumblers, blankets & decals made to order",
+      "DTF transfers for other makers — individual, bundles & gang sheets",
+      "Memorial & personalized designs made with care"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Message the Facebook Page, call, or email with what you'd like made — a shirt, a tumbler, a blanket, a memorial piece.",
+        "icon": "chat",
+        "title": "Share Your Idea"
+      },
+      {
+        "body": "Choose colours and a design — vinyl, sublimation or DTF — and Lizzie builds it around your occasion.",
+        "icon": "swatch",
+        "title": "Pick Your Design"
+      },
+      {
+        "body": "Your piece is pressed and finished by hand in Toccoa, GA — a custom creation, not an off-the-shelf copy.",
+        "icon": "heart",
+        "title": "Made for You"
+      }
+    ],
+    "text": "Everything at Lizzie's craft corner is made to order — here's how a custom piece comes together.",
+    "title": [
+      "From Idea",
+      "to Keepsake."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Shirts, hoodies and more — vinyl decals and sublimation designs made around your idea and your occasion.",
+      "icon": "sparkles",
+      "image": "generated/lizzies-craft-corner-gen-1.jpg",
+      "name": "Custom Apparel"
+    },
+    {
+      "blurb": "Standard and snow-globe tumblers, lava cups and sublimation tumblers — personalized with your design.",
+      "icon": "star",
+      "image": "generated/lizzies-craft-corner-photo-1.jpg",
+      "name": "Custom Tumblers"
+    },
+    {
+      "blurb": "DTF transfer sales for makers and small shops — individual transfers, bundles and full gang sheets.",
+      "icon": "swatch",
+      "image": "generated/lizzies-craft-corner-gen-3.jpg",
+      "name": "DTF Transfers"
+    },
+    {
+      "blurb": "Soft custom blankets — a cozy gift or keepsake, personalized for the person you're giving it to.",
+      "icon": "heart",
+      "image": "generated/lizzies-craft-corner-gen-2.jpg",
+      "name": "Custom Blankets"
+    },
+    {
+      "blurb": "UV DTF decals for cups and gear, plus custom neck labels that give your own apparel a finished, branded touch.",
+      "icon": "tag",
+      "name": "UV DTF Decals & Neck Labels"
+    },
+    {
+      "blurb": "Memorial and personalized pieces made with care — keepsakes that honour the people and moments that matter.",
+      "icon": "gift",
+      "image": "generated/lizzies-craft-corner-gen-4.jpg",
+      "name": "Memorial & Personalized Designs"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What's Made",
+    "featuredLabel": "Start a Custom Order →",
+    "text": "Vinyl, sublimation and DTF — shirts, tumblers, blankets, decals and transfers, all made to order in Toccoa, GA.",
+    "title": "Custom Work."
+  },
+  "slug": "lizzies-craft-corner",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=100089243730327",
+    "instagram": "https://instagram.com/lizzyharrison87"
+  },
+  "theme": {
+    "dark": "#3B2A4A",
+    "primary": "#8A5BA6"
+  },
+  "town": "Toccoa, GA",
+  "trade": "Custom crafts — apparel, tumblers & DTF transfers",
+  "vibe": "warm"
+}
