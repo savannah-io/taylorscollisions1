@@ -1,0 +1,319 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T12:19-05:00",
+        "stage": "build start (Lead #136 — has-website direct ask, REDESIGN mock under Dec 9, 2026 gate lift; tone confident mock-led)"
+      },
+      {
+        "at": "2026-12-09T12:20-05:00 → 12:30-05:00",
+        "stage": "research (their live site alpacamovers.com fetched first-hand this run: residential services + hourly deals pages; full verified fact set in research packet at hidden_files/mock-assets/alpaca-movers/research-packet.md)"
+      },
+      {
+        "at": "2026-12-09T12:31-05:00 → 12:43-05:00",
+        "stage": "assets (hero + 3 thematic stills generated hyper-realistic, realism-inspected — hero PASS: movers from behind, blanket-wrapped sofa, truck + brick home right-weighted, clean left third, no faces/text/logos; PIL prep hero 1920w + mobile 1080x1350 right crop, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish not run, recorded in fieldGaps; logo: no clean standalone file pulled — logo null, nav is name text in matched font, recorded in fieldGaps)"
+      }
+    ],
+    "builtFrom": [
+      "Lead #136: has-website direct ask, asker Alpaca Movers — proof: https://facebook.com/61594783088495/posts/pfbid02GtQn5JMQvccTFqXJ3C85onV7Mms7wgJUcNWWoEmAiVH6xBPyHSCAqL64KWc7Ayh6l . HAS-WEBSITE tier: the business already has alpacamovers.com, so this is a REDESIGN mock under Ju's Dec 9, 2026 gate lift (tier 3 excluded only). The mock is a redesign concept, not a finished version of their ask.",
+      "Verified facts (their own live site, fetched Dec 9, 2026): Alpaca Moving Services Inc., Buffalo, NY; address 155 Chandler St Ste 6, Buffalo, NY 14207; phone (716) 398-1697; email alpacamover@gmail.com; hours Monday-Sunday Open 24 Hours; licensed and insured (their FAQ); services: local, long-distance, residential, packing & unpacking, loading & unloading, furniture disassembly & reassembly, appliance & specialty (pianos, safes, antiques), labor-only help; posted labor-only prices: 2 movers $140/hr, 3 movers $175/hr, 3-hour minimum, fuel $50-$95 by distance confirmed before the move.",
+      "Current-site notes: deep service pages with real pricing, but very long, repetitive (contact block repeats per page) and no single quote path above the fold. Redesign direction: quote-first hero, crew-size pricing up front, services in plain cards, service area + 24-hour hours prominent, real Google Map for their published address."
+    ],
+    "colors": {
+      "dark": "#14213D",
+      "primary": "#C77400",
+      "source": "CHOSEN trade palette (deep navy + warm amber, matching the generated hero's navy crew shirts / golden-hour light) — their site's digital palette was not captured in the text fetch, so this is recorded as chosen, not sampled from their branding. Confirm against their live site styling before any send."
+    },
+    "fieldGaps": [
+      "logo: no clean standalone logo file was pulled in this run — logo is null and the nav carries the business name in text in the matched font (Barlow Condensed). Pull their real logo from their site/socials in Ju's signed-in Chrome before any send; never claim a created mark is theirs.",
+      "brand colours: palette is a chosen trade palette (see _meta.colors), not sampled from their branding — verify before any send.",
+      "social handles: their site links Facebook + Instagram, but exact handle URLs were not captured in the text fetch — social is null rather than guessed.",
+      "reviews: no verified rating/review count was captured — rating/reviewCount are null and reviews is empty. No fake reviews, ever.",
+      "price conflict: their FAQ gives generic local ranges ($80-$120/hr for two movers) while their hourly-deals page gives the specific labor-only deals ($140/hr two movers, $175/hr three movers, 3-hr minimum, fuel $50-$95). The specific deals-page prices are used, labelled labor-only.",
+      "photos: all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real crew/truck photos on the live site. Hero render-size check: desktop hero 1920x1280 — subject (truck + two movers + wrapped sofa, right side) approx 55% of width x ~90% of height, right-weighted under the dimmed gradient's open side, clean street/sky on the left third; mobile hero 1080x1350 right crop — subject approx 90% of width, unmistakable. Image audit: hero pair NEW; gen-packing KEPT; gen-loading KEPT; gen-unpacking KEPT. Unique images: 4 (hero + 3 stills) — the full ~10-still sprinkle was capped at 4 media generations this run; image instances on the page: 11 (hero 1 + 6 service images reusing the 3 stills + hero across services + 4 gallery). Top up the sprinkle before any send.",
+      "Canva finish: the Canva step was not run this run — finished copies in the lead canva/ folder are PIL-prepped (sizing/crop) only. Recorded honestly; do not claim the both-steps rule was completed for this mock until the Canva finish runs."
+    ],
+    "fonts": {
+      "identified": "No published font branding captured in the text fetch of their site.",
+      "chosen": "display Barlow Condensed / body Barlow / accent Instrument Serif — transport-signage condensed caps for headings, highly legible Barlow body; distinct from every other review-set mock (checked against south-east-coast-electric Oswald/Archivo, logan-barnhill Fraunces/Lato). Both checks: CORRECT (deliberate trade match where no branding was capturable, recorded) + READABLE (no script/display faces in page text)."
+    }
+  },
+  "about": "Alpaca Moving Services Inc. is a Buffalo, New York moving company — local and long-distance moves, packing, loading and labor-only crew help, open 24 hours, seven days a week. Call (716) 398-1697.",
+  "address": "155 Chandler St Ste 6, Buffalo, NY 14207",
+  "announcement": {
+    "hours": "Open 24 Hours · Every Day · Buffalo & Western New York",
+    "mobilePill": "Buffalo, NY",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Buffalo & Western New York · NY",
+    "cardTitle": "Get a Moving Quote",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you moving?",
+      "placeholder": "Apartment, house, packing, loading help, piano or safe…"
+    },
+    "eyebrow": "Get a Quote",
+    "footnote": "Open 24 hours, every day — for a move coming up fast, calling (716) 398-1697 is fastest.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Pickup and drop-off, stairs, elevators, heavy pieces…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Quote",
+    "text": "Call or send a request and Alpaca will build a plan around your home, timeline and budget — with the fuel charge confirmed before your move date, never after.",
+    "title": [
+      "Get a",
+      "Quote"
+    ]
+  },
+  "businessName": "Alpaca Movers",
+  "ctaBand": {
+    "bookLabel": "Get a Quote ↓",
+    "callLabel": null,
+    "kicker": "Local · Long-Distance · Packing · Loading · Labor-Only Crew",
+    "title": [
+      "Moving Day?",
+      "*Handled.*"
+    ]
+  },
+  "ctaText": "Get a Free Quote",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "alpacamover@gmail.com",
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Barlow",
+    "display": "Barlow Condensed"
+  },
+  "footer": {
+    "about": "Moving company in Buffalo, NY serving Western New York — local and long-distance moves, packing, loading and labor-only crew help, open 24 hours.",
+    "button": {
+      "label": "Get a Quote",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's get you moved."
+  },
+  "gallery": {
+    "eyebrow": "Alpaca Movers — On The Job",
+    "images": [
+      {
+        "alt": "Two movers carrying a blanket-wrapped sofa toward a moving truck outside a Buffalo brick home at golden hour",
+        "src": "generated/alpaca-movers-hero.jpg"
+      },
+      {
+        "alt": "The inside of a moving truck neatly loaded with blanket-wrapped furniture, stacked boxes and a strapped piano",
+        "src": "generated/alpaca-movers-gen-loading.jpg"
+      },
+      {
+        "alt": "Hands wrapping a wooden chair in a moving blanket, boxes and packing paper nearby",
+        "src": "generated/alpaca-movers-gen-packing.jpg"
+      },
+      {
+        "alt": "A bright new living room with the sofa just placed, folded moving blankets and open boxes",
+        "src": "generated/alpaca-movers-gen-unpacking.jpg"
+      }
+    ],
+    "text": "Crews, trucks and the homes they move — across Buffalo and Western New York. (Concept imagery for this mock — the crew's own job photos drop in here on the live site.)",
+    "title": "On The Job."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/alpaca-movers-hero.jpg",
+      "mobile": "generated/alpaca-movers-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Buffalo, NY · Moving Company · Open 24 Hours",
+    "headline": [
+      "Movers in Buffalo.",
+      "Heavy Lifting, *Handled.*"
+    ],
+    "primaryCta": {
+      "label": "Get a Free Quote",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Movers, labor-only — per hour",
+        "value": "2 for $140"
+      },
+      {
+        "label": "Movers, labor-only — per hour",
+        "value": "3 for $175"
+      },
+      {
+        "label": "Days a week — open 24 hours",
+        "value": "7"
+      }
+    ],
+    "subheadline": "Alpaca Moving Services Inc. handles local and long-distance moves across Buffalo and Western New York — packing, loading, furniture assembly and specialty pieces like pianos and safes — with labor-only crew deals from $140 an hour and the fuel charge confirmed before your move, never after.",
+    "tagline": "Local Moving · Long-Distance · Packing · Loading · Specialty Items · Labor-Only Crew"
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "Open 24 Hours"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Direct ask — has-website tier (redesign)",
+    "askerHandle": null,
+    "askerName": "Alpaca Movers",
+    "contactMethod": "Phone (716) 398-1697",
+    "platform": "Facebook",
+    "postDate": null,
+    "sourcePostUrl": "https://facebook.com/61594783088495/posts/pfbid02GtQn5JMQvccTFqXJ3C85onV7Mms7wgJUcNWWoEmAiVH6xBPyHSCAqL64KWc7Ayh6l/",
+    "tier": "Has-website (redesign, Dec 9 gate lift)"
+  },
+  "logo": null,
+  "map": {
+    "query": "155 Chandler St Ste 6, Buffalo, NY 14207",
+    "zoom": 14
+  },
+  "model3d": "box-truck",
+  "model3dTrade": "logistics/moving, delivery — box truck (assets-3d exact trade match)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Get a Quote",
+    "target": "schedule"
+  },
+  "phone": "(716) 398-1697",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Buffalo & Western New York — Cheektowaga to Niagara Falls",
+      "Open 24 hours, seven days a week",
+      "Licensed and insured",
+      "Fuel charge confirmed before your move — never after",
+      "One number for the whole move — (716) 398-1697"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (716) 398-1697 or send a request. Tell the crew what is moving, both addresses, and roughly how much of it there is — cell phone photos of each room save time.",
+        "icon": "phone",
+        "title": "One Call"
+      },
+      {
+        "body": "Crew size, arrival window and fuel charge ($50–$95 by distance) are confirmed with you by phone or email before the date is locked — the number before the move, never after.",
+        "icon": "clipboard-check",
+        "title": "Priced Up Front"
+      },
+      {
+        "body": "The crew loads, carries and unloads — blankets and shrink wrap on the furniture, floors and doorways protected, and everything placed in the right rooms at the other end.",
+        "icon": "shield-check",
+        "title": "Moved & Placed"
+      }
+    ],
+    "text": "Alpaca covers the whole move for homes and apartments across Western New York — the packing, the heavy lifting, the truck work and the placement at the other end — or just the crew, by the hour, when you already have the truck.",
+    "title": [
+      "Call.",
+      "We *Carry It.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Efficient, affordable local moves throughout Buffalo and Western New York — apartments, condos and houses, with furniture placed in the right rooms at the other end.",
+      "icon": "truck",
+      "image": "generated/alpaca-movers-hero.jpg",
+      "name": "Local Moving"
+    },
+    {
+      "blurb": "Dependable out-of-state and cross-country relocations — tell the crew your origin, destination, inventory and dates and they will plan the run with you.",
+      "icon": "home",
+      "image": "generated/alpaca-movers-gen-loading.jpg",
+      "name": "Long-Distance Moving"
+    },
+    {
+      "blurb": "Careful, room-by-room packing with quality materials, and unpacking at the new place — or just the packing, if the rest of the move is yours.",
+      "icon": "gift",
+      "image": "generated/alpaca-movers-gen-packing.jpg",
+      "name": "Packing & Unpacking"
+    },
+    {
+      "blurb": "Expert truck loading and unloading that protects your belongings and maximizes space — for rental trucks, trailers and portable containers.",
+      "icon": "clipboard-check",
+      "image": "generated/alpaca-movers-gen-loading.jpg",
+      "name": "Loading & Unloading Help"
+    },
+    {
+      "blurb": "Bed frames, sectionals and shelving taken apart before the move and rebuilt at the destination — no instruction-manual frustration on moving day.",
+      "icon": "wrench",
+      "image": "generated/alpaca-movers-gen-unpacking.jpg",
+      "name": "Furniture Disassembly & Reassembly"
+    },
+    {
+      "blurb": "Labor-only deals on Alpaca's own crew — never a broker, never subcontracted. Two movers $140/hr or three movers $175/hr, three-hour minimum, fuel $50–$95 by distance, confirmed before your move date.",
+      "icon": "user-group",
+      "image": "generated/alpaca-movers-gen-packing.jpg",
+      "name": "Labor-Only Moving Help — $140/hr for 2 Movers"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Get a Quote →",
+    "text": "The full list from Alpaca's own site — local to long-distance, plus the labor-only crew deals with their posted prices. Specialty pieces (pianos, safes, antiques, heavy appliances) are handled too — mention them when you book so the crew plans for them.",
+    "title": "The Whole Move. One Crew."
+  },
+  "slug": "alpaca-movers",
+  "social": null,
+  "theme": {
+    "dark": "#14213D",
+    "primary": "#C77400"
+  },
+  "town": "Buffalo, NY",
+  "trade": "Moving Company",
+  "vibe": "bold"
+}
