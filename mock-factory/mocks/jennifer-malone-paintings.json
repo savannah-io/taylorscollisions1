@@ -1,0 +1,315 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-09T15:50-05:00",
+    "stage": "build start (Lead #283 \u2014 has-website direct ask, REDESIGN mock; next in redesign queue after Seaview 403)"
+   },
+   {
+    "at": "2026-12-09T15:52-05:00",
+    "stage": "research (live jennifermalonepaintings.com fetched first-hand this run + Studio Tour SOMA artist listing; packet at hidden_files/mock-assets/jennifer-malone-paintings/research-packet.md)"
+   },
+   {
+    "at": "2026-12-09T15:55-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run \u2014 in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #283: has-website direct ask (FB, Dec 4, 2026, MAPSO CREATIVES) \u2014 Jennifer Mac Blain Malone wants jennifermalonepaintings.com migrated from FASO to Squarespace, local to SOMA. Proof: https://www.facebook.com/groups/223155908759739/?multi_permalinks=1782331682842146&hoisted_section_header_type=recently_seen . This is a REDESIGN mock under the Dec 9, 2026 gate lift \u2014 a redesign concept, not a finished migration or a finished version of their ask.",
+   "Verified facts (Studio Tour SOMA artist listing + her live FASO homepage, fetched Dec 9, 2026): award-winning artist working in oils; shows at galleries/studios in the NY tristate area; work with an international array of collectors; representational yet painterly work portraying moments that move her; abstractions focused on design, composition and color interaction; painting 15 years; training with other artists / visual arts classes, much self-taught, intensive training at the Art Students League of New York; currently studying color intensification and scale; homepage leads with Upcoming and Current Exhibits and Shows, including a Studio Tour SOMA 2026 image.",
+   "Current-site notes: FASO template \u2014 exhibits-led thin homepage, little plain framing of representational vs abstract work, artist story, or collector enquiry path up front. Redesign direction: work in plain cards first, exhibits prominent, artist story as bespoke section, enquiry form prominent."
+  ],
+  "colors": {
+   "dark": "#1F2A33",
+   "primary": "#8C6239",
+   "source": "CHOSEN palette (deep ink-slate + bronze, matching generated studio hero) \u2014 their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run \u2014 logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled \u2014 verify before send.",
+   "phone: none published \u2014 null; contact is Facebook DM / enquiry form only.",
+   "email: none published \u2014 null.",
+   "address: none published \u2014 address null; map uses locality SOMA / South Orange, NJ only, never invented.",
+   "hours: none published (artist, enquiry-based) \u2014 descriptive placeholder line used, listed here; never presented as real hours.",
+   "prices: none published \u2014 none used, never invented.",
+   "social handles: none captured \u2014 null.",
+   "reviews: no verified rating/count \u2014 null/empty, no fake reviews.",
+   "images: 4 unique (hero + 3 stills), 11 instances \u2014 all generated concept imagery, disclosed in gallery text; her real paintings belong here before any send.",
+   "Canva finish: not run \u2014 PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w panoramic \u2014 subject (framed oil paintings + easel + palette, right) ~50% width x ~95% height, large and unmistakable, clean left wall third; mobile right-crop 1080x1350 \u2014 subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Cormorant Garamond / body Jost / accent Cormorant Garamond \u2014 refined gallery serif + clean geometric sans, highly legible; distinct from seaview-403 (Bodoni/Plus Jakarta), save-a-smile (Fraunces/Nunito), ew-electrical (Bebas/Inter) and alpaca-movers (Barlow). Both checks: CORRECT (deliberate gallery-editorial match, recorded) + READABLE."
+  }
+ },
+ "about": "Jennifer Malone is an award-winning artist working in oils in the SOMA area of New Jersey. Her representational, yet painterly work portrays moments that move her, and is shown at galleries and studios across the NY tristate area, with collectors internationally. She also paints abstractions focused on design, composition and color.",
+ "address": null,
+ "announcement": {
+  "hours": "Original oil paintings \u00b7 Exhibits across the NY tristate area",
+  "mobilePill": "SOMA, New Jersey",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "SOMA, New Jersey \u00b7 Oil paintings",
+  "cardTitle": "Enquire About a Painting",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Which work are you interested in?",
+   "placeholder": "A painting, an exhibit, a visit\u2026"
+  },
+  "eyebrow": "Enquire",
+  "footnote": "Enquiries go to Jennifer Malone through this form on the full site \u2014 no phone or email is published on her current site.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "The work you saw, where you saw it, timing\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell Jennifer which painting or exhibit caught your eye. Her work is shown across the NY tristate area and held by collectors internationally.",
+  "title": [
+   "Enquire About",
+   "a Painting"
+  ]
+ },
+ "businessName": "Jennifer Malone Paintings",
+ "ctaBand": {
+  "bookLabel": "Enquire \u2193",
+  "callLabel": null,
+  "kicker": "Oil Paintings \u00b7 Representational & Abstract \u00b7 NY Tristate Exhibits",
+  "title": [
+   "Moments That Move Her,",
+   "*In Oils.*"
+  ]
+ },
+ "ctaText": "Enquire About a Painting",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Cormorant Garamond",
+  "body": "Jost",
+  "accent": "Cormorant Garamond"
+ },
+ "footer": {
+  "about": "Award-winning oil painter in SOMA, New Jersey \u2014 representational and abstract work shown across the NY tristate area, with collectors internationally.",
+  "button": {
+   "label": "Enquire About a Painting",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Paintings that hold a moment",
+  "title": "See the work in person."
+ },
+ "gallery": {
+  "eyebrow": "Jennifer Malone \u2014 The Work",
+  "images": [
+   {
+    "alt": "Artist studio with framed oil paintings, an easel and a palette",
+    "src": "generated/jennifer-malone-paintings-hero.jpg"
+   },
+   {
+    "alt": "Gallery wall of large framed representational oil paintings",
+    "src": "generated/jennifer-malone-paintings-gen-1.jpg"
+   },
+   {
+    "alt": "Abstract oil paintings with thick color and texture",
+    "src": "generated/jennifer-malone-paintings-gen-2.jpg"
+   },
+   {
+    "alt": "Hands applying oil paint to a canvas with a brush and palette",
+    "src": "generated/jennifer-malone-paintings-gen-3.jpg"
+   }
+  ],
+  "text": "The studio, the gallery wall and the paint itself. Concept imagery shown \u2014 Jennifer's real paintings belong here."
+ },
+ "guarantee": null,
+ "headline": "Oil Paintings from SOMA, New Jersey \u2014 Representational & Abstract.",
+ "hero": {
+  "background": {
+   "desktop": "generated/jennifer-malone-paintings-hero.jpg",
+   "mobile": "generated/jennifer-malone-paintings-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "SOMA, New Jersey \u00b7 Oil Paintings \u00b7 NY Tristate Exhibits",
+  "headline": [
+   "Paintings of Moments",
+   "*That Move Her.*"
+  ],
+  "primaryCta": {
+   "label": "Enquire About a Painting",
+   "target": "schedule"
+  },
+  "scrollCue": "See the Work",
+  "secondaryCta": {
+   "label": "See the Work",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Years painting",
+    "value": "15"
+   },
+   {
+    "label": "Where the work is shown",
+    "value": "NY Tristate"
+   },
+   {
+    "label": "Collectors",
+    "value": "International"
+   }
+  ],
+  "subheadline": "Award-winning oil paintings \u2014 representational, yet painterly, alongside abstractions built on design, composition and color. Shown at galleries and studios across the NY tristate area.",
+  "tagline": "Representational Oils \u00b7 Abstractions \u00b7 Exhibits & Shows \u00b7 Collector Enquiries"
+ },
+ "hours": [
+  {
+   "days": "Studio & Exhibits",
+   "time": "By enquiry \u2014 no published hours"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask \u2014 has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Jennifer Mac Blain Malone",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-12-04",
+  "sourcePostUrl": "https://www.facebook.com/groups/223155908759739/?multi_permalinks=1782331682842146&hoisted_section_header_type=recently_seen",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "South Orange, New Jersey",
+  "zoom": 12
+ },
+ "model3d": "paint-palette",
+ "model3dTrade": "arts/art studio",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The Work",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About Jennifer",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Enquire",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "About Jennifer",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Award-winning artist working in oils",
+   "Shown across the NY tristate area",
+   "Work held by international collectors",
+   "Painting for a decade and a half",
+   "Training at the Art Students League of New York"
+  ],
+  "promisesTitle": "Good to know",
+  "steps": [
+   {
+    "body": "Jennifer began drawing classes as an experiment when her second child entered full-day school \u2014 and has been learning, creating and supporting the arts in her community ever since.",
+    "icon": "map-pin",
+    "title": "How It Started"
+   },
+   {
+    "body": "Much of her knowledge is self-taught, alongside training with other artists and classes at visual arts schools over fifteen years of painting.",
+    "icon": "check-badge",
+    "title": "Fifteen Years of Painting"
+   },
+   {
+    "body": "She embarked on more intensive training at the Art Students League in New York City, and is now studying techniques to intensify her treatment of color.",
+    "icon": "clipboard-check",
+    "title": "Art Students League, NYC"
+   },
+   {
+    "body": "This year her focus is color and scale \u2014 how intensified color and larger scale change what a painting does to a room, and to the person standing in front of it.",
+    "icon": "clock",
+    "title": "Color & Scale, Now"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Representational Oil Paintings",
+   "blurb": "Representational, yet painterly oils that portray moments that move her \u2014 including work that memorializes good times, and work that delves into concern, grief and how people treat one another.",
+   "icon": "map-pin",
+   "image": "generated/jennifer-malone-paintings-gen-1.jpg"
+  },
+  {
+   "name": "Abstract Works",
+   "blurb": "Abstractions with a focus on design, composition and color interaction \u2014 a second, freer side of the same painter's eye.",
+   "icon": "check-badge",
+   "image": "generated/jennifer-malone-paintings-gen-2.jpg"
+  },
+  {
+   "name": "In the Studio",
+   "blurb": "Fifteen years at the easel: oils built up in layers, color studied and intensified, scale explored \u2014 trained at the Art Students League of New York and in her SOMA studio.",
+   "icon": "clipboard-check",
+   "image": "generated/jennifer-malone-paintings-gen-3.jpg"
+  },
+  {
+   "name": "Exhibits & Shows",
+   "blurb": "Current and upcoming exhibits lead her current site, including Studio Tour SOMA 2026. Her work shows at galleries and studios across the NY tristate area.",
+   "icon": "user-group",
+   "image": "generated/jennifer-malone-paintings-hero.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "The Work",
+  "title": [
+   "Two Ways of Seeing,",
+   "*One Painter.*"
+  ],
+  "text": "Representational oils that hold a moment, and abstractions that play with design, composition and color \u2014 both from the same studio."
+ },
+ "slug": "jennifer-malone-paintings",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#1F2A33",
+  "primary": "#8C6239"
+ },
+ "town": "SOMA, New Jersey",
+ "trade": "Fine artist \u2014 oil paintings",
+ "vibe": "warm"
+}
