@@ -1,0 +1,321 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-09T14:50-05:00",
+    "stage": "build start (Lead #331 — has-website direct ask, REDESIGN mock; next in redesign queue after Save A Smile)"
+   },
+   {
+    "at": "2026-12-09T14:52-05:00",
+    "stage": "research (live seaview403rockaway.com fetched first-hand this run; packet at hidden_files/mock-assets/seaview-403/research-packet.md)"
+   },
+   {
+    "at": "2026-12-09T14:58-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS; PIL prep hero 1920w + mobile right-crop, stills 1920w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #331: has-website direct ask — business identified in main builder log as Seaview403 Rockaway Beach, OR vacation condo, site Seaview403Rockaway.com, whose loading issue the host says is on their end. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Verified facts (their own live site, fetched Dec 9, 2026): 115 N Miller St, Rockaway Beach, OR; top (4th) floor, 1,400 sq ft, 2BR/2BA, sleeps 6 (most comfortable 2–4), two queen beds + twin cottage cots + pull-out sofa; private balcony over the Wayside/ocean; full kitchen + in-condo washer/dryer; WiFi 50+ Mbps, Smart TV, desk, board games; linens/towels provided; parking up to 3 vehicles; secure entry + elevator; no EV charging, no boat/trailer/RV parking; check-in 4–9 PM, check-out 11 AM, min age 21; host Elisa, family vacationing there since 2005, bought condo from parents 2020, hosting since 2021, replies within 24h, 100% response rate; rating 5.0 / 37 reviews on their own site.",
+   "Current-site notes: Houfy template listing — long single scroll, calendar and 46 photos buried mid-page, no clear booking path above the fold. Redesign direction: view + availability path up front, condo facts as plain cards, host story as bespoke section, house rules prominent."
+  ],
+  "colors": {
+   "dark": "#0B2C3D",
+   "primary": "#14707A",
+   "source": "CHOSEN palette (deep sea navy + sea teal, matching generated hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "phone: none published — null; contact is message-via-listing only.",
+   "email: none published — null.",
+   "nightly price: none published on fetched page — none used, never invented.",
+   "social handles: none published — null.",
+   "reviews: rating/count verified from their own site; no verbatim review texts pulled — reviews list empty, none quoted.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w — subject (balcony + ocean view, right) ~55% width x ~90% height, large and unmistakable, clean left wall third; mobile right-crop 1056x1280 — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Bodoni Moda / body Plus Jakarta Sans / accent Newsreader — coastal editorial serif + clean legible sans; distinct from save-a-smile (Fraunces/Nunito), ew-electrical (Bebas/Inter) and alpaca-movers (Barlow). Both checks: CORRECT (deliberate coastal-editorial match, recorded) + READABLE."
+  }
+ },
+ "about": "Seaview 403 is a 1,400-square-foot, top-floor beachfront condo in Rockaway Beach, Oregon — two bedrooms, two bathrooms, a private balcony over the Wayside and the Pacific, and the beach just steps from the door. Hosted by Elisa, whose family has vacationed in Rockaway Beach since 2005.",
+ "address": "115 N Miller St, Rockaway Beach, OR",
+ "announcement": {
+  "hours": "Check-in 4 PM – 9 PM · Check-out by 11 AM",
+  "mobilePill": "Rockaway Beach, OR",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Rockaway Beach, Oregon · Beachfront",
+  "cardTitle": "Check Availability",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "How many guests?",
+   "placeholder": "2–6 guests…"
+  },
+  "eyebrow": "Check Availability",
+  "footnote": "Message Elisa through the condo's listing — she usually replies within 24 hours, with a 100% response rate.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Dates, cots, parking, questions…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell Elisa your dates and group size. The condo sleeps 6 and is most comfortable for 2–4 people.",
+  "title": [
+   "Check",
+   "Availability"
+  ]
+ },
+ "businessName": "Seaview 403 in Rockaway Beach",
+ "ctaBand": {
+  "bookLabel": "Check Availability ↓",
+  "callLabel": null,
+  "kicker": "Beachfront · Sleeps 6 · 2 Bedrooms · 2 Bathrooms",
+  "title": [
+   "The Beach Is",
+   "*Right There.*"
+  ]
+ },
+ "ctaText": "Check Availability",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Bodoni Moda",
+  "body": "Plus Jakarta Sans",
+  "accent": "Newsreader"
+ },
+ "footer": {
+  "about": "Top-floor beachfront condo in Rockaway Beach, Oregon — 1,400 sq ft, 2 bedrooms, 2 bathrooms, private balcony and panoramic ocean views.",
+  "button": {
+   "label": "Check Availability",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Coastal comfort with a view",
+  "title": "Let's get you to the beach."
+ },
+ "gallery": {
+  "eyebrow": "Seaview 403 — The Condo",
+  "images": [
+   {
+    "alt": "Private balcony with panoramic Pacific Ocean view at sunset",
+    "src": "generated/seaview-403-hero.jpg"
+   },
+   {
+    "alt": "Bright living and dining room with panoramic ocean-view windows",
+    "src": "generated/seaview-403-gen-1.jpg"
+   },
+   {
+    "alt": "Queen bedroom with beach and ocean view",
+    "src": "generated/seaview-403-gen-2.jpg"
+   },
+   {
+    "alt": "Well-equipped kitchen and dining nook with ocean view",
+    "src": "generated/seaview-403-gen-3.jpg"
+   }
+  ],
+  "text": "The view, the rooms and the kitchen at Seaview 403. Concept imagery shown — the condo's real photos belong here."
+ },
+ "guarantee": null,
+ "headline": "Beachfront Condo in Rockaway Beach, Oregon.",
+ "hero": {
+  "background": {
+   "desktop": "generated/seaview-403-hero.jpg",
+   "mobile": "generated/seaview-403-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Rockaway Beach, Oregon · Beachfront · Top Floor · Sleeps 6",
+  "headline": [
+   "Wake Up to the",
+   "*Whole Ocean.*"
+  ],
+  "primaryCta": {
+   "label": "Check Availability",
+   "target": "schedule"
+  },
+  "scrollCue": "See the Condo",
+  "secondaryCta": {
+   "label": "See Photos",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Square feet of living space",
+    "value": "1,400"
+   },
+   {
+    "label": "Bedrooms · Bathrooms",
+    "value": "2 · 2"
+   },
+   {
+    "label": "Guest rating on their listing",
+    "value": "5.0"
+   }
+  ],
+  "subheadline": "A spacious top-floor condo at Seaview Condominiums — panoramic Pacific views, a private balcony, a full kitchen, and shops, restaurants and the Wayside all within walking distance.",
+  "tagline": "Beachfront · Ocean View · Private Balcony · Full Kitchen · Parking for 3"
+ },
+ "hours": [
+  {
+   "days": "Check-in",
+   "time": "4 PM – 9 PM"
+  },
+  {
+   "days": "Check-out",
+   "time": "By 11 AM"
+  },
+  {
+   "days": "Minimum age to book",
+   "time": "21"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Elisa",
+  "contactMethod": "Message via their listing site",
+  "platform": "Facebook",
+  "postDate": null,
+  "sourcePostUrl": null,
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "115 N Miller St, Rockaway Beach, OR",
+  "zoom": 15
+ },
+ "model3d": "house",
+ "model3dTrade": "Vacation rental condo",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "The Condo",
+   "target": "services"
+  },
+  {
+   "label": "Photos",
+   "target": "gallery"
+  },
+  {
+   "label": "Your Host",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Check Availability",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "Meet Your Host",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Hosting since 2021",
+   "Usually replies within 24 hours",
+   "100% response rate",
+   "Parking for up to three vehicles",
+   "Secure entry and an elevator"
+  ],
+  "promisesTitle": "Good to know",
+  "steps": [
+   {
+    "body": "Elisa's family has been vacationing in Rockaway Beach since 2005 — this coastline is home turf, not a rental market they found online.",
+    "icon": "map-pin",
+    "title": "In the Family Since 2005"
+   },
+   {
+    "body": "In 2020 Elisa purchased the condo from her parents to keep it in the family — and to keep sharing it with guests.",
+    "icon": "check-badge",
+    "title": "Bought From Her Parents, 2020"
+   },
+   {
+    "body": "Check in between 4 PM and 9 PM, check out by 11 AM. Minimum age to book is 21.",
+    "icon": "clock",
+    "title": "Check-In 4–9 PM"
+   },
+   {
+    "body": "Secure entry, an elevator and two interior stairwells. No EV charging on site, and parking for boats, trailers or RVs is not permitted.",
+    "icon": "shield-check",
+    "title": "The Practical Bits"
+   }
+  ]
+ },
+ "rating": 5.0,
+ "reviewCount": 37,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": "Their own listing site (seaview403rockaway.com), fetched Dec 9, 2026 — 5.0, 37 reviews; no verbatim texts pulled, none quoted.",
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "The View & Balcony",
+   "blurb": "Panoramic Pacific views from the top floor, with a private balcony overlooking the Wayside and ocean — morning coffee, storms rolling in, coastal sunsets.",
+   "icon": "map-pin",
+   "image": "generated/seaview-403-hero.jpg"
+  },
+  {
+   "name": "Living & Dining",
+   "blurb": "A comfortable living room and dining area made for slow evenings — Smart TV, sound system, board games and room to gather.",
+   "icon": "user-group",
+   "image": "generated/seaview-403-gen-1.jpg"
+  },
+  {
+   "name": "Sleeping — Sleeps 6",
+   "blurb": "Two queen bedrooms, each with room for a twin cottage cot, plus two memory-foam cottage cots and a pull-out sofa. Most comfortable for 2–4 guests.",
+   "icon": "check-badge",
+   "image": "generated/seaview-403-gen-2.jpg"
+  },
+  {
+   "name": "Kitchen & Laundry",
+   "blurb": "Well-equipped kitchen — stove, oven, dishwasher, microwave, drip coffee maker, blender and cooking basics — plus a washer and dryer inside the condo.",
+   "icon": "clipboard-check",
+   "image": "generated/seaview-403-gen-3.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "The Condo",
+  "title": [
+   "Everything You Need,",
+   "*Steps From the Sand."
+  ],
+  "text": "Two bedrooms, two bathrooms, a full kitchen, in-condo laundry and a private balcony — in the heart of Rockaway Beach."
+ },
+ "slug": "seaview-403",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#0B2C3D",
+  "primary": "#14707A"
+ },
+ "town": "Rockaway Beach, Oregon",
+ "trade": "Real estate — vacation rental condo",
+ "vibe": "warm"
+}
