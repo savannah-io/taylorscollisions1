@@ -1,0 +1,351 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T12:09-05:00",
+        "stage": "build start (Lead #432 — direct ask, HAS-WEBSITE tier, redesign mock under the Dec 9, 2026 gate lift; tone confident mock-led)"
+      },
+      {
+        "at": "2026-12-09T12:09-05:00 → 12:11-05:00",
+        "stage": "research + branding (their live site southeastcoastelectric.com fetched first-hand: palette near-black #0B0D10 with electric orange #FF6B12 and amber #FFB000; their fonts are 'Big Shoulders Display' (display, uppercase 900) + Archivo (body) + JetBrains Mono; real circular badge logo pulled from their own site img/logo.webp — house mark with orange lightning swoosh, SOUTH EAST COAST ELECTRIC / S.E.C. ELECTRIC lettering, true transparency already present in the source file)"
+      },
+      {
+        "at": "2026-12-09T12:11-05:00 → 12:12-05:00",
+        "stage": "assets (logo step-1 FOUND — their real badge logo from their own website, shipped as-is as a transparent PNG, never redesigned; QA composites on navy #0B0D10 and cream viewed clean, spelling verified letter-by-letter; hero pair + 10 thematic stills generated hyper-realistic, ALL realism-PASS on first generation, 0 regenerations, no faces in focus, no text/logos; PIL prep hero 1920w / mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded in fieldGaps)"
+      },
+      {
+        "at": "2026-12-09T12:13-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Oswald / Archivo / Instrument Serif; model3d light-bulb + effects.particles=true set explicitly)"
+      },
+      {
+        "at": "2026-12-09T12:35-05:00",
+        "stage": "local verify (NOT pushed, per run instructions): npm run mocks:check CLEAN for the slug (0 errors, 0 warnings after merging ceiling-fan + lighting rows so all 6 grid slots show); npm run mock --local completed — factory report: slug live, 0 errors, 0 warnings, 173 live / 0 not built. Built HTML inspected in out/south-east-coast-electric/index.html (115,099 bytes): exact footer label + noindex + tel:+12512524245 + structured hours (Mon–Fri 7:00 AM – 7:00 PM, Sat–Sun 9:00 AM – 5:00 PM) + declared fonts Oswald/Archivo/Instrument Serif in fontCss + logo mode alpha + effects.particles=true + 0 Taylor's strings. NOTE: map embed is client-rendered (frame-src maps.google.com allowed; JSON map field set to 'Mobile, AL' zoom 11) — embed presence to be re-confirmed on the live page after a future push. First local-build attempt was killed by a 280s wrapper timeout mid-run; second run completed in ~16 min under shared-clone contention."
+      }
+    ],
+    "builtFrom": [
+      "Lead #432: direct Facebook ask by Dillon Stewart (Nov 14, 2026) wanting website design/management/optimization + SEO for South East Coast Electric — proof: https://www.facebook.com/stevendillonstewart/posts/pfbid02mTF1po7VJ536AhPJeoLs9dfJqHaRCg9Fb7vfe5CPkbzkZTALxeSiueK565BqnPvjl . HAS-WEBSITE tier: the business already has southeastcoastelectric.com, so this is a REDESIGN mock under Ju's Dec 9, 2026 gate lift (tier 3 excluded only).",
+      "Verified facts (supplied verified set, re-confirmed against their live site at build time): South East Coast Electric (S.E.C. Electric) — electrician in Mobile, AL; serves Mobile + Baldwin counties incl. Tillmans Corner, Theodore, Prichard, Chickasaw, Saraland, Spanish Fort, Daphne, Satsuma, Fairhope, Grand Bay; phone (251) 252-4245; hours Mon–Fri 7 AM–7 PM, Sat–Sun 9 AM–5 PM (contractorsranked/Google); rating 4.9 with 76 Google reviews (contractorsranked, Dec 9, 2026); services from their own site/listings: electrical panel upgrades, switches/outlets/fixtures install & repair, wiring for additions/remodels, generator sizing/installation help, Tesla Certified EV charger installation (Level 2, dedicated circuit), ceiling fan installation, lighting. No street address is published — map query is the locality 'Mobile, AL'. No email verified — null.",
+      "Logo: step-1 FOUND — the business's real circular badge logo was pulled from their own website (img/logo.webp, 640×640, true transparency in the source) and shipped cleaned as a transparent PNG. Never replaced or redesigned.",
+      "Palette from their actual branding (their live site's own CSS): near-black #0B0D10 ground, electric orange #FF6B12 primary (their site's accent), amber #FFB000 secondary in their system (mock theme carries dark + primary per schema)."
+    ],
+    "colors": {
+      "dark": "#0B0D10",
+      "primary": "#FF6B12",
+      "source": "The business's own branding — sampled from southeastcoastelectric.com at build time: near-black #0B0D10 ground and electric orange #FF6B12 accent (their logo's lightning swoosh is the same orange)."
+    },
+    "fieldGaps": [
+      "address: NO street address is published anywhere for this business — address is null, the map field carries the real locality only (query 'Mobile, AL', zoom 11), and the announcement/booking blocks carry 'Mobile & Baldwin Counties' instead of a street address. Nothing invented.",
+      "hours conflict: HomeAdvisor lists 8 AM–6 PM daily, conflicting with contractorsranked/Google (Mon–Fri 7 AM–7 PM, Sat–Sun 9 AM–5 PM). The Google/contractorsranked hours are used on the mock; confirm the real hours before any send.",
+      "email: no email verified for this business — email is null; the contact block rides on the phone (251) 252-4245, the service area, the hours and the booking form.",
+      "reviews: rating 4.9 / 76 Google reviews is verified (contractorsranked, Dec 9, 2026) and featured as numbers only — no individual review text was verified, so no testimonial copy is shown (reviews array empty).",
+      "prices: no prices are published for these services — every service row is unpriced rather than invented.",
+      "photos: all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; swap in their real job photos (their own site carries many) on the live site. Hero render-size check: desktop hero 1920×1080 — subject (electrician + open panel, right side) ≈55% of width × ~100% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile hero 1080×1350 — subject (gloved hands landing copper in a new panel) ≈95% of width × ~95% of height, unmistakable. Full image audit: hero pair NEW; gen-1 panel KEPT; gen-2 outlet install KEPT; gen-3 remodel wiring KEPT; gen-4 generator KEPT; gen-5 EV wall charger KEPT; gen-6 ceiling fan KEPT; gen-7 lit kitchen KEPT; gen-8 meter base KEPT; gen-9 tool flat lay KEPT (minor tell at full zoom: two screwdriver shafts read double-capped — invisible at card render size); gen-10 dusk house KEPT. Image instances: 14 (hero 1 + 6 service images + 6 gallery (gen-7 lit-kitchen still carries the lighting service in the gallery)).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently and NOT claimed as done.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "social: no Facebook/Instagram handle for the business itself was in the verified set (the proof link is the asker's personal post) — social is null rather than guessed."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Archivo",
+        "display": "Oswald"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — verified against the business's actual branding: their live site sets display type in 'Big Shoulders Display' (heavy condensed uppercase) and body in Archivo. The factory library has no Big Shoulders; Oswald is its closest heavy condensed uppercase match and carries the same character, and their own body font Archivo is used verbatim as the body face. (b) READABLE — Oswald at display sizes + Archivo body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only).",
+      "identified": "Their live site (southeastcoastelectric.com) uses 'Big Shoulders Display' for headings (uppercase, weight 900), Archivo for body text, and JetBrains Mono for labels — pulled from the site's own CSS/font links at build time.",
+      "why": "Oswald (display) is the factory library's closest match to their Big Shoulders Display wordmark/headline character; Archivo (body) is their actual body font; Instrument Serif italic accents only the highlighted headline word. Distinct across the fleet: Starling pairs Archivo Black with Inter, Garry's pairs Barlow Condensed with Inter — no other mock pairs Oswald with Archivo."
+    }
+  },
+  "about": "South East Coast Electric — S.E.C. Electric — is a Mobile, Alabama electrician serving Mobile and Baldwin counties. Panel upgrades, switches, outlets and fixtures, wiring for additions and remodels, generator help, Tesla EV chargers, ceiling fans and lighting — one local crew, open seven days a week. Call (251) 252-4245.",
+  "address": null,
+  "announcement": {
+    "hours": "Mon–Fri 7 AM – 7 PM · Sat–Sun 9 AM – 5 PM · Mobile & Baldwin Counties",
+    "mobilePill": "Mobile, AL",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Mobile & Baldwin Counties · AL",
+    "cardTitle": "Request Service",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need?",
+      "placeholder": "Panel upgrade, outlet, generator, EV charger, fan, lighting…"
+    },
+    "eyebrow": "Request Service",
+    "footnote": "Open Mon–Fri 7 AM to 7 PM and weekends 9 AM to 5 PM — for anything urgent, calling (251) 252-4245 is fastest.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Where it is, when it started, what's happening…"
+    },
+    "slots": null,
+    "submitLabel": "Request This Service Call",
+    "text": "Call or send a request and S.E.C. Electric will get you on the schedule — anywhere in Mobile or Baldwin County.",
+    "title": [
+      "Request",
+      "Service"
+    ]
+  },
+  "businessName": "South East Coast Electric",
+  "ctaBand": {
+    "bookLabel": "Request Service ↓",
+    "callLabel": null,
+    "kicker": "Panels · Wiring · Generators · EV Chargers · Fans · Lighting",
+    "title": [
+      "Power Problems?",
+      "*Handled.*"
+    ]
+  },
+  "ctaText": "Get a Free Estimate",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Archivo",
+    "display": "Oswald"
+  },
+  "footer": {
+    "about": "Electrician in Mobile, AL serving Mobile & Baldwin counties — panels, wiring, generators, Tesla EV chargers, fans and lighting.",
+    "button": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's get it powered."
+  },
+  "gallery": {
+    "eyebrow": "South East Coast Electric — On The Job",
+    "images": [
+      {
+        "alt": "A Gulf Coast brick home at dusk with every window glowing and new eave and landscape lighting — S.E.C. Electric concept imagery",
+        "src": "generated/south-east-coast-electric-gen-10.jpg"
+      },
+      {
+        "alt": "Gloved hands servicing an open meter base with neat conduit runs on the side of a house",
+        "src": "generated/south-east-coast-electric-gen-8.jpg"
+      },
+      {
+        "alt": "A navy kitchen lit by recessed lights, under-cabinet lighting and warm pendants over the island",
+        "src": "generated/south-east-coast-electric-gen-7.jpg"
+      },
+      {
+        "alt": "A standby generator on its pad beside a brick Mobile home at dusk, porch light on",
+        "src": "generated/south-east-coast-electric-gen-4.jpg"
+      },
+      {
+        "alt": "The tools of the trade on a navy bench — orange-handled drivers, strippers, multimeter, copper and tape",
+        "src": "generated/south-east-coast-electric-gen-9.jpg"
+      },
+      {
+        "alt": "New wiring run through remodel framing — stapled cable runs and blue boxes in a row",
+        "src": "generated/south-east-coast-electric-gen-3.jpg"
+      }
+    ],
+    "text": "Panels, meters, generators and the finished rooms they power — the daily work across Mobile and Baldwin counties. (Concept imagery for this mock — the crew's own job photos drop in here on the live site.)",
+    "title": "On The Job."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/south-east-coast-electric-hero.jpg",
+      "mobile": "generated/south-east-coast-electric-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Mobile, AL · Electrician · Mobile & Baldwin Counties",
+    "headline": [
+      "Electrician in Mobile.",
+      "Power, *Done Right.*"
+    ],
+    "primaryCta": {
+      "label": "Request Service",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Google rating across Mobile & Baldwin work",
+        "value": "4.9"
+      },
+      {
+        "label": "Google reviews — and counting",
+        "value": "76"
+      },
+      {
+        "label": "Days a week on the schedule",
+        "value": "7"
+      }
+    ],
+    "subheadline": "South East Coast Electric is a Mobile, Alabama electrician for panel upgrades, switches, outlets and fixtures, wiring for additions and remodels, generators, Tesla EV chargers, ceiling fans and lighting — serving Tillmans Corner, Theodore, Saraland, Daphne, Fairhope and everywhere between.",
+    "tagline": "Panel Upgrades · Wiring · Generators · Tesla EV Chargers · Ceiling Fans · Lighting"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "7:00 AM – 7:00 PM"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "time": "9:00 AM – 5:00 PM"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "Direct ask — has-website tier (redesign)",
+    "askerHandle": null,
+    "askerName": "Dillon Stewart",
+    "contactMethod": "Phone (251) 252-4245",
+    "platform": "Facebook",
+    "postDate": "2026-11-14",
+    "sourcePostUrl": "https://www.facebook.com/stevendillonstewart/posts/pfbid02mTF1po7VJ536AhPJeoLs9dfJqHaRCg9Fb7vfe5CPkbzkZTALxeSiueK565BqnPvjl",
+    "tier": "Has-website (redesign, Dec 9 gate lift)"
+  },
+  "logo": {
+    "alt": "South East Coast Electric",
+    "src": "generated/south-east-coast-electric-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Mobile, AL",
+    "zoom": 11
+  },
+  "model3d": "light-bulb",
+  "model3dTrade": "electrician, lighting — light bulb (assets-3d home/electrician match)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Request Service",
+    "target": "schedule"
+  },
+  "phone": "(251) 252-4245",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Mobile & Baldwin counties — Tillmans Corner to Fairhope",
+      "Open seven days a week",
+      "Tesla Certified EV charger installation",
+      "One number for the whole house — (251) 252-4245"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (251) 252-4245 or send a request. Dead outlet, tripping breaker, new panel, charger for the garage — tell the crew what's going on and where you are.",
+        "icon": "phone",
+        "title": "One Call"
+      },
+      {
+        "body": "Panel, wiring, generator or charger — the work gets sized to the house first: the panel's capacity, the circuit run, the generator's load, so the fix fits the first time.",
+        "icon": "clipboard-check",
+        "title": "Sized & Planned"
+      },
+      {
+        "body": "Installed, wired and tested — breakers labelled, fixtures working, charger charging — by a local Mobile crew that covers both counties.",
+        "icon": "shield-check",
+        "title": "Installed & Tested"
+      }
+    ],
+    "text": "S.E.C. Electric covers the whole electrical list for homes across Mobile and Baldwin counties — the panel at the centre of it, the wiring behind the walls, and everything that hangs off them, from a single outlet to a standby generator and a Tesla charger in the garage.",
+    "title": [
+      "Call.",
+      "We *Wire It.*"
+    ]
+  },
+  "rating": 4.9,
+  "reviewCount": 76,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": "Google reviews via contractorsranked (verified Dec 9, 2026)",
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Panel upgrades are core S.E.C. work — old, undersized panels replaced with neat, labelled breaker panels with room to grow.",
+      "icon": "bolt",
+      "image": "generated/south-east-coast-electric-gen-1.jpg",
+      "name": "Electrical Panel Upgrades"
+    },
+    {
+      "blurb": "Switches, outlets and fixtures installed and repaired — the everyday electrical list, handled room by room.",
+      "icon": "wrench",
+      "image": "generated/south-east-coast-electric-gen-2.jpg",
+      "name": "Switches, Outlets & Fixtures"
+    },
+    {
+      "blurb": "New wiring for additions and remodels — clean cable runs and boxes set ready for the walls to close.",
+      "icon": "home",
+      "image": "generated/south-east-coast-electric-gen-3.jpg",
+      "name": "Wiring for Additions & Remodels"
+    },
+    {
+      "blurb": "Generator sizing and installation help — the right standby unit for the house, on a pad and wired in, ready for storm season on the Gulf Coast.",
+      "icon": "cog",
+      "image": "generated/south-east-coast-electric-gen-4.jpg",
+      "name": "Generator Sizing & Installation"
+    },
+    {
+      "blurb": "Tesla Certified EV charger installation — Level 2 charging on its own dedicated circuit, mounted and ready in your garage.",
+      "icon": "truck",
+      "image": "generated/south-east-coast-electric-gen-5.jpg",
+      "name": "Tesla EV Charger Installation"
+    },
+    {
+      "blurb": "Ceiling fans and lighting installed and swapped — fans sized to the room, balanced and wired right, and recessed, pendant and under-cabinet lighting that changes how the room feels.",
+      "icon": "sun",
+      "image": "generated/south-east-coast-electric-gen-6.jpg",
+      "name": "Ceiling Fans & Lighting"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Request Service →",
+    "text": "The full list from S.E.C. Electric's own site and listings — panels to pendants, across Mobile and Baldwin counties. No prices are published for this business, so none are shown.",
+    "title": "The Whole House. One Electrician."
+  },
+  "slug": "south-east-coast-electric",
+  "social": null,
+  "theme": {
+    "dark": "#0B0D10",
+    "primary": "#FF6B12"
+  },
+  "town": "Mobile, AL",
+  "trade": "Electrician",
+  "vibe": "bold"
+}
