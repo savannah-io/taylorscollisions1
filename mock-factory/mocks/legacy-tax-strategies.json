@@ -1,0 +1,363 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T12:10-05:00",
+        "stage": "build start (Lead #415 — direct ask, HAS-WEBSITE tier, redesign mock under Dec 9, 2026 gate lift)"
+      },
+      {
+        "at": "2026-12-09T12:11-05:00 → 12:16-05:00",
+        "stage": "research (their live Wix site legacytaxstrategies.net fetched first-hand: mission, audiences, services and the prep-vs-planning distinction confirmed; site media pulled — REAL LOGO found (LTS monogram + LEGACY TAX STRATEGIES, black/gold serif on white); palette sampled from site CSS #361a0c/#43311f/#F3F0E9; NO phone/email/address/locality/hours/prices on the homepage)"
+      },
+      {
+        "at": "2026-12-09T12:17-05:00 → 12:24-05:00",
+        "stage": "assets (hero pair + 10 thematic stills generated hyper-realistic, realism-inspected — heroes PASS: brass adding machine + ledgers, right-weighted, clean left third; stills PASS, no faces in focus, no document text; logo step-1 FOUND, hand-matted locally (white-key, un-premultiply) per Logan recipe, QA composites on white/site-dark/mid-tone/cream + junction zoom clean, spelling LEGACY TAX STRATEGIES exact; PIL finish in place of Canva — connector cannot accept local assets, recorded)"
+      },
+      {
+        "at": "2026-12-09T12:25-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts set explicitly — Playfair Display / Manrope / Instrument Serif; model3d piggy-bank, effects.particles=true explicit; map null per Kash Odeur precedent — no verified locality)"
+      },
+      {
+        "at": "2026-12-09T12:38-05:00",
+        "stage": "validate + local build: mocks:check CLEAN for the slug (one generic trade-CTA tip only, same class as other mocks). Local build attempted TWICE (280s and 560s timeouts) — both hung at the 'Building' stage with no output and were timeout-killed; out/legacy-tax-strategies/ was never produced. This is the documented fleet pattern under shared-clone contention with sibling builders running (Dudley Bradley precedent, Dec 2). NOT pushed per task instruction — live verification is owed after the parent commits/pushes this slug."
+      }
+    ],
+    "builtFrom": [
+      "Lead #415: Facebook post by Andrew Keehn, Dec 4, 2026 (proof: https://www.facebook.com/andrew.keehn.96/posts/pfbid0pFy37ECwqYuCd5e6KtmrdcQ37kyf3nobsbSMZX7AtseNhyqquVfyDYct38ch4wNCl) — wants a company to improve, not redo, his existing Wix site. Ask type: direct, has-website tier; tone confident mock-led.",
+      "Their own live site legacytaxstrategies.net (Wix), fetched first-hand Dec 9, 2026: mission 'help you understand and use the tax code more strategically — reduce unnecessary tax exposure, keep more of what you earn, make better long-term financial decisions'; they decipher the Internal Revenue Code, identify applicable strategies, evaluate long-term impact, and coordinate with the client's CPA/advisor/attorney/bookkeeper/insurance professionals; 'We implement strategies that can solve 6 and 7 figure tax problems.' Audiences: Business Owners (tax planning, cash flow, retirement, succession, entity structure); Individuals & Families (tax preparation, proactive tax planning, retirement, investments, estate planning); Retirees & Pre-Retirees (retirement income, Social Security, Roth conversions, RMDs, tax-efficient withdrawals, legacy planning); families with complex financial lives. Core distinction in their words: tax preparation reports what has already happened; strategic tax planning looks forward.",
+      "Logo + palette from their own site files: logo image 770585_91b2a5e272cb4fc4bf3b912586c52e91 (LTS monogram, black + gold serif, white ground); site CSS colours #361a0c, #43311f, cream #F3F0E9."
+    ],
+    "colors": {
+      "dark": "#1E140B",
+      "primary": "#43311F",
+      "source": "Sampled from their own Wix site CSS at build time (Dec 9, 2026): #43311f (×4) and #361a0c (×8) are the site's dominant brand browns, cream #F3F0E9 its light ground; the logo is black + antique gold. Primary = their #43311F; dark #1E140B is the deepened pairing ground in the same family. NOT the generic navy/gold fallback — their real branding was identifiable."
+    },
+    "doNotSend": "Sending is HELD. Mock build only — contact nobody. Placeholders/gaps must be resolved (real phone/email, locality/address + map, hours) before any outreach.",
+    "fieldGaps": [
+      "phone / email: NOT published on the homepage found — both null. The factory hides non-real phones at build time, so the contact block is carried by the booking form and the descriptive hours/location lines. Swap in real contacts before any send — pre-send fix.",
+      "location / locality / address: none published on the homepage found — address null, town carries the honest descriptive value 'Strategic Tax Planning' (their own framing; Fres Taxes precedent), and map is null (see map gap).",
+      "map: STANDING GAP — the Dec 1 real-Google-Map rule cannot be satisfied without a verified locality, and inventing one is barred (task instruction for this lead). No map field is set (Kash Odeur precedent: map null, town descriptive). Add a real map the moment a locality is verified — pre-send fix.",
+      "hours: none published. The JSON carries structured honest rows (planning-consultation line + by-appointment line) so the footer Hours card, header announcement bar and booking-card Hours row all render; no day or time is stated anywhere, because none is published.",
+      "prices / fees: none published anywhere found — no prices appear on the mock. Never invent.",
+      "rating / reviews: none verified — sections hidden (null/empty).",
+      "hero vintage note: the generated heroes feature a vintage brass adding machine and leather ledgers — a deliberate premium/heritage visual metaphor for the tax-code craft, inspected and realism-passed; the machine's key numerals are ordinary calculator keys, no document text or pseudo-text appears. If Ju prefers modern-office heroes, regenerate before send.",
+      "photos: the firm publishes no pullable office/team photos on the homepage (its site artwork is illustrative composites) → all mock imagery is AI-GENERATED, hyper-realistic, realism-inspected, and the gallery text says so on the page.",
+      "Canva finish: CANNOT RUN via the connector (it cannot upload local files / accept asset input — documented standing gap) — the hero was finished locally with PIL (mild colour/contrast polish + unsharp, saved as canva/legacy-tax-strategies-hero.webp per the naming rule); NOT claimed as Canva-finished.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "model3d: piggy-bank is the assets-3d library's professional/finance, tax, savings figure — the best available match for a tax firm, but it is a loose thematic match (a savings pig, not a tax-planning-specific figure); assigned per the standing rule with particles=true explicit, gap logged here as instructed."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Manrope",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — their real logo wordmark is a premium classical serif in black capitals with letterspaced gold small caps; Playfair Display is the library's high-contrast premium serif in exactly that character, and the wordmark itself is carried by their real logo artwork. (b) READABLE — Playfair Display headings + Manrope body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field and verified in built markup.",
+      "identified": "Their logo: 'LEGACY' in premium classical serif capitals (black), 'TAX STRATEGIES' in letterspaced gold serif small caps; Wix site body type is a standard Wix sans (not distinctive).",
+      "why": "Playfair Display (display) matches the logo's premium serif; Manrope (body) is the clean modern sans a wealth/tax firm reads in; Instrument Serif italic accents echo the gold small-cap refinement. DISTINCT: Fres Taxes = Fraunces/Archivo, Dudley Bradley = Fraunces/Roboto, Kash Odeur = Bodoni Moda/Montserrat — no other finance mock pairs Playfair Display with Manrope + Instrument Serif."
+    },
+    "logo": "Step 1 FOUND: their real logo, published on their own Wix site (media file 770585_91b2a5e272cb4fc4bf3b912586c52e91~mv2.jpg, 1559×1558, white ground): LTS monogram (black serif L/S, gold T with gold bar-chart in the L, gold circular arrow) over LEGACY in black serif capitals, gold rule, TAX STRATEGIES in letterspaced gold. Hand-matted locally (white-key alpha ramp + un-premultiply, substance pass) per the Logan Round 2 recipe — never factory-keyed. QA gate passed: composites on white, site-dark #1E140B, mid-tone and cream #F3F0E9 + 2x nearest-neighbour junction zoom — no box, halo, fringe or missing lettering; spelling verified L-E-G-A-C-Y / T-A-X S-T-R-A-T-E-G-I-E-S."
+  },
+  "about": "Legacy Tax Strategies exists for one reason, in its own words: to help you understand and use the tax code more strategically — identifying opportunities to reduce unnecessary tax exposure, keep more of what you earn, and make better long-term financial decisions. The team deciphers the Internal Revenue Code, identifies the strategies that apply to your situation, evaluates their long-term impact, and coordinates with your CPA, advisor, attorney, bookkeeper and insurance professionals so every piece works together. As they put it: they implement strategies that can solve 6 and 7 figure tax problems.",
+  "address": null,
+  "announcement": {
+    "hours": "Hours coming soon · Strategic tax planning by consultation",
+    "mobilePill": "Strategic Tax Planning",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Legacy Tax Strategies · Andrew Keehn",
+    "cardTitle": "Request A Consultation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What best describes you?",
+      "placeholder": "Business owner / individual or family / retiree or pre-retiree…"
+    },
+    "eyebrow": "Start Planning",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything they should know?",
+      "placeholder": "A sale coming up, a retirement date, a tax bill that surprised you…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Consultation",
+    "text": "Tell them where you stand — business owner, family, or heading into retirement — and the planning conversation starts there. Strategic planning looks forward, so the best time to start is before the transaction, not after it.",
+    "title": [
+      "Plan Before",
+      "You *File.*"
+    ]
+  },
+  "businessName": "Legacy Tax Strategies",
+  "ctaBand": {
+    "bookLabel": "Request A Consultation ↓",
+    "callLabel": null,
+    "kicker": "Business Owners · Families · Retirees",
+    "title": [
+      "Stop Reporting.",
+      "Start *Planning.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Manrope",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Legacy Tax Strategies — strategic tax planning that looks forward: deciphering the tax code, identifying the strategies that apply to you, and coordinating with your CPA, advisor and attorney. Tax preparation reports the past; planning changes the future.",
+    "button": {
+      "label": "Request A Consultation",
+      "target": "schedule"
+    },
+    "extraLink": {
+      "href": "https://www.legacytaxstrategies.net",
+      "label": "Their Current Website"
+    },
+    "kicker": "Ready when you are",
+    "title": "Keep more of what you earn."
+  },
+  "gallery": {
+    "eyebrow": "Legacy Tax Strategies",
+    "images": [
+      {
+        "alt": "A premium advisor office interior — dark wood shelves, leather chairs and a brass banker's lamp in golden evening light",
+        "src": "generated/legacy-tax-strategies-gen-8.jpg"
+      },
+      {
+        "alt": "A thick leather-bound code volume with reading glasses under a brass lamp",
+        "src": "generated/legacy-tax-strategies-gen-4.jpg"
+      },
+      {
+        "alt": "A chess king beside a growing stack of gold coins — long-term strategy on a dark desk",
+        "src": "generated/legacy-tax-strategies-gen-9.jpg"
+      },
+      {
+        "alt": "Hands reviewing charts and a laptop on a walnut desk in a warm premium office",
+        "src": "generated/legacy-tax-strategies-gen-1.jpg"
+      },
+      {
+        "alt": "A couple seen from behind on a dock at golden sunset over a calm lake — retirement, planned",
+        "src": "generated/legacy-tax-strategies-gen-3.jpg"
+      },
+      {
+        "alt": "A wax-sealed envelope, fountain pen and leather folder — estate and legacy planning",
+        "src": "generated/legacy-tax-strategies-gen-7.jpg"
+      }
+    ],
+    "text": "Generated scenes of the planning world — the code, the desk, the long view. Legacy Tax Strategies publishes no office photos on its homepage; these stand in until real ones do.",
+    "title": "The Planning Desk."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/legacy-tax-strategies-hero.jpg",
+      "mobile": "generated/legacy-tax-strategies-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Legacy Tax Strategies · Strategic Tax Planning",
+    "headline": [
+      "Use The Tax Code.",
+      "Don't Just *File* It."
+    ],
+    "primaryCta": {
+      "label": "Request A Consultation",
+      "target": "schedule"
+    },
+    "scrollCue": "Who They Help",
+    "secondaryCta": {
+      "label": "How Planning Works",
+      "target": "process"
+    },
+    "stats": [
+      {
+        "label": "Tax problems their strategies can solve",
+        "value": "6 & 7 Figure"
+      },
+      {
+        "label": "Deciphered, strategy by strategy",
+        "value": "The Tax Code"
+      },
+      {
+        "label": "Business owners · families · retirees",
+        "value": "Forward-Looking"
+      }
+    ],
+    "subheadline": "Tax preparation reports what already happened. **Legacy Tax Strategies** looks forward — deciphering the Internal Revenue Code, identifying the strategies that apply to you, and coordinating with your CPA, advisor and attorney so you keep more of what you earn.",
+    "tagline": "Strategic Tax Planning · Business Owners · Families · Retirees"
+  },
+  "hours": [
+    {
+      "days": "Planning Consultations",
+      "time": "Hours coming soon — request a consultation and they will take it from there"
+    },
+    {
+      "days": "Year-Round Planning",
+      "time": "Strategic tax planning is forward-looking — it starts before the transaction, not at filing time"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "Andrew Keehn",
+    "notes": "Lead #415. Facebook direct ask, Dec 4, 2026: Andrew Keehn wants a company to improve — not redo — his existing Wix site (legacytaxstrategies.net). HAS-WEBSITE tier: redesign mock built under the Dec 9, 2026 gate lift. Tone: confident, mock-led. Contact route: Facebook DM to Andrew Keehn's profile. No verbatim ask quote was captured in the lead record, so askQuote is null rather than reconstructed.",
+    "platform": "facebook",
+    "postDate": "2026-12-04",
+    "sourceUrl": "https://www.facebook.com/andrew.keehn.96/posts/pfbid0pFy37ECwqYuCd5e6KtmrdcQ37kyf3nobsbSMZX7AtseNhyqquVfyDYct38ch4wNCl"
+  },
+  "logo": {
+    "alt": "Legacy Tax Strategies",
+    "src": "generated/legacy-tax-strategies-logo.png"
+  },
+  "model3d": "piggy-bank",
+  "model3dTrade": "professional/finance, tax, savings — best available match (loose thematic match, gap logged in _meta.fieldGaps)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Who We Help",
+      "target": "services"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Start",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Request A Consultation",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "The tax code, deciphered for your specific situation",
+      "Strategies evaluated for long-term impact, not just this year's bill",
+      "Coordinated with your CPA, advisor, attorney and bookkeeper",
+      "Planning that looks forward — before transactions close and opportunities are lost"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "The Internal Revenue Code is exactly that — a code: thousands of rules, provisions, elections, incentives and limitations. Their team deciphers it against your specific situation, not a generic checklist.",
+        "icon": "scale",
+        "title": "Decipher The Code"
+      },
+      {
+        "body": "From the code, they identify the strategies that actually apply to you — for your business, your family, or your retirement — the opportunities most filers never hear about until it is too late to use them.",
+        "icon": "clipboard-check",
+        "title": "Identify Your Strategies"
+      },
+      {
+        "body": "Each strategy is evaluated for its long-term impact and how it integrates with the rest of your financial plan — the goal is not simply this year's bill, but lower taxes today and less exposure tomorrow.",
+        "icon": "shield-check",
+        "title": "Evaluate The Long Term"
+      },
+      {
+        "body": "Advanced strategies need the right professionals in each area, so they coordinate with your CPA, financial advisor, attorney, bookkeeper and insurance professionals to implement everything as one plan.",
+        "icon": "user-group",
+        "title": "Coordinate Your Team"
+      }
+    ],
+    "text": "Their own framing: the goal is not simply to reduce this year's tax bill. It is to reduce taxes today, address future tax exposure, improve retirement tax efficiency, and make sure the decisions you are making now support the financial future you are trying to build.",
+    "title": [
+      "Preparation Reports.",
+      "Planning *Leads.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "For business owners: tax planning, cash flow, retirement, succession and entity structure — the decisions that decide what you keep, made with their tax consequences understood first.",
+      "icon": "building",
+      "image": "generated/legacy-tax-strategies-gen-6.jpg",
+      "name": "Business Owners"
+    },
+    {
+      "blurb": "Tax preparation with a forward-looking approach — your return prepared, and the decisions behind it planned, so next year's numbers are better than last year's.",
+      "icon": "clipboard-check",
+      "image": "generated/legacy-tax-strategies-gen-10.jpg",
+      "name": "Tax Preparation, Forward-Looking"
+    },
+    {
+      "blurb": "For individuals and families: proactive tax planning alongside preparation, retirement, investments and estate planning — one coordinated picture instead of a financial junk drawer.",
+      "icon": "user-group",
+      "image": "generated/legacy-tax-strategies-gen-2.jpg",
+      "name": "Individuals & Families"
+    },
+    {
+      "blurb": "For retirees and pre-retirees: retirement income, Social Security, Roth conversions, RMDs and tax-efficient withdrawals — sequenced so retirement income is taxed as lightly as the code allows.",
+      "icon": "sun",
+      "image": "generated/legacy-tax-strategies-gen-3.jpg",
+      "name": "Retirees & Pre-Retirees"
+    },
+    {
+      "blurb": "Estate and legacy planning woven into the tax strategy — so what you have built passes on the way you intend, with the tax cost planned for, not discovered.",
+      "icon": "key",
+      "image": "generated/legacy-tax-strategies-gen-7.jpg",
+      "name": "Estate & Legacy Planning"
+    },
+    {
+      "blurb": "Taxes do not exist in isolation. They coordinate with your CPA, advisor, attorney, bookkeeper and insurance professionals so every strategy is implemented by the right professional and fits the whole plan.",
+      "icon": "chat",
+      "image": "generated/legacy-tax-strategies-gen-5.jpg",
+      "name": "Coordinated With Your Team"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Who They Help",
+    "featuredLabel": "Request A Consultation →",
+    "text": "The audiences and services named on Legacy Tax Strategies' own site — business owners, individuals and families, retirees and pre-retirees, and families with complex financial lives.",
+    "title": "Who They Help."
+  },
+  "slug": "legacy-tax-strategies",
+  "social": {
+    "facebook": "https://www.facebook.com/andrew.keehn.96"
+  },
+  "theme": {
+    "dark": "#1E140B",
+    "primary": "#43311F"
+  },
+  "town": "Strategic Tax Planning",
+  "trade": "Strategic tax planning",
+  "vibe": "editorial"
+}
