@@ -1,0 +1,339 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T08:50-05:00",
+    "stage": "build start (Lead #611 has-website redesign)"
+   },
+   {
+    "at": "2026-12-10T08:52-05:00",
+    "stage": "research (current site text read first-hand; packet in hidden_files)"
+   },
+   {
+    "at": "2026-12-10T09:00-05:00",
+    "stage": "assets (hero + 3 stills generated, viewed realism PASS; mobile portrait crop; Canva local upload unavailable)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #611: ClearView Land Development LLC Facebook post Oct 21 2026 seeking help modifying an existing website and logo design; proof https://www.facebook.com/permalink.php?story_fbid=pfbid02z3K5Js9yHRaLM9vhdi8gVFNXWJzA3p2t2WGGZ8rsYTEeUk8aVeoQEdd82XRGBcXYl&id=100091518361470. Redesign concept only, not a finished version of their ask.",
+   "Identity tie recorded by parent run: post comments' estimate-form markets and eight-vs-five inconsistency match clearviewlanddevelopment.com as read this run. Same-name Tallahassee records explicitly excluded.",
+   "Current site: Midwest land development/construction, free estimates, eight listed markets, six services; lacks/inconsistency: steps say five markets, no street address/hours/reviews in text read."
+  ],
+  "colors": {
+   "dark": "#142433",
+   "primary": "#9A5F0A",
+   "source": "CHOSEN slate/amber construction palette \u2014 browser text fetch returned no visual branding/colors/logo; not sampled, verify before send."
+  },
+  "fieldGaps": [
+   "logo: browser text fetch returned no logo image and search found no tied logo; three-step sourcing incomplete, logo null rather than inventing/replacing a possibly existing logo. Pull real logo before send.",
+   "brand colours/fonts: not visible in text fetch; chosen recorded palette/fonts.",
+   "address: none published \u2014 null. Map query Cleveland, Ohio is a served market only, not HQ/address.",
+   "hours: none published \u2014 descriptive 'Hours not published' rows, never invented.",
+   "prices/reviews: none published in text read \u2014 null/empty.",
+   "images: 4 unique generated concept images + mobile crop, 12 instances (hero + 6 services + 5 gallery); real project photos belong here before send.",
+   "Canva finish: connected, but connector doc states local files cannot be uploaded directly and public-URL upload must not publish local files; PIL prep only, both-steps NOT completed.",
+   "Hero render-size: desktop subject framing/excavator right ~68% width, clean left third; mobile portrait right crop subject ~95% width."
+  ],
+  "fonts": {
+   "identified": "No font branding visible in browser text fetch.",
+   "chosen": "display Archivo Black / body Archivo / accent Newsreader \u2014 heavy readable construction sans, distinct pairing in redesign set. READABLE; correctness to real branding unverified gap."
+  }
+ },
+ "about": "ClearView Land Development is a Midwest construction and land development partner for rehab, multifamily, new-build, site-work and commercial projects. Property owners can request a free estimate across eight listed markets, with an Ohio focus and a site-stated 48-hour average quote turnaround.",
+ "address": null,
+ "announcement": {
+  "hours": "Free estimates \u00b7 645-201-8505",
+  "mobilePill": "8 Midwest Markets",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Eight Midwest markets \u00b7 Free estimates",
+  "cardTitle": "Send a Property",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Property location and project type",
+   "placeholder": "City, state, rehab / new build / site work\u2026"
+  },
+  "eyebrow": "Free Estimate",
+  "footnote": "Call 645-201-8505 or email clearview@land-development.info.",
+  "notesField": {
+   "label": "What should we know?",
+   "placeholder": "Condition, scope, timeline\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Request Estimate",
+  "text": "Share the property location and a few project details for a free rehab or new-construction estimate. Demo form only on this mock.",
+  "title": [
+   "Send a",
+   "Property"
+  ]
+ },
+ "businessName": "ClearView Land Development",
+ "ctaBand": {
+  "bookLabel": "Request a Free Estimate \u2193",
+  "callLabel": "Call ClearView",
+  "kicker": "ClearView Land Development \u00b7 Midwest",
+  "title": [
+   "Know What It",
+   "*Takes to Build.*"
+  ]
+ },
+ "ctaText": "Request a Free Estimate",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "clearview@land-development.info",
+ "fonts": {
+  "display": "Archivo Black",
+  "body": "Archivo",
+  "accent": "Newsreader"
+ },
+ "footer": {
+  "about": "Midwest land development and construction across eight listed markets. Map shows Cleveland, a served market \u2014 not a claimed headquarters.",
+  "button": {
+   "label": "Request an Estimate",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Rehab \u00b7 New Construction \u00b7 Site Work",
+  "title": "A clear read before you build."
+ },
+ "gallery": {
+  "eyebrow": "Concept Imagery \u2014 The Work",
+  "images": [
+   {
+    "alt": "New home framing and excavator on a Midwest construction site (concept image)",
+    "src": "generated/clearview-land-development-hero.jpg"
+   },
+   {
+    "alt": "Kitchen rehab in progress (concept image)",
+    "src": "generated/clearview-land-development-gen-1.jpg"
+   },
+   {
+    "alt": "Excavator grading a cleared parcel (concept image)",
+    "src": "generated/clearview-land-development-gen-2.jpg"
+   },
+   {
+    "alt": "Brick multifamily renovation with scaffolding (concept image)",
+    "src": "generated/clearview-land-development-gen-3.jpg"
+   },
+   {
+    "alt": "Close view of framing and excavator (concept image)",
+    "src": "generated/clearview-land-development-hero-mobile.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Midwest Land Development and Construction \u2014 Free Property Estimates.",
+ "hero": {
+  "background": {
+   "desktop": "generated/clearview-land-development-hero.jpg",
+   "mobile": "generated/clearview-land-development-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Land Development & Construction \u00b7 Midwest",
+  "headline": [
+   "Build With a",
+   "*Clear View.*"
+  ],
+  "primaryCta": {
+   "label": "Free Estimate",
+   "target": "schedule"
+  },
+  "scrollCue": "Services",
+  "secondaryCta": {
+   "label": "What We Build",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Markets",
+    "value": "8 Markets"
+   },
+   {
+    "label": "Experience",
+    "value": "18+ Years"
+   },
+   {
+    "label": "Avg. quote",
+    "value": "48 Hours"
+   }
+  ],
+  "subheadline": "Free rehab and new-construction estimates in Detroit, Cleveland, Akron, Lima, Columbus, Indianapolis, Pittsburgh and Buffalo \u2014 fix-and-flip, multifamily, lot clearing and commercial work.",
+  "tagline": "Rehab \u00b7 New Construction \u00b7 Site Work"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Tuesday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Wednesday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Thursday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Friday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Saturday",
+   "time": "Hours not published"
+  },
+  {
+   "days": "Sunday",
+   "time": "Hours not published"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask \u2014 has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "ClearView Land Development LLC",
+  "contactMethod": "Facebook / phone / email",
+  "platform": "Facebook",
+  "postDate": "2026-10-21",
+  "sourcePostUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02z3K5Js9yHRaLM9vhdi8gVFNXWJzA3p2t2WGGZ8rsYTEeUk8aVeoQEdd82XRGBcXYl&id=100091518361470",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "Cleveland, Ohio",
+  "zoom": 10
+ },
+ "model3d": "excavator",
+ "model3dTrade": "construction/excavation, earthwork",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Markets",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Free Estimate",
+  "target": "schedule"
+ },
+ "phone": "645-201-8505",
+ "process": {
+  "eyebrow": "Eight Markets, One Build Partner",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Free rehab and new-construction estimates",
+   "Site-stated 48-hour average quote turnaround",
+   "Capital referral only \u2014 not a lender"
+  ],
+  "steps": [
+   {
+    "title": "Eight listed Midwest markets",
+    "text": "Detroit, Michigan; Cleveland, Akron, Lima and Columbus, Ohio; Indianapolis, Indiana; Pittsburgh, Pennsylvania; and Buffalo, New York. This redesign keeps that count consistent everywhere."
+   },
+   {
+    "title": "Experience and project intelligence",
+    "text": "The current site cites more than 18 years of construction and development experience, a 24/7 data-analysis team, and particular depth in Ohio costs, labor and municipal requirements."
+   },
+   {
+    "title": "Capital referrals, accurately framed",
+    "text": "For shovel-ready projects, independent capital partners may cover up to 100% of purchase and vertical construction. ClearView is a referral source, not a lender; approval and terms sit with the lender."
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Fix & Flip (SFR)",
+   "blurb": "Single-family rehabs from cosmetic updates to gut work, prepared for the next step.",
+   "icon": "home",
+   "image": "generated/clearview-land-development-gen-1.jpg"
+  },
+  {
+   "name": "Value-Add Multifamily",
+   "blurb": "Small multifamily renovation and repositioning across interiors, systems and exteriors.",
+   "icon": "building",
+   "image": "generated/clearview-land-development-gen-3.jpg"
+  },
+  {
+   "name": "New Construction",
+   "blurb": "Ground-up single-family and infill builds from foundation through finish.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/clearview-land-development-hero.jpg"
+  },
+  {
+   "name": "Rehab & Renovation",
+   "blurb": "Targeted or full renovations on occupied and vacant properties, scoped to budget.",
+   "icon": "paint-brush",
+   "image": "generated/clearview-land-development-gen-1.jpg"
+  },
+  {
+   "name": "Lot Clearing & Site Work",
+   "blurb": "Clearing, demolition, grading and preparation to get parcels shovel-ready.",
+   "icon": "truck",
+   "image": "generated/clearview-land-development-gen-2.jpg"
+  },
+  {
+   "name": "Commercial Construction",
+   "blurb": "Ground-up commercial projects and tenant build-outs with managed trades.",
+   "icon": "building",
+   "image": "generated/clearview-land-development-gen-3.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "What We Build",
+  "title": [
+   "Construction,",
+   "*Start to Finish.*"
+  ],
+  "text": "Six published service lines, with free estimates for rehab and new-construction properties in the eight listed markets."
+ },
+ "slug": "clearview-land-development",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#142433",
+  "primary": "#9A5F0A"
+ },
+ "town": "Eight Midwest markets",
+ "trade": "land development and construction",
+ "vibe": "warm"
+}
