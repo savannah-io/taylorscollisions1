@@ -1,0 +1,383 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T11:00-05:00",
+        "stage": "#488 redesign: current site re-checked; generated desktop/mobile heroes + flat-lay crops, realism inspected; logo step 2 recreation (real white script/KK logo observed but standalone file not exposed in fetched page assets, recoloured deep teal for contrast), hand-matted QA. Canva connected but connector cannot upload local/generated files, only already-public HTTPS; local PIL finish, NOT claimed as Canva."
+      }
+    ],
+    "builtFrom": [
+      "Facebook direct redesign ask Feb 18 2026, Michelle Pence Harris",
+      "https://kreatekindness.com/ re-checked Dec 10 2026",
+      "SC State Fair 2026 vendor PDF: Horry county listing"
+    ],
+    "colors": {
+      "primary": "#16707A",
+      "dark": "#0B2533",
+      "source": "Observed powder blue, white script logo, black announcement bar, teal rewards button; deep teal used for readable primary"
+    },
+    "fieldGaps": [
+      "phone null - none published on current site",
+      "street address none - Horry County, South Carolina is vendor-listed county only, not HQ/street address; map uses county locality",
+      "hours not published - descriptive rows only, never invented",
+      "aggregate rating/reviewCount null - only three named site testimonials, exact text re-verified",
+      "Teacher Supplies collection empty on current site; stale announcement; working social handles not verified - TikTok @michellepnc1 in site link text vs TikTok-meshellpnc1 in vendor PDF, discrepancy not merged, socials null",
+      "Canva finish could not run: connector accepts only already-public HTTPS, local/agent-generated files cannot be uploaded and must not be published for it; local PIL finish recorded honestly",
+      "logo step 2: real logo observed (white script over faint KK) but standalone usable file not exposed in fetched assets; exact-style recreation recoloured deep teal, hand-matted",
+      "generated imagery is illustrative concept photography, not Kreate Kindness product photos; site customer headshots not used per personal-photo rule",
+      "mock is landing-page redesign concept, not finished Shopify store or full ask"
+    ],
+    "fonts": {
+      "display": "Comfortaa",
+      "body": "Lato",
+      "accent": false,
+      "identified": "White script logo over faint KK monogram; clean shop sans",
+      "chosen": "Comfortaa/Lato unused pairing in factory at build; CORRECT rounded friendly classroom-boutique match with script kept only in logo, READABLE clean sans headings/body"
+    },
+    "type": "redesign",
+    "tone": "warm-classroom"
+  },
+  "about": "Kreate Kindness is a teacher and student-driven shop for classroom-themed handmade earrings, lanyards, clothing and small classroom finds. Its about page traces the work to education since 1994 and a side-hustle start — teachers helping teachers, with kindness at the centre.",
+  "address": "Horry County, South Carolina — vendor-listed county, not a street address",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Teacher Earrings",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Online shop · Contact form and email",
+    "cardTitle": "Ask the Shop",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you looking for?",
+      "placeholder": "Earrings, lanyards, a classroom gift…"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Questions for Kreate Kindness?",
+      "placeholder": "A collection, an order, a custom set…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Question",
+    "text": "This concept form shows how contact could work in a cleaner redesign. Today, shop at kreatekindness.com or email meshellpnc@gmail.com; no phone, street address or hours are published.",
+    "title": [
+      "Ask the",
+      "Shop"
+    ]
+  },
+  "businessName": "Kreate Kindness",
+  "ctaBand": {
+    "bookLabel": "Contact the Shop ↓",
+    "callLabel": "See the Collections",
+    "kicker": "Earrings · Lanyards · Clothing · Classroom Finds",
+    "title": [
+      "Kindness,",
+      "Made to Wear."
+    ]
+  },
+  "ctaText": "Shop the Collections",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "meshellpnc@gmail.com",
+  "fonts": {
+    "display": "Comfortaa",
+    "body": "Lato",
+    "accent": false
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Contact the Shop",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Teachers Helping Teachers",
+    "title": "Kreate Kindness."
+  },
+  "gallery": {
+    "eyebrow": "IN THE CLASSROOM",
+    "images": [
+      {
+        "alt": "Teacher earrings, lanyards and classroom finds flat lay",
+        "src": "generated/kreate-kindness-gen-1.jpg"
+      },
+      {
+        "alt": "Handmade classroom earring groups",
+        "src": "generated/kreate-kindness-gen-2.jpg"
+      },
+      {
+        "alt": "Colorful lanyards and bookmarks",
+        "src": "generated/kreate-kindness-gen-3.jpg"
+      },
+      {
+        "alt": "Bookmarks and classroom details",
+        "src": "generated/kreate-kindness-gen-4.jpg"
+      },
+      {
+        "alt": "Apple and cookie shaped classroom finds",
+        "src": "generated/kreate-kindness-gen-5.jpg"
+      },
+      {
+        "alt": "Classroom supplies and apples",
+        "src": "generated/kreate-kindness-gen-6.jpg"
+      },
+      {
+        "alt": "Books and apples on powder blue",
+        "src": "generated/kreate-kindness-gen-7.jpg"
+      },
+      {
+        "alt": "Pencils and classroom small finds",
+        "src": "generated/kreate-kindness-gen-8.jpg"
+      },
+      {
+        "alt": "Apple and book teacher earrings close up",
+        "src": "generated/kreate-kindness-gen-9.jpg"
+      },
+      {
+        "alt": "Teacher earrings on a powder blue desk",
+        "src": "generated/kreate-kindness-hero.jpg"
+      },
+      {
+        "alt": "Pencil earrings on a display stand",
+        "src": "generated/kreate-kindness-hero-mobile.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Handmade Teacher Earrings & Classroom Kindness",
+  "hero": {
+    "background": {
+      "desktop": "generated/kreate-kindness-hero.jpg",
+      "mobile": "generated/kreate-kindness-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Teachers Helping Teachers · Online Classroom Boutique",
+    "headline": [
+      "Handmade Teacher",
+      "Earrings &",
+      "*Classroom Kindness*"
+    ],
+    "primaryCta": {
+      "label": "Shop the Collections",
+      "target": "services"
+    },
+    "scrollCue": "See the Collections",
+    "secondaryCta": {
+      "label": "Contact the Shop",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Products shown on the current shop",
+        "value": "2,140"
+      },
+      {
+        "label": "In education since",
+        "value": "1994"
+      },
+      {
+        "label": "Example earring price on the current shop",
+        "value": "$5"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Online shop",
+      "time": "kreatekindness.com"
+    },
+    {
+      "days": "Hours",
+      "time": "Not published on the current site"
+    },
+    {
+      "days": "Contact",
+      "time": "meshellpnc@gmail.com or the site contact form"
+    },
+    {
+      "days": "Location",
+      "time": "Horry County, South Carolina — vendor-listed county only"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "redesign",
+    "askerName": "Michelle Pence Harris",
+    "notes": "#488 owner-direct redesign ask, Myrtle Beach Small Businesses & Networking; cleaner, easier to shop, mobile friendly, listings/about/contact/social. Correct site kreatekindness.com; Facebook preview misspelling not used.",
+    "platform": "Facebook",
+    "postDate": "2026-02-18",
+    "sourceUrl": "https://www.facebook.com/groups/345268222264147/?multi_permalinks=24018643114499992&hoisted_section_header_type=recently_seen",
+    "sourcePostUrl": "https://www.facebook.com/groups/345268222264147/?multi_permalinks=24018643114499992&hoisted_section_header_type=recently_seen"
+  },
+  "logo": {
+    "alt": "Kreate Kindness",
+    "src": "generated/kreate-kindness-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "Horry County, South Carolina",
+    "zoom": 9
+  },
+  "model3d": "graduation-cap",
+  "model3dTrade": "education/teacher boutique",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Collections",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Contact",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": null,
+  "process": {
+    "eyebrow": "Teachers Helping Teachers",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Teacher and student-driven",
+      "In education since 1994",
+      "Started as a side hustle",
+      "2,140 products shown on the current shop"
+    ],
+    "promisesTitle": "The Shop at a Glance",
+    "steps": [
+      {
+        "body": "The about page traces Kreate Kindness to education since 1994 and a side-hustle start.",
+        "icon": "heart",
+        "title": "A Side-Hustle Start"
+      },
+      {
+        "body": "A teacher and student-driven brand built around spreading kindness in the classroom.",
+        "icon": "user-group",
+        "title": "Teachers Helping Teachers"
+      },
+      {
+        "body": "Primarily classroom and teacher-themed handmade earrings, with lanyards, clothing and small finds around them.",
+        "icon": "sparkles",
+        "title": "Earrings at the Centre"
+      },
+      {
+        "body": "Shop the current store at kreatekindness.com, or use its contact form and customer-service email.",
+        "icon": "shopping-bag",
+        "title": "Shop Online"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [
+    {
+      "text": "Great experience! . customer service answered all my questions and was very patient and courteous. We will definitely shop here again.",
+      "author": "Macaulay Baxter",
+      "rating": 5
+    },
+    {
+      "text": "The ear ring came so fast quality is perfect but price was even better!! Definitely will be purchasing again !",
+      "author": "Marie S",
+      "rating": 5
+    },
+    {
+      "text": "Great place to buy real jewelry. The prices are very reasonable and the shipping is insured. Special thanks for answering all my questions.",
+      "author": "Michael Guariglia",
+      "rating": 5
+    }
+  ],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": "Three named five-star testimonials from the current Kreate Kindness site. No aggregate rating is published.",
+    "title": "Customer's Love"
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "reviews",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Teacher Earrings",
+      "blurb": "Classroom-themed handmade earrings — current examples include Expo Markers, Fri-Yay, Cookie and Be a KIND human at $5.00.",
+      "icon": "sparkles",
+      "image": "generated/kreate-kindness-gen-2.jpg"
+    },
+    {
+      "name": "Create YOUR Own",
+      "blurb": "Build your own set on the current shop: $1 for a single pair, $20 for 20 pairs or $30 for 30 pairs.",
+      "icon": "heart",
+      "image": "generated/kreate-kindness-gen-9.jpg"
+    },
+    {
+      "name": "Lanyards",
+      "blurb": "A dedicated lanyards collection for the school day, alongside the earring wall.",
+      "icon": "tag",
+      "image": "generated/kreate-kindness-gen-3.jpg"
+    },
+    {
+      "name": "Clothing",
+      "blurb": "Teacher clothing in its own collection, part of the same classroom-first shop.",
+      "icon": "shopping-bag",
+      "image": "generated/kreate-kindness-gen-7.jpg"
+    },
+    {
+      "name": "Bookmarks & Small Finds",
+      "blurb": "Small classroom finds on the current shop include an end-of-the-year bookmark at $1 and Dumpling Squishies at $7.",
+      "icon": "gift",
+      "image": "generated/kreate-kindness-gen-5.jpg"
+    },
+    {
+      "name": "Easier to Shop, Imagined",
+      "blurb": "This redesign concept puts collections, prices, about and contact up front on phone and desktop. Teacher Supplies is currently an empty collection, so nothing is claimed for it here.",
+      "icon": "check-badge",
+      "image": "generated/kreate-kindness-gen-1.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Collections",
+    "featuredLabel": "See This Collection →",
+    "text": "Earrings first, with lanyards, clothing and small classroom finds — prices below are examples from the current shop, and the imagery here is illustrative concept photography.",
+    "title": "Made for the Classroom."
+  },
+  "slug": "kreate-kindness",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#16707A",
+    "dark": "#0B2533"
+  },
+  "town": "Horry County, South Carolina",
+  "trade": "Education — teacher earrings and classroom boutique",
+  "vibe": "warm"
+}
