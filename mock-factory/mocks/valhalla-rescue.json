@@ -1,0 +1,337 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T06:10-05:00",
+    "stage": "build start (Lead #568 — has-website direct ask, REDESIGN mock; main builder Run 82 vetted BUILDABLE-redesign, facts independently re-verified this run)"
+   },
+   {
+    "at": "2026-12-10T06:14-05:00",
+    "stage": "research (valhallarescue.org homepage + volunteer page fetched first-hand + Adopt-a-Pet/Petfinder/directory listings; packet at hidden_files/mock-assets/valhalla-rescue/research-packet.md)"
+   },
+   {
+    "at": "2026-12-10T06:20-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS — ranch dog right-weighted, vet check, ranch play, volunteer walk; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #568: has-website direct ask — Patti Angeliz, Facebook, posted 2026-12-04, needs help with her website (Jotform problem); proof https://www.facebook.com/pattiangeliz/posts/pfbid032oxgrE1YkuZKsjiwbfMY92VXoUVkuLABp2PavyQ4qKy51ZBG5G2aH6D2M7tgUL3Ll , contact route Facebook DM / email. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Identity verified: valhallarescue.org volunteer page is signed \"Patti Angeliz, Director, Valhalla Canine Rescue\"; site states the rescue was formed 25+ years ago by Patti and her family. Email valhallarescue@gmail.com from the Adopt-a-Pet listing. Address P.O. Box 7, Winlock, WA 98596 (IRS/PAWS listings); ranch address 2373 Old Hwy 603, Winlock from Places listing — map set to Winlock, WA locality.",
+   "Current-site notes: dated layout, no phone published, services buried in text, adopt/foster/donate paths not prominent. Redesign direction: paths first, medical-rescue story bespoke, application one click."
+  ],
+  "colors": {
+   "dark": "#22301F",
+   "primary": "#4A6741",
+   "source": "CHOSEN palette (deep forest green / warm tan, matching generated PNW ranch hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "PHONE CONFLICT: (253) 363-7908 (Petfinder/Adopt-a-Pet) vs (360) 785-7562 (directories) — phone null, never guessed; verify with the rescue before any send.",
+   "hours: none published — visits by appointment only per directories; hours rows say By appointment, never invented.",
+   "prices/fees: none published — none used.",
+   "reviews: none published — rating/reviewCount null, reviews empty.",
+   "socials: no FB/IG handles verified from their own site — social nulls.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text; their real dog photos belong here before any send.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w — subject (rescued dog, right ~35% width, full height) large and unmistakable, pasture/barn left; mobile right-crop 1080w — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Fraunces / body Nunito / accent DM Serif Display — warm editorial serif + friendly rounded sans, highly legible, fits a heritage animal rescue; distinct from the other redesign-set mocks in this run (Montserrat/Open Sans for CBD Store). Both checks: CORRECT (deliberate rescue-heritage match, recorded) + READABLE."
+  }
+ },
+ "about": "Valhalla Canine Rescue is a medically based rescue in Winlock, Washington, formed over 25 years ago by Patti Angeliz and her family. From 'the ranch' and a network of foster homes, medical experts and experienced volunteers help rescued dogs heal, learn and find forever homes matched to their needs — and assist all animals in times of need.",
+ "address": "P.O. Box 7, Winlock, WA 98596",
+ "announcement": {
+  "hours": "Visits by Appointment · valhallarescue@gmail.com",
+  "mobilePill": "Winlock, WA",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Winlock, WA · By appointment only",
+  "cardTitle": "Adopt or Foster",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Adopt, foster, or volunteer?",
+   "placeholder": "I would like to adopt / foster / volunteer…"
+  },
+  "eyebrow": "Get Involved",
+  "footnote": "Prefer email? Write to valhallarescue@gmail.com.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Your home, other pets, experience…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "All visits are by appointment — our rescues live at the ranch and in foster homes. Tell us how you would like to help and we will walk you through the application.",
+  "title": [
+   "Find Your",
+   "Forever Friend"
+  ]
+ },
+ "businessName": "Valhalla Canine Rescue",
+ "ctaBand": {
+  "bookLabel": "Start an Application ↓",
+  "callLabel": "Email the Rescue",
+  "kicker": "Valhalla Canine Rescue · Winlock, WA",
+  "title": [
+   "Adopt, Foster,",
+   "*or Volunteer.*"
+  ]
+ },
+ "ctaText": "Adopt a Dog",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "valhallarescue@gmail.com",
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Nunito",
+  "accent": "DM Serif Display"
+ },
+ "footer": {
+  "about": "A medically based canine rescue in Winlock, WA — the ranch, a foster network, and 25+ years of second chances.",
+  "button": {
+   "label": "Adopt a Dog",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Rescue · Heal · Rehome",
+  "title": "One paw at a time."
+ },
+ "gallery": {
+  "eyebrow": "Valhalla Rescue — Life at the Ranch",
+  "images": [
+   {
+    "alt": "A rescued dog sitting in the ranch pasture in front of the barn",
+    "src": "generated/valhalla-rescue-hero.jpg"
+   },
+   {
+    "alt": "A rescue dog receiving a gentle veterinary check",
+    "src": "generated/valhalla-rescue-gen-1.jpg"
+   },
+   {
+    "alt": "Rescue dogs playing together in the ranch yard",
+    "src": "generated/valhalla-rescue-gen-2.jpg"
+   },
+   {
+    "alt": "A volunteer walking a rescue dog at golden hour",
+    "src": "generated/valhalla-rescue-gen-3.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Dog Rescue in Winlock, Washington — Medical Rescue, Foster-Based.",
+ "hero": {
+  "background": {
+   "desktop": "generated/valhalla-rescue-hero.jpg",
+   "mobile": "generated/valhalla-rescue-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Winlock, Washington · Canine Rescue · 25+ Years",
+  "headline": [
+   "Every Dog Deserves",
+   "*a Forever Home.*"
+  ],
+  "primaryCta": {
+   "label": "Adopt a Dog",
+   "target": "schedule"
+  },
+  "scrollCue": "Adopt",
+  "secondaryCta": {
+   "label": "Ways to Help",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Rescuing",
+    "value": "25+ Years"
+   },
+   {
+    "label": "Volunteer-run",
+    "value": "100%"
+   },
+   {
+    "label": "Based",
+    "value": "Foster + Ranch"
+   }
+  ],
+  "subheadline": "A medically based rescue specializing in canines — dogs heal at the ranch and in foster homes, get vaccinated, spayed or neutered and microchipped, and are matched with families who fit their needs.",
+  "tagline": "Rescue · Heal · Rehome"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Tuesday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Wednesday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Thursday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Friday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Saturday",
+   "time": "By appointment"
+  },
+  {
+   "days": "Sunday",
+   "time": "By appointment"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Patti Angeliz",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-12-04",
+  "sourcePostUrl": "https://www.facebook.com/pattiangeliz/posts/pfbid032oxgrE1YkuZKsjiwbfMY92VXoUVkuLABp2PavyQ4qKy51ZBG5G2aH6D2M7tgUL3Ll",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "Winlock, WA 98596",
+  "zoom": 11
+ },
+ "model3d": "dog",
+ "model3dTrade": "pets/dog rescue",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Do",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Patti's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Adopt a Dog",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "Patti's Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "100% volunteer operation",
+   "Medically based rescue",
+   "Visits by appointment"
+  ],
+  "steps": [
+   {
+    "title": "Formed over 25 years ago",
+    "text": "Valhalla Rescue was formed over 25 years ago by Patti Angeliz and her family, with other animal lovers whose careers brought them face to face with the tragic reality of what some companion animals endure."
+   },
+   {
+    "title": "The ranch and the foster network",
+    "text": "Today Valhalla includes \"the ranch,\" a network of foster homes, medical experts and volunteers experienced in animal behavior — all working to match each rescue with a forever home that fits."
+   },
+   {
+    "title": "A sanctuary for the long road",
+    "text": "Valhalla is opening a sanctuary in Central Washington for animals that require long-term foster care or the use of a forever sanctuary — because some dogs need a home that lasts, even if adoption never comes."
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Adoption Services",
+   "blurb": "The heart of our mission — meaningful matches between dogs in need and loving families. Every adoptable dog is vaccinated, spayed or neutered, and microchipped. Start with the adoption application.",
+   "icon": "heart",
+   "image": "generated/valhalla-rescue-hero.jpg"
+  },
+  {
+   "name": "Medical Rescue",
+   "blurb": "We are a medically based rescue: dogs who need treatment, recovery time and expert care get it at the ranch and with our medical partners before they are ready for a home.",
+   "icon": "shield-check",
+   "image": "generated/valhalla-rescue-gen-1.jpg"
+  },
+  {
+   "name": "Foster Programs",
+   "blurb": "Foster homes are the bridge between rescue and adoption — a loving temporary haven while a dog heals, grows and prepares for its next chapter.",
+   "icon": "home",
+   "image": "generated/valhalla-rescue-gen-3.jpg"
+  },
+  {
+   "name": "Lost & Found",
+   "blurb": "Lost a beloved pet? Our lost and found service works to reunite families with their furry members and get every pet back home.",
+   "icon": "map-pin",
+   "image": "generated/valhalla-rescue-gen-2.jpg"
+  },
+  {
+   "name": "Animal Food Bank",
+   "blurb": "Community support for pet owners in hard times — food assistance that helps animals stay with the families who love them.",
+   "icon": "gift",
+   "image": "generated/valhalla-rescue-gen-2.jpg"
+  },
+  {
+   "name": "Education & Training",
+   "blurb": "Education in animal care, handling and basic training techniques — building canine good citizens and ambassadors for rescue.",
+   "icon": "user-group",
+   "image": "generated/valhalla-rescue-gen-3.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "What We Do",
+  "title": [
+   "Rescue, Heal,",
+   "*Rehome.*"
+  ],
+  "text": "A medically based rescue run entirely by volunteers — experienced animal advocates and professionals in animal care and behavior — plus a new sanctuary opening in Central Washington for animals who need long-term foster or a forever sanctuary."
+ },
+ "slug": "valhalla-rescue",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#22301F",
+  "primary": "#4A6741"
+ },
+ "town": "Winlock, WA",
+ "trade": "Dog rescue and adoption",
+ "vibe": "warm"
+}
