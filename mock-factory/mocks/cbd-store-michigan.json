@@ -1,0 +1,338 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T05:52-05:00",
+    "stage": "build start (Lead #565 — has-website direct ask, REDESIGN mock; main builder Run 82 vetted BUILDABLE-redesign, facts independently re-verified this run)"
+   },
+   {
+    "at": "2026-12-10T05:56-05:00",
+    "stage": "research (cbdstoremi.com fetched first-hand + iHemp Michigan profile + Starter Story interviews + IG/Places listing; packet at hidden_files/mock-assets/cbd-store-michigan/research-packet.md)"
+   },
+   {
+    "at": "2026-12-10T06:02-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS — store shelves right-weighted with clean green left wall, tinctures with mint/orange, bath set, senior dog with pet tincture; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #565: has-website direct ask — Rod Glupker, Facebook, posted 2026-12-09, West Michigan website help (SEO keywords/backlinks/content, can pay); proof https://www.facebook.com/groups/182111418631093/?multi_permalinks=3814796718695860&hoisted_section_header_type=recently_seen , contact route Facebook DM. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask (the ask was SEO help).",
+   "Identity verified: cbdstoremi.com is the store/Blue Lake CBD site; iHemp Michigan profile names owner Rod Glupker; Starter Story interviews in Rod’s own words (co-owner with wife Liz, started 2018, 60+ brands, 3rd-party tested, ships to all 50 states). Address 37 E. Main St., Fremont, MI 49412, phone (616) 291-9558, hours Mon–Fri 10–6 / Sat 10–3 and IG @cbdstoreofmichigan from the IG/Places listing.",
+   "Current-site notes: wholesale-led homepage; store address/phone/hours not prominent; retail path buried. Redesign direction: store-first, product categories as cards, Rod’s story bespoke, wholesale secondary, hours/map prominent."
+  ],
+  "colors": {
+   "dark": "#1E3325",
+   "primary": "#2F6B3A",
+   "source": "CHOSEN palette (deep green / warm wood, matching generated hero and the store’s natural branding) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "email: none published — null.",
+   "prices: none used in mock copy (product strengths only, from published profiles) — never invented.",
+   "reviews: none published on their own site — rating/reviewCount null, reviews empty.",
+   "hours/address/phone: from IG/Places listing, not their own site (their site publishes none prominently) — verify with the business before any send. Sunday shown Closed because the listing omits Sunday.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text; their real store photos belong here before any send.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w — subject (product shelves, right ~55%) large and unmistakable, clean green wall left third; mobile right-crop 1080w — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Montserrat / body Open Sans / accent DM Serif Display — clean geometric sans, highly legible, fits a wellness retail store; distinct from every other redesign-set mock. Both checks: CORRECT (deliberate wellness-retail match, recorded) + READABLE."
+  }
+ },
+ "about": "The CBD Store of Michigan is Fremont's CBD wellness store — over 60 brands and more than 200 products on the shelves, every one of them third-party lab tested. Owners Rod and Liz Glupker started the store in 2018 and built their own Michigan brand, Blue Lake CBD, alongside it. From seed to sale, they know the farmer, the manufacturer and the wholesaler behind what they sell.",
+ "address": "37 E. Main St., Fremont, MI 49412",
+ "announcement": {
+  "hours": "Mon–Fri 10–6 · Sat 10–3 · (616) 291-9558",
+  "mobilePill": "Fremont, MI",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Fremont, MI · Free consultations",
+  "cardTitle": "Visit the Store",
+  "closedDays": [
+   "Sunday"
+  ],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you looking for?",
+   "placeholder": "Tinctures, gummies, pet CBD, wholesale…"
+  },
+  "eyebrow": "Visit Us",
+  "footnote": "Prefer to talk first? Call (616) 291-9558.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Sleep, pain, a pet, a retail store…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell us what you are looking for and we will point you to the right shelf — or stop in for a free consultation at the knowledge center.",
+  "title": [
+   "Visit the",
+   "Store"
+  ]
+ },
+ "businessName": "CBD Store of Michigan",
+ "ctaBand": {
+  "bookLabel": "Plan Your Visit ↓",
+  "callLabel": "Call the Store",
+  "kicker": "CBD Store of Michigan · Fremont, MI",
+  "title": [
+   "Come In and",
+   "*Ask Us Anything.*"
+  ]
+ },
+ "ctaText": "Visit the Store",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Open Sans",
+  "accent": "DM Serif Display"
+ },
+ "footer": {
+  "about": "Fremont’s CBD wellness store — 60+ lab-tested brands, our own Blue Lake CBD line, and free consultations.",
+  "button": {
+   "label": "Visit the Store",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Seed to Sale · Lab Tested · Local",
+  "title": "Wellness, tested and trusted."
+ },
+ "gallery": {
+  "eyebrow": "CBD Store of Michigan — In Store",
+  "images": [
+   {
+    "alt": "Shelves of CBD tinctures and wellness products inside the Fremont store",
+    "src": "generated/cbd-store-michigan-hero.jpg"
+   },
+   {
+    "alt": "Blue Lake style tincture bottles with mint and orange",
+    "src": "generated/cbd-store-michigan-gen-1.jpg"
+   },
+   {
+    "alt": "Handmade bath bombs, soaps and a massage candle",
+    "src": "generated/cbd-store-michigan-gen-2.jpg"
+   },
+   {
+    "alt": "A senior dog resting beside a pet CBD tincture and treats",
+    "src": "generated/cbd-store-michigan-gen-3.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "CBD Store in Fremont, Michigan — 60+ Lab-Tested Brands.",
+ "hero": {
+  "background": {
+   "desktop": "generated/cbd-store-michigan-hero.jpg",
+   "mobile": "generated/cbd-store-michigan-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Fremont, Michigan · CBD Wellness Store · Est. 2018",
+  "headline": [
+   "CBD You Can",
+   "*Trust.*"
+  ],
+  "primaryCta": {
+   "label": "Visit the Store",
+   "target": "schedule"
+  },
+  "scrollCue": "Shop",
+  "secondaryCta": {
+   "label": "See Products",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Brands",
+    "value": "60+ Brands"
+   },
+   {
+    "label": "Products",
+    "value": "200+ Products"
+   },
+   {
+    "label": "Lab tested",
+    "value": "3rd-Party"
+   }
+  ],
+  "subheadline": "Over 60 brands of CBD — tinctures, gummies, topicals, pet products and our own Blue Lake CBD line — every product third-party lab tested for potency and purity. Free consultations in store, and we ship to all 50 states.",
+  "tagline": "Seed to Sale · Lab Tested · Local"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Tuesday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Wednesday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Thursday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Friday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "10:00 AM – 3:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Rod Glupker",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-12-09",
+  "sourcePostUrl": "https://www.facebook.com/groups/182111418631093/?multi_permalinks=3814796718695860&hoisted_section_header_type=recently_seen",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "37 E. Main St., Fremont, MI 49412",
+  "zoom": 15
+ },
+ "model3d": "pill-bottle",
+ "model3dTrade": "health/pharmacy — closest match for a CBD wellness store (tincture bottles)",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Products",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Rod's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Visit the Store",
+  "target": "schedule"
+ },
+ "phone": "(616) 291-9558",
+ "process": {
+  "eyebrow": "Rod's Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Free in-store consultations",
+   "Every product 3rd-party lab tested",
+   "Ships to all 50 states"
+  ],
+  "steps": [
+   {
+    "title": "Three bottles, sold from a bag",
+    "text": "Rod Glupker, a former jet ski racer whose body was broken from years of racing, was handed three bottles of CBD by a friend. They took three months to sell — so he bought six, then twelve, then twenty-four. In 2018 he and his wife Liz opened the CBD Store of Michigan."
+   },
+   {
+    "title": "From seed to sale",
+    "text": "Today the Fremont store carries over 60 brands and 200+ products, most of them Michigan-made. Rod knows the farmer, the manufacturer and the wholesaler behind what he sells, and every product is third-party tested before it reaches the shelf."
+   },
+   {
+    "title": "Blue Lake CBD — our own brand",
+    "text": "The store’s house brand, Blue Lake CBD, is now stocked by retailers through the wholesale partner program — free shipping, no minimum order, and a 100% satisfaction guarantee behind every product."
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "CBD Tinctures",
+   "blurb": "Our own Blue Lake CBD tinctures lead the shelf — the Spearmint (1,000 mg and 2,000 mg) is the store best-seller, alongside Orange and the \"Night\" formula with CBD + CBN for sleep support.",
+   "icon": "beaker",
+   "image": "generated/cbd-store-michigan-gen-1.jpg"
+  },
+  {
+   "name": "Gummies & Edibles",
+   "blurb": "Full-spectrum and isolate gummies, plus edibles, drinks, honey and more from over 60 trusted brands — something for every price point.",
+   "icon": "sparkles",
+   "image": "generated/cbd-store-michigan-hero.jpg"
+  },
+  {
+   "name": "Topicals & Pain Cream",
+   "blurb": "Pain creams, salves and topicals for sore joints and muscles — including our own Blue Lake CBD pain cream.",
+   "icon": "heart",
+   "image": "generated/cbd-store-michigan-gen-2.jpg"
+  },
+  {
+   "name": "Bath & Body",
+   "blurb": "Handmade bath bombs, goat-milk soaps and massage candles, many made in-store with CBD isolate.",
+   "icon": "sun",
+   "image": "generated/cbd-store-michigan-gen-2.jpg"
+  },
+  {
+   "name": "CBD for Pets",
+   "blurb": "Tinctures and treats for dogs, cats and even horses — for anxious, aging or arthritic pets.",
+   "icon": "heart",
+   "image": "generated/cbd-store-michigan-gen-3.jpg"
+  },
+  {
+   "name": "Wholesale — Blue Lake CBD",
+   "blurb": "Retailers: stock Blue Lake CBD with free shipping, no minimum order, an expiration replacement policy, co-op advertising and lab reports for every product.",
+   "icon": "building",
+   "image": "generated/cbd-store-michigan-hero.jpg"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "Products",
+  "title": [
+   "What Is",
+   "*on the Shelf.*"
+  ],
+  "text": "More than 200 products from over 60 brands — most of them Michigan-made — plus our own Blue Lake CBD line. Every product is third-party lab tested for accurate potency and screened for pesticides, mold, heavy metals and lead."
+ },
+ "slug": "cbd-store-michigan",
+ "social": {
+  "facebook": null,
+  "instagram": "https://www.instagram.com/cbdstoreofmichigan"
+ },
+ "theme": {
+  "dark": "#1E3325",
+  "primary": "#2F6B3A"
+ },
+ "town": "Fremont, MI",
+ "trade": "CBD wellness store",
+ "vibe": "warm"
+}
