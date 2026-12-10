@@ -1,0 +1,332 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T16:17-05:00",
+        "stage": "Research verified by parent 4:01-4:17 PM ET; earlier 3:48 PM uncommitted assets audited/reused, copy rewritten to verified facts, real logo matted, 2 new stills. Hero render-size: desktop subject ~58%W x ~100%H right, clean left ~42%; mobile mic/headphones/journal ~90%W x ~100%H — large/unmistakable both."
+      }
+    ],
+    "builtFrom": [
+      "Facebook proof post Dec 1 2026",
+      "crownchronicles.univer.se and brand pages verified Dec 10 2026 4:01-4:17 PM ET (read-only)"
+    ],
+    "colors": {
+      "primary": "#B8912F",
+      "dark": "#0B0B0D",
+      "source": "Own brand: black, metallic gold, white; ornate gold crown, gold serif."
+    },
+    "fieldGaps": [
+      "phone: none — null. Email created2bgreat8@gmail.com only.",
+      "hours: none published — null. Reviews/rating null.",
+      "location: hometown Los Angeles, California only; current city unpublished — address null, no current location claimed, map United States z4 (Kay Moon online-only handling, no Get Directions).",
+      "prices: none shown; no buy/download/free claims, formats/page counts/download terms unverified. Gumroad media-kit link 404 — omitted. No song titles.",
+      "Crowned Kings Journal: page-text name used; image says Crowned Lifestyle 90-day journal — inconsistency flagged, no 90-day claim on mock.",
+      "Digital Money Challenge Journal dollar amounts are goals not price — amounts omitted.",
+      "logo: step 1 real logo from own site asset (w1600), hand-matted edge flood + enclosed counters removed, QA composites/zoom in verify.md.",
+      "images: generated hyper-real atmospheric imagery, unmarked journals — NOT real products/photos, no people/text; heroes + stills/crops.",
+      "Canva: connector doc local files cannot be uploaded directly, create-design no asset input — Canva did NOT run, local PIL finish, not claimed.",
+      "tracker snapshot: Cathryn/Kay Moon builds made no clear tracker-snapshot edit — none invented here."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Playfair Display",
+        "body": "Manrope",
+        "accent": "Playfair Display"
+      },
+      "identified": "Gold serif CROWN CHRONICLES logo lettering on black.",
+      "why": "CORRECT: Playfair Display elegant high-contrast serif closest library match to gold serif logo; READABLE: Manrope clean body. Distinct from Cathryn Cormorant/Jost."
+    }
+  },
+  "about": "Crown Chronicles is a creative digital-media platform founded by Cree: original music, writing, visual media, fictional characters, short-form series, motivational content, journals and planners for personal growth and self-discovery.",
+  "address": null,
+  "announcement": {
+    "hours": "Create. Entertain. Empower.",
+    "mobilePill": "Explore",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Episode alerts and character updates",
+    "cardTitle": "Join The Crown Circle",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you here for?",
+      "placeholder": "Music, journals, series…"
+    },
+    "eyebrow": "The Crown Circle",
+    "footnote": null,
+    "notesField": {
+      "label": "A note for Crown Chronicles",
+      "placeholder": "Questions, ideas…"
+    },
+    "slots": null,
+    "submitLabel": "Send a Note",
+    "text": "The Crown Circle email signup is offered for episode alerts, character updates, exclusive content and digital freebies. Email created2bgreat8@gmail.com, or find @officialcrownedsounds on Instagram and Threads.",
+    "title": [
+      "Join The",
+      "Crown Circle."
+    ]
+  },
+  "businessName": "Crown Chronicles",
+  "ctaBand": {
+    "bookLabel": "Join The Crown Circle ↓",
+    "callLabel": null,
+    "kicker": "Music · Writing · Visual Media · Journals",
+    "title": [
+      "Create. Entertain.",
+      "Empower."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "created2bgreat8@gmail.com",
+  "fonts": {
+    "display": "Playfair Display",
+    "body": "Manrope",
+    "accent": "Playfair Display"
+  },
+  "footer": {
+    "about": "Crown Chronicles — original music, stories, series and journals. Different stories. Different sounds. One creative universe.",
+    "button": {
+      "label": "Join The Crown Circle",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Create. Entertain. Empower.",
+    "title": "One creative universe."
+  },
+  "gallery": {
+    "eyebrow": "One Creative Universe",
+    "images": [
+      {
+        "src": "generated/crown-chronicles-hero.jpg",
+        "alt": "Studio microphone, headphones and an unmarked black journal — atmospheric imagery"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-1.jpg",
+        "alt": "Unmarked journals, headphones and audio gear on a studio desk"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-7.jpg",
+        "alt": "Black velvet chair and gold lamp on a series set"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-8.jpg",
+        "alt": "Unmarked case folders and a magnifying glass under a gold lamp"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-3.jpg",
+        "alt": "Studio microphone in warm gold light"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-2.jpg",
+        "alt": "Unmarked black and blush journals"
+      },
+      {
+        "src": "generated/crown-chronicles-gen-5.jpg",
+        "alt": "Unmarked black journal and gold pen"
+      }
+    ],
+    "text": "Black, metallic gold and white — the world of Crown Chronicles. Atmospheric imagery, not real products or episodes.",
+    "title": "Different Stories. Different Sounds."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/crown-chronicles-hero.jpg",
+      "mobile": "generated/crown-chronicles-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Creative Digital Media · Music · Series · Journals",
+    "headline": [
+      "Create.",
+      "Entertain.",
+      "*Empower.*"
+    ],
+    "primaryCta": {
+      "label": "Join The Crown Circle",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Explore Crown Chronicles",
+      "target": "services"
+    },
+    "scrollCue": "Explore",
+    "stats": [
+      {
+        "label": "Season 1 episodes",
+        "value": "14"
+      },
+      {
+        "label": "Crowned Girls episodes",
+        "value": "Fridays"
+      },
+      {
+        "label": "Founder and creator",
+        "value": "Cree"
+      }
+    ],
+    "subheadline": "**Crown Chronicles** — original music, writing, visual media, short-form series, motivational content, journals and planners. Different stories. Different sounds. One creative universe.",
+    "tagline": "Crowned Lifestyle · Crowned Sounds · The Crowned Girls Chronicles · Nyx Monroe"
+  },
+  "hours": null,
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Creshawn Tart",
+    "notes": "#629 shopping ask, type=shopping, tone=clear-process. Dec 1 2026: website shutting down December 31, asking affordable website-builder recommendations, links crownchronicles.univer.se. Verified Dec 10 2026 4:01-4:17 PM ET read-only.",
+    "platform": "Facebook",
+    "postDate": "2026-12-01",
+    "sourcePostUrl": "https://www.facebook.com/creshawn.tart/posts/pfbid02Qn7hVyQHUhcYaHQb1wcReqMTyY8j1BEbaiySQyoRZzFMy7N14XWDqVsdt6mtFhfzl"
+  },
+  "logo": {
+    "alt": "Crown Chronicles",
+    "src": "generated/crown-chronicles-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "United States",
+    "zoom": 4
+  },
+  "model3d": "studio-microphone",
+  "model3dTrade": "music / digital media — studio microphone direct match",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Explore",
+      "target": "services"
+    },
+    {
+      "label": "The Universe",
+      "target": "gallery"
+    }
+  ],
+  "navCta": {
+    "label": "Join The Circle",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "About Crown Chronicles",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Original music and fictional characters",
+      "Short-form series and motivational content",
+      "Journals and planners",
+      "Personal growth and self-discovery"
+    ],
+    "promisesTitle": "What you'll find",
+    "steps": [
+      {
+        "icon": "sparkles",
+        "title": "Founded by Cree",
+        "body": "Cree created Crown Chronicles as one creative universe for music, writing, visual media and characters."
+      },
+      {
+        "icon": "musical-note",
+        "title": "Sounds and Series",
+        "body": "Crowned Sounds digital music and AI artists, The Crowned Girls Chronicles on Fridays, and Nyx Monroe mystery case files."
+      },
+      {
+        "icon": "star",
+        "title": "Grow With It",
+        "body": "Crowned Lifestyle — LIVE, ELEVATE, EMPOWER — plus journals and planners for personal growth and self-discovery."
+      }
+    ],
+    "text": "Different stories. Different sounds. One creative universe — create, entertain, empower.",
+    "title": [
+      "One Creative",
+      "Universe."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Crowned Lifestyle",
+      "blurb": "Digital products built around three words: LIVE, ELEVATE, EMPOWER.",
+      "icon": "sparkles",
+      "image": "generated/crown-chronicles-gen-1.jpg"
+    },
+    {
+      "name": "Crowned Sounds",
+      "blurb": "Digital music and AI artists — the sound of the Crown Chronicles universe.",
+      "icon": "musical-note",
+      "image": "generated/crown-chronicles-gen-3.jpg"
+    },
+    {
+      "name": "The Crowned Girls Chronicles",
+      "blurb": "A short-form series on Facebook, with Friday episodes. Season 1, Episodes 1–14, with Pinky, Cinnamon, Savannah, Karma Cash, Marcus Knight and Devon.",
+      "icon": "camera",
+      "image": "generated/crown-chronicles-gen-7.jpg"
+    },
+    {
+      "name": "Nyx Monroe",
+      "blurb": "Mystery and case files — “Cases People Can't Explain”: missing people, impossible places and unexplained phenomena.",
+      "icon": "key",
+      "image": "generated/crown-chronicles-gen-8.jpg"
+    },
+    {
+      "name": "Journals to Explore",
+      "blurb": "The Crowned Life Journal, Crowned Kings Journal, Digital Money Challenge Journal (7 money challenges), and the Crowned King & Queen Journal Collection — His & Her Savings Tracker and Crowned Couple Affirmation. Enquire by email.",
+      "icon": "gift",
+      "image": "generated/crown-chronicles-gen-2.jpg"
+    },
+    {
+      "name": "The Crown Circle",
+      "blurb": "An email signup offered for episode alerts, character updates, exclusive content and digital freebies.",
+      "icon": "chat",
+      "image": "generated/crown-chronicles-gen-5.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Music · Series · Journals",
+    "featuredLabel": "Join The Crown Circle →",
+    "text": "Original music, fictional characters, short-form series, motivational content, journals and planners — no prices are listed here; enquire by email.",
+    "title": "What Crown Chronicles Makes."
+  },
+  "slug": "crown-chronicles",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61590124817290",
+    "instagram": "https://www.instagram.com/officialcrownedsounds"
+  },
+  "theme": {
+    "primary": "#B8912F",
+    "dark": "#0B0B0D"
+  },
+  "town": "Online — United States",
+  "trade": "Creative digital media platform",
+  "vibe": "editorial"
+}
