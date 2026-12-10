@@ -1,0 +1,359 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T11:50-05:00",
+        "stage": "#264 redesign: site/puppy page re-checked Dec 10; generated desktop/mobile heroes + 9 stills, realism inspected; logo step 3 created (no standalone logo exposed in fetched assets), hand-matted QA. Canva cannot upload local files; PIL finish."
+      }
+    ],
+    "builtFrom": [
+      "Facebook direct redesign ask Dec 1 2026, Tiffany Huebner (Wix redesign in bite-size pieces, summarized)",
+      "https://www.aqk9online.com/ and /allservices and /puppystart re-checked Dec 10 2026"
+    ],
+    "colors": {
+      "primary": "#B44A1F",
+      "dark": "#122034",
+      "source": "CHOSEN navy/rust - site palette not sampled in text fetch, recorded chosen not theirs"
+    },
+    "fieldGaps": [
+      "hours not verified on site (aggregator snippet unverified) - descriptive rows",
+      "rating/reviewCount/reviews null - conflicting aggregators 5.0/9 vs 4.9/~59-60",
+      "email/socials null not verified; prices null except Puppy Head Start $1498 two weeks verified on site",
+      "phone 763-634-1899 from site only; aggregator showed different 763 number",
+      "Canva finish could not run: connector only already-public HTTPS, local files must not be published; PIL finish",
+      "logo step 3 created-to-fit: no standalone usable logo exposed in fetched assets",
+      "generated imagery illustrative, not AQK9 photos",
+      "brand colours chosen not sampled",
+      "mock landing redesign concept, not full Wix ask"
+    ],
+    "fonts": {
+      "display": "Righteous",
+      "body": "Barlow",
+      "accent": false,
+      "identified": "Site fonts not exposed in text fetch",
+      "chosen": "Righteous/Barlow unused pairing; CORRECT strong sporty K9 feel, READABLE clean sans"
+    },
+    "type": "redesign",
+    "tone": "calm-authority"
+  },
+  "about": "AQK9 in Ramsey trains owners to train their dogs \u2014 building long-term teams and dogs who are a joy to live with, with reliable heeling, stays and recall. Its SIT CLUB accountability program supports lasting results.",
+  "address": "6111 U.S. 10, Ramsey, MN 55303",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Dog Training",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Ramsey, MN \u00b7 Call 763-634-1899",
+    "cardTitle": "Ask AQK9",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Which program?",
+      "placeholder": "Group class, privates, puppy\u2026"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Tell us about your dog",
+      "placeholder": "Age, goals, challenges\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Send My Question",
+    "text": "This concept form shows how inquiries could work in a cleaner redesign. Today, call 763-634-1899 or visit aqk9online.com; hours are not published on the current site.",
+    "title": [
+      "Start",
+      "Training"
+    ]
+  },
+  "businessName": "AQK9",
+  "ctaBand": {
+    "bookLabel": "Contact AQK9 \u2193",
+    "callLabel": "See Programs",
+    "kicker": "Group Class \u00b7 Privates \u00b7 Board & Train \u00b7 Puppy Head Start",
+    "title": [
+      "A Dog Who's",
+      "a Joy to Live With."
+    ]
+  },
+  "ctaText": "See Training Programs",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Righteous",
+    "body": "Barlow",
+    "accent": false
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Contact AQK9",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ramsey Dog Training",
+    "title": "AQK9."
+  },
+  "gallery": {
+    "eyebrow": "IN TRAINING",
+    "images": [
+      {
+        "alt": "Dogs sitting in group class",
+        "src": "generated/aqk9-gen-1.jpg"
+      },
+      {
+        "alt": "Puppy on training platform",
+        "src": "generated/aqk9-gen-2.jpg"
+      },
+      {
+        "alt": "Dog heeling on leash",
+        "src": "generated/aqk9-gen-3.jpg"
+      },
+      {
+        "alt": "Black lab recall on grass",
+        "src": "generated/aqk9-gen-4.jpg"
+      },
+      {
+        "alt": "Dog place command on cot",
+        "src": "generated/aqk9-gen-5.jpg"
+      },
+      {
+        "alt": "Trainer rewarding a dog",
+        "src": "generated/aqk9-gen-6.jpg"
+      },
+      {
+        "alt": "Puppy crate training",
+        "src": "generated/aqk9-gen-7.jpg"
+      },
+      {
+        "alt": "Supervised indoor dog play",
+        "src": "generated/aqk9-gen-8.jpg"
+      },
+      {
+        "alt": "Dog down-stay in training hall",
+        "src": "generated/aqk9-gen-9.jpg"
+      },
+      {
+        "alt": "Attentive dog in heel position",
+        "src": "generated/aqk9-hero.jpg"
+      },
+      {
+        "alt": "Golden retriever looking to trainer",
+        "src": "generated/aqk9-hero-mobile.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Dog Training in Ramsey, Minnesota",
+  "hero": {
+    "background": {
+      "desktop": "generated/aqk9-hero.jpg",
+      "mobile": "generated/aqk9-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Ramsey, Minnesota \u00b7 Dog Training",
+    "headline": [
+      "Train Your Dog.",
+      "Build Your",
+      "*Team.*"
+    ],
+    "primaryCta": {
+      "label": "See Training Programs",
+      "target": "services"
+    },
+    "scrollCue": "See Programs",
+    "secondaryCta": {
+      "label": "Contact AQK9",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Dogs in beginner group classes",
+        "value": "8\u201310"
+      },
+      {
+        "label": "Puppy Head Start, up to",
+        "value": "16 wks"
+      },
+      {
+        "label": "Puppy board & train minimum",
+        "value": "2 wks"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Location",
+      "time": "6111 U.S. 10, Ramsey, MN 55303"
+    },
+    {
+      "days": "Hours",
+      "time": "Not published on the current site \u2014 call to confirm"
+    },
+    {
+      "days": "Phone",
+      "time": "763-634-1899"
+    },
+    {
+      "days": "Programs",
+      "time": "Group, privates, drop & train, board & train"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "redesign",
+    "askerName": "Tiffany Huebner",
+    "notes": "#264 owner-direct Wix redesign ask in bite-size pieces, summarized; comments identify AQK9, site profiles name trainer Tiffany.",
+    "platform": "Facebook",
+    "postDate": "2026-12-01",
+    "sourceUrl": "https://www.facebook.com/tiffany.huebner.7/posts/pfbid0d2XZoqw6S8pRP1MYGAhywZiQ48UxarW8bbHwJCRcN5SNZYejAHsKLQFiUPKVAiFAl",
+    "sourcePostUrl": "https://www.facebook.com/tiffany.huebner.7/posts/pfbid0d2XZoqw6S8pRP1MYGAhywZiQ48UxarW8bbHwJCRcN5SNZYejAHsKLQFiUPKVAiFAl"
+  },
+  "logo": {
+    "alt": "AQK9",
+    "src": "generated/aqk9-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "6111 U.S. 10, Ramsey, MN 55303",
+    "zoom": 14
+  },
+  "model3d": "dog",
+  "model3dTrade": "dog training",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Programs",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Contact",
+    "target": "schedule"
+  },
+  "phone": "763-634-1899",
+  "press": null,
+  "process": {
+    "eyebrow": "SIT CLUB & The Long Game",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Heeling on leash",
+      "Sit, down and stand stays",
+      "Reliable recall",
+      "SIT CLUB accountability"
+    ],
+    "promisesTitle": "Essential Skills",
+    "steps": [
+      {
+        "body": "Training starts the moment your dog comes home \u2014 owners learn to train with confidence.",
+        "icon": "heart",
+        "title": "Train the Owner"
+      },
+      {
+        "body": "Heeling, sit-stay, down-stay, stand-stay and recall, built to hold up in public.",
+        "icon": "check-badge",
+        "title": "Reliable Skills"
+      },
+      {
+        "body": "The most successful teams stay long-term, training weekly alongside like-minded owners.",
+        "icon": "user-group",
+        "title": "Long-Term Teams"
+      },
+      {
+        "body": "AQK9's accountability program supports long-term success and lasting results.",
+        "icon": "trophy",
+        "title": "SIT CLUB"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Group Class",
+      "blurb": "Beginner classes for 8\u201310 dogs \u2014 build your team in a social setting.",
+      "icon": "user-group",
+      "image": "generated/aqk9-gen-1.jpg"
+    },
+    {
+      "name": "Drop & Train",
+      "blurb": "Individual and small-group training, with video and interactive play.",
+      "icon": "bolt",
+      "image": "generated/aqk9-gen-8.jpg"
+    },
+    {
+      "name": "Privates",
+      "blurb": "Customized private lessons for behavioral and training issues.",
+      "icon": "heart",
+      "image": "generated/aqk9-gen-6.jpg"
+    },
+    {
+      "name": "Board & Train",
+      "blurb": "Board and train considered case by case.",
+      "icon": "home",
+      "image": "generated/aqk9-gen-9.jpg"
+    },
+    {
+      "name": "Puppy Head Start",
+      "blurb": "Board and train for puppies up to 16 weeks: handling, confidence, place, crate, basic obedience, leash manners and socialization. Minimum 2 weeks, $1,498 on the current site.",
+      "icon": "sparkles",
+      "image": "generated/aqk9-gen-2.jpg"
+    },
+    {
+      "name": "Events",
+      "blurb": "Special pet-industry events, with venue host inquiries welcome.",
+      "icon": "calendar",
+      "image": "generated/aqk9-gen-4.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Training Programs",
+    "featuredLabel": "See This Program \u2192",
+    "text": "Group classes, privates, drop & train, board & train and puppy foundations in Ramsey. Imagery here is illustrative concept photography.",
+    "title": "Training That Lasts."
+  },
+  "slug": "aqk9",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#B44A1F",
+    "dark": "#122034"
+  },
+  "town": "Ramsey, Minnesota",
+  "trade": "Dog training",
+  "vibe": "warm"
+}
