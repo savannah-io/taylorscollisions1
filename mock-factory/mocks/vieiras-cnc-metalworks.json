@@ -158,16 +158,16 @@
     },
     "stats": [
       {
-        "label": "Owner-run since",
-        "value": "2024"
+        "label": "Years owner-run — since 2024",
+        "value": "2"
       },
       {
-        "label": "Based in",
-        "value": "Griswold, CT"
+        "label": "Based in Griswold, Connecticut",
+        "value": "CT"
       },
       {
-        "label": "Call",
-        "value": "401-500-0805"
+        "label": "Cut-metal signs & decorative pieces",
+        "value": "CNC"
       }
     ]
   },
@@ -202,7 +202,7 @@
   "logo": {
     "alt": "Vieira’s CNC Metalworks",
     "src": "generated/vieiras-cnc-metalworks-logo.png",
-    "withName": true
+    "withName": false
   },
   "map": {
     "query": "Griswold, Connecticut",
