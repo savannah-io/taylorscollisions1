@@ -1,0 +1,346 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T11:57-05:00",
+        "stage": "Research verified (Chrome 11:49-11:56 + store home/collections); assets generated; JSON rich schema."
+      }
+    ],
+    "builtFrom": [
+      "Facebook proof post Nov 19 2026",
+      "Profile https://www.facebook.com/kamara.steiner",
+      "Shopify https://kaymoonmarket.myshopify.com/ home + /collections/graphic-tees (330 items)"
+    ],
+    "colors": {
+      "primary": "#8A6D52",
+      "dark": "#3B2E25",
+      "source": "Store beige/white serif look read Dec 10 2026; warm taupe/brown matched."
+    },
+    "fieldGaps": [
+      "location: none stated (Canton South/Ohio designs NOT treated as location) \u2014 descriptive online line, map United States z4 per OFF-DUTY precedent.",
+      "phone/email: none published; phone null (her scammer-call complaint noted), email null. Contact path Facebook Message.",
+      "hours: none published \u2014 rows are her published turnaround times (5 / 12 business days), not opening hours.",
+      "rating/reviews: none \u2014 null/hidden.",
+      "logo: no standalone artwork obtainable in materials read (text/serif store header, profile, search) \u2014 step 3 created-to-fit crescent moon serif, QA in verify.md.",
+      "Canva finish: connector cannot upload local files (URL-only, must not publish local files for it) per prior shopping precedent \u2014 local PIL finish, Canva did NOT run, not claimed.",
+      "images: generated hyper-real plain garments; no product image files obtained via text fetch, no fake designs/text."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Cormorant Garamond",
+        "body": "Figtree",
+        "accent": "Cormorant Garamond"
+      },
+      "identified": "Beige/white serif boutique storefront.",
+      "why": "CORRECT: Cormorant Garamond matches refined serif boutique; READABLE: Figtree clean body. Distinct pairing."
+    }
+  },
+  "about": "Kay Moon Market is an online embroidery and graphic tee shop with 330 graphic tee designs and counting \u2014 mascots, sports, mama & wifey, religious, camo, Christmas and everyday tees, plus embroidered sweatshirts and 3-D printed pieces made in house. Most orders turn around in 5 business days; embroidery takes 12. Warning: our shirts may cause extreme comfort and frequent compliments.",
+  "address": "Online only \u2014 shop the collections, order custom",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "5-Day Turnaround",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Tell us the design and the details",
+    "cardTitle": "Custom Order",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Tee, sweatshirt, embroidery or 3-D?",
+      "placeholder": "Embroidery sweatshirt\u2026"
+    },
+    "eyebrow": "Customized Ordering",
+    "footnote": null,
+    "notesField": {
+      "label": "What are you picturing?",
+      "placeholder": "Design, size, colors, name or team\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Send My Custom Order",
+    "text": "Message Kay Moon Market on Facebook or start here \u2014 most orders 5 business days, embroidery 12.",
+    "title": [
+      "Order It",
+      "Custom"
+    ]
+  },
+  "businessName": "Kay Moon Market",
+  "ctaBand": {
+    "bookLabel": "Start a Custom Order \u2193",
+    "callLabel": null,
+    "kicker": "Embroidery \u00b7 Graphic Tees \u00b7 3-D Printing",
+    "title": [
+      "Pick It.",
+      "Personalize It."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Figtree",
+    "accent": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Custom Order",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Embroidery & graphic tees",
+    "title": "Comfort, with compliments."
+  },
+  "gallery": {
+    "eyebrow": "Kay Moon Market",
+    "images": [
+      {
+        "src": "generated/kay-moon-market-hero.jpg",
+        "alt": "Embroidery machine stitching a cream sweatshirt beside colorful thread"
+      },
+      {
+        "src": "generated/kay-moon-market-gen-2.jpg",
+        "alt": "Close-up of embroidery in a hoop"
+      },
+      {
+        "src": "generated/kay-moon-market-gen-1.jpg",
+        "alt": "Folded stack of soft tees in cream and warm tones"
+      },
+      {
+        "src": "generated/kay-moon-market-gen-3.jpg",
+        "alt": "Tee printing workspace with blank shirts"
+      },
+      {
+        "src": "generated/kay-moon-market-hero-mobile.jpg",
+        "alt": "Embroidery hoop and thread spools"
+      },
+      {
+        "src": "generated/kay-moon-market-gen-4.jpg",
+        "alt": "3-D printed keychains and straw toppers"
+      },
+      {
+        "src": "generated/kay-moon-market-gen-1.jpg",
+        "alt": "Everyday tees folded and ready"
+      }
+    ],
+    "text": "Stitched, printed and folded with care \u2014 comfort first, compliments included.",
+    "title": "Made to Be Worn."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/kay-moon-market-hero.jpg",
+      "mobile": "generated/kay-moon-market-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Embroidery \u00b7 Graphic Tees \u00b7 Custom Orders",
+    "headline": [
+      "Tees & Embroidery,",
+      "Made",
+      "*For You*"
+    ],
+    "primaryCta": {
+      "label": "Start a Custom Order",
+      "target": "schedule"
+    },
+    "scrollCue": "Shop the Collections",
+    "secondaryCta": {
+      "label": "See the Collections",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Graphic tee designs",
+        "value": "330"
+      },
+      {
+        "label": "Standard turnaround",
+        "value": "5 Days"
+      },
+      {
+        "label": "Embroidery turnaround",
+        "value": "12 Days"
+      }
+    ],
+    "subheadline": "Kay Moon Market makes **embroidered sweatshirts and graphic tees** \u2014 mascots, sports, mama, religious and everyday designs, most tees $19\u2013$21. Pick a design, or order it customized.",
+    "tagline": "Extreme comfort \u00b7 Frequent compliments"
+  },
+  "hours": [
+    {
+      "days": "Online Store",
+      "time": "Shop the collections any time"
+    },
+    {
+      "days": "Standard Orders",
+      "time": "5 business day turnaround"
+    },
+    {
+      "days": "Embroidery",
+      "time": "12 business day turnaround"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Kamara Steiner",
+    "notes": "#391 shopping ask, type=shopping, tone=clear-process. Nov 19 2026 ISO professional website builder; modern minimalist professional easy-to-navigate site geared to customized ordering; active Shopify https://kaymoonmarket.myshopify.com/ . Contact Facebook Message. No phone published (scammer-call complaint) \u2014 never use one.",
+    "platform": "Facebook",
+    "postDate": "2026-11-19",
+    "sourcePostUrl": "https://www.facebook.com/kamara.steiner/posts/pfbid096wapHDNiRGDvcN7j7ohPT4DGdZeUejNvr9Va6rg3SxxJFm5c1e9PYYN98Mki9ZZl"
+  },
+  "logo": {
+    "alt": "Kay Moon Market",
+    "src": "generated/kay-moon-market-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "United States",
+    "zoom": 4
+  },
+  "model3d": "sewing-machine",
+  "model3dTrade": "embroidery / sewing \u2014 embroidered sweatshirts and tees",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Shop",
+      "target": "services"
+    },
+    {
+      "label": "Look",
+      "target": "gallery"
+    },
+    {
+      "label": "Custom Order",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Custom Order",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "How custom ordering works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "5 business day standard turnaround",
+      "Embroidery stitched to order in 12 business days",
+      "330 graphic tee designs, most $19\u2013$21",
+      "3-D pieces printed in house"
+    ],
+    "promisesTitle": "Clear from the start",
+    "steps": [
+      {
+        "icon": "shopping-bag",
+        "title": "Pick a Collection",
+        "body": "Embroidery, mascots, sports, mama & wifey, religious, camo or ready to ship \u2014 start where your design lives."
+      },
+      {
+        "icon": "chat",
+        "title": "Customize It",
+        "body": "Choose tee or sweatshirt and tell us the details that make it yours."
+      },
+      {
+        "icon": "clock",
+        "title": "We Make It",
+        "body": "Most orders turn around in 5 business days; embroidery takes 12 business days."
+      }
+    ],
+    "text": "A modern, easy path from design to doorstep \u2014 no digging, no guessing.",
+    "title": [
+      "Simple to Order.",
+      "Easy to Love."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Embroidery",
+      "blurb": "Embroidered sweatshirts stitched to order \u2014 glitter, bows and mascot designs. 12 business day turnaround.",
+      "icon": "sparkles",
+      "image": "generated/kay-moon-market-gen-2.jpg"
+    },
+    {
+      "name": "Graphic Tees",
+      "blurb": "330 designs in the graphic tee collection, most $19.00\u2013$21.00 \u2014 tees and sweatshirts.",
+      "icon": "swatch",
+      "image": "generated/kay-moon-market-gen-1.jpg"
+    },
+    {
+      "name": "Mascots & Sports",
+      "blurb": "Game-day bows, mascot logos and sports designs for the stands.",
+      "icon": "trophy",
+      "image": "generated/kay-moon-market-gen-3.jpg"
+    },
+    {
+      "name": "Mama, Wifey & Religious",
+      "blurb": "Mama & wifey tees, religious designs like Jesus Wept, mental health and everyday tees.",
+      "icon": "heart",
+      "image": "generated/kay-moon-market-gen-1.jpg"
+    },
+    {
+      "name": "Ready To Ship & Seasonal",
+      "blurb": "Ready-to-ship pieces plus Christmas, camo and golf collections.",
+      "icon": "gift",
+      "image": "generated/kay-moon-market-gen-3.jpg"
+    },
+    {
+      "name": "3-D Printing",
+      "blurb": "Printed in house: straw toppers, fidget clickers, keychains and customizable items.",
+      "icon": "cog",
+      "image": "generated/kay-moon-market-gen-4.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Collections",
+    "featuredLabel": "Start a Custom Order \u2192",
+    "text": "Embroidery, 330 graphic tees, ready-to-ship pieces, gift cards and 3-D printed extras \u2014 organized so customized ordering is easy.",
+    "title": "Shop by Collection."
+  },
+  "slug": "kay-moon-market",
+  "social": {
+    "facebook": "https://www.facebook.com/kamara.steiner"
+  },
+  "theme": {
+    "primary": "#8A6D52",
+    "dark": "#3B2E25"
+  },
+  "town": "Online \u2014 United States",
+  "trade": "Embroidery & graphic tees boutique \u2014 customized ordering online",
+  "vibe": "soft-luxe"
+}
