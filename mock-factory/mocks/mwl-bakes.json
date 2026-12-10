@@ -1,0 +1,348 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T08:52-05:00",
+        "stage": "Shopping builder #615 verified lead; research packet saved; no usable logo/photos retrieved (Facebook fetch name/stats only, web search unrelated bakeries)."
+      },
+      {
+        "at": "2026-12-10T08:54-05:00",
+        "stage": "Generated hero desktop+mobile, 4 thematic stills, created-to-fit logo; realism inspected; logo hand-matted, QA composites (factory mono on light due high luma). Canva connector cannot upload local/agent-generated files - standing gap, local PIL finish, not claimed as Canva."
+      }
+    ],
+    "builtFrom": [
+      "Hunt #615 shopping/how-to-buy ask Dec 5 2026 (summarized)",
+      "Business Facebook page and Christmas Menu Dec 7 2026 as verified this run"
+    ],
+    "colors": {
+      "primary": "#7A2230",
+      "dark": "#241612",
+      "source": "No published brand colours retrievable; mock palette cranberry/cream/sage matched to Christmas home bakery, not claimed as published branding"
+    },
+    "fieldGaps": [
+      "phone null - none published; email/Messenger carry contact",
+      "street address none - Cross Junction, Winchester, VA 22603 only",
+      "hours none published - descriptive rows only",
+      "reviews 0/not yet rated - rating null, reviews []",
+      "regular menu/order terms/delivery/pickup none - not invented",
+      "logo step 3 created-to-fit after genuine search found no usable logo",
+      "Canva finish could not run: connector upload only existing public HTTPS, explicitly not local/agent-generated; local PIL finish per standing recipe gap, recorded honestly",
+      "possibly future Chocolate Covered Moonshine Cherries not presented as available"
+    ],
+    "fonts": {
+      "display": "DM Serif Display",
+      "body": "Nunito",
+      "accent": "Fraunces",
+      "identified": "No published branding retrievable",
+      "chosen": "DM Serif Display/Nunito/Fraunces unique factory pairing at build; CORRECT for warm home bakery, READABLE clean Google Fonts, no script page text"
+    },
+    "type": "shopping",
+    "tone": "clear-process"
+  },
+  "about": "MWL Bakes - Megan’s Mixing Bowl is a developing home bakery in Cross Junction, Winchester, VA. Its Christmas menu brings cupcakes, cookies and mini bread loaves together with clear counts and prices, while healthier ingredient substitutions are ongoing.",
+  "address": "Cross Junction, Winchester, VA 22603",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Christmas Menu",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Email or Messenger · Details confirmed directly",
+    "cardTitle": "Ask About a Bake",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you interested in?",
+      "placeholder": "Cupcakes, cookies, or mini loaves"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Questions for Megan?",
+      "placeholder": "Flavor, count, timing…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Question",
+    "text": "This concept form shows how enquiries could work. Today, contact MWL Bakes at mwlbakes@yahoo.com or through Messenger on its Facebook Page; no public hours or order terms are listed yet.",
+    "title": [
+      "Ask About",
+      "a Bake"
+    ]
+  },
+  "businessName": "MWL Bakes - Megan’s Mixing Bowl",
+  "ctaBand": {
+    "bookLabel": "Ask Megan ↓",
+    "callLabel": null,
+    "kicker": "Cupcakes · Cookies · Mini Bread Loaves",
+    "title": [
+      "From Megan’s",
+      "Mixing Bowl."
+    ]
+  },
+  "ctaText": "See the Christmas Menu",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "mwlbakes@yahoo.com",
+  "fonts": {
+    "display": "DM Serif Display",
+    "body": "Nunito",
+    "accent": "Fraunces"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Ask Megan",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Cross Junction · Winchester, VA",
+    "title": "MWL Bakes."
+  },
+  "gallery": {
+    "eyebrow": "MWL BAKES",
+    "images": [
+      {
+        "alt": "Christmas cupcakes and gingerbread cookies",
+        "src": "generated/mwl-bakes-hero.jpg"
+      },
+      {
+        "alt": "Red velvet Christmas cupcakes",
+        "src": "generated/mwl-bakes-hero-mobile.jpg"
+      },
+      {
+        "alt": "Assorted Christmas cupcakes",
+        "src": "generated/mwl-bakes-gen-1.jpg"
+      },
+      {
+        "alt": "Christmas cookies on a cooling rack",
+        "src": "generated/mwl-bakes-gen-2.jpg"
+      },
+      {
+        "alt": "Mini eggnog and pineapple cherry loaves",
+        "src": "generated/mwl-bakes-gen-3.jpg"
+      },
+      {
+        "alt": "Mixing bowl, whisk and baking ingredients",
+        "src": "generated/mwl-bakes-gen-4.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Christmas Cupcakes, Cookies & Mini Loaves in Winchester, VA",
+  "hero": {
+    "background": {
+      "desktop": "generated/mwl-bakes-hero.jpg",
+      "mobile": "generated/mwl-bakes-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Home Bakery · Cross Junction, Winchester, VA",
+    "headline": [
+      "Christmas",
+      "Cupcakes, Cookies",
+      "& *Mini Loaves*"
+    ],
+    "primaryCta": {
+      "label": "See the Menu",
+      "target": "services"
+    },
+    "scrollCue": "See the Christmas Menu",
+    "secondaryCta": {
+      "label": "Ask Megan",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Christmas cupcakes, 6 count",
+        "value": "$12"
+      },
+      {
+        "label": "Christmas cookies, 12 count",
+        "value": "$10"
+      },
+      {
+        "label": "Mini bread loaves",
+        "value": "$8"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Christmas Menu",
+      "time": "Published Dec 7 — ask about current availability"
+    },
+    {
+      "days": "Contact",
+      "time": "mwlbakes@yahoo.com or Messenger via the Facebook Page"
+    },
+    {
+      "days": "Location",
+      "time": "Cross Junction, Winchester, VA 22603"
+    },
+    {
+      "days": "Hours",
+      "time": "No public hours listed yet"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Megan Largent",
+    "notes": "#615 shopping/how-to-buy ask, summarized. Type=shopping, tone=clear-process. Business page identified from pinned profile post.",
+    "platform": "Facebook",
+    "postDate": "2026-12-05",
+    "sourceUrl": "https://www.facebook.com/megan.walther88/posts/pfbid0BHJK2UMvMdhLzhh2Rzb3znYLkREEU3Rz4RDSBt2nusvBBLzoF25JM1cY6C7G5VKMl",
+    "sourcePostUrl": "https://www.facebook.com/megan.walther88/posts/pfbid0BHJK2UMvMdhLzhh2Rzb3znYLkREEU3Rz4RDSBt2nusvBBLzoF25JM1cY6C7G5VKMl"
+  },
+  "logo": {
+    "alt": "MWL Bakes - Megan’s Mixing Bowl",
+    "src": "generated/mwl-bakes-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Cross Junction, Winchester, VA 22603",
+    "zoom": 12
+  },
+  "model3d": "cupcake",
+  "model3dTrade": "bakery/cupcakes",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Menu",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Ask",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Ask Megan",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": null,
+  "process": {
+    "eyebrow": "Megan’s Mixing Bowl",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Cupcakes: 6 count for $12",
+      "Cookies: 12 count for $10",
+      "Mini bread loaves: $8",
+      "Healthier ingredient substitutions ongoing"
+    ],
+    "promisesTitle": "The Christmas Menu at a Glance",
+    "steps": [
+      {
+        "body": "Start with the published Christmas menu — cupcakes, cookies and mini loaves, each with its count and price.",
+        "icon": "cake",
+        "title": "Pick Your Bakes"
+      },
+      {
+        "body": "Email mwlbakes@yahoo.com or message the Facebook Page to ask about current availability and details.",
+        "icon": "chat",
+        "title": "Ask Megan"
+      },
+      {
+        "body": "No public hours or order terms are listed yet, so the details are confirmed directly with Megan.",
+        "icon": "calendar",
+        "title": "Confirm the Details"
+      },
+      {
+        "body": "A developing home bakery in Cross Junction, with healthier ingredient substitutions ongoing.",
+        "icon": "home",
+        "title": "From the Mixing Bowl"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Christmas Cupcakes — 6 for $12",
+      "blurb": "Rudolph Red Velvet, Gingerbread Man, Maple with Maple Butter Frosting, Chocolate Grinch Tree, Holiday Sugar Cookie, and White with Colored Lights.",
+      "icon": "cake",
+      "image": "generated/mwl-bakes-gen-1.jpg"
+    },
+    {
+      "name": "Christmas Cookies — 12 for $10",
+      "blurb": "Sugar, Chocolate Sugar, Red Velvet Thumbprint, Holiday Haystacks, Cinnamon Roll, Christmas Chocolate Chip, Hot Cocoa, Christmas Pinwheel and PB Blossoms.",
+      "icon": "gift",
+      "image": "generated/mwl-bakes-gen-2.jpg"
+    },
+    {
+      "name": "Mini Bread Loaves — $8",
+      "blurb": "Eggnog or Pineapple Cherry, from the published Christmas menu.",
+      "icon": "heart",
+      "image": "generated/mwl-bakes-gen-3.jpg"
+    },
+    {
+      "name": "Red Velvet & Maple",
+      "blurb": "Holiday cupcake flavors with the menu’s red velvet and maple butter frosting in the lead.",
+      "icon": "sparkles",
+      "image": "generated/mwl-bakes-hero-mobile.jpg"
+    },
+    {
+      "name": "The Cookie Tin",
+      "blurb": "A dozen-count Christmas cookie menu, from thumbprints and pinwheels to PB Blossoms.",
+      "icon": "star",
+      "image": "generated/mwl-bakes-hero.jpg"
+    },
+    {
+      "name": "Healthier Substitutions",
+      "blurb": "Healthier ingredient substitutions are ongoing — ask Megan what is available in a bake you have in mind.",
+      "icon": "chat",
+      "image": "generated/mwl-bakes-gen-4.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Christmas Menu",
+    "featuredLabel": "Ask About This →",
+    "text": "The published Christmas menu, with real counts and prices: cupcakes 6 for $12, cookies 12 for $10, mini bread loaves $8.",
+    "title": "Baked for Christmas."
+  },
+  "slug": "mwl-bakes",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61597165203930",
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#7A2230",
+    "dark": "#241612"
+  },
+  "town": "Winchester, VA",
+  "trade": "Home bakery",
+  "vibe": "warm"
+}
