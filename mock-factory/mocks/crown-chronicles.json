@@ -19,7 +19,7 @@
     "fieldGaps": [
       "phone: none — null. Email created2bgreat8@gmail.com only.",
       "hours: none published — null. Reviews/rating null.",
-      "location: hometown Los Angeles, California only; current city unpublished — address null, no current location claimed, map United States z4 (Kay Moon online-only handling, no Get Directions).",
+      "location: hometown only on record; current city unpublished — descriptive address \"Online only — creative digital media platform\" (OFF-DUTY precedent), no locality claimed, map United States z4 renders; template has no flag to suppress its Get directions link when address is truthy, caveat recorded in verify.md.",
       "prices: none shown; no buy/download/free claims, formats/page counts/download terms unverified. Gumroad media-kit link 404 — omitted. No song titles.",
       "Crowned Kings Journal: page-text name used; image says Crowned Lifestyle 90-day journal — inconsistency flagged, no 90-day claim on mock.",
       "Digital Money Challenge Journal dollar amounts are goals not price — amounts omitted.",
@@ -39,7 +39,7 @@
     }
   },
   "about": "Crown Chronicles is a creative digital-media platform founded by Cree: original music, writing, visual media, fictional characters, short-form series, motivational content, journals and planners for personal growth and self-discovery.",
-  "address": null,
+  "address": "Online only — creative digital media platform",
   "announcement": {
     "hours": "Create. Entertain. Empower.",
     "mobilePill": "Explore",
