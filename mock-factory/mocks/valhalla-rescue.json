@@ -39,7 +39,7 @@
   ],
   "fonts": {
    "identified": "No published font branding captured in text fetch.",
-   "chosen": "display Fraunces / body Nunito / accent DM Serif Display — warm editorial serif + friendly rounded sans, highly legible, fits a heritage animal rescue; distinct from the other redesign-set mocks in this run (Montserrat/Open Sans for CBD Store). Both checks: CORRECT (deliberate rescue-heritage match, recorded) + READABLE."
+   "chosen": "display Fredoka / body DM Sans / accent DM Serif Display — warm rounded display + clean sans, highly legible, fits a heritage animal rescue; distinct from every other redesign-set mock. Both checks: CORRECT (deliberate rescue match, recorded) + READABLE."
   }
  },
  "about": "Valhalla Canine Rescue is a medically based rescue in Winlock, Washington, formed over 25 years ago by Patti Angeliz and her family. From 'the ranch' and a network of foster homes, medical experts and experienced volunteers help rescued dogs heal, learn and find forever homes matched to their needs — and assist all animals in times of need.",
@@ -93,8 +93,8 @@
  },
  "email": "valhallarescue@gmail.com",
  "fonts": {
-  "display": "Fraunces",
-  "body": "Nunito",
+  "display": "Fredoka",
+  "body": "DM Sans",
   "accent": "DM Serif Display"
  },
  "footer": {
