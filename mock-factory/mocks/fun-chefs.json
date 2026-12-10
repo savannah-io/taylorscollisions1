@@ -1,0 +1,338 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T02:52-05:00",
+    "stage": "build start (Lead #534 — has-website direct ask, REDESIGN mock; main builder Run 79 re-vetted #534 BUILDABLE-redesign, identity independently re-verified this run)"
+   },
+   {
+    "at": "2026-12-10T02:55-05:00",
+    "stage": "research (funchefs.com homepage/programs/events/mentors fetched first-hand + SBA/SAM profile + FL LLC filing; packet at hidden_files/mock-assets/fun-chefs/research-packet.md)"
+   },
+   {
+    "at": "2026-12-10T03:00-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS — backs/side views only, no faces in focus, natural hands, no text; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #534: has-website direct ask — Stacey Stolman, Facebook, posted 2026-12-09, Maine Women in Business group, looking to hire a WordPress person for a website refresh; proof https://www.facebook.com/groups/1039975781150103/?multi_permalinks=1633127545168254&hoisted_section_header_type=recently_seen , contact route Facebook DM. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Identity verified this run from 3 sources: funchefs.com ('Fun Chefs is founded by Stacey Stolman'); SBA/SAM profile FUN CHEFS LLC (contact STACEY STOLMAN, 561-676-8716, 184 Cottage Rd, South Portland, ME 04106, DBA The Kitchen Witch, est. 2005); Florida LLC filing (manager Stacey Stolman, mailing address 184 Cottage Rd, South Portland, ME 04106).",
+   "Verified facts (their own live site, fetched Dec 10, 2026): hands-on interactive mobile cooking school for kids of all ages; lessons in culinary arts, nutrition, sanitation, math and geography; travels to schools, community centers, private homes and client venues, fully equipped. Programs page lists 8 programs: Homeschoolers, Parties for Kids and Adults, After School Enrichment, Team Building, Camps (Seasonal), Community Center Programs, Scouts, Children and Adults with Disabilities (15 years). Mentorship Training program. Email support@funchefs.com (site mailto). Phone/address come from the SBA/SAM business profile only — not published on their site.",
+   "Current-site notes: text-heavy homepage with 2 small images, no phone/address on site, programs buried a page deep, no clear book-a-class path above the fold, leftover placeholder copy on the Enrollment page. Redesign direction: programs as plain cards first, founder story as bespoke section, contact/map prominent, one clear inquiry path."
+  ],
+  "colors": {
+   "dark": "#2E1A12",
+   "primary": "#A93226",
+   "source": "CHOSEN palette (deep tomato / warm brown, matching generated hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "hours: none published on their site — hours rows say classes by booking, never invented.",
+   "prices: none published — none used, never invented.",
+   "reviews: none published — rating/reviewCount null, reviews empty.",
+   "socials: no FB/IG links published on their site — social nulls.",
+   "phone/address: from SBA/SAM business profile (public filing), not from their own site — verify with the business before any send.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text; their real class photos belong here before any send.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920x1080 — subject (kids cooking at counter, right half) ~50% width x ~100% height, large and unmistakable, clean left wall half; mobile right-crop 1080w — subject ~85% width."
+  ],
+  "fonts": {
+   "identified": "No published font branding captured in text fetch.",
+   "chosen": "display Bricolage Grotesque / body Figtree / accent DM Serif Display — energetic grotesque + clean rounded sans, highly legible, fits a kids' cooking school; distinct from every other redesign-set mock (Barlow Condensed, Bebas Neue, Fraunces/Nunito, Bodoni Moda, Cormorant Garamond, Righteous/Poppins, Playfair Display/Manrope). Both checks: CORRECT (deliberate playful-food match, recorded) + READABLE."
+  }
+ },
+ "about": "Fun Chefs is a hands-on, interactive mobile cooking school for kids of all ages, based in South Portland, Maine. Students learn essential cooking techniques along with lessons in nutrition, culinary math and geography — and because Fun Chefs is mobile, the class travels to schools, community centers, private homes and venues across the area, fully equipped and stocked.",
+ "address": "184 Cottage Rd, South Portland, ME 04106",
+ "announcement": {
+  "hours": "Classes by Booking · (561) 676-8716",
+  "mobilePill": "South Portland, ME",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "South Portland, ME · We come to you",
+  "cardTitle": "Book a Class",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Which program?",
+   "placeholder": "After school, party, camp, scouts…"
+  },
+  "eyebrow": "Book a Class",
+  "footnote": "Prefer email? Write to support@funchefs.com.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Ages, group size, your venue…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell Fun Chefs about your group and where you'd like the class. Fun Chefs travels to you — school, community center, private home or your venue — fully equipped and stocked.",
+  "title": [
+   "Book a",
+   "Class"
+  ]
+ },
+ "businessName": "Fun Chefs",
+ "ctaBand": {
+  "bookLabel": "Book a Class ↓",
+  "callLabel": "Call Fun Chefs",
+  "kicker": "Mobile Cooking School · South Portland, ME",
+  "title": [
+   "We Bring the Kitchen",
+   "*to You.*"
+  ]
+ },
+ "ctaText": "Book a Class",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "support@funchefs.com",
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "Figtree",
+  "accent": "DM Serif Display"
+ },
+ "footer": {
+  "about": "A hands-on mobile cooking school for kids of all ages — classes at your school, center, home or venue.",
+  "button": {
+   "label": "Book a Class",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Cook · Learn · Taste",
+  "title": "Cooking is a life skill. Start early."
+ },
+ "gallery": {
+  "eyebrow": "Fun Chefs — In the Kitchen",
+  "images": [
+   {
+    "alt": "Children mixing bowls of vegetables and rolling dough at a wooden counter by bright windows",
+    "src": "generated/fun-chefs-hero.jpg"
+   },
+   {
+    "alt": "Children in party hats decorating cupcakes with frosting and sprinkles",
+    "src": "generated/fun-chefs-gen-1.jpg"
+   },
+   {
+    "alt": "After-school students chopping vegetables and stirring a pot with their instructor",
+    "src": "generated/fun-chefs-gen-2.jpg"
+   },
+   {
+    "alt": "Instructor carrying crates of fresh vegetables and bowls into a community hall",
+    "src": "generated/fun-chefs-gen-3.jpg"
+   }
+  ],
+  "text": "Classrooms, parties and camps — wherever the students are. Concept imagery shown — Fun Chefs' real class photos belong here."
+ },
+ "guarantee": null,
+ "headline": "Mobile Cooking Classes for Kids in South Portland, Maine.",
+ "hero": {
+  "background": {
+   "desktop": "generated/fun-chefs-hero.jpg",
+   "mobile": "generated/fun-chefs-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "South Portland, Maine · Mobile Cooking School · Est. 2005",
+  "headline": [
+   "Kids Cook.",
+   "*For Real.*"
+  ],
+  "primaryCta": {
+   "label": "Book a Class",
+   "target": "schedule"
+  },
+  "scrollCue": "Programs",
+  "secondaryCta": {
+   "label": "See Programs",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Programs",
+    "value": "8 Programs"
+   },
+   {
+    "label": "Experience",
+    "value": "25+ Years"
+   },
+   {
+    "label": "We travel",
+    "value": "Mobile"
+   }
+  ],
+  "subheadline": "Fun Chefs is a hands-on, interactive mobile cooking school for kids of all ages. Students learn real cooking techniques plus nutrition, sanitation, culinary math and geography — at your school, center, home or venue.",
+  "tagline": "Cook · Learn · Taste"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Tuesday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Wednesday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Thursday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Friday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Saturday",
+   "time": "Classes by booking"
+  },
+  {
+   "days": "Sunday",
+   "time": "Classes by booking"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Stacey Stolman",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-12-09",
+  "sourcePostUrl": "https://www.facebook.com/groups/1039975781150103/?multi_permalinks=1633127545168254&hoisted_section_header_type=recently_seen",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "184 Cottage Rd, South Portland, ME 04106",
+  "zoom": 14
+ },
+ "model3d": "chef-hat",
+ "model3dTrade": "cooking school, kids culinary classes",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Programs",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About Stacey",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book a Class",
+  "target": "schedule"
+ },
+ "phone": "(561) 676-8716",
+ "process": {
+  "eyebrow": "About Stacey",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Founder-led classes",
+   "Fully equipped — we bring everything",
+   "Schools, centers, homes and venues"
+  ],
+  "steps": [
+   {
+    "text": "Fun Chefs was founded by Stacey Stolman, an accomplished culinary educator, cookbook developer and food stylist with over 25 years of experience. She graduated from the Culinary Institute of America in Hyde Park, NY, and from Boston University.",
+    "title": "Founded by a culinary educator"
+   },
+   {
+    "text": "Her food styling and recipe development clients have included Kraft, Campbell's Soup Company and Marriott, and her work has been published in many cookbooks and magazines — experience she now brings to students who are career-seeking chefs as well as students who just love to cook.",
+    "title": "A working food stylist's craft"
+   },
+   {
+    "text": "What makes Fun Chefs different is that it is a mobile cooking program: it travels to its students — a school, a community center, a private home or a venue of the client's choosing — fully equipped and stocked with all the provisions for a fun, delicious and inspiring class. Fun Chefs also runs a Mentorship Training program for people who want to start their own cooking school.",
+    "title": "The kitchen comes to you"
+   }
+  ],
+  "text": "Fun Chefs, LLC is an exciting and interactive cooking school for kids of all ages, based in South Portland, Maine and established in 2005."
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "After School Enrichment",
+   "blurb": "Fun Chefs travels to schools and aftercare sites for hour-long cooking classes — single or multiple sessions, early-release and vacation-day programming, and large groups welcome.",
+   "icon": "user-group",
+   "image": "generated/fun-chefs-gen-2.jpg"
+  },
+  {
+   "name": "Parties for Kids and Adults",
+   "blurb": "Customized party packages that bring everything except the kitchen sink — a delicious, memorable cooking party for birthdays or any celebration.",
+   "icon": "cake",
+   "image": "generated/fun-chefs-gen-1.jpg"
+  },
+  {
+   "name": "Homeschoolers",
+   "blurb": "Cooking classes customized for homeschoolers — programming and venue tailored to your group, most classes an hour long, as a single class or an ongoing series.",
+   "icon": "home",
+   "image": "generated/fun-chefs-hero.jpg"
+  },
+  {
+   "name": "Camps (Seasonal)",
+   "blurb": "Half-day cooking camps full of fun — a classic cooking camp and a “Chopped Jr.” style camp among the seasonal themes.",
+   "icon": "sun",
+   "image": "generated/fun-chefs-gen-3.jpg"
+  },
+  {
+   "name": "Children and Adults with Disabilities",
+   "blurb": "Fun Chefs has worked with students who have developmental and/or physical disabilities for the past 15 years, with a curriculum that accommodates a variety of needs.",
+   "icon": "heart"
+  },
+  {
+   "name": "Community Center Programs",
+   "blurb": "Cooking classes for community centers and libraries — ongoing culinary classes or special-occasion workshops like Halloween and Holiday Gingerbread Workshops.",
+   "icon": "building"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "Programs",
+  "title": [
+   "Eight Ways",
+   "*to Cook With Us.*"
+  ],
+  "text": "Every program is hands-on and travels to you — lessons in the culinary arts, nutrition, sanitation, math and geography in every class. Fun Chefs also runs scout badge classes, team-building cooking and a mentorship program for future cooking-school owners."
+ },
+ "slug": "fun-chefs",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#2E1A12",
+  "primary": "#A93226"
+ },
+ "town": "South Portland, ME",
+ "trade": "Mobile cooking school for kids",
+ "vibe": "warm"
+}
