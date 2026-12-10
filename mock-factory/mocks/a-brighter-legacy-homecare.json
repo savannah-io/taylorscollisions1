@@ -1,0 +1,343 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T13:54-05:00",
+        "stage": "Research verified (Chrome 1:51-1:54 PM + site re-verified); assets generated; JSON rich schema."
+      }
+    ],
+    "builtFrom": [
+      "Facebook proof post Sep 28 2026",
+      "Profile Links abrighterlegacyhomecare.com",
+      "https://www.abrighterlegacyhomecare.com/ re-verified Dec 10 2026"
+    ],
+    "colors": {
+      "primary": "#A67C2E",
+      "dark": "#33241A",
+      "source": "Cream/dark brown/gold, gold AL monogram — her own site."
+    },
+    "fieldGaps": [
+      "rating/reviews: none verified — null/hidden.",
+      "prices: none published (free assessment) — none shown.",
+      "logo: real file not exposed in text fetch (only hero/founder photos listed), search found no standalone artwork — step 2 recreation of gold AL monogram + sun rays; QA in verify.md.",
+      "Canva finish: connector cannot upload local files per prior precedent — local PIL finish, Canva did NOT run, not claimed.",
+      "images: generated hyper-real, no faces in focus; founder personal photo not used.",
+      "model3d: no homecare-specific model; stethoscope health best match (house flagged real-estate by checker).",
+      "IG handle: none verified."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "DM Serif Display",
+        "body": "Manrope",
+        "accent": "DM Serif Display"
+      },
+      "identified": "Serif wordmark, premium cream/brown/gold home care.",
+      "why": "CORRECT: DM Serif Display matches classic serif wordmark; READABLE: Manrope clean body. Distinct from Cormorant/Figtree shopping builds."
+    }
+  },
+  "about": "A Brighter Legacy Homecare LLC provides personalized, compassionate in-home care across Massachusetts, founded by Jaliyah Spencer, who brings six years of experience as a CNA. Compassion today. A brighter tomorrow.",
+  "address": "265 Franklin Street, Suite 1702, Boston, MA 02110",
+  "announcement": {
+    "hours": "Mon–Fri 9am–5pm · Sat 9am–2pm",
+    "mobilePill": "Free Assessment",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Free and no-obligation",
+    "cardTitle": "Request Care",
+    "closedDays": [
+      0
+    ],
+    "closedNote": "Office closed Sundays",
+    "extraField": {
+      "label": "What kind of care?",
+      "placeholder": "Companionship, dementia care…"
+    },
+    "eyebrow": "Free Assessment",
+    "footnote": null,
+    "notesField": {
+      "label": "Tell us about your loved one",
+      "placeholder": "Needs, routines, town…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Free Assessment",
+    "text": "Call (888) 370-0611, email hello@abrighterlegacyhomecare.com, or start here. Office hours Mon–Fri 9am–5pm, Sat 9am–2pm.",
+    "title": [
+      "Start With",
+      "A Conversation"
+    ]
+  },
+  "businessName": "A Brighter Legacy",
+  "ctaBand": {
+    "bookLabel": "Request a Free Assessment ↓",
+    "callLabel": null,
+    "kicker": "Companionship · Personal Care · Dementia Care · Veterans Care",
+    "title": [
+      "You Don't Have",
+      "To Do This Alone."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "hello@abrighterlegacyhomecare.com",
+  "fonts": {
+    "display": "DM Serif Display",
+    "body": "Manrope",
+    "accent": "DM Serif Display"
+  },
+  "footer": {
+    "about": "Personalized in-home care across Boston and surrounding Massachusetts communities. Compassion today. A brighter tomorrow.",
+    "button": {
+      "label": "Free Assessment",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "In-home care in Massachusetts",
+    "title": "A brighter tomorrow."
+  },
+  "gallery": {
+    "eyebrow": "A Brighter Legacy",
+    "images": [
+      {
+        "src": "generated/a-brighter-legacy-homecare-hero.jpg",
+        "alt": "A caregiver gently holding an older person’s hands at home"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-gen-1.jpg",
+        "alt": "Tea, a book and reading glasses beside a sofa"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-gen-3.jpg",
+        "alt": "A blank care-plan notebook, glasses and tea"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-gen-2.jpg",
+        "alt": "A tidy, sunlit home with fresh flowers"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-gen-4.jpg",
+        "alt": "A calm armchair by a bright window"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-hero-mobile.jpg",
+        "alt": "Warm hands and a cream blanket"
+      },
+      {
+        "src": "generated/a-brighter-legacy-homecare-gen-1.jpg",
+        "alt": "Companionship over tea"
+      }
+    ],
+    "text": "Safe, comfortable and dignified — care centered on the individual and their family’s peace of mind.",
+    "title": "Home, With Support."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/a-brighter-legacy-homecare-hero.jpg",
+      "mobile": "generated/a-brighter-legacy-homecare-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Boston, Massachusetts · In-Home Care",
+    "headline": [
+      "Care That Feels",
+      "Like",
+      "*Home*"
+    ],
+    "primaryCta": {
+      "label": "Request a Free Assessment",
+      "target": "schedule"
+    },
+    "scrollCue": "See the Care",
+    "secondaryCta": {
+      "label": "Our Care Services",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Kinds of in-home care",
+        "value": "8"
+      },
+      {
+        "label": "Years CNA experience",
+        "value": "6"
+      },
+      {
+        "label": "Communities named + surrounding MA",
+        "value": "9+"
+      }
+    ],
+    "subheadline": "**Personalized, compassionate in-home care** that helps your loved ones live safely, comfortably and with dignity — right at home, across Boston and surrounding Massachusetts communities.",
+    "tagline": "Compassion Today · A Brighter Tomorrow"
+  },
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:00 AM – 5:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:00 AM – 2:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed",
+      "closed": true
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Jaliyah Spencer",
+    "notes": "#251 shopping ask, type=shopping, tone=clear-process. Sep 28 2026 affordable/quick-turnaround website ask naming no business; profile Links publish abrighterlegacyhomecare.com, site names her founder/owner. Complete live site — has-website buildable per Dec 9 gate.",
+    "platform": "Facebook",
+    "postDate": "2026-09-28",
+    "sourcePostUrl": "https://facebook.com/100000167711140/posts/pfbid027U9EA2SvuGaLFQJimPLGyYMxScRiRp3ihGCKKnvBEdvogXVcXFNpsKMRhHCCL64Rl/"
+  },
+  "logo": {
+    "alt": "A Brighter Legacy",
+    "src": "generated/a-brighter-legacy-homecare-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "265 Franklin Street, Suite 1702, Boston, MA 02110",
+    "zoom": 14
+  },
+  "model3d": "stethoscope",
+  "model3dTrade": "health / in-home care — CNA-founded home care",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Care",
+      "target": "services"
+    },
+    {
+      "label": "Look",
+      "target": "gallery"
+    }
+  ],
+  "navCta": {
+    "label": "Free Assessment",
+    "target": "schedule"
+  },
+  "phone": "(888) 370-0611",
+  "press": [],
+  "process": {
+    "eyebrow": "How to start care",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Free, no-obligation assessment",
+      "Private pay, long-term care insurance, VA benefits and MassHealth",
+      "Boston, Worcester, Springfield, Cambridge, Lowell, Brockton, Quincy, Lynn, Braintree and surrounding MA",
+      "Founded by Jaliyah Spencer — six years as a CNA"
+    ],
+    "promisesTitle": "Clear from the start",
+    "steps": [
+      {
+        "icon": "phone",
+        "title": "Request Care",
+        "body": "Call (888) 370-0611 or fill out the short form to set up a free, no-obligation assessment. We talk through needs, routines and preferences."
+      },
+      {
+        "icon": "clipboard-check",
+        "title": "Create a Care Plan",
+        "body": "Together we build a plan that fits your goals, schedule and budget — no set prices, because every care plan is different."
+      },
+      {
+        "icon": "heart",
+        "title": "Meet Your Caregiver & Begin",
+        "body": "We match you with a trusted, experienced caregiver, and your loved one receives compassionate, professional care at home."
+      }
+    ],
+    "text": "Jaliyah Spencer founded A Brighter Legacy after six years as a CNA, to center care on the individual, their independence and their family’s peace of mind.",
+    "title": [
+      "Simple Steps",
+      "To Get Started."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Companionship & Respite Care",
+      "blurb": "Company, conversation and a trusted presence at home — and dependable respite so family caregivers can rest.",
+      "icon": "heart",
+      "image": "generated/a-brighter-legacy-homecare-gen-1.jpg"
+    },
+    {
+      "name": "Personal Care",
+      "blurb": "Thoughtful day-to-day support centered on the individual, their independence and their dignity.",
+      "icon": "shield-check",
+      "image": "generated/a-brighter-legacy-homecare-hero-mobile.jpg"
+    },
+    {
+      "name": "Homemaker Services",
+      "blurb": "Help keeping home comfortable and routines steady, tailored to the person we are caring for.",
+      "icon": "home",
+      "image": "generated/a-brighter-legacy-homecare-gen-2.jpg"
+    },
+    {
+      "name": "Dementia Care",
+      "blurb": "Patient, compassionate in-home care tailored to your loved one’s needs, routines and preferences.",
+      "icon": "sun",
+      "image": "generated/a-brighter-legacy-homecare-gen-4.jpg"
+    },
+    {
+      "name": "Stroke Recovery & Parkinson's Care",
+      "blurb": "In-home support for stroke recovery and Parkinson’s care, built around goals, schedule and budget.",
+      "icon": "clipboard-check",
+      "image": "generated/a-brighter-legacy-homecare-gen-3.jpg"
+    },
+    {
+      "name": "Veterans Care",
+      "blurb": "Care for veterans at home. Payment options include VA benefits, private pay, long-term care insurance and MassHealth.",
+      "icon": "star",
+      "image": "generated/a-brighter-legacy-homecare-gen-4.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Home Care Services",
+    "featuredLabel": "Request a Free Assessment →",
+    "text": "Eight kinds of in-home care, each tailored to the person: companionship, respite care, homemaker services, personal care, dementia care, stroke recovery support, Parkinson’s care and veterans care.",
+    "title": "Care, Tailored to Them."
+  },
+  "slug": "a-brighter-legacy-homecare",
+  "social": {},
+  "theme": {
+    "primary": "#A67C2E",
+    "dark": "#33241A"
+  },
+  "town": "Boston, MA",
+  "trade": "In-home care",
+  "vibe": "warm"
+}
