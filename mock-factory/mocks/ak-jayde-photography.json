@@ -1,0 +1,339 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T03:55-05:00",
+    "stage": "build start (Lead #563 — has-website direct ask, REDESIGN mock; hunt Run 277 filed it, identity + facts verified this run from akjayde.com)"
+   },
+   {
+    "at": "2026-12-10T04:00-05:00",
+    "stage": "research (akjayde.com homepage/about/gallery/policies fetched first-hand + site social links + font CSS links; packet at hidden_files/mock-assets/ak-jayde-photography/research-packet.md)"
+   },
+   {
+    "at": "2026-12-10T04:05-05:00",
+    "stage": "assets (hero + 3 stills generated hyper-real, realism-inspected PASS — all backs/side views, no faces in focus, natural hands, no text/logos; PIL prep hero 1920w + mobile right-crop, stills 1400w q84; Canva finish not run — in fieldGaps)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #563: has-website direct ask — Alexzandria Jayde Ak, Facebook, posted 2026-11-28, tech pro for her photography site www.akjayde.com (Zenfolio/GoDaddy) — domain move, spruce-up, new pages; pay or trade; proof https://www.facebook.com/permalink.php?story_fbid=pfbid0h3amaopMFfKSSv9SC9J7t76XSvvd4qYyaX5AshrvhjCgAs4uPFfQQj6vfm3VU2YRl&id=61567046030367 , contact routes Facebook DM + her site's socials. This is a REDESIGN mock under the Dec 9, 2026 gate lift — a redesign concept, not a finished version of their ask.",
+   "Identity verified this run: the ask names www.akjayde.com; the site's About page is first-person 'Hi, I'm Alexzandria' (AK Jayde | Destin, FL Photographer); her Snapchat profile description also lists Akjayde.com + IG Akjaydephotography + FB Ak Jayde Photography.",
+   "Verified facts (their own live site, fetched Dec 10, 2026): AK Jayde Photography, Destin, FL — Emerald Coast; owner Alexzandria, born and raised in Destin; style natural, emotional, colorful and connection-focused; known for cotton candy skies and golden-hour light; every photograph individually edited — no presets, no batch processing; gallery categories Family, Couples, Maternity, Engagement, Weddings, Seniors, Groups, Newborns; dedicated Wedding & Engagement page; Sessions & Pricing page exists (prices not extractable from the JS template — none used). Socials from their own site links: Instagram @akjaydephotography, Facebook AkJaydePhotography, TikTok @akjaydephotography. Site fonts from their CSS links: Playfair Display, Lato, Nunito Sans, Arima Madurai.",
+   "Current-site notes: JS-heavy Zenfolio template — page text barely renders without scripts, leftover editor artifacts ('Change Block Layout / LAYOUT C') appear in rendered text, sessions & pricing content does not surface in plain fetch, no phone or email published anywhere, contact is form-only. Redesign direction: sessions as plain gallery-led cards first, her story as bespoke section, socials + one inquiry path prominent, real Destin map."
+  ],
+  "colors": {
+   "dark": "#20313A",
+   "primary": "#A15E2B",
+   "source": "CHOSEN palette (deep slate-teal / sunset bronze, matching generated golden-hour hero) — their site palette not sampled in text fetch; recorded as chosen, not theirs. Verify before send."
+  },
+  "fieldGaps": [
+   "logo: no clean standalone logo file pulled this run — logo null, nav is name text in matched font. Pull real logo before any send.",
+   "brand colours: chosen palette, not sampled — verify before send.",
+   "phone: none published anywhere on their site — phone null, never invented.",
+   "email: none published anywhere on their site — email null, never invented.",
+   "address: no street address published — address null; map is Destin, FL locality only.",
+   "hours: none published — hours rows say sessions by booking, never invented.",
+   "prices: Sessions & Pricing page exists but prices were not extractable from the JS template — none used, never invented.",
+   "reviews: none published — rating/reviewCount null, reviews empty.",
+   "images: 4 unique (hero + 3 stills), 11 instances — all generated concept imagery, disclosed in gallery text; her real portfolio photos belong here before any send.",
+   "Canva finish: not run — PIL prep only; do not claim both-steps completed.",
+   "Hero render-size: desktop 1920w — subjects (photographer right ~20% W, family centre) large and unmistakable, clean sky/sea left third; mobile right-crop 1080w — photographer ~55% W x ~95% H."
+  ],
+  "fonts": {
+   "identified": "Her own site loads Playfair Display, Lato, Nunito Sans and Arima Madurai (site CSS links, fetched this run).",
+   "chosen": "display Playfair Display / body Lato / accent Instrument Serif — her site's own display + body faces, so the redesign reads as her brand; distinct pairing from every other redesign-set mock. Both checks: CORRECT (matched to her published branding) + READABLE."
+  }
+ },
+ "about": "AK Jayde Photography is Alexzandria's photography studio in Destin, Florida, on the Emerald Coast. Born and raised right here in Destin, she photographs families, couples, weddings, maternity, newborns and seniors in golden light — natural, emotional, colorful and connection-focused — and hand-edits every single image herself, with no presets and no batch processing.",
+ "address": null,
+ "announcement": {
+  "hours": "Sessions by Booking · Destin, FL",
+  "mobilePill": "Destin, FL",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Destin, FL · Emerald Coast",
+  "cardTitle": "Book a Session",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Which session?",
+   "placeholder": "Family, wedding, maternity, newborn…"
+  },
+  "eyebrow": "Book a Session",
+  "footnote": "Prefer socials? Find AK Jayde on Instagram @akjaydephotography.",
+  "notesField": {
+   "label": "Anything we should know?",
+   "placeholder": "Your date, your people, your spot on the coast…"
+  },
+  "slots": null,
+  "submitLabel": "Send Enquiry",
+  "text": "Tell AK Jayde about the moment you want to freeze — a wedding, a baby, your family, a graduation — and the chapter you are in. Sessions take place at hand-selected Emerald Coast locations unless otherwise discussed.",
+  "title": [
+   "Book a",
+   "Session"
+  ]
+ },
+ "businessName": "AK Jayde Photography",
+ "ctaBand": {
+  "bookLabel": "Book a Session ↓",
+  "callLabel": "See the Gallery",
+  "kicker": "Destin, Florida · Emerald Coast Photographer",
+  "title": [
+   "Let's Create",
+   "*Something Beautiful.*"
+  ]
+ },
+ "ctaText": "Book a Session",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Lato",
+  "accent": "Instrument Serif"
+ },
+ "footer": {
+  "about": "Destin, Florida photographer for families, weddings, maternity, newborns and seniors — every image hand-edited, one at a time.",
+  "button": {
+   "label": "Book a Session",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Golden Hour · Cotton Candy Skies",
+  "title": "Freeze this chapter before it changes."
+ },
+ "gallery": {
+  "eyebrow": "AK Jayde — The Gallery",
+  "images": [
+   {
+    "alt": "Photographer shooting a family walking the white-sand shoreline into a cotton-candy sunset",
+    "src": "generated/ak-jayde-photography-hero.jpg"
+   },
+   {
+    "alt": "Wedding couple from behind on white sand, the bride's veil blowing toward a pink sunset sea",
+    "src": "generated/ak-jayde-photography-gen-1.jpg"
+   },
+   {
+    "alt": "Maternity session in the dunes, a flowing cream dress moving in the sea breeze at golden hour",
+    "src": "generated/ak-jayde-photography-gen-2.jpg"
+   },
+   {
+    "alt": "Newborn sleeping in a woven basket wrapped in a cream knit blanket, tiny feet showing by a bright window",
+    "src": "generated/ak-jayde-photography-gen-3.jpg"
+   }
+  ],
+  "text": "Family, couples, maternity, engagement, weddings, seniors, groups and newborns — shot on the Emerald Coast. Concept imagery shown — AK Jayde's real portfolio belongs here."
+ },
+ "guarantee": null,
+ "headline": "Destin Photographer for Families, Weddings & Golden Hour.",
+ "hero": {
+  "background": {
+   "desktop": "generated/ak-jayde-photography-hero.jpg",
+   "mobile": "generated/ak-jayde-photography-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Destin, Florida · Emerald Coast · AK Jayde Photography",
+  "headline": [
+   "Golden Hour,",
+   "*Hand-Finished.*"
+  ],
+  "primaryCta": {
+   "label": "Book a Session",
+   "target": "schedule"
+  },
+  "scrollCue": "Sessions",
+  "secondaryCta": {
+   "label": "See Sessions",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Session galleries",
+    "value": "8 Session Types"
+   },
+   {
+    "label": "Signature light",
+    "value": "Golden Hour"
+   },
+   {
+    "label": "Every image",
+    "value": "Hand-Edited"
+   }
+  ],
+  "subheadline": "AK Jayde Photography is Alexzandria — a Destin-born photographer known for cotton candy skies, golden light, movement and genuine laughter. Weddings, families, maternity, newborns and seniors, captured in a way that still feels like you.",
+  "tagline": "Natural · Emotional · Colorful"
+ },
+ "hours": [
+  {
+   "days": "Monday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Tuesday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Wednesday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Thursday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Friday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Saturday",
+   "time": "Sessions by booking"
+  },
+  {
+   "days": "Sunday",
+   "time": "Sessions by booking"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "Direct ask — has-website tier (redesign)",
+  "askerHandle": null,
+  "askerName": "Alexzandria Jayde Ak",
+  "contactMethod": "Facebook DM",
+  "platform": "Facebook",
+  "postDate": "2026-11-28",
+  "sourcePostUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0h3amaopMFfKSSv9SC9J7t76XSvvd4qYyaX5AshrvhjCgAs4uPFfQQj6vfm3VU2YRl&id=61567046030367",
+  "tier": "Has-website (redesign, Dec 9 gate lift)"
+ },
+ "logo": null,
+ "map": {
+  "query": "Destin, FL",
+  "zoom": 12
+ },
+ "model3d": "camera",
+ "model3dTrade": "photography, portrait and wedding photographer",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Sessions",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "About Alexzandria",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Book a Session",
+  "target": "schedule"
+ },
+ "phone": null,
+ "process": {
+  "eyebrow": "About Alexzandria",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Destin born and raised",
+   "Every image edited individually — no presets",
+   "Relaxed, real sessions — never stiff or overly posed"
+  ],
+  "steps": [
+   {
+    "text": "Art has always been part of who Alexzandria is, but photography is the thing that clicked — by high school she had figured it out and never put the camera down. The other half of her soul is this beach: born and raised right here in Destin, she knows the Emerald Coast's white quartz sand and cotton candy skies the way only a local can.",
+    "title": "Born and raised in Destin"
+   },
+   {
+    "text": "During your session she is constantly adjusting — working the exposure triangle in real time as the light shifts, clouds move and you find your best angles. There is no single setting dialed in and left alone; your light is unique to that exact moment, and she is chasing it.",
+    "title": "Chasing your light, in real time"
+   },
+   {
+    "text": "In editing, she does not use presets or batch processing. Every single photo gets its own individual edit based on its unique lighting, your expression and the warmth in that moment's sky — slower than most photographers work, and exactly why each gallery feels cohesive while every image shines on its own.",
+    "title": "Every image finished by hand"
+   }
+  ],
+  "text": "Whether you are celebrating a wedding, welcoming a baby, documenting your family, graduating, or simply wanting to freeze this chapter before it changes again — this is photography treated like art, not a production line."
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": null,
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Family Sessions",
+   "blurb": "Relaxed, real family photography on the white sand — genuine laughter and soft moments, captured in a way that still feels like you, at hand-selected Emerald Coast locations.",
+   "icon": "user-group",
+   "image": "generated/ak-jayde-photography-hero.jpg"
+  },
+  {
+   "name": "Weddings & Engagements",
+   "blurb": "A dedicated wedding and engagement offering for couples celebrating on the coast — golden light, movement and the moments in between, treated like pieces of art.",
+   "icon": "heart",
+   "image": "generated/ak-jayde-photography-gen-1.jpg"
+  },
+  {
+   "name": "Maternity Sessions",
+   "blurb": "Golden-hour maternity photography in the dunes and sea grass — documenting the chapter right before everything changes.",
+   "icon": "sparkles",
+   "image": "generated/ak-jayde-photography-gen-2.jpg"
+  },
+  {
+   "name": "Newborn Sessions",
+   "blurb": "Soft, gentle newborn photography for the very first chapter — welcoming a baby with the patience beautiful work takes.",
+   "icon": "face-smile",
+   "image": "generated/ak-jayde-photography-gen-3.jpg"
+  },
+  {
+   "name": "Couples Sessions",
+   "blurb": "Connection-focused couples photography — natural and emotional, never stiff or overly posed.",
+   "icon": "camera"
+  },
+  {
+   "name": "Seniors & Groups",
+   "blurb": "Senior portraits and group sessions for graduations and gatherings — freezing this chapter before it changes again.",
+   "icon": "star"
+  }
+ ],
+ "servicesSection": {
+  "eyebrow": "Sessions",
+  "title": [
+   "Every Chapter,",
+   "*Photographed.*"
+  ],
+  "text": "Eight galleries of work — family, couples, maternity, engagement, weddings, seniors, groups and newborns. Every photograph you see is treated like a piece of art, and every image in your gallery is edited individually, never batch-processed."
+ },
+ "slug": "ak-jayde-photography",
+ "social": {
+  "facebook": "https://www.facebook.com/AkJaydePhotography/",
+  "instagram": "https://instagram.com/akjaydephotography"
+ },
+ "theme": {
+  "dark": "#20313A",
+  "primary": "#A15E2B"
+ },
+ "town": "Destin, FL",
+ "trade": "Photographer — families, weddings, maternity, newborns",
+ "vibe": "warm"
+}
