@@ -1,0 +1,354 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T23:12-05:00",
+        "stage": "build start (Lead #526 — direct ask, owner; Ju's Dec 9, 2026 11:08 PM ET order: build ASAP-urgency asks pulled Dec 8–9; tone confident, mock-led)"
+      },
+      {
+        "at": "2026-12-09T23:09-05:00 → 23:20-05:00",
+        "stage": "research (facebook_cli connector + public web search; Ju's Linux Chrome offline): ask post read via connector — 'OMG I NEED MY WEBSITE CREATED ASAP', 144 comments, ALL seller pitches, asker never names his business in-thread. Business identified from his own promotional posts/flyers (search-indexed, Sep–Nov 2026): Authntic Enterprises, founder Otha Randall Jr. (BKA Oforevr) — credit repair / business credit & funding / LLC structuring / business development, published prices, phone (419) 280-1393, navy+gold branding, AE-crown logo. DATE NOTE: Facebook's own timestamp shows the ask post was created Nov 30, 2026, 1:22 PM ET — the hunt filed it Dec 9 on fresh comment activity; flagged in the run report."
+      },
+      {
+        "at": "2026-12-09T23:20-05:00 → 23:35-05:00",
+        "stage": "assets (logo step-2 RECREATION of his real AE-crown mark — his flyer logo is not downloadable as a clean transparent file, so the mark was regenerated to match it exactly: interlocked gold AE + crown on black, hand-matted locally per the Logan Round 2 recipe, QA composites on white/navy/mid viewed clean, no halo/box; hero pair + 9 thematic stills generated hyper-realistic, realism-inspected (logo, hero pair, handshake + card stills viewed directly — no AI tells, no faces in focus, no readable text); PIL prep hero 1920w / mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded in fieldGaps)"
+      },
+      {
+        "at": "2026-12-09T23:35-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Montserrat / Figtree / Playfair Display; model3d piggy-bank + effects.particles=true set explicitly)"
+      }
+    ],
+    "builtFrom": [
+      "Lead #526: direct Facebook ask by Otha Randall (filed by hunt Run 273, Dec 9, 2026; Facebook post timestamp Nov 30, 2026) — 'OMG I NEED MY WEBSITE CREATED ASAP' — proof: https://www.facebook.com/KingPaidOtha/posts/pfbid02cSEd1TKuB3dq4nNrcBVBnULWL2TPGrfHEPHRu2hH6NTjXArxNZGv4DNg2SCwGFVMl . Built under Ju's Dec 9, 2026 order for ASAP asks pulled Dec 8–9.",
+      "Verified facts (from the business's own promotional posts/flyers, cross-checked across 8+ independent posts, Sep–Nov 2026): Authntic Enterprises — founder Otha Randall Jr. (BKA Oforevr); services credit repair (removes late payments, collections, charge-offs, repossessions, bankruptcies; 800+ score goal), business credit building + trade lines, business funding (up to $250K+, SBA 7(a) loans up to $10M), LLC structuring, business development ('$600K+ Capital Blueprint'); published prices: Credit Repair Consultation $150, Standard Repair $300, Premium Repair $500 (one-time, no monthly fees), Business Funding Consultation $1,000; phone (419) 280-1393 printed on his flyers; taglines 'Build Your Credit • Grow Your Business • Create Generational Wealth', 'Better Credit Bigger Opportunities', 'Real Results. Not Promises.'; branding navy blue + gold with an AE-and-crown logo; domain authnticenterprise.com printed on his Nov 9, 2026 flyer (live site not verified); socials per his flyers: Instagram @oforevr, TikTok @authnticenterprise, X @oforevrenergyenterprise.",
+      "Logo: step-2 RECREATION — his real logo (gold interlocked AE monogram topped by a crown) exists on his flyers but is not downloadable as a clean transparent file; the mark was regenerated to match it and hand-matted locally per the Round 2 recipe. Never a redesign of the concept — same letters, same crown, same gold.",
+      "Palette from his actual branding (his flyers): deep navy ground with metallic gold — theme dark #081C36, primary gold #C9A227."
+    ],
+    "colors": {
+      "dark": "#081C36",
+      "primary": "#C9A227",
+      "source": "The business's own branding — his flyers run a deep navy blue ground with metallic gold lettering and accents throughout (logo, headlines, pricing panels)."
+    },
+    "fieldGaps": [
+      "location: NO city/state is published anywhere in his posts or flyers (the 419 area code is NW Ohio but is NOT used as a location fact) — town carries the trade line instead, map is null (Legacy/Kash precedent: no verified locality, none invented), and the announcement/booking blocks carry 'By phone & online' instead of a place. Nothing invented.",
+      "phone conflict: (419) 280-1393 is printed on 6+ of his own static flyers and is the number used; ONE search summary of one video flyer showed 419-280-1293 — recorded here as a conflicting sighting; confirm the number before any send.",
+      "address: no street address published — null. email: no email published — null; the contact block rides on the phone (419) 280-1393, the socials and the booking form.",
+      "hours: no hours published — hours rows are descriptive placeholders ('Hours coming soon' style, per the completeness rule), each recorded here, never presented as real hours.",
+      "reviews: no verified rating/review count exists for this business — rating/reviewCount null, reviews array empty, no testimonial copy shown.",
+      "website: his flyers print the domain authnticenterprise.com; whether a live site sits on it was not verified at build time (Chrome offline) — the mock is framed as the website he asked for, and the domain is not linked as a live site anywhere on the page.",
+      "photos: all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; his real flyer art drops in on the live site. Hero render-size check: desktop hero 1920×1280 — subject (desk + laptop + skyline window, right side) ≈60% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile hero 1080×1620 — subject (hand holding a plain dark metal credit card) ≈85% of width × ~55% of height, unmistakable. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently and NOT claimed as done.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "model3d: piggy-bank is the assets-3d library's only finance match (also used by Legacy Tax Strategies) — assigned as the best available trade match per the DOT PATTERN rule, logged here rather than forcing a wrong-trade model."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "Figtree",
+        "display": "Montserrat"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — his flyers set headlines in heavy geometric sans capitals with gold serif-style luxury accents; Montserrat carries the flyers' geometric caps character and Playfair Display italic carries the luxury accent. (b) READABLE — Montserrat at display sizes + Figtree body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only).",
+      "identified": "His flyers use bold geometric sans capitals for headlines and clean sans body text with gold luxury accents; no named typeface is published.",
+      "why": "Montserrat (display) matches the heavy geometric caps of his flyer headlines; Figtree (body) is a clean corporate sans in the same family feel; Playfair Display italic accents only the highlighted headline word. Distinct across the fleet: Legacy Tax pairs Playfair Display with Manrope, South East Coast Electric pairs Oswald with Archivo — no other mock pairs Montserrat with Figtree."
+    }
+  },
+  "about": "Authntic Enterprises — founded by Otha Randall Jr. — is a credit and funding consultancy: credit repair, business credit building, business funding, LLC structuring and business development. One-time pricing, no monthly fees. Call (419) 280-1393.",
+  "address": null,
+  "announcement": {
+    "hours": "Hours coming soon · By phone & online · (419) 280-1393",
+    "mobilePill": "Credit · Funding · LLC",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "By phone & online",
+    "cardTitle": "Book a Consultation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need?",
+      "placeholder": "Credit repair, business credit, funding, LLC setup…"
+    },
+    "eyebrow": "Book a Consultation",
+    "footnote": "Credit repair consultations run $150 and funding consultations $1,000 — for anything urgent, calling (419) 280-1393 is fastest.",
+    "notesField": {
+      "label": "Anything we should know?",
+      "placeholder": "Where your credit stands, what you're building, your timeline…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Consultation",
+    "text": "Call or send a request and Authntic Enterprises will get you on the schedule — credit repair, business credit, funding or an LLC, tell us where you're starting from.",
+    "title": [
+      "Book a",
+      "Consultation"
+    ]
+  },
+  "businessName": "Authntic Enterprises",
+  "ctaBand": {
+    "bookLabel": "Book a Consultation ↓",
+    "callLabel": null,
+    "kicker": "Credit Repair · Business Credit · Funding · LLC Structuring",
+    "title": [
+      "Better Credit.",
+      "*Bigger Opportunities.*"
+    ]
+  },
+  "ctaText": "Book a Consultation",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Figtree",
+    "display": "Montserrat"
+  },
+  "footer": {
+    "about": "Credit repair, business credit & funding, LLC structuring and business development — one-time pricing, no monthly fees.",
+    "button": {
+      "label": "Book a Consultation",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Let's build it right."
+  },
+  "gallery": {
+    "eyebrow": "Authntic Enterprises — The Work",
+    "images": [
+      {
+        "alt": "A city skyline at dusk, deep navy sky and gold windows — the Authntic Enterprises world",
+        "src": "generated/authntic-enterprises-gen-6.jpg"
+      },
+      {
+        "alt": "A premium consultancy office interior — navy walls, walnut desk, brass accents, evening city light",
+        "src": "generated/authntic-enterprises-gen-8.jpg"
+      },
+      {
+        "alt": "A smartphone on a navy desk showing an abstract glowing upward gold chart, credit card beside it",
+        "src": "generated/authntic-enterprises-gen-7.jpg"
+      },
+      {
+        "alt": "Two business people shaking hands across a desk in a navy and gold office, faces out of focus",
+        "src": "generated/authntic-enterprises-gen-2.jpg"
+      },
+      {
+        "alt": "A brass key handed over above a signed folder — a new business beginning",
+        "src": "generated/authntic-enterprises-gen-9.jpg"
+      },
+      {
+        "alt": "A consultant's desk ready for a meeting — notebook, coffee, gold pen, navy and gold tones",
+        "src": "generated/authntic-enterprises-gen-5.jpg"
+      }
+    ],
+    "text": "Credit files, funding plans and new LLCs — the daily work at Authntic Enterprises. (Concept imagery for this mock — the team's own photos drop in here on the live site.)",
+    "title": "The Work."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/authntic-enterprises-hero.jpg",
+      "mobile": "generated/authntic-enterprises-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Authntic Enterprises · Credit Repair · Business Funding",
+    "headline": [
+      "Build Your Credit.",
+      "Grow Your *Business.*"
+    ],
+    "primaryCta": {
+      "label": "Book a Consultation",
+      "target": "schedule"
+    },
+    "scrollCue": "See The Services",
+    "secondaryCta": {
+      "label": "See The Work",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "The credit score Authntic works to build toward",
+        "value": "800+"
+      },
+      {
+        "label": "Funding amounts clients work toward — up to",
+        "value": "$250K+"
+      },
+      {
+        "label": "Monthly fees on credit repair — one-time pricing only",
+        "value": "$0"
+      }
+    ],
+    "subheadline": "Authntic Enterprises is Otha Randall Jr.'s credit and funding consultancy — credit repair that removes late payments, collections, charge-offs, repossessions and bankruptcies, business credit and trade lines, funding up to $250K+, LLC structuring and business development. One-time pricing, no monthly fees.",
+    "tagline": "Credit Repair · Business Credit · Funding · LLC Structuring · Business Development"
+  },
+  "hours": [
+    {
+      "days": "Consultations",
+      "time": "Hours coming soon — book a consultation and the team will take it from there"
+    },
+    {
+      "days": "By Phone & Online",
+      "time": "Call (419) 280-1393 — credit, funding and LLC work starts with one call"
+    }
+  ],
+  "lead": {
+    "askQuote": "OMG I NEED MY WEBSITE CREATED ASAP",
+    "askType": "Direct ask — no-website ask (domain printed on his flyers, live site unverified)",
+    "askerHandle": "KingPaidOtha",
+    "askerName": "Otha Randall",
+    "contactMethod": "Facebook DM · Phone available ((419) 280-1393)",
+    "platform": "Facebook",
+    "postDate": "2026-11-30",
+    "sourcePostUrl": "https://www.facebook.com/KingPaidOtha/posts/pfbid02cSEd1TKuB3dq4nNrcBVBnULWL2TPGrfHEPHRu2hH6NTjXArxNZGv4DNg2SCwGFVMl",
+    "tier": "Direct ask (ASAP order, Dec 9, 2026)"
+  },
+  "logo": {
+    "alt": "Authntic Enterprises",
+    "src": "generated/authntic-enterprises-logo.png",
+    "withName": true
+  },
+  "map": null,
+  "model3d": "piggy-bank",
+  "model3dTrade": "professional/finance, savings — piggy bank (assets-3d finance match; only finance model in the library)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "The Work",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Book a Consultation",
+    "target": "schedule"
+  },
+  "phone": "(419) 280-1393",
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "One-time pricing — no monthly fees, ever",
+      "Credit repair aimed at an 800+ score",
+      "Funding paths up to $250K+ and SBA 7(a) up to $10M",
+      "One number for the whole plan — (419) 280-1393"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Call (419) 280-1393 or send a request. Consultation first — $150 for credit repair, $1,000 for business funding — so the plan is built on your actual file, not a guess.",
+        "icon": "phone",
+        "title": "The Consultation"
+      },
+      {
+        "body": "The negatives come off and the profile gets built the right way — late payments, collections, charge-offs, repossessions and bankruptcies challenged, trade lines set up, the LLC structured properly.",
+        "icon": "clipboard-check",
+        "title": "Repair & Structure"
+      },
+      {
+        "body": "With the profile meeting the tier system, the funding play runs — business credit, lines of credit and SBA 7(a) financing, aimed at the numbers on his own blueprint: up to $250K+ and beyond.",
+        "icon": "rocket",
+        "title": "Build & Fund"
+      }
+    ],
+    "text": "Authntic Enterprises runs one connected system — fix the personal credit, structure the business properly, build the business credit, then go get funded. That's the whole blueprint, in that order.",
+    "title": [
+      "Credit First.",
+      "Then *Capital.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Late payments, collections, charge-offs, repossessions and bankruptcies removed — a full rebuild aimed at an 800+ score. One-time pricing, no monthly fees.",
+      "icon": "shield-check",
+      "image": "generated/authntic-enterprises-gen-1.jpg",
+      "name": "Credit Repair",
+      "price": "Consultation $150 · Standard $300 · Premium $500"
+    },
+    {
+      "blurb": "Business credit built the right way — trade line setup and a profile that meets the tier system lenders actually fund against.",
+      "icon": "clipboard-check",
+      "image": "generated/authntic-enterprises-gen-4.jpg",
+      "name": "Business Credit Building",
+      "price": null
+    },
+    {
+      "blurb": "Funding up to $250K+ depending on the business's history, plus SBA 7(a) financing up to $10M — sequenced once the credit profile is ready.",
+      "icon": "currency",
+      "image": "generated/authntic-enterprises-gen-2.jpg",
+      "name": "Business Funding",
+      "price": null
+    },
+    {
+      "blurb": "LLC formation and structuring done properly from the start — EIN, business address and the foundation every funding step stands on.",
+      "icon": "building",
+      "image": "generated/authntic-enterprises-gen-3.jpg",
+      "name": "LLC Structuring",
+      "price": null
+    },
+    {
+      "blurb": "The deep-dive session: your credit profile, your business and the exact funding path, mapped out with Otha before any money moves.",
+      "icon": "chat",
+      "image": "generated/authntic-enterprises-gen-5.jpg",
+      "name": "Business Funding Consultation",
+      "price": "$1,000 one-time"
+    },
+    {
+      "blurb": "The $600K+ Capital Blueprint — a phased system for building business credit and positioning the company to fund its dreams, step by step.",
+      "icon": "rocket",
+      "image": "generated/authntic-enterprises-gen-9.jpg",
+      "name": "Business Development",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Services",
+    "featuredLabel": "Book a Consultation →",
+    "text": "The full list from Authntic Enterprises' own flyers — with their published prices where they publish them. One-time pricing, no monthly fees.",
+    "title": "Credit. Funding. Structure."
+  },
+  "slug": "authntic-enterprises",
+  "social": {
+    "facebook": "https://www.facebook.com/KingPaidOtha",
+    "instagram": "https://www.instagram.com/oforevr"
+  },
+  "theme": {
+    "dark": "#081C36",
+    "primary": "#C9A227"
+  },
+  "town": "Finance — Credit Repair & Business Funding",
+  "trade": "Finance — Credit Repair & Business Funding",
+  "vibe": "bold"
+}

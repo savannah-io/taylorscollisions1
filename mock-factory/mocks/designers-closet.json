@@ -1,0 +1,356 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-09T23:12-05:00",
+        "stage": "build start (Lead #411 — direct ask, owner; Ju's Dec 9, 2026 11:08 PM ET order: build ASAP-urgency asks pulled Dec 8–9; previously HELD with store unnamed — re-check ordered by Ju; tone confident, mock-led)"
+      },
+      {
+        "at": "2026-12-09T23:09-05:00 → 23:25-05:00",
+        "stage": "research (facebook_cli connector + public web search; Ju's Linux Chrome offline): the ask post itself now returns POST_NOT_FOUND via the connector, but the re-check SURFACED THE IDENTITY from his own posts — 'Designers Closet', clothing/streetwear store, 3100 Boardwalk Suite-A, Saginaw, MI; grand opening Sep 12, 2026; black+gold branding, DC-crown logo, IG @designerscloset; brands he names himself (Palm Angels, Supreme, KITH); daily hours posted per-day on Facebook (12:30–8 sightings). Full evidence in the research packet."
+      },
+      {
+        "at": "2026-12-09T23:25-05:00 → 23:45-05:00",
+        "stage": "assets (logo step-2 RECREATION of his real DC-crown mark — his flyer logo is not downloadable as a clean transparent file, so the mark was regenerated to match it: interlocked gold DC + crown on black, hand-matted locally per the Logan Round 2 recipe, QA composites viewed clean, no halo/box; hero pair + 9 thematic stills generated hyper-realistic, realism-inspected (logo, hero pair viewed directly — no AI tells, no faces, no readable text, no brand logos on garments); PIL prep hero 1920w / mobile 1080w, stills 1400w JPG q84; finished copies in lead canva/ — Canva connector finish impossible, recorded in fieldGaps)"
+      },
+      {
+        "at": "2026-12-09T23:45-05:00",
+        "stage": "JSON written (rich Eclipse schema; TOP-LEVEL fonts field set explicitly — Bodoni Moda / Jost / Cormorant Garamond; model3d dress-form + effects.particles=true set explicitly)"
+      }
+    ],
+    "builtFrom": [
+      "Lead #411: direct Facebook ask by Cork Alwayswinning (Dec 8, 2026, 12 comments, owner) — 'I need a website for my store asap' — proof: https://www.facebook.com/cork.alwayswinning/posts/pfbid0RzZEaDBnBrYVieqAQgKxGeqEdzDXsAMnkheLbHhBt2CwG747T3djg6eyiCnfiWNXl . Previously HELD (store unnamed in the ask); Ju ordered a re-check on Dec 9, 2026 and the identity surfaced — built the same night.",
+      "Verified facts (from the asker's own posts, read via the connector and the search index): Designers Closet (flyer styling 'DESIGNER'S CLOSET') — clothing and streetwear store at 3100 Boardwalk, Suite-A, Saginaw, MI (street suffix Dr and ZIP 48603 corroborated by building listings for the same address); grand opening September 12, 2026; sells designer clothing, sneakers and designer bags; streetwear brands he names in his own posts: Palm Angels, Supreme, KITH, Awful Lotta Cough Syrup apparel; new-inventory drops posted regularly; black + gold luxury branding with a gold 'DC' monogram-and-crown logo; Instagram @designerscloset (printed on his grand-opening flyer); 4.6K Facebook followers; grand-opening post drew 100 likes. NO phone or email is published for the store, and NO fixed weekly hours — he posts each day's hours on Facebook (sightings: 12:30 PM–8:00 PM on Nov 13 + Nov 27, 2026 posts; 10:00 AM–7:00 PM on Sep 14, 2026).",
+      "Logo: step-2 RECREATION — his real logo (gold interlocked DC letters topped by a crown, from his grand-opening flyer) exists but is not downloadable as a clean transparent file; the mark was regenerated to match it and hand-matted locally per the Round 2 recipe. Same letters, same crown, same gold — never a redesign of the concept.",
+      "Palette from his actual branding (his grand-opening flyer): black ground with metallic gold — theme dark #0A0A0A, primary gold #A8842C (deepened one shade from the flyer gold so white button text stays readable — checker-enforced)."
+    ],
+    "colors": {
+      "dark": "#0A0A0A",
+      "primary": "#A8842C",
+      "source": "The business's own branding — his grand-opening flyer runs a black and metallic-gold luxury theme (balloons, confetti, gold DC letters) and his store posts keep the same black + gold look."
+    },
+    "fieldGaps": [
+      "phone: NO phone number is published for Designers Closet — null. (The (989) 797-3880 listed at 3100 Boardwalk belongs to Ocean Odyssey, a different tenant in the same building — deliberately NOT used.) The contact block rides on the address, the Facebook/Instagram routes and the request form.",
+      "email: no email published — null.",
+      "hours: NO fixed weekly schedule is published — he posts each day's hours on Facebook. The mock's hours rows say exactly that and cite the most recent posted hours (12:30 PM – 8:00 PM, Nov 13 + Nov 27, 2026 posts; an earlier post showed 10:00 AM – 7:00 PM). Recorded here as a placeholder-class gap, never presented as a fixed schedule.",
+      "reviews: no verified rating/review count for the store was found — rating/reviewCount null, reviews array empty, no testimonial copy shown.",
+      "prices: no prices are published for his stock — every service row is unpriced rather than invented.",
+      "photos: all site imagery is AI-GENERATED, hyper-realistic and realism-inspected, and the gallery text says so on the page; his real store photos (he posts inventory constantly) drop in on the live site. Hero render-size check: desktop hero 1920×1280 — subject (racks + sneaker shelf, right side) ≈55% of width × ~95% of height, right-weighted under the dimmed gradient's open side, clean dark wall on the left third; mobile hero 1080×2160 — subject (clothing rack + gold-lit sneaker shelf) fills ≈90% of width × ~80% of height, unmistakable. Image instances: 13 (hero 1 + 6 service images + 6 gallery).",
+      "Canva finish: the Canva connector cannot upload local files and create-design has no asset input (connector doc), so the both-steps Canva finish could not be run on the generated assets this run — finished locally with PIL per the recipe instead; recorded as a gap, not skipped silently and NOT claimed as done.",
+      "motion: no video/GIF element — the factory template renders still heroes for this mock type; recorded per the media standard instead of faked.",
+      "ask post: the original ask post now returns POST_NOT_FOUND via the connector (deleted or access-changed since the hunt filed it Dec 8) — the hunt log preserves the filing and quote; his identity was verified from his other public posts. Noted for the outreach step: confirm the thread still exists before any send."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Cormorant Garamond",
+        "body": "Jost",
+        "display": "Bodoni Moda"
+      },
+      "dec1Checks": "DEC 1 BOTH CHECKS: (a) CORRECT — his branding is high-fashion black + gold (flyer lettering is elegant high-contrast serif); Bodoni Moda is the factory library's fashion didone and matches that character, and his DC monogram carries the serif identity in the nav. (b) READABLE — Bodoni Moda at display sizes + Jost body are clean, highly legible faces; no script/display face in page text. BOTH CHECKS PASS. Fonts set in the TOP-LEVEL fonts field (not _meta only).",
+      "identified": "His grand-opening flyer sets the name in elegant high-contrast serif capitals with gold foil styling; no named typeface is published.",
+      "why": "Bodoni Moda (display) is the library's fashion-editorial serif and matches his flyer's luxury lettering; Jost (body) is a clean geometric sans that sits quietly under it; Cormorant Garamond italic accents only the highlighted headline word. Distinct across the fleet: no other current mock pairs Bodoni Moda with Jost."
+    }
+  },
+  "about": "Designers Closet is Saginaw, Michigan's designer clothing and streetwear store — designer apparel, sneakers, bags and the streetwear brands everybody asks for, at 3100 Boardwalk, Suite-A. Grand opened September 12, 2026. New inventory drops posted on Facebook as it lands.",
+  "address": "3100 Boardwalk Dr, Suite-A, Saginaw, MI 48603",
+  "announcement": {
+    "hours": "Hours posted daily on Facebook · 3100 Boardwalk, Suite-A, Saginaw",
+    "mobilePill": "Saginaw, MI",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "3100 Boardwalk, Suite-A · Saginaw, MI",
+    "cardTitle": "Ask About an Item",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you looking for?",
+      "placeholder": "A brand, a size, a pair of sneakers, a bag…"
+    },
+    "eyebrow": "Ask About an Item",
+    "footnote": "Hours are posted daily on Facebook — the most recent posted hours were 12:30 PM to 8:00 PM. Message the store there for today's.",
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "Size, colour, when you need it…"
+    },
+    "slots": null,
+    "submitLabel": "Send the Request",
+    "text": "Looking for something specific? Send a request — a brand, a size, a grail — and the store will tell you if it's on the rack or coming in the next drop.",
+    "title": [
+      "Ask About",
+      "an Item"
+    ]
+  },
+  "businessName": "Designers Closet",
+  "ctaBand": {
+    "bookLabel": "Ask About an Item ↓",
+    "callLabel": null,
+    "kicker": "Designer Clothing · Sneakers · Bags · Streetwear",
+    "title": [
+      "Saginaw's Hottest",
+      "*Closet.*"
+    ]
+  },
+  "ctaText": "Ask About an Item",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Cormorant Garamond",
+    "body": "Jost",
+    "display": "Bodoni Moda"
+  },
+  "footer": {
+    "about": "Designer clothing, sneakers, bags and streetwear in Saginaw, MI — 3100 Boardwalk, Suite-A. New drops posted on Facebook.",
+    "button": {
+      "label": "Ask About an Item",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Come shop the closet."
+  },
+  "gallery": {
+    "eyebrow": "Designers Closet — Inside the Store",
+    "images": [
+      {
+        "alt": "The Designers Closet storefront at dusk, gold light glowing from the windows — concept imagery",
+        "src": "generated/designers-closet-gen-5.jpg"
+      },
+      {
+        "alt": "A gold-framed mirror and black velvet curtain in the boutique fitting area",
+        "src": "generated/designers-closet-gen-6.jpg"
+      },
+      {
+        "alt": "The matte black and gold checkout counter with a stack of black shopping bags",
+        "src": "generated/designers-closet-gen-8.jpg"
+      },
+      {
+        "alt": "A new-arrivals table — folded premium garments and sneakers on a gold stand",
+        "src": "generated/designers-closet-gen-9.jpg"
+      },
+      {
+        "alt": "The sneaker wall — rows of clean premium sneakers under gold strip lighting",
+        "src": "generated/designers-closet-gen-2.jpg"
+      },
+      {
+        "alt": "Designer jackets and coats on gold hangers against a black wall",
+        "src": "generated/designers-closet-gen-1.jpg"
+      }
+    ],
+    "text": "Black walls, gold light and racks that turn over fast — inside Designers Closet at 3100 Boardwalk. (Concept imagery for this mock — the store's own photos drop in here on the live site.)",
+    "title": "Inside the Store."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/designers-closet-hero.jpg",
+      "mobile": "generated/designers-closet-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Saginaw, MI · Designer Clothing & Streetwear",
+    "headline": [
+      "Designer Heat.",
+      "Saginaw's *Closet.*"
+    ],
+    "primaryCta": {
+      "label": "Ask About an Item",
+      "target": "schedule"
+    },
+    "scrollCue": "See What's Inside",
+    "secondaryCta": {
+      "label": "Inside the Store",
+      "target": "gallery"
+    },
+    "stats": [
+      {
+        "label": "Facebook followers and counting",
+        "value": "4.6K"
+      },
+      {
+        "label": "Grand opening — 3100 Boardwalk, Suite-A",
+        "value": "Sep 2026"
+      },
+      {
+        "label": "Likes on the grand-opening post",
+        "value": "100+"
+      }
+    ],
+    "subheadline": "Designers Closet is the clothing store Saginaw talks about — designer apparel, sneakers, designer bags and streetwear from Palm Angels, Supreme, KITH and more, at 3100 Boardwalk, Suite-A. New inventory lands all the time, and the good stuff goes fast.",
+    "tagline": "Designer Clothing · Sneakers · Bags · Streetwear · Fresh Drops"
+  },
+  "hours": [
+    {
+      "days": "Open Daily",
+      "time": "Hours are posted daily on Facebook — most recent posted hours: 12:30 PM – 8:00 PM"
+    },
+    {
+      "days": "New Drops",
+      "time": "New inventory is announced on Facebook as it lands — pull up early, the good stuff goes first"
+    }
+  ],
+  "lead": {
+    "askQuote": "I need a website for my store asap",
+    "askType": "Direct ask — no-website",
+    "askerHandle": "cork.alwayswinning",
+    "askerName": "Cork Alwayswinning",
+    "contactMethod": "Facebook DM · Instagram @designerscloset",
+    "platform": "Facebook",
+    "postDate": "2026-12-08",
+    "sourcePostUrl": "https://www.facebook.com/cork.alwayswinning/posts/pfbid0RzZEaDBnBrYVieqAQgKxGeqEdzDXsAMnkheLbHhBt2CwG747T3djg6eyiCnfiWNXl",
+    "tier": "Direct ask (ASAP order, Dec 9, 2026)"
+  },
+  "logo": {
+    "alt": "Designers Closet",
+    "src": "generated/designers-closet-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "3100 Boardwalk Dr, Saginaw, MI 48603",
+    "zoom": 15
+  },
+  "model3d": "dress-form",
+  "model3dTrade": "retail/fashion, boutique — dress form (assets-3d fashion/boutique match)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Shop",
+      "target": "services"
+    },
+    {
+      "label": "The Store",
+      "target": "gallery"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    }
+  ],
+  "navCta": {
+    "label": "Ask About an Item",
+    "target": "schedule"
+  },
+  "phone": null,
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "New inventory posted on Facebook as it lands",
+      "3100 Boardwalk, Suite-A — right in Saginaw",
+      "Designer brands: Palm Angels, Supreme, KITH and more",
+      "Ask about an item any time — the rack turns over fast"
+    ],
+    "promisesTitle": "What you can expect",
+    "steps": [
+      {
+        "body": "Cork posts new inventory on Facebook the day it lands — sneakers, bags, full racks. See something you want? That's your sign to move.",
+        "icon": "sparkles",
+        "title": "Watch the Drops"
+      },
+      {
+        "body": "3100 Boardwalk, Suite-A in Saginaw. Hours are posted daily on Facebook — check the latest post, then pull up.",
+        "icon": "map-pin",
+        "title": "Pull Up"
+      },
+      {
+        "body": "Racks of designer clothing, the sneaker wall, bags and streetwear — and when it's gone, it's gone. Some pieces never even make it to the store.",
+        "icon": "shopping-bag",
+        "title": "Shop the Rack"
+      }
+    ],
+    "text": "Designers Closet runs on drops — fresh designer and streetwear inventory posted on Facebook, sold in the store at 3100 Boardwalk. No endless catalogue, just what's on the rack right now.",
+    "title": [
+      "Watch It.",
+      "*Cop It.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": null,
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Designer jackets, coats and apparel on the racks — the high-end pieces the store built its name on.",
+      "icon": "sparkles",
+      "image": "generated/designers-closet-gen-1.jpg",
+      "name": "Designer Clothing",
+      "price": null
+    },
+    {
+      "blurb": "The sneaker wall — clean premium pairs under the gold lights, refreshed every drop.",
+      "icon": "fire",
+      "image": "generated/designers-closet-gen-2.jpg",
+      "name": "Sneakers",
+      "price": null
+    },
+    {
+      "blurb": "Designer bags and accessories in the glass case — leather, gold hardware, the finishing piece.",
+      "icon": "shopping-bag",
+      "image": "generated/designers-closet-gen-3.jpg",
+      "name": "Designer Bags & Accessories",
+      "price": null
+    },
+    {
+      "blurb": "The brands he stocks and names himself: Palm Angels, Supreme, KITH, Awful Lotta Cough Syrup and more — hoodies, tees and full fits.",
+      "icon": "tag",
+      "image": "generated/designers-closet-gen-4.jpg",
+      "name": "Streetwear Brands",
+      "price": null
+    },
+    {
+      "blurb": "Premium denim stacked and ready — dark indigo, black and the everyday rotation.",
+      "icon": "swatch",
+      "image": "generated/designers-closet-gen-7.jpg",
+      "name": "Premium Denim",
+      "price": null
+    },
+    {
+      "blurb": "New inventory lands constantly and gets posted on Facebook first. Some of it sells before it ever reaches the store.",
+      "icon": "gift",
+      "image": "generated/designers-closet-gen-9.jpg",
+      "name": "Fresh Drops",
+      "price": null
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "What's Inside",
+    "featuredLabel": "Ask About an Item →",
+    "text": "Everything on the racks at 3100 Boardwalk — designer clothing, sneakers, bags and streetwear. No prices are posted for his stock, so none are shown; the drops move too fast for a catalogue anyway.",
+    "title": "On the Rack Right Now."
+  },
+  "slug": "designers-closet",
+  "social": {
+    "facebook": "https://www.facebook.com/cork.alwayswinning",
+    "instagram": "https://www.instagram.com/designerscloset"
+  },
+  "theme": {
+    "dark": "#0A0A0A",
+    "primary": "#A8842C"
+  },
+  "town": "Saginaw, MI",
+  "trade": "Fashion boutique — designer clothing & streetwear",
+  "vibe": "editorial"
+}
