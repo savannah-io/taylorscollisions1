@@ -1,0 +1,346 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T10:03-05:00",
+        "stage": "Resumed #613: real logo + 3 business photos obtained; navy sampled #0B385F; logo hand-matted QA composites+zoom; generated desktop/mobile heroes + 2 thematic stills, realism inspected. Canva connector checked: upload-asset-from-url only already-public HTTPS, local files cannot be uploaded and must not be published for it; local PIL finish per shopping-log precedent, NOT claimed as Canva."
+      }
+    ],
+    "builtFrom": [
+      "Hunt #613 e-commerce/shopping ask Dec 10 2026 (summarized)",
+      "Owner profile/pinned post: real logo and 3 business photos in lead research folder"
+    ],
+    "colors": {
+      "primary": "#0B385F",
+      "dark": "#071A2B",
+      "source": "Dominant navy sampled directly from real logo file (11,56,95); white ground"
+    },
+    "fieldGaps": [
+      "no catalog/prices/materials/sizes/lead times/shipping/pickup verified - online inventory framed as requested concept only",
+      "email null, website none, street address none - Griswold, Connecticut only",
+      "hours none published - descriptive rows only",
+      "reviews none verified - rating null, reviews []",
+      "Canva finish could not run: connector accepts only already-public HTTPS, local/agent-generated files cannot be uploaded and must not be published to use them; local PIL finish per prior shopping precedent, recorded honestly",
+      "model3d saw-blade is closest cutting-trade library match; no CNC torch model exists"
+    ],
+    "fonts": {
+      "display": "Barlow Condensed",
+      "body": "Open Sans",
+      "accent": false,
+      "identified": "Real logo: bold condensed industrial sans wordmark, heavy sans banner",
+      "chosen": "Barlow Condensed/Open Sans, unused factory pairing at build; CORRECT industrial condensed match, READABLE clean sans, no script"
+    },
+    "type": "shopping",
+    "tone": "clear-process"
+  },
+  "about": "Vieira’s CNC Metalworks is owner Victoria Vieira’s CNC metalworks business in Griswold, Connecticut, running since January 1, 2024. Her own photos show cut-metal signs, decorative hanging pieces and a pickup headache rack — and this concept shows how that work could be browsed online.",
+  "address": "Griswold, Connecticut",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "CNC Metalworks",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Call or Messenger · Details confirmed directly",
+    "cardTitle": "Ask About a Piece",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you interested in?",
+      "placeholder": "A sign, a decorative piece…"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Questions for Victoria?",
+      "placeholder": "Design, size, timing…"
+    },
+    "slots": null,
+    "submitLabel": "Send My Question",
+    "text": "This concept form shows how enquiries could work alongside an online inventory. Today, call 401-500-0805 or message Vieira’s CNC Metalworks on Facebook; no public hours, catalog or prices are listed yet.",
+    "title": [
+      "Ask About",
+      "a Piece"
+    ]
+  },
+  "businessName": "Vieira’s CNC Metalworks",
+  "ctaBand": {
+    "bookLabel": "Ask Victoria ↓",
+    "callLabel": "Call 401-500-0805",
+    "kicker": "Cut-Metal Signs · Decorative Pieces · Griswold, Connecticut",
+    "title": [
+      "Cut in Metal.",
+      "Made to Hang."
+    ]
+  },
+  "ctaText": "See the Work",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "display": "Barlow Condensed",
+    "body": "Open Sans",
+    "accent": false
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Ask Victoria",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Griswold, Connecticut",
+    "title": "Vieira’s CNC Metalworks."
+  },
+  "gallery": {
+    "eyebrow": "THE WORK",
+    "images": [
+      {
+        "alt": "Pickup headache rack with cut-metal lettering and antler design",
+        "src": "generated/vieiras-cnc-metalworks-photo-1.jpg"
+      },
+      {
+        "alt": "Round cut-metal hanging sign with mountains and pines",
+        "src": "generated/vieiras-cnc-metalworks-photo-2.jpg"
+      },
+      {
+        "alt": "Tall decorative cut-metal hanging piece",
+        "src": "generated/vieiras-cnc-metalworks-photo-3.jpg"
+      },
+      {
+        "alt": "CNC cutting torch and sparks in sheet metal",
+        "src": "generated/vieiras-cnc-metalworks-hero.jpg"
+      },
+      {
+        "alt": "Cutting torch close-up with antler pattern",
+        "src": "generated/vieiras-cnc-metalworks-hero-mobile.jpg"
+      },
+      {
+        "alt": "Decorative cut-metal mountain and pine pieces",
+        "src": "generated/vieiras-cnc-metalworks-gen-1.jpg"
+      },
+      {
+        "alt": "CNC cutting table with circular cut pattern",
+        "src": "generated/vieiras-cnc-metalworks-gen-2.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "CNC-Cut Metal Signs & Decorative Pieces in Griswold, Connecticut",
+  "hero": {
+    "background": {
+      "desktop": "generated/vieiras-cnc-metalworks-hero.jpg",
+      "mobile": "generated/vieiras-cnc-metalworks-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "CNC Metalworks · Griswold, Connecticut",
+    "headline": [
+      "CNC-Cut Metal",
+      "Signs &",
+      "*Decorative Pieces*"
+    ],
+    "primaryCta": {
+      "label": "See the Work",
+      "target": "services"
+    },
+    "scrollCue": "See the Work",
+    "secondaryCta": {
+      "label": "Ask Victoria",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Owner-run since",
+        "value": "2024"
+      },
+      {
+        "label": "Based in",
+        "value": "Griswold, CT"
+      },
+      {
+        "label": "Call",
+        "value": "401-500-0805"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Workshop",
+      "time": "Griswold, Connecticut"
+    },
+    {
+      "days": "Contact",
+      "time": "401-500-0805 or Facebook Messenger"
+    },
+    {
+      "days": "Online inventory",
+      "time": "Concept shown here — ask about current pieces"
+    },
+    {
+      "days": "Hours",
+      "time": "No public hours listed yet"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Victoria Vieira",
+    "notes": "#613 e-commerce/shopping ask, summarized. Type=shopping, tone=clear-process. Business identified from own profile/pinned post.",
+    "platform": "Facebook",
+    "postDate": "2026-12-10",
+    "sourceUrl": "https://www.facebook.com/icatch7softaball/posts/pfbid0Tm75tzAMc4ej4ViXNNhV8XNcPzYAoLkf93HebCkRL7atb8NWAk8giWenZjKdcdr9l",
+    "sourcePostUrl": "https://www.facebook.com/icatch7softaball/posts/pfbid0Tm75tzAMc4ej4ViXNNhV8XNcPzYAoLkf93HebCkRL7atb8NWAk8giWenZjKdcdr9l"
+  },
+  "logo": {
+    "alt": "Vieira’s CNC Metalworks",
+    "src": "generated/vieiras-cnc-metalworks-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Griswold, Connecticut",
+    "zoom": 12
+  },
+  "model3d": "saw-blade",
+  "model3dTrade": "CNC metal cutting",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Work",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Ask",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Ask Victoria",
+    "target": "schedule"
+  },
+  "phone": "401-500-0805",
+  "press": null,
+  "process": {
+    "eyebrow": "How It Could Work",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Cut-metal signs pictured",
+      "Decorative hanging pieces pictured",
+      "A pickup headache rack pictured",
+      "Owner-run in Griswold since 2024"
+    ],
+    "promisesTitle": "The Work at a Glance",
+    "steps": [
+      {
+        "body": "Browse the signs and decorative pieces in one place — the online inventory Victoria asked about, shown here as a concept.",
+        "icon": "shopping-bag",
+        "title": "Browse the Pieces"
+      },
+      {
+        "body": "Call 401-500-0805 or message on Facebook to ask about a piece you have in mind.",
+        "icon": "chat",
+        "title": "Ask Victoria"
+      },
+      {
+        "body": "No public catalog, prices or hours are listed yet, so the details are confirmed directly.",
+        "icon": "clipboard-check",
+        "title": "Confirm the Details"
+      },
+      {
+        "body": "CNC-cut metalwork from Griswold, Connecticut, owner-run since January 1, 2024.",
+        "icon": "fire",
+        "title": "Cut in Griswold"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Cut-Metal Signs",
+      "blurb": "Round hanging signs with mountains, pines and lettering cut right through the metal — pictured in Victoria’s own photos.",
+      "icon": "star",
+      "image": "generated/vieiras-cnc-metalworks-photo-2.jpg"
+    },
+    {
+      "name": "Decorative Hanging Pieces",
+      "blurb": "Tall, open cut-metal pieces made to hang and catch the light.",
+      "icon": "sparkles",
+      "image": "generated/vieiras-cnc-metalworks-photo-3.jpg"
+    },
+    {
+      "name": "Pickup Headache Rack",
+      "blurb": "A finished rack with cut lettering, mesh and an antler design, pictured on the truck.",
+      "icon": "truck",
+      "image": "generated/vieiras-cnc-metalworks-photo-1.jpg"
+    },
+    {
+      "name": "On the Cutting Table",
+      "blurb": "Sheet metal, a CNC torch and a design taking shape in sparks.",
+      "icon": "fire",
+      "image": "generated/vieiras-cnc-metalworks-gen-2.jpg"
+    },
+    {
+      "name": "Mountains & Pines",
+      "blurb": "Outdoor silhouettes are all through the pictured work — ridgelines, evergreens and antlers.",
+      "icon": "sun",
+      "image": "generated/vieiras-cnc-metalworks-gen-1.jpg"
+    },
+    {
+      "name": "An Online Inventory, Imagined",
+      "blurb": "The concept Victoria asked about: pieces uploaded, listed and browsable, with enquiries in one place. No catalog or prices are published yet.",
+      "icon": "shopping-bag",
+      "image": "generated/vieiras-cnc-metalworks-hero-mobile.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "CNC Metalworks",
+    "featuredLabel": "Ask About This →",
+    "text": "Signs, decorative pieces and truck metalwork from Griswold — real pictured work first, with the online inventory shown as the concept it is.",
+    "title": "Cut in Metal."
+  },
+  "slug": "vieiras-cnc-metalworks",
+  "social": {
+    "facebook": "https://www.facebook.com/icatch7softaball/",
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#0B385F",
+    "dark": "#071A2B"
+  },
+  "town": "Griswold, Connecticut",
+  "trade": "CNC metalworks",
+  "vibe": "bold"
+}
