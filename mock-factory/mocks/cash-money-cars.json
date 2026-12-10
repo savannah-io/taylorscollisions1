@@ -5,6 +5,10 @@
    {
     "at": "2026-12-10T17:12-05:00",
     "stage": "shopping line correction of recommendations-line JSON (wrong emerald/gold branding, created logo): real badge downloaded, new black/hot-pink heroes generated, PIL finish (Canva cannot upload local)"
+   },
+   {
+    "at": "2026-12-10T17:48-05:00",
+    "stage": "shopping Run 31 fix: logo.style=original (auto mono masked opaque real badge to blank white circle on dark surfaces), removed duplicate Contact nav item (nav CTA remains), short footer about to avoid truncation"
    }
   ],
   "builtFrom": [
@@ -20,30 +24,30 @@
   },
   "fieldGaps": [
    "HOURS CONFLICT: Facebook Page shows 'Always open'; real logo prints Mon-Fri 9:00 AM-5:00 PM, Sat 9:00 AM-12:00 PM, Sun Closed, Call or Text 24/7 765-469-2355. Structured logo hours used; conflict flagged, confirm with owner before any send",
-   "No website/email/IG verified \u2014 email null; contact phone (765) 469-2355 + Messenger/Facebook",
+   "No website/email/IG verified — email null; contact phone (765) 469-2355 + Messenger/Facebook",
    "Rating omitted deliberately: Facebook showed 96% recommend (24 reviews) Dec 10 2026, volatile; no review text used, rating/reviewCount null",
-   "Recent posts (2003 GMC Sierra 1500 Long Bed 159k $5,995+tax; 2017 Jeep Grand Cherokee LIMITED 137k $11,995+tax) availability uncertain \u2014 copy frames recently posted, no prices in page copy, call for availability",
-   "No financing/warranty/delivery/repairs/terms verified \u2014 none claimed; imagery illustrative, not actual inventory",
+   "Recent posts (2003 GMC Sierra 1500 Long Bed 159k $5,995+tax; 2017 Jeep Grand Cherokee LIMITED 137k $11,995+tax) availability uncertain — copy frames recently posted, no prices in page copy, call for availability",
+   "No financing/warranty/delivery/repairs/terms verified — none claimed; imagery illustrative, not actual inventory",
    "Canva deviation: connector cannot upload local files / create-design has no asset input; PIL finish (brightness/contrast/crop), Canva NOT claimed (shopping precedent)",
-   "Logo step 1 real badge from Facebook photo, ellipse-matted (black badge interior kept by design \u2014 transparency would destroy badge), QA white/dark/mid/site-bg + zoom clean; withName=true (small badge text illegible at nav size)",
+   "Logo step 1 real badge from Facebook photo, ellipse-matted (black badge interior kept by design — transparency would destroy badge), QA white/dark/mid/site-bg + zoom clean; withName=true (small badge text illegible at nav size)",
    "Hero render-size: desktop 2048x1152 black SUV ~58% W x ~82% H right side, left dark; mobile 1152x2048 SUV ~100% W x ~55% H; realism inspected, pink neon reflections stylized but photoreal vehicles/pavement, no text/logos/people",
    "Image count 14 instances: 2 hero + 4 services + 8 gallery (new hero crops + inspected reused stills)"
   ],
   "fonts": {
    "accent": false,
    "body": "Archivo",
-   "chosen": "Righteous/Archivo \u2014 CORRECT retro auto-signage character, READABLE clean headings/body; combo unused elsewhere in fleet (Righteous elsewhere pairs Instrument/Poppins/Barlow)",
+   "chosen": "Righteous/Archivo — CORRECT retro auto-signage character, READABLE clean headings/body; combo unused elsewhere in fleet (Righteous elsewhere pairs Instrument/Poppins/Barlow)",
    "display": "Righteous",
    "identified": "Real badge: retro hot-pink script + bold brush/condensed sans BUY SELL TRADE; script lives only in logo"
   },
   "tone": "clear-process",
   "type": "shopping"
  },
- "about": "Cash Money Cars LLC is an automotive dealership in Peru, Indiana: buy, sell, trade. Find the lot at 608 W Main St \u2014 Monday to Friday 9 to 5, Saturday 9 to noon \u2014 or call or text (765) 469-2355 anytime about what is currently available.",
+ "about": "Cash Money Cars LLC is an automotive dealership in Peru, Indiana: buy, sell, trade. Find the lot at 608 W Main St — Monday to Friday 9 to 5, Saturday 9 to noon — or call or text (765) 469-2355 anytime about what is currently available.",
  "address": "608 W Main St, Peru, IN 46970",
  "announcement": {
-  "hours": "Mon\u2013Fri 9\u20135 \u00b7 Sat 9\u201312",
-  "mobilePill": "Buy \u00b7 Sell \u00b7 Trade",
+  "hours": "Mon–Fri 9–5 · Sat 9–12",
+  "mobilePill": "Buy · Sell · Trade",
   "showAddress": true
  },
  "booking": {
@@ -52,20 +56,20 @@
   "closedDays": [
    0
   ],
-  "closedNote": "Closed Sunday \u2014 call or text (765) 469-2355 anytime.",
+  "closedNote": "Closed Sunday — call or text (765) 469-2355 anytime.",
   "extraField": {
    "label": "I want to",
-   "placeholder": "Buy, sell or trade\u2026"
+   "placeholder": "Buy, sell or trade…"
   },
   "eyebrow": "Contact",
   "footnote": null,
   "notesField": {
    "label": "Your message",
-   "placeholder": "What are you looking for, or what do you have to sell or trade?\u2026"
+   "placeholder": "What are you looking for, or what do you have to sell or trade?…"
   },
   "slots": null,
   "submitLabel": "Contact the Lot",
-  "text": "This concept form shows how inquiries could work on a finished site. Today, call or text (765) 469-2355 (24/7, per the lot's own badge), message the Facebook page, or visit 608 W Main St, Peru, IN 46970 \u2014 Mon\u2013Fri 9:00 AM\u20135:00 PM, Sat 9:00 AM\u201312:00 PM.",
+  "text": "This concept form shows how inquiries could work on a finished site. Today, call or text (765) 469-2355 (24/7, per the lot's own badge), message the Facebook page, or visit 608 W Main St, Peru, IN 46970 — Mon–Fri 9:00 AM–5:00 PM, Sat 9:00 AM–12:00 PM.",
   "title": [
    "Call or",
    "Stop By."
@@ -73,8 +77,8 @@
  },
  "businessName": "Cash Money Cars LLC",
  "ctaBand": {
-  "bookLabel": "Contact the Lot \u2193",
-  "callLabel": "Buy \u00b7 Sell \u00b7 Trade",
+  "bookLabel": "Contact the Lot ↓",
+  "callLabel": "Buy · Sell · Trade",
   "kicker": "608 W Main St, Peru, IN 46970",
   "title": "Looking for a used car in Peru?"
  },
@@ -94,7 +98,7 @@
   "display": "Righteous"
  },
  "footer": {
-  "about": null,
+  "about": "Automotive dealership in Peru, Indiana — buy, sell, trade at 608 W Main St.",
   "button": {
    "label": "Contact the Lot",
    "target": "schedule"
@@ -141,7 +145,7 @@
   ]
  },
  "guarantee": null,
- "headline": "Used Cars in Peru \u2014 Buy, Sell, Trade",
+ "headline": "Used Cars in Peru — Buy, Sell, Trade",
  "hero": {
   "background": {
    "desktop": "generated/cash-money-cars-hero.jpg",
@@ -149,7 +153,7 @@
    "video": null,
    "videoMobile": null
   },
-  "eyebrow": "Peru, Indiana \u00b7 Used Car Dealership",
+  "eyebrow": "Peru, Indiana · Used Car Dealership",
   "headline": [
    "Buy. Sell.",
    "*Trade.*"
@@ -165,7 +169,7 @@
   },
   "stats": [
    {
-    "label": "Buy \u00b7 Sell \u00b7 Trade",
+    "label": "Buy · Sell · Trade",
     "value": "3"
    },
    {
@@ -180,12 +184,12 @@
  },
  "hours": [
   {
-   "days": "Monday \u2013 Friday",
-   "time": "9:00 AM \u2013 5:00 PM"
+   "days": "Monday – Friday",
+   "time": "9:00 AM – 5:00 PM"
   },
   {
    "days": "Saturday",
-   "time": "9:00 AM \u2013 12:00 PM"
+   "time": "9:00 AM – 12:00 PM"
   },
   {
    "closed": true,
@@ -194,7 +198,7 @@
   },
   {
    "days": "Call or Text",
-   "time": "24/7 \u00b7 (765) 469-2355"
+   "time": "24/7 · (765) 469-2355"
   }
  ],
  "lead": {
@@ -210,6 +214,7 @@
  "logo": {
   "alt": "Cash Money Cars LLC",
   "src": "generated/cash-money-cars-logo.png",
+  "style": "original",
   "withName": true
  },
  "map": {
@@ -230,10 +235,6 @@
   {
    "label": "Gallery",
    "target": "gallery"
-  },
-  {
-   "label": "Contact",
-   "target": "schedule"
   }
  ],
  "navCta": {
@@ -265,12 +266,12 @@
     "title": "Three Ways"
    },
    {
-    "body": "Inventory moves fast. Recently posted examples included a 2003 GMC Sierra and a 2017 Jeep Grand Cherokee Limited \u2014 call or text for what is actually available now.",
+    "body": "Inventory moves fast. Recently posted examples included a 2003 GMC Sierra and a 2017 Jeep Grand Cherokee Limited — call or text for what is actually available now.",
     "icon": "phone",
     "title": "Call First"
    },
    {
-    "body": "Monday\u2013Friday 9 to 5, Saturday 9 to noon, Sunday closed \u2014 and the badge says call or text 24/7 at (765) 469-2355.",
+    "body": "Monday–Friday 9 to 5, Saturday 9 to noon, Sunday closed — and the badge says call or text 24/7 at (765) 469-2355.",
     "icon": "clock",
     "title": "Lot Hours"
    }
@@ -290,7 +291,7 @@
  ],
  "services": [
   {
-   "blurb": "Used vehicles for sale in Peru. Call for what is on the lot today \u2014 this concept shows no invented listings or prices.",
+   "blurb": "Used vehicles for sale in Peru. Call for what is on the lot today — this concept shows no invented listings or prices.",
    "icon": "key",
    "image": "generated/cash-money-cars-gen-1.jpg",
    "name": "Buy a Used Vehicle"
@@ -302,13 +303,13 @@
    "name": "Sell Your Vehicle"
   },
   {
-   "blurb": "Buy, sell, trade \u2014 ask about trading your current vehicle toward another.",
+   "blurb": "Buy, sell, trade — ask about trading your current vehicle toward another.",
    "icon": "truck",
    "image": "generated/cash-money-cars-gen-2.jpg",
    "name": "Trade"
   },
   {
-   "blurb": "A finished site would showcase the real current inventory here. Recently posted on Facebook: a 2003 GMC Sierra 1500 Long Bed and a 2017 Jeep Grand Cherokee Limited \u2014 call or text (765) 469-2355 for current availability.",
+   "blurb": "A finished site would showcase the real current inventory here. Recently posted on Facebook: a 2003 GMC Sierra 1500 Long Bed and a 2017 Jeep Grand Cherokee Limited — call or text (765) 469-2355 for current availability.",
    "icon": "camera",
    "image": "generated/cash-money-cars-gen-4.jpg",
    "name": "Current Inventory"
@@ -316,9 +317,9 @@
  ],
  "servicesSection": {
   "button": null,
-  "eyebrow": "Buy \u00b7 Sell \u00b7 Trade",
-  "featuredLabel": "Ask About This \u2192",
-  "text": "What Cash Money Cars LLC does, from its own Facebook page. Imagery is illustrative concept photography, not its actual inventory \u2014 no vehicles, prices or financing are advertised here.",
+  "eyebrow": "Buy · Sell · Trade",
+  "featuredLabel": "Ask About This →",
+  "text": "What Cash Money Cars LLC does, from its own Facebook page. Imagery is illustrative concept photography, not its actual inventory — no vehicles, prices or financing are advertised here.",
   "title": "Buy, Sell, Trade."
  },
  "slug": "cash-money-cars",
@@ -331,6 +332,6 @@
   "primary": "#E33872"
  },
  "town": "Peru, IN",
- "trade": "Used car dealership \u2014 buy, sell, trade",
+ "trade": "Used car dealership — buy, sell, trade",
  "vibe": "bold"
 }
