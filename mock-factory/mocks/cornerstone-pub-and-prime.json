@@ -1,0 +1,354 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T05:49-05:00",
+        "stage": "Run 19 (shopping category builder): #578 Cornerstone Pub and Prime page-level verification — facebook-cli post read confirmed the Page's own Dec 8, 2026 Shopify ask; live Page check in signed-in Chrome confirmed the Page itself publishes the Wyoming, MN address, phone and email (identity verified, no same-name guessing)."
+      },
+      {
+        "at": "2026-12-10T05:52-05:00",
+        "stage": "Research: the business's own website (cornerstonepubandprime.com) fetched — Reservations page confirms address/phone/email and the parties-of-7+ rule; Events page gives published game-day Power Hour specials; Rewards sticker gives the real badge logo style and rewards facts; their real bar-interior photo pulled to research/."
+      },
+      {
+        "at": "2026-12-10T05:55-05:00",
+        "stage": "Assets: heroes (desktop + mobile compositions) + 4 thematic stills generated with Muse media tools, all realism-inspected PASS (desktop subject right / clean left third; mobile burger ~55% of frame height, large and unmistakable); their real bar photo kept for gallery/process; wordmark recreated in their badge style (white condensed lettering + red street-lamp motif, matching their own Rewards badge) on black, hand-matted (Logan recipe), QA composites on white/dark/mid/cream PASS on dark surfaces (white lettering is the brand's own treatment; factory picks per-surface variant)."
+      },
+      {
+        "at": "2026-12-10T06:00-05:00",
+        "stage": "JSON written (rich Eclipse schema): model3d=burger, particles=true explicitly, map set (26753 Forest Blvd, Wyoming, MN 55092, z15), fonts Oswald/Barlow/Fraunces recorded with both Dec-1 checks."
+      }
+    ],
+    "builtFrom": [
+      "Hunt log #578 (FB, Dec 9, 2026 filing; post dated Dec 8, 2026, owner Page): 'Who do we know that can Set Up and Design a simple Shopify website for us?'",
+      "facebook-cli post read, Dec 10, 2026: post by the Cornerstone Pub and Prime Page itself (owner_id 100063487305877), 49 comments at read",
+      "Live Page check in Ju's signed-in Chrome, Dec 10, 2026: Page publishes address 26753 Forest Blvd, Wyoming, MN 55092-8022, phone (651) 462-1211, email cornerstonepubandprime@gmail.com, website cornerstonepubandprime.com, category American Restaurant, services Dine-in / Outdoor seating / In-store pickup, est. 1989 by Paul Raduenz, 13K followers, 86% recommend (667 reviews)",
+      "cornerstonepubandprime.com (fetched Dec 10, 2026): site title 'Best Burgers in Wyoming, MN'; Reservations page — parties of 7+ only, call to reserve, same address/phone/email; Events page — Vikings Power Hour and game-time specials with published prices; Rewards sticker — BOGO Free Burger, 1 point per $1, $10 off at 250 points, birthday reward, and the black/red/white badge logo"
+    ],
+    "colors": {
+      "dark": "#17110D",
+      "primary": "#A6192E",
+      "source": "Their own badge/Rewards artwork: black ground, deep red band, white condensed lettering; the pub's dark wood and neon interior photo confirms the black + red identity."
+    },
+    "fieldGaps": [
+      "hours: no day-by-day hours are published on their Page or their website (the Page showed only 'Closed now') — hours rows are descriptive lines in their own service words, not invented opening hours.",
+      "menu prices: none published except the game-day specials on their own Events page ($2 16oz domestic tap during Power Hour, $3 single-patty smash burgers, $7 boneless wings / chicken strip baskets / smash burgers at game time, $5 34oz mugs, $5 cocktails, $2 bomb shots) — services carry no invented prices; the specials appear only in the game-day copy where they are published.",
+      "rating/reviews: no star rating verified — rating null, reviews empty, section hidden. Their Page's '86% recommend (667 reviews)' is a Facebook recommend figure; it appears only as a clearly-labeled hero stat, never as stars or testimonials.",
+      "existing Shopify URL: none — that is the ask; their current site is a Squarespace site (cornerstonepubandprime.com), recorded as the site situation (has-website; the mock is the new Shopify-style storefront they asked for).",
+      "logo: no standalone logo file is published (their site header is text; the current FB profile art is a seasonal Christmas variant) — the badge on their own Rewards sticker set the style, and the wordmark was recreated from it (white condensed lettering, red street-lamp motif, red PUB AND PRIME line) on black and hand-matted per the Logan recipe (sourcing step 2, recorded); QA composites PASS.",
+      "Canva finish: Canva connector step not run — PIL prep used (peer precedent in this category, recorded honestly); heroes are the Muse-generated files, colour/contrast as generated."
+    ],
+    "fonts": {
+      "display": "Oswald",
+      "body": "Barlow",
+      "accent": "Fraunces",
+      "identified": "Their badge lettering is a white condensed slab-style cap (CORNERSTONE) over a red band, with clean sans supporting text on their site and sticker.",
+      "chosen": "Oswald display (tall condensed caps — the closest factory match to the badge's condensed lettering) + Barlow body (clean, sturdy pub sans) + Fraunces accent. CORRECT check: matches the badge's condensed-cap voice and black/red pub identity; differs from the other food mocks (Fraunces/Figtree warm defaults, Cormorant/Jost). READABLE check: Oswald and Barlow are clean, highly legible Google Fonts; no script/display face in page text."
+    }
+  },
+  "about": "Cornerstone Pub and Prime is Wyoming, Minnesota's American pub and steakhouse — 'The Heart of Wyoming' since Paul Raduenz established the Cornerstone in 1989. It is known for prime rib, the best burgers in Wyoming, the best breakfast in town and its world-famous Bloody Marys, with local beers on tap, seafood options, game-day events and a food truck. This concept shows the simple Shopify storefront they asked for: the menu, pickup ordering, rewards and big-party reservations, all in one place.",
+  "address": "26753 Forest Blvd, Wyoming, MN 55092",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Call the Pub",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Parties of 7 or more · By phone",
+    "cardTitle": "Book the Big Table",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Party size",
+      "placeholder": "7 or more — smaller parties are walk-ins"
+    },
+    "eyebrow": "Reservations",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything the crew should know?",
+      "placeholder": "Date, time, occasion…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Table",
+    "text": "The Cornerstone's own rule: reservations are for parties of 7 or more — everything else is walk-ins only. Call (651) 462-1211 and a staff member will take your information; a manager confirms as soon as possible.",
+    "title": [
+      "Book the",
+      "Big Table"
+    ]
+  },
+  "businessName": "Cornerstone Pub and Prime",
+  "ctaBand": {
+    "bookLabel": "Book the Big Table ↓",
+    "callLabel": null,
+    "kicker": "Prime Rib · Burgers · Breakfast · Bloody Marys · Local Taps",
+    "title": [
+      "Eat Like",
+      "Wyoming."
+    ]
+  },
+  "ctaText": "Call the Pub",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "cornerstonepubandprime@gmail.com",
+  "fonts": {
+    "display": "Oswald",
+    "body": "Barlow",
+    "accent": "Fraunces"
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Book the Big Table",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Wyoming, MN",
+    "title": "Cornerstone Pub and Prime."
+  },
+  "gallery": {
+    "eyebrow": "CORNERSTONE PUB AND PRIME",
+    "images": [
+      {
+        "alt": "Prime rib, loaded baked potato and a pint on a dark wood pub table",
+        "src": "generated/cornerstone-pub-and-prime-hero.jpg"
+      },
+      {
+        "alt": "Inside the Cornerstone — the wood bar under the neon signs (their own photo)",
+        "src": "generated/cornerstone-pub-and-prime-photo-1.jpg"
+      },
+      {
+        "alt": "Carved prime rib on a wooden board with rosemary and coarse salt",
+        "src": "generated/cornerstone-pub-and-prime-gen-1.jpg"
+      },
+      {
+        "alt": "Beer taps and two fresh pints on the dark wood bar",
+        "src": "generated/cornerstone-pub-and-prime-gen-4.jpg"
+      },
+      {
+        "alt": "Pub breakfast — eggs, hash browns, bacon, toast and coffee by the window",
+        "src": "generated/cornerstone-pub-and-prime-gen-2.jpg"
+      },
+      {
+        "alt": "A loaded Bloody Mary on the bar with celery, olives and lemon",
+        "src": "generated/cornerstone-pub-and-prime-gen-3.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Prime Rib, Burgers & Local Taps in Wyoming, MN",
+  "hero": {
+    "background": {
+      "desktop": "generated/cornerstone-pub-and-prime-hero.jpg",
+      "mobile": "generated/cornerstone-pub-and-prime-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "American Pub & Steakhouse · Wyoming, MN",
+    "headline": [
+      "Prime Rib,",
+      "Burgers &",
+      "*Local Taps*"
+    ],
+    "primaryCta": {
+      "label": "Call the Pub",
+      "target": "call"
+    },
+    "scrollCue": "See the Menu",
+    "secondaryCta": {
+      "label": "Book the Big Table",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Serving Wyoming since",
+        "value": "1989"
+      },
+      {
+        "label": "Facebook followers",
+        "value": "13K"
+      },
+      {
+        "label": "Recommend on Facebook (667 reviews)",
+        "value": "86%"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Dine-In",
+      "time": "Walk-ins welcome — reservations for parties of 7 or more, by phone"
+    },
+    {
+      "days": "Pickup",
+      "time": "In-store pickup — call (651) 462-1211"
+    },
+    {
+      "days": "Game Days",
+      "time": "Power Hour before kickoff + game-time specials — see their Events page"
+    },
+    {
+      "days": "Hours",
+      "time": "See facebook.com/cornerstonepubandprime for today's hours"
+    }
+  ],
+  "lead": {
+    "askQuote": "Who do we know that can Set Up and Design a simple Shopify website for us?",
+    "askType": "shopping",
+    "askerName": "Cornerstone Pub and Prime",
+    "notes": "Shopping / how-to-buy ask (Q8): the business's own Page asks who can set up and design a simple Shopify website for them. Hunt log #578, FB post Dec 8, 2026. Business verified at page level Dec 10, 2026 (Page publishes its Wyoming, MN address, phone and email; own Squarespace site confirms the same facts). Type=shopping, tone=clear-process.",
+    "platform": "Facebook",
+    "postDate": "2026-12-08",
+    "sourceUrl": "https://www.facebook.com/cornerstonepubandprime/posts/pfbid0SGPmPJYQKVTUye7J1Kz3syXzpyjz9Nkg4AfPsqHyBYHe6naD8p6c417msNCXZFUnl",
+    "sourcePostUrl": "https://www.facebook.com/cornerstonepubandprime/posts/pfbid0SGPmPJYQKVTUye7J1Kz3syXzpyjz9Nkg4AfPsqHyBYHe6naD8p6c417msNCXZFUnl"
+  },
+  "logo": {
+    "alt": "Cornerstone Pub and Prime",
+    "src": "generated/cornerstone-pub-and-prime-logo.png",
+    "withName": false
+  },
+  "map": {
+    "query": "26753 Forest Blvd, Wyoming, MN 55092",
+    "zoom": 15
+  },
+  "model3d": "burger",
+  "model3dTrade": "food/burgers, diner",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Menu",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Reservations",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Call Now",
+    "target": "call"
+  },
+  "phone": "(651) 462-1211",
+  "press": null,
+  "process": {
+    "eyebrow": "The Heart of Wyoming",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Cornerstone Rewards: a BOGO free burger for joining",
+      "Earn 1 point for every $1 spent — $10 off at 250 points",
+      "A special reward for your birthday",
+      "Game-day Power Hour deals before every Vikings game"
+    ],
+    "promisesTitle": "Cornerstone Rewards",
+    "steps": [
+      {
+        "body": "Paul Raduenz established the Cornerstone in 1989 — the Page calls it 'The Heart of Wyoming,' and the whole town eats here.",
+        "icon": "building",
+        "title": "Since 1989"
+      },
+      {
+        "body": "Order ahead for in-store pickup right here in the new storefront — or just walk in; walk-ins are the house rule.",
+        "icon": "shopping-bag",
+        "title": "Order Pickup Online"
+      },
+      {
+        "body": "Parties of 7 or more reserve by phone: call (651) 462-1211 and a manager confirms your table.",
+        "icon": "user-group",
+        "title": "Big Parties Call"
+      },
+      {
+        "body": "Power Hour runs before kickoff with $2 domestic taps and $3 smash burgers, and the giveaways roll all game long.",
+        "icon": "trophy",
+        "title": "Game Day at the Cornerstone"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Prime Rib",
+      "blurb": "The 'Prime' in Pub and Prime — mouthwatering prime rib, the plate the Cornerstone is known for.",
+      "icon": "fire",
+      "image": "generated/cornerstone-pub-and-prime-gen-1.jpg"
+    },
+    {
+      "name": "Burgers",
+      "blurb": "Their own site says it plain: the best burgers in Wyoming, MN — smash burgers included.",
+      "icon": "star",
+      "image": "generated/cornerstone-pub-and-prime-hero-mobile.jpg"
+    },
+    {
+      "name": "Breakfast",
+      "blurb": "'The Best Breakfast in town' — their words, from the Cornerstone's own Page.",
+      "icon": "sun",
+      "image": "generated/cornerstone-pub-and-prime-gen-2.jpg"
+    },
+    {
+      "name": "Bloody Marys",
+      "blurb": "World Famous Bloody Marys — again, their words, and the regulars back them up.",
+      "icon": "sparkles",
+      "image": "generated/cornerstone-pub-and-prime-gen-3.jpg"
+    },
+    {
+      "name": "Local Beers on Tap",
+      "blurb": "Local beers on tap, poured at the long wood bar under the neon.",
+      "icon": "beaker",
+      "image": "generated/cornerstone-pub-and-prime-gen-4.jpg"
+    },
+    {
+      "name": "Seafood & Pub Favorites",
+      "blurb": "A variety of seafood options alongside the pub favorites — dine in, sit outside, or grab pickup.",
+      "icon": "heart",
+      "image": "generated/cornerstone-pub-and-prime-hero.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The Menu",
+    "featuredLabel": "Call to Order →",
+    "text": "Prime rib, burgers, breakfast, Bloody Marys, seafood and local taps — the Cornerstone's real lineup, ready for online pickup ordering in the Shopify storefront they asked for.",
+    "title": "The Pub Lineup."
+  },
+  "slug": "cornerstone-pub-and-prime",
+  "social": {
+    "facebook": "https://www.facebook.com/cornerstonepubandprime",
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#A6192E",
+    "dark": "#17110D"
+  },
+  "town": "Wyoming, MN",
+  "trade": "American Restaurant — Pub & Steakhouse",
+  "vibe": "warm"
+}
