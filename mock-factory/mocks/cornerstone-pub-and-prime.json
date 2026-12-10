@@ -109,7 +109,7 @@
     },
     "extraLink": null,
     "kicker": "Wyoming, MN",
-    "title": "Cornerstone Pub and Prime."
+    "title": "Cornerstone."
   },
   "gallery": {
     "eyebrow": "CORNERSTONE PUB AND PRIME",
@@ -166,8 +166,8 @@
     },
     "stats": [
       {
-        "label": "Serving Wyoming since",
-        "value": "1989"
+        "label": "Years in Wyoming — since 1989",
+        "value": "37"
       },
       {
         "label": "Facebook followers",
@@ -181,7 +181,7 @@
   },
   "hours": [
     {
-      "days": "Dine-In",
+      "days": "Dining",
       "time": "Walk-ins welcome — reservations for parties of 7 or more, by phone"
     },
     {
@@ -189,12 +189,12 @@
       "time": "In-store pickup — call (651) 462-1211"
     },
     {
-      "days": "Game Days",
+      "days": "Games",
       "time": "Power Hour before kickoff + game-time specials — see their Events page"
     },
     {
-      "days": "Hours",
-      "time": "See facebook.com/cornerstonepubandprime for today's hours"
+      "days": "Today",
+      "time": "See their Facebook Page for today's hours"
     }
   ],
   "lead": {
