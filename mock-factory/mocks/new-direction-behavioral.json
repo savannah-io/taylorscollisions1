@@ -1,0 +1,352 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T12:59-05:00",
+        "stage": "#277 redesign Run 26: identity tie verified (name+LCSW+TN/MD/TX+bilingual+virtual+founder); current Anxiety page + Latinx profile read first-hand; generated imagery. Canva cannot upload local files; PIL finish."
+      }
+    ],
+    "builtFrom": [
+      "Facebook Nov 6 2026 WordPress unfinished-site ask, Angela Tamayo; her Aug 26 group self-description (parent Chrome check)",
+      "https://newdirectionbehavioralservices.us/anxiety/",
+      "https://latinxtherapy.com/therapists/angela-tamayo-lcsw/"
+    ],
+    "colors": {
+      "primary": "#9E4A2B",
+      "dark": "#0C2420",
+      "source": "CHOSEN teal/clay - site palette not sampled in text fetch"
+    },
+    "fieldGaps": [
+      "FB ask names no practice/URL; identity inferential from her own Aug 26 self-description matching exact name/LCSW/TN-MD-TX/bilingual/virtual/founder - recorded",
+      "home/other site pages not indexed/read; only Anxiety page returned - unfinished headings in what was read",
+      "hours not published - descriptive rows",
+      "no office address - telehealth service area, map Tennessee served state not HQ",
+      "prices null except free 15-minute consultation; directory rate/phones not used",
+      "rating/reviews/socials/insurance null",
+      "professional evaluations named on site, no detail invented",
+      "Canva finish could not run: connector only already-public HTTPS, local files must not be published; PIL finish",
+      "logo step 3 created-to-fit: no standalone logo exposed in fetched text",
+      "generated imagery illustrative, not practice photos; no headshot",
+      "brand colours/fonts chosen not sampled",
+      "landing redesign concept, not finished WordPress ask",
+      "model3d laptop checker trade warning - telehealth is delivered by laptop, no therapy model in library"
+    ],
+    "fonts": {
+      "display": "Plus Jakarta Sans",
+      "body": "Manrope",
+      "accent": false,
+      "identified": "Site fonts not exposed in text fetch",
+      "chosen": "Plus Jakarta Sans (unused display in clone)/Manrope; CORRECT calm professional therapy, READABLE clean sans"
+    },
+    "type": "redesign",
+    "tone": "warm collaborative practical"
+  },
+  "about": "New Direction Behavioral Services offers bilingual therapy and professional evaluations for adults across Tennessee, Maryland, and Texas. Led by Angela Tamayo, LCSW, the practice provides compassionate, culturally responsive, evidence-based care through secure telehealth in English and Spanish.",
+  "address": "Secure telehealth across Tennessee, Maryland and Texas — map shows Tennessee, a served state; no office address published",
+  "announcement": {
+    "hours": null,
+    "mobilePill": "Telehealth Therapy",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Telehealth · TN / MD / TX",
+    "cardTitle": "Free 15-Minute Consultation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you looking for?",
+      "placeholder": "Anxiety, ADHD, evaluations…"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything you want to share?",
+      "placeholder": "State, language preference…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Consultation",
+    "text": "This concept form shows how inquiries could work in a finished redesign. Today, call 931-422-8422 (Tennessee) or 323-425-4923 (Maryland), or email contact@newdirectionbehavioralservices.us. Hours are not published on the current site.",
+    "title": [
+      "You Don't Have to",
+      "Manage This Alone"
+    ]
+  },
+  "businessName": "New Direction Behavioral Services",
+  "ctaBand": {
+    "bookLabel": "Free Consultation ↓",
+    "callLabel": "See Services",
+    "kicker": "Anxiety · ADHD · Trauma · OCD · Life Transitions",
+    "title": [
+      "A Space Where You",
+      "Can Feel Understood."
+    ]
+  },
+  "ctaText": "See Therapy Services",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "contact@newdirectionbehavioralservices.us",
+  "fonts": {
+    "display": "Plus Jakarta Sans",
+    "body": "Manrope",
+    "accent": false
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Free Consultation",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Bilingual Telehealth Therapy",
+    "title": "New Direction."
+  },
+  "gallery": {
+    "eyebrow": "A CALMER DIRECTION",
+    "images": [
+      {
+        "alt": "Calm morning window",
+        "src": "generated/new-direction-behavioral-gen-1.jpg"
+      },
+      {
+        "alt": "Organized desk and planner",
+        "src": "generated/new-direction-behavioral-gen-2.jpg"
+      },
+      {
+        "alt": "Safe therapy space",
+        "src": "generated/new-direction-behavioral-gen-3.jpg"
+      },
+      {
+        "alt": "Practical skills notebook",
+        "src": "generated/new-direction-behavioral-gen-4.jpg"
+      },
+      {
+        "alt": "Two mugs in sunlight",
+        "src": "generated/new-direction-behavioral-gen-5.jpg"
+      },
+      {
+        "alt": "Telehealth laptop setup",
+        "src": "generated/new-direction-behavioral-gen-6.jpg"
+      },
+      {
+        "alt": "Telehealth therapy corner",
+        "src": "generated/new-direction-behavioral-hero.jpg"
+      },
+      {
+        "alt": "Armchair and plant by window",
+        "src": "generated/new-direction-behavioral-hero-mobile.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Bilingual Telehealth Therapy for Adults",
+  "hero": {
+    "background": {
+      "desktop": "generated/new-direction-behavioral-hero.jpg",
+      "mobile": "generated/new-direction-behavioral-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Tennessee · Maryland · Texas · Telehealth",
+    "headline": [
+      "Therapy in",
+      "English",
+      "*y Español.*"
+    ],
+    "primaryCta": {
+      "label": "See Therapy Services",
+      "target": "services"
+    },
+    "scrollCue": "See Services",
+    "secondaryCta": {
+      "label": "Free Consultation",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "States served by telehealth",
+        "value": "3"
+      },
+      {
+        "label": "Languages — English and Spanish",
+        "value": "2"
+      },
+      {
+        "label": "First consultation, free",
+        "value": "15 min"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Hours",
+      "time": "Not published — contact to schedule"
+    },
+    {
+      "days": "Consultation",
+      "time": "First 15 minutes free"
+    },
+    {
+      "days": "Sessions",
+      "time": "Secure telehealth, English / Spanish"
+    },
+    {
+      "days": "Serving",
+      "time": "Tennessee, Maryland & Texas"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "redesign",
+    "askerName": "Angela Tamayo",
+    "notes": "#277 Nov 6 WordPress help completing unfinished private practice site, summarized; identity via her Aug 26 self-description + Latinx/current site exact match.",
+    "platform": "Facebook",
+    "postDate": "2026-11-06",
+    "sourceUrl": "https://www.facebook.com/groups/966958588379475/?multi_permalinks=1624802355928425&hoisted_section_header_type=recently_seen",
+    "sourcePostUrl": "https://www.facebook.com/groups/966958588379475/?multi_permalinks=1624802355928425&hoisted_section_header_type=recently_seen"
+  },
+  "logo": {
+    "alt": "New Direction Behavioral Services",
+    "src": "generated/new-direction-behavioral-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Tennessee",
+    "zoom": 6
+  },
+  "model3d": "laptop",
+  "model3dTrade": "telehealth therapy",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Free Consultation",
+    "target": "schedule"
+  },
+  "phone": "931-422-8422",
+  "press": null,
+  "process": {
+    "eyebrow": "What Therapy Looks Like",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Cognitive Behavioral Therapy",
+      "Acceptance and Commitment Therapy",
+      "DBT skills",
+      "Trauma-informed approaches"
+    ],
+    "promisesTitle": "Approaches",
+    "steps": [
+      {
+        "body": "Your first 15-minute consultation is free — start with what feels most important to you.",
+        "icon": "chat",
+        "title": "Free Consultation"
+      },
+      {
+        "body": "Warm, collaborative and practical. You do not need to arrive with the right words or a clear plan.",
+        "icon": "heart",
+        "title": "Your Goals, Together"
+      },
+      {
+        "body": "Culture, family expectations and life experiences shape how we express emotions and seek help.",
+        "icon": "globe",
+        "title": "Culturally Responsive"
+      },
+      {
+        "body": "Speak English, Spanish, or move between both — whatever helps you express yourself most comfortably.",
+        "icon": "sparkles",
+        "title": "English y Español"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Anxiety & Overwhelm",
+      "blurb": "For constant worry, racing thoughts and panic — practical tools to feel less controlled by anxious thoughts.",
+      "icon": "sun",
+      "image": "generated/new-direction-behavioral-gen-1.jpg"
+    },
+    {
+      "name": "ADHD Support",
+      "blurb": "ADHD-CCSP certified support for attention, organization, time management and follow-through, without shame.",
+      "icon": "clipboard-check",
+      "image": "generated/new-direction-behavioral-gen-2.jpg"
+    },
+    {
+      "name": "Trauma-Informed Therapy",
+      "blurb": "Compassionate, evidence-based care that makes room for what hurts, at your pace.",
+      "icon": "shield-check",
+      "image": "generated/new-direction-behavioral-gen-3.jpg"
+    },
+    {
+      "name": "OCD Support",
+      "blurb": "Support for obsessive-compulsive symptoms, incorporating Exposure and Response Prevention when appropriate.",
+      "icon": "check-badge",
+      "image": "generated/new-direction-behavioral-gen-4.jpg"
+    },
+    {
+      "name": "Relationships & Transitions",
+      "blurb": "Relationship stress, family expectations, boundaries, identity, belonging and life transitions.",
+      "icon": "user-group",
+      "image": "generated/new-direction-behavioral-gen-5.jpg"
+    },
+    {
+      "name": "Professional Evaluations",
+      "blurb": "Professional evaluations for adults, as named on the current site — ask what fits your needs.",
+      "icon": "chat",
+      "image": "generated/new-direction-behavioral-gen-6.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Therapy & Evaluations",
+    "featuredLabel": "Ask About This →",
+    "text": "Secure telehealth for adults in Tennessee, Maryland and Texas, in English, Spanish, or between both. Imagery here is illustrative concept photography.",
+    "title": "Support That Fits Your Life."
+  },
+  "slug": "new-direction-behavioral",
+  "social": {
+    "facebook": null,
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#9E4A2B",
+    "dark": "#0C2420"
+  },
+  "town": "Tennessee, Maryland & Texas",
+  "trade": "Bilingual telehealth therapy",
+  "vibe": "warm"
+}
