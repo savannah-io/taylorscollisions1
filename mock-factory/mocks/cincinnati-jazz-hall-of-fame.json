@@ -1,0 +1,349 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-10T13:55-05:00",
+    "stage": "#462 redesign: FB post+20 comments (current site named in comments), current About/Contact/Leaders read first-hand; Canva cannot upload local, PIL finish"
+   }
+  ],
+  "builtFrom": [
+   "Facebook Sep 6 2026 Wix redesign ask by Paul Gibby",
+   "https://www.cincyjazzhof.org/about-us",
+   "https://www.cincyjazzhof.org/contact-us",
+   "https://www.cincyjazzhof.org/our-leaders"
+  ],
+  "colors": {
+   "primary": "#8A5A12",
+   "dark": "#101830",
+   "source": "CHOSEN navy/gold jazz palette; Wix palette not sampled in text fetch"
+  },
+  "fieldGaps": [
+   "Paul Gibby is board Website lead, not owner; organization-direct ask, not client intermediary - recorded",
+   "comment naming cincyjazzhof.org had no author field in connector; site Leaders page independently lists Paul Gibby, Website",
+   "hours not published - descriptive program rows",
+   "current site has inductee years/About/Leaders/Contact; fetched text exposed no standalone logo, social URL, donation/membership prices",
+   "prices null except published five 2025 scholarships at $1,000 each",
+   "rating/reviews null",
+   "Canva could not run: local files cannot be uploaded, create-design no asset input; PIL finish",
+   "logo step 3 created-to-fit (no standalone logo in fetched pages), QA composite saved",
+   "generated illustrative imagery, not CJHOF people/venue; 4 unique generations + crops",
+   "brand colours/fonts chosen not sampled",
+   "landing redesign concept, not finished Wix redesign",
+   "address is published contact address; map uses it"
+  ],
+  "fonts": {
+   "display": "Oswald",
+   "body": "Jost",
+   "accent": false,
+   "identified": "Wix fonts not exposed",
+   "chosen": "Oswald/Jost CORRECT jazz-poster condensed + READABLE clean sans"
+  },
+  "type": "redesign",
+  "tone": "celebratory historic educational"
+ },
+ "about": "Founded in 2015 by local jazz lovers, the Cincinnati Jazz Hall of Fame brings recognition to Cincinnati's storied jazz scene and rich musical history \u2014 honoring musicians each spring and supporting the next generation through scholarships, Jazz at Dusk, and master classes.",
+ "address": "192 Penfield Lane, Cincinnati, OH 45238",
+ "announcement": {
+  "hours": null,
+  "mobilePill": "Cincinnati Jazz",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Cincinnati, OH",
+  "cardTitle": "Get Involved",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "I am interested in",
+   "placeholder": "Inductions, scholarships, Jazz at Dusk\u2026"
+  },
+  "eyebrow": "Contact",
+  "footnote": null,
+  "notesField": {
+   "label": "Your message",
+   "placeholder": "How would you like to get involved?"
+  },
+  "slots": null,
+  "submitLabel": "Contact the Hall",
+  "text": "This concept form shows how inquiries could work in a finished redesign. Today, call 513-207-0476 or email kaycaseycinti@aol.com. Hours are not published on the current site.",
+  "title": [
+   "Help Cincinnati",
+   "Jazz Swing On"
+  ]
+ },
+ "businessName": "Cincinnati Jazz Hall of Fame",
+ "ctaBand": {
+  "bookLabel": "Get Involved \u2193",
+  "callLabel": "Explore Programs",
+  "kicker": "Inductions \u00b7 Scholarships \u00b7 Jazz at Dusk \u00b7 Master Classes",
+  "title": "A Storied Scene. A Living Sound."
+ },
+ "ctaText": "Explore the Hall",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "kaycaseycinti@aol.com",
+ "fonts": {
+  "display": "Oswald",
+  "body": "Jost",
+  "accent": false
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Cincinnati Jazz Hall of Fame",
+  "title": "Keep the Music Playing."
+ },
+ "gallery": {
+  "eyebrow": "THE SOUND OF CINCINNATI",
+  "images": [
+   {
+    "alt": "Jazz stage",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-1.jpg"
+   },
+   {
+    "alt": "Jazz instruments",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-2.jpg"
+   },
+   {
+    "alt": "Upright bass",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-3.jpg"
+   },
+   {
+    "alt": "Drum kit",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-4.jpg"
+   },
+   {
+    "alt": "Grand piano",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-5.jpg"
+   },
+   {
+    "alt": "Archtop guitar",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-6.jpg"
+   },
+   {
+    "alt": "Trumpet",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-7.jpg"
+   },
+   {
+    "alt": "Saxophone and trumpet",
+    "src": "generated/cincinnati-jazz-hall-of-fame-gen-8.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Honoring Cincinnati Jazz, Building Its Future",
+ "hero": {
+  "background": {
+   "desktop": "generated/cincinnati-jazz-hall-of-fame-hero.jpg",
+   "mobile": "generated/cincinnati-jazz-hall-of-fame-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Cincinnati, Ohio \u00b7 Founded 2015",
+  "headline": [
+   "Cincinnati",
+   "Jazz",
+   "*Lives Here.*"
+  ],
+  "primaryCta": {
+   "label": "Explore Programs",
+   "target": "services"
+  },
+  "scrollCue": "Explore",
+  "secondaryCta": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Founded by local jazz lovers",
+    "value": "2015"
+   },
+   {
+    "label": "2025 scholarship winners",
+    "value": "5"
+   },
+   {
+    "label": "Each 2025 scholarship",
+    "value": "$1,000"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Hours",
+   "time": "Not published \u2014 contact the Hall"
+  },
+  {
+   "days": "Inductions",
+   "time": "Ceremony each spring"
+  },
+  {
+   "days": "Programs",
+   "time": "Jazz at Dusk \u00b7 master classes \u00b7 mentoring"
+  },
+  {
+   "days": "Contact",
+   "time": "513-207-0476"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "redesign",
+  "askerName": "Paul Gibby",
+  "notes": "#462 Sep 6 Wix redesign recommendations; comments named cincyjazzhof.org; Leaders page lists Paul Gibby, Website.",
+  "platform": "Facebook",
+  "postDate": "2026-09-06",
+  "sourceUrl": "https://www.facebook.com/paul.gibby.12/posts/pfbid0E86Yopydavx2XPYR32KL4BWvB82rPp6XxH5wEvo1hX3gCR9wMq9Vzho8NjxmkVgCl",
+  "sourcePostUrl": "https://www.facebook.com/paul.gibby.12/posts/pfbid0E86Yopydavx2XPYR32KL4BWvB82rPp6XxH5wEvo1hX3gCR9wMq9Vzho8NjxmkVgCl"
+ },
+ "logo": {
+  "alt": "Cincinnati Jazz Hall of Fame",
+  "src": "generated/cincinnati-jazz-hall-of-fame-logo.png",
+  "withName": true
+ },
+ "map": {
+  "query": "192 Penfield Lane Cincinnati OH 45238",
+  "zoom": 13
+ },
+ "model3d": "grand-piano",
+ "model3dTrade": "music",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Get Involved",
+  "target": "schedule"
+ },
+ "phone": "513-207-0476",
+ "press": null,
+ "process": {
+  "eyebrow": "Our Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Rosemary Clooney",
+   "Fred Hersch",
+   "John Von Ohlen",
+   "The Blue Wisp Big Band"
+  ],
+  "promisesTitle": "Among the Honorees",
+  "steps": [
+   {
+    "body": "Local jazz lovers founded the nonprofit to recognize Cincinnati\u2019s storied jazz scene and rich musical history.",
+    "icon": "sparkles",
+    "title": "Founded in 2015"
+   },
+   {
+    "body": "Kay Casey, founder and chairman, leads a board of musicians, educators and jazz supporters.",
+    "icon": "user-group",
+    "title": "Led by Jazz Lovers"
+   },
+   {
+    "body": "S. Sue Brown directs jazz educational programs and founded Jazz at Dusk, master classes, mentoring and scholarship auditions.",
+    "icon": "heart",
+    "title": "Education at the Center"
+   },
+   {
+    "body": "Inductees are nationally recognized musicians and supporters born in Cincinnati or deeply connected to the city.",
+    "icon": "check-badge",
+    "title": "Nationally Recognized"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "name": "Annual Inductions",
+   "blurb": "A spring ceremony honoring musicians and supporters nationally recognized in jazz, born in Cincinnati or shaped by significant time here.",
+   "icon": "sparkles",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-1.jpg"
+  },
+  {
+   "name": "Jazz at Dusk",
+   "blurb": "The Hall's youth jazz program, giving young artists performance opportunities and mentorship.",
+   "icon": "sun",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-2.jpg"
+  },
+  {
+   "name": "Jazz Scholarships",
+   "blurb": "Scholarships in jazz studies for worthy area students \u2014 five 2025 winners each received $1,000.",
+   "icon": "check-badge",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-3.jpg"
+  },
+  {
+   "name": "John DeFoor Master Classes",
+   "blurb": "Donations help fund John DeFoor Master Jazz Classes held in local high schools.",
+   "icon": "chat",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-4.jpg"
+  },
+  {
+   "name": "College Mentoring",
+   "blurb": "College Mentoring and Teaching weekly sessions founded through the Hall's educational programs.",
+   "icon": "user-group",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-5.jpg"
+  },
+  {
+   "name": "Inductee History",
+   "blurb": "Past honorees from 2015 onward, from Rosemary Clooney and Fred Hersch to today's Cincinnati jazz makers.",
+   "icon": "clipboard-check",
+   "image": "generated/cincinnati-jazz-hall-of-fame-gen-6.jpg"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Honor \u00b7 Teach \u00b7 Inspire",
+  "featuredLabel": "Ask About This \u2192",
+  "text": "Inductions, scholarships and educational programs for Cincinnati jazz. Imagery here is illustrative concept photography, not Hall performers or venues.",
+  "title": "Past Masters. Next Generation."
+ },
+ "slug": "cincinnati-jazz-hall-of-fame",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "primary": "#8A5A12",
+  "dark": "#101830"
+ },
+ "town": "Cincinnati, OH",
+ "trade": "Jazz hall of fame and education",
+ "vibe": "warm"
+}
