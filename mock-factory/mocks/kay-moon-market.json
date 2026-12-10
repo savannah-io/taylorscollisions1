@@ -37,7 +37,7 @@
     }
   },
   "about": "Kay Moon Market is an online embroidery and graphic tee shop with 330 graphic tee designs and counting \u2014 mascots, sports, mama & wifey, religious, camo, Christmas and everyday tees, plus embroidered sweatshirts and 3-D printed pieces made in house. Most orders turn around in 5 business days; embroidery takes 12. Warning: our shirts may cause extreme comfort and frequent compliments.",
-  "address": "Online only \u2014 shop the collections, order custom",
+  "address": null,
   "announcement": {
     "hours": null,
     "mobilePill": "5-Day Turnaround",
@@ -92,7 +92,7 @@
     "accent": "Cormorant Garamond"
   },
   "footer": {
-    "about": null,
+    "about": "Kay Moon Market is an online embroidery and graphic tee shop. Most orders turn around in 5 business days; embroidery takes 12.",
     "button": {
       "label": "Custom Order",
       "target": "schedule"
@@ -223,10 +223,6 @@
     {
       "label": "Look",
       "target": "gallery"
-    },
-    {
-      "label": "Custom Order",
-      "target": "schedule"
     }
   ],
   "navCta": {
