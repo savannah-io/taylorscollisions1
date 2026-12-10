@@ -1,0 +1,332 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T15:02-05:00",
+        "stage": "Research verified by parent 2:49-3:02 PM ET; assets generated/inspected; JSON rich schema."
+      }
+    ],
+    "builtFrom": [
+      "Facebook proof post Nov 14 2026",
+      "facebook.com/cathrynwolfewriter profile/About/Contact verified Dec 10 2026",
+      "cathrynwolfe.com Coming Soon check Dec 10 2026"
+    ],
+    "colors": {
+      "primary": "#3B6FD4",
+      "dark": "#0A1026",
+      "source": "Her own graphics: midnight/navy, black, icy electric blue, purple crystals, snow white, ornate gold serif."
+    },
+    "fieldGaps": [
+      "phone: none published — null (factory hides fake phones); email + Facebook Message carry contact.",
+      "hours: none published (author, no premises) — null, not invented.",
+      "address: no street address; Kingsport, TN 37660 from her profile details only. Map query Kingsport, TN 37660.",
+      "book price/format/release date/purchase link/for-sale status: none confirmed — framed first novel/stay tuned, never buy now.",
+      "reviews/rating: none — null/hidden. No other books/services invented.",
+      "logo: step 1 searched (web search found no standalone logo; her graphics are book art, some Facebook-labelled AI content, no real logo file obtained) — step 3 created-to-fit gold crescent/crystal/book emblem matched to her palette and motifs; hand-matted, QA in verify.md.",
+      "images: generated hyper-real atmospheric imagery, unmarked book — NOT her real cover, no person; 4 generations + local crops.",
+      "Canva finish: connector doc states local files cannot be uploaded directly and create-design has no asset input — Canva did NOT run, local PIL finish, not claimed.",
+      "model3d: no book/typewriter model; laptop writing-tool best match.",
+      "IG handle: none verified."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Cormorant Garamond",
+        "body": "Jost",
+        "accent": "Cormorant Garamond"
+      },
+      "identified": "Ornate gold serif in her own graphics.",
+      "why": "CORRECT: Cormorant Garamond high-contrast serif closest library match to ornate gold serif; READABLE: Jost clean body. Distinct from DM Serif/Manrope prior shopping build."
+    }
+  },
+  "about": "Cathryn Wolfe is a Kingsport, Tennessee author of adult dark fantasy blending urban and epic fantasy. Her first novel, Pawns of the Ancients, opens the Crystals of Myst series in The World of Myst.",
+  "address": "Kingsport, TN 37660",
+  "announcement": {
+    "hours": "First novel — stay tuned",
+    "mobilePill": "The Novel",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "News, when there is news",
+    "cardTitle": "Stay Tuned",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What would you like to hear about?",
+      "placeholder": "Release news, the series…"
+    },
+    "eyebrow": "Reader Updates",
+    "footnote": null,
+    "notesField": {
+      "label": "A note for Cathryn",
+      "placeholder": "Questions about the novel…"
+    },
+    "slots": null,
+    "submitLabel": "Keep Me Posted",
+    "text": "Email cathrynwolfewriter@gmail.com, message Cathryn Wolfe on Facebook, or leave a note here. No release date has been announced yet.",
+    "title": [
+      "Be First",
+      "To Know."
+    ]
+  },
+  "businessName": "Cathryn Wolfe",
+  "ctaBand": {
+    "bookLabel": "Stay Tuned ↓",
+    "callLabel": null,
+    "kicker": "Urban Fantasy · Epic Fantasy · Science & Magic",
+    "title": [
+      "A Snowy Night.",
+      "An Old Power."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "cathrynwolfewriter@gmail.com",
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Jost",
+    "accent": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": "Cathryn Wolfe, Kingsport, Tennessee. Adult dark fantasy — Pawns of the Ancients, book one of Crystals of Myst, in The World of Myst.",
+    "button": {
+      "label": "Stay Tuned",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "The World of Myst",
+    "title": "The snow is falling."
+  },
+  "gallery": {
+    "eyebrow": "The World of Myst",
+    "images": [
+      {
+        "src": "generated/cathryn-wolfe-hero.jpg",
+        "alt": "An unmarked navy hardcover with a gold crystal motif among crystals and snow — atmospheric imagery, not the book cover"
+      },
+      {
+        "src": "generated/cathryn-wolfe-gen-1.jpg",
+        "alt": "An owl on a snowy pine above a frozen creek at night"
+      },
+      {
+        "src": "generated/cathryn-wolfe-gen-4.jpg",
+        "alt": "Gold crystal motif on midnight cloth, close up"
+      },
+      {
+        "src": "generated/cathryn-wolfe-gen-3.jpg",
+        "alt": "Moonlight over a frozen creek and snowy pines"
+      },
+      {
+        "src": "generated/cathryn-wolfe-gen-2.jpg",
+        "alt": "Blue and purple crystals, snow and pine branches"
+      },
+      {
+        "src": "generated/cathryn-wolfe-hero-mobile.jpg",
+        "alt": "An unmarked hardcover in snow under a full moon"
+      },
+      {
+        "src": "generated/cathryn-wolfe-gen-5.jpg",
+        "alt": "A barred owl in falling snow"
+      }
+    ],
+    "text": "Midnight navy, icy blue, purple crystals and snow — the palette of Myst. Atmospheric imagery; the real cover will be announced by the author.",
+    "title": "Snow, Moonlight, Crystals."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/cathryn-wolfe-hero.jpg",
+      "mobile": "generated/cathryn-wolfe-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Kingsport, Tennessee · Adult Dark Fantasy",
+    "headline": [
+      "Pawns Of",
+      "The",
+      "*Ancients*"
+    ],
+    "primaryCta": {
+      "label": "Stay Tuned for the Novel",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Enter The World of Myst",
+      "target": "services"
+    },
+    "scrollCue": "Enter Myst",
+    "stats": [
+      {
+        "label": "First novel",
+        "value": "1"
+      },
+      {
+        "label": "Crystals of Myst book",
+        "value": "One"
+      },
+      {
+        "label": "Where it opens",
+        "value": "Bristol, TN"
+      }
+    ],
+    "subheadline": "**Cathryn Wolfe's first novel** — adult dark fantasy blending urban and epic fantasy, opening on a snowy night at Steele Creek Park in Bristol, Tennessee. Book one of Crystals of Myst.",
+    "tagline": "The World of Myst · Crystals of Myst, Book One"
+  },
+  "hours": null,
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Cathryn Wolfe",
+    "notes": "#400 shopping ask, type=shopping, tone=clear-process. Nov 14 2026 affordable website ask. Verified Dec 10 2026 firsthand: facebook-cli post read + signed-in browser profile/About/Contact; cathrynwolfe.com generic Bluehost/WordPress Coming Soon.",
+    "platform": "Facebook",
+    "postDate": "2026-11-14",
+    "sourcePostUrl": "https://www.facebook.com/cathrynwolfewriter/posts/pfbid02ypkcrKingeWKBopzjWXC38wWNkp1sPpCPHTUnW1q4A2MnLqkx6gaFk9CBec2pEx7l"
+  },
+  "logo": {
+    "alt": "Cathryn Wolfe",
+    "src": "generated/cathryn-wolfe-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Kingsport, TN 37660",
+    "zoom": 12
+  },
+  "model3d": "laptop",
+  "model3dTrade": "author / writing — library holds no book or typewriter figure; laptop is the writing-tool best match",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "The Novel",
+      "target": "services"
+    },
+    {
+      "label": "The World",
+      "target": "gallery"
+    }
+  ],
+  "navCta": {
+    "label": "Stay Tuned",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "About the author",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Adult dark fantasy — urban and epic fantasy blended",
+      "Science, magic and supernatural crime-thriller elements",
+      "Based in Kingsport, Tennessee",
+      "cathrynwolfe.com is coming soon"
+    ],
+    "promisesTitle": "What to know",
+    "steps": [
+      {
+        "icon": "sparkles",
+        "title": "The Author",
+        "body": "Cathryn Wolfe writes adult dark fantasy from Kingsport, Tennessee, building The World of Myst."
+      },
+      {
+        "icon": "map-pin",
+        "title": "The Opening",
+        "body": "Pawns of the Ancients begins on a snowy night at Steele Creek Park in Bristol, Tennessee, with protagonist Febronia Andrews."
+      },
+      {
+        "icon": "star",
+        "title": "What Comes Next",
+        "body": "Book one of Crystals of Myst is her first novel. Release details have not been announced — follow along for news."
+      }
+    ],
+    "text": "A first novel rooted in East Tennessee, where a familiar park on a snowy night opens into something far older and stranger.",
+    "title": [
+      "From Kingsport",
+      "To Myst."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Pawns of the Ancients",
+      "blurb": "Cathryn Wolfe's first novel, and book one of Crystals of Myst. Release details are still to come — stay tuned.",
+      "icon": "sparkles",
+      "image": "generated/cathryn-wolfe-hero.jpg"
+    },
+    {
+      "name": "Febronia Andrews",
+      "blurb": "The novel's protagonist, at the centre of a story where science and magic collide.",
+      "icon": "star",
+      "image": "generated/cathryn-wolfe-gen-4.jpg"
+    },
+    {
+      "name": "A Snowy Night in Bristol",
+      "blurb": "It opens on a snowy night at Steele Creek Park in Bristol, Tennessee — a real place, under a darker sky.",
+      "icon": "map-pin",
+      "image": "generated/cathryn-wolfe-gen-1.jpg"
+    },
+    {
+      "name": "Urban Meets Epic Fantasy",
+      "blurb": "Adult dark fantasy that blends the urban and the epic, with supernatural crime-thriller elements.",
+      "icon": "globe",
+      "image": "generated/cathryn-wolfe-gen-3.jpg"
+    },
+    {
+      "name": "The World of Myst",
+      "blurb": "Snowy pines, moonlight, castles and crystals — the world behind the Crystals of Myst series.",
+      "icon": "key",
+      "image": "generated/cathryn-wolfe-gen-2.jpg"
+    },
+    {
+      "name": "Follow the Author",
+      "blurb": "Updates from Cathryn Wolfe on Facebook, and by email at cathrynwolfewriter@gmail.com.",
+      "icon": "chat",
+      "image": "generated/cathryn-wolfe-gen-5.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "The First Novel",
+    "featuredLabel": "Stay Tuned →",
+    "text": "Pawns of the Ancients is book one of Crystals of Myst. No release date, price or format has been announced yet — this is where readers will find them first.",
+    "title": "One Novel. A Whole World."
+  },
+  "slug": "cathryn-wolfe",
+  "social": {
+    "facebook": "https://facebook.com/cathrynwolfewriter"
+  },
+  "theme": {
+    "primary": "#3B6FD4",
+    "dark": "#0A1026"
+  },
+  "town": "Kingsport, TN",
+  "trade": "Dark fantasy author",
+  "vibe": "editorial"
+}
