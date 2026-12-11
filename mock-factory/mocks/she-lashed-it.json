@@ -1,0 +1,370 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "type": "shopping",
+    "tone": "clear-process",
+    "doNotSend": "Canva finish did not run (local-file upload unsupported) and live mobile/desktop visual verify pending — not send-ready. Nothing sends without Ju per-item YES.",
+    "builtFrom": [
+      "Signed-in browser research Dec 11, 2026 9:07-9:17 AM ET (parent handoff): proof post, profile https://www.facebook.com/theRealblackBarbiee, @she_lashed_it, https://Sheelashedit.as.me/ redirecting to https://sheelashedit.as.me/schedule/5d8f74bb",
+      "Public Acuity page re-fetched Dec 11, 2026 confirming: licensed lash artist specializing in Clusters, customized appointments, $1 non-refundable deposit, cash balance / electronic +$5, hours Monday-Friday By Appointment / Saturday Limited Availability / Sunday Closed / After hours starting 7pm, 833-869-4981, Sheinawilliams62@gmail.com, RIVIERA BEACH FL 33404. Prices from parent verified handoff."
+    ],
+    "colors": {
+      "primary": "#C2185B",
+      "dark": "#12060C",
+      "source": "Booking brand: black background, hot-pink text, glam/lash, pink/bow/sparkle. Primary deepened slightly for template contrast."
+    },
+    "fonts": {
+      "chosen": {
+        "display": "Montserrat",
+        "body": "Instrument Sans",
+        "accent": "Instrument Serif"
+      },
+      "identified": "Black/hot-pink glam booking page; no identifiable published brand font files.",
+      "why": "Montserrat bold glam caps + Instrument Sans readable body + Instrument Serif accent. Distinct from Explicitly Lashed (Bodoni Moda/Poppins) and Slayed By JADE (Cormorant Garamond/Jost).",
+      "dec1Checks": "(a) CORRECT to bold glam brand; (b) READABLE clean sans headings/body, no script in page text."
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "Cluster lash sets, Riviera Beach, licensed artist, prices in services.",
+      "heroHyperReal": "Generated heroes inspected: no people/faces/text/logos, trays/tweezers/lamp correctly formed, real textures.",
+      "heroRenderSize": "Desktop 1920x1280: workstation/lamp/bed right ~72% width, ~100% height. Mobile 1280x1920: lash tray+tweezers ~100% width, subject lower ~62% height, large/unmistakable.",
+      "imageCount": "14 instances: 2 hero compositions + 6 service + 6 gallery (6 crops from 3 generated photographs; note reuse).",
+      "mapRealGoogleEmbed": "Riviera Beach, FL 33404 zoom 12, locality only.",
+      "hoursProminent": "Per-day Mon-Sun + after-hours row, exact published wording, no invented clock times except 7pm.",
+      "pop": "Black/hot-pink glam system, created wordmark, studio imagery."
+    },
+    "fieldGaps": [
+      "post caveat: proof post does not name business/budget/scope",
+      "address: no street address, locality only",
+      "reviews: none",
+      "logo: STEP 3 created-because-none-exists — Acuity 4 public images inspected (client/personal photos, no logo), web search found no logo for this business; matched black/hot-pink glam, hand-matted, QA composites+zoom",
+      "photos: Acuity photos are faces/personal, not used; generated concept imagery, crops reused across slots",
+      "canva: did NOT run — Canva connector doc: local files cannot be uploaded directly; PIL contrast/colour/WebP finish only, NOT send-ready on this deviation",
+      "model3d: no lash figure; lipstick closest beauty match, particles=true",
+      "existing site: Acuity booking only"
+    ],
+    "buildLog": [
+      {
+        "at": "2026-12-11T09:18-05:00",
+        "stage": "build start; dedup clean; assets generated/inspected; JSON written"
+      }
+    ]
+  },
+  "about": "SHE_LASHED_IT is Sheina's luxury lash experience in Riviera Beach, FL 33404. Sheina is a licensed lash artist who specializes in Clusters, and her booking page says every appointment is customized to fit your style — whether you love a soft, natural look or a bold, full-glam set.",
+  "address": "Riviera Beach, FL 33404",
+  "announcement": {
+    "hours": "Monday–Friday by appointment · Saturday limited",
+    "mobilePill": "Lashes · Riviera Beach, FL",
+    "showAddress": true
+  },
+  "booking": {
+    "eyebrow": "Book",
+    "title": [
+      "Book With",
+      "Sheina"
+    ],
+    "text": "Pick your set and preferred day. Monday–Friday by appointment, Saturday limited availability, Sunday closed; after hours starting 7pm.",
+    "cardTitle": "Book Your Appointment",
+    "cardSubtitle": "SHE_LASHED_IT · Riviera Beach, FL · By appointment",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Set you're booking",
+      "placeholder": "Wispy volume, cateye, classic doll…"
+    },
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "The look you're after, your preferred day…"
+    },
+    "footnote": "$1 non-refundable deposit secures all appointments. Remaining balance in cash; electronic payment adds $5. Please arrive on time with clean lashes.",
+    "slots": null,
+    "submitLabel": "Send Booking Request"
+  },
+  "businessName": "SHE_LASHED_IT",
+  "ctaBand": {
+    "kicker": "SHE_LASHED_IT · Riviera Beach, FL 33404 · By appointment",
+    "title": [
+      "Your Set,",
+      "*Your Style.*"
+    ],
+    "bookLabel": "Book With Sheina ↓",
+    "callLabel": "Call 833-869-4981"
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "Sheinawilliams62@gmail.com",
+  "fonts": {
+    "display": "Montserrat",
+    "body": "Instrument Sans",
+    "accent": "Instrument Serif"
+  },
+  "footer": {
+    "kicker": "Luxury Lash Experience · Riviera Beach, FL",
+    "title": "Leave lashed.",
+    "about": null,
+    "button": {
+      "label": "Book With Sheina",
+      "target": "schedule"
+    },
+    "extraLink": null
+  },
+  "gallery": {
+    "eyebrow": "SHE_LASHED_IT",
+    "title": "The Studio.",
+    "text": "Black, hot pink and glam — the world of SHE_LASHED_IT. This concept mock's imagery is generated; on the live site this gallery carries Sheina's own work photos.",
+    "images": [
+      {
+        "src": "generated/she-lashed-it-gen-3.jpg",
+        "alt": "Black and hot-pink lash studio with treatment chair and cart"
+      },
+      {
+        "src": "generated/she-lashed-it-gen-1.jpg",
+        "alt": "Organized cluster lash trays, tweezers and spoolies"
+      },
+      {
+        "src": "generated/she-lashed-it-gen-5.jpg",
+        "alt": "Close-up of a cluster lash tray with pink tweezers"
+      },
+      {
+        "src": "generated/she-lashed-it-gen-4.jpg",
+        "alt": "Lash cart with trays and supplies"
+      },
+      {
+        "src": "generated/she-lashed-it-gen-2.jpg",
+        "alt": "Arc lash lamp over a black bed with pink pillow"
+      },
+      {
+        "src": "generated/she-lashed-it-gen-6.jpg",
+        "alt": "Treatment chair with hot-pink pillow and blanket"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Luxury cluster lash sets in Riviera Beach, FL",
+  "hero": {
+    "background": {
+      "desktop": "generated/she-lashed-it-hero.webp",
+      "mobile": "generated/she-lashed-it-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Riviera Beach, FL · Luxury Lash Experience · Clusters",
+    "headline": [
+      "Cluster Lashes,",
+      "*Full Glam.*"
+    ],
+    "subheadline": "Licensed lash artist Sheina specializes in **Clusters** — wispy, volume, cateye and more, customized to fit your style in Riviera Beach.",
+    "tagline": "Wispy · Volume · Cateye · Russian Volume",
+    "stats": [],
+    "primaryCta": {
+      "label": "Book With Sheina",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See Sets & Prices",
+      "target": "services"
+    },
+    "scrollCue": "See Sets & Prices"
+  },
+  "hours": [
+    {
+      "days": "Monday",
+      "time": "By Appointment"
+    },
+    {
+      "days": "Tuesday",
+      "time": "By Appointment"
+    },
+    {
+      "days": "Wednesday",
+      "time": "By Appointment"
+    },
+    {
+      "days": "Thursday",
+      "time": "By Appointment"
+    },
+    {
+      "days": "Friday",
+      "time": "By Appointment"
+    },
+    {
+      "days": "Saturday",
+      "time": "Limited Availability"
+    },
+    {
+      "days": "Sunday",
+      "time": "Closed"
+    },
+    {
+      "days": "After hours",
+      "time": "Starting 7pm"
+    }
+  ],
+  "lead": {
+    "askType": "shopping",
+    "askerName": "Sheina Williams",
+    "platform": "Facebook",
+    "postDate": "2026-12-11",
+    "sourcePostUrl": "https://www.facebook.com/theRealblackBarbiee/posts/pfbid0NbKmXu4757ENtPjyRUZ2fK9FScicB7Q5kfYMaTE8Xv7XGxKLXWj2V3MSZ41RY6Zsl",
+    "notes": "#635 shopping ask. Type=shopping, tone=clear-process. CAVEAT: proof post (displayed 46m ago when opened Dec 11, 2026, West Palm Beach, Florida tag) is a brief who-designs-websites ask and does NOT name this business, budget or scope — do not claim the post was for this business. Identity from her profile links @she_lashed_it and https://Sheelashedit.as.me/ . Contact 833-869-4981 / Sheinawilliams62@gmail.com as published on booking page."
+  },
+  "logo": {
+    "src": "generated/she-lashed-it-logo.png",
+    "alt": "SHE LASHED IT logo — hot-pink wordmark with eyelash arc (created for this concept; no logo in public materials)",
+    "withName": false
+  },
+  "map": {
+    "query": "Riviera Beach, FL 33404",
+    "zoom": 12
+  },
+  "model3d": "lipstick",
+  "model3dTrade": "beauty/makeup — closest stockpile match; no lash-specific figure exists (gap logged), same match as prior lash mocks",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Sets",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "About",
+      "target": "process"
+    },
+    {
+      "label": "Book",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Book With Sheina",
+    "target": "schedule"
+  },
+  "phone": "833-869-4981",
+  "press": null,
+  "process": {
+    "eyebrow": "Meet Sheina",
+    "title": [
+      "Licensed.",
+      "*Cluster Specialist.*"
+    ],
+    "text": "Sheina's own booking page says it plainly: a licensed lash artist who specializes in Clusters, dedicated to helping you look and feel your best in a relaxing, professional environment.",
+    "steps": [
+      {
+        "icon": "sparkles",
+        "title": "Specializes in Clusters",
+        "body": "Clusters are the specialty — wispy volume, classic doll, cateye, Russian volume and wet/anime sets are all on the published menu."
+      },
+      {
+        "icon": "heart",
+        "title": "Customized to Your Style",
+        "body": "Soft, natural look or bold, full-glam set: every appointment is customized to fit your style, per Sheina's booking page."
+      },
+      {
+        "icon": "calendar",
+        "title": "Clear Booking, Clear Prices",
+        "body": "Sets listed at $45.00–$50.00, Individual bottoms $15.00, MODEL SET $40.00. $1 non-refundable deposit; remaining balance in cash, electronic +$5. Arrive on time with clean lashes free of mascara and makeup."
+      }
+    ],
+    "numbers": [],
+    "numbersTitle": null,
+    "promisesTitle": "Why clients book Sheina",
+    "promises": [
+      "Licensed lash artist",
+      "Specializes in Clusters",
+      "Published prices, $1 deposit",
+      "Riviera Beach, FL 33404"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Dramatic Wispy Volume set",
+      "price": "$50.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-1.jpg",
+      "blurb": "Dramatic Wispy Volume set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    },
+    {
+      "name": "Classic Doll set",
+      "price": "$45.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-5.jpg",
+      "blurb": "Classic Doll set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    },
+    {
+      "name": "Volume set",
+      "price": "$45.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-4.jpg",
+      "blurb": "Volume set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    },
+    {
+      "name": "Cateye set",
+      "price": "$45.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-2.jpg",
+      "blurb": "Cateye set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    },
+    {
+      "name": "Russian Volume",
+      "price": "$45.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-6.jpg",
+      "blurb": "Russian Volume on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    },
+    {
+      "name": "Wet /Anime set",
+      "price": "$50.00",
+      "icon": "sparkles",
+      "image": "generated/she-lashed-it-gen-3.jpg",
+      "blurb": "Wet /Anime set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+    }
+  ],
+  "servicesSection": {
+    "eyebrow": "The Menu",
+    "title": "Sets & Prices.",
+    "text": "Published booking menu. Also listed: Individual bottoms $15.00, MODEL SET $40.00 and COLDEST SALE $45.00. A $1 non-refundable deposit secures appointments; remaining balance in cash (electronic payment +$5).",
+    "button": null,
+    "featuredLabel": "Book With Sheina →"
+  },
+  "slug": "she-lashed-it",
+  "social": {
+    "facebook": "https://www.facebook.com/theRealblackBarbiee",
+    "instagram": "https://www.instagram.com/she_lashed_it"
+  },
+  "theme": {
+    "primary": "#C2185B",
+    "dark": "#12060C"
+  },
+  "town": "Riviera Beach, FL",
+  "trade": "Lash studio — cluster lash sets",
+  "vibe": "soft-luxe"
+}
