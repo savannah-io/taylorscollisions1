@@ -1,0 +1,330 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": [
+      {
+        "at": "2026-12-10T20:55-05:00",
+        "stage": "Research verified parent 8:49-8:55 PM ET read-only; built from those facts, no further Facebook navigation after rate-limit dialog. Hero render-size: desktop plate ~45%W x ~55%H right with clean left ~50%; mobile plate ~100%W x ~45%H lower frame, large/unmistakable."
+      }
+    ],
+    "builtFrom": [
+      "Facebook proof post Aug 16 2026",
+      "Mama's 719 Bites Facebook page verified Dec 10 2026 8:49-8:55 PM ET"
+    ],
+    "colors": {
+      "primary": "#9E1B1B",
+      "dark": "#24120E",
+      "source": "Brand colours NOT verified (Facebook rate-limit, no further navigation); chili red/cream chosen to fit comfort-food trade, flagged to confirm."
+    },
+    "fieldGaps": [
+      "street address: none - descriptive Pueblo, CO 81004, map area only, no invented street",
+      "hours: no fixed hours - null; DM to pre-order",
+      "reviews: 3 shown but exact rating unverified - omitted entirely",
+      "menu: rotating/limited - prices presented as recent examples only, not fixed menu",
+      "logo/colours: step 1 real logo not safely pullable (Facebook temporary rate-limit dialog; connector friends-only) - created placeholder badge, NOT claimed none exists; MUST replace with real logo/colours before send-ready",
+      "images: generated hyper-real atmospheric food imagery + crops, not her real food/photos",
+      "Canva: connector doc local files cannot be uploaded directly, create-design no asset input - did NOT run, local PIL finish",
+      "website: none found. Mamas table/Kitchen Manager work entry is not her business - omitted."
+    ],
+    "fonts": {
+      "chosen": {
+        "display": "Fredoka",
+        "body": "Nunito",
+        "accent": "Fraunces"
+      },
+      "identified": "No published branding typography verified (rate-limit).",
+      "why": "CORRECT-ish: warm rounded Fredoka fits mom-made comfort food; READABLE: Nunito body. Distinct from Tasties Archivo Black/DM Sans. Confirm vs real branding."
+    }
+  },
+  "about": "Mama's 719 Bites is mom-made comfort food in Pueblo, Colorado — homemade meals and dessert cups, made in limited batches. DM to pre-order.",
+  "address": "Pueblo, CO 81004 — pickup details when you pre-order",
+  "announcement": {
+    "hours": "DM to pre-order · Limited batches",
+    "mobilePill": "Pre-Order",
+    "showAddress": true
+  },
+  "booking": {
+    "cardSubtitle": "Rotating plates, limited batches",
+    "cardTitle": "Pre-Order",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you craving?",
+      "placeholder": "Taquitos, brownies, dessert cups…"
+    },
+    "eyebrow": "Pre-Order",
+    "footnote": null,
+    "notesField": {
+      "label": "A note for Mama's 719 Bites",
+      "placeholder": "Quantity, timing…"
+    },
+    "slots": null,
+    "submitLabel": "Send a Note",
+    "text": "DM on Facebook to pre-order, call (719) 214-9331, or email beckaabearr@gmail.com. Cash, Cash App and Apple Pay have been shown. No fixed hours — message first.",
+    "title": [
+      "DM to",
+      "Pre-Order."
+    ]
+  },
+  "businessName": "Mama’s 719 Bites",
+  "ctaBand": {
+    "bookLabel": "Pre-Order ↓",
+    "callLabel": "Call (719) 214-9331",
+    "kicker": "Rotating Plates · Limited Batches · Pueblo",
+    "title": [
+      "See What's",
+      "Cooking."
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "beckaabearr@gmail.com",
+  "fonts": {
+    "display": "Fredoka",
+    "body": "Nunito",
+    "accent": "Fraunces"
+  },
+  "footer": {
+    "about": "Mama's 719 Bites — mom-made comfort food and dessert cups in Pueblo.",
+    "button": {
+      "label": "Pre-Order",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Pueblo, Colorado",
+    "title": "See what's cooking."
+  },
+  "gallery": {
+    "eyebrow": "From Mama's Kitchen",
+    "images": [
+      {
+        "src": "generated/mamas-719-bites-gen-1.jpg",
+        "alt": "Taquitos with green chile, rice and salsa — atmospheric imagery"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-2.jpg",
+        "alt": "Fudge brownies — atmospheric imagery"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-3.jpg",
+        "alt": "Chocolate pretzel clusters with caramel — atmospheric imagery"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-4.jpg",
+        "alt": "Dessert cups — atmospheric imagery"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-5.jpg",
+        "alt": "Brownies, pretzels and dessert cups on a kitchen table"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-6.jpg",
+        "alt": "Taquitos plate close up"
+      },
+      {
+        "src": "generated/mamas-719-bites-gen-7.jpg",
+        "alt": "Rice and fresh salsa close up"
+      }
+    ],
+    "text": "Homemade meals and dessert cups, made in limited batches in Pueblo. Atmospheric imagery, not photos of specific plates.",
+    "title": "Comfort Food, Pueblo."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/mamas-719-bites-hero.jpg",
+      "mobile": "generated/mamas-719-bites-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Pueblo, Colorado · Homemade Meals · Dessert Cups",
+    "headline": [
+      "Mom-Made",
+      "Comfort Food,",
+      "*Limited Batches.*"
+    ],
+    "primaryCta": {
+      "label": "Pre-Order",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "Recent Plates",
+      "target": "services"
+    },
+    "scrollCue": "Explore",
+    "stats": [
+      {
+        "label": "Recent taquitos plate",
+        "value": "$13"
+      },
+      {
+        "label": "Pre-order by",
+        "value": "DM"
+      },
+      {
+        "label": "Based in",
+        "value": "Pueblo"
+      }
+    ],
+    "subheadline": "**Mama’s 719 Bites** — homemade meals and dessert cups in Pueblo. Plates rotate and batches are limited, so DM to pre-order.",
+    "tagline": "Taquitos · Green Chile · Brownies · Dessert Cups"
+  },
+  "hours": null,
+  "lead": {
+    "askQuote": null,
+    "askType": "shopping",
+    "askerName": "Becka Cazares-Fuentez",
+    "notes": "shopping ask, type=shopping, tone=clear-process. Aug 16 2026: best platform for simple business website for online ordering/information, or small-business website builders to drop info. Verified Dec 10 2026 8:49-8:55 PM ET read-only.",
+    "platform": "Facebook",
+    "postDate": "2026-08-16",
+    "sourcePostUrl": "https://www.facebook.com/becka.bearr.9/posts/pfbid02iwSvehpZbtn1myaCXw89dcZPM5ifuyiUED73KTo4iQbLPp3Jy5vbMnqpL2hAah1bl"
+  },
+  "logo": {
+    "alt": "Mama’s 719 Bites",
+    "src": "generated/mamas-719-bites-logo.png",
+    "style": "original",
+    "withName": true
+  },
+  "map": {
+    "query": "Pueblo, CO 81004",
+    "zoom": 12
+  },
+  "model3d": "food-cloche",
+  "model3dTrade": "homemade meals — food cloche direct match",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Recent Plates",
+      "target": "services"
+    },
+    {
+      "label": "Kitchen",
+      "target": "gallery"
+    }
+  ],
+  "navCta": {
+    "label": "Pre-Order",
+    "target": "schedule"
+  },
+  "phone": "(719) 214-9331",
+  "press": [],
+  "process": {
+    "eyebrow": "How It Works",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Homemade meals",
+      "Dessert cups",
+      "Limited batches",
+      "DM to pre-order"
+    ],
+    "promisesTitle": "What to expect",
+    "steps": [
+      {
+        "icon": "chat",
+        "title": "Message First",
+        "body": "DM Mama's 719 Bites on Facebook to see what's cooking and pre-order — plates rotate and batches are limited."
+      },
+      {
+        "icon": "fire",
+        "title": "Made in Small Batches",
+        "body": "Recent plates have included taquitos with green chile chunks, rice and fresh salsa, plus brownies and pretzel clusters."
+      },
+      {
+        "icon": "map-pin",
+        "title": "Pickup in Pueblo",
+        "body": "A recent taquitos plate was pickup on Pueblo's south side. You'll get pickup details when you pre-order."
+      }
+    ],
+    "text": "No fixed menu and no walk-in hours — just message, pre-order, and pick up.",
+    "title": [
+      "DM. Pre-Order.",
+      "Pick Up."
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Taquitos Plate — Recent Example",
+      "blurb": "Recently offered at $13: taquitos with green chile chunks, rice and fresh salsa. Limited plates, pickup on Pueblo's south side. Menu rotates — ask what's on now.",
+      "icon": "fire",
+      "image": "generated/mamas-719-bites-gen-1.jpg"
+    },
+    {
+      "name": "Hershey Fudge Brownies",
+      "blurb": "Recently offered at $4 each, or a 4-pack for $14.",
+      "icon": "heart",
+      "image": "generated/mamas-719-bites-gen-2.jpg"
+    },
+    {
+      "name": "Chocolate-Covered Pretzel Clusters",
+      "blurb": "With caramel. Recently offered at 4 oz for $7 and 8 oz for $12.",
+      "icon": "gift",
+      "image": "generated/mamas-719-bites-gen-3.jpg"
+    },
+    {
+      "name": "Dessert Cups",
+      "blurb": "Homemade dessert cups alongside the rotating meals — ask what flavors are available when you pre-order.",
+      "icon": "star",
+      "image": "generated/mamas-719-bites-gen-4.jpg"
+    },
+    {
+      "name": "Homemade Meals",
+      "blurb": "Mom-made comfort food in limited batches. Offerings rotate, so the best way to know what's cooking is to message.",
+      "icon": "heart",
+      "image": "generated/mamas-719-bites-gen-6.jpg"
+    },
+    {
+      "name": "How to Order",
+      "blurb": "DM to pre-order on Facebook, call (719) 214-9331, or email beckaabearr@gmail.com. Cash, Cash App and Apple Pay have been shown.",
+      "icon": "chat",
+      "image": "generated/mamas-719-bites-gen-7.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Recent Plates & Sweets",
+    "featuredLabel": "Pre-Order →",
+    "text": "A rotating, limited-batch kitchen — these are recent examples with their posted prices, not a fixed menu. Message to see what's available now.",
+    "title": "Recent Plates."
+  },
+  "slug": "mamas-719-bites",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61590862033430"
+  },
+  "theme": {
+    "primary": "#9E1B1B",
+    "dark": "#24120E"
+  },
+  "town": "Pueblo, CO",
+  "trade": "Homemade meals and dessert cups",
+  "vibe": "warm"
+}
