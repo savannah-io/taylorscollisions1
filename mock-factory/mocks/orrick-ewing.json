@@ -1,0 +1,325 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "builtFrom": [
+      "Hunt 312 unfiled direct ask; proof read first-hand Dec 11 2026; Lansing State Journal Nov 25 2026 and All About Jazz packet in hidden_files/mock-assets/orrick-ewing/RESEARCH-PACKET.md"
+    ],
+    "doNotSend": "Sending HELD.",
+    "fieldGaps": [
+      "logo: step-3 created because no logo found in public searches; plum/gold bass headstock matched to documented purple-sunburst bass and jazz trade.",
+      "phone/email/hours/prices/booking terms: none verified - null/honest rows, Facebook contact only.",
+      "address: Lansing, Michigan real sourced locality (Lansing-born, Nov 28 Lansing concert); no street or current-base claim.",
+      "rating/reviews: none - null/empty.",
+      "motion: not generated; still-led gap recorded.",
+      "images: generated imagery, no person presented as Orrick."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Playfair Display",
+        "body": "Jost",
+        "display": "Playfair Display"
+      },
+      "dec1Checks": "(a) elegant serif matches created gold serif logo/jazz trade, no published site typography found; (b) clean readable, no script in page text.",
+      "identified": "No published branding typography found."
+    },
+    "status": "Build in progress Run 116. Sending HELD."
+  },
+  "about": "Orrick Ewing is a Lansing-born bassist and singer whose career spans funk, soul, gospel, jazz and neo-soul. In November 2026 he marked 50 years in music with an anniversary concert at UrbanBeat in Lansing.",
+  "address": "Lansing, Michigan",
+  "announcement": {
+    "hours": "Hours coming soon \u00b7 Message on Facebook",
+    "mobilePill": "Lansing, MI",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Orrick Ewing \u00b7 Lansing, MI",
+    "cardTitle": "Message on Facebook",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What are you planning?",
+      "placeholder": "Concert / event / recording\u2026"
+    },
+    "eyebrow": "Contact",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything else?",
+      "placeholder": "Date, place and what you have in mind\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Send Inquiry",
+    "text": "No phone, email, hours or booking terms are published in the sources checked \u2014 Facebook is the contact route from his own post.",
+    "title": [
+      "Bring The",
+      "*Bass.*"
+    ]
+  },
+  "businessName": "Orrick Ewing",
+  "ctaBand": {
+    "bookLabel": "Message on Facebook \u2193",
+    "callLabel": null,
+    "kicker": "Funk \u00b7 Soul \u00b7 Gospel \u00b7 Jazz \u00b7 Neo-Soul",
+    "title": [
+      "The Bass",
+      "Close To *Heart.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": null,
+  "fonts": {
+    "accent": "Playfair Display",
+    "body": "Jost",
+    "display": "Playfair Display"
+  },
+  "footer": {
+    "about": "Orrick Ewing \u2014 Lansing-born bassist and singer; smooth jazz, neo-soul, funk, soul and gospel.",
+    "button": {
+      "label": "Message on Facebook",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Fifty years in music",
+    "title": "Fifty years on bass."
+  },
+  "gallery": {
+    "eyebrow": "Orrick Ewing",
+    "images": [
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-hero.jpg"
+      },
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-gen-1.jpg"
+      },
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-hero-mobile.jpg"
+      },
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-hero.jpg"
+      },
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-gen-1.jpg"
+      },
+      {
+        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "src": "generated/orrick-ewing-hero-mobile.jpg"
+      }
+    ],
+    "text": "Generated stage imagery in plum and gold; no person is presented as Orrick Ewing.",
+    "title": "The Stage."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/orrick-ewing-hero.jpg",
+      "mobile": "generated/orrick-ewing-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Orrick Ewing \u00b7 Lansing, MI",
+    "headline": [
+      "Fifty Years",
+      "On *Bass.*"
+    ],
+    "primaryCta": {
+      "label": "Message on Facebook",
+      "target": "schedule"
+    },
+    "scrollCue": "Music",
+    "secondaryCta": {
+      "label": "The Music",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Years in music",
+        "value": "50"
+      },
+      {
+        "label": "Smooth jazz \u00b7 neo-soul",
+        "value": "Bass"
+      }
+    ],
+    "subheadline": "Smooth jazz and neo-soul from Lansing-born bassist and singer **Orrick Ewing** \u2014 funk, soul, gospel and jazz across five decades.",
+    "tagline": "Bass \u00b7 Voice \u00b7 Smooth Jazz"
+  },
+  "hours": [
+    {
+      "days": "Performances",
+      "time": "Hours coming soon \u2014 no regular hours published"
+    },
+    {
+      "days": "Contact",
+      "time": "Message Orrick Ewing on Facebook"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "Orrick Ewing",
+    "notes": "Hunt 312 unfiled direct ask for help designing a new website; identified Lansing-born bassist/singer. Tone confident, mock-led.",
+    "platform": "facebook",
+    "postDate": "2026-12-11",
+    "sourceUrl": "https://www.facebook.com/orrickewing/posts/pfbid0F4hjx6uM8M6Lc1UaLTZrKCo6oZiucxhKaeo6GsmR9R5cwoR3GFbPYdFX3rJKaMqCl"
+  },
+  "logo": {
+    "alt": "Orrick Ewing",
+    "src": "generated/orrick-ewing-logo.png"
+  },
+  "map": {
+    "query": "Lansing, Michigan",
+    "zoom": 12
+  },
+  "model3d": "studio-microphone",
+  "model3dTrade": "tech/music, podcast, events",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Start",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Contact",
+    "target": "schedule"
+  },
+  "phone": null,
+  "press": [],
+  "process": {
+    "eyebrow": "The Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Lansing-born bassist and singer",
+      "50 years in music",
+      "Funk, soul, gospel, jazz and neo-soul",
+      "Anniversary concert at UrbanBeat, Lansing"
+    ],
+    "promisesTitle": "Documented",
+    "steps": [
+      {
+        "body": "He began his professional career performing with Parliament-Funkadelic, then joined Crowd Pleasers.",
+        "icon": "musical-note",
+        "title": "Funk & Soul Roots"
+      },
+      {
+        "body": "Producer and arranger work, and gospel roots with The Mighty Clouds of Joy.",
+        "icon": "check-badge",
+        "title": "Gospel & Studio Work"
+      },
+      {
+        "body": "A baritone voice and a new direction in smooth jazz and neo-soul, returned to playing bass while singing.",
+        "icon": "musical-note",
+        "title": "Smooth Jazz Today"
+      },
+      {
+        "body": "In November 2026, a Lansing anniversary concert marked more than five decades in music.",
+        "icon": "map-pin",
+        "title": "50 Years in Lansing"
+      }
+    ],
+    "text": "From the Lansing State Journal's November 2026 coverage and his All About Jazz biography.",
+    "title": [
+      "Five Decades,",
+      "One *Journey.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "A newer direction in smooth jazz, playing bass while singing.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-hero.jpg",
+      "name": "Smooth Jazz"
+    },
+    {
+      "blurb": "Neo-soul alongside funk and soul roots.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-gen-1.jpg",
+      "name": "Neo-Soul"
+    },
+    {
+      "blurb": "Gospel roots including The Mighty Clouds of Joy.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-hero-mobile.jpg",
+      "name": "Gospel"
+    },
+    {
+      "blurb": "A professional career that began performing with Parliament-Funkadelic.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-hero.jpg",
+      "name": "Funk & Soul"
+    },
+    {
+      "blurb": "Producer and arranger work documented in his career coverage.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-gen-1.jpg",
+      "name": "Producer & Arranger"
+    },
+    {
+      "blurb": "50 years in music marked at UrbanBeat in Lansing in November 2026.",
+      "icon": "musical-note",
+      "image": "generated/orrick-ewing-hero-mobile.jpg",
+      "name": "Live Performance"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Music",
+    "featuredLabel": "Message on Facebook \u2192",
+    "text": "The music documented in Orrick Ewing's career coverage \u2014 no prices or booking terms are published here.",
+    "title": "What He Plays."
+  },
+  "slug": "orrick-ewing",
+  "social": {
+    "facebook": "https://facebook.com/orrickewing"
+  },
+  "theme": {
+    "dark": "#2B1030",
+    "primary": "#8A5A12"
+  },
+  "town": "Lansing, MI",
+  "trade": "Live music \u2014 bassist and singer, smooth jazz and neo-soul",
+  "vibe": "editorial"
+}
