@@ -49,6 +49,10 @@
       {
         "at": "2026-12-11T16:51-05:00",
         "stage": "build start; pulls clean; slug absent factory/clone/live 404; research/assets/JSON"
+      },
+      {
+        "at": "2026-12-11T17:12-05:00",
+        "stage": "post-visual fixes: logo.style=original (auto luma 0.834 mono mask made solid disc on light nav); removed email from hours rows (kept top-level email footer chip + booking footnote); service 1-5 navy-gradient darkened variants for price contrast, gallery originals unchanged"
       }
     ]
   },
@@ -196,10 +200,6 @@
     {
       "days": "Business hours",
       "time": "Not published"
-    },
-    {
-      "days": "Contact",
-      "time": "emeraldearthpublish@gmail.com"
     }
   ],
   "lead": {
@@ -213,7 +213,8 @@
   "logo": {
     "src": "generated/send-and-grow-logo.png",
     "alt": "Snail Mail Club Hub circular logo from Send & Grow's own site",
-    "withName": true
+    "withName": true,
+    "style": "original"
   },
   "map": {
     "query": "Gainesville, FL",
@@ -305,35 +306,35 @@
       "name": "Snail Mail Club Operating System",
       "price": "$7.00",
       "icon": "clipboard-check",
-      "image": "generated/send-and-grow-photo-1.jpg",
+      "image": "generated/send-and-grow-service-1.jpg",
       "blurb": "Digital workbook (listed was $19.99). Define your offer, price sustainably, and plan materials, production, packaging and mailing with repeatable systems."
     },
     {
       "name": "Snail Mail Club Guided Planner",
       "price": "$7.00",
       "icon": "calendar",
-      "image": "generated/send-and-grow-photo-2.jpg",
+      "image": "generated/send-and-grow-service-2.jpg",
       "blurb": "Undated 12-month digital planner (listed was $24.99): monthly pages, 4-3-2-1 countdowns, cost and profit calculators, subscriber tracking and reviews."
     },
     {
       "name": "Feelings First",
       "price": "$7.00",
       "icon": "heart",
-      "image": "generated/send-and-grow-photo-3.jpg",
+      "image": "generated/send-and-grow-service-3.jpg",
       "blurb": "Marketing workbook (listed was $19.99). Design the experience around how you want customers to feel — without pushy marketing."
     },
     {
       "name": "Free First-Five Mini Plan",
       "price": "Free",
       "icon": "gift",
-      "image": "generated/send-and-grow-photo-4.jpg",
+      "image": "generated/send-and-grow-service-4.jpg",
       "blurb": "Clarify your offer, decide who to invite, and take practical steps toward your first five paying members. No huge audience needed to begin."
     },
     {
       "name": "Snail Mail Club Hub Podcast",
       "price": null,
       "icon": "chat",
-      "image": "generated/send-and-grow-photo-5.jpg",
+      "image": "generated/send-and-grow-service-5.jpg",
       "blurb": "Real talk on starting and growing a paid snail mail club — strategy, stories and behind-the-scenes lessons, on Spotify, Apple Podcasts and iHeartRadio."
     },
     {
