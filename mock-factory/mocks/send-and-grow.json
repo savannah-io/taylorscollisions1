@@ -1,0 +1,366 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "type": "shopping",
+    "tone": "clear-process",
+    "doNotSend": "Canva finish did not run (local-file upload unsupported) and May ask still-seeking unconfirmed — not send-ready. Nothing sends without Ju per-item YES.",
+    "builtFrom": [
+      "Parent verified Dec 11 2026: original public post May 22 2026 seeking Shopify-experienced web designer, canonical groups/760748786363140/posts/866449469126404/; signed-in Chrome profile https://www.facebook.com/IlysaGinsburgArtist/ current city Gainesville, Florida, no hometown/business address, Links emeraldearth.com",
+      "Own site fetched Dec 11: https://www.sendandgrow.com/ , /pages/media (parent), /collections/creative-business-series, /products/digital-product-1, /products/the-guided-planning-book, /products/feelings-first — prices $7.00 each digital (was $19.99/$24.99/$19.99), 6000+ creators, 30+ years, free mini plan, podcast, emeraldearthpublish@gmail.com, @snailmailclubhub",
+      "Redesign notes run47/51 batch C #482: May vague Shopify ask, no still-seeking/resolved statement found, site now complete-looking — has-website redesign concept per Dec 9 gate"
+    ],
+    "colors": {
+      "primary": "#1F6B7A",
+      "dark": "#102E47",
+      "source": "Own Snail Mail Club Hub logo/book covers: deep navy, teal, cream, peach/lavender watercolor"
+    },
+    "fonts": {
+      "chosen": {
+        "display": "Archivo Black",
+        "body": "Open Sans",
+        "accent": "Newsreader"
+      },
+      "identified": "Own logo/covers: heavy bold sans caps, clean sans body",
+      "why": "Archivo Black matches SNAIL MAIL CLUB HUB / FEELINGS FIRST caps; Open Sans readable; pairing unused in fleet at build",
+      "dec1Checks": "(a) CORRECT to own covers/logo; (b) READABLE clean sans, no script in page text"
+    },
+    "dec1Checks": {
+      "clarityAtAGlance": "Snail mail club guides, planner, marketing workbook, prices",
+      "heroHyperReal": "Generated heroes inspected: no people/text/logos, envelopes/cards/planner correctly formed, real paper texture",
+      "heroRenderSize": "Desktop crop 1836x912: packing desk right ~75% width, 100% height. Mobile 1120x2240: envelope bundle ~100% width lower ~62% height, large/unmistakable",
+      "imageCount": "14 instances: 2 heroes + 6 service + 6 gallery (own covers/art + generated still crops)",
+      "mapRealGoogleEmbed": "Gainesville, FL zoom 11 — owner's published current city only, no storefront claimed",
+      "hoursProminent": "No hours published; honest digital-delivery/not-published rows, gap logged",
+      "pop": "Navy/teal watercolor system, real logo and covers"
+    },
+    "fieldGaps": [
+      "caveat: May 22 ask, site now complete-looking, no fresh still-seeking/resolved statement found — redesign concept per Dec 9 gate",
+      "address: business street address not published; Gainesville, FL is owner's published current city, NOT a storefront",
+      "phone: null, not published (factory hides placeholder phones)",
+      "hours: not published on home/media/products — never invented",
+      "reviews: site testimonials not rendered as rated reviews; no rating/count",
+      "logo: STEP 1 real Snail Mail Club Hub circular logo from own site, hand circular-matted, QA white/dark/mid/cream+zoom; nav withName=true",
+      "canva: did NOT run — connector: local files cannot be uploaded directly, never publish local file to use URL upload; PIL contrast/colour/WebP only, NOT send-ready",
+      "model3d: no book/envelope figure; gift-box closest mail-package match, particles=true",
+      "prices: digital $7 sale shown Dec 11; product pages also said Sale/Sold out while metadata InStock — verify before any outreach",
+      "bundle price not verified, not priced on mock"
+    ],
+    "buildLog": [
+      {
+        "at": "2026-12-11T16:51-05:00",
+        "stage": "build start; pulls clean; slug absent factory/clone/live 404; research/assets/JSON"
+      }
+    ]
+  },
+  "about": "Send & Grow is Ilysa Ginsburg's Emerald Earth Publishing home for snail mail club creators — practical guides, planning tools and the Snail Mail Club Hub community, built on 30+ years of creative business experience and over 6,000 creators in the community.",
+  "address": "Gainesville, FL — online shop; street address not published",
+  "announcement": {
+    "hours": "Digital editions · Delivered after purchase",
+    "mobilePill": "Snail Mail Club Guides",
+    "showAddress": true
+  },
+  "booking": {
+    "eyebrow": "Start",
+    "title": [
+      "Your First",
+      "*Five Members*"
+    ],
+    "text": "Tell Send & Grow where your club is now. Business hours are not published; digital editions are delivered after purchase.",
+    "cardTitle": "Get in Touch",
+    "cardSubtitle": "Send & Grow · Emerald Earth Publishing",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "Guide you're interested in",
+      "placeholder": "Operating System, Guided Planner, Feelings First…"
+    },
+    "notesField": {
+      "label": "Your message",
+      "placeholder": "Where your snail mail club is now…"
+    },
+    "footnote": "Demo form on this concept mock. Real contact: emeraldearthpublish@gmail.com · @snailmailclubhub",
+    "slots": null,
+    "submitLabel": "Send Message"
+  },
+  "businessName": "Send & Grow",
+  "ctaBand": {
+    "kicker": "Send & Grow · Creative Business Series · Digital editions",
+    "title": [
+      "Big Dreams.",
+      "*Little Mail.*"
+    ],
+    "bookLabel": "Explore the Guides ↓",
+    "callLabel": "Email Send & Grow"
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "emeraldearthpublish@gmail.com",
+  "fonts": {
+    "display": "Archivo Black",
+    "body": "Open Sans",
+    "accent": "Newsreader"
+  },
+  "footer": {
+    "kicker": "Emerald Earth Publishing · Snail Mail Club Hub",
+    "title": "Keep growing.",
+    "about": null,
+    "button": {
+      "label": "Explore the Guides",
+      "target": "services"
+    },
+    "extraLink": null
+  },
+  "gallery": {
+    "eyebrow": "Send & Grow",
+    "title": "Real Mail.",
+    "text": "Watercolor, cream envelopes and a plan for every month — Ilysa's own covers alongside concept studio imagery.",
+    "images": [
+      {
+        "src": "generated/send-and-grow-photo-7.jpg",
+        "alt": "Send & Grow's own Operating System digital edition image"
+      },
+      {
+        "src": "generated/send-and-grow-photo-6.jpg",
+        "alt": "Organized snail-mail production desk"
+      },
+      {
+        "src": "generated/send-and-grow-photo-1.jpg",
+        "alt": "The Snail Mail Club Operating System cover"
+      },
+      {
+        "src": "generated/send-and-grow-photo-2.jpg",
+        "alt": "The Snail Mail Club Guided Planner cover"
+      },
+      {
+        "src": "generated/send-and-grow-gen-1.jpg",
+        "alt": "Envelopes and watercolor cards ready for mailing"
+      },
+      {
+        "src": "generated/send-and-grow-gen-3.jpg",
+        "alt": "Planner, cards and packing supplies"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Snail mail club guides for creators",
+  "hero": {
+    "background": {
+      "desktop": "generated/send-and-grow-hero.webp",
+      "mobile": "generated/send-and-grow-hero-mobile.webp",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Emerald Earth Publishing · Snail Mail Club Hub",
+    "headline": [
+      "Start Your",
+      "*Snail Mail Club.*"
+    ],
+    "subheadline": "Practical **guides and planning tools** to price, produce, mail and grow your club month after month — from Ilysa Ginsburg and Send & Grow.",
+    "tagline": "Connect · Create · Grow",
+    "stats": [
+      {
+        "value": "6,000+",
+        "label": "Creators in community"
+      },
+      {
+        "value": "30+ yrs",
+        "label": "Creative business"
+      },
+      {
+        "value": "$7",
+        "label": "Digital guides"
+      }
+    ],
+    "primaryCta": {
+      "label": "Explore the Guides",
+      "target": "services"
+    },
+    "secondaryCta": {
+      "label": "Free Mini Plan",
+      "target": "schedule"
+    },
+    "scrollCue": "Explore the Guides"
+  },
+  "hours": [
+    {
+      "days": "Digital editions",
+      "time": "Delivered after purchase"
+    },
+    {
+      "days": "Business hours",
+      "time": "Not published"
+    },
+    {
+      "days": "Contact",
+      "time": "emeraldearthpublish@gmail.com"
+    }
+  ],
+  "lead": {
+    "askType": "shopping",
+    "askerName": "Ilysa Ginsburg",
+    "platform": "Facebook",
+    "postDate": "2026-05-22",
+    "sourcePostUrl": "https://www.facebook.com/groups/760748786363140/?multi_permalinks=866449469126404&hoisted_section_header_type=recently_seen",
+    "notes": "#482 shopping/redesign. Type=shopping tone=clear-process. May 22 2026 public post seeking Shopify-experienced web designer; canonical groups/760748786363140/posts/866449469126404/. CAVEAT: site now complete-looking, no fresh still-seeking/resolved statement found. Gainesville, FL = owner published current city only, no storefront/address. Contact emeraldearthpublish@gmail.com / @snailmailclubhub."
+  },
+  "logo": {
+    "src": "generated/send-and-grow-logo.png",
+    "alt": "Snail Mail Club Hub circular logo from Send & Grow's own site",
+    "withName": true
+  },
+  "map": {
+    "query": "Gainesville, FL",
+    "zoom": 11
+  },
+  "model3d": "gift-box",
+  "model3dTrade": "mail package — closest stockpile match; no book/envelope figure exists (gap logged)",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Guides",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "About",
+      "target": "process"
+    },
+    {
+      "label": "Start",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Explore the Guides",
+    "target": "services"
+  },
+  "phone": null,
+  "press": null,
+  "process": {
+    "eyebrow": "Meet Ilysa",
+    "title": [
+      "30+ Years.",
+      "*One Community.*"
+    ],
+    "text": "Ilysa Ginsburg founded Snail Mail Club Hub and Send & Grow under Emerald Earth Publishing. Her site puts over 6,000 snail mail club creators in the community.",
+    "steps": [
+      {
+        "icon": "sparkles",
+        "title": "Start With a System",
+        "body": "Offer, pricing, monthly workflow and growth — the Operating System explains what to decide and why it matters."
+      },
+      {
+        "icon": "calendar",
+        "title": "Plan Every Month",
+        "body": "Themes, deadlines, content and mailings in one undated planner, instead of scattered notebooks and phone notes."
+      },
+      {
+        "icon": "heart",
+        "title": "Make It Memorable",
+        "body": "Feelings First brings how customers feel into your marketing, packaging and customer experience."
+      }
+    ],
+    "numbers": [],
+    "numbersTitle": null,
+    "promisesTitle": "Why creators start here",
+    "promises": [
+      "Over 6,000 creators in the community",
+      "30+ years creative business experience",
+      "Free first-five-members mini plan",
+      "Digital editions delivered after purchase"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Snail Mail Club Operating System",
+      "price": "$7.00",
+      "icon": "clipboard-check",
+      "image": "generated/send-and-grow-photo-1.jpg",
+      "blurb": "Digital workbook (listed was $19.99). Define your offer, price sustainably, and plan materials, production, packaging and mailing with repeatable systems."
+    },
+    {
+      "name": "Snail Mail Club Guided Planner",
+      "price": "$7.00",
+      "icon": "calendar",
+      "image": "generated/send-and-grow-photo-2.jpg",
+      "blurb": "Undated 12-month digital planner (listed was $24.99): monthly pages, 4-3-2-1 countdowns, cost and profit calculators, subscriber tracking and reviews."
+    },
+    {
+      "name": "Feelings First",
+      "price": "$7.00",
+      "icon": "heart",
+      "image": "generated/send-and-grow-photo-3.jpg",
+      "blurb": "Marketing workbook (listed was $19.99). Design the experience around how you want customers to feel — without pushy marketing."
+    },
+    {
+      "name": "Free First-Five Mini Plan",
+      "price": "Free",
+      "icon": "gift",
+      "image": "generated/send-and-grow-photo-4.jpg",
+      "blurb": "Clarify your offer, decide who to invite, and take practical steps toward your first five paying members. No huge audience needed to begin."
+    },
+    {
+      "name": "Snail Mail Club Hub Podcast",
+      "price": null,
+      "icon": "chat",
+      "image": "generated/send-and-grow-photo-5.jpg",
+      "blurb": "Real talk on starting and growing a paid snail mail club — strategy, stories and behind-the-scenes lessons, on Spotify, Apple Podcasts and iHeartRadio."
+    },
+    {
+      "name": "Creative Business Series Bundle",
+      "price": null,
+      "icon": "shopping-bag",
+      "image": "generated/send-and-grow-gen-2.jpg",
+      "blurb": "All three resources together as digital downloads, so you can start putting what you learn into action right away. Bundle price on the live shop."
+    }
+  ],
+  "servicesSection": {
+    "eyebrow": "Creative Business Series",
+    "title": "Guides & Tools.",
+    "text": "Digital editions are delivered after purchase — no physical book is shipped for digital downloads. Prices shown were on sendandgrow.com on Dec 11, 2026.",
+    "button": null,
+    "featuredLabel": "Explore →"
+  },
+  "slug": "send-and-grow",
+  "social": {
+    "facebook": "https://www.facebook.com/IlysaGinsburgArtist/",
+    "instagram": "https://www.instagram.com/snailmailclubhub"
+  },
+  "theme": {
+    "primary": "#1F6B7A",
+    "dark": "#102E47"
+  },
+  "town": "Gainesville, FL",
+  "trade": "Snail mail club guides and creative business publishing",
+  "vibe": "warm"
+}
