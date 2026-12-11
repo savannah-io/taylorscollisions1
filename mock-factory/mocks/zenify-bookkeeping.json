@@ -1,0 +1,333 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "builtFrom": [
+      "Lead #631 research packet (hidden_files/mock-assets/zenify-bookkeeping/research/research-packet.md), checked Dec 10, 2026: own Facebook profile, Intuit ProAdvisor redirect, GoDaddy placeholder. Direct ask, no developed website, tone confident mock-led. Free/portfolio-exchange caveat noted; standard terms per no-volunteer-work rule."
+    ],
+    "doNotSend": "Sending HELD.",
+    "fieldGaps": [
+      "logo: REAL logo pulled Run 98 from own Facebook, hand-matted; logo.withName=true (live factory supports it); dark ink low-contrast on dark - check live treatment/header sharpness.",
+      "images: Canva-finished hero desktop v3 + mobile v2 + 4 stills (14 instances, 6 unique); render-size frame share measured Run 106 mobile 45.6% desktop 53.6%; live verify owed; motion not generated - bookkeeping still-led, gap recorded.",
+      "colors/theme: sampled background #b3b181, ink median #4c4622 (Run 98); theme set Run 103 primary #B3B181 / dark #4C4622; primary vs white 2.21:1, check button/text contrast at live verify.",
+      "hours: none published — structured honest rows only, no days/times stated.",
+      "address: no street address published — Run 105 set verified locality 'Bakersfield, California' only (no street invented), because current factory site.mjs renders the Google Map only when address is non-null; map query stays Bakersfield, CA 93308 from Intuit profile.",
+      "prices: none beyond $$ — none shown. rating/reviews: none — null/empty.",
+      "postDate/askQuote: exact date and verbatim quote not captured — null.",
+      "motion: not assessed/generated yet.",
+      "model3d: piggy-bank is library professional/finance figure — loose thematic match for bookkeeping, particles=true explicit."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Newsreader",
+        "body": "Figtree",
+        "display": "Cormorant Garamond"
+      },
+      "dec1Checks": "DRAFT choice: (a) calm refined serif echoes botanical/zen branding while script stays in logo artwork; (b) clean readable page text, no script in page text. Re-check distinctness against fleet at build.",
+      "identified": "Script lettering inside real logo only; no published site typography."
+    },
+    "status": "Published Run 109 Dec 11, 2026 via live factory per boro-mocks/README.md (job instructs follow it exactly); live mobile+desktop verify in log. Sending HELD."
+  },
+  "about": "Zenify Bookkeeping provides bookkeeping and accounting for businesses from Bakersfield, California, with remote availability stated on its own profile. Its listed work includes monthly bookkeeping, QuickBooks setup and cleanup, accounts payable and receivable, reconciliations, and financial reports. The business lists Certified QuickBooks ProAdvisor credentials and free consultations.",
+  "address": "Bakersfield, California",
+  "announcement": {
+    "hours": "Hours coming soon · Free consultations",
+    "mobilePill": "Bakersfield, CA",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "Zenify Bookkeeping · Bakersfield, CA",
+    "cardTitle": "Request A Free Consultation",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What do you need help with?",
+      "placeholder": "Monthly bookkeeping / QuickBooks cleanup / setup…"
+    },
+    "eyebrow": "Start Here",
+    "footnote": null,
+    "notesField": {
+      "label": "Anything they should know?",
+      "placeholder": "Your business and where your books stand…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Consultation",
+    "text": "Zenify Bookkeeping lists free consultations for businesses needing bookkeeping, QuickBooks setup or cleanup, reconciliations, and financial reports.",
+    "title": [
+      "Clear Your Mind.",
+      "Clear Your *Books.*"
+    ]
+  },
+  "businessName": "Zenify Bookkeeping",
+  "ctaBand": {
+    "bookLabel": "Request A Free Consultation ↓",
+    "callLabel": null,
+    "kicker": "Monthly Bookkeeping · QuickBooks · Financial Reports",
+    "title": [
+      "Books In Order.",
+      "Mind At *Ease.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "info@zenifybookkeeping.com",
+  "fonts": {
+    "accent": "Newsreader",
+    "body": "Figtree",
+    "display": "Cormorant Garamond"
+  },
+  "footer": {
+    "about": "Zenify Bookkeeping — bookkeeping and accounting for businesses, based in Bakersfield, California with remote availability stated.",
+    "button": {
+      "label": "Request A Free Consultation",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "Clear your mind. Clear your books."
+  },
+  "gallery": {
+    "eyebrow": "Zenify Bookkeeping",
+    "images": [
+      {
+        "alt": "Bookkeeping desk with ledgers and a laptop showing a bar chart",
+        "src": "generated/zenify-bookkeeping-hero.jpg"
+      },
+      {
+        "alt": "Olive ledgers and a blank notebook on a wooden desk",
+        "src": "generated/zenify-bookkeeping-gen-1.jpg"
+      },
+      {
+        "alt": "Sage folders organised in a wooden holder beside a laptop",
+        "src": "generated/zenify-bookkeeping-gen-2.jpg"
+      },
+      {
+        "alt": "Laptop with blurred green financial bars beside ledgers and coffee",
+        "src": "generated/zenify-bookkeeping-gen-3.jpg"
+      },
+      {
+        "alt": "Calm consultation table with a ledger in a sage room",
+        "src": "generated/zenify-bookkeeping-gen-4.jpg"
+      },
+      {
+        "alt": "Stacked sage ledgers and an open blank notebook",
+        "src": "generated/zenify-bookkeeping-hero-mobile.jpg"
+      }
+    ],
+    "text": "Calm, organised bookkeeping — generated imagery in Zenify Bookkeeping's sage and olive palette; no premises or team photos are published.",
+    "title": "The Bookkeeping Desk."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/zenify-bookkeeping-hero.jpg",
+      "mobile": "generated/zenify-bookkeeping-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "Zenify Bookkeeping · Bakersfield, CA",
+    "headline": [
+      "Bookkeeping,",
+      "Made *Calm.*"
+    ],
+    "primaryCta": {
+      "label": "Request A Free Consultation",
+      "target": "schedule"
+    },
+    "scrollCue": "Services",
+    "secondaryCta": {
+      "label": "What They Do",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Certified ProAdvisor",
+        "value": "QuickBooks"
+      },
+      {
+        "label": "For businesses",
+        "value": "Free Consultations"
+      },
+      {
+        "label": "Remote availability stated",
+        "value": "Bakersfield, CA"
+      }
+    ],
+    "subheadline": "Monthly bookkeeping, QuickBooks setup and cleanup, reconciliations, and financial reports for businesses — from **Zenify Bookkeeping** in Bakersfield, California.",
+    "tagline": "Bookkeeping · QuickBooks Cleanup · Financial Reports"
+  },
+  "hours": [
+    {
+      "days": "Consultations",
+      "time": "Hours coming soon — free consultations are listed; contact Zenify Bookkeeping to arrange one"
+    },
+    {
+      "days": "Remote Availability",
+      "time": "Remote availability stated on the business profile; no hours published"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "Zenify Bookkeeping",
+    "notes": "Lead #631. Facebook Sacramento Business Owners group ask inviting web designers/developers to create a website in exchange for portfolio use; business is in Bakersfield, CA (Sacramento is group name only). No developed website. Tone confident, mock-led.",
+    "platform": "facebook",
+    "postDate": null,
+    "sourceUrl": "https://www.facebook.com/groups/1612338189047490/?multi_permalinks=4674721849475760&hoisted_section_header_type=recently_seen"
+  },
+  "logo": {
+    "alt": "Zenify Bookkeeping",
+    "src": "generated/zenify-bookkeeping-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Bakersfield, CA 93308",
+    "zoom": 12
+  },
+  "model3d": "piggy-bank",
+  "model3dTrade": "professional/finance — loose thematic match, gap logged",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "How It Works",
+      "target": "process"
+    },
+    {
+      "label": "Start",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Free Consultation",
+    "target": "schedule"
+  },
+  "phone": "(661) 426-4008",
+  "press": [],
+  "process": {
+    "eyebrow": "What They Do",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Monthly bookkeeping for businesses",
+      "QuickBooks setup and cleanup",
+      "Accounts payable, receivable and reconciliations",
+      "Financial reports"
+    ],
+    "promisesTitle": "Listed services",
+    "steps": [
+      {
+        "body": "Bookkeeping and accounting for businesses, including monthly bookkeeping.",
+        "icon": "clipboard-check",
+        "title": "Monthly Bookkeeping"
+      },
+      {
+        "body": "QuickBooks setup and cleanup are listed specialties, with Certified QuickBooks ProAdvisor credentials.",
+        "icon": "key",
+        "title": "QuickBooks Setup & Cleanup"
+      },
+      {
+        "body": "Accounts payable, accounts receivable, and reconciliations are part of the listed service set.",
+        "icon": "shield-check",
+        "title": "Payables, Receivables & Reconciliations"
+      },
+      {
+        "body": "Financial reports round out the services named on the business profile.",
+        "icon": "chat",
+        "title": "Financial Reports"
+      }
+    ],
+    "text": "The services named on Zenify Bookkeeping's own profile and Intuit ProAdvisor listing.",
+    "title": [
+      "Clear Books,",
+      "Step By *Step.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Monthly bookkeeping for businesses.",
+      "icon": "clipboard-check",
+      "image": "generated/zenify-bookkeeping-gen-1.jpg",
+      "name": "Monthly Bookkeeping"
+    },
+    {
+      "blurb": "A listed specialty: QuickBooks cleanup.",
+      "icon": "shield-check",
+      "image": "generated/zenify-bookkeeping-gen-2.jpg",
+      "name": "QuickBooks Cleanup"
+    },
+    {
+      "blurb": "A listed specialty: QuickBooks setup.",
+      "icon": "key",
+      "image": "generated/zenify-bookkeeping-gen-3.jpg",
+      "name": "QuickBooks Setup"
+    },
+    {
+      "blurb": "Accounts payable and receivable, as listed on the business profile.",
+      "icon": "building",
+      "image": "generated/zenify-bookkeeping-gen-1.jpg",
+      "name": "Accounts Payable & Receivable"
+    },
+    {
+      "blurb": "Reconciliations as part of the listed bookkeeping work.",
+      "icon": "clipboard-check",
+      "image": "generated/zenify-bookkeeping-gen-2.jpg",
+      "name": "Reconciliations"
+    },
+    {
+      "blurb": "Financial reports for businesses.",
+      "icon": "chat",
+      "image": "generated/zenify-bookkeeping-gen-3.jpg",
+      "name": "Financial Reports"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services",
+    "featuredLabel": "Request A Free Consultation →",
+    "text": "The services named on Zenify Bookkeeping's own profile — bookkeeping and accounting for businesses.",
+    "title": "What They Do."
+  },
+  "slug": "zenify-bookkeeping",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61594767746143"
+  },
+  "theme": {
+    "dark": "#4C4622",
+    "primary": "#B3B181"
+  },
+  "town": "Bakersfield, CA",
+  "trade": "Bookkeeping and accounting",
+  "vibe": "editorial"
+}
