@@ -13,7 +13,8 @@
    "Canva finish: not run this run - generated images PIL-prepped only, both-steps NOT claimed",
    "motion: not generated; still-led gap",
    "rating/reviews: 1 review noted on Page, no rating adopted - null/empty",
-   "hero render-size raw: desktop dress form right ~20%W x 100%H plus machine/table centre, clean left; mobile dress form ~70%W x 85%H"
+   "hero render-size raw: desktop dress form right ~20%W x 100%H plus machine/table centre, clean left; mobile dress form ~70%W x 85%H",
+   "Run 142: three new generated stills (gen-3 alterations, gen-4 print press, gen-5 fabrics) realism-inspected; gallery/services now distinct slots; Canva finish still not run (local files cannot be uploaded via connector), motion and direct ~390px mobile still owed"
   ],
   "fonts": {
    "chosen": {
@@ -24,7 +25,7 @@
    "dec1Checks": "(a) high-contrast serif matches real logo SEWING & ALTERATIONS serif capitals; (b) readable, script only in logo not page text",
    "identified": "Script + bold serif capitals in real logo"
   },
-  "status": "Built Run 140, verify owed. Sending HELD."
+  "status": "Run 142 gallery/service imagery fix; direct mobile, logo contrast, Canva and motion gaps owed. Sending HELD."
  },
  "about": "Haus of B Sewing and Alterations is a sewing and alterations service listing Abbeville, Baton Rouge and Lafayette, Louisiana. Its Page also describes embroidery and custom print work.",
  "address": "Abbeville, Baton Rouge and Lafayette, Louisiana \u2014 listed localities, no street address published",
@@ -95,28 +96,28 @@
   "eyebrow": "Haus of B Sewing and Alterations",
   "images": [
    {
-    "alt": "Dress form and sewing atelier in cream and black",
+    "alt": "Dress form and sewing machine in a cream and black atelier",
     "src": "generated/haus-of-b-sewing-hero.jpg"
    },
    {
-    "alt": "Dress form and sewing atelier in cream and black",
+    "alt": "Cream gown hem pinned for alterations beside a dress form",
+    "src": "generated/haus-of-b-sewing-gen-3.jpg"
+   },
+   {
+    "alt": "Sewing machine stitching cream fabric beside thread and shears",
     "src": "generated/haus-of-b-sewing-gen-1.jpg"
    },
    {
-    "alt": "Dress form and sewing atelier in cream and black",
+    "alt": "Gold floral embroidery in a wooden hoop",
     "src": "generated/haus-of-b-sewing-gen-2.jpg"
    },
    {
-    "alt": "Dress form and sewing atelier in cream and black",
-    "src": "generated/haus-of-b-sewing-hero-mobile.jpg"
+    "alt": "Heat press beside folded blank cream and black garments",
+    "src": "generated/haus-of-b-sewing-gen-4.jpg"
    },
    {
-    "alt": "Dress form and sewing atelier in cream and black",
-    "src": "generated/haus-of-b-sewing-hero.jpg"
-   },
-   {
-    "alt": "Dress form and sewing atelier in cream and black",
-    "src": "generated/haus-of-b-sewing-gen-2.jpg"
+    "alt": "Fabric bolts, thread spools and tailor shears in an atelier",
+    "src": "generated/haus-of-b-sewing-gen-5.jpg"
    }
   ],
   "text": "Generated atelier imagery in the logo's cream and black palette; the logo is the business's real mark.",
@@ -165,7 +166,7 @@
   },
   {
    "days": "Contact",
-   "time": "Message on Facebook or email hausofbcustomdesigns@gmail.com"
+   "time": "Message on Facebook or email"
   }
  ],
  "lead": {
@@ -273,7 +274,7 @@
   {
    "blurb": "Alterations are at the centre of the business name and Page category.",
    "icon": "scissors",
-   "image": "generated/haus-of-b-sewing-hero.jpg",
+   "image": "generated/haus-of-b-sewing-gen-3.jpg",
    "name": "Alterations"
   },
   {
@@ -291,7 +292,7 @@
   {
    "blurb": "Custom print work shown in a recent Page post.",
    "icon": "scissors",
-   "image": "generated/haus-of-b-sewing-gen-1.jpg",
+   "image": "generated/haus-of-b-sewing-gen-4.jpg",
    "name": "Custom Print 'N' Press"
   },
   {
@@ -303,7 +304,7 @@
   {
    "blurb": "Abbeville, Baton Rouge and Lafayette are the localities listed.",
    "icon": "scissors",
-   "image": "generated/haus-of-b-sewing-hero.jpg",
+   "image": "generated/haus-of-b-sewing-gen-5.jpg",
    "name": "Louisiana Localities"
   }
  ],
