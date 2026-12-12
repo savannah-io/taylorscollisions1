@@ -14,7 +14,8 @@
    "motion: not generated; still-led gap",
    "rating/reviews: 1 review noted on Page, no rating adopted - null/empty",
    "hero render-size raw: desktop dress form right ~20%W x 100%H plus machine/table centre, clean left; mobile dress form ~70%W x 85%H",
-   "Run 142: three new generated stills (gen-3 alterations, gen-4 print press, gen-5 fabrics) realism-inspected; gallery/services now distinct slots; Canva finish still not run (local files cannot be uploaded via connector), motion and direct ~390px mobile still owed"
+   "Run 142: three new generated stills (gen-3 alterations, gen-4 print press, gen-5 fabrics) realism-inspected; gallery/services now distinct slots; Canva finish still not run (local files cannot be uploaded via connector), motion and direct ~390px mobile still owed",
+   "Run 143: logo.style set to badge so real dark-ink logo sits on template light framed surface; live contrast re-verify owed, direct ~390px mobile/Canva/motion/footer overlap still owed"
   ],
   "fonts": {
    "chosen": {
@@ -25,7 +26,7 @@
    "dec1Checks": "(a) high-contrast serif matches real logo SEWING & ALTERATIONS serif capitals; (b) readable, script only in logo not page text",
    "identified": "Script + bold serif capitals in real logo"
   },
-  "status": "Run 142 gallery/service imagery fix; direct mobile, logo contrast, Canva and motion gaps owed. Sending HELD."
+  "status": "Run 143 logo badge contrast fix; direct mobile, footer overlap, Canva and motion gaps owed. Sending HELD."
  },
  "about": "Haus of B Sewing and Alterations is a sewing and alterations service listing Abbeville, Baton Rouge and Lafayette, Louisiana. Its Page also describes embroidery and custom print work.",
  "address": "Abbeville, Baton Rouge and Lafayette, Louisiana \u2014 listed localities, no street address published",
@@ -181,7 +182,8 @@
  "logo": {
   "alt": "Haus of B Sewing and Alterations",
   "src": "generated/haus-of-b-sewing-logo.png",
-  "withName": true
+  "withName": true,
+  "style": "badge"
  },
  "map": {
   "query": "Lafayette, Louisiana",
