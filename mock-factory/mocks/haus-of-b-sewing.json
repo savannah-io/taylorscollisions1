@@ -1,0 +1,328 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "builtFrom": [
+   "Lead #351 direct ask; proof post and own Facebook Page checked read-only Dec 12 2026 2:07-2:10 PM EST; packet hidden_files/mock-assets/haus-of-b-sewing/RESEARCH-PACKET.md",
+   "Real profile logo photo https://www.facebook.com/photo/?fbid=122107242849223922&set=a.122093735085223922 obtained 960x960, hand-matted locally"
+  ],
+  "doNotSend": "Sending HELD.",
+  "fieldGaps": [
+   "logo: real Page profile logo step 1, monochrome sketch on white, hand-matted; dark ink needs light surfaces, nav withName",
+   "phone/hours/prices: none published in Page sections checked - null/honest rows; earlier hours graphic currency unverified, not used",
+   "address: no base/street; Page-listed Abbeville, LA / Baton Rouge, LA / Lafayette, LA; map shows Lafayette, Louisiana as a listed locality, not a base claim",
+   "Canva finish: not run this run - generated images PIL-prepped only, both-steps NOT claimed",
+   "motion: not generated; still-led gap",
+   "rating/reviews: 1 review noted on Page, no rating adopted - null/empty",
+   "hero render-size raw: desktop dress form right ~20%W x 100%H plus machine/table centre, clean left; mobile dress form ~70%W x 85%H"
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Playfair Display",
+    "body": "Jost",
+    "display": "Playfair Display"
+   },
+   "dec1Checks": "(a) high-contrast serif matches real logo SEWING & ALTERATIONS serif capitals; (b) readable, script only in logo not page text",
+   "identified": "Script + bold serif capitals in real logo"
+  },
+  "status": "Built Run 140, verify owed. Sending HELD."
+ },
+ "about": "Haus of B Sewing and Alterations is a sewing and alterations service listing Abbeville, Baton Rouge and Lafayette, Louisiana. Its Page also describes embroidery and custom print work.",
+ "address": "Abbeville, Baton Rouge and Lafayette, Louisiana \u2014 listed localities, no street address published",
+ "announcement": {
+  "hours": "Hours coming soon \u00b7 Message on Facebook",
+  "mobilePill": "Louisiana",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Haus of B \u00b7 Louisiana",
+  "cardTitle": "Message on Facebook",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What needs sewing?",
+   "placeholder": "Alteration / embroidery / custom\u2026"
+  },
+  "eyebrow": "Contact",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else?",
+   "placeholder": "Garment, timing and locality\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Send Inquiry",
+  "text": "No phone, hours or prices are published on the Page \u2014 Messenger and hausofbcustomdesigns@gmail.com are the published contact routes.",
+  "title": [
+   "Bring The",
+   "*Garment.*"
+  ]
+ },
+ "businessName": "Haus of B Sewing and Alterations",
+ "ctaBand": {
+  "bookLabel": "Message on Facebook \u2193",
+  "callLabel": null,
+  "kicker": "Sewing \u00b7 Alterations \u00b7 Embroidery",
+  "title": [
+   "Made To",
+   "*Fit.*"
+  ]
+ },
+ "ctaText": null,
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "hausofbcustomdesigns@gmail.com",
+ "fonts": {
+  "accent": "Playfair Display",
+  "body": "Jost",
+  "display": "Playfair Display"
+ },
+ "footer": {
+  "about": "Haus of B Sewing and Alterations \u2014 sewing, alterations and embroidery in Louisiana.",
+  "button": {
+   "label": "Message on Facebook",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Sewing and alterations",
+  "title": "Made to fit."
+ },
+ "gallery": {
+  "eyebrow": "Haus of B Sewing and Alterations",
+  "images": [
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-hero.jpg"
+   },
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-gen-1.jpg"
+   },
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-gen-2.jpg"
+   },
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-hero-mobile.jpg"
+   },
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-hero.jpg"
+   },
+   {
+    "alt": "Dress form and sewing atelier in cream and black",
+    "src": "generated/haus-of-b-sewing-gen-2.jpg"
+   }
+  ],
+  "text": "Generated atelier imagery in the logo's cream and black palette; the logo is the business's real mark.",
+  "title": "The Atelier."
+ },
+ "guarantee": null,
+ "headline": null,
+ "hero": {
+  "background": {
+   "desktop": "generated/haus-of-b-sewing-hero.jpg",
+   "mobile": "generated/haus-of-b-sewing-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Haus of B \u00b7 Louisiana",
+  "headline": [
+   "Sewing, Fitted",
+   "*Beautifully.*"
+  ],
+  "primaryCta": {
+   "label": "Message on Facebook",
+   "target": "schedule"
+  },
+  "scrollCue": "Services",
+  "secondaryCta": {
+   "label": "Services",
+   "target": "services"
+  },
+  "stats": [
+   {
+    "label": "Abbeville \u00b7 Baton Rouge \u00b7 Lafayette",
+    "value": "3"
+   },
+   {
+    "label": "Sewing and alterations",
+    "value": "LA"
+   }
+  ],
+  "subheadline": "Sewing, alterations and embroidery from **Haus of B Sewing and Alterations** \u2014 listing Abbeville, Baton Rouge and Lafayette, Louisiana.",
+  "tagline": "Sewing \u00b7 Alterations \u00b7 Embroidery"
+ },
+ "hours": [
+  {
+   "days": "Sewing & alterations",
+   "time": "Hours coming soon \u2014 no hours published on the Page"
+  },
+  {
+   "days": "Contact",
+   "time": "Message on Facebook or email hausofbcustomdesigns@gmail.com"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerName": "Bria Huntsberry",
+  "notes": "Lead #351 direct no-website ask. Tone confident, mock-led.",
+  "platform": "facebook",
+  "postDate": "2026-09-17",
+  "sourceUrl": "https://www.facebook.com/bria.huntsberry.5/posts/pfbid0s58G9YW39CRb7ai7WDwJ3iUTYJYvoJ5fuSiwmz8W5bEU9tQ7hU2pzFyHyZ5q3VKXl"
+ },
+ "logo": {
+  "alt": "Haus of B Sewing and Alterations",
+  "src": "generated/haus-of-b-sewing-logo.png",
+  "withName": true
+ },
+ "map": {
+  "query": "Lafayette, Louisiana",
+  "zoom": 10
+ },
+ "model3d": "dress-form",
+ "model3dTrade": "sewing, alterations, fashion",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "How It Works",
+   "target": "process"
+  },
+  {
+   "label": "Start",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Contact",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": [],
+ "process": {
+  "eyebrow": "The Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Sewing and alterations service",
+   "Embroidery and custom print work",
+   "Abbeville, Baton Rouge and Lafayette, LA",
+   "Contact by Messenger or email"
+  ],
+  "promisesTitle": "On The Page",
+  "steps": [
+   {
+    "body": "Sewing has been part of her life as long as she can remember, creating since childhood.",
+    "icon": "scissors",
+    "title": "Creating Since Childhood"
+   },
+   {
+    "body": "Inspired and taught by a long line of sewing aunts.",
+    "icon": "heart",
+    "title": "Taught By Family"
+   },
+   {
+    "body": "Sewing, alterations, embroidery and custom print work.",
+    "icon": "check-badge",
+    "title": "The Work"
+   },
+   {
+    "body": "Message the Page or email to ask about a piece.",
+    "icon": "chat",
+    "title": "Start With A Message"
+   }
+  ],
+  "text": "From the business Page intro and published details.",
+  "title": [
+   "A Life",
+   "In *Thread.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSection": {
+  "badge": null,
+  "button": null,
+  "text": null,
+  "title": null
+ },
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Alterations are at the centre of the business name and Page category.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-hero.jpg",
+   "name": "Alterations"
+  },
+  {
+   "blurb": "A sewing and alterations service, creating since childhood.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-gen-1.jpg",
+   "name": "Sewing"
+  },
+  {
+   "blurb": "Embroidery described in the owner's own proof-post comment.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-gen-2.jpg",
+   "name": "Embroidery"
+  },
+  {
+   "blurb": "Custom print work shown in a recent Page post.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-gen-1.jpg",
+   "name": "Custom Print 'N' Press"
+  },
+  {
+   "blurb": "Emergency and same-day alterations recorded from the business Page.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-hero-mobile.jpg",
+   "name": "Emergency Alterations"
+  },
+  {
+   "blurb": "Abbeville, Baton Rouge and Lafayette are the localities listed.",
+   "icon": "scissors",
+   "image": "generated/haus-of-b-sewing-hero.jpg",
+   "name": "Louisiana Localities"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Services",
+  "featuredLabel": "Message on Facebook \u2192",
+  "text": "The services evidenced on the business Page \u2014 no prices are published here.",
+  "title": "What They Sew."
+ },
+ "slug": "haus-of-b-sewing",
+ "social": {
+  "facebook": "https://www.facebook.com/profile.php?id=61586717662574"
+ },
+ "theme": {
+  "dark": "#211D19",
+  "primary": "#8A6D3B"
+ },
+ "town": "Louisiana",
+ "trade": "Sewing and alterations",
+ "vibe": "editorial"
+}
