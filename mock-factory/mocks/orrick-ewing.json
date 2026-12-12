@@ -11,7 +11,8 @@
       "address: Lansing, Michigan real sourced locality (Lansing-born, Nov 28 Lansing concert); no street or current-base claim.",
       "rating/reviews: none - null/empty.",
       "motion: not generated; still-led gap recorded.",
-      "images: generated imagery, no person presented as Orrick."
+      "images: generated imagery, no person presented as Orrick.",
+      "Run 145: three distinct generated stills added (gen-2 piano/microphone, gen-3 mixing console, gen-4 drum kit cropped to remove amplifier labels), realism-inspected, no people presented; services/gallery now 6 distinct sources each; Canva finish not run for these stills, direct ~390px mobile/footer overlap/motion still owed"
     ],
     "fonts": {
       "chosen": {
@@ -97,24 +98,24 @@
         "src": "generated/orrick-ewing-hero.jpg"
       },
       {
-        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "alt": "Bass guitar stage imagery in plum and gold",
         "src": "generated/orrick-ewing-gen-1.jpg"
       },
       {
-        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
+        "alt": "Bass guitar in warm stage light",
         "src": "generated/orrick-ewing-hero-mobile.jpg"
       },
       {
-        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
-        "src": "generated/orrick-ewing-hero.jpg"
+        "alt": "Grand piano and microphone on a plum-lit jazz stage",
+        "src": "generated/orrick-ewing-gen-2.jpg"
       },
       {
-        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
-        "src": "generated/orrick-ewing-gen-1.jpg"
+        "alt": "Analog mixing console and studio monitors",
+        "src": "generated/orrick-ewing-gen-3.jpg"
       },
       {
-        "alt": "Purple-sunburst bass guitar on a warm jazz stage",
-        "src": "generated/orrick-ewing-hero-mobile.jpg"
+        "alt": "Drum kit on an empty stage with plum curtains",
+        "src": "generated/orrick-ewing-gen-4.jpg"
       }
     ],
     "text": "Generated stage imagery in plum and gold; no person is presented as Orrick Ewing.",
@@ -288,19 +289,19 @@
     {
       "blurb": "A professional career that began performing with Parliament-Funkadelic.",
       "icon": "musical-note",
-      "image": "generated/orrick-ewing-hero.jpg",
+      "image": "generated/orrick-ewing-gen-4.jpg",
       "name": "Funk & Soul"
     },
     {
       "blurb": "Producer and arranger work documented in his career coverage.",
       "icon": "musical-note",
-      "image": "generated/orrick-ewing-gen-1.jpg",
+      "image": "generated/orrick-ewing-gen-3.jpg",
       "name": "Producer & Arranger"
     },
     {
       "blurb": "50 years in music marked at UrbanBeat in Lansing in November 2026.",
       "icon": "musical-note",
-      "image": "generated/orrick-ewing-hero-mobile.jpg",
+      "image": "generated/orrick-ewing-gen-2.jpg",
       "name": "Live Performance"
     }
   ],
