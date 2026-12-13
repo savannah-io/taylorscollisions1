@@ -13,16 +13,16 @@
       "chosen": {
         "display": "Archivo Black",
         "body": "Roboto",
-        "accent": "Yellowtail"
+        "accent": false
       },
-      "dec1Checks": "Archivo Black echoes heavy ad display, Roboto readable body, Yellowtail script accent echoes tagline lettering; combo not found in other mocks checked Dec 13."
+      "dec1Checks": "Archivo Black echoes heavy ad display, Roboto readable body, accent false after live check showed script clipping; combo distinct checked Dec 13."
     },
     "fieldGaps": [
       "address: no street address published — Winter Springs area only; locality Google Map.",
       "hours conflict: Yelp structured Mon-Sun 7AM-7PM used; listing also highlights 24/7 availability — not shown as hours.",
       "prices/reviews/rating: none verified — none shown. Free estimates and beat-or-match are business claims, labelled listed.",
       "website: no live business website verified (domain email only); page makes no definitive claim.",
-      "logo: REAL raccoon dump-truck logo cropped from business's published post artwork, flood-matte background removed, upscaled 3x, QA on white/black/green; withName=true. Source 480px post, modest resolution.",
+      "logo: REAL raccoon dump-truck logo cropped from published post, background matted, white rounded badge backing so factory keeps original colour (first live render mono-white defect fixed); name inside artwork so withName=false, avoiding 390px nav collision. Source modest resolution.",
       "images: 1 real trailer crop from own Oct 30 ad + 4 generated photoreal originals inspected (hero/garage/yard/interior) + crops = 13 files, 15+ instances. Canva NO: connector cannot upload local files directly per prior builds; not claimed, gap recorded.",
       "askQuote: null, proof 404, never reconstructed."
     ]
@@ -80,7 +80,7 @@
   "fonts": {
     "display": "Archivo Black",
     "body": "Roboto",
-    "accent": "Yellowtail"
+    "accent": false
   },
   "footer": {
     "about": "Family-owned junk removal and hauling serving Winter Springs and Central Florida.",
@@ -197,7 +197,7 @@
   "logo": {
     "alt": "What The Haul Junk Removal",
     "src": "generated/what-the-haul-junk-removal-logo.png",
-    "withName": true
+    "withName": false
   },
   "map": {
     "query": "Winter Springs, FL",
