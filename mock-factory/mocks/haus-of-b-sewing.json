@@ -17,7 +17,8 @@
    "Run 142: three new generated stills (gen-3 alterations, gen-4 print press, gen-5 fabrics) realism-inspected; gallery/services now distinct slots; Canva finish still not run (local files cannot be uploaded via connector), motion and direct ~390px mobile still owed",
    "Run 143: logo.style set to badge so real dark-ink logo sits on template light framed surface; live contrast re-verify owed, direct ~390px mobile/Canva/motion/footer overlap still owed",
    "Run 145: Emergency Alterations service image replaced with distinct generated black suit jacket/measuring tape/pincushion still (gen-6), realism-inspected, no people/text/logos observed; Canva finish not run, direct ~390px mobile/footer overlap/motion still owed",
-   "Run 168: hero desktop+mobile Canva-finished in live editor (contrast +12, saturation +8, full-bleed, no added elements); desktop https://www.canva.com/design/DAHdplBenxg/bjAkLk9zLSV1CeZo12q1Tw/edit?ui=e30 mobile https://www.canva.com/design/DAHdpr9ydDQ/AvPh46bvEoeQAkgjgfsewA/edit?ui=e30 ; exports inspected, stills gen-1..6 Canva finish, direct ~390px mobile and motion still owed"
+   "Run 168: hero desktop+mobile Canva-finished in live editor (contrast +12, saturation +8, full-bleed, no added elements); desktop https://www.canva.com/design/DAHdplBenxg/bjAkLk9zLSV1CeZo12q1Tw/edit?ui=e30 mobile https://www.canva.com/design/DAHdpr9ydDQ/AvPh46bvEoeQAkgjgfsewA/edit?ui=e30 ; exports inspected, stills gen-1..6 Canva finish, direct ~390px mobile and motion still owed",
+   "Run 168: stills gen-1..6 Canva-finished in live editor (1920x1280, contrast +12, saturation +8, full-bleed, no added elements); gen-1 https://www.canva.com/design/DAHdptedDsI/2Qx7pGakBKBQiVJxJXgSpw/edit?ui=e30 gen-2 https://www.canva.com/design/DAHdpwHa2hI/cPlfyRhr8w1Eiou6jCRugA/edit?ui=e30 gen-3 https://www.canva.com/design/DAHdp3JFThQ/MUIe6PnXhLdX1IzqEI94SQ/edit?ui=e30 gen-4 https://www.canva.com/design/DAHdpz0p43s/wJsfD825YHqpOR_W_i1Zng/edit?ui=e30 gen-5 https://www.canva.com/design/DAHdpwGu0xo/B8yKXi-pEl91PA4IF5a5uw/edit?ui=e30 gen-6 https://www.canva.com/design/DAHdpy4E0yk/0aj_8VpSdPkqxcXYMV32fg/edit?ui=e30 ; exports inspected; direct ~390px mobile and motion still owed"
   ],
   "fonts": {
    "chosen": {
@@ -28,7 +29,7 @@
    "dec1Checks": "(a) high-contrast serif matches real logo SEWING & ALTERATIONS serif capitals; (b) readable, script only in logo not page text",
    "identified": "Script + bold serif capitals in real logo"
   },
-  "status": "Run 168 hero Canva finish done; stills Canva, direct mobile and motion gaps owed. Sending HELD."
+  "status": "Run 168 hero+stills Canva finish done; direct mobile and motion gaps owed. Sending HELD."
  },
  "about": "Haus of B Sewing and Alterations is a sewing and alterations service listing Abbeville, Baton Rouge and Lafayette, Louisiana. Its Page also describes embroidery and custom print work.",
  "address": "Abbeville, Baton Rouge and Lafayette, Louisiana \u2014 listed localities, no street address published",
