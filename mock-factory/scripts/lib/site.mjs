@@ -398,9 +398,11 @@ export function buildSite(j, core, ctx) {
 
   // ---- map: a real Google Map of their address (footer). "map": false hides it; "map": { "query": "…" } aims it.
   let map = null
-  if (j.map !== false && address) {
+  if (j.map !== false) {
     const mq = isObj(j.map) ? j.map : {}
-    map = { query: txt(mq.query) || address, zoom: Number.isInteger(mq.zoom) && mq.zoom >= 3 && mq.zoom <= 20 ? mq.zoom : 15 }
+    // A verified locality query renders even when no street address is published (address stays null).
+    const query = txt(mq.query) || address
+    if (query) map = { query, zoom: Number.isInteger(mq.zoom) && mq.zoom >= 3 && mq.zoom <= 20 ? mq.zoom : 15 }
   }
 
   // ---- ribbon: a slow marquee under the hero (their services, or their own words) -------------
