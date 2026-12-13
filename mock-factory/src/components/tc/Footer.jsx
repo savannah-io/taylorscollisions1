@@ -141,7 +141,7 @@ export default function Footer({ m }) {
           </motion.div>
 
           <motion.div className={`card foot-card ${site.map ? 'lg:col-span-3' : 'lg:col-span-4'}`} {...rise(0.16)}>
-            <div className={`mb-5 flex items-center ${site.logoWithName ? 'min-h-10 max-w-full' : 'h-10 max-w-[240px]'}`}><Logo site={site} name={name} surface="dark" className="h-full max-w-full" wrapName /></div>
+            <div className={`mb-5 flex items-center ${site.logoWithName || !site.logo ? 'min-h-10 max-w-full' : 'h-10 max-w-[240px]'}`}><Logo site={site} name={name} surface="dark" className={site.logo ? 'h-full max-w-full' : 'max-w-full'} wrapName /></div>
             {f.about && <p className="text-white/75 leading-relaxed text-[0.95rem] line-clamp-5 mb-5">{f.about}</p>}
             {site.social.length > 0 && (
               <div className="flex items-center gap-2">

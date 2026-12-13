@@ -141,7 +141,9 @@ export function CountUp({ value, play = true, duration = 1.6 }) {
     if (!el || !mt || !play) return
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const target = Number(mt[2].replace(/,/g, '')), dec = (mt[2].split('.')[1] || '').length
-    const fmt = (v) => `${mt[1]}${dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US')}${mt[3]}`
+    // Preserve authored grouping: years like "1994" must not become "1,994"; "2,140" keeps its comma.
+    const grouped = mt[2].includes(',')
+    const fmt = (v) => `${mt[1]}${dec ? v.toFixed(dec) : grouped ? Math.round(v).toLocaleString('en-US') : String(Math.round(v))}${mt[3]}`
     if (reduce) { el.textContent = fmt(target); return }
     let raf = 0, t0 = 0
     const io = new IntersectionObserver(([e]) => {
