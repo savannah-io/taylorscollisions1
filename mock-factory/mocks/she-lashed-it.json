@@ -3,7 +3,7 @@
   "_meta": {
     "type": "shopping",
     "tone": "clear-process",
-    "doNotSend": "Canva finish did not run (local-file upload unsupported) and live mobile/desktop visual verify pending — not send-ready. Nothing sends without Ju per-item YES.",
+    "doNotSend": "Canva finish did not run (connector cannot upload/place local files for a crop/contrast finish); live Google map tiles not visually verified; generated images reused across services/gallery — not send-ready. Nothing sends without Ju per-item YES.",
     "builtFrom": [
       "Signed-in browser research Dec 11, 2026 9:07-9:17 AM ET (parent handoff): proof post, profile https://www.facebook.com/theRealblackBarbiee, @she_lashed_it, https://Sheelashedit.as.me/ redirecting to https://sheelashedit.as.me/schedule/5d8f74bb",
       "Public Acuity page re-fetched Dec 11, 2026 confirming: licensed lash artist specializing in Clusters, customized appointments, $1 non-refundable deposit, cash balance / electronic +$5, hours Monday-Friday By Appointment / Saturday Limited Availability / Sunday Closed / After hours starting 7pm, 833-869-4981, Sheinawilliams62@gmail.com, RIVIERA BEACH FL 33404. Prices from parent verified handoff."
@@ -46,10 +46,14 @@
       {
         "at": "2026-12-11T09:18-05:00",
         "stage": "build start; dedup clean; assets generated/inspected; JSON written"
+      },
+      {
+        "at": "2026-12-13T16:05-05:00",
+        "stage": "Dec 13 check: distinct factual service blurbs, shortened footer about; local desktop+390px render no page overflow/CTAs outside; Canva/map-tiles/image-reuse blockers remain"
       }
     ]
   },
-  "about": "SHE_LASHED_IT is Sheina's luxury lash experience in Riviera Beach, FL 33404. Sheina is a licensed lash artist who specializes in Clusters, and her booking page says every appointment is customized to fit your style — whether you love a soft, natural look or a bold, full-glam set.",
+  "about": "SHE_LASHED_IT is Sheina's luxury lash experience in Riviera Beach, FL 33404 — a licensed lash artist specializing in Clusters, customized to fit your style.",
   "address": "Riviera Beach, FL 33404",
   "announcement": {
     "hours": "Monday–Friday by appointment · Saturday limited",
@@ -310,42 +314,42 @@
       "price": "$50.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-1.jpg",
-      "blurb": "Dramatic Wispy Volume set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "The dramatic wispy option on Sheina's published menu, listed at $50.00. Every cluster appointment is customized to fit your style."
     },
     {
       "name": "Classic Doll set",
       "price": "$45.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-5.jpg",
-      "blurb": "Classic Doll set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "A classic doll set from the published booking menu, listed at $45.00, with a $1 non-refundable deposit to secure the appointment."
     },
     {
       "name": "Volume set",
       "price": "$45.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-4.jpg",
-      "blurb": "Volume set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "Volume clusters listed at $45.00 in Riviera Beach. Remaining balance is in cash; electronic payment adds $5."
     },
     {
       "name": "Cateye set",
       "price": "$45.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-2.jpg",
-      "blurb": "Cateye set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "The cateye set on Sheina's menu, listed at $45.00. Book by appointment Monday through Friday, with limited Saturday availability."
     },
     {
       "name": "Russian Volume",
       "price": "$45.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-6.jpg",
-      "blurb": "Russian Volume on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "Russian Volume listed at $45.00. Sheina is a licensed lash artist who specializes in Clusters."
     },
     {
       "name": "Wet /Anime set",
       "price": "$50.00",
       "icon": "sparkles",
       "image": "generated/she-lashed-it-gen-3.jpg",
-      "blurb": "Wet /Anime set on Sheina's published booking menu. She specializes in Clusters and customizes every appointment to fit your style — soft and natural or bold, full-glam."
+      "blurb": "Wet /Anime clusters listed at $50.00. Arrive on time with clean lashes free of mascara and makeup."
     }
   ],
   "servicesSection": {
