@@ -91,9 +91,9 @@ export function TiltCard({ as = 'div', className = '', children, max = 7, ...res
  *  original = their colours (when they contrast), mono = one colour (currentColor) cut from the
  *  logo's shape, badge = their image framed (busy background that couldn't be removed).
  */
-export function Logo({ site, name, surface = 'light', className = '' }) {
+export function Logo({ site, name, surface = 'light', className = '', wrapName = false }) {
   const L = site.logo
-  if (!L) return <span className={`font-display block leading-none whitespace-nowrap text-[1.35rem] md:text-[1.6rem] ${className}`}>{name}</span>
+  if (!L) return <span className={`font-display block text-[1.35rem] md:text-[1.6rem] ${wrapName ? 'leading-[1.05] min-w-0' : 'leading-none whitespace-nowrap'} ${className}`}>{name}</span>
   let mode = site.logoStyle || 'auto'
   if (L.mode === 'badge' && mode !== 'original') mode = 'badge'
   if (mode === 'auto') mode = surface === 'light' ? (L.luma > 0.62 ? 'mono' : 'original') : L.luma < 0.45 ? 'mono' : 'original'
@@ -110,8 +110,8 @@ export function Logo({ site, name, surface = 'light', className = '' }) {
   if (site.logoWithName) {
     return (
       <span className={`inline-flex items-center gap-2.5 md:gap-3 min-w-0 ${className}`}>
-        {mark('h-full shrink-0')}
-        <span className="font-display leading-none whitespace-nowrap text-[0.95rem] md:text-[1.15rem]">{name}</span>
+        {mark(wrapName ? 'h-10 shrink-0' : 'h-full shrink-0')}
+        <span className={`font-display text-[0.95rem] md:text-[1.15rem] ${wrapName ? 'leading-[1.05] min-w-0' : 'leading-none whitespace-nowrap'}`}>{name}</span>
       </span>
     )
   }
