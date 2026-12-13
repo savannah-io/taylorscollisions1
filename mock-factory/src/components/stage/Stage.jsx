@@ -145,7 +145,9 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
     fontJob.then(() => {
       if (!on) return
       const t = textShape(count, name, font, upper)
-      if (t) { geo.attributes.aP7.array.set(t.pos); geo.attributes.aP7.needsUpdate = true; FORM.text.h = Math.max(0.6, t.h) }
+      // Use the sampled text's real height: a 0.6-unit floor made long names height-limited
+      // in frame(), shrinking the dot name well inside its footer outline.
+      if (t) { geo.attributes.aP7.array.set(t.pos); geo.attributes.aP7.needsUpdate = true; FORM.text.w = t.w; FORM.text.h = Math.max(0.05, t.h) }
     })
     return () => { on = false }
   }, [geo, uniforms, model, count, font, upper, name])
