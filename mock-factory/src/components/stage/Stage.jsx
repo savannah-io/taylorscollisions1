@@ -147,7 +147,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
       const t = textShape(count, name, font, upper)
       // Use the sampled text's real height: a 0.6-unit floor made long names height-limited
       // in frame(), shrinking the dot name well inside its footer outline.
-      if (t) { geo.attributes.aP7.array.set(t.pos); geo.attributes.aP7.needsUpdate = true; FORM.text.w = t.w; FORM.text.h = Math.max(0.05, t.h) }
+      if (t) { geo.attributes.aP7.array.set(t.pos); geo.attributes.aP7.needsUpdate = true; FORM.text.w = t.w; FORM.text.h = Math.max(0.05, t.h); FORM.text.dy = t.dy || 0 }
     })
     return () => { on = false }
   }, [geo, uniforms, model, count, font, upper, name])
@@ -236,7 +236,7 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
       const r = S.box && S.box.getBoundingClientRect()
       const boxed = r && r.width > 0 && r.height > 0
       if (boxed) {
-        cx = r.left + r.width / 2; cy = r.top + r.height / 2; bw = r.width; bh = r.height; dim = Number(S.box.dataset.stageDim || 1) * (mobile && S.form !== 0 && S.form !== 7 ? 0.6 : 1)
+        cx = r.left + r.width / 2; cy = r.top + r.height / 2 + (S.form === 7 ? r.height * (F.dy || 0) : 0); bw = r.width; bh = r.height; dim = Number(S.box.dataset.stageDim || 1) * (mobile && S.form !== 0 && S.form !== 7 ? 0.6 : 1)
       } else if (mobile) {
         cx = W * (S.side === 'left' ? 0.2 : 0.82); cy = H * 0.17; bw = W * 0.36; bh = H * 0.16; dim = S.dark ? 0.26 : 0.2
       } else {

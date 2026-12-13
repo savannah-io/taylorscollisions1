@@ -181,6 +181,17 @@ export function text(n, str, font, upper) {
   ctx.letterSpacing = `${track * px * fit}px`
   ctx.fillStyle = '#fff'
   ctx.textAlign = 'center'
+  // The footer outline is a 1.05 line-height box, and its ink is not centred in that box:
+  // the baseline sits at half-leading + font ascent. Measure that offset (as a fraction
+  // of the box height, positive down) so Stage can register the dots on the outline
+  // instead of centring them in the box, which left them visibly above it.
+  ctx.textBaseline = 'alphabetic'
+  const tm = ctx.measureText(s)
+  const em = Math.round(px * fit), line = 1.05 * em
+  const fA = tm.fontBoundingBoxAscent ?? em * 0.8, fD = tm.fontBoundingBoxDescent ?? em * 0.2
+  const baseline = (line - (fA + fD)) / 2 + fA
+  const inkCentre = baseline + ((tm.actualBoundingBoxDescent || 0) - (tm.actualBoundingBoxAscent || 0)) / 2
+  const dy = (inkCentre - line / 2) / line
   ctx.textBaseline = 'middle'
   ctx.fillText(s, cv.width / 2, cv.height / 2)
   const img = ctx.getImageData(0, 0, cv.width, cv.height).data
@@ -199,7 +210,7 @@ export function text(n, str, font, upper) {
     out[i * 3 + 1] = -(pts[k * 2 + 1] - cy) * scale + (rnd() - 0.5) * 0.012
     out[i * 3 + 2] = (rnd() - 0.5) * 0.18
   }
-  return { pos: out, w: 6.2, h: (maxY - minY) * scale }
+  return { pos: out, w: 6.2, h: (maxY - minY) * scale, dy }
 }
 
 /** Where every dot starts before the intro assembles it. */
