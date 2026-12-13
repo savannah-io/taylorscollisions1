@@ -184,8 +184,8 @@
     "withName": true
   },
   "map": {
-    "query": "Bakersfield, CA 93308",
-    "zoom": 12
+    "query": "Bakersfield, California",
+    "zoom": 11
   },
   "model3d": "piggy-bank",
   "model3dTrade": "professional/finance — loose thematic match, gap logged",
