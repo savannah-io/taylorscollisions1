@@ -169,12 +169,16 @@ export function text(n, str, font, upper) {
   const cv = document.createElement('canvas')
   const ctx = cv.getContext('2d')
   const px = 180
+  // Match SitePage's --display-track so dot letters register with the footer outline.
+  const track = upper ? 0.01 : font.serif ? -0.012 : -0.035
   ctx.font = `${font.weight} ${px}px "${font.name}", sans-serif`
+  ctx.letterSpacing = `${track * px}px`
   const w = Math.ceil(ctx.measureText(s).width) + 40
   cv.width = Math.min(4096, w)
   cv.height = Math.round(px * 1.3)
   const fit = Math.min(1, (cv.width - 40) / Math.max(1, w - 40))
   ctx.font = `${font.weight} ${Math.round(px * fit)}px "${font.name}", sans-serif`
+  ctx.letterSpacing = `${track * px * fit}px`
   ctx.fillStyle = '#fff'
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'

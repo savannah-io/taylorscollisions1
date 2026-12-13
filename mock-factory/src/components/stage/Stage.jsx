@@ -240,7 +240,9 @@ function Cloud({ count, mobile, model, colors, font, upper, name }) {
       } else {
         cx = W * (S.side === 'left' ? 0.115 : 0.885); cy = H * 0.52; bw = W * 0.26; bh = H * 0.5; dim = S.dark ? 0.62 : 0.38
       }
-      const s = Math.min(bh / ppu / F.h, bw / ppu / F.w) * (boxed ? 0.94 : 1)
+      // The footer text form must register exactly with its outline box; the 6% inset
+      // used for decorative boxed forms makes the dot name visibly narrower than the outline.
+      const s = Math.min(bh / ppu / F.h, bw / ppu / F.w) * (boxed && S.form !== 7 ? 0.94 : 1)
       return { x: ((cx / W) * 2 - 1) * (visH * (W / H)) / 2, y: (1 - (cy / H) * 2) * visH / 2, s, dim, bh }
     }
     const fa = frame(A), fb = i0 === i1 ? fa : frame(B)
