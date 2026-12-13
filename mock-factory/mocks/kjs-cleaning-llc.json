@@ -1,0 +1,337 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": {
+      "start": "2026-12-13 13:07 ET"
+    },
+    "builtFrom": [
+      "Lead #641 fresh lane, verified facts supplied Dec 13 2026: proof post Dec 13 2026 10:56 AM ET, Facebook kjscleaningllc, Charleston / Moncks Corner SC, tracker row 618 phone/email, independently owned/operated 6 years KJ, bio services, licensed & insured, A+ BBB."
+    ],
+    "fieldGaps": [
+      "address: no street address verified \u2014 locality Moncks Corner, South Carolina only; real Google Map query Moncks Corner, SC.",
+      "hours: none verified \u2014 prominent descriptive gap rows only, no days/times invented.",
+      "prices: none verified \u2014 no prices shown; estimate request instead.",
+      "reviews/rating: no reviews verified \u2014 null/empty; A+ BBB is business-listed bio fact only.",
+      "logo: real 200x200 logo source, hand-matted/upscaled locally, charcoal line art cleaned, not redesigned; tiny sage sub-line illegible in source and kept faint; withName=true because script name is small.",
+      "images: 4 generated hyper-real originals (desktop hero, mobile hero, home, office) inspected; thematic crops gen-1..8; 14+ instances. Canva NO: connector connected but local files cannot be uploaded directly and local/private files must not be published for upload-asset-from-url, so both-steps Canva finish impossible via connector; not claimed.",
+      "askQuote: verbatim quote not supplied \u2014 null."
+    ],
+    "fonts": {
+      "chosen": {
+        "accent": "Instrument Serif",
+        "body": "Instrument Sans",
+        "display": "DM Serif Display"
+      },
+      "dec1Checks": "(a) DM Serif Display echoes elegant logo character while script stays in artwork; (b) Instrument Sans clean readable body; pairing not used by other mocks checked Dec 13.",
+      "identified": "Script lettering inside real logo only, small sage sans sub-line; no published site typography."
+    },
+    "status": "Built Dec 13 2026 fresh lane."
+  },
+  "about": "KJ'S Cleaning LLC is an independently owned and operated local cleaning business in the Charleston, South Carolina area, with six years behind it. Its listed work covers office and commercial cleaning, residential deep cleanings, move-out and move-in cleanings, weekly, bi-weekly and monthly loyalty cleanings, post-construction cleaning, and clean-out and hoarding cleanings. The business lists itself as licensed and insured, with an A+ BBB rating.",
+  "address": "Moncks Corner, South Carolina",
+  "announcement": {
+    "hours": "Hours coming soon \u00b7 Licensed & Insured",
+    "mobilePill": "Charleston, SC",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "KJ'S Cleaning LLC \u00b7 Charleston / Moncks Corner, SC",
+    "cardTitle": "Request An Estimate",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What needs cleaning?",
+      "placeholder": "Deep clean / office / move-out / recurring\u2026"
+    },
+    "eyebrow": "Estimates & Booking",
+    "footnote": "Demo form on this landing page concept \u2014 call 843-810-1845 or email kjscleaningllc@icloud.com.",
+    "notesField": {
+      "label": "Anything KJ should know?",
+      "placeholder": "Your space, timing, and what you need\u2026"
+    },
+    "slots": null,
+    "submitLabel": "Request My Estimate",
+    "text": "Request an estimate or ask about booking a residential, commercial, move-in/out, recurring, post-construction, or clean-out cleaning.",
+    "title": [
+      "Request An",
+      "*Estimate.*"
+    ]
+  },
+  "businessName": "KJ'S Cleaning LLC",
+  "ctaBand": {
+    "bookLabel": "Request An Estimate \u2193",
+    "callLabel": null,
+    "kicker": "Licensed & Insured \u00b7 Independently Owned & Operated",
+    "title": [
+      "Tell KJ What",
+      "Needs *Cleaning.*"
+    ]
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "kjscleaningllc@icloud.com",
+  "fonts": {
+    "accent": "Instrument Serif",
+    "body": "Instrument Sans",
+    "display": "DM Serif Display"
+  },
+  "footer": {
+    "about": "KJ'S Cleaning LLC \u2014 independently owned and operated cleaning in the Charleston / Moncks Corner, South Carolina area. Licensed and insured.",
+    "button": {
+      "label": "Request An Estimate",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "A cleaner space starts with an estimate."
+  },
+  "gallery": {
+    "eyebrow": "KJ'S Cleaning LLC",
+    "images": [
+      {
+        "alt": "Cleaner wiping a bright kitchen counter beside a sage caddy",
+        "src": "generated/kjs-cleaning-llc-hero.jpg"
+      },
+      {
+        "alt": "Freshly cleaned living room with vacuum and cleaning caddy",
+        "src": "generated/kjs-cleaning-llc-gen-2.jpg"
+      },
+      {
+        "alt": "Clean bathroom through a doorway",
+        "src": "generated/kjs-cleaning-llc-gen-3.jpg"
+      },
+      {
+        "alt": "Spotless commercial office with cleaning cart",
+        "src": "generated/kjs-cleaning-llc-gen-4.jpg"
+      },
+      {
+        "alt": "Sage cleaning caddy with bottles, cloths and mop",
+        "src": "generated/kjs-cleaning-llc-gen-5.jpg"
+      },
+      {
+        "alt": "Plain cleaning bottles and folded cloths",
+        "src": "generated/kjs-cleaning-llc-gen-8.jpg"
+      },
+      {
+        "alt": "Cleaning caddy and mop in a bright kitchen",
+        "src": "generated/kjs-cleaning-llc-hero-mobile.jpg"
+      }
+    ],
+    "text": "Generated imagery in KJ'S Cleaning LLC's charcoal, sage, and cream palette \u2014 not photos of client homes or premises.",
+    "title": "Clean, Calm Spaces."
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/kjs-cleaning-llc-hero.jpg",
+      "mobile": "generated/kjs-cleaning-llc-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "KJ'S Cleaning LLC \u00b7 Charleston / Moncks Corner, SC",
+    "headline": [
+      "A Cleaner Home,",
+      "*Handled.*"
+    ],
+    "primaryCta": {
+      "label": "Request An Estimate",
+      "target": "schedule"
+    },
+    "scrollCue": "Services",
+    "secondaryCta": {
+      "label": "Cleaning Services",
+      "target": "services"
+    },
+    "stats": [
+      {
+        "label": "Years",
+        "value": "6"
+      },
+      {
+        "label": "BBB Listed",
+        "value": "A+"
+      },
+      {
+        "label": "Licensed & Insured",
+        "value": "Local"
+      }
+    ],
+    "subheadline": "Residential deep cleanings, office and commercial cleaning, move-in and move-out cleanings, and recurring loyalty cleanings from **KJ'S Cleaning LLC** in the Charleston area.",
+    "tagline": "Residential \u00b7 Commercial \u00b7 Deep Cleaning"
+  },
+  "hours": [
+    {
+      "days": "Hours",
+      "time": "Hours coming soon \u2014 no hours published; call 843-810-1845 to ask about availability"
+    },
+    {
+      "days": "Estimates",
+      "time": "Request an estimate by phone or email; no prices published"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "KJ'S Cleaning LLC",
+    "notes": "Lead #641 fresh lane. Ask: website to request estimates/book, services, pricing/service info, contact; small budget. This is a landing page concept with demo form; no prices invented.",
+    "platform": "facebook",
+    "postDate": "2026-12-13",
+    "sourceUrl": "https://www.facebook.com/kjscleaningllc/posts/pfbid02NDvJmtnX3CARDrWgDSaLuE98dDob3ZY3xURPdC8zU6U9GNhzXPuxVJFBp8HPYrwTl"
+  },
+  "logo": {
+    "alt": "KJ'S Cleaning LLC",
+    "src": "generated/kjs-cleaning-llc-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Moncks Corner, SC",
+    "zoom": 11
+  },
+  "model3d": "spray-bottle",
+  "model3dTrade": "cleaning/janitorial, maid service",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "About",
+      "target": "process"
+    },
+    {
+      "label": "Estimate",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Request Estimate",
+    "target": "schedule"
+  },
+  "phone": "843-810-1845",
+  "press": [],
+  "process": {
+    "eyebrow": "Local & Independent",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Independently owned and operated",
+      "Six years",
+      "Licensed and insured",
+      "A+ BBB listed"
+    ],
+    "promisesTitle": "Listed by the business",
+    "steps": [
+      {
+        "body": "Residential deep cleanings and weekly, bi-weekly, or monthly loyalty cleanings.",
+        "icon": "home",
+        "title": "Homes"
+      },
+      {
+        "body": "Office and commercial cleaning is part of the listed service set.",
+        "icon": "building",
+        "title": "Offices & Commercial"
+      },
+      {
+        "body": "Move-out, move-in, and post-construction cleanings.",
+        "icon": "key",
+        "title": "Moves & Construction"
+      },
+      {
+        "body": "Clean-out and hoarding cleanings are listed too.",
+        "icon": "sparkles",
+        "title": "Bigger Clean-Outs"
+      }
+    ],
+    "text": "A local Charleston-area cleaning business, independently owned and operated by KJ.",
+    "title": [
+      "Local Cleaning,",
+      "Six Years *In.*"
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "blurb": "Deep cleanings for homes in the Charleston area.",
+      "icon": "home",
+      "image": "generated/kjs-cleaning-llc-gen-1.jpg",
+      "name": "Residential Deep Cleanings"
+    },
+    {
+      "blurb": "Office and commercial cleaning, as listed by the business.",
+      "icon": "building",
+      "image": "generated/kjs-cleaning-llc-gen-4.jpg",
+      "name": "Office & Commercial"
+    },
+    {
+      "blurb": "Cleaning for move-outs and move-ins.",
+      "icon": "key",
+      "image": "generated/kjs-cleaning-llc-gen-2.jpg",
+      "name": "Move-Out / Move-In"
+    },
+    {
+      "blurb": "Weekly, bi-weekly, and monthly loyalty cleanings.",
+      "icon": "calendar",
+      "image": "generated/kjs-cleaning-llc-gen-5.jpg",
+      "name": "Loyalty Cleanings"
+    },
+    {
+      "blurb": "Post-construction cleaning after the work is done.",
+      "icon": "sparkles",
+      "image": "generated/kjs-cleaning-llc-gen-6.jpg",
+      "name": "Post Construction"
+    },
+    {
+      "blurb": "Clean-out and hoarding cleanings, as listed.",
+      "icon": "user-group",
+      "image": "generated/kjs-cleaning-llc-gen-7.jpg",
+      "name": "Clean Out / Hoarding"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services",
+    "featuredLabel": "Request An Estimate \u2192",
+    "text": "The cleaning services listed by KJ'S Cleaning LLC \u2014 for homes, offices, moves, and bigger clean-outs. No prices are published here; request an estimate for your space.",
+    "title": "What They Clean."
+  },
+  "slug": "kjs-cleaning-llc",
+  "social": {
+    "facebook": "https://www.facebook.com/kjscleaningllc"
+  },
+  "theme": {
+    "dark": "#2F3430",
+    "primary": "#5F7355"
+  },
+  "town": "Charleston / Moncks Corner, SC",
+  "trade": "Residential and commercial cleaning",
+  "vibe": "clean"
+}
