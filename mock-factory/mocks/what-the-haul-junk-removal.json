@@ -1,0 +1,345 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "buildLog": {
+      "start": "2026-12-13 16:56 ET"
+    },
+    "status": "Built Dec 13 2026, build/prep only.",
+    "builtFrom": [
+      "Verified facts supplied Dec 13 2026 (identity tie, Yelp Winter Springs listing, Oct 30 2026 ad counties/services, phone/email, structured hours). Facebook CLI post reads Dec 13 confirmed ad/card posts; real ad and logo artwork pulled via zeitgeist thumbnail. Copy paraphrased, no caption reproduced."
+    ],
+    "fonts": {
+      "identified": "Bold heavy display lettering and script tagline in real raccoon logo/ads; green/black/yellow, red-orange accents.",
+      "chosen": {
+        "display": "Archivo Black",
+        "body": "Roboto",
+        "accent": "Yellowtail"
+      },
+      "dec1Checks": "Archivo Black echoes heavy ad display, Roboto readable body, Yellowtail script accent echoes tagline lettering; combo not found in other mocks checked Dec 13."
+    },
+    "fieldGaps": [
+      "address: no street address published — Winter Springs area only; locality Google Map.",
+      "hours conflict: Yelp structured Mon-Sun 7AM-7PM used; listing also highlights 24/7 availability — not shown as hours.",
+      "prices/reviews/rating: none verified — none shown. Free estimates and beat-or-match are business claims, labelled listed.",
+      "website: no live business website verified (domain email only); page makes no definitive claim.",
+      "logo: REAL raccoon dump-truck logo cropped from business's published post artwork, flood-matte background removed, upscaled 3x, QA on white/black/green; withName=true. Source 480px post, modest resolution.",
+      "images: 1 real trailer crop from own Oct 30 ad + 4 generated photoreal originals inspected (hero/garage/yard/interior) + crops = 13 files, 15+ instances. Canva NO: connector cannot upload local files directly per prior builds; not claimed, gap recorded.",
+      "askQuote: null, proof 404, never reconstructed."
+    ]
+  },
+  "about": "What The Haul Junk Removal is a family-owned and operated hauling crew serving the Winter Springs area and Central Florida counties. The crew handles household junk, furniture and appliances, garage and property cleanouts, yard and tree brush, construction debris, estate work, and trailer rentals. Estimates are listed as free, and usable items may be donated or recycled when possible.",
+  "address": "Serving the Winter Springs area, Central Florida",
+  "announcement": {
+    "hours": "Mon–Sun 7:00 AM–7:00 PM · Free estimates",
+    "mobilePill": "Central Florida",
+    "showAddress": false
+  },
+  "booking": {
+    "cardSubtitle": "What The Haul Junk Removal · Central Florida",
+    "cardTitle": "Free Estimate",
+    "closedDays": [],
+    "closedNote": null,
+    "extraField": {
+      "label": "What needs hauling?",
+      "placeholder": "Sofa / garage / brush / debris…"
+    },
+    "eyebrow": "Estimates",
+    "footnote": "Demo form on this landing page concept — call (407) 864-6662 or email quotes@whatthehauljunk.com.",
+    "notesField": {
+      "label": "Anything the crew should know?",
+      "placeholder": "Your county, access, and timing…"
+    },
+    "slots": null,
+    "submitLabel": "Request My Estimate",
+    "text": "Describe the load, the county, and when you need it gone. Hours are listed Monday through Sunday, 7:00 AM to 7:00 PM.",
+    "title": [
+      "Get A Free",
+      "*Estimate.*"
+    ]
+  },
+  "businessName": "What The Haul Junk Removal",
+  "ctaBand": {
+    "kicker": "Family-Owned & Operated · Mon–Sun 7 AM–7 PM",
+    "title": [
+      "Tell Us What",
+      "Needs *Hauling.*"
+    ],
+    "bookLabel": "Get A Free Estimate ↓",
+    "callLabel": null
+  },
+  "ctaText": null,
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "quotes@whatthehauljunk.com",
+  "fonts": {
+    "display": "Archivo Black",
+    "body": "Roboto",
+    "accent": "Yellowtail"
+  },
+  "footer": {
+    "about": "Family-owned junk removal and hauling serving Winter Springs and Central Florida.",
+    "button": {
+      "label": "Get A Free Estimate",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "Ready when you are",
+    "title": "One call can clear the pile."
+  },
+  "gallery": {
+    "eyebrow": "What The Haul",
+    "title": "Clear It Out.",
+    "text": "Generated imagery in the crew's green and black palette, plus their own published trailer photo — generated scenes are not photos of client jobs.",
+    "images": [
+      {
+        "src": "generated/what-the-haul-junk-removal-hero.jpg",
+        "alt": "Loaded dump trailer in a Florida driveway"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-photo-1.jpg",
+        "alt": "The business trailer in its own published ad"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-1.jpg",
+        "alt": "Garage cleanout in progress"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-2.jpg",
+        "alt": "Brush and debris beside a dump trailer"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-3.jpg",
+        "alt": "Home cleanout staged by the door"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-5.jpg",
+        "alt": "Boxes, bicycle and appliance in a garage"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-6.jpg",
+        "alt": "Dump trailer beside yard debris"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-8.jpg",
+        "alt": "Dolly and trailer at a garage"
+      },
+      {
+        "src": "generated/what-the-haul-junk-removal-gen-10.jpg",
+        "alt": "Boxes and rug ready to go"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": null,
+  "hero": {
+    "background": {
+      "desktop": "generated/what-the-haul-junk-removal-hero.jpg",
+      "mobile": "generated/what-the-haul-junk-removal-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "What The Haul · Winter Springs / Central Florida",
+    "headline": [
+      "Junk Gone,",
+      "*Haul Done.*"
+    ],
+    "subheadline": "Furniture, garages, brush, debris and full cleanouts handled by **What The Haul Junk Removal**, a family-owned Central Florida crew.",
+    "tagline": "Junk Removal · Cleanouts · Trailers",
+    "primaryCta": {
+      "label": "Get A Free Estimate",
+      "target": "schedule"
+    },
+    "secondaryCta": {
+      "label": "See Services",
+      "target": "services"
+    },
+    "scrollCue": "Services",
+    "stats": [
+      {
+        "value": "6",
+        "label": "Counties Listed"
+      },
+      {
+        "value": "7–7",
+        "label": "Daily Hours"
+      },
+      {
+        "value": "Free",
+        "label": "Estimates"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "7:00 AM – 7:00 PM"
+    },
+    {
+      "days": "Estimates",
+      "time": "Free estimates listed — call (407) 864-6662"
+    }
+  ],
+  "lead": {
+    "askQuote": null,
+    "askType": "direct",
+    "askerName": "Corey Heaney",
+    "platform": "facebook",
+    "postDate": "2026-12-09",
+    "sourceUrl": "https://www.facebook.com/corey.heaney.7/posts/pfbid02gJt3SLpJq3ExWz16Hntjg1xCd8gjk39K4S4of1h2bxQEXnoXmvqNZj2pMJZ3RdAal",
+    "notes": "Tracker Hourly Leads row 533. Proof 404 on Facebook CLI Dec 13; exact quote unavailable, never reconstructed. Resolution unknown. Build/prep only, nobody contacted."
+  },
+  "logo": {
+    "alt": "What The Haul Junk Removal",
+    "src": "generated/what-the-haul-junk-removal-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "Winter Springs, FL",
+    "zoom": 10
+  },
+  "model3d": "box-truck",
+  "model3dTrade": "logistics/moving, delivery",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Services",
+      "target": "services"
+    },
+    {
+      "label": "Counties",
+      "target": "process"
+    },
+    {
+      "label": "Estimate",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Free Estimate",
+    "target": "schedule"
+  },
+  "phone": "(407) 864-6662",
+  "press": [],
+  "process": {
+    "eyebrow": "Central Florida",
+    "title": [
+      "Six Counties,",
+      "One *Crew.*"
+    ],
+    "text": "Based around Winter Springs, the family crew lists service across Volusia, Brevard, Seminole, Lake, Osceola and Flagler counties.",
+    "numbers": [],
+    "numbersTitle": null,
+    "promisesTitle": "Listed by the business",
+    "promises": [
+      "Family-owned and operated",
+      "Free estimates",
+      "Price beat-or-match claim listed",
+      "Donated or recycled when possible"
+    ],
+    "steps": [
+      {
+        "title": "Volusia & Flagler",
+        "body": "Northern Central Florida stops on the published service list.",
+        "icon": "map-pin"
+      },
+      {
+        "title": "Seminole & Lake",
+        "body": "Winter Springs is the listed home area, with Seminole and Lake counties covered.",
+        "icon": "home"
+      },
+      {
+        "title": "Brevard & Osceola",
+        "body": "Coast to south of Orlando, both counties are on the list too.",
+        "icon": "truck"
+      },
+      {
+        "title": "Trailers Too",
+        "body": "A 7x14 dump trailer and a 7x16 enclosed trailer are listed for rental.",
+        "icon": "key"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSection": {
+    "badge": null,
+    "button": null,
+    "text": null,
+    "title": null
+  },
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Junk Removal",
+      "blurb": "Household junk picked up and hauled away, from a single load to a bigger pile.",
+      "icon": "truck",
+      "image": "generated/what-the-haul-junk-removal-gen-4.jpg"
+    },
+    {
+      "name": "Garage & Property Cleanouts",
+      "blurb": "Garages, houses, apartments and properties cleared out and ready for what is next.",
+      "icon": "home",
+      "image": "generated/what-the-haul-junk-removal-gen-1.jpg"
+    },
+    {
+      "name": "Furniture & Appliances",
+      "blurb": "Sofas, mattresses, appliances and other bulky items removed.",
+      "icon": "key",
+      "image": "generated/what-the-haul-junk-removal-gen-3.jpg"
+    },
+    {
+      "name": "Yard Waste & Tree Brush",
+      "blurb": "Branches, brush and yard debris loaded and taken away.",
+      "icon": "sun",
+      "image": "generated/what-the-haul-junk-removal-gen-2.jpg"
+    },
+    {
+      "name": "Construction Debris",
+      "blurb": "Lumber, fencing and job-site debris, plus dirt and mulch hauling.",
+      "icon": "wrench",
+      "image": "generated/what-the-haul-junk-removal-gen-9.jpg"
+    },
+    {
+      "name": "Estate & Move-Out Work",
+      "blurb": "Estate cleanouts, eviction and hoarder-house cleanouts, shed demolition and move-out cleaning.",
+      "icon": "building",
+      "image": "generated/what-the-haul-junk-removal-gen-7.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Services",
+    "featuredLabel": "Get A Free Estimate →",
+    "title": "What They Haul.",
+    "text": "Junk, cleanouts, brush, debris and bulky items across Central Florida — plus 7x14 dump-trailer and 7x16 enclosed-trailer rentals. No prices are published here; ask for a free estimate."
+  },
+  "slug": "what-the-haul-junk-removal",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61583794970629"
+  },
+  "theme": {
+    "primary": "#177245",
+    "dark": "#0A1F14"
+  },
+  "town": "Winter Springs / Central Florida",
+  "trade": "Junk removal and hauling",
+  "vibe": "bold"
+}
