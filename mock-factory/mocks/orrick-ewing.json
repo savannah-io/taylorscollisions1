@@ -86,7 +86,7 @@
     "about": "Orrick Ewing \u2014 Lansing-born bassist and singer; smooth jazz, neo-soul, funk, soul and gospel.",
     "button": {
       "label": "Message on Facebook",
-      "target": "schedule"
+      "target": "https://facebook.com/orrickewing"
     },
     "extraLink": null,
     "kicker": "Fifty years in music",
@@ -139,7 +139,7 @@
     ],
     "primaryCta": {
       "label": "Message on Facebook",
-      "target": "schedule"
+      "target": "https://facebook.com/orrickewing"
     },
     "scrollCue": "Music",
     "secondaryCta": {
