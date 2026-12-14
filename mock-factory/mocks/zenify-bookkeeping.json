@@ -8,7 +8,7 @@
     "fieldGaps": [
       "logo: REAL logo pulled Run 98 from own Facebook, hand-matted; logo.withName=true (live factory supports it); dark ink low-contrast on dark - check live treatment/header sharpness.",
       "images: Canva-finished hero desktop v3 + mobile v2 + 4 stills (14 instances, 6 unique); render-size frame share measured Run 106 mobile 45.6% desktop 53.6%; live verify owed; motion not generated - bookkeeping still-led, gap recorded.",
-      "colors/theme: sampled background #b3b181, ink median #4c4622 (Run 98); theme set Run 103 primary #B3B181 / dark #4C4622; primary vs white 2.21:1, check button/text contrast at live verify.",
+      "colors/theme: sampled background #b3b181, ink median #4c4622 (Run 98); theme set Run 103 primary #B3B181 / dark #4C4622; primary vs white 2.21:1; Run 178 local 390px visual confirmed low-contrast primary CTA, theme primary deepened to #6E6A3E (same sampled olive family, 5.53:1 vs white), dark #4C4622 unchanged; live mobile still owed.",
       "hours: none published — structured honest rows only, no days/times stated.",
       "address: no street address published — Run 105 set verified locality 'Bakersfield, California' only (no street invented), because current factory site.mjs renders the Google Map only when address is non-null; map query stays Bakersfield, CA 93308 from Intuit profile.",
       "prices: none beyond $$ — none shown. rating/reviews: none — null/empty.",
@@ -321,7 +321,7 @@
   },
   "theme": {
     "dark": "#4C4622",
-    "primary": "#B3B181"
+    "primary": "#6E6A3E"
   },
   "town": "Bakersfield, CA",
   "trade": "Bookkeeping and accounting",
