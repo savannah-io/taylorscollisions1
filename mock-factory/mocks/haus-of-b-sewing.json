@@ -90,7 +90,7 @@
   "about": "Haus of B Sewing and Alterations \u2014 sewing, alterations and embroidery in Louisiana.",
   "button": {
    "label": "Message on Facebook",
-   "target": "schedule"
+   "target": "https://www.facebook.com/profile.php?id=61586717662574"
   },
   "extraLink": null,
   "kicker": "Sewing and alterations",
@@ -143,7 +143,7 @@
   ],
   "primaryCta": {
    "label": "Message on Facebook",
-   "target": "schedule"
+   "target": "https://www.facebook.com/profile.php?id=61586717662574"
   },
   "scrollCue": "Services",
   "secondaryCta": {
