@@ -97,7 +97,7 @@
     },
     "slots": null,
     "submitLabel": "Request My Session",
-    "text": "Tell SSnapShots what you're planning — the date, the place, the story — and Benji will come back to you. Sessions are by appointment, booked by conversation: message on Facebook (facebook.com/BenjiTheActress) or DM @SSnapShots_Photography_talent on Instagram. No published phone or email — messages are how SSnapShots books.",
+    "text": "Tell SSnapShots what you're planning — the date, the place, the story — and Benji will come back to you. Sessions are by appointment, booked by conversation: message on Facebook (facebook.com/BenjiTheActress). No published phone or email — messages are how SSnapShots books.",
     "title": [
       "Book Your",
       "*Session.*"
@@ -216,7 +216,7 @@
     },
     {
       "days": "Booking & Enquiries",
-      "time": "Facebook & Instagram messages"
+      "time": "Facebook messages"
     },
     {
       "days": "Based in",
@@ -228,7 +228,7 @@
     "askType": "direct",
     "askerHandle": "BenjiTheActress (Facebook) · @SSnapShots_Photography_talent (Instagram) · @benjibeenG (TikTok)",
     "askerName": "Benji (Benji TheActress)",
-    "contactMethod": "Facebook Message (facebook.com/BenjiTheActress) or Instagram DM (@SSnapShots_Photography_talent); no email or phone published",
+    "contactMethod": "Facebook Message (facebook.com/BenjiTheActress); recorded Instagram handle did not resolve Dec 11, 2026; no email or phone published",
     "platform": "Facebook",
     "postDate": "2026-09-09",
     "sourcePostUrl": "https://www.facebook.com/BenjiTheActress/posts/pfbid02axp6mMZYgq85H6YvbYdYDkZBoWb7zfC8kcEGHJxwsm8m4VY6kg2jpXToyFUvytGQl",
@@ -285,7 +285,7 @@
     "promisesTitle": "The SSnapShots Standard",
     "steps": [
       {
-        "body": "Message SSnapShots on Facebook or Instagram with your date and what you're planning — a portrait session, an event, a set, a celebration.",
+        "body": "Message SSnapShots on Facebook with your date and what you're planning — a portrait session, an event, a set, a celebration.",
         "icon": "chat",
         "title": "Start the Conversation"
       },
@@ -372,13 +372,13 @@
     "button": null,
     "eyebrow": "Services",
     "featuredLabel": "Book a Session →",
-    "text": "One photographer, one standard: images that carry the moment. Every booking starts with a conversation about the story you want told — message on Facebook or Instagram to start it.",
+    "text": "One photographer, one standard: images that carry the moment. Every booking starts with a conversation about the story you want told — message on Facebook to start it.",
     "title": "Photography Services."
   },
   "slug": "ssnapshots-photography",
   "social": {
     "facebook": "https://www.facebook.com/BenjiTheActress",
-    "instagram": "https://www.instagram.com/SSnapShots_Photography_talent",
+    "instagram": null,
     "tiktok": "https://www.tiktok.com/@benjibeenG"
   },
   "theme": {
