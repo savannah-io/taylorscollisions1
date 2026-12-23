@@ -1,0 +1,349 @@
+{
+  "$schema": "../schema/site-schema.json",
+  "_meta": {
+    "builtFrom": [
+      "Hunt Run 591 filing #677 — Facebook Page post, Dec 23, 2026 ~6:47 AM ET: 'I am looking for a website developer. I have a website currently but I am looking for someone to update my website and keep it running.' Contact in post: text 239-297-2049. Proof: https://www.facebook.com/swflk9services/posts/pfbid0miRyLRS8tEAWCzaah5cH9Jx2nC8mT1XdXQ5cbhnWVL25RB8GaGk3gxUzHQbW2akul",
+      "https://www.southwestfloridak9services.com/ — dog boarding + training facility in North Fort Myers, FL; since 2004; police dog training background; owners Rusty and Dee Graham; 6230 Mellow Drive, North Fort Myers, FL 33917; (239) 633-5844; hours Mon-Sun 6AM-6PM; email russellwgraham@aol.com; Facebook facebook.com/swflk9services; equipment vendors E-Collar, Julius-K9, Herm Sprenger",
+      "https://www.southwestfloridak9services.com/training — full program list: puppy 8-24 weeks, basic obedience, AKC Star Puppy/CGC/Community Canine/Urban K9, aggressive/reactive dogs, socialization, personal protection, board and train, day training, group obedience basic/intermediate/advanced, private classes (facility/in-home/public), pack walks, tracking (Schutzhund/police/man trailing), police agility, search and rescue, evidence search, scent detection, electric collar program; positive motivational / force-free reward-based philosophy; customized programs, no templates; starts with sit-down interview and evaluation",
+      "https://www.southwestfloridak9services.com/about — trainer Dee Graham: lead trainer, AKC Star Puppy instructor, Schutzhund work with K-9 Kiwi; husband a law enforcement K9 officer"
+    ],
+    "fieldGaps": [
+      "phone: TWO published numbers — the ask post says text 239-297-2049; the business's own website publishes (239) 633-5844 everywhere. The mock carries the website's published number (239) 633-5844; the ask-post number is recorded here and in the research packet. Confirm which is preferred before any send.",
+      "founded date: homepage says 'Since 2004' for the facility and also 'started in 1996' in Additional Details — the mock uses 2004 (the facility claim, used twice on the homepage); discrepancy recorded here.",
+      "logo: no standalone real logo file could be pulled from their site or Facebook page this run — a created-to-fit wordmark was made (step 3 of the sourcing order): bold condensed cream caps + gold paw, matched to the K9 trade and the palette below; hand-matted locally, QA clean on navy/dark; cream lettering is low-contrast on pure white by design (documented, same as D'Artillery). Recorded as created-because-none-pullable.",
+      "colors: their website publishes no sampled digital palette in the text fetch — palette CHOSEN for the redesign (deep navy + gold) to match the created wordmark and the working-dog trade; recorded as chosen, not sampled.",
+      "Canva finish: generated heroes + logo were finished locally with PIL (crop/convert/matte) — the Canva connector cannot upload local files, so the Canva step could not run; same standing connector gap as prior builds, recorded here.",
+      "motion: no hero video — still-image heroes ship; dog training suits motion, gap recorded per pipeline step 5.",
+      "rating/reviews: a Places-derived listing shows 4.6 stars / 28 reviews in search results but no verbatim named reviews were verified — rating/reviews left null/hidden rather than carried unverified.",
+      "prices: no training prices published on their site — none invented. (A partner rescue page lists $165 for 6 weeks of classes at the same facility — single secondary source, NOT carried into the mock.)"
+    ],
+    "colors": {
+      "primary": "#C99700",
+      "dark": "#122034",
+      "source": "CHOSEN deep navy #122034 + gold #C99700 for the redesign — matched to the created wordmark's gold paw and the working-dog trade; their site published no digital palette to sample (recorded as chosen, not theirs)."
+    },
+    "fonts": {
+      "identified": "Their website's headings are bold condensed sans caps (working-dog / K9 style); no named webfont exposed in the text fetch.",
+      "chosen": {
+        "display": "Oswald",
+        "body": "Barlow",
+        "accent": false
+      },
+      "why": "Oswald is the bold condensed caps match for their heading voice and for the created wordmark; Barlow carries it at readable body sizes. Distinct from AQK9's Righteous/Barlow and from every review-set mock.",
+      "dec1Checks": "(a) BRANDING — condensed bold caps match their site heading style and the wordmark. (b) READABILITY — Oswald/Barlow are clean, highly legible sans faces; no script/display face in page text."
+    },
+    "buildLog": [
+      {
+        "at": "2026-12-23T07:52-05:00",
+        "stage": "FRESH-IMMEDIATE build (Hunt #677): research from their own site (home/training/about) + hunt filing; 7 real photos pulled from their own site CDN; hyper-real generated heroes desktop+mobile realism-inspected PASS first generation (shepherd subject ~35% frame width desktop, ~55% height mobile); created-to-fit logo generated, spelling verified, hand-matted locally, QA on white/navy/mid/cream"
+      }
+    ]
+  },
+  "about": "Southwest Florida K9 Services is a dog boarding and training facility in North Fort Myers, FL. Since 2004, owners Rusty and Dee Graham and their team have been caring for dogs and helping owners train their pets — drawing on a police dog training background to build better habits and better relationships between dogs and their owners. Every program is customized: no training templates, because every dog — and every handler — is different.",
+  "address": "6230 Mellow Drive, North Fort Myers, FL 33917",
+  "announcement": {
+    "hours": "Open Every Day 6 AM – 6 PM",
+    "mobilePill": "Dog Training & Boarding",
+    "showAddress": true
+  },
+  "booking": {
+    "eyebrow": "Start With An Evaluation",
+    "title": [
+      "Start",
+      "Training"
+    ],
+    "text": "Every program starts with a sit-down interview and evaluation with you and your dog — where you want to go, what issues you're having, and how you prefer to train. Tell us about your dog and the team will plan the right program.",
+    "cardTitle": "Contact The Facility",
+    "cardSubtitle": "North Fort Myers, FL · Call (239) 633-5844",
+    "closedDays": [],
+    "closedNote": null,
+    "slots": null,
+    "extraField": {
+      "label": "Which program?",
+      "placeholder": "Puppy, basic obedience, board & train, boarding…"
+    },
+    "notesField": {
+      "label": "Tell us about your dog",
+      "placeholder": "Breed, age, goals, challenges…"
+    },
+    "submitLabel": "Send Request",
+    "footnote": null
+  },
+  "businessName": "Southwest Florida K9 Services",
+  "ctaBand": {
+    "kicker": "Training · Boarding · Board & Train · Puppy Classes",
+    "title": [
+      "A Calm, Obedient",
+      "Companion."
+    ],
+    "callLabel": "See Programs",
+    "bookLabel": "Start With An Evaluation ↓"
+  },
+  "ctaText": "See Training Programs",
+  "effects": {
+    "cursor": null,
+    "cursorHalo": true,
+    "grain": true,
+    "particles": true,
+    "smoothScroll": true,
+    "waves": true
+  },
+  "email": "russellwgraham@aol.com",
+  "fonts": {
+    "display": "Oswald",
+    "body": "Barlow",
+    "accent": false
+  },
+  "footer": {
+    "about": null,
+    "button": {
+      "label": "Contact The Facility",
+      "target": "schedule"
+    },
+    "extraLink": null,
+    "kicker": "North Fort Myers Dog Training & Boarding",
+    "title": "Southwest Florida K9 Services."
+  },
+  "gallery": {
+    "eyebrow": "AT THE FACILITY",
+    "images": [
+      {
+        "alt": "German Shepherd giving a high five on the training field — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-5.jpg"
+      },
+      {
+        "alt": "Dog working the tire obstacle at the facility — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-7.jpg"
+      },
+      {
+        "alt": "Dog boarding at the facility — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-1.jpg"
+      },
+      {
+        "alt": "Protection training work — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-6.jpg"
+      },
+      {
+        "alt": "Puppies at the facility — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-2.jpg"
+      },
+      {
+        "alt": "Training field work — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-3.jpg"
+      },
+      {
+        "alt": "Training field work — their own photo",
+        "src": "generated/southwest-florida-k9-services-photo-4.jpg"
+      },
+      {
+        "alt": "Attentive German Shepherd at golden hour on a Florida training field",
+        "src": "generated/southwest-florida-k9-services-hero.jpg"
+      }
+    ]
+  },
+  "guarantee": null,
+  "headline": "Dog Training & Boarding in North Fort Myers, FL",
+  "hero": {
+    "background": {
+      "desktop": "generated/southwest-florida-k9-services-hero.jpg",
+      "mobile": "generated/southwest-florida-k9-services-hero-mobile.jpg",
+      "video": null,
+      "videoMobile": null
+    },
+    "eyebrow": "North Fort Myers, Florida · Dog Training & Boarding",
+    "headline": [
+      "Dog Training",
+      "That Builds",
+      "*Calm, Obedient* Dogs."
+    ],
+    "primaryCta": {
+      "label": "See Training Programs",
+      "target": "services"
+    },
+    "scrollCue": "See Programs",
+    "secondaryCta": {
+      "label": "Contact The Facility",
+      "target": "schedule"
+    },
+    "stats": [
+      {
+        "label": "Training & boarding in North Fort Myers",
+        "value": "Since 2004"
+      },
+      {
+        "label": "Open every day",
+        "value": "6 AM – 6 PM"
+      },
+      {
+        "label": "All ages & breeds accepted",
+        "value": "Puppies 8 wks+"
+      }
+    ]
+  },
+  "hours": [
+    {
+      "days": "Monday – Sunday",
+      "time": "6:00 AM – 6:00 PM"
+    },
+    {
+      "days": "Location",
+      "time": "6230 Mellow Drive, North Fort Myers, FL 33917"
+    },
+    {
+      "days": "Phone",
+      "time": "(239) 633-5844"
+    },
+    {
+      "days": "Programs",
+      "time": "Group, private, board & train, day training, boarding"
+    }
+  ],
+  "lead": {
+    "askQuote": "I am looking for a website developer. I have a website currently but I am looking for someone to update my website and keep it running.",
+    "askType": "direct",
+    "askerName": "Southwest Florida K9 Services",
+    "notes": "#677 FRESH-IMMEDIATE (Hunt Run 591, Dec 23, 2026 ~6:47 AM ET, 0 comments at filing). Has-website redesign ask — direct update/maintenance ask, still seeking. Post contact: text 239-297-2049; send route is Facebook DM (cold texts banned).",
+    "platform": "Facebook",
+    "postDate": "2026-12-23",
+    "sourceUrl": "https://www.facebook.com/swflk9services/posts/pfbid0miRyLRS8tEAWCzaah5cH9Jx2nC8mT1XdXQ5cbhnWVL25RB8GaGk3gxUzHQbW2akul",
+    "sourcePostUrl": "https://www.facebook.com/swflk9services/posts/pfbid0miRyLRS8tEAWCzaah5cH9Jx2nC8mT1XdXQ5cbhnWVL25RB8GaGk3gxUzHQbW2akul"
+  },
+  "logo": {
+    "alt": "Southwest Florida K9 Services",
+    "src": "generated/southwest-florida-k9-services-logo.png",
+    "withName": true
+  },
+  "map": {
+    "query": "6230 Mellow Drive, North Fort Myers, FL 33917",
+    "zoom": 14
+  },
+  "model3d": "dog",
+  "model3dTrade": "dog training",
+  "nav": [
+    {
+      "label": "Home",
+      "target": "top"
+    },
+    {
+      "label": "Programs",
+      "target": "services"
+    },
+    {
+      "label": "Gallery",
+      "target": "gallery"
+    },
+    {
+      "label": "Contact",
+      "target": "schedule"
+    }
+  ],
+  "navCta": {
+    "label": "Contact",
+    "target": "schedule"
+  },
+  "phone": "(239) 633-5844",
+  "press": null,
+  "process": {
+    "eyebrow": "The Graham Story",
+    "numbers": [],
+    "numbersTitle": null,
+    "promises": [
+      "Positive, reward-based training",
+      "Customized program — no templates",
+      "Group, private, in-home & public training",
+      "Police K9 training background"
+    ],
+    "promisesTitle": "How They Train",
+    "steps": [
+      {
+        "body": "Owner Dee Graham grew up training dogs and married a law enforcement K9 officer — serious dog training has been her life's work ever since.",
+        "icon": "heart",
+        "title": "Built On K9 Experience"
+      },
+      {
+        "body": "Lead trainer Dee works new dogs and puppies on the field every weekend and leads the AKC Star Puppy class.",
+        "icon": "check-badge",
+        "title": "Hands-On Trainers"
+      },
+      {
+        "body": "Nothing is taught with punishment first: training starts on leash with an effective reward system — force-free, positive reinforcement.",
+        "icon": "sparkles",
+        "title": "Positive First"
+      },
+      {
+        "body": "Programs are customized after a sit-down evaluation, so the training fits your dog, your goals, and how you learn.",
+        "icon": "user-group",
+        "title": "Made For Your Dog"
+      }
+    ]
+  },
+  "rating": null,
+  "reviewCount": null,
+  "reviews": [],
+  "reviewsSource": null,
+  "sections": [
+    "hero",
+    "ctaBand",
+    "services",
+    "gallery",
+    "process",
+    "booking"
+  ],
+  "services": [
+    {
+      "name": "Puppy Obedience",
+      "blurb": "Classes for puppies 8–24 weeks — the right start for a confident, well-mannered dog.",
+      "icon": "sparkles",
+      "image": "generated/southwest-florida-k9-services-photo-2.jpg"
+    },
+    {
+      "name": "Basic & Group Obedience",
+      "blurb": "Basic, intermediate and advanced group classes for all breeds and ages at the North Fort Myers facility.",
+      "icon": "user-group",
+      "image": "generated/southwest-florida-k9-services-photo-7.jpg"
+    },
+    {
+      "name": "Private Training",
+      "blurb": "One-on-one training at the facility, in your home, or out in public — built around your dog.",
+      "icon": "heart",
+      "image": "generated/southwest-florida-k9-services-photo-5.jpg"
+    },
+    {
+      "name": "Board & Train",
+      "blurb": "Leave your dog with the team for a period of time and get them started the right way.",
+      "icon": "home",
+      "image": "generated/southwest-florida-k9-services-photo-1.jpg"
+    },
+    {
+      "name": "Day Training & Boarding",
+      "blurb": "Drop off in the morning, pick up at night — plus boarding at the facility while you're away.",
+      "icon": "bolt",
+      "image": "generated/southwest-florida-k9-services-photo-3.jpg"
+    },
+    {
+      "name": "AKC & Specialty Work",
+      "blurb": "AKC Star Puppy, C.G.C., Community Canine and Urban K9 — plus tracking, scent detection, search & rescue and personal protection with obedience.",
+      "icon": "trophy",
+      "image": "generated/southwest-florida-k9-services-photo-6.jpg"
+    }
+  ],
+  "servicesSection": {
+    "button": null,
+    "eyebrow": "Training Programs",
+    "featuredLabel": "See This Program →",
+    "text": "Obedience, puppy, AKC, board & train, day training and specialty programs in North Fort Myers — every program customized to the dog and the handler. Their own photos carry the services; the hero is illustrative concept photography.",
+    "title": "Training Built Around Your Dog."
+  },
+  "slug": "southwest-florida-k9-services",
+  "social": {
+    "facebook": "https://facebook.com/swflk9services/",
+    "instagram": null
+  },
+  "theme": {
+    "primary": "#C99700",
+    "dark": "#122034"
+  },
+  "town": "North Fort Myers, Florida",
+  "trade": "Dog training & boarding",
+  "vibe": "warm"
+}
