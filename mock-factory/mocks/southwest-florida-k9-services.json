@@ -211,7 +211,7 @@
   "logo": {
     "alt": "Southwest Florida K9 Services",
     "src": "generated/southwest-florida-k9-services-logo.png",
-    "withName": true
+    "withName": false
   },
   "map": {
     "query": "6230 Mellow Drive, North Fort Myers, FL 33917",
