@@ -28,7 +28,8 @@
    "prices: none published — none invented.",
    "reviews/rating: none verified — left null/empty, reviews section omitted.",
    "social: their Facebook Page exists (per Run 674) but its exact URL was not re-verified this run — social left null rather than guessed.",
-   "logoStyle: set 'original' — the factory auto mode rendered this dark-interior badge as a white mono silhouette on the dark header (first 390px check); forcing original keeps their real orange/steel colours. Verified on re-check."
+   "logoStyle: set 'original' — the factory auto mode rendered this dark-interior badge as a white mono silhouette on the dark header (first 390px check); forcing original keeps their real orange/steel colours. Verified on re-check.",
+   "hero stats: reduced to 2 stats — the 3-stat row at 390px overflowed its columns in Archivo Black (single-word values wider than the ~110px columns, collided on the first two 390px checks); 2-stat layout verified on re-check."
   ],
   "fonts": {
    "chosen": {
@@ -167,10 +168,6 @@
    {
     "label": "On every project",
     "value": "Licensed & Insured"
-   },
-   {
-    "label": "Based in Michigan",
-    "value": "Fruitport, MI"
    }
   ]
  },
