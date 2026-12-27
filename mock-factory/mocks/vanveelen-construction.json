@@ -205,7 +205,8 @@
  "logo": {
   "alt": "VanVeelen Construction L.L.C",
   "src": "generated/vanveelen-construction-logo.png",
-  "withName": false
+  "withName": false,
+  "style": "original"
  },
  "map": {
   "query": "Fruitport, Michigan",
@@ -327,6 +328,5 @@
  },
  "town": "Fruitport, Michigan",
  "trade": "Construction",
- "vibe": "bold",
- "logoStyle": "original"
+ "vibe": "bold"
 }
