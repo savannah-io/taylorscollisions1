@@ -230,7 +230,7 @@
   "logo": {
     "alt": "PDG Media Group LLC logo — cracked lime-green PDG lettering with a vintage microphone and headphones, MEDIA GROUP LLC in white brush script (exact recreation of their real logo)",
     "src": "generated/pdg-media-group-logo.png",
-    "withName": false
+    "withName": true
   },
   "map": {
     "query": "Williamsport, PA",

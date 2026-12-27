@@ -1,0 +1,342 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-27T03:15-05:00",
+    "stage": "FRESH-IMMEDIATE build under Ju's Dec 18 fresh named-business rule (flagged first-in-line by Hunt Run 682 addendum): research from the farm's own Facebook post, profile and timeline posts only; logo recreated from their found mark and hand-matted locally; hyper-real generated heroes desktop+mobile realism-inspected PASS (store/tractor subjects right and large)"
+   }
+  ],
+  "builtFrom": [
+   "Hunt Run 682 addendum (Dec 27, 2026): Full Circle Farms (poster account windlake.axolotls) flagged FRESH-IMMEDIATE, Master Tracker Hourly Leads row 654; ask posted Dec 26, 2026, 4:48 PM ET, ~9-10h old at find, post+20 min long passed",
+   "facebook-cli post read (Dec 27, 2026): ask text verbatim 'Who can build me a website with e-commerce?', post_id 1805383584096580, 25 comments; author's own nested replies (live Chrome): 'Just general information about the farm and shipping of the soap' — no provider accepted, ask unresolved",
+   "Farm's own Facebook profile + ~25 timeline posts (late Oct–Dec 26, 2026, live Chrome, Sites Boro session): country store at 10509 8 Mile Road, Franksville, WI 53126, phone (262) 752-6646 published in posts, product list, payment methods, per-post store hours, FMNP Approved Vendor, branding (cream/dark green/gold serif logo, 'LOCAL GOODS. HONEST WORK.' / 'From our farm to you')"
+  ],
+  "colors": {
+   "dark": "#22301F",
+   "primary": "#2F5233",
+   "source": "The farm's OWN brand colors — dark green + gold/tan serif lettering on cream, from their logo and product-list graphic."
+  },
+  "fieldGaps": [
+   "hours: the farm announces country-store hours per Facebook post (e.g. Dec 26, 2026: 9 AM–2 PM; Nov 22, 2026: Sat 9 AM–5 PM, Sun 9 AM–2 PM) — no fixed weekly schedule is published. JSON carries the Nov 22 weekend pattern and tells visitors to check Facebook for this week's hours; never invented beyond their posts.",
+   "logo: real mark exists only inside their photos/graphics (no clean standalone file pullable) — recreated to match the found mark (dark-green serif FULL CIRCLE, gold script Farms, gold leafy sprigs), hand-matted locally to true transparency, QA clean on white/navy/cream; recorded as recreated-because-none-pullable (step 2/3). Dark-green lettering is low-contrast on the farm's own green by design (their mark); the nav ground is light.",
+   "email: none published anywhere checked — null. reviews: none verified — none used, no reviews section. soap scents/sizes/prices: not published — none invented (only price used is their own Oct 27, 2026 heritage pork post: $2.50/lb, buyer pays processing).",
+   "e-commerce scope honesty: the author asked for a website with e-commerce and clarified 'general information about the farm and shipping of the soap' — this concept page presents the farm and its products with a shop/soap-shipping framing; live checkout, shipping rates and online payment are real-build items, not claimed as working here. The farm currently takes cash, check, Zelle and Venmo only (their posts) — stated on the page.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "image count: 7 distinct generated images reused across hero/services/gallery/story slots (13+ instances) — recorded honestly."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Nunito",
+    "display": "DM Serif Display"
+   },
+   "dec1Checks": "(a) BRANDING — classic serif caps match their logo/product-graphic lettering. (b) READABILITY — Instrument Serif headlines + Nunito body are clean and highly legible; the script face lives only inside the recreated logo artwork, never in page text.",
+   "identified": "Their logo and product graphics use classic dark-green serif capitals with gold script accents on cream.",
+   "why": "DM Serif Display carries the classic farm-brand serif without copying another mock's pairing; Nunito keeps body text warm and crisp. Distinct pairing from every other review-set mock."
+  }
+ },
+ "about": "Full Circle Farms is a family farm in Franksville, Wisconsin, with an on-farm country store at 10509 8 Mile Road. From their own posts: they raise heritage hogs, keep bees, sell pastured eggs and seasonal produce, and make goat milk and tallow soaps, jams, pickled goods and freeze-dried treats — local goods, honest work, from their farm to you.",
+ "address": "10509 8 Mile Road, Franksville, WI 53126",
+ "announcement": {
+  "hours": "Country Store Hours Announced Weekly On Facebook",
+  "mobilePill": "Farm Country Store · Franksville, WI",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Franksville, WI · Call (262) 752-6646",
+  "cardTitle": "Contact Full Circle Farms",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you after?",
+   "placeholder": "Soap order, heritage pork, honey, store hours…"
+  },
+  "eyebrow": "Questions, Pork Orders & Soap",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Quantities, timing, pickup or shipping…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Call the farm or send a request — for soap shipping, a heritage pork order, or what's in the country store this week.",
+  "title": [
+   "Talk To",
+   "The Farm"
+  ]
+ },
+ "businessName": "Full Circle Farms",
+ "ctaBand": {
+  "bookLabel": "Contact The Farm ↓",
+  "callLabel": "See What's In The Store",
+  "kicker": "Soap · Heritage Pork · Raw Honey · Seasonal Produce",
+  "title": [
+   "Local Goods.",
+   "Honest Work."
+  ]
+ },
+ "ctaText": "See What's In The Store",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Nunito",
+  "display": "DM Serif Display"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Contact The Farm",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Franksville, WI Farm & Country Store",
+  "title": "Full Circle Farms."
+ },
+ "gallery": {
+  "eyebrow": "FROM THE FARM",
+  "images": [
+   {
+    "alt": "Handmade goat milk and tallow soap bars in kraft wraps — concept photo",
+    "src": "generated/full-circle-farms-service-soap.jpg"
+   },
+   {
+    "alt": "Heritage hogs at the trough in the pasture — concept photo",
+    "src": "generated/full-circle-farms-service-pork.jpg"
+   },
+   {
+    "alt": "Raw honey jars and honeycomb on the farm stand shelf — concept photo",
+    "src": "generated/full-circle-farms-service-honey.jpg"
+   },
+   {
+    "alt": "Jams, pickles and pantry goods on country store shelves — concept photo",
+    "src": "generated/full-circle-farms-service-pantry.jpg"
+   },
+   {
+    "alt": "Seasonal produce and pastured eggs at the farm stand — concept photo",
+    "src": "generated/full-circle-farms-service-produce.jpg"
+   },
+   {
+    "alt": "The country store and green tractor at golden hour — concept photo",
+    "src": "generated/full-circle-farms-hero.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Farm Country Store in Franksville, Wisconsin",
+ "hero": {
+  "background": {
+   "desktop": "generated/full-circle-farms-hero.jpg",
+   "mobile": "generated/full-circle-farms-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Franksville, Wisconsin · Farm & Country Store",
+  "headline": [
+   "From Our Farm,",
+   "*To You.*"
+  ],
+  "primaryCta": {
+   "label": "See What's In The Store",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Visit The Country Store",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Goat milk & tallow soap, made on the farm",
+    "value": "Handmade Soap"
+   },
+   {
+    "label": "Raised with no growth hormones or antibiotics",
+    "value": "Heritage Pork"
+   },
+   {
+    "label": "8 Mile Road, Franksville — look for the green tin roof",
+    "value": "Country Store"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Saturday",
+   "time": "9:00 AM – 5:00 PM (announced weekly)"
+  },
+  {
+   "days": "Sunday",
+   "time": "9:00 AM – 2:00 PM (announced weekly)"
+  },
+  {
+   "days": "This Week's Hours",
+   "time": "Posted on the farm's Facebook page"
+  },
+  {
+   "days": "Location",
+   "time": "10509 8 Mile Road, Franksville, WI 53126"
+  },
+  {
+   "days": "Phone",
+   "time": "(262) 752-6646"
+  }
+ ],
+ "lead": {
+  "askQuote": "Who can build me a website with e-commerce?",
+  "askType": "direct",
+  "askerName": "Full Circle Farms",
+  "notes": "FRESH-IMMEDIATE (Hunt Run 682 addendum, Dec 27, 2026; post Dec 26, 2026, 4:48 PM ET, ~9-10h old at find, 25 comments, most of them vendor pitches). Author's own clarification in-thread: 'Just general information about the farm and shipping of the soap.' No provider accepted in-thread — unresolved. Business operates from a personal-profile account (windlake.axolotls); no website found anywhere — fresh build, not a redesign. Send route is Facebook Message on the profile; empty-thread check first (Messenger history carries a PIN caveat — see verify.md).",
+  "platform": "Facebook",
+  "postDate": "2026-12-26",
+  "sourcePostUrl": "https://www.facebook.com/windlake.axolotls/posts/pfbid0GeEHSeAVtipV6GkgV9jabTXpgoNTwuGynT1csF9Rvt4zRufaPtwxgZK2BYBbfoT9l",
+  "sourceUrl": "https://www.facebook.com/windlake.axolotls/posts/pfbid0GeEHSeAVtipV6GkgV9jabTXpgoNTwuGynT1csF9Rvt4zRufaPtwxgZK2BYBbfoT9l"
+ },
+ "logo": {
+  "alt": "Full Circle Farms",
+  "src": "generated/full-circle-farms-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "10509 8 Mile Road, Franksville, WI 53126",
+  "zoom": 13
+ },
+ "model3d": "tractor",
+ "model3dTrade": "farm",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "In The Store",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Contact The Farm",
+  "target": "schedule"
+ },
+ "phone": "(262) 752-6646",
+ "press": null,
+ "process": {
+  "eyebrow": "How Shopping Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Made and raised right here on the farm",
+   "Soap can be shipped to you",
+   "Cash, check, Zelle & Venmo accepted",
+   "FMNP Approved Vendor"
+  ],
+  "promisesTitle": "From Our Farm To You",
+  "steps": [
+   {
+    "body": "The country store sits right on the farm at 10509 8 Mile Road — look for the road signs, pull in the driveway, and park by the building with the green tin roof.",
+    "icon": "map-pin",
+    "title": "Visit The Country Store"
+   },
+   {
+    "body": "Goat milk, beef tallow and lard soaps and shampoo bars, wrapped in kraft paper — the one thing the farm ships, so you can order soap from wherever you are.",
+    "icon": "sparkles",
+    "title": "Get Soap Shipped"
+   },
+   {
+    "body": "Heritage pork raised with no growth hormones or antibiotics — whole and half hogs were posted at $2.50 a pound (you cover processing), plus sausage, brats and freezer cuts in the store.",
+    "icon": "check-badge",
+    "title": "Order Heritage Pork"
+   },
+   {
+    "body": "The farm takes cash, check, Zelle and Venmo — no credit or debit cards — and posts the store's hours on Facebook each week.",
+    "icon": "heart",
+    "title": "Pay The Farm Way"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Goat milk artisan soap, beef tallow soap, lard soap and shampoo bars — handmade on the farm, wrapped in kraft paper, and the farm's shippable product.",
+   "icon": "sparkles",
+   "image": "generated/full-circle-farms-service-soap.jpg",
+   "name": "Goat Milk & Tallow Soap"
+  },
+  {
+   "blurb": "Heritage hogs raised with no growth hormones or antibiotics — sausage, brats and freezer cuts in the store, and whole or half hogs posted at $2.50/lb (buyer covers processing).",
+   "icon": "check-badge",
+   "image": "generated/full-circle-farms-service-pork.jpg",
+   "name": "Heritage Pork"
+  },
+  {
+   "blurb": "Raw local honey, garlic honey, honeycomb and infused honey from the farm's own hives, plus hand-poured beeswax candles.",
+   "icon": "heart",
+   "image": "generated/full-circle-farms-service-honey.jpg",
+   "name": "Raw Honey & Beeswax"
+  },
+  {
+   "blurb": "Homemade jams, pickled goods, freeze-dried candies, fruits and vegetables, herbs, spices, rubs and non-GMO popcorn.",
+   "icon": "shopping-bag",
+   "image": "generated/full-circle-farms-service-pantry.jpg",
+   "name": "Jams, Pickles & Pantry"
+  },
+  {
+   "blurb": "Whatever the season brings — winter squash, apples, onions, potatoes, sweet potatoes and garlic — plus pastured eggs from the farm.",
+   "icon": "sun",
+   "image": "generated/full-circle-farms-service-produce.jpg",
+   "name": "Seasonal Produce & Eggs"
+  },
+  {
+   "blurb": "Everything above under one green tin roof at 10509 8 Mile Road in Franksville — hours are posted on Facebook each week. FMNP Approved Vendor.",
+   "icon": "map-pin",
+   "image": "generated/full-circle-farms-hero-mobile.jpg",
+   "name": "The Country Store"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What The Farm Sells",
+  "featuredLabel": "See This →",
+  "text": "Soap that ships, pork raised the slow way, honey from their own hives, and a country store stocked with what the farm makes and grows.",
+  "title": "In The Store."
+ },
+ "slug": "full-circle-farms",
+ "social": {
+  "facebook": "https://www.facebook.com/windlake.axolotls",
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#22301F",
+  "primary": "#2F5233"
+ },
+ "town": "Franksville, Wisconsin",
+ "trade": "Farm & country store",
+ "vibe": "warm"
+}
