@@ -1,0 +1,330 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-26T18:50-05:00",
+    "stage": "FRESH-IMMEDIATE #679 build: research from their own site vanveelenconstruction.com (fetched this run) + Facebook Page facts via Hunt Run 674 verification; REAL oval steel-badge logo pulled from their own site header image (transparent, QA composites PASS); hyper-real generated heroes desktop+mobile + 4 service stills, realism-inspected PASS (desktop hero framed house subject right/large ~55% frame width; mobile hero finished craftsman home large/central)"
+   }
+  ],
+  "builtFrom": [
+   "Lead #679 FRESH-IMMEDIATE: Justin VanVeelen Facebook post Dec 26, 2026 10:31 AM EST — 'Looking to have someone update our website for our business. Does anyone have any recommendations?' — 33 comments, all sellers, unresolved. Proof: https://www.facebook.com/justin.vanveelen/posts/pfbid0X1cSBxuaSZ1CFRca8o8zKg7kjrp3LZjyfJEqLzxMk6TDXgswBkF5YGe4Db1swAXSl",
+   "https://vanveelenconstruction.com/ (fetched this run) — services NEW CONSTRUCTION, EXTERIOR DECKING & DOCKS, RENOVATIONS; about: 'Licensed & Insured. If you're in need of construction projects for your home or commercial space, consider working with VanVeelen Construction. For each of our services we have experienced professionals that will handle your project with detail and care.'; phone 231-740-3625; Fruitport, Michigan; no street address published.",
+   "Their Facebook Page (per Hunt Run 674 verification): Fruitport, MI; website vanveelenconstruction.com; category Professional Service; services 'New Construction and Additions', licensed and insured, 20+ years."
+  ],
+  "colors": {
+   "dark": "#171310",
+   "primary": "#F07000",
+   "source": "Sampled from their own real logo (pulled from vanveelenconstruction.com): orange gradient lettering dominant sample #F07000 on a near-black warm charcoal oval #171310 with steel-silver trim. The blue on their Wix site is the Wix platform default, not their brand — not used."
+  },
+  "fieldGaps": [
+   "address: no street address published anywhere found — address null; map query is the real locality 'Fruitport, Michigan' only, nothing invented.",
+   "hours: none published — descriptive rows only (projects scheduled / estimates by phone), no times invented.",
+   "logo: REAL logo pulled from their own site header image (oval steel-riveted badge, name inside the mark — withName false). Already transparent; hand-checked composites on white/navy/mid-tone/cream PASS, no box/halo/fringe. NOT created.",
+   "colors: sampled from their real logo — orange #F07000 + warm charcoal #171310.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "email: none published on the pages fetched — left null.",
+   "prices: none published — none invented.",
+   "reviews/rating: none verified — left null/empty, reviews section omitted.",
+   "social: their Facebook Page exists (per Run 674) but its exact URL was not re-verified this run — social left null rather than guessed."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Archivo",
+    "display": "Archivo Black"
+   },
+   "dec1Checks": "(a) BRANDING — their real logo lettering is a heavy bold grotesque (orange VANVEELEN caps); Archivo Black matches that heavy grotesque voice. (b) READABILITY — Archivo Black headings + Archivo body are clean and highly legible at all sizes; no script/display faces in page text.",
+   "identified": "Their logo wordmark is a heavy bold italic-leaning grotesque in orange gradient caps; no other published brand typography found (Wix site uses platform defaults).",
+   "why": "Archivo Black carries the logo's heavy construction voice; Archivo body keeps it clean and readable. Distinct pairing from Warrum's Barlow Condensed/Barlow, K9's Oswald/Barlow, and Hampton's Oswald display."
+  }
+ },
+ "about": "VanVeelen Construction L.L.C is a licensed and insured construction company in Fruitport, Michigan, with 20+ years in the trade. If you're in need of construction projects for your home or commercial space, consider working with VanVeelen Construction — for each of their services they have experienced professionals that will handle your project with detail and care.",
+ "address": null,
+ "announcement": {
+  "hours": "Licensed & Insured · Fruitport, Michigan",
+  "mobilePill": "Construction Services",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Fruitport, MI · Call 231-740-3625",
+  "cardTitle": "Contact VanVeelen Construction",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you building?",
+   "placeholder": "New home, deck or dock, renovation…"
+  },
+  "eyebrow": "Start Your Project",
+  "footnote": null,
+  "notesField": {
+   "label": "Tell us about the project",
+   "placeholder": "Type of project, location, timing…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Tell us what you're building — a new home, an addition, a deck or dock, or a renovation for your home or commercial space — and the team will talk through it with you.",
+  "title": [
+   "Request",
+   "An Estimate"
+  ]
+ },
+ "businessName": "VanVeelen Construction L.L.C",
+ "ctaBand": {
+  "bookLabel": "Request An Estimate ↓",
+  "callLabel": "See Services",
+  "kicker": "New Construction · Decking & Docks · Renovations",
+  "title": [
+   "Built With Detail.",
+   "Built With Care."
+  ]
+ },
+ "ctaText": "See Construction Services",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Archivo",
+  "display": "Archivo Black"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Request An Estimate",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Fruitport, Michigan Construction — Licensed & Insured",
+  "title": "VanVeelen Construction L.L.C."
+ },
+ "gallery": {
+  "eyebrow": "ON THE JOB",
+  "images": [
+   {
+    "alt": "New home framing at golden hour in Michigan — concept photo",
+    "src": "generated/vanveelen-construction-hero.jpg"
+   },
+   {
+    "alt": "Finished new-construction craftsman home at sunset — concept photo",
+    "src": "generated/vanveelen-construction-hero-mobile.jpg"
+   },
+   {
+    "alt": "New wooden deck and dock on a Michigan lake at sunset — concept photo",
+    "src": "generated/vanveelen-construction-service-deck.jpg"
+   },
+   {
+    "alt": "Renovated kitchen interior with oak cabinets — concept photo",
+    "src": "generated/vanveelen-construction-service-renovation.jpg"
+   },
+   {
+    "alt": "Home addition framing attached to an existing house — concept photo",
+    "src": "generated/vanveelen-construction-service-addition.jpg"
+   },
+   {
+    "alt": "Finished craftsman home exterior at dusk — concept photo",
+    "src": "generated/vanveelen-construction-service-newhome.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "New Construction, Decks & Docks and Renovations in Fruitport, Michigan",
+ "hero": {
+  "background": {
+   "desktop": "generated/vanveelen-construction-hero.jpg",
+   "mobile": "generated/vanveelen-construction-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Fruitport, Michigan · Licensed & Insured · 20+ Years",
+  "headline": [
+   "From Framing",
+   "To Finished —",
+   "*Construction* With Detail And Care."
+  ],
+  "primaryCta": {
+   "label": "See Construction Services",
+   "target": "services"
+  },
+  "scrollCue": "See Services",
+  "secondaryCta": {
+   "label": "Request An Estimate",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Years in the trade",
+    "value": "20+ Years"
+   },
+   {
+    "label": "On every project",
+    "value": "Licensed & Insured"
+   },
+   {
+    "label": "Proudly based in",
+    "value": "Fruitport, MI"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Projects",
+   "time": "Scheduled with the VanVeelen team"
+  },
+  {
+   "days": "Estimates",
+   "time": "Call 231-740-3625"
+  },
+  {
+   "days": "Location",
+   "time": "Fruitport, Michigan"
+  },
+  {
+   "days": "Phone",
+   "time": "231-740-3625"
+  }
+ ],
+ "lead": {
+  "askQuote": "Looking to have someone update our website for our business. Does anyone have any recommendations?",
+  "askType": "direct",
+  "askerName": "Justin VanVeelen",
+  "notes": "FRESH-IMMEDIATE #679 (Dec 26, 2026 10:31 AM EST, 33 comments, all sellers, unresolved). Business named: VanVeelen Construction L.L.C, Fruitport, MI. Has-website ask — honest redesign framing. Send route is Facebook DM; empty-thread check first. DM NOT sent this run — draft in verify.md only.",
+  "platform": "Facebook",
+  "postDate": "2026-12-26",
+  "sourcePostUrl": "https://www.facebook.com/justin.vanveelen/posts/pfbid0X1cSBxuaSZ1CFRca8o8zKg7kjrp3LZjyfJEqLzxMk6TDXgswBkF5YGe4Db1swAXSl",
+  "sourceUrl": "https://www.facebook.com/justin.vanveelen/posts/pfbid0X1cSBxuaSZ1CFRca8o8zKg7kjrp3LZjyfJEqLzxMk6TDXgswBkF5YGe4Db1swAXSl"
+ },
+ "logo": {
+  "alt": "VanVeelen Construction L.L.C",
+  "src": "generated/vanveelen-construction-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Fruitport, Michigan",
+  "zoom": 11
+ },
+ "model3d": "tower-crane",
+ "model3dTrade": "construction / general contractor",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Get An Estimate",
+  "target": "schedule"
+ },
+ "phone": "231-740-3625",
+ "press": null,
+ "process": {
+  "eyebrow": "Why VanVeelen",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Licensed & insured",
+   "20+ years of experience",
+   "New construction, decks & docks, renovations",
+   "Call 231-740-3625"
+  ],
+  "promisesTitle": "How They Work",
+  "steps": [
+   {
+    "body": "VanVeelen Construction is licensed and insured, with 20+ years in the trade — the credentials your home or commercial project needs behind it.",
+    "icon": "shield-check",
+    "title": "Licensed & Insured"
+   },
+   {
+    "body": "New construction and additions for homes and commercial spaces, handled by experienced professionals from framing to finished.",
+    "icon": "home",
+    "title": "New Construction & Additions"
+   },
+   {
+    "body": "Exterior decking and docks built for Michigan lake life, plus renovations that bring existing spaces up to date.",
+    "icon": "wrench-screwdriver",
+    "title": "Decks, Docks & Renovations"
+   },
+   {
+    "body": "For each of their services, VanVeelen has experienced professionals that will handle your project with detail and care — their words, and how they work.",
+    "icon": "check-badge",
+    "title": "Detail And Care"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "New homes built from framing to finished — construction projects for your home or commercial space, handled with detail and care.",
+   "icon": "home",
+   "image": "generated/vanveelen-construction-service-newhome.jpg",
+   "name": "New Construction"
+  },
+  {
+   "blurb": "New construction and additions that give your home or commercial space the room it needs, built by experienced professionals.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/vanveelen-construction-service-addition.jpg",
+   "name": "Additions"
+  },
+  {
+   "blurb": "Exterior decking and docks built for life on the water in West Michigan — sturdy, clean, and made to last.",
+   "icon": "sun",
+   "image": "generated/vanveelen-construction-service-deck.jpg",
+   "name": "Exterior Decking & Docks"
+  },
+  {
+   "blurb": "Renovations for homes and commercial spaces — experienced professionals handle your project with detail and care.",
+   "icon": "check-badge",
+   "image": "generated/vanveelen-construction-service-renovation.jpg",
+   "name": "Renovations"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Construction Services",
+  "featuredLabel": "See This Service →",
+  "text": "New construction, additions, exterior decking and docks, and renovations across the Fruitport area — one licensed and insured team for the whole project.",
+  "title": "Built Right, Start To Finish."
+ },
+ "slug": "vanveelen-construction",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#171310",
+  "primary": "#F07000"
+ },
+ "town": "Fruitport, Michigan",
+ "trade": "Construction",
+ "vibe": "bold"
+}
