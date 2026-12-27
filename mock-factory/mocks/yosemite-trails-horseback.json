@@ -1,0 +1,340 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-27T05:55-05:00",
+    "stage": "FRESH-IMMEDIATE build under Ju's Dec 18 fresh named-business rule (Hunt Run 685, Master Tracker row 660): research from the business's own site yosemitetrails.com only; real logo pulled from their site and hand-matted locally; hyper-real generated heroes desktop+mobile realism-inspected PASS (horse subjects right and large)"
+   }
+  ],
+  "builtFrom": [
+   "Hunt Run 685 (Dec 27, 2026): Hillary Knapp McGregor, Facebook post Dec 21, 2026 asking for a web designer to overhaul the existing website for Yosemite Trails Horseback Adventures; 91 comments, still seeking per hunt rule 31; Master Tracker row 660",
+   "Business's own site yosemitetrails.com fetched Dec 27, 2026: home + trail_rides pages (rides, prices, rider rules, address, phone), CSS (palette + Bevan slab font), logo file images/logo.png (park-sign mark, 'Est. 1938')"
+  ],
+  "colors": {
+   "primary": "#8A3B26",
+   "dark": "#201009",
+   "source": "The business's OWN brand colors \u2014 deep sign brown (#4e2820 family) and rust red (#a92314) from their logo and site CSS, on cream."
+  },
+  "fieldGaps": [
+   "hours: seasonal operation \u2014 the business publishes no daily clock hours. JSON carries descriptive seasonal lines only (trail rides daily May through late fall, weather permitting; Grizzly Giant late June-August, departs 1:00 PM; winter closed, reservations open for 2027). Never invented.",
+   "logo: real mark pulled from their own site (images/logo.png) \u2014 national-park-style brown sign. Hand-matted locally (dark surround keyed out) to true transparency, upscaled 2x, QA clean on white/navy/mid-tone/cream. Step 1 of the sourcing order: real logo, found.",
+   "reviews: a Google/directory summary reports 4.5 stars / 92 reviews, but no verbatim review text could be verified from a real review source this run \u2014 rating/reviewCount/reviews left null, no reviews section ships.",
+   "real photos: their site's ride photos are 300px thumbnails (bigcreek.jpg, vistapass.jpg, mariposagrove.jpg) \u2014 below the mock quality bar, so the shipped imagery is the generated hyper-real set; recorded honestly, not presented as their real photos (alt text says concept photo).",
+   "email: none used \u2014 no business email was in the verified fact set. null.",
+   "Canva finish: assets finished locally with PIL \u2014 the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video \u2014 still-image heroes ship; gap recorded.",
+   "image count: 7 distinct generated images reused across hero/services/gallery/story slots (13+ instances) \u2014 recorded honestly."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Barlow",
+    "display": "Fraunces"
+   },
+   "dec1Checks": "(a) BRANDING \u2014 their site loads Bevan, a heavy slab serif, and their park-sign logo uses bold slab lettering; Fraunces is the closest heavy warm serif in the factory library and carries that national-park sign character. (b) READABILITY \u2014 Fraunces headings + Barlow body are clean and highly legible; no script/display face in page text.",
+   "identified": "Bevan heavy slab serif (their site's Google Font) + bold slab lettering on their brown park-sign logo.",
+   "why": "Fraunces/Barlow/Newsreader is a distinct pairing from every other review-set mock (Full Circle Farms used DM Serif Display/Nunito/Newsreader) and matches a western national-park brand."
+  }
+ },
+ "about": "Yosemite Trails Horseback Adventures \u2014 also the Yosemite Trails Saddle & Sleigh Company and Pack Station \u2014 is a small family-run business in Fish Camp, California, owned by Larry & Nishma Knapp. Just off Highway 41, about two miles outside Yosemite's south entrance, they ride ranch-raised American Quarter Horses on trails that cross streams and climb through towering pines. No previous riding experience is necessary: every ride starts with a hands-on riding lesson in the arena. In winter, the horses trade saddles for a sleigh pulled by Belgian Draft Horses with jingle bells.",
+ "address": "7910 Jackson Rd, Fish Camp, CA 93623",
+ "announcement": {
+  "hours": "Trail Rides Daily May Through Late Fall \u00b7 Now Booking 2027",
+  "mobilePill": "Horseback Rides \u00b7 Fish Camp, CA",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Fish Camp, CA \u00b7 Call (559) 683-7611",
+  "cardTitle": "Book Your Ride",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Which ride are you after?",
+   "placeholder": "Big Creek 1 Hour, Vista Pass 2 Hour, Grizzly Giant 5 Hour, sleigh ride\u2026"
+  },
+  "eyebrow": "Reservations & Ride Questions",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Group size, dates, rider experience\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Call the ranch or send a request \u2014 the ranch is currently closed for winter and accepting reservations for the 2027 season.",
+  "title": [
+   "Book Your",
+   "Ride"
+  ]
+ },
+ "businessName": "Yosemite Trails Horseback Adventures",
+ "ctaBand": {
+  "bookLabel": "Book Your Ride \u2193",
+  "callLabel": "See The Trail Rides",
+  "kicker": "Big Creek \u00b7 Vista Pass \u00b7 Grizzly Giant \u00b7 Winter Sleigh Rides",
+  "title": [
+   "Take Your Vacation",
+   "By The Reins."
+  ]
+ },
+ "ctaText": "See The Trail Rides",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Barlow",
+  "display": "Fraunces"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Book Your Ride",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Fish Camp, CA \u00b7 Yosemite's South Entrance",
+  "title": "Yosemite Trails."
+ },
+ "gallery": {
+  "eyebrow": "ON THE TRAIL",
+  "images": [
+   {
+    "alt": "Riders crossing a mountain stream on the Big Creek trail \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-service-bigcreek.jpg"
+   },
+   {
+    "alt": "Riders descending toward a river canyon vista on the Vista Pass trail \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-service-vistapass.jpg"
+   },
+   {
+    "alt": "Riders before a giant sequoia in Mariposa Grove \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-service-grizzly.jpg"
+   },
+   {
+    "alt": "A first riding lesson in the ranch arena \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-service-lesson.jpg"
+   },
+   {
+    "alt": "Belgian Draft Horses pulling a sleigh with jingle bells \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-service-sleigh.jpg"
+   },
+   {
+    "alt": "A trail ride crossing a stream beneath towering pines at golden hour \u2014 concept photo",
+    "src": "generated/yosemite-trails-horseback-hero.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Horseback Trail Rides in Fish Camp, California",
+ "hero": {
+  "background": {
+   "desktop": "generated/yosemite-trails-horseback-hero.jpg",
+   "mobile": "generated/yosemite-trails-horseback-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Fish Camp, California \u00b7 Yosemite's South Entrance",
+  "headline": [
+   "Take Your Vacation",
+   "*By The Reins*"
+  ],
+  "primaryCta": {
+   "label": "See The Trail Rides",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Book Your Ride",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Big Creek 1-hour trail ride, per person",
+    "value": "$85"
+   },
+   {
+    "label": "Outside Yosemite's south entrance, off Hwy 41",
+    "value": "2 Miles"
+   },
+   {
+    "label": "On the ranch's own park-sign logo",
+    "value": "Est. 1938"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Trail Rides",
+   "time": "Daily, May through late fall \u2014 weather permitting"
+  },
+  {
+   "days": "Grizzly Giant Ride",
+   "time": "Late June through August \u00b7 Departs 1:00 PM, returns ~6:00 PM"
+  },
+  {
+   "days": "Winter",
+   "time": "Closed for winter \u2014 now accepting reservations for the 2027 season"
+  },
+  {
+   "days": "Check-In",
+   "time": "Arrive 30 minutes before your departure"
+  },
+  {
+   "days": "Location",
+   "time": "7910 Jackson Rd, Fish Camp, CA 93623"
+  },
+  {
+   "days": "Phone",
+   "time": "(559) 683-7611"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerName": "Hillary Knapp McGregor",
+  "notes": "FRESH-IMMEDIATE (Hunt Run 685, Dec 27, 2026; Master Tracker row 660). Post Dec 21, 2026 on Facebook asking for a web designer to overhaul the business's existing website (yosemitetrails.com) \u2014 91 comments, still seeking per hunt rule 31, no provider accepted. Has-website REDESIGN mock with honest redesign framing. Post+20 min long passed. Send route is Facebook to the poster; empty-thread check first at send time. NOT SENT by this build run.",
+  "platform": "Facebook",
+  "postDate": "2026-12-21",
+  "sourcePostUrl": "https://www.facebook.com/otl.mcgregor/posts/pfbid0GihxhiUA7r86FMB9A7k9Cku3GygH7c6du6NrLmsiBZs8JVgsNSUWCVdjau46cbwbl",
+  "sourceUrl": "https://www.facebook.com/otl.mcgregor/posts/pfbid0GihxhiUA7r86FMB9A7k9Cku3GygH7c6du6NrLmsiBZs8JVgsNSUWCVdjau46cbwbl"
+ },
+ "logo": {
+  "alt": "Yosemite Trails Horseback Adventures",
+  "src": "generated/yosemite-trails-horseback-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "7910 Jackson Rd, Fish Camp, CA 93623",
+  "zoom": 13
+ },
+ "model3d": "horse",
+ "model3dTrade": "equestrian",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Trail Rides",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Book",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Book Your Ride",
+  "target": "schedule"
+ },
+ "phone": "(559) 683-7611",
+ "press": null,
+ "process": {
+  "eyebrow": "How A Ride Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Family-run by owners Larry & Nishma Knapp",
+   "Ranch-raised American Quarter Horses",
+   "No previous riding experience necessary",
+   "Every ride starts with a lesson in the arena"
+  ],
+  "promisesTitle": "The Yosemite Trails Way",
+  "steps": [
+   {
+    "body": "Every ride starts with a hands-on riding lesson in the arena, so first-timers head out confident \u2014 no previous riding experience is necessary.",
+    "icon": "check-badge",
+    "title": "Start With A Lesson"
+   },
+   {
+    "body": "You'll ride ranch-raised American Quarter Horses from a small, family-run pack station just off Highway 41, about two miles outside Yosemite's south entrance.",
+    "icon": "heart",
+    "title": "Ride Ranch-Raised Horses"
+   },
+   {
+    "body": "Trails wind through towering pines and cross mountain streams \u2014 and the long rides climb to panoramic vistas and the giant sequoias of Mariposa Grove.",
+    "icon": "sun",
+    "title": "Cross Streams, Climb To Vistas"
+   },
+   {
+    "body": "Arrive 30 minutes before departure. Fully clothed, rider BMI may not exceed 32 and weight may not exceed 250 lbs; height and weight may be confirmed at check-in.",
+    "icon": "clipboard-check",
+    "title": "Know Before You Ride"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "One hour through towering pines with a mountain stream crossing \u2014 $85 per person, running daily May through late fall, weather permitting. The best first ride for first-timers and families.",
+   "icon": "sun",
+   "image": "generated/yosemite-trails-horseback-service-bigcreek.jpg",
+   "name": "Big Creek \u2014 1 Hour Trail Ride \u00b7 $85"
+  },
+  {
+   "blurb": "Two hours into the river canyon with Rainer Creek crossings and panoramic vistas on the descent \u2014 $160 per person, daily May through late fall. Recommended for riders in good physical condition.",
+   "icon": "globe",
+   "image": "generated/yosemite-trails-horseback-service-vistapass.jpg",
+   "name": "Vista Pass \u2014 2 Hour Trail Ride \u00b7 $160"
+  },
+  {
+   "blurb": "Five hours, late June through August only \u2014 departs 1:00 PM, returns about 6:00 PM. An exclusive ride to one of the largest giant sequoias in the world, a 2,000-year-old tree in Mariposa Grove, on the route John Muir and Theodore Roosevelt rode in 1903. Minimum 4 riders \u2014 $270 per person.",
+   "icon": "trophy",
+   "image": "generated/yosemite-trails-horseback-service-grizzly.jpg",
+   "name": "Grizzly Giant \u2014 5 Hour Trail Ride \u00b7 $270"
+  },
+  {
+   "blurb": "No previous riding experience necessary \u2014 every ride begins with a hands-on riding lesson in the arena on a ranch-raised American Quarter Horse, so you head out on the trail confident.",
+   "icon": "check-badge",
+   "image": "generated/yosemite-trails-horseback-service-lesson.jpg",
+   "name": "A Lesson Before Every Ride"
+  },
+  {
+   "blurb": "In winter the ranch runs horse-drawn sleigh rides pulled by Belgian Draft Horses with jingle bells. The ranch is currently closed for winter and accepting reservations for the 2027 season \u2014 call (559) 683-7611.",
+   "icon": "sparkles",
+   "image": "generated/yosemite-trails-horseback-service-sleigh.jpg",
+   "name": "Winter Sleigh Rides"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Trail Rides & Sleigh Rides",
+  "featuredLabel": "See This \u2192",
+  "text": "Three trail rides out of Fish Camp \u2014 an hour under the pines, two hours to the canyon vistas, or five hours to a 2,000-year-old giant sequoia \u2014 plus winter sleigh rides behind Belgian Draft Horses.",
+  "title": "The Rides."
+ },
+ "slug": "yosemite-trails-horseback",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#201009",
+  "primary": "#8A3B26"
+ },
+ "town": "Fish Camp, California",
+ "trade": "Horseback trail rides",
+ "vibe": "warm"
+}
