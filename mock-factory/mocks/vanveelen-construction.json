@@ -27,7 +27,8 @@
    "email: none published on the pages fetched — left null.",
    "prices: none published — none invented.",
    "reviews/rating: none verified — left null/empty, reviews section omitted.",
-   "social: their Facebook Page exists (per Run 674) but its exact URL was not re-verified this run — social left null rather than guessed."
+   "social: their Facebook Page exists (per Run 674) but its exact URL was not re-verified this run — social left null rather than guessed.",
+   "logoStyle: set 'original' — the factory auto mode rendered this dark-interior badge as a white mono silhouette on the dark header (first 390px check); forcing original keeps their real orange/steel colours. Verified on re-check."
   ],
   "fonts": {
    "chosen": {
@@ -164,12 +165,12 @@
     "value": "20+ Years"
    },
    {
-    "label": "On every project",
-    "value": "Licensed & Insured"
+    "label": "Insured on every project",
+    "value": "Licensed"
    },
    {
-    "label": "Proudly based in",
-    "value": "Fruitport, MI"
+    "label": "Based in Michigan",
+    "value": "Fruitport"
    }
   ]
  },
@@ -326,5 +327,6 @@
  },
  "town": "Fruitport, Michigan",
  "trade": "Construction",
- "vibe": "bold"
+ "vibe": "bold",
+ "logoStyle": "original"
 }
