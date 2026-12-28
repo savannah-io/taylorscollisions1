@@ -1,0 +1,330 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-27T22:52-05:00",
+    "stage": "Backlog pile lane build (Dec 27 directive, newest-first): research from verified facts supplied with the task (their FB Page owner ask Dec 11, 2026; LinkedIn specialties; Places hours/address/phone) + their own site fetched this run — REAL logo pulled as the site's own vector logo.svg (navy #052745, 'McCARTHY CONSTRUCTION INC. EST. 1982'), rendered to transparent PNG, QA composites PASS on white/mid-tone/cream (invisible on navy in original colour — factory mono version serves dark surfaces). Hyper-real generated heroes desktop+mobile + 4 service stills, realism-inspected PASS. Desktop hero: building+crane occupy right ~50% of frame width, large; mobile hero: building fills ~95% width / ~70% height."
+   }
+  ],
+  "builtFrom": [
+   "Facebook Page owner ask, post Dec 11, 2026: 'Looking for a great website designer or agency… preparing to refresh our website… modern, high-end site that showcases our commercial construction projects, tells our story, makes it easy for potential clients to connect… experience with construction/trades a major plus… tag them or send us a DM.' Proof: https://www.facebook.com/McCarthyConstructionInc/posts/pfbid04UqhbuQt32p44LzzwwWJjDQzeGbme4d5tX7YkHep3GLKVg88Z1PeXCK88ZuVijdGl — 12 comments, all seller pitches, NO provider accepted (verified Dec 27, 2026).",
+   "Existing site mccarthyconstructioninc.com verified Dec 27, 2026 as ONLY a 'WEBSITE COMING SOON / Under Construction' placeholder — treated as a FRESH BUILD, not a redesign.",
+   "LinkedIn company facts: commercial general contractor, Delaware County, PA; public + private work; since 1982; specialties commercial construction, office fit-out, office renovations; their own labor force performs portions of the work (schedule/manpower control).",
+   "Address 601 W Ashland Ave, Suite A, Glenolden, PA 19036 and phone (610) 522-1353 — their own site + Places listing. Emails mike@mccarthyconstructioninc.com and pat@mccarthyconstructioninc.com published on their own site. Instagram @mccarthyconstructioninc.",
+   "Hours Mon–Fri 8:00 AM–4:00 PM, Sat/Sun closed — Places listing (sourcing flagged in fieldGaps)."
+  ],
+  "colors": {
+   "dark": "#03182B",
+   "primary": "#052745",
+   "source": "Sampled from their own real logo (logo.svg on mccarthyconstructioninc.com): single-colour deep navy rgb(2%, 15.3%, 27.1%) = #052745, used for both the mark and frame. Dark is a deeper shade of the same navy."
+  },
+  "fieldGaps": [
+   "site situation: existing site is only a 'WEBSITE COMING SOON / Under Construction' placeholder (verified Dec 27, 2026) — this mock is a fresh build, not a redesign.",
+   "hours: Mon–Fri 8:00 AM–4:00 PM, Sat/Sun closed — sourced from their Places listing, not from their own site (their placeholder site publishes no hours). Flagged per sourcing rule.",
+   "logo: REAL logo — their own vector logo.svg from mccarthyconstructioninc.com, rendered to transparent PNG at 4x and trimmed. NOT created, NOT recreated. QA composites on white/navy/mid-tone/cream: clean on light surfaces; original navy is invisible on navy, so the factory mono version serves dark surfaces (default auto style).",
+   "email: primary contact email set to mike@mccarthyconstructioninc.com (published on their own site); pat@mccarthyconstructioninc.com also published there — recorded here, one email field only.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "prices: none published — none invented.",
+   "reviews/rating: none verified — left null/empty, reviews section omitted. No project names invented — gallery uses concept imagery only.",
+   "hero stats: 'Since 1982' and 'Delaware County, PA' only — no invented project counts or dollar figures."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Inter",
+    "display": "Montserrat"
+   },
+   "dec1Checks": "(a) BRANDING — their real logo lettering is a thin, elegant geometric sans in spaced caps ('McCARTHY / CONSTRUCTION INC. / EST. 1982'); Montserrat is the closest geometric-sans match in the factory library and carries that clean corporate voice in headings. (b) READABILITY — Montserrat headings + Inter body are clean and highly legible at all sizes; no script/display faces in page text.",
+   "identified": "Logo wordmark: thin geometric sans, wide letterspaced caps. Their placeholder site loads Inter / Plus Jakarta Sans / Roboto (Astra theme defaults, not treated as deliberate branding).",
+   "why": "Montserrat echoes the logo's geometric cap lettering for a high-end commercial feel; Inter keeps body copy crisp and corporate. Distinct from VanVeelen (Archivo Black/Archivo), Chelsea Wilson (Cormorant Garamond/Jost) and Yosemite Trails (Fraunces/Barlow)."
+  }
+ },
+ "about": "McCarthy Construction Inc. is a commercial general contractor in Delaware County, Pennsylvania, building for public and private clients since 1982. Their specialties are commercial construction, office fit-out and office renovations — and because their own labor force performs portions of the work, they keep direct control of schedule and manpower on every project.",
+ "address": "601 W Ashland Ave, Suite A, Glenolden, PA 19036",
+ "announcement": {
+  "hours": "Mon–Fri 8:00 AM–4:00 PM · Glenolden, PA · Call (610) 522-1353",
+  "mobilePill": "Commercial General Contractor",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Glenolden, PA · Call (610) 522-1353",
+  "cardTitle": "Contact McCarthy Construction",
+  "closedDays": [
+   "Sat",
+   "Sun"
+  ],
+  "closedNote": "Office closed weekends",
+  "extraField": {
+   "label": "What are you building?",
+   "placeholder": "New commercial build, office fit-out, renovation…"
+  },
+  "eyebrow": "Start Your Project",
+  "footnote": null,
+  "notesField": {
+   "label": "Tell us about the project",
+   "placeholder": "Project type, location, timing…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Tell us about your project — a commercial build, an office fit-out or a renovation — and the McCarthy team will talk through it with you.",
+  "title": [
+   "Request",
+   "A Consultation"
+  ]
+ },
+ "businessName": "McCarthy Construction Inc.",
+ "ctaBand": {
+  "bookLabel": "Request A Consultation ↓",
+  "callLabel": "See Services",
+  "kicker": "Commercial Construction · Office Fit-Out · Renovations",
+  "title": [
+   "Built On Schedule.",
+   "Built Since 1982."
+  ]
+ },
+ "ctaText": "See Construction Services",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "mike@mccarthyconstructioninc.com",
+ "fonts": {
+  "accent": false,
+  "body": "Inter",
+  "display": "Montserrat"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Request A Consultation",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Delaware County, PA Commercial Construction — Since 1982",
+  "title": "McCarthy Construction Inc."
+ },
+ "gallery": {
+  "eyebrow": "ON THE JOB",
+  "images": [
+   {
+    "alt": "Commercial office building under construction at golden hour with tower crane — concept photo",
+    "src": "generated/mccarthy-construction-hero.jpg"
+   },
+   {
+    "alt": "Commercial building rising over a jobsite, viewed from below — concept photo",
+    "src": "generated/mccarthy-construction-hero-mobile.jpg"
+   },
+   {
+    "alt": "Ground-up commercial construction site with foundations, steel and crane — concept photo",
+    "src": "generated/mccarthy-construction-service-commercial.jpg"
+   },
+   {
+    "alt": "Office fit-out in progress with scissor lift and glass partitions — concept photo",
+    "src": "generated/mccarthy-construction-service-fitout.jpg"
+   },
+   {
+    "alt": "Finished renovated office interior with navy accent walls — concept photo",
+    "src": "generated/mccarthy-construction-service-renovation.jpg"
+   },
+   {
+    "alt": "McCarthy-style field crew framing a commercial interior wall — concept photo",
+    "src": "generated/mccarthy-construction-service-crew.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Commercial Construction & Fit-Out in Delaware County, PA",
+ "hero": {
+  "background": {
+   "desktop": "generated/mccarthy-construction-hero.jpg",
+   "mobile": "generated/mccarthy-construction-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Delaware County, PA · Commercial General Contractor · Since 1982",
+  "headline": [
+   "Commercial Builds,",
+   "Fit-Outs & Renovations —",
+   "*Built* By Our Own Crews."
+  ],
+  "primaryCta": {
+   "label": "See Construction Services",
+   "target": "services"
+  },
+  "scrollCue": "See Services",
+  "secondaryCta": {
+   "label": "Request A Consultation",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Building in Delaware County",
+    "value": "Since 1982"
+   },
+   {
+    "label": "Public & private clients",
+    "value": "Public + Private"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Monday – Friday",
+   "time": "8:00 AM – 4:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "Closed"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  },
+  {
+   "days": "Phone",
+   "time": "(610) 522-1353"
+  }
+ ],
+ "lead": {
+  "askQuote": "Looking for a great website designer or agency… preparing to refresh our website… modern, high-end site that showcases our commercial construction projects, tells our story, makes it easy for potential clients to connect… experience with construction/trades a major plus… tag them or send us a DM.",
+  "askType": "direct",
+  "askerName": "McCarthy Construction Inc. (Facebook Page)",
+  "notes": "Backlog pile lane (Dec 27, 2026 directive). Tier 1 direct ask from the business's own Facebook Page, post Dec 11, 2026 — 12 comments, all seller pitches, no provider accepted (verified Dec 27, 2026). Existing site is only a 'WEBSITE COMING SOON' placeholder, so this is a fresh build. DM NOT sent — build + publish only per this task.",
+  "platform": "Facebook",
+  "postDate": "2026-12-11",
+  "sourcePostUrl": "https://www.facebook.com/McCarthyConstructionInc/posts/pfbid04UqhbuQt32p44LzzwwWJjDQzeGbme4d5tX7YkHep3GLKVg88Z1PeXCK88ZuVijdGl",
+  "sourceUrl": "https://www.facebook.com/McCarthyConstructionInc/posts/pfbid04UqhbuQt32p44LzzwwWJjDQzeGbme4d5tX7YkHep3GLKVg88Z1PeXCK88ZuVijdGl"
+ },
+ "logo": {
+  "alt": "McCarthy Construction Inc.",
+  "src": "generated/mccarthy-construction-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "601 W Ashland Ave, Suite A, Glenolden, PA 19036",
+  "zoom": 15
+ },
+ "model3d": "tower-crane",
+ "model3dTrade": "construction / general contractor",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Start A Project",
+  "target": "schedule"
+ },
+ "phone": "(610) 522-1353",
+ "press": null,
+ "process": {
+  "eyebrow": "Why McCarthy",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "In business since 1982",
+   "Public and private sector work",
+   "Commercial construction, fit-out & renovations",
+   "Call (610) 522-1353"
+  ],
+  "promisesTitle": "How They Work",
+  "steps": [
+   {
+    "body": "McCarthy Construction has served Delaware County and the surrounding area since 1982 — more than four decades of commercial building behind every project.",
+    "icon": "shield-check",
+    "title": "Since 1982"
+   },
+   {
+    "body": "A commercial general contractor for both public and private clients — from ground-up commercial construction to occupied-space renovations.",
+    "icon": "building",
+    "title": "Public + Private Work"
+   },
+   {
+    "body": "Their own labor force performs portions of the work, which gives McCarthy direct control of the schedule and the manpower on your project.",
+    "icon": "user-group",
+    "title": "Their Own Crews"
+   },
+   {
+    "body": "Office fit-out and office renovations are a stated specialty — spaces built out and renewed so your team can get to work.",
+    "icon": "check-badge",
+    "title": "Fit-Out Specialists"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Ground-up commercial construction for public and private clients across Delaware County — built by a general contractor in business since 1982.",
+   "icon": "building",
+   "image": "generated/mccarthy-construction-service-commercial.jpg",
+   "name": "Commercial Construction"
+  },
+  {
+   "blurb": "Office fit-out that turns a raw floor plate into a working office — a stated McCarthy specialty, handled by their own crews.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/mccarthy-construction-service-fitout.jpg",
+   "name": "Office Fit-Out"
+  },
+  {
+   "blurb": "Office renovations that bring existing commercial spaces up to date, for public and private owners alike.",
+   "icon": "paint-brush",
+   "image": "generated/mccarthy-construction-service-renovation.jpg",
+   "name": "Office Renovations"
+  },
+  {
+   "blurb": "McCarthy's own labor force performs portions of the work on every project — direct control of schedule and manpower, not just subcontractors.",
+   "icon": "user-group",
+   "image": "generated/mccarthy-construction-service-crew.jpg",
+   "name": "Self-Performed Work"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Construction Services",
+  "featuredLabel": "See This Service →",
+  "text": "Commercial construction, office fit-out and office renovations across Delaware County, PA — one general contractor, with its own crews on the work, since 1982.",
+  "title": "Built Right, Start To Finish."
+ },
+ "slug": "mccarthy-construction",
+ "social": {
+  "facebook": "https://www.facebook.com/McCarthyConstructionInc",
+  "instagram": "https://www.instagram.com/mccarthyconstructioninc/"
+ },
+ "theme": {
+  "dark": "#03182B",
+  "primary": "#052745"
+ },
+ "town": "Glenolden, Pennsylvania",
+ "trade": "Commercial Construction",
+ "vibe": "clean"
+}
