@@ -1,0 +1,359 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-28T18:21-05:00",
+    "stage": "Research: Run 522 file facts + Ju's Dec 28 verified facts from the side chat (Rochester NY, categories, black/white/gold) + Instagram profile @appeal_galore read live this build (bio, no website/contact published) + his real logo (profile image) and 4 real product photos pulled from his own posts."
+   },
+   {
+    "at": "2026-12-28T18:24-05:00",
+    "stage": "Assets: logo = step-2 EXACT RECREATION of his real mark (only published at 150px) generated from his profile image at 1600px, hand-matted locally per Logan round-2 recipe; QA composites PASS on navy/mid-tone/cream, junction zoom clean (white lettering is white-on-white on light surfaces by design of his mark — factory mono/original auto-pick serves surfaces, same as McCarthy). Gold sampled from his mark: #E0AB1E. Heroes desktop+mobile generated hyper-real, realism-inspected PASS. Desktop hero: garments occupy right ~55% of frame, clean dark left third. Mobile hero: hoodie+tee fill ~90% of frame width, large. Jackets + accessories stills generated, PASS. His 4 real product photos lead the categories/gallery."
+   },
+   {
+    "at": "2026-12-28T18:40-05:00",
+    "stage": "JSON written (rich schema, e-commerce structure per Ju's Dec 28 amendment). Factory check: PASS (theme gold deepened to #A87E14 after checker lightness warning). Local build: PASS — 221 live, 0 not built; out/appeal-galore inspected: noindex + exact footer label present, Anton/Archivo fonts, Rochester NY map embed live in markup, zero Taylor's data, all 16 assets present (logo, 2 heroes, 5 service, 8 gallery), built logo.webp matte clean on dark + light composites."
+   },
+   {
+    "at": "2026-12-28T18:47-05:00",
+    "stage": "Publishing to taylorscollisions1 (mock-factory) — commit + push, then live verify."
+   }
+  ],
+  "builtFrom": [
+   "Mohamed Al-Amin's Facebook ask, Nov 12, 2026: clothing brand Appeal Galore — wants shoppers to shop the latest drop, pick size, and check out from their phone; asked sellers to inbox pricing + a link to a built site. Proof: https://www.facebook.com/vreen/posts/pfbid02B5j6mMVkkUuCRPji7vNTJgB4o6xswGR6YC7kQ6X6DJhY5gYcA8mBo9PNDer2rYwAl (re-verified Run 522, Dec 28, 2026: 10 readable comments, all seller pitches, no provider accepted).",
+   "Ju's verified facts, Dec 28, 2026 (from Mohamed's profile + the ask): Appeal Galore™, independent premium streetwear brand, Rochester, NY; products graphic T-shirts, hoodies, sweatsuits, jackets, accessories; brand identity black, white and gold; he wants a professional e-commerce site reflecting that identity.",
+   "Instagram @appeal_galore read Dec 28, 2026 (instagram-cli): name 'AG'; bio 'APPEAL GALORE™ — Premium streetwear. Street-rooted. Crown-minded. Built for those creating their own lane. Follow the movement.'; 1,166 followers, 47 posts; NO website, email, phone or address published.",
+   "His own product posts (Instagram): crown logo tee, Rochester crest hoodie ('Rochester, New York — FROM THE BLOCK TO THE WORLD'), camo sweatsuit set, rhinestone polo ('MORE THAN CLOTHING'); brand lines 'FROM THE BLOCK TO THE WORLD' and 'MORE THAN CLOTHING — IT'S HOW YOU CARRY IT' are printed on his pieces."
+  ],
+  "colors": {
+   "dark": "#0A0A0A",
+   "primary": "#E0AB1E",
+   "source": "His stated brand identity (black, white and gold), gold sampled directly from his real logo artwork: #E0AB1E (252,222 px sampled from the matted recreation of his mark). Theme primary uses a deepened shade of that same gold, #A87E14, so white button text stays readable (factory checker warning on the raw sampled gold)."
+  },
+  "fieldGaps": [
+   "logo: his REAL logo exists (Instagram profile image) but is only published at 150x150 — step 2 of the sourcing order: an exact recreation of that same mark was generated at 1600px from his profile image and hand-matted locally. NOT a redesign: same crown, same APPEAL white brush / GALORE gold brush lettering, same AG monogram, same CLOTHING LINE line. Nav carries the name in text beside it (withName) because the mark is an emblem-style lockup.",
+   "phone/email/address: none published anywhere (Instagram business info empty, no website) — all null. Contact runs through the Instagram link and the demo checkout form. Never invented.",
+   "hours: no hours published (online brand) — the hours rows are structural store lines only ('Online Store — open around the clock', 'New Drops — announced first on Instagram', 'Questions — Instagram DM @appeal_galore'), recorded here as placeholders, not business facts.",
+   "prices: none published — every category/product card is price-null. No specific products or prices invented: shop categories are his real five; gallery pieces are his real posted pieces (unnamed, unpriced) plus clearly-labelled concept photos.",
+   "checkout: the booking module is the template's DEMO form repurposed as cart/checkout presentation (Size field + Item & colour field + Place Order button) — structural only; a concept mock processes no real payments.",
+   "jackets + accessories category images: generated concept photos (no real photos of his jackets/accessories were pulled); heroes are generated concept store imagery per pipeline. His real photos carry the tees, hoodies, sweatsuits and gallery.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds (McCarthy, Chelsea Wilson).",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "reviews/rating: none verified — left null/empty, reviews section omitted.",
+   "site situation: no existing website found (Instagram bio has no link) — fresh build."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": false,
+    "body": "Archivo",
+    "display": "Anton"
+   },
+   "dec1Checks": "(a) BRANDING — his artwork is a brush-graffiti wordmark (carried by the logo image itself, never page text) and his pieces carry bold collegiate block lettering (the camo set's APPEAL/GALORE block, the Rochester tee masthead); Anton is the factory library's bold condensed block face and matches that product lettering voice. (b) READABILITY — Anton headings + Archivo body are clean and highly legible at all sizes; no script/display faces in page text; his script accents live only inside his own logo/product artwork.",
+   "identified": "Logo wordmark: brush-graffiti (white APPEAL / gold GALORE) with crown + AG monogram. Product graphics: bold collegiate block caps + script accents. No website or published brand font set exists.",
+   "why": "Anton echoes the bold block lettering across his products for a streetwear poster voice; Archivo keeps store copy crisp. Distinct from Designers Closet (Bodoni Moda/Jost), McCarthy (Montserrat/Inter), Chelsea Wilson (Cormorant Garamond/Jost), Yosemite Trails (Fraunces/Barlow)."
+  }
+ },
+ "about": "Appeal Galore™ is an independent premium streetwear brand out of Rochester, NY. In his own words: premium streetwear — street-rooted, crown-minded — built for those creating their own lane. The line runs graphic tees, hoodies, sweatsuits, jackets and accessories in black, white and gold, every piece carrying the AG crown and the line printed on the clothes themselves: From The Block To The World.",
+ "address": null,
+ "announcement": {
+  "hours": "Rochester, NY · Shop the latest drop online — sizes & colours on every card",
+  "mobilePill": "Premium Streetwear",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Appeal Galore™ · Rochester, NY",
+  "cardTitle": "Your Cart",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "Size",
+   "placeholder": "S · M · L · XL · XXL"
+  },
+  "eyebrow": "Cart & Checkout",
+  "footnote": null,
+  "notesField": {
+   "label": "Item & colour",
+   "placeholder": "e.g. Crown Logo Tee — Black"
+  },
+  "slots": null,
+  "submitLabel": "Place Order",
+  "text": "See a piece you want? Pick your size, pick your colour, and check out in a couple of taps — the whole store is built phone-first, the way his customers already shop the drops.",
+  "title": [
+   "Cart &",
+   "Checkout"
+  ]
+ },
+ "businessName": "Appeal Galore™",
+ "ctaBand": {
+  "bookLabel": "Go To Checkout ↓",
+  "callLabel": "Shop The Categories",
+  "kicker": "Graphic Tees · Hoodies · Sweatsuits · Jackets · Accessories",
+  "title": [
+   "More Than Clothing.",
+   "It's How You Carry It."
+  ]
+ },
+ "ctaText": "Shop The Drop",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": false,
+  "body": "Archivo",
+  "display": "Anton"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Shop The Drop",
+   "target": "services"
+  },
+  "extraLink": null,
+  "kicker": "Appeal Galore™ — Premium Streetwear · Rochester, NY",
+  "title": "Appeal Galore™"
+ },
+ "gallery": {
+  "eyebrow": "THE LATEST DROP",
+  "images": [
+   {
+    "alt": "Inside the Appeal Galore store — black and gold streetwear on the rack — concept photo",
+    "src": "generated/appeal-galore-hero.jpg"
+   },
+   {
+    "alt": "Appeal Galore Rochester crest hoodie — real product photo from @appeal_galore",
+    "src": "generated/appeal-galore-photo-hoodie.jpg"
+   },
+   {
+    "alt": "Appeal Galore crown logo graphic tee — real product photo from @appeal_galore",
+    "src": "generated/appeal-galore-photo-tee.jpg"
+   },
+   {
+    "alt": "Appeal Galore camo sweatsuit set — real product photo from @appeal_galore",
+    "src": "generated/appeal-galore-photo-set.jpg"
+   },
+   {
+    "alt": "Appeal Galore rhinestone polo — real product photo from @appeal_galore",
+    "src": "generated/appeal-galore-photo-polo.jpg"
+   },
+   {
+    "alt": "Black and gold streetwear jackets on the rack — concept photo",
+    "src": "generated/appeal-galore-service-jackets.jpg"
+   },
+   {
+    "alt": "Caps, beanie and gold crown charm — accessories concept photo",
+    "src": "generated/appeal-galore-service-accessories.jpg"
+   },
+   {
+    "alt": "Black hoodie and graphic tee with gold crown detailing — concept photo",
+    "src": "generated/appeal-galore-hero-mobile.jpg"
+   }
+  ],
+  "text": "Real pieces from the Appeal Galore™ drops — shown the way they sit in the store: one card per piece, ready for sizes, colours and checkout.",
+  "title": "Fresh Pieces, Full Drops"
+ },
+ "guarantee": null,
+ "headline": "Appeal Galore™ — Premium Streetwear Store, Rochester NY",
+ "hero": {
+  "background": {
+   "desktop": "generated/appeal-galore-hero.jpg",
+   "mobile": "generated/appeal-galore-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Rochester, NY · Premium Streetwear",
+  "headline": [
+   "From The Block",
+   "To The *World.*"
+  ],
+  "primaryCta": {
+   "label": "Shop The Drop",
+   "target": "services"
+  },
+  "scrollCue": "Shop Now",
+  "secondaryCta": {
+   "label": "See The Latest Drop",
+   "target": "gallery"
+  },
+  "stats": [
+   {
+    "label": "Categories in the store",
+    "value": "5"
+   },
+   {
+    "label": "Follow the movement — @appeal_galore",
+    "value": "Rochester, NY"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Online Store",
+   "time": "Open around the clock"
+  },
+  {
+   "days": "New Drops",
+   "time": "Announced first on Instagram"
+  },
+  {
+   "days": "Questions",
+   "time": "Instagram DM — @appeal_galore"
+  }
+ ],
+ "lead": {
+  "askQuote": "Clothing brand Appeal Galore — wants shoppers to shop the latest drop, pick size, and check out from their phone; asked sellers to inbox pricing + a link to a built site. (Summary from the filed post text, Run 522.)",
+  "askType": "direct",
+  "askerName": "Mohamed Al-Amin",
+  "notes": "Backlog pile lane: ask-DM sent Dec 28, 2026, 2:52 AM ET (Run 522). Mohamed REPLIED — first real prospect reply. Ju approved the reply in the jobs side chat and ordered this mock built Dec 28, 2026 (build as e-commerce; create logo/brand assets if none usable — his real mark was found and recreated at hi-res per step 2). Mock NOT sent to Mohamed yet — Ju reviews the link first.",
+  "platform": "Facebook",
+  "postDate": "2026-11-12",
+  "sourcePostUrl": "https://www.facebook.com/vreen/posts/pfbid02B5j6mMVkkUuCRPji7vNTJgB4o6xswGR6YC7kQ6X6DJhY5gYcA8mBo9PNDer2rYwAl",
+  "sourceUrl": "https://www.facebook.com/vreen/posts/pfbid02B5j6mMVkkUuCRPji7vNTJgB4o6xswGR6YC7kQ6X6DJhY5gYcA8mBo9PNDer2rYwAl"
+ },
+ "logo": {
+  "alt": "Appeal Galore™",
+  "src": "generated/appeal-galore-logo.png",
+  "withName": true
+ },
+ "map": {
+  "query": "Rochester, NY",
+  "zoom": 12
+ },
+ "model3d": "sneakers",
+ "model3dTrade": "streetwear / clothing brand",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Shop",
+   "target": "services"
+  },
+  {
+   "label": "The Drop",
+   "target": "gallery"
+  },
+  {
+   "label": "How It Works",
+   "target": "process"
+  },
+  {
+   "label": "Checkout",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Checkout",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": null,
+ "process": {
+  "eyebrow": "How Ordering Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Premium streetwear — street-rooted, crown-minded",
+   "Full drops in one store, not scattered across posts",
+   "Sizes & colours on every product card",
+   "Checkout built for phones, start to finish"
+  ],
+  "promisesTitle": "The AG Standard",
+  "steps": [
+   {
+    "body": "Every drop lives here piece by piece — graphic tees, hoodies, sweatsuits, jackets and accessories — the full collection in one store instead of scattered across posts.",
+    "icon": "shopping-bag",
+    "title": "Shop The Drop"
+   },
+   {
+    "body": "Every product card carries its sizes and colours. Pick yours right on the piece — no DM needed to ask what is available.",
+    "icon": "swatch",
+    "title": "Pick Size & Colour"
+   },
+   {
+    "body": "Add to cart and check out in a couple of taps, right from your phone — exactly the flow he asked for: shop the drop, pick a size, check out.",
+    "icon": "phone",
+    "title": "Check Out From Your Phone"
+   },
+   {
+    "body": "Rochester, NY roots on every piece — the crest, the city, the crown. From the block to the world is printed on the clothes; the store carries it everywhere.",
+    "icon": "globe",
+    "title": "From The Block To The World"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The crown logo tee and the graphic pieces the drops are built on — heavyweight cotton, oversized fits, front-and-back prints. Pick your size and colour right on the card.",
+   "icon": "tag",
+   "image": "generated/appeal-galore-photo-tee.jpg",
+   "name": "Graphic Tees",
+   "price": null
+  },
+  {
+   "blurb": "Statement hoodies like the Rochester crest piece — the AG crown, the city skyline and 'From The Block To The World' across the back.",
+   "icon": "fire",
+   "image": "generated/appeal-galore-photo-hoodie.jpg",
+   "name": "Hoodies",
+   "price": null
+  },
+  {
+   "blurb": "Full matching sets — camo, racing club and the flared sweatpants — sold as complete fits, top and bottom together.",
+   "icon": "swatch",
+   "image": "generated/appeal-galore-photo-set.jpg",
+   "name": "Sweatsuits & Sets",
+   "price": null
+  },
+  {
+   "blurb": "Bombers and zip jackets in black with gold piping — the layer that finishes the fit. (Concept photo — his jacket pieces slot in here.)",
+   "icon": "shield-check",
+   "image": "generated/appeal-galore-service-jackets.jpg",
+   "name": "Jackets",
+   "price": null
+  },
+  {
+   "blurb": "Caps and beanies carrying the AG crown, plus the finishing pieces — the crown charm that completes the look. (Concept photo.)",
+   "icon": "gift",
+   "image": "generated/appeal-galore-service-accessories.jpg",
+   "name": "Accessories",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Shop The Store",
+  "featuredLabel": "Shop This Category →",
+  "text": "Graphic tees, hoodies, sweatsuits, jackets and accessories — the full Appeal Galore™ line in one shop, every piece with its sizes and colours on the card.",
+  "title": "Every Category. One Store."
+ },
+ "slug": "appeal-galore",
+ "social": {
+  "facebook": null,
+  "instagram": "https://www.instagram.com/appeal_galore"
+ },
+ "theme": {
+  "dark": "#0A0A0A",
+  "primary": "#A87E14"
+ },
+ "town": "Rochester, New York",
+ "trade": "Premium Streetwear / Clothing Brand",
+ "vibe": "street"
+}
