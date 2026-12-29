@@ -547,6 +547,10 @@
             "null",
             "boolean"
           ]
+        },
+        "stackOnPhones": {
+          "type": "boolean",
+          "description": "Storefront hero only. true = on phones the headline is sized to its longest word and each line wraps (big stacked type). Default false."
         }
       }
     },
@@ -1354,6 +1358,36 @@
         "lookTitle": { "type": ["string", "null"] },
         "instagram": { "type": ["string", "null"], "description": "Full https:// link to the business's real Instagram profile (shop-the-look strip)." },
         "instagramHandle": { "type": ["string", "null"] },
+        "currency": { "type": ["string", "null"], "description": "Three-letter code appended to every price, e.g. \"AUD\" → $185.00 AUD. null = plain $." },
+        "shippingRates": { "type": ["string", "null"], "enum": ["calculated", null], "description": "\"calculated\" = the cart shows \"Calculated at checkout\" and adds no shipping (no demo flat rate, no free-shipping bar). Use it when the business states rates are worked out at checkout." },
+        "pickup": { "type": ["string", "null"], "description": "In-store pickup line, e.g. \"In-store pickup at 12 Main St\". Adds a ship / pick-up choice to the demo checkout. Only when the business really offers pickup." },
+        "unpriced": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "description": "How products with price null read. They can be viewed but never added to the cart.",
+          "properties": {
+            "label": { "type": ["string", "null"], "description": "Short label in place of the price, e.g. \"Price in store\"." },
+            "note": { "type": ["string", "null"], "description": "One honest sentence in the product view explaining why no price shows." },
+            "cta": {
+              "type": ["object", "null"],
+              "additionalProperties": false,
+              "properties": {
+                "label": { "type": "string" },
+                "target": { "type": ["string", "null"], "description": "Section id (contact, shop, services…) or an https:// link. Default contact." }
+              }
+            }
+          }
+        },
+        "labels": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "description": "Wording overrides.",
+          "properties": {
+            "search": { "type": ["string", "null"], "description": "Search placeholder. Default \"Search the drop\"." },
+            "emptyCart": { "type": ["string", "null"], "description": "Empty-cart line. Default \"Add something from the drop to see it here.\"" },
+            "priceTag": { "type": ["string", "null"], "description": "Chip beside a price in the product view. Default \"Demo price\"; use \"Published price\" only for the business's own published prices." }
+          }
+        },
         "products": {
           "type": "array",
           "maxItems": 24,
@@ -1368,7 +1402,12 @@
               "badge": { "type": ["string", "null"] },
               "blurb": { "type": ["string", "null"] },
               "image": { "type": ["string", "null"], "description": "Product photo in generated/." },
-              "sizes": { "type": "array", "items": { "type": "string" }, "maxItems": 8 },
+              "sizes": { "type": "array", "items": { "type": "string" }, "maxItems": 8, "description": "[] = the piece has no sizes (no size picker). Leave the field out for the clothing default S–XXL." },
+              "priceText": { "type": ["string", "null"], "description": "Only with price null: a published price range shown as text, e.g. \"$380–$420\". Not addable to the cart." },
+              "priceNote": { "type": ["string", "null"], "description": "Chip beside the price in the product view, e.g. \"A-grade range\"." },
+              "priceFrom": { "type": "boolean", "description": "true = the price is a published starting price: shows \"From $12.00\"." },
+              "imageFit": { "type": ["string", "null"], "enum": ["contain", null], "description": "\"contain\" = a white-background studio shot: shown whole on a warm mat instead of cropped." },
+              "look": { "type": "boolean", "description": "true = include in the Shop The Look strip (3–6 picks; otherwise the first six real photos)." },
               "colors": {
                 "type": "array",
                 "maxItems": 6,

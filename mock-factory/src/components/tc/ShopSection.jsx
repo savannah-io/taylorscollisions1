@@ -9,6 +9,12 @@
  * writes to the shared client-side cart store (cart.js); the cart drawer + demo
  * checkout live in CartDrawer.jsx. Nothing is ever sent anywhere.
  *
+ * Optional, per mock (absent = the behaviour above, unchanged): shop.currency (suffix on every
+ * price), shop.unpriced (how a piece with no price reads — it is viewed, never added to the cart),
+ * shop.labels (wording), products[].sizes: [] (no size picker), priceText / priceNote / priceFrom,
+ * imageFit: "contain" (studio shots sit whole on a mat instead of being cropped), look (hand-picks
+ * the shop-the-look strip).
+ *
  * Colours come only from the tone variables (text-fg / text-hl / --p-*), so the section
  * reads right on the dark or light ground its vibe gives it.
  */
@@ -28,6 +34,7 @@ const CloseGlyph = (p) => <svg {...svg} strokeWidth="1.8" {...p}><path d="M6 6l1
 const PlusGlyph = (p) => <svg {...svg} strokeWidth="2.2" {...p}><path d="M12 5v14M5 12h14" /></svg>
 const InfoGlyph = (p) => <svg {...svg} strokeWidth="1.7" {...p}><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.6v.2" /></svg>
 const CrownGlyph = (p) => <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden {...p}><path d="M3 8.2 7.2 11 12 5.6 16.8 11 21 8.2 19.6 17H4.4L3 8.2Zm1.8 10.2h14.4V20H4.8v-1.6Z" /></svg>
+const ViewGlyph = (p) => <svg {...svg} strokeWidth="2" {...p}><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></svg>
 const IgGlyph = (p) => <svg {...svg} strokeWidth="1.8" {...p}><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="3.8" /><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none" /></svg>
 
 function ProductImage({ p, className = '', eager = false }) {
@@ -39,22 +46,32 @@ function ProductImage({ p, className = '', eager = false }) {
     )
   }
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={p.image.src} alt={p.name} width={p.image.width} height={p.image.height} loading={eager ? 'eager' : 'lazy'} decoding="async" className={className} />
+  return <img src={p.image.src} alt={p.name} width={p.image.width} height={p.image.height} loading={eager ? 'eager' : 'lazy'} decoding="async" className={p.imageFit ? `${className} shop-img--mat` : className} />
 }
 
 const Badge = ({ text }) => <span className={`shop-badge ${/best|top|hot/i.test(text) ? 'shop-badge--solid' : 'shop-badge--line'}`}>{text}</span>
-const Price = ({ value, className = '' }) => (value != null
-  ? <span className={`font-display shop-gold ${className}`}>{money(value)}</span>
-  : <span className={`label text-fg/55 !text-[10px] ${className}`}>See the live store</span>)
+const Cur = ({ sh }) => (sh.currency ? <span className="shop-price__cur">{sh.currency}</span> : null)
+/** A number → the price. No number → the published range (priceText) if the JSON carries one, else a quiet label. */
+function Price({ p, sh, className = '' }) {
+  if (p.price != null) return <span className={`font-display shop-gold ${className}`}>{p.priceFrom && <span className="shop-price__pre">From</span>}{money(p.price)}<Cur sh={sh} /></span>
+  if (p.priceText) return <span className={`font-display shop-gold ${className}`}>{p.priceText}<Cur sh={sh} /></span>
+  return sh.unpriced?.label
+    ? <span className={`shop-unpriced ${className}`}>{sh.unpriced.label}</span>
+    : <span className={`label text-fg/55 !text-[10px] ${className}`}>See the live store</span>
+}
 
 /** Quick add: a "+" on the image that opens a size tray (one-size pieces add straight away). */
-function QuickAdd({ p, open, setOpen }) {
+function QuickAdd({ p, sh, open, setOpen, onOpen }) {
   const add = (size) => { addToCart(p, size, p.colors[0]?.name || null, 1); setOpen(false); openCart() }
-  const one = p.sizes.length === 1
+  const one = p.sizes.length <= 1
+  // no price → nothing to add: the button opens the piece instead
+  if (p.price == null) {
+    return <button type="button" className="shop-plus shop-plus--view" aria-label={`View ${p.name}`} onClick={() => onOpen(p)}><ViewGlyph /></button>
+  }
   return (
     <>
       <button type="button" className="shop-plus" aria-label={one ? `Add ${p.name} to cart` : `Quick add ${p.name}: choose a size`} aria-expanded={one ? undefined : open}
-        onClick={() => (one ? add(p.sizes[0]) : setOpen(!open))}>
+        onClick={() => (one ? add(p.sizes[0] || null) : setOpen(!open))}>
         <PlusGlyph />
       </button>
       <div className={`shop-tray ${open ? 'is-open' : ''}`}>
@@ -68,16 +85,19 @@ function QuickAdd({ p, open, setOpen }) {
           {p.sizes.map((s) => (
             <button key={s} type="button" className="shop-size" onClick={() => add(s)} aria-label={`Add ${p.name}, size ${s}, to cart`}>{s}</button>
           ))}
+          {p.sizes.length === 0 && (
+            <button type="button" className="shop-size shop-size--wide" onClick={() => add(null)} aria-label={`Add ${p.name} to cart`}>Add to cart — {money(p.price, sh.currency)}</button>
+          )}
         </div>
       </div>
     </>
   )
 }
 
-function ProductCard({ p, onOpen }) {
+function ProductCard({ p, sh, onOpen }) {
   const [tray, setTray] = useState(false)
   return (
-    <article className="shop-card shop-card--hover group">
+    <article className={`shop-card shop-card--hover group${p.imageFit ? ' shop-card--mat' : ''}`}>
       <div className="shop-media">
         <button type="button" className="shop-media__open" onClick={() => onOpen(p)} aria-label={`View ${p.name}`}>
           <ProductImage p={p} className="shop-media__img aspect-[4/5]" />
@@ -87,7 +107,7 @@ function ProductCard({ p, onOpen }) {
           {p.badge && <Badge text={p.badge} />}
           {p.concept && <span className="shop-badge shop-badge--quiet">Concept photo</span>}
         </div>
-        <QuickAdd p={p} open={tray} setOpen={setTray} />
+        <QuickAdd p={p} sh={sh} open={tray} setOpen={setTray} onOpen={onOpen} />
       </div>
       <div className="flex flex-1 flex-col pt-3.5">
         <div className="flex items-center justify-between gap-3">
@@ -101,16 +121,16 @@ function ProductCard({ p, onOpen }) {
         <h3 className="mt-1.5 font-display text-[1.12rem] leading-[1.08] text-fg sm:text-[1.3rem]">
           <button type="button" className="shop-card__name shop-focus" onClick={() => onOpen(p)}>{p.name}</button>
         </h3>
-        <Price value={p.price} className="mt-2 text-[1.2rem] sm:text-[1.35rem]" />
+        <Price p={p} sh={sh} className="mt-2 text-[1.2rem] sm:text-[1.35rem]" />
       </div>
     </article>
   )
 }
 
-function FeaturedCard({ p, rank, onOpen }) {
+function FeaturedCard({ p, sh, rank, onOpen }) {
   const [tray, setTray] = useState(false)
   return (
-    <article className="shop-feat shop-grain group">
+    <article className={`shop-feat shop-grain group${p.imageFit ? ' shop-feat--mat' : ''}`}>
       <button type="button" className="shop-feat__open" onClick={() => onOpen(p)} aria-label={`View ${p.name}`}>
         <ProductImage p={p} className="shop-media__img" />
       </button>
@@ -123,9 +143,9 @@ function FeaturedCard({ p, rank, onOpen }) {
       <div className="shop-feat__cap">
         <span className="label block !text-[9.5px] text-white/65">{p.category}</span>
         <h4 className="mt-1.5 font-display text-[1.55rem] leading-[1.02] sm:text-[1.7rem]">{p.name}</h4>
-        <Price value={p.price} className="mt-2 block text-[1.35rem]" />
+        <Price p={p} sh={sh} className="mt-2 block text-[1.35rem]" />
       </div>
-      <QuickAdd p={p} open={tray} setOpen={setTray} />
+      <QuickAdd p={p} sh={sh} open={tray} setOpen={setTray} onOpen={onOpen} />
     </article>
   )
 }
@@ -147,7 +167,7 @@ function SizeTable({ guide }) {
   )
 }
 
-function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
+function ProductDetail({ p, sh, products, guide, tone, onClose, onSwitch }) {
   const [size, setSize] = useState(p.sizes[Math.min(1, p.sizes.length - 1)])
   const [color, setColor] = useState(p.colors[0]?.name || null)
   const [qty, setQty] = useState(1)
@@ -169,6 +189,16 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
   }, [products, p])
   const add = () => { addToCart(p, size, color, qty); onClose(); openCart() }
   const sized = p.sizes.length > 1
+  const buyable = p.price != null
+  const un = sh.unpriced
+  // unpriced pieces: the button closes the view, then travels to its section (the page is scroll-locked until then)
+  const go = (e) => {
+    const el = un?.cta?.href?.startsWith('#') ? document.getElementById(un.cta.href.slice(1)) : null
+    if (!el) { onClose(); return }
+    e.preventDefault()
+    onClose()
+    setTimeout(() => el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }), 420)
+  }
 
   return (
     <motion.div className="fixed inset-0 z-[70] flex items-end justify-center md:items-center md:p-8" role="dialog" aria-modal="true" aria-label={p.name} data-lenis-prevent
@@ -186,7 +216,7 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
         <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1.02fr)_minmax(0,1fr)]">
           <div className="shop-grain relative overflow-hidden md:sticky md:top-0 md:h-[90dvh] md:max-h-[52rem]">
             <ProductImage p={p} eager className="aspect-[4/5] h-full w-full object-cover md:aspect-auto" />
-            <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/25" aria-hidden />
+            <span className={p.imageFit ? 'shop-mat-tint' : 'pointer-events-none absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/25'} aria-hidden />
             <div className="pointer-events-none absolute left-3.5 top-3.5 flex flex-col items-start gap-1.5 md:left-4 md:top-4">
               {p.badge && <Badge text={p.badge} />}
               {p.concept && <span className="shop-badge shop-badge--quiet">Concept photo</span>}
@@ -197,23 +227,26 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
             <span className="label !text-[10px] text-hl">{p.category}</span>
             <h3 className="mt-2.5 font-display text-[2.3rem] leading-[0.95] text-fg md:text-[3.1rem]">{p.name}</h3>
             <div className="mt-3.5 flex items-center gap-3">
-              <Price value={p.price} className="text-[1.75rem] md:text-[2rem]" />
-              {p.price != null && <span className="shop-badge shop-badge--quiet !bg-fg/10 !text-fg/70">Demo price</span>}
+              <Price p={p} sh={sh} className="text-[1.75rem] md:text-[2rem]" />
+              {p.price != null && <span className="shop-badge shop-badge--quiet !bg-fg/10 !text-fg/70">{p.priceNote || sh.labels?.priceTag || 'Demo price'}</span>}
+              {p.price == null && p.priceText && p.priceNote && <span className="shop-badge shop-badge--quiet !bg-fg/10 !text-fg/70">{p.priceNote}</span>}
             </div>
             {p.blurb && <p className="mt-4 text-[0.98rem] leading-relaxed text-fg/70">{p.blurb}</p>}
             {p.concept && <p className="shop-note mt-3"><InfoGlyph />Concept photo — shown to preview the storefront.</p>}
 
             <span className="shop-rule mt-6" aria-hidden />
 
-            <div className="mt-6">
+            {p.sizes.length > 0 && <div className="mt-6">
               <div className="flex items-center justify-between gap-3">
-                <span className="shop-field !mb-0">Size <span className="text-fg">— {size}</span></span>
+                <span className="shop-field !mb-0">{buyable ? <>Size <span className="text-fg">— {size}</span></> : 'Sizes'}</span>
                 {sized && guide && (
                   <button type="button" className="shop-link !text-[0.78rem]" onClick={() => setShowGuide(!showGuide)} aria-expanded={showGuide}>{guide.title}</button>
                 )}
               </div>
               <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Choose a size">
-                {p.sizes.map((s) => <button key={s} type="button" className="shop-opt" onClick={() => setSize(s)} aria-pressed={size === s}>{s}</button>)}
+                {buyable
+                  ? p.sizes.map((s) => <button key={s} type="button" className="shop-opt" onClick={() => setSize(s)} aria-pressed={size === s}>{s}</button>)
+                  : p.sizes.map((s) => <span key={s} className="shop-opt shop-opt--static">{s}</span>)}
               </div>
               <AnimatePresence initial={false}>
                 {showGuide && guide && (
@@ -225,7 +258,7 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
                   </motion.div>
                 )}
               </AnimatePresence>
-            </div>
+            </div>}
 
             {p.colors.length > 0 && (
               <div className="mt-6">
@@ -240,6 +273,21 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
               </div>
             )}
 
+            {sh.shippingRates === 'calculated' && (
+              <p className="shop-note mt-6"><Icon name="truck" />{buyable ? 'Shipping is calculated at checkout' : 'Ships from the store'}{sh.pickup ? ` · ${sh.pickup}` : ''}</p>
+            )}
+
+            {!buyable ? (
+              <>
+                {un?.note && !p.priceText && <p className="shop-note shop-note--box mt-5"><InfoGlyph />{un.note}</p>}
+                <div className={`shop-surface tone-${tone} sticky bottom-0 z-10 -mx-5 mt-6 border-t border-fg/[0.12] px-5 pb-4 pt-4 md:static md:mx-0 md:border-0 md:p-0`}>
+                  <div className="flex items-stretch gap-2.5">
+                    {un?.cta && <a href={un.cta.href} onClick={go} className="btn-cta btn-cta-primary min-w-0 flex-1 !px-3">{un.cta.label}<Arrow /></a>}
+                    <button type="button" onClick={onClose} className={`btn-cta btn-cta-ghost min-w-0 !px-4 ${un?.cta ? '' : 'flex-1'}`}>Keep Browsing</button>
+                  </div>
+                </div>
+              </>
+            ) : (
             <div className={`shop-surface tone-${tone} sticky bottom-0 z-10 -mx-5 mt-7 border-t border-fg/[0.12] px-5 pb-4 pt-4 md:static md:mx-0 md:border-0 md:p-0`}>
               <div className="flex items-stretch gap-2.5">
                 <div className="shop-qty" role="group" aria-label="Quantity">
@@ -248,11 +296,12 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
                   <button type="button" onClick={() => setQty(Math.min(99, qty + 1))} aria-label="Increase quantity">+</button>
                 </div>
                 <button type="button" onClick={add} className="btn-cta btn-cta-primary min-w-0 flex-1 !px-3">
-                  <BagGlyph /> Add to Cart{p.price != null ? ` — ${money(p.price * qty)}` : ''}
+                  <BagGlyph /> Add to Cart{p.price != null ? ` — ${money(p.price * qty, sh.currency)}` : ''}
                 </button>
               </div>
               <p className="mt-3 text-center text-xs text-fg/55 md:text-left">Demo checkout — no payment is processed on this concept page.</p>
             </div>
+            )}
           </div>
         </div>
 
@@ -261,14 +310,14 @@ function ProductDetail({ p, products, guide, tone, onClose, onSwitch }) {
             <h4 className="font-display text-[1.5rem] text-fg md:text-[1.8rem]">You may also like</h4>
             <div className="mt-5 grid grid-cols-2 gap-x-3 gap-y-6 md:grid-cols-4 md:gap-4">
               {related.map((r) => (
-                <button key={r.id} type="button" onClick={() => onSwitch(r)} className="shop-card shop-focus group text-left" aria-label={`View ${r.name}`}>
+                <button key={r.id} type="button" onClick={() => onSwitch(r)} className={`shop-card shop-focus group text-left${r.imageFit ? ' shop-card--mat' : ''}`} aria-label={`View ${r.name}`}>
                   <span className="shop-media block">
                     <ProductImage p={r} className="shop-media__img aspect-[4/5]" />
                     <span className="shop-media__shade" aria-hidden />
                   </span>
                   <span className="label mt-3 block truncate !text-[9.5px] text-fg/50">{r.category}</span>
                   <span className="mt-1 block font-display text-[1.02rem] leading-tight text-fg">{r.name}</span>
-                  <Price value={r.price} className="mt-1 block text-[1.05rem]" />
+                  <Price p={r} sh={sh} className="mt-1 block text-[1.05rem]" />
                 </button>
               ))}
             </div>
@@ -365,6 +414,8 @@ export default function ShopSection({ m }) {
   // Shop the look links out to their Instagram, so it leads with their own photos, never concept shots.
   const looks = useMemo(() => {
     const own = products.filter((p) => p.image?.src && !p.concept)
+    const picked = own.filter((p) => p.look)
+    if (picked.length >= 3) return picked.slice(0, 6)
     return (own.length >= 3 ? own : products.filter((p) => p.image?.src)).slice(0, 6)
   }, [products])
   useEffect(() => onViewProduct((id) => { const p = products.find((x) => x.id === id); if (p) setActive(p) }), [products])
@@ -396,7 +447,7 @@ export default function ShopSection({ m }) {
           <div className="mt-14 sm:mt-20">
             <SubHead index={`${String(featured.length).padStart(2, '0')} pieces`} title={shop.featuredTitle} />
             <motion.div className="shop-feat-row mt-6 sm:mt-8" {...rise(0.05)}>
-              {featured.map((p, i) => <FeaturedCard key={p.id} p={p} rank={i + 1} onOpen={setActive} />)}
+              {featured.map((p, i) => <FeaturedCard key={p.id} p={p} sh={shop} rank={i + 1} onOpen={setActive} />)}
             </motion.div>
           </div>
         )}
@@ -415,7 +466,7 @@ export default function ShopSection({ m }) {
             <div className="shop-search">
               <SearchGlyph className="pointer-events-none absolute left-4 top-1/2 h-[18px] w-[18px] -translate-y-1/2 text-fg/45" />
               <label className="sr-only" htmlFor="shop-search">Search the shop</label>
-              <input id="shop-search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search the drop" className="shop-input" autoComplete="off" />
+              <input id="shop-search" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={shop.labels?.search || 'Search the drop'} className="shop-input" autoComplete="off" />
               {query && (
                 <button type="button" onClick={() => setQuery('')} aria-label="Clear search" className="absolute right-1.5 top-1/2 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full text-fg/60 transition-colors hover:text-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-[rgb(var(--hl))]">
                   <CloseGlyph className="h-4 w-4" />
@@ -432,7 +483,7 @@ export default function ShopSection({ m }) {
               <AnimatePresence mode="popLayout" initial={false}>
                 {visible.map((p) => (
                   <motion.div key={p.id} layout initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.96 }} transition={{ duration: 0.5, ease: EASE }}>
-                    <ProductCard p={p} onOpen={setActive} />
+                    <ProductCard p={p} sh={shop} onOpen={setActive} />
                   </motion.div>
                 ))}
               </AnimatePresence>
@@ -497,7 +548,7 @@ export default function ShopSection({ m }) {
       {/* outside .z-content on purpose: the overlay must stack above the fixed header */}
       <AnimatePresence>
         {active && (
-          <ProductDetail key={active.id} p={active} products={products} guide={shop.sizeGuide} tone={tone}
+          <ProductDetail key={active.id} p={active} sh={shop} products={products} guide={shop.sizeGuide} tone={tone}
             onClose={close} onSwitch={setActive} />
         )}
       </AnimatePresence>

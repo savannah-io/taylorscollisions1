@@ -7,6 +7,10 @@
  * presentation) → confirmation with an order number.
  * DEMO ONLY: placing an order clears the local cart and shows a confirmation —
  * no payment is processed and nothing is transmitted (the page CSP blocks posts).
+ *
+ * Optional, per mock: shop.currency (suffix on every amount), shop.shippingRates: "calculated"
+ * (no demo shipping maths or free-shipping bar — shipping reads "Calculated at checkout" and the
+ * total is the subtotal), shop.pickup (a ship / pick-up-in-store choice at checkout).
  */
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
@@ -31,25 +35,27 @@ function Thumb({ item, className }) {
     : <span className={`grid shrink-0 place-items-center rounded-theme-sm bg-primary-950 text-hl ${className}`}><BagGlyph className="h-6 w-6" /></span>
 }
 
-function Totals({ subtotal, shipping, total }) {
+function Totals({ subtotal, shipping, total, cur, calc, pickup }) {
   return (
     <dl className="space-y-2 text-[0.92rem]">
-      <div className="flex justify-between text-fg/70"><dt>Subtotal</dt><dd className="font-semibold tabular-nums text-fg">{money(subtotal)}</dd></div>
-      <div className="flex justify-between text-fg/70"><dt>Shipping <span className="text-fg/45">(demo)</span></dt><dd className="font-semibold tabular-nums text-fg">{shipping === 0 ? 'Free' : money(shipping)}</dd></div>
-      <div className="flex items-baseline justify-between border-t border-fg/[0.12] pt-3"><dt className="label !text-[11px] text-fg">Total</dt><dd className="font-display shop-gold text-[1.75rem] tabular-nums">{money(total)}</dd></div>
+      <div className="flex justify-between text-fg/70"><dt>Subtotal</dt><dd className="font-semibold tabular-nums text-fg">{money(subtotal, cur)}</dd></div>
+      {calc
+        ? <div className="flex justify-between gap-4 text-fg/70"><dt>{pickup ? 'Pickup' : 'Shipping'}</dt><dd className="text-right font-semibold text-fg">{pickup ? 'In store — no shipping' : 'Calculated at checkout'}</dd></div>
+        : <div className="flex justify-between text-fg/70"><dt>Shipping <span className="text-fg/45">(demo)</span></dt><dd className="font-semibold tabular-nums text-fg">{shipping === 0 ? 'Free' : money(shipping, cur)}</dd></div>}
+      <div className="flex items-baseline justify-between border-t border-fg/[0.12] pt-3"><dt className="label !text-[11px] text-fg">{calc && !pickup ? 'Total before shipping' : 'Total'}</dt><dd className="font-display shop-gold text-[1.75rem] tabular-nums">{money(total, cur)}</dd></div>
     </dl>
   )
 }
 
 /** Phones: a one-thumb "view cart" bar that appears once there is something in the cart. */
-function CartBar({ items, hidden }) {
+function CartBar({ items, hidden, cur }) {
   const n = count(items)
   const on = n > 0 && !hidden
   return (
     <button type="button" onClick={openCart} className={`shop-cartbar ${on ? 'is-on' : ''}`} tabIndex={on ? 0 : -1} aria-hidden={!on}
-      aria-label={`View cart, ${n} item${n === 1 ? '' : 's'}, ${money(cartSubtotal(items))}`}>
+      aria-label={`View cart, ${n} item${n === 1 ? '' : 's'}, ${money(cartSubtotal(items), cur)}`}>
       <span className="inline-flex items-center gap-2.5"><BagGlyph className="h-5 w-5" strokeWidth="1.9" />View cart · {n}</span>
-      <span className="inline-flex items-center gap-2 tabular-nums">{money(cartSubtotal(items))}<Arrow className="h-4 w-4" /></span>
+      <span className="inline-flex items-center gap-2 tabular-nums">{money(cartSubtotal(items), cur)}<Arrow className="h-4 w-4" /></span>
     </button>
   )
 }
@@ -62,10 +68,16 @@ export default function CartDrawer({ m }) {
   const [view, setView] = useState('cart')
   const [order, setOrder] = useState(null)
   const [form, setForm] = useState({ name: '', email: '', address: '', city: '', zip: '', card: '', expiry: '', cvc: '' })
+  const [method, setMethod] = useState('ship')
   const reduce = useReducedMotion()
   const closeRef = useRef(null)
+  const cur = shop?.currency
+  const calc = shop?.shippingRates === 'calculated'
+  const pickup = Boolean(shop?.pickup) && method === 'pickup'
+  // postcode countries read "Suburb / Town" + "Postcode"; everything else keeps City + ZIP
+  const post = ['AUD', 'NZD', 'GBP'].includes(cur)
   const subtotal = cartSubtotal(items)
-  const shipping = shippingFor(subtotal)
+  const shipping = calc ? 0 : shippingFor(subtotal)
   const total = subtotal + shipping
   const toFree = Math.max(0, FREE_SHIP_OVER - subtotal)
   // demo order numbers carry the business's initials ("Appeal Galore" → AG-123456)
@@ -96,12 +108,12 @@ export default function CartDrawer({ m }) {
     if (k === 'cvc') v = v.replace(/\D/g, '').slice(0, 4)
     setForm((f) => ({ ...f, [k]: v }))
   }
-  const formOk = form.name.trim() && /.+@.+\..+/.test(form.email) && form.address.trim() && form.city.trim() && form.zip.trim() &&
+  const formOk = form.name.trim() && /.+@.+\..+/.test(form.email) && (pickup || (form.address.trim() && form.city.trim() && form.zip.trim())) &&
     form.card.replace(/\s/g, '').length >= 12 && form.expiry.length === 5 && form.cvc.length >= 3
   const placeOrder = (e) => {
     e.preventDefault()
     if (!formOk) return
-    setOrder({ no: `${orderPrefix}-${String(Date.now()).slice(-6)}`, total, count: count(items), email: form.email })
+    setOrder({ no: `${orderPrefix}-${String(Date.now()).slice(-6)}`, total, count: count(items), email: form.email, pickup })
     clearCart()
     setView('done')
   }
@@ -116,7 +128,7 @@ export default function CartDrawer({ m }) {
 
   return (
     <>
-      <CartBar items={items} hidden={open} />
+      <CartBar items={items} hidden={open} cur={cur} />
       <AnimatePresence>
         {open && (
           <div className="fixed inset-0 z-[80]" role="dialog" aria-modal="true" aria-label="Shopping cart" data-lenis-prevent>
@@ -154,7 +166,7 @@ export default function CartDrawer({ m }) {
 
               {view === 'cart' && (
                 <>
-                  {items.length > 0 && (
+                  {items.length > 0 && !calc && (
                     <div className="px-5 pt-4 sm:px-7" role="status">
                       <p className="mb-2.5 text-[0.82rem] text-fg/75">
                         {toFree > 0
@@ -170,7 +182,7 @@ export default function CartDrawer({ m }) {
                         <div>
                           <span className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-fg/15 text-hl"><BagGlyph className="h-9 w-9" /></span>
                           <p className="mt-6 font-display text-[1.7rem] text-fg">Your cart is empty</p>
-                          <p className="mx-auto mt-2 max-w-[16rem] text-sm text-fg/60">Add something from the drop to see it here.</p>
+                          <p className="mx-auto mt-2 max-w-[16rem] text-sm text-fg/60">{shop.labels?.emptyCart || 'Add something from the drop to see it here.'}</p>
                           <button type="button" onClick={closeCart} className="btn-cta btn-cta-primary mt-7">Keep Shopping<Arrow /></button>
                         </div>
                       </div>
@@ -184,10 +196,10 @@ export default function CartDrawer({ m }) {
                               <div className="flex min-w-0 flex-1 flex-col">
                                 <div className="flex items-start justify-between gap-3">
                                   <p className="font-display text-[1.12rem] leading-tight text-fg">{i.name}</p>
-                                  <span className="shrink-0 text-[0.95rem] font-bold tabular-nums text-fg">{money(i.price * i.qty)}</span>
+                                  <span className="shrink-0 text-[0.95rem] font-bold tabular-nums text-fg">{money(i.price * i.qty, cur)}</span>
                                 </div>
                                 <p className="label mt-1.5 !text-[9.5px] text-fg/55">
-                                  {[i.size && `Size ${i.size}`, i.color].filter(Boolean).join(' · ') || 'One size'}
+                                  {[i.size && `Size ${i.size}`, i.color].filter(Boolean).join(' · ') || i.category || 'One size'}
                                 </p>
                                 <div className="mt-auto flex items-center justify-between pt-3">
                                   <div className="shop-qty shop-qty--sm" role="group" aria-label={`Quantity of ${i.name}`}>
@@ -206,9 +218,9 @@ export default function CartDrawer({ m }) {
                   </div>
                   {items.length > 0 && (
                     <div className="border-t border-fg/[0.12] px-5 pb-5 pt-4 sm:px-7">
-                      <Totals subtotal={subtotal} shipping={shipping} total={total} />
+                      <Totals subtotal={subtotal} shipping={shipping} total={total} cur={cur} calc={calc} />
                       <button type="button" onClick={() => setView('checkout')} className="btn-cta btn-cta-primary mt-4 w-full" style={{ '--btn-h': '3.5rem' }}>
-                        <LockGlyph /> Checkout — {money(total)}<Arrow />
+                        <LockGlyph /> Checkout — {money(total, cur)}<Arrow />
                       </button>
                       <p className="shop-note mt-3 justify-center !text-[0.76rem]"><InfoGlyph />Demo checkout — no payment is processed on this concept page.</p>
                       <button type="button" onClick={closeCart} className="shop-link mx-auto mt-2 !flex">Continue shopping</button>
@@ -232,13 +244,13 @@ export default function CartDrawer({ m }) {
                             </span>
                             <span className="min-w-0 flex-1">
                               <span className="block truncate text-[0.9rem] font-semibold text-fg">{i.name}</span>
-                              <span className="block text-xs text-fg/55">{[i.size && `Size ${i.size}`, i.color].filter(Boolean).join(' · ') || 'One size'}</span>
+                              <span className="block text-xs text-fg/55">{[i.size && `Size ${i.size}`, i.color].filter(Boolean).join(' · ') || i.category || 'One size'}</span>
                             </span>
-                            <span className="text-[0.9rem] font-semibold tabular-nums text-fg">{money(i.price * i.qty)}</span>
+                            <span className="text-[0.9rem] font-semibold tabular-nums text-fg">{money(i.price * i.qty, cur)}</span>
                           </li>
                         ))}
                       </ul>
-                      <div className="mt-4 border-t border-fg/[0.12] pt-4"><Totals subtotal={subtotal} shipping={shipping} total={total} /></div>
+                      <div className="mt-4 border-t border-fg/[0.12] pt-4"><Totals subtotal={subtotal} shipping={shipping} total={total} cur={cur} calc={calc} pickup={pickup} /></div>
                     </fieldset>
                     <fieldset>
                       <legend className="label !text-[11px] text-hl">01 — Contact</legend>
@@ -248,12 +260,23 @@ export default function CartDrawer({ m }) {
                       </div>
                     </fieldset>
                     <fieldset>
-                      <legend className="label !text-[11px] text-hl">02 — Shipping address</legend>
+                      <legend className="label !text-[11px] text-hl">{shop.pickup ? '02 — Delivery' : '02 — Shipping address'}</legend>
+                      {shop.pickup && (
+                        <div className="mt-3 grid grid-cols-2 gap-2" role="group" aria-label="Delivery method">
+                          <button type="button" className="shop-opt shop-opt--method" onClick={() => setMethod('ship')} aria-pressed={!pickup}><Icon name="truck" />Ship it</button>
+                          <button type="button" className="shop-opt shop-opt--method" onClick={() => setMethod('pickup')} aria-pressed={pickup}><Icon name="home" />Pick up in store</button>
+                        </div>
+                      )}
+                      {pickup ? (
+                        <p className="shop-note shop-note--box mt-3"><InfoGlyph />{shop.pickup}. No shipping address needed.</p>
+                      ) : (
                       <div className="mt-3 grid grid-cols-2 gap-3">
                         {Field({ id: 'co-address', label: 'Street address', k: 'address', placeholder: 'Street and number', autoComplete: 'street-address' })}
-                        {Field({ id: 'co-city', label: 'City', k: 'city', half: true, placeholder: 'City', autoComplete: 'address-level2' })}
-                        {Field({ id: 'co-zip', label: 'ZIP', k: 'zip', half: true, placeholder: 'ZIP', autoComplete: 'postal-code' })}
+                        {Field({ id: 'co-city', label: post ? 'Suburb / Town' : 'City', k: 'city', half: true, placeholder: post ? 'Suburb or town' : 'City', autoComplete: 'address-level2' })}
+                        {Field({ id: 'co-zip', label: post ? 'Postcode' : 'ZIP', k: 'zip', half: true, placeholder: post ? 'Postcode' : 'ZIP', autoComplete: 'postal-code' })}
                       </div>
+                      )}
+                      {calc && !pickup && <p className="shop-note mt-3"><Icon name="truck" />Shipping rates are calculated at checkout on the live store — no shipping is added to this demo order.</p>}
                     </fieldset>
                     <fieldset>
                       <legend className="label !text-[11px] text-hl">03 — Payment <span className="text-fg/55">(presentation only)</span></legend>
@@ -270,7 +293,7 @@ export default function CartDrawer({ m }) {
                   </div>
                   <div className="border-t border-fg/[0.12] px-5 pb-5 pt-4 sm:px-7">
                     <button type="submit" disabled={!formOk} className="btn-cta btn-cta-primary w-full disabled:cursor-not-allowed disabled:opacity-45" style={{ '--btn-h': '3.5rem' }}>
-                      <LockGlyph /> Place Demo Order — {money(total)}
+                      <LockGlyph /> Place Demo Order — {money(total, cur)}
                     </button>
                     <p className="mt-2.5 text-center text-xs text-fg/50">{formOk ? 'Nothing is charged — this is a concept page.' : 'Fill in every field to place the demo order.'}</p>
                   </div>
@@ -285,11 +308,11 @@ export default function CartDrawer({ m }) {
                   <p className="label mt-9 !text-[10px] text-hl">Demo order {order.no}</p>
                   <h3 className="mt-3 font-display text-[2.3rem] leading-[0.95] text-fg">This is a mock concept</h3>
                   <p className="mt-4 max-w-xs text-[0.95rem] leading-relaxed text-fg/70">
-                    Nothing was charged or sent. On {m.businessName}&apos;s real store, order <span className="font-bold text-fg">{order.no}</span> — {order.count} item{order.count === 1 ? '' : 's'}, {money(order.total)} — would be confirmed to {order.email}.
+                    Nothing was charged or sent. On {m.businessName}&apos;s real store, order <span className="font-bold text-fg">{order.no}</span> — {order.count} item{order.count === 1 ? '' : 's'}, {money(order.total, cur)}{calc ? (order.pickup ? ', for pickup in store' : ' before shipping') : ''} — would be confirmed to {order.email}.
                   </p>
                   <dl className="mt-7 grid w-full max-w-xs grid-cols-2 border-y border-fg/[0.12] text-left">
                     <div className="py-4 pr-4"><dt className="label !text-[9.5px] text-fg/50">Items</dt><dd className="mt-1.5 font-display text-[1.4rem] text-fg">{order.count}</dd></div>
-                    <div className="border-l border-fg/[0.12] py-4 pl-4"><dt className="label !text-[9.5px] text-fg/50">Demo total</dt><dd className="shop-gold mt-1.5 font-display text-[1.4rem]">{money(order.total)}</dd></div>
+                    <div className="border-l border-fg/[0.12] py-4 pl-4"><dt className="label !text-[9.5px] text-fg/50">Demo total</dt><dd className="shop-gold mt-1.5 font-display text-[1.4rem]">{money(order.total, cur)}</dd></div>
                   </dl>
                   <button type="button" onClick={closeCart} className="btn-cta btn-cta-primary mt-8">Keep Shopping<Arrow /></button>
                 </div>

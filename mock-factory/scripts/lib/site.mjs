@@ -25,14 +25,14 @@ const VIDEO_EXT = new Set(['.mp4', '.webm'])
 
 // Known keys per block → typo detection ("did you mean …?").
 const BLOCK_KEYS = {
-  hero: ['eyebrow', 'headline', 'tagline', 'subheadline', 'primaryCta', 'secondaryCta', 'stats', 'scrollCue', 'background'],
+  hero: ['eyebrow', 'headline', 'tagline', 'subheadline', 'primaryCta', 'secondaryCta', 'stats', 'scrollCue', 'background', 'stackOnPhones'],
   'hero.background': ['desktop', 'mobile', 'video', 'videoMobile'],
   ctaBand: ['kicker', 'title', 'callLabel', 'bookLabel'],
   process: ['eyebrow', 'title', 'text', 'steps', 'numbersTitle', 'numbers', 'promisesTitle', 'promises'],
   booking: ['eyebrow', 'title', 'text', 'cardTitle', 'cardSubtitle', 'closedDays', 'closedNote', 'slots', 'extraField', 'notesField', 'submitLabel', 'footnote'],
   guarantee: ['eyebrow', 'badges', 'certifications'],
   servicesSection: ['eyebrow', 'title', 'text', 'featuredLabel', 'button'],
-  shop: ['eyebrow', 'title', 'text', 'note', 'featuredTitle', 'lookTitle', 'instagram', 'instagramHandle', 'products', 'sizeGuide', 'shipping', 'newsletter'],
+  shop: ['eyebrow', 'title', 'text', 'note', 'featuredTitle', 'lookTitle', 'instagram', 'instagramHandle', 'products', 'sizeGuide', 'shipping', 'newsletter', 'currency', 'shippingRates', 'pickup', 'unpriced', 'labels'],
   gallery: ['eyebrow', 'title', 'text', 'images'],
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
@@ -241,6 +241,8 @@ export function buildSite(j, core, ctx) {
     secondaryCta: cta(h.secondaryCta, phone ? 'Call Now' : 'Contact Us', phone ? 'call' : 'contact', phone),
     stats,
     scrollCue: h.scrollCue === false ? null : txt(h.scrollCue) || 'See More',
+    // storefront hero only: size the phone headline to its longest word and let the lines wrap (key exists only when set)
+    ...(h.stackOnPhones === true ? { stackOnPhones: true } : {}),
   }
 
   // ---- CTA band (bright band under the hero) -------------------------------------
@@ -344,10 +346,17 @@ export function buildSite(j, core, ctx) {
         price,
         badge: txt(p.badge),
         blurb: txt(p.blurb),
-        sizes: sizes.length ? sizes : ['S', 'M', 'L', 'XL', 'XXL'],
+        // "sizes": [] says the piece has no sizes (a hide, a bag); a missing list gets the clothing default
+        sizes: sizes.length ? sizes : Array.isArray(p.sizes) && p.sizes.length === 0 ? [] : ['S', 'M', 'L', 'XL', 'XXL'],
         colors,
         featured: Boolean(p.featured),
         concept: Boolean(p.concept),
+        // optional extras: the keys exist only when the JSON sets them, so other storefronts' data is untouched
+        ...(price == null && txt(p.priceText) ? { priceText: txt(p.priceText) } : {}),
+        ...(txt(p.priceNote) ? { priceNote: txt(p.priceNote) } : {}),
+        ...(price != null && p.priceFrom === true ? { priceFrom: true } : {}),
+        ...(p.imageFit === 'contain' ? { imageFit: 'contain' } : {}),
+        ...(p.look === true ? { look: true } : {}),
       })
     })
     const sg = isObj(sh.sizeGuide) ? sh.sizeGuide : null
@@ -360,7 +369,19 @@ export function buildSite(j, core, ctx) {
     const shipping = Array.isArray(sh.shipping) ? sh.shipping.filter(isObj).map((b, i) => ({ title: txt(b.title), body: txt(b.body), icon: iconName(b.icon, 'check-badge', `shop.shipping[${i + 1}].icon`, warn) })).filter((b) => b.title && b.body).slice(0, 4) : []
     const nl = isObj(sh.newsletter) ? sh.newsletter : null
     const newsletter = nl && txt(nl.title) ? { title: txt(nl.title), text: txt(nl.text), buttonLabel: lbl(nl.buttonLabel) || 'Sign Up', successMessage: txt(nl.successMessage) || 'You are on the list.' } : null
+    const un = isObj(sh.unpriced) ? sh.unpriced : null
+    const unCta = un && isObj(un.cta) && txt(un.cta.label) ? { label: lbl(un.cta.label), href: resolveTarget(un.cta.target || 'contact', core.phone) } : null
+    const lb = isObj(sh.labels) ? sh.labels : null
+    const labels = lb ? Object.fromEntries(['search', 'emptyCart', 'priceTag'].map((k) => [k, txt(lb[k])]).filter(([, v]) => v)) : {}
     if (products.length) shop = {
+      // optional storefront settings (keys exist only when set): a currency suffix, "rates calculated at
+      // checkout" instead of the demo shipping maths, an in-store pickup option, how pieces without a
+      // price read, and wording overrides
+      ...(/^[A-Z]{3}$/.test(txt(sh.currency) || '') ? { currency: txt(sh.currency) } : {}),
+      ...(sh.shippingRates === 'calculated' ? { shippingRates: 'calculated' } : {}),
+      ...(txt(sh.pickup) ? { pickup: txt(sh.pickup) } : {}),
+      ...(un ? { unpriced: { label: txt(un.label), note: txt(un.note), cta: unCta } } : {}),
+      ...(Object.keys(labels).length ? { labels } : {}),
       eyebrow: txt(sh.eyebrow) || 'Shop',
       title: lines2(sh.title, ['Shop The', 'Drop.']),
       text: txt(sh.text),

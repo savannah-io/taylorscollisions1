@@ -24,9 +24,11 @@ export default function ShopHero({ m }) {
   // No starred words in the JSON → the last line takes the gold treatment.
   const starred = lines.some((l) => /\*[^*]+\*/.test(l))
   const shown = starred ? lines : lines.map((l, i) => (i === lines.length - 1 && lines.length > 1 ? `*${l}*` : l))
+  // hero.stackOnPhones: phones size the headline to its longest word and let each line wrap (big, stacked type)
+  const longestM = h.stackOnPhones ? Math.max(...lines.flatMap((l) => l.replace(/\*/g, '').split(/\s+/)).map((w) => w.length)) : longest
   const sizes = {
     '--hl-d': `min(${Math.min(12.5, 58 / (longest * wf)).toFixed(2)}vw, ${Math.floor(Math.min(200, 900 / (longest * wf)))}px)`,
-    '--hl-m': `min(${Math.min(21, 87 / (longest * wf)).toFixed(2)}vw, 7rem)`,
+    '--hl-m': `min(${Math.min(21, 87 / (longestM * wf)).toFixed(2)}vw, 7rem)`,
   }
   const bg = h.background || {}
   const phase = useIntroPhase()

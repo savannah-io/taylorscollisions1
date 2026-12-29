@@ -42,7 +42,7 @@ Logos are cleaned in `scripts/lib/logo.mjs` (background keyed out, luma measured
 mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs` (assets) →
 `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json overrides).
 
-## Storefront: the `shop` block (only `appeal-galore` has one today)
+## Storefront: the `shop` block (`appeal-galore`, `yonder-country`)
 A mock with a `shop` block is a storefront. Everything storefront-specific is gated on
 `site.shop` and styled with the `.shop-*` classes at the end of `globals.css` (unlayered, so they
 outrank Tailwind utilities on the same element: never set `display` there and expect `hidden` to win):
@@ -60,6 +60,18 @@ outrank Tailwind utilities on the same element: never set `display` there and ex
 - Still a demo: no form `action`, no `fetch`; `shop.note` (demo prices) shows in the shop header and
   at checkout, "Concept photo" chips follow `products[].concept`, and Shop The Look links only
   non-concept photos to Instagram. Never loosen any of that.
+- Optional per-mock switches, all off by default, and their keys reach the page data only when the
+  JSON sets them (so a storefront that doesn't use them renders exactly as before): `shop.currency`
+  (suffix on every price), `shop.shippingRates: "calculated"` (no demo shipping maths or
+  free-shipping bar; the cart says "Calculated at checkout"), `shop.pickup` (ship / pick-up choice
+  at checkout), `shop.unpriced` (label, note and button for pieces with `price: null`),
+  `shop.labels`, `hero.stackOnPhones`, and per product `sizes: []` (no size picker), `priceText`,
+  `priceNote`, `priceFrom`, `imageFit: "contain"` (studio shots on a mat) and `look`. Field notes
+  are in `schema/site-schema.json`.
+- A product with `price: null` is never addable: its card button opens the product view, which shows
+  `shop.unpriced` instead of the add bar. Never let a null price reach the cart as $0.
+- Never promise free shipping or a price the business has not published: use `shippingRates` and
+  leave `price` null.
 
 ## Starter, presets, placeholders
 `mocks/starter.json` is the template every mock is copied from (placeholders, live at /starter/).

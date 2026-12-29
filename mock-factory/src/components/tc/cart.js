@@ -50,7 +50,8 @@ export function useCartCount(s) {
 }
 
 export const cartSubtotal = (list) => list.reduce((n, i) => n + (i.price || 0) * (i.qty || 0), 0)
-export const money = (n) => `$${(Math.round((n || 0) * 100) / 100).toFixed(2)}`
+/** `cur` (shop.currency, e.g. "AUD") is appended when the mock sets one: $185.00 AUD. */
+export const money = (n, cur) => `$${(Math.round((n || 0) * 100) / 100).toFixed(2)}${cur ? ` ${cur}` : ''}`
 
 export function addToCart(product, size, color, qty = 1) {
   const k = `${product.id}|${size || ''}|${color || ''}`
@@ -59,6 +60,7 @@ export function addToCart(product, size, color, qty = 1) {
   else items = [...items, {
     key: k, id: product.id, name: product.name, price: product.price || 0,
     size: size || null, color: color || null, qty,
+    ...(size ? {} : { category: product.category }),
     image: product.image?.src || null,
   }]
   persist()
