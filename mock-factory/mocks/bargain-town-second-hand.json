@@ -1,0 +1,359 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-29T13:49+00:00",
+    "stage": "Research packet saved (hidden_files/mock-assets/bargain-town-second-hand/research-packet.md) — verified facts only, per Ju's brief for Master Tracker row 702"
+   },
+   {
+    "at": "2026-12-29T13:51+00:00",
+    "stage": "Assets: hyper-realistic hero (desktop + mobile compositions) + 9 generated stills via media tools; PIL colour/contrast finish (Canva gap — see fieldGaps); created logo hand-matted locally per Logan Round 2 recipe + QA composites"
+   },
+   {
+    "at": "2026-12-29T13:55+00:00",
+    "stage": "JSON written (rich Eclipse/Charlie's schema)"
+   }
+  ],
+  "builtFrom": [
+   "Ju's brief for Master Tracker row 702: Loretta Hepburn's Facebook post Dec 28, 2026 asking for a web designer/host local to Moses Lake; existing site bargaintownsecondhand.com changing in January",
+   "Business's own site bargaintownsecondhand.com tagline/description: 'We offer great prices on used furniture, household items, bedding, and more. Our stock changes often so check us often for great deals!' / 'Second Hand Store And Recycling'",
+   "ScrapMonster business description: family owned, operating in the Moses Lake area for 30 years",
+   "Directory listing: 3839 E Broadway Ave, Moses Lake, WA; phone (509) 766-1289; hours Tue–Sat 9:00 AM–5:00 PM; rating 4.6 from 26 reviews; categories thrift & consignment / furniture / vintage",
+   "FMCSA record: phone corroborated; address variant 3851 E Broadway Ave, Moses Lake, WA 98837 (discrepancy in fieldGaps)",
+   "Grant County Recycling Directory: Bargain Town accepts list (aluminum cans buy-back, automotive batteries buy-back, tin cans, ferrous metal buy-back — does not buy back tin, non-ferrous metal buy-back, reusable latex paint, appliances with fee for refrigerant appliances, reusable building materials, corrugated cardboard only)"
+  ],
+  "colors": {
+   "dark": "#1E1710",
+   "primary": "#9A3B1E",
+   "sampledFrom": "No published brand colours or logo found anywhere for this business — palette is a DELIBERATE thrift/vintage choice, not sampled: rust red primary (hand-painted signage), warm near-black brown dark, cream grounds. Recorded honestly per pipeline rules."
+  },
+  "fieldGaps": [
+   "Address discrepancy: directory listing shows 3839 E Broadway Ave, Moses Lake, WA; FMCSA shows 3851 E Broadway Ave, Moses Lake, WA 98837. Mock uses 3839 E Broadway Ave, Moses Lake, WA 98837 (storefront listing address) for the address line and map query. What fills it: the business confirming its storefront street number.",
+   "Hours: directory listing gives Tue–Sat 9:00 AM–5:00 PM only. Sunday and Monday are NOT listed — their status (closed or open) is not stated anywhere found, so the mock lists only the five verified days and the booking card notes Sun/Mon are unlisted. What fills it: the business's published Sun/Mon hours.",
+   "No email published anywhere found — email is null; phone + address + demo form carry the contact block.",
+   "No social handles (Facebook/Instagram) found for the business — social is empty; the only Facebook link is the lead's own proof post, which is not the business's page and is not presented as one.",
+   "No prices published anywhere found — every service price is null; no price renders on the mock.",
+   "No logo exists anywhere after a genuine search (site, directories, recycling listings) — logo CREATED to fit per the Dec 1, 2026 three-step order, step 3: 'BARGAIN TOWN' in rust-red vintage condensed signage lettering with cream outline and an antique-gold price-tag motif, matched to the deliberate rust/cream thrift palette and the Oswald display face. Hand-matted locally per the Logan Round 2 recipe (smoothstep alpha on max-channel, soft floor, un-premultiply, alpha zeroed below max-channel 0.34); QA composites passed on white, navy, mid-tone and cream plus a 3x junction zoom — no box, halo or fringe. Recorded as created-because-none-exists.",
+   "Reviews: rating 4.6 and 26 reviews are the directory listing's numbers only (reviewsSource set); no review text was found or invented — reviews array is empty.",
+   "Canva finish step could not run (Canva connector cannot upload local files — standing gap, same as prior mocks); generated images were finished locally with a PIL colour/contrast grade and crop instead.",
+   "Motion: no video/GIF element — the factory template renders still heroes for this trade layout; gap recorded per pipeline instead of faking motion."
+  ],
+  "fonts": {
+   "checks": "(a) CORRECT — no real branding exists to match, so the pairing was chosen deliberately for the trade (vintage signage caps) and matches the created logo's condensed lettering; recorded as a deliberate choice, not a match. (b) READABLE — Oswald caps headings + Lato body are clean, highly legible faces; no script/display face in page text. Distinct from Charlie's Funky Junk (Barlow Condensed/Archivo/Yellowtail) and Yonder Country (DM Serif Display/Barlow/Fraunces).",
+   "chosen": "Display 'Oswald' (bold condensed signage caps — the closest library match to hand-painted thrift-store signage lettering, and the lettering style of the created logo), body 'Lato' (clean, highly legible humanist sans), accent 'Fraunces' (warm serif italic for the highlighted headline word only)",
+   "identified": "No published branding found — no logo, no signage lettering, no social graphics to identify fonts from. Their site carries no distinctive brand type that could be verified."
+  }
+ },
+ "about": "Bargain Town Second Hand & Recycling is a family-owned second hand store on East Broadway in Moses Lake, serving the area for 30 years. In the store's own words: 'We offer great prices on used furniture, household items, bedding, and more. Our stock changes often so check us often for great deals!' Alongside the thrift floor — furniture, household goods, bedding, spare parts, tools and antique frames — Bargain Town runs a recycling side listed in the Grant County Recycling Directory, buying back aluminum cans, automotive batteries and scrap metal, and taking appliances, reusable building materials and corrugated cardboard.",
+ "address": "3839 E Broadway Ave, Moses Lake, WA 98837",
+ "announcement": {
+  "hours": "Tue–Sat 9 AM – 5 PM · 3839 E Broadway Ave, Moses Lake · (509) 766-1289",
+  "mobilePill": "E Broadway Ave, Moses Lake",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "3839 E Broadway Ave · Moses Lake, WA",
+  "cardTitle": "Looking for Something?",
+  "closedDays": [],
+  "closedNote": "Open Tuesday–Saturday, 9:00 AM–5:00 PM per the store's listing. Sunday and Monday hours aren't listed — call (509) 766-1289 to check.",
+  "extraField": {
+   "label": "What are you hunting for?",
+   "placeholder": "A dresser, a tool, a certain frame…"
+  },
+  "eyebrow": "Ask The Store",
+  "footnote": "Prefer to talk it through? Call (509) 766-1289.",
+  "notesField": {
+   "label": "Anything else?",
+   "placeholder": "Sizes, colours, the one that got away…"
+  },
+  "slots": null,
+  "submitLabel": "Ask the Store",
+  "text": "The stock turns over often, so if there is a piece you are hunting — a dresser, a tool, a frame — tell the store here and they can keep an eye out as new finds roll in."
+ },
+ "businessName": "Bargain Town Second Hand",
+ "ctaBand": {
+  "bookLabel": "Ask About a Piece ↓",
+  "callLabel": null,
+  "kicker": "Thrift · Furniture · Vintage · Recycling — Moses Lake, WA",
+  "title": [
+   "Stock Changes Often.",
+   "*Check Back Often.*"
+  ]
+ },
+ "ctaText": "Ask About a Piece",
+ "effects": {
+  "actionBar": false,
+  "aurora": false,
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Fraunces",
+  "body": "Lato",
+  "display": "Oswald"
+ },
+ "footer": {
+  "about": "Family-owned second hand store & recycling on East Broadway in Moses Lake — used furniture, household items, bedding and more, Tuesday through Saturday.",
+  "button": {
+   "label": "Ask About a Piece",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Second Hand Store & Recycling · Moses Lake, WA",
+  "title": "Come find your bargain."
+ },
+ "gallery": {
+  "eyebrow": "Inside the Store",
+  "images": [
+   {
+    "alt": "A second hand store aisle of wooden shelves, vintage finds and a rocking chair in warm light — concept image",
+    "src": "generated/bargain-town-second-hand-gen-8.jpg"
+   },
+   {
+    "alt": "Folded vintage quilts and bedding stacked on a worn wooden table — concept image",
+    "src": "generated/bargain-town-second-hand-gen-1.jpg"
+   },
+   {
+    "alt": "A worn leather sofa with a plaid blanket and a ceramic lamp on a side table — concept image",
+    "src": "generated/bargain-town-second-hand-gen-9.jpg"
+   },
+   {
+    "alt": "Rows of used wooden furniture inside a second hand store — concept image",
+    "src": "generated/bargain-town-second-hand-gen-2.jpg"
+   },
+   {
+    "alt": "Antique gilt frames, a brass lamp and ceramic vases in a vintage corner — concept image",
+    "src": "generated/bargain-town-second-hand-gen-3.jpg"
+   },
+   {
+    "alt": "Shelves of household goods — dishes, glassware and enamel pots — concept image",
+    "src": "generated/bargain-town-second-hand-gen-6.jpg"
+   }
+  ],
+  "text": "Concept images of the world Bargain Town trades in — used furniture, quilts and bedding, household goods, vintage frames, tools and the recycling counter. The store's own words say it best: check often for great deals.",
+  "title": "The Stock Changes Often."
+ },
+ "guarantee": null,
+ "headline": "Bargain Town Second Hand — Thrift, Furniture & Recycling in Moses Lake",
+ "hero": {
+  "background": {
+   "desktop": "generated/bargain-town-second-hand-hero.jpg",
+   "mobile": "generated/bargain-town-second-hand-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Moses Lake, WA · Second Hand Store & Recycling",
+  "headline": [
+   "Great Prices on",
+   "*Second Hand Finds.*"
+  ],
+  "primaryCta": {
+   "label": "Ask About a Piece",
+   "target": "schedule"
+  },
+  "scrollCue": "See What's In Store",
+  "secondaryCta": {
+   "label": "See What's In Store",
+   "target": "gallery"
+  },
+  "stackOnPhones": true,
+  "stats": [
+   {
+    "label": "Family owned in the Moses Lake area",
+    "value": "30 yrs"
+   },
+   {
+    "label": "Directory rating · 26 reviews on their listing",
+    "value": "4.6★"
+   },
+   {
+    "label": "Days a week open — Tuesday to Saturday",
+    "value": "5"
+   }
+  ],
+  "subheadline": "Used furniture, household items, bedding and more — **family owned in Moses Lake for 30 years**, with stock that changes often, so check back often for great deals."
+ },
+ "hours": [
+  {
+   "days": "Tuesday – Saturday",
+   "time": "9:00 AM – 5:00 PM"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct — has-website redesign (existing site/hosting at bargaintownsecondhand.com changing in January; poster checking web designer/host costs local to Moses Lake)",
+  "askerHandle": "lorettahepburn1988",
+  "askerName": "Loretta Hepburn",
+  "contactMethod": "Facebook — post thread (58 comments); business phone (509) 766-1289 published in directories",
+  "platform": "Facebook",
+  "postDate": "2026-12-28",
+  "sourcePostUrl": "https://www.facebook.com/lorettahepburn1988/posts/pfbid0rvQDhv2tP1fpNYTuptmQqXfu2hubTqNxJovSbg4nYRXZWffLhJd3VfEHTXmKJkY9l",
+  "tier": 1,
+  "trackerRow": 702
+ },
+ "logo": {
+  "alt": "Bargain Town Second Hand — Moses Lake, WA",
+  "src": "generated/bargain-town-second-hand-logo.png",
+  "style": "auto",
+  "withName": false
+ },
+ "map": {
+  "query": "3839 E Broadway Ave, Moses Lake, WA 98837",
+  "zoom": 15
+ },
+ "model3d": "sofa",
+ "model3dTrade": "home/furniture — furniture store is one of the business's published categories (used furniture leads its own site description); sofa is the closest trade match in the assets-3d library",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What You'll Find",
+   "target": "services"
+  },
+  {
+   "label": "Inside the Store",
+   "target": "gallery"
+  },
+  {
+   "label": "Recycling",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Ask About a Piece",
+  "target": "schedule"
+ },
+ "phone": "(509) 766-1289",
+ "press": null,
+ "process": {
+  "eyebrow": "Recycling at Bargain Town",
+  "numbers": [
+   {
+    "label": "Years family owned in the Moses Lake area",
+    "value": "30"
+   },
+   {
+    "label": "Buy-back materials — cans, batteries, ferrous & non-ferrous metal",
+    "value": "4"
+   },
+   {
+    "label": "Directory rating from 26 reviews",
+    "value": "4.6★"
+   }
+  ],
+  "numbersTitle": "Bargain Town at a glance",
+  "promises": [
+   "Family owned and operating in the Moses Lake area for 30 years",
+   "Buy-back on aluminum cans, automotive batteries and scrap metal (Grant County Recycling Directory)",
+   "Stock changes often — new second hand finds land all the time",
+   "Appliances and reusable building materials kept in circulation, not landfilled"
+  ],
+  "promisesTitle": "The Bargain Town way",
+  "steps": [
+   {
+    "body": "Aluminum cans (buy-back), automotive batteries (buy-back), tin cans, ferrous metal (buy-back — tin itself is not bought back), non-ferrous metal (buy-back), reusable latex paint and corrugated cardboard only — the store's accepts list in the Grant County Recycling Directory.",
+    "icon": "building",
+    "title": "Bring your cans, batteries & metal"
+   },
+   {
+    "body": "Appliances are accepted for recycling, with a fee for refrigerant appliances, and reusable building materials are taken too — the bulky things have somewhere to go.",
+    "icon": "truck",
+    "title": "Drop off appliances & materials"
+   },
+   {
+    "body": "Used furniture, household items, bedding, spare parts, tools and antique frames — priced to move and refreshed as new stock comes in.",
+    "icon": "shopping-bag",
+    "title": "Shop the floor while you're here"
+   },
+   {
+    "body": "Bargain Town's own advice: 'Our stock changes often so check us often for great deals.' Tuesday to Saturday, 9 to 5, on East Broadway.",
+    "icon": "clock",
+    "title": "Come back often"
+   }
+  ],
+  "title": [
+   "Recycle It Here.",
+   "Treasure It Home."
+  ]
+ },
+ "rating": 4.6,
+ "reviewCount": 26,
+ "reviews": [],
+ "reviewsSource": "Directory listing for Bargain Town Second Hand, Moses Lake WA (rating 4.6, 26 reviews) — numbers only; no review text published in the mock.",
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Great prices on used furniture — dressers, tables, chairs and pieces with real life left in them, changing with the stock every week.",
+   "icon": "home",
+   "image": "generated/bargain-town-second-hand-gen-2.jpg",
+   "name": "Used Furniture",
+   "price": null
+  },
+  {
+   "blurb": "Household items, bedding and the everyday things a home needs — quilts, linens, dishes and kitchen goods at second hand prices.",
+   "icon": "sparkles",
+   "image": "generated/bargain-town-second-hand-gen-6.jpg",
+   "name": "Household Items & Bedding",
+   "price": null
+  },
+  {
+   "blurb": "A vintage store's eye for the older things: antique frames and one-of-a-kind finds that turn over as fast as they come in.",
+   "icon": "star",
+   "image": "generated/bargain-town-second-hand-gen-3.jpg",
+   "name": "Vintage & Antique Frames",
+   "price": null
+  },
+  {
+   "blurb": "Spare parts and tools for the fix-it shelf — the practical corner of the store where a project finds its missing piece.",
+   "icon": "wrench-screwdriver",
+   "image": "generated/bargain-town-second-hand-gen-5.jpg",
+   "name": "Spare Parts & Tools",
+   "price": null
+  },
+  {
+   "blurb": "Per the Grant County Recycling Directory, Bargain Town buys back aluminum cans, automotive batteries, and ferrous and non-ferrous metal — and takes tin cans, reusable latex paint and corrugated cardboard (cardboard only).",
+   "icon": "currency",
+   "image": "generated/bargain-town-second-hand-gen-4.jpg",
+   "name": "Recycling Buy-Back",
+   "price": null
+  },
+  {
+   "blurb": "Appliances are accepted for recycling (a fee applies to refrigerant appliances), along with reusable building materials — keep it out of the landfill and in circulation.",
+   "icon": "truck",
+   "image": "generated/bargain-town-second-hand-gen-7.jpg",
+   "name": "Appliances & Building Materials",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What You'll Find",
+  "featuredLabel": "See It In Store →",
+  "text": "Furniture, household goods and bedding on one side; buy-back recycling on the other. Bargain Town is a thrift & consignment store, a furniture store and a vintage store under one roof on East Broadway.",
+  "title": "A Thrift Floor and a Recycling Counter."
+ },
+ "slug": "bargain-town-second-hand",
+ "social": {},
+ "theme": {
+  "dark": "#1E1710",
+  "primary": "#9A3B1E"
+ },
+ "town": "Moses Lake, WA",
+ "trade": "Second Hand Store & Recycling — Thrift, Furniture & Vintage",
+ "vibe": "warm"
+}
