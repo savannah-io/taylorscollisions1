@@ -5,6 +5,10 @@
    {
     "at": "2026-12-29T06:31+00:00",
     "stage": "Research + assets + JSON (single build session, Dec 29, 2026 ET)"
+   },
+   {
+    "at": "2026-12-29T00:00+00:00",
+    "stage": "Premium revamp (Dec 29, 2026): hero CTAs + stats from the JSON's own counts, all-real 9-photo gallery, hand-picked Shop The Look, unverified 'Bestseller'/'Handmade' badges replaced with blurb-backed ones, AUD suffix, shipping 'calculated at checkout' (no demo free-shipping maths), in-store pickup at checkout, no-size pieces lose the clothing size picker, unpriced pieces read 'Price in store' and cannot be carted at $0. No new prices, no fetches of the live store."
    }
   ],
   "builtFrom": [
@@ -58,7 +62,7 @@
  ],
  "announcement": {
   "hours": "Cowhides · Leather · Unique Finds — now online, shipped from Casino, NSW",
-  "mobilePill": "Casino, NSW",
+  "mobilePill": "Cowhides & Leather",
   "showAddress": true
  },
  "theme": {
@@ -97,33 +101,34 @@
   },
   "eyebrow": "Casino, NSW · New & Used Country Store",
   "headline": [
-   "Cowhides, Leather &",
-   "*Something Different Awaits.*"
+   "Something Different",
+   "*Awaits.*"
   ],
-  "subheadline": "Genuine cowhides, hand-tooled leather, hats, saddles and unique finds — **your little piece of the country in Casino**, now online.",
+  "subheadline": "Genuine cowhides, hand-tooled leather and one-of-a-kind country finds — **your little piece of the country in Casino**, now online.",
   "primaryCta": {
-   "label": "Shop The Store",
+   "label": "Shop The Range",
    "target": "shop"
   },
   "secondaryCta": {
-   "label": "Browse The Categories",
-   "target": "services"
+   "label": "Plan A Visit",
+   "target": "contact"
   },
-  "scrollCue": "Shop Now",
+  "scrollCue": "Shop The Range",
   "stats": [
    {
-    "label": "Departments in the store",
+    "label": "Pieces in the online range",
+    "value": "23"
+   },
+   {
+    "label": "Departments, hides to custom branding",
     "value": "6"
    },
    {
-    "label": "Casino, NSW — visit in store",
-    "value": "99 Centre St"
-   },
-   {
-    "label": "Shipping from Casino, NSW",
-    "value": "Australia-wide"
+    "label": "99 Centre Street — visit in store",
+    "value": "Casino NSW"
    }
-  ]
+  ],
+  "stackOnPhones": true
  },
  "nav": [
   {
@@ -135,7 +140,7 @@
    "target": "shop"
   },
   {
-   "label": "Categories",
+   "label": "Departments",
    "target": "services"
   },
   {
@@ -148,10 +153,10 @@
   }
  ],
  "navCta": {
-  "label": "Shop The Store",
+  "label": "Shop The Range",
   "target": "shop"
  },
- "ctaText": "Shop The Store",
+ "ctaText": "Shop The Range",
  "services": [
   {
    "name": "Hides & Skins",
@@ -164,28 +169,28 @@
    "name": "Bags, Wallets & Duffle",
    "blurb": "Leather duffles, handbags, bum bags and toiletry bags built to be used hard and age well.",
    "icon": "shopping-bag",
-   "image": "generated/yonder-country-product-leather-overnight-duffle.jpg",
+   "image": "generated/yonder-country-product-ladies-handbags.jpg",
    "price": null
   },
   {
    "name": "Leather Goods",
    "blurb": "Full-grain wallets, journals, belts, collars and small leather goods — plus custom branding to make them yours.",
    "icon": "tag",
-   "image": "generated/yonder-country-product-hawthorn-wallet.jpg",
+   "image": "generated/yonder-country-product-cowhide-belts.jpg",
    "price": null
   },
   {
    "name": "Horns & Skulls",
    "blurb": "Longhorns, skulls and farmed croc skulls — statement pieces for the wall, cleaned and ready to hang.",
    "icon": "star",
-   "image": "generated/yonder-country-product-horns-skulls.jpg",
+   "image": "generated/yonder-country-product-croc-skull.jpg",
    "price": null
   },
   {
    "name": "Country Goods",
    "blurb": "Trucker caps, hip flasks, cushion covers and the one-off finds you won't see anywhere else.",
    "icon": "gift",
-   "image": "generated/yonder-country-product-trucker-cap.jpg",
+   "image": "generated/yonder-country-product-hip-flask.jpg",
    "price": null
   },
   {
@@ -198,44 +203,51 @@
  ],
  "servicesSection": {
   "button": null,
-  "eyebrow": "Shop The Store",
-  "featuredLabel": "Shop This Category →",
-  "text": "Cowhides, bags, leather goods, horns and country goods — the full Yonder Country range in one shop, every piece photographed as it sits in the Casino store."
+  "eyebrow": "The Departments",
+  "title": "Six Departments. One Country Store.",
+  "featuredLabel": "Shop This Department →",
+  "text": "Hides and skins, bags, leather goods, horns, country goods and custom branding — the Yonder Country range, laid out the way you'd wander the store."
  },
  "gallery": {
   "eyebrow": "THE RANGE",
+  "title": "The Range, Up Close.",
+  "text": "Real pieces from the Yonder Country range, in Yonder's own product photos — every hide, horn and bag its own pattern, grain and colour.",
   "images": [
    {
-    "alt": "Inside a rustic country store — cowhide rugs and tooled leather at golden hour — concept photo",
-    "src": "generated/yonder-country-hero.jpg"
-   },
-   {
-    "alt": "Yonder Country genuine cowhide skins — real product photo from yondercountry.com.au",
-    "src": "generated/yonder-country-product-cowhide-skins.jpg"
+    "alt": "Yonder Country horns and skulls — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-horns-skulls.jpg"
    },
    {
     "alt": "Yonder Country patchwork cowhide rug — real product photo from yondercountry.com.au",
     "src": "generated/yonder-country-product-patchwork-cowhide-rugs.jpg"
    },
    {
-    "alt": "Yonder Country leather overnight duffle — real product photo from yondercountry.com.au",
-    "src": "generated/yonder-country-product-leather-overnight-duffle.jpg"
+    "alt": "Yonder Country exotic sheepskins — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-exotic-sheepskin.jpg"
    },
    {
-    "alt": "Yonder Country horns and skulls — real product photo from yondercountry.com.au",
-    "src": "generated/yonder-country-product-horns-skulls.jpg"
+    "alt": "Yonder Country cowhide belts — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-cowhide-belts.jpg"
    },
    {
-    "alt": "Yonder Country signature trucker cap — real product photo from yondercountry.com.au",
-    "src": "generated/yonder-country-product-trucker-cap.jpg"
+    "alt": "Yonder Country cowhide and leather keyrings — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-keychain.jpg"
    },
    {
-    "alt": "Yonder Country seconds cowhides — real product photo from yondercountry.com.au",
+    "alt": "Yonder Country fox skin — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-fox-skins.jpg"
+   },
+   {
+    "alt": "Yonder Country seconds cowhide — real product photo from yondercountry.com.au",
     "src": "generated/yonder-country-product-seconds-cowhides.jpg"
    },
    {
-    "alt": "Yonder Country tooled leather hip flask — real product photo from yondercountry.com.au",
-    "src": "generated/yonder-country-product-hip-flask.jpg"
+    "alt": "Yonder Country custom branding on leather — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-branding.jpg"
+   },
+   {
+    "alt": "Yonder Country signature trucker caps — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-trucker-cap.jpg"
    }
   ]
  },
@@ -252,12 +264,12 @@
   "promisesTitle": "The Yonder Way",
   "steps": [
    {
-    "body": "Every department in one store — hides, bags, leather goods, horns and country goods — the full range in one place instead of scattered across posts.",
+    "body": "Hides, bags, leather goods, horns and country goods — every department of the store in one place, with Yonder's own photo on every piece.",
     "icon": "shopping-bag",
     "title": "Shop The Range"
    },
    {
-    "body": "Every hide is one of a kind in size, pattern and colour. The piece on the card is the piece that ships — no two are ever the same.",
+    "body": "Every hide is one of a kind in size, pattern and colour. The piece on the card is the piece you get — no two are ever the same.",
     "icon": "swatch",
     "title": "Pick Your Piece"
    },
@@ -267,25 +279,29 @@
     "title": "Add Your Branding"
    },
    {
-    "body": "Orders ship from the Casino, NSW store, or pick up in person at 99 Centre Street.",
+    "body": "Orders ship from the Casino, NSW store, with rates calculated at checkout — or pick up in person at 99 Centre Street.",
     "icon": "truck",
-    "title": "Shipped Or Pick Up"
+    "title": "Shipped Or Picked Up"
    }
+  ],
+  "title": [
+   "Find Your Piece.",
+   "Make It Yours."
   ]
  },
  "ctaBand": {
-  "bookLabel": "Shop The Store",
-  "callLabel": "Shop The Categories",
-  "kicker": "Cowhides · Saddles · Workwear · Unique Gifts",
+  "bookLabel": "Shop The Range",
+  "callLabel": "Shop The Departments",
+  "kicker": "Cowhides · Leather · Horns · Country Goods",
   "title": [
-   "Wild At Heart.",
-   "Made To Last."
+   "Wild at Heart.",
+   "Made to Last."
   ]
  },
  "footer": {
   "about": null,
   "button": {
-   "label": "Shop The Store",
+   "label": "Shop The Range",
    "target": "shop"
   },
   "extraLink": null,
@@ -330,9 +346,9 @@
    "Take A Wander",
    "Through Yonder."
   ],
-  "text": "The full Yonder Country range in one place — genuine cowhides, tooled leather, horns and country goods. Pick your piece, pick up in Casino or have it shipped, and check out from your phone.",
-  "note": "All prices in AUD. Most Yonder pieces are one-offs — pricing is being loaded piece by piece from the live store. Published figures shown where Yonder lists them: seconds cowhides $185 each, keyrings from $12, A-grade hides $380–$420.",
-  "featuredTitle": "Featured / Bestsellers",
+  "text": "Twenty-three pieces from across the store — genuine cowhides, leather bags and wallets, horns and country goods. Find your piece, then have it shipped from Casino or pick it up at 99 Centre Street.",
+  "note": "All prices in AUD. This concept shows only the prices Yonder has published: seconds cowhides $185 each, keyrings from $12 and A-grade hides $380–$420. Every other piece reads “Price in store” until its price is loaded from the live store.",
+  "featuredTitle": "Featured Pieces",
   "lookTitle": "Shop The Look",
   "instagram": "https://www.instagram.com/yondercountrynewandused",
   "instagramHandle": "@yondercountrynewandused",
@@ -383,6 +399,22 @@
    "buttonLabel": "Sign Up",
    "successMessage": "You're on the list — fresh stock news is headed your way."
   },
+  "currency": "AUD",
+  "shippingRates": "calculated",
+  "pickup": "In-store pickup at 99 Centre Street, Casino NSW",
+  "unpriced": {
+   "label": "Price in store",
+   "note": "No online price is shown for this piece in this concept — only Yonder's published prices appear here. See it in store at 99 Centre Street, Casino.",
+   "cta": {
+    "label": "Plan A Visit",
+    "target": "contact"
+   }
+  },
+  "labels": {
+   "search": "Search the store",
+   "emptyCart": "Add a piece from the range to see it here.",
+   "priceTag": "Published price"
+  },
   "products": [
    {
     "id": "cowhide-skins",
@@ -395,20 +427,24 @@
     "sizes": [],
     "colors": [],
     "featured": true,
-    "concept": false
+    "concept": false,
+    "priceText": "$380–$420",
+    "priceNote": "A-grade range",
+    "look": true
    },
    {
     "id": "patchwork-cowhide-rugs",
     "name": "Patchwork Cowhide Rugs",
     "category": "Hides & Skins",
     "price": null,
-    "badge": "Handmade",
+    "badge": "No Two Alike",
     "blurb": "Patchwork rugs stitched from genuine cowhide — no two rugs alike, each one its own pattern.",
     "image": "generated/yonder-country-product-patchwork-cowhide-rugs.jpg",
     "sizes": [],
     "colors": [],
     "featured": true,
-    "concept": false
+    "concept": false,
+    "look": true
    },
    {
     "id": "seconds-cowhides",
@@ -460,20 +496,22 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "look": true
    },
    {
     "id": "leather-overnight-duffle",
     "name": "Leather Overnight Duffle — Munich",
     "category": "Bags, Wallets & Duffle",
     "price": null,
-    "badge": "Bestseller",
+    "badge": "The Weekender",
     "blurb": "The Weekender: classic zip-top leather duffle with two end pockets, an internal pocket and a detachable leather strap — a workhorse for travel, gym or town.",
     "image": "generated/yonder-country-product-leather-overnight-duffle.jpg",
     "sizes": [],
     "colors": [],
     "featured": true,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "leather-bum-bag",
@@ -486,7 +524,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "leather-phone-bag",
@@ -499,7 +538,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "leather-toiletry-bag",
@@ -512,7 +552,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "hawthorn-wallet",
@@ -525,7 +566,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "hunter-wallet",
@@ -538,7 +580,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "outlaw-biker-wallet",
@@ -551,7 +594,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "coin-purse",
@@ -564,7 +608,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "leather-journal",
@@ -577,7 +622,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "keychain",
@@ -590,7 +636,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "priceFrom": true
    },
    {
     "id": "cowhide-belts",
@@ -631,7 +678,8 @@
     ],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "imageFit": "contain"
    },
    {
     "id": "horns-skulls",
@@ -644,7 +692,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "look": true
    },
    {
     "id": "croc-skull",
@@ -670,7 +719,8 @@
     "sizes": [],
     "colors": [],
     "featured": true,
-    "concept": false
+    "concept": false,
+    "look": true
    },
    {
     "id": "hip-flask",
@@ -683,7 +733,8 @@
     "sizes": [],
     "colors": [],
     "featured": false,
-    "concept": false
+    "concept": false,
+    "look": true
    },
    {
     "id": "branding",
