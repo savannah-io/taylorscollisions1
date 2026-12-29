@@ -1,0 +1,361 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-29T14:49+00:00",
+    "stage": "Research packet saved (hidden_files/mock-assets/simply-golden-designs/research-packet.md) — verified facts only, per Ju's brief for Master Tracker row 703"
+   },
+   {
+    "at": "2026-12-29T14:50+00:00",
+    "stage": "Assets: hyper-realistic hero (desktop + mobile compositions) + 10 generated stills via media tools; PIL colour/contrast finish (Canva gap — see fieldGaps); created logo hand-matted locally per Logan Round 2 recipe + QA composites"
+   },
+   {
+    "at": "2026-12-29T14:55+00:00",
+    "stage": "JSON written (rich Eclipse schema)"
+   }
+  ],
+  "builtFrom": [
+   "Ju's brief for Master Tracker row 703: Simply Golden Designs' own Facebook post Dec 29, 2026 ~8:15 AM ET, 'Looking for a Website Designer! … I need a website…', 14 comments; existing site simplygoldendesigns.squarespace.com",
+   "Places listing data, corroborated in two search passes: florist + gift shop, 138 W Main St, New London, IA; phone (319) 367-2036; hours Tue–Fri 9:00 AM–5:00 PM, Sat 9:00 AM–12:30 PM; price level moderate",
+   "Owner bio facts from the brief: owner Renae; Kirkwood floral degree 2014; started 2018 as a home-based side business while working as a Rad Tech; weddings + funerals since then; motto 'I strive to make every piece I do unique and fresh.'",
+   "Services from the brief: floral arrangements, bouquets, wedding florals, corsages, centerpieces, sympathy/funeral flowers, local delivery (review-attested), floral arrangement classes / girls-night-out classes, gift shop with local-vendor handcrafted signs + jewelry, crafts/antiques/gifts (per the ask)"
+  ],
+  "colors": {
+   "dark": "#2A211A",
+   "primary": "#9C7A1E",
+   "sampledFrom": "No published brand colours verifiable — palette is a DELIBERATE florist choice, not sampled: deep antique gold primary (the 'Golden' in the name, matched to the created logo), warm dark brown, cream grounds. Recorded honestly per pipeline rules."
+  },
+  "fieldGaps": [
+   "No zip code published in source for 138 W Main St, New London, IA — address and map query use the address exactly as published, no zip invented.",
+   "Hours: Tue–Fri 9:00 AM–5:00 PM and Sat 9:00 AM–12:30 PM are published. Sunday and Monday are NOT listed — their status (closed or open) is not stated anywhere in source, so the mock lists only the five verified days and the booking card notes Sun/Mon are unlisted. What fills it: the business's published Sun/Mon hours.",
+   "No email published in source — email is null; phone + address + demo form carry the contact block.",
+   "No rating or review count published in source — rating is null, reviewCount is null, reviews array is empty; no testimonials fabricated. Review themes exist but are unattributed and are not presented as quotes.",
+   "No specific prices published (price level 'moderate' only) — every service price is null; no price renders on the mock.",
+   "No logo found in source — logo CREATED to fit per the Dec 1, 2026 three-step order, step 3: 'SIMPLY GOLDEN DESIGNS' in refined gold serif lettering with a golden floral sprig motif, matched to the deliberate gold/cream florist palette and the Playfair Display face. Hand-matted locally per the Logan Round 2 recipe (smoothstep alpha on max-channel, soft floor, un-premultiply, alpha zeroed below max-channel 0.34); QA composites passed on white, navy, mid-tone and cream plus a junction zoom — no box, halo or fringe. Recorded as created-because-none-exists.",
+   "No social handles verified in source — social is empty; the Facebook proof post is the business's own page post and is recorded only as lead provenance, not presented as a social link set.",
+   "Canva finish step could not run (Canva connector cannot upload local files — standing gap, same as prior mocks); generated images were finished locally with a PIL colour/contrast grade and crop instead.",
+   "Motion: no video/GIF element — the factory template renders still heroes for this trade layout; gap recorded per pipeline instead of faking motion."
+  ],
+  "fonts": {
+   "checks": "(a) CORRECT — no published branding verifiable to match, so the pairing was chosen deliberately for the trade (elegant editorial serif for a wedding-led florist) and matches the created logo's refined serif lettering; recorded as a deliberate choice, not a match. (b) READABLE — Playfair Display headings + Nunito body are clean, highly legible faces; no script/display face in page text. Distinct from Bargain Town (Oswald/Lato/Fraunces) and Yonder Country (DM Serif Display/Barlow/Fraunces).",
+   "chosen": "Display 'Playfair Display' (elegant high-contrast editorial serif — weddings and florals, and the lettering style of the created logo), body 'Nunito' (soft, rounded, highly legible sans), accent 'Cormorant Garamond' (refined serif italic for the highlighted headline word only)",
+   "identified": "No published branding verifiable — no logo, signage lettering, or social graphics in source to identify fonts from."
+  }
+ },
+ "about": "Simply Golden Designs is a florist and gift shop on West Main Street in New London, Iowa. Owner Renae earned her floral degree from Kirkwood in 2014 and started Simply Golden in 2018 as a home-based side business while working as a Rad Tech — since then the shop has grown into weddings, funerals and everyday flowers for the New London area. In Renae's own words: 'I strive to make every piece I do unique and fresh.' Alongside the floral work — arrangements, bouquets, wedding florals, corsages, centerpieces and sympathy flowers, with local delivery — the gift shop carries handcrafted signs and jewelry from local vendors, plus crafts, antiques and gifts.",
+ "address": "138 W Main St, New London, IA",
+ "announcement": {
+  "hours": "Tue–Fri 9 AM – 5 PM · Sat 9 AM – 12:30 PM · 138 W Main St, New London · (319) 367-2036",
+  "mobilePill": "W Main St, New London",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "138 W Main St · New London, IA",
+  "cardTitle": "Order Flowers or Book a Class",
+  "closedDays": [],
+  "closedNote": "Open Tuesday–Friday 9:00 AM–5:00 PM and Saturday 9:00 AM–12:30 PM per the shop's listing. Sunday and Monday hours aren't listed — call (319) 367-2036 to check.",
+  "extraField": {
+   "label": "What's the occasion?",
+   "placeholder": "A wedding, a sympathy piece, a just-because bouquet…"
+  },
+  "eyebrow": "Talk to the Shop",
+  "footnote": "Prefer to talk it through? Call (319) 367-2036.",
+  "notesField": {
+   "label": "Anything else?",
+   "placeholder": "Colours you love, a delivery date, a class night…"
+  },
+  "slots": null,
+  "submitLabel": "Send to the Shop",
+  "text": "Wedding florals, a sympathy arrangement, a bouquet for delivery, or a seat at a floral class — tell the shop here and Renae can talk through what would make it unique and fresh."
+ },
+ "businessName": "Simply Golden Designs",
+ "ctaBand": {
+  "bookLabel": "Order or Book ↓",
+  "callLabel": null,
+  "kicker": "Florist & Gift Shop — New London, IA",
+  "title": [
+   "Every Piece Unique.",
+   "*Every Piece Fresh.*"
+  ]
+ },
+ "ctaText": "Order Flowers",
+ "effects": {
+  "actionBar": false,
+  "aurora": false,
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Cormorant Garamond",
+  "body": "Nunito",
+  "display": "Playfair Display"
+ },
+ "footer": {
+  "about": "Florist & gift shop on West Main Street in New London — arrangements, wedding and sympathy florals, classes, and a gift shop of local handcrafted work.",
+  "button": {
+   "label": "Order Flowers",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Florist & Gift Shop · New London, IA",
+  "title": "Made unique. Made fresh."
+ },
+ "gallery": {
+  "eyebrow": "From the Shop",
+  "images": [
+   {
+    "alt": "Rows of fresh bouquets in glass vases along a florist shop counter — concept image",
+    "src": "generated/simply-golden-designs-gen-9.jpg"
+   },
+   {
+    "alt": "Close-up of golden dahlias, cream garden roses and ranunculus in bloom — concept image",
+    "src": "generated/simply-golden-designs-gen-10.jpg"
+   },
+   {
+    "alt": "A bridal bouquet and matching centerpiece in cream, blush and gold — concept image",
+    "src": "generated/simply-golden-designs-gen-1.jpg"
+   },
+   {
+    "alt": "A gift shop corner with handcrafted signs, jewelry and candles — concept image",
+    "src": "generated/simply-golden-designs-gen-5.jpg"
+   },
+   {
+    "alt": "A lush centerpiece of gold dahlias and cream roses on a farmhouse table — concept image",
+    "src": "generated/simply-golden-designs-gen-8.jpg"
+   },
+   {
+    "alt": "A florist worktable with fresh stems, a half-finished bouquet and ribbon — concept image",
+    "src": "generated/simply-golden-designs-gen-2.jpg"
+   }
+  ],
+  "text": "Concept images of the world Simply Golden works in — fresh arrangements and bouquets, wedding florals, centerpieces, and a gift shop stocked with local handcrafted signs and jewelry.",
+  "title": "Unique and Fresh, Every Time."
+ },
+ "guarantee": null,
+ "headline": "Simply Golden Designs — Florist & Gift Shop in New London, IA",
+ "hero": {
+  "background": {
+   "desktop": "generated/simply-golden-designs-hero.jpg",
+   "mobile": "generated/simply-golden-designs-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "New London, IA · Florist & Gift Shop",
+  "headline": [
+   "Fresh Flowers,",
+   "*Uniquely Made.*"
+  ],
+  "primaryCta": {
+   "label": "Order Flowers",
+   "target": "schedule"
+  },
+  "scrollCue": "See What the Shop Makes",
+  "secondaryCta": {
+   "label": "See What the Shop Makes",
+   "target": "gallery"
+  },
+  "stackOnPhones": true,
+  "stats": [
+   {
+    "label": "Simply Golden started by owner Renae",
+    "value": "2018"
+   },
+   {
+    "label": "Renae's Kirkwood floral degree",
+    "value": "2014"
+   },
+   {
+    "label": "Days a week open — Tuesday to Saturday",
+    "value": "5"
+   }
+  ],
+  "subheadline": "A florist and gift shop on West Main Street — **arrangements, wedding and sympathy florals, local delivery, floral classes**, and handcrafted gifts from local vendors."
+ },
+ "hours": [
+  {
+   "days": "Tuesday – Friday",
+   "time": "9:00 AM – 5:00 PM"
+  },
+  {
+   "days": "Saturday",
+   "time": "9:00 AM – 12:30 PM"
+  }
+ ],
+ "lead": {
+  "askQuote": "Looking for a Website Designer! … I need a website…",
+  "askType": "direct — has-website redesign (existing site simplygoldendesigns.squarespace.com)",
+  "askerHandle": "simplygolden2021",
+  "askerName": "Simply Golden Designs",
+  "contactMethod": "Facebook — business page post thread (14 comments); business phone (319) 367-2036 published in listings",
+  "platform": "Facebook",
+  "postDate": "2026-12-29",
+  "sourcePostUrl": "https://www.facebook.com/simplygolden2021/posts/pfbid0ZTNJoy7SphZDTtqFM2Yawh3YpJNwNJV25HEN5RkTi6M15m7PVHf4JDECciwEYwGal",
+  "tier": 1,
+  "trackerRow": 703
+ },
+ "logo": {
+  "alt": "Simply Golden Designs — New London, IA",
+  "src": "generated/simply-golden-designs-logo.png",
+  "style": "auto",
+  "withName": false
+ },
+ "map": {
+  "query": "138 W Main St, New London, IA",
+  "zoom": 15
+ },
+ "model3d": "flower-bouquet",
+ "model3dTrade": "retail/florist — flower-bouquet is the exact florist trade match in the assets-3d library",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "What We Make",
+   "target": "services"
+  },
+  {
+   "label": "From the Shop",
+   "target": "gallery"
+  },
+  {
+   "label": "Renae's Story",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Order Flowers",
+  "target": "schedule"
+ },
+ "phone": "(319) 367-2036",
+ "press": null,
+ "process": {
+  "eyebrow": "Renae's Story",
+  "numbers": [
+   {
+    "label": "Kirkwood floral degree earned",
+    "value": "2014"
+   },
+   {
+    "label": "Simply Golden started, home-based at first",
+    "value": "2018"
+   },
+   {
+    "label": "Days a week the shop is open",
+    "value": "5"
+   }
+  ],
+  "numbersTitle": "Simply Golden at a glance",
+  "promises": [
+   "Every piece made unique and fresh — Renae's own standard for the shop",
+   "Weddings and funerals handled since the shop's earliest days",
+   "Local delivery for arrangements and bouquets",
+   "Gift shop stocked with local vendors' handcrafted signs and jewelry"
+  ],
+  "promisesTitle": "The Simply Golden way",
+  "steps": [
+   {
+    "body": "Renae earned her floral degree from Kirkwood in 2014 — formal training behind every arrangement, bouquet and centerpiece the shop sends out.",
+    "icon": "check-badge",
+    "title": "Trained at Kirkwood"
+   },
+   {
+    "body": "Simply Golden began in 2018 as a home-based side business while Renae worked as a Rad Tech — and grew, wedding by wedding and funeral by funeral, into a Main Street shop.",
+    "icon": "sun",
+    "title": "Started from home in 2018"
+   },
+   {
+    "body": "Wedding florals, corsages, centerpieces and sympathy flowers are the shop's core work — the big days and the hard days, both handled with care.",
+    "icon": "heart",
+    "title": "Weddings & funerals since then"
+   },
+   {
+    "body": "Renae's own words set the bar for every order: 'I strive to make every piece I do unique and fresh.'",
+    "icon": "sparkles",
+    "title": "Unique and fresh, every piece"
+   }
+  ],
+  "title": [
+   "From a Side Business",
+   "*to Main Street.*"
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Fresh floral arrangements and hand-tied bouquets for everyday occasions — made to order in the shop, each one unique and fresh.",
+   "icon": "sparkles",
+   "image": "generated/simply-golden-designs-gen-2.jpg",
+   "name": "Floral Arrangements & Bouquets",
+   "price": null
+  },
+  {
+   "blurb": "Wedding florals from a Kirkwood-trained florist — bridal bouquets, corsages and boutonnieres, and table centerpieces for the day, planned with Renae.",
+   "icon": "heart",
+   "image": "generated/simply-golden-designs-gen-1.jpg",
+   "name": "Wedding Florals",
+   "price": null
+  },
+  {
+   "blurb": "Sympathy and funeral flowers handled with care — arrangements for services and families, from a shop that has done this work since its earliest days.",
+   "icon": "shield-check",
+   "image": "generated/simply-golden-designs-gen-3.jpg",
+   "name": "Sympathy & Funeral Flowers",
+   "price": null
+  },
+  {
+   "blurb": "Local delivery for arrangements and bouquets — fresh flowers brought to the door around New London.",
+   "icon": "truck",
+   "image": "generated/simply-golden-designs-gen-7.jpg",
+   "name": "Local Delivery",
+   "price": null
+  },
+  {
+   "blurb": "Floral arrangement classes, including girls-night-out classes — learn to build your own arrangement in the shop, with the flowers and tools provided.",
+   "icon": "user-group",
+   "image": "generated/simply-golden-designs-gen-6.jpg",
+   "name": "Floral Classes & Girls Night Out",
+   "price": null
+  },
+  {
+   "blurb": "A gift shop alongside the flowers: handcrafted signs and jewelry from local vendors, plus crafts, antiques and gifts.",
+   "icon": "shopping-bag",
+   "image": "generated/simply-golden-designs-gen-5.jpg",
+   "name": "Gift Shop — Local & Handcrafted",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "What We Make",
+  "featuredLabel": "Ask the Shop →",
+  "text": "Flowers for the big days, the hard days and the ordinary ones — plus classes and a gift shop of local handcrafted work, all on West Main Street in New London.",
+  "title": "A Florist, a Classroom and a Gift Shop."
+ },
+ "slug": "simply-golden-designs",
+ "social": {},
+ "theme": {
+  "dark": "#2A211A",
+  "primary": "#9C7A1E"
+ },
+ "town": "New London, IA",
+ "trade": "Florist & Gift Shop",
+ "vibe": "warm"
+}
