@@ -21,6 +21,10 @@
       {
         "at": "2026-12-28T20:10-05:00",
         "stage": "Storefront upgrade (Ju, Dec 28): full e-commerce build — shop block with 11 products, category filters, live search, featured/bestsellers row, product detail view (size/colour/quantity), related products, working client-side cart with header count + drawer, demo checkout (contact/shipping/payment presentation + order summary) with order confirmation, size guide, shipping/returns blocks, shop-the-look Instagram strip (@appeal_galore), newsletter signup. 5 new generated product photos. Booking section removed (cart supersedes it); nav + hero + footer CTAs repointed to #shop. Factory template extended with a generic shop block (scripts/lib/site.mjs, prepare.mjs, validate.mjs, schema + ShopSection/CartDrawer/cart.js + header cart button)."
+      },
+      {
+        "at": "2026-12-28T23:30-05:00",
+        "stage": "Premium revamp (design elevation, no data changes): storefront-only hero (full-bleed editorial image, duotone + ground gradient, oversized Anton headline with the gold treatment on 'To The World.', ruled stats strip, quick-view card for the first featured piece); gold announcement bar + labelled cart button with a live count; shop section moved to the dark ground and rebuilt — featured/bestsellers as ranked portrait cards (swipe rail on phones), category pills with counts, search with clear, product cards with hover zoom + quick-add size tray, gold prices, refined badges; product detail as a panel / phone bottom sheet with size, colour swatches, quantity, inline size guide and related pieces; cart drawer with free-demo-shipping progress, thumbnails, steppers, remove and a 3-step demo checkout + confirmation; phone 'view cart' bar. JSON: sections reordered (shop directly under the hero, brand statement band before How Ordering Works), effects aurora + actionBar switched off for a cleaner black-white-gold page, the sneaker dot figure dropped (model3d null — it never read as a clothing brand; the dot forms still run in the supporting sections and the footer wordmark), footer closing title set to his tagline, hero sub-headline taken from his own bio line, CTA/label copy polished. Demo-price note, concept-photo flags and all null contact fields unchanged. Shop The Look now shows only his 4 real product photos (concept shots no longer link to Instagram)."
       }
     ],
     "builtFrom": [
@@ -49,7 +53,9 @@
       "sizeGuide: STRUCTURAL PLACEHOLDER — standard unisex apparel measurements, not the brand's own size chart (none published).",
       "shippingReturns: PRESENTATION COPY — the shipping/returns blocks describe how the live store will work; only 'ships from Rochester, NY' reflects his verified base. The brand publishes no rates or policies.",
       "checkout: DEMO — the shop cart + checkout are fully client-side: card fields are presentation only, nothing is sent, stored or charged; the confirmation generates a local demo order number and clears the local cart. (Supersedes the first build's repurposed booking-module checkout demo; the booking block was removed.)",
-      "products: 4 products use Mohamed's real product photos (Crown Logo Tee, Rochester Crest Hoodie, Camo Sweatsuit Set, Rhinestone Polo). 7 use generated concept photos in his black/white/gold identity, flagged concept:true (a 'Concept photo' chip shows on the card and a note in the detail view): Gold Crown Tee, Crown Back Hoodie, White & Gold Sweatsuit Set, Gold Stripe Track Jacket, Black & Gold Bomber, Crown Snapback & Beanie, Crown Essentials Set. Product names and blurbs are presentation copy for the real categories he sells."
+      "products: 4 products use Mohamed's real product photos (Crown Logo Tee, Rochester Crest Hoodie, Camo Sweatsuit Set, Rhinestone Polo). 7 use generated concept photos in his black/white/gold identity, flagged concept:true (a 'Concept photo' chip shows on the card and a note in the detail view): Gold Crown Tee, Crown Back Hoodie, White & Gold Sweatsuit Set, Gold Stripe Track Jacket, Black & Gold Bomber, Crown Snapback & Beanie, Crown Essentials Set. Product names and blurbs are presentation copy for the real categories he sells.",
+      "hero stats (revamp): '5 categories' and 'Rochester, NY' are verified; 'S–XXL — sizes on every piece' describes the demo store's size selector (same structural placeholder as the size guide), not a published size range.",
+      "model3d (revamp): null — stockpile gap: streetwear apparel (hoodie / tee). The sneaker figure was removed because the brand sells clothing, not footwear; the storefront hero leads with the editorial image instead."
     ],
     "fonts": {
       "chosen": {
@@ -67,13 +73,13 @@
   "about": "Appeal Galore™ is an independent premium streetwear brand out of Rochester, NY. In his own words: premium streetwear — street-rooted, crown-minded — built for those creating their own lane. The line runs graphic tees, hoodies, sweatsuits, jackets and accessories in black, white and gold, every piece carrying the AG crown and the line printed on the clothes themselves: From The Block To The World.",
   "address": null,
   "announcement": {
-    "hours": "Rochester, NY · Shop the latest drop online — sizes & colours on every card",
+    "hours": "From The Block To The World · Shop the latest drop — sizes & colours on every piece",
     "mobilePill": "Premium Streetwear",
     "showAddress": false
   },
   "businessName": "Appeal Galore™",
   "ctaBand": {
-    "bookLabel": "Go To Checkout ↓",
+    "bookLabel": "Shop The Collection",
     "callLabel": "Shop The Categories",
     "kicker": "Graphic Tees · Hoodies · Sweatsuits · Jackets · Accessories",
     "title": [
@@ -88,7 +94,9 @@
     "grain": true,
     "particles": true,
     "smoothScroll": true,
-    "waves": true
+    "waves": true,
+    "aurora": false,
+    "actionBar": false
   },
   "email": null,
   "fonts": {
@@ -104,7 +112,7 @@
     },
     "extraLink": null,
     "kicker": "Appeal Galore™ — Premium Streetwear · Rochester, NY",
-    "title": "Appeal Galore™"
+    "title": "From The Block To The World."
   },
   "gallery": {
     "eyebrow": "THE LATEST DROP",
@@ -157,7 +165,7 @@
     "eyebrow": "Rochester, NY · Premium Streetwear",
     "headline": [
       "From The Block",
-      "To The *World.*"
+      "*To The World.*"
     ],
     "primaryCta": {
       "label": "Shop The Latest Drop",
@@ -165,7 +173,7 @@
     },
     "scrollCue": "Shop Now",
     "secondaryCta": {
-      "label": "See The Latest Drop",
+      "label": "See The Pieces",
       "target": "gallery"
     },
     "stats": [
@@ -174,10 +182,15 @@
         "value": "5"
       },
       {
+        "label": "Sizes on every piece",
+        "value": "S–XXL"
+      },
+      {
         "label": "Follow the movement — @appeal_galore",
         "value": "Rochester, NY"
       }
-    ]
+    ],
+    "subheadline": "Premium streetwear out of Rochester, NY — **street-rooted, crown-minded**, built for those creating their own lane."
   },
   "hours": [
     {
@@ -213,8 +226,8 @@
     "query": "Rochester, NY",
     "zoom": 12
   },
-  "model3d": "sneakers",
-  "model3dTrade": "streetwear / clothing brand",
+  "model3d": null,
+  "model3dTrade": null,
   "nav": [
     {
       "label": "Home",
@@ -266,7 +279,7 @@
         "title": "Pick Size & Colour"
       },
       {
-        "body": "Add to cart and check out in a couple of taps, right from your phone — exactly the flow he asked for: shop the drop, pick a size, check out.",
+        "body": "Add to cart and check out in a couple of taps, right from your phone — shop the drop, pick a size, check out.",
         "icon": "phone",
         "title": "Check Out From Your Phone"
       },
@@ -283,10 +296,10 @@
   "reviewsSource": null,
   "sections": [
     "hero",
-    "ctaBand",
     "shop",
     "services",
     "gallery",
+    "ctaBand",
     "process"
   ],
   "services": [
@@ -312,7 +325,7 @@
       "price": null
     },
     {
-      "blurb": "Bombers and zip jackets in black with gold piping — the layer that finishes the fit. (Concept photo — his jacket pieces slot in here.)",
+      "blurb": "Bombers and zip jackets in black with gold piping — the layer that finishes the fit. (Concept photo.)",
       "icon": "shield-check",
       "image": "generated/appeal-galore-service-jackets.jpg",
       "name": "Jackets",
