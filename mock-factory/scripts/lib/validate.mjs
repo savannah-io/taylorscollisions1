@@ -23,7 +23,7 @@ export const KNOWN_FIELDS = [
   'lead', '_meta', '$schema', '_comment', '_comments',
   // Taylor's-template fields (v2)
   'theme', 'vibe', 'style', 'intro', 'ribbon', 'press', 'map', 'fonts', 'logo', 'announcement', 'nav', 'navCta', 'hero', 'ctaBand', 'process', 'booking',
-  'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery',
+  'guarantee', 'servicesSection', 'reviewsSection', 'reviewsSource', 'footer', 'social', 'sections', 'effects', 'gallery', 'shop',
 ]
 
 /* Starter-template placeholders (mocks/starter.json). On any OTHER mock they are

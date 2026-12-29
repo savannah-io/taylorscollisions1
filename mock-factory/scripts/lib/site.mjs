@@ -11,7 +11,7 @@ import path from 'node:path'
 import { resolveLocalAsset } from './validate-assets.mjs'
 import { resolveSiteTheme, normalizeHex } from './theme.mjs'
 
-export const SECTION_IDS = ['hero', 'ctaBand', 'process', 'booking', 'guarantee', 'services', 'gallery', 'reviews']
+export const SECTION_IDS = ['hero', 'ctaBand', 'process', 'booking', 'guarantee', 'services', 'shop', 'gallery', 'reviews']
 export const ICON_NAMES = [
   'wrench-screwdriver', 'wrench', 'paint-brush', 'scale', 'clipboard-check', 'sparkles', 'truck', 'bolt', 'cog',
   'currency', 'check-badge', 'swatch', 'heart', 'star', 'scissors', 'face-smile', 'fire', 'cake', 'shopping-bag',
@@ -32,6 +32,7 @@ const BLOCK_KEYS = {
   booking: ['eyebrow', 'title', 'text', 'cardTitle', 'cardSubtitle', 'closedDays', 'closedNote', 'slots', 'extraField', 'notesField', 'submitLabel', 'footnote'],
   guarantee: ['eyebrow', 'badges', 'certifications'],
   servicesSection: ['eyebrow', 'title', 'text', 'featuredLabel', 'button'],
+  shop: ['eyebrow', 'title', 'text', 'note', 'featuredTitle', 'lookTitle', 'instagram', 'instagramHandle', 'products', 'sizeGuide', 'shipping', 'newsletter'],
   gallery: ['eyebrow', 'title', 'text', 'images'],
   reviewsSection: ['badge', 'title', 'text', 'button'],
   footer: ['kicker', 'title', 'button', 'about', 'extraLink'],
@@ -93,7 +94,7 @@ function resolveTarget(target, phone) {
   if (/^https:\/\//i.test(t)) return t
   if (t === 'call') return phone ? `tel:${phone.tel}` : '#schedule'
   const id = t.replace(/^#/, '')
-  return ['top', 'schedule', 'services', 'reviews', 'contact', 'process', 'guarantee', 'gallery'].includes(id) ? `#${id}` : '#schedule'
+  return ['top', 'schedule', 'services', 'shop', 'reviews', 'contact', 'process', 'guarantee', 'gallery'].includes(id) ? `#${id}` : '#schedule'
 }
 // Rule for Muse: null (or missing) = use the default · false = hide it.
 function cta(v, defLabel, defTarget, phone) {
@@ -110,7 +111,7 @@ export function buildSite(j, core, ctx) {
   const { rootDir, td, themesDoc, fontsDoc, vibesDoc = { vibes: {} }, introsDoc = { presets: {} }, warn, tip } = ctx
   for (const b of Object.keys(BLOCK_KEYS)) if (b.includes('.') === false) checkKeys(j[b], b, warn)
   if (isObj(j.hero)) checkKeys(j.hero.background, 'hero.background', warn)
-  const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [] }
+  const assets = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [], products: [] }
 
   const asset = (field, value, exts, { required = false } = {}) => {
     if (value === undefined || value === null || value === '') return null
@@ -323,6 +324,59 @@ export function buildSite(j, core, ctx) {
     button: isObj(ss.button) && txt(ss.button.label) && /^https:\/\//.test(ss.button.href || '') ? { label: lbl(ss.button.label), href: ss.button.href } : null,
   }
 
+  // ---- shop (e-commerce storefront) — only when provided ------------------------------
+  let shop = null
+  if (isObj(j.shop)) {
+    const sh = j.shop
+    const products = []
+    const rawProducts = Array.isArray(sh.products) ? sh.products.filter(isObj) : []
+    rawProducts.slice(0, 24).forEach((p, i) => {
+      const name = txt(p.name)
+      if (!name) { warn(`shop.products[${i + 1}]`, `Product #${i + 1} has no "name" — skipped.`); return }
+      const price = typeof p.price === 'number' && Number.isFinite(p.price) && p.price >= 0 ? Math.round(p.price * 100) / 100 : null
+      const sizes = Array.isArray(p.sizes) ? p.sizes.map(txt).filter(Boolean).slice(0, 8) : []
+      const colors = Array.isArray(p.colors) ? p.colors.filter(isObj).map((c) => ({ name: txt(c.name), hex: normalizeHex(c.hex) || '#111111' })).filter((c) => c.name).slice(0, 6) : []
+      assets.products.push(p.image ? asset(`shop.products[${i + 1}].image`, p.image, IMG_EXT) : null)
+      products.push({
+        id: txt(p.id) || `product-${products.length + 1}`,
+        name,
+        category: txt(p.category) || 'Shop',
+        price,
+        badge: txt(p.badge),
+        blurb: txt(p.blurb),
+        sizes: sizes.length ? sizes : ['S', 'M', 'L', 'XL', 'XXL'],
+        colors,
+        featured: Boolean(p.featured),
+        concept: Boolean(p.concept),
+      })
+    })
+    const sg = isObj(sh.sizeGuide) ? sh.sizeGuide : null
+    const sizeGuide = sg ? {
+      title: txt(sg.title) || 'Size Guide',
+      note: txt(sg.note),
+      head: Array.isArray(sg.head) ? sg.head.map(txt).filter(Boolean).slice(0, 5) : [],
+      rows: Array.isArray(sg.rows) ? sg.rows.filter(Array.isArray).map((r) => r.map((c) => txt(c) || '')).filter((r) => r.some(Boolean)).slice(0, 8) : [],
+    } : null
+    const shipping = Array.isArray(sh.shipping) ? sh.shipping.filter(isObj).map((b, i) => ({ title: txt(b.title), body: txt(b.body), icon: iconName(b.icon, 'check-badge', `shop.shipping[${i + 1}].icon`, warn) })).filter((b) => b.title && b.body).slice(0, 4) : []
+    const nl = isObj(sh.newsletter) ? sh.newsletter : null
+    const newsletter = nl && txt(nl.title) ? { title: txt(nl.title), text: txt(nl.text), buttonLabel: lbl(nl.buttonLabel) || 'Sign Up', successMessage: txt(nl.successMessage) || 'You are on the list.' } : null
+    if (products.length) shop = {
+      eyebrow: txt(sh.eyebrow) || 'Shop',
+      title: lines2(sh.title, ['Shop The', 'Drop.']),
+      text: txt(sh.text),
+      note: txt(sh.note),
+      featuredTitle: txt(sh.featuredTitle) || 'Featured / Bestsellers',
+      lookTitle: txt(sh.lookTitle) || 'Shop The Look',
+      instagram: typeof sh.instagram === 'string' && /^https:\/\//.test(sh.instagram.trim()) ? sh.instagram.trim() : null,
+      instagramHandle: txt(sh.instagramHandle),
+      products,
+      sizeGuide: sizeGuide && sizeGuide.rows.length ? sizeGuide : null,
+      shipping,
+      newsletter,
+    }
+    else warn('shop', 'The shop block has no usable products — the shop section was hidden.')
+  }
+
   // ---- reviews (real only) ----------------------------------------------------------
   const rs = isObj(j.reviewsSection) ? j.reviewsSection : {}
   const google = j.reviewsSource === 'google'
@@ -367,7 +421,7 @@ export function buildSite(j, core, ctx) {
     if (!sections.includes('hero')) { sections = ['hero', ...sections]; warn('sections', 'The hero is always first — added back.') }
     if (!sections.includes('booking')) tip('sections', 'The booking/demo form is hidden — every CTA button still scrolls to the footer contact details.')
   }
-  sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : s === 'gallery' ? gallery : true))
+  sections = sections.filter((s) => (s === 'process' ? process : s === 'guarantee' ? guarantee : s === 'reviews' ? hasReviews : s === 'ctaBand' ? ctaBand : s === 'gallery' ? gallery : s === 'shop' ? shop : true))
 
   // ---- style: the vibe's look, with optional single overrides ---------------------------
   const sty = isObj(j.style) ? j.style : {}
@@ -380,8 +434,8 @@ export function buildSite(j, core, ctx) {
   }
   const grounds = opt('grounds', ['light', 'dark'], vibe.grounds || 'dark')
   const TONES = {
-    light: { hero: 'light', ctaBand: 'brand', services: 'light', gallery: 'tint', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'tint', footer: 'dark' },
-    dark: { hero: 'dark', ctaBand: 'brand', services: 'light', gallery: 'light', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'dark', footer: 'dark' },
+    light: { hero: 'light', ctaBand: 'brand', services: 'light', shop: 'light', gallery: 'tint', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'tint', footer: 'dark' },
+    dark: { hero: 'dark', ctaBand: 'brand', services: 'light', shop: 'light', gallery: 'light', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'dark', footer: 'dark' },
   }
   const style = {
     vibe: vibeName,
@@ -451,7 +505,7 @@ export function buildSite(j, core, ctx) {
       },
       style,
       logoAlt, logoStyle, logoWithName, intro, ribbon, press, map, addressLines, hoursRows, social, nav, navCta, hero, ctaBand, process, booking, guarantee,
-      services, servicesSection, gallery, reviewsSection, footer, announcement, sections, effects,
+      services, servicesSection, shop, gallery, reviewsSection, footer, announcement, sections, effects,
     },
     fontSpecs: fonts,
     assets,

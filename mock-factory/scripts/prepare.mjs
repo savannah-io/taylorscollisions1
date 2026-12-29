@@ -45,7 +45,7 @@ async function webp(src, dest, { width, height, quality = 74, trim = false }) {
 }
 
 async function processAssets(slug, a, warnings) {
-  const out = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [] }
+  const out = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], products: [] }
   const d = () => dir(slug)
   // Hero background — desktop (wide) + mobile (portrait). Mobile falls back to desktop.
   if (a.hero.desktop) {
@@ -88,6 +88,12 @@ async function processAssets(slug, a, warnings) {
     if (!abs) { out.services.push(null); continue }
     const i = await webp(abs, path.join(d(), `service-${n + 1}.webp`), { width: 1100, quality: 76 })
     out.services.push({ src: `/${slug}/service-${n + 1}.webp`, ...i })
+  }
+  out.products = []
+  for (const [n, abs] of (a.products || []).entries()) {
+    if (!abs) { out.products.push(null); continue }
+    const i = await webp(abs, path.join(d(), `product-${n + 1}.webp`), { width: 1100, quality: 76 })
+    out.products.push({ src: `/${slug}/product-${n + 1}.webp`, ...i })
   }
   for (const [n, g] of a.gallery.entries()) {
     const i = await webp(g.abs, path.join(d(), `photo-${n + 1}.webp`), { width: 1200, quality: 76 })
@@ -154,7 +160,7 @@ async function main() {
     if (!r.ok) continue
     const d = r.data
     try {
-      let files = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [] }
+      let files = { hero: {}, logo: null, certifications: [], cursor: {}, gallery: [], services: [], products: [] }
       try { files = await processAssets(d.slug, d.siteAssets, r.warnings) }
       catch (e) { r.warnings.push({ field: '(images)', message: `An image couldn't be read (${e.message}) — fallbacks were used.` }) }
       let model = null
@@ -179,6 +185,7 @@ async function main() {
           guarantee: s.guarantee ? { ...s.guarantee, certifications: certs } : null,
           gallery: s.gallery && files.gallery.length ? { ...s.gallery, images: files.gallery } : null,
           services: s.services.map((sv, i) => ({ ...sv, image: files.services?.[i] || null })),
+          shop: s.shop ? { ...s.shop, products: s.shop.products.map((p, i) => ({ ...p, image: files.products?.[i] || null })) } : null,
           map: s.map ? { ...s.map, src: mapSrc(s.map) } : null,
           sections: s.sections.filter((id) => id !== 'gallery' || files.gallery.length),
           cursor: files.cursor.light || files.cursor.dark ? files.cursor : null,

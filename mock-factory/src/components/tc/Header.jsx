@@ -8,6 +8,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { mapsHref } from '@/lib/format'
 import { Logo, Arrow } from './ui'
+import { useCartCount, openCart } from './cart'
 
 const PhoneGlyph = (p) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" {...p}><path d="M5.5 4h3.2l1.6 4.2-2.1 1.3a11 11 0 0 0 5.3 5.3l1.3-2.1 4.2 1.6v3.2a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 4 5.5 1.5 1.5 0 0 1 5.5 4z" /></svg>
@@ -15,6 +16,27 @@ const PhoneGlyph = (p) => (
 const MenuGlyph = (p) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" {...p}><path d="M5 9h14M5 15h14" /></svg>
 )
+const BagGlyph = (p) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}><path d="M5.5 8h13l-1 12.5h-11L5.5 8Z" /><path d="M9 10V6.5a3 3 0 0 1 6 0V10" /></svg>
+)
+
+/** Cart button with a live count badge — only on storefront mocks (site.shop). */
+function CartButton({ m, className = '' }) {
+  const count = useCartCount(m.slug)
+  return (
+    <button
+      type="button" onClick={openCart} aria-label={count ? `Open cart, ${count} item${count === 1 ? '' : 's'}` : 'Open cart'}
+      className={`relative ${className}`}
+    >
+      <BagGlyph className="w-5 h-5" />
+      {count > 0 && (
+        <span className="absolute -right-2 -top-2 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-[rgb(var(--hl))] px-1 text-[10px] font-extrabold text-primary-950 ring-2 ring-[rgb(var(--paper))]">
+          {count}
+        </span>
+      )}
+    </button>
+  )
+}
 
 export default function Header({ m }) {
   const { site, phone, address } = m
@@ -67,8 +89,10 @@ export default function Header({ m }) {
           <div className="hidden md:flex items-center gap-8 ml-auto">
             {nav.map((item, i) => <a key={item.label} href={item.href} className={`nav-link ${i === active ? 'is-on' : ''}`}>{item.label}</a>)}
           </div>
+          {site.shop && <CartButton m={m} className="icon-btn ml-4 hidden md:inline-grid" />}
           {site.navCta && <a href={site.navCta.href} className="hidden md:inline-flex btn-cta btn-cta-primary nav-cta ml-4">{site.navCta.label}</a>}
           <div className="md:hidden ml-auto flex items-center gap-2">
+            {site.shop && <CartButton m={m} className="icon-btn" />}
             {phone && <a href={`tel:${phone.tel}`} aria-label={`Call ${phone.display}`} className="icon-btn"><PhoneGlyph className="w-[18px] h-[18px]" /></a>}
             <button onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open} className="icon-btn"><MenuGlyph className="w-5 h-5" /></button>
           </div>

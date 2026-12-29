@@ -1322,9 +1322,106 @@
           "booking",
           "guarantee",
           "services",
+          "shop",
           "gallery",
           "reviews"
         ]
+      }
+    },
+    "shop": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "E-commerce storefront (client-side demo cart + checkout; never processes a real payment). Only for businesses that sell products. Prices are the business's published prices, or clearly-flagged demo prices recorded in _meta.fieldGaps.",
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": { "type": ["string", "null"] },
+        "title": {
+          "description": "1 line, or 2 lines — the second is highlighted.",
+          "anyOf": [
+            { "type": "null" },
+            { "type": "string" },
+            { "type": "array", "items": { "type": "string" }, "maxItems": 2 }
+          ]
+        },
+        "text": { "type": ["string", "null"] },
+        "note": {
+          "type": ["string", "null"],
+          "description": "Small print under the shop header, e.g. the demo-price disclosure."
+        },
+        "featuredTitle": { "type": ["string", "null"] },
+        "lookTitle": { "type": ["string", "null"] },
+        "instagram": { "type": ["string", "null"], "description": "Full https:// link to the business's real Instagram profile (shop-the-look strip)." },
+        "instagramHandle": { "type": ["string", "null"] },
+        "products": {
+          "type": "array",
+          "maxItems": 24,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "category": { "type": "string" },
+              "price": { "type": ["number", "null"], "description": "Unit price in dollars. null = no price shown." },
+              "badge": { "type": ["string", "null"] },
+              "blurb": { "type": ["string", "null"] },
+              "image": { "type": ["string", "null"], "description": "Product photo in generated/." },
+              "sizes": { "type": "array", "items": { "type": "string" }, "maxItems": 8 },
+              "colors": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "name": { "type": "string" },
+                    "hex": { "type": "string" }
+                  },
+                  "required": ["name"]
+                }
+              },
+              "featured": { "type": "boolean" },
+              "concept": { "type": "boolean", "description": "true = generated concept photo, not the business's own product photo." }
+            },
+            "required": ["id", "name", "category"]
+          }
+        },
+        "sizeGuide": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "title": { "type": ["string", "null"] },
+            "note": { "type": ["string", "null"] },
+            "head": { "type": "array", "items": { "type": "string" }, "maxItems": 5 },
+            "rows": { "type": "array", "items": { "type": "array", "items": { "type": "string" } }, "maxItems": 8 }
+          }
+        },
+        "shipping": {
+          "type": "array",
+          "maxItems": 4,
+          "description": "Shipping / returns / checkout info blocks under the grid.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "body": { "type": "string" },
+              "icon": { "type": ["string", "null"] }
+            },
+            "required": ["title", "body"]
+          }
+        },
+        "newsletter": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "title": { "type": ["string", "null"] },
+            "text": { "type": ["string", "null"] },
+            "buttonLabel": { "type": ["string", "null"] },
+            "successMessage": { "type": ["string", "null"] }
+          }
+        }
       }
     },
     "effects": {

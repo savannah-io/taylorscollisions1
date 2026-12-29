@@ -9,6 +9,8 @@ import ProcessSection from './ProcessSection'
 import BookingSection from './BookingSection'
 import GuaranteeSection from './GuaranteeSection'
 import ServicesSection from './ServicesSection'
+import ShopSection from './ShopSection'
+import CartDrawer from './CartDrawer'
 import ReviewsSection from './ReviewsSection'
 import GallerySection from './GallerySection'
 import Footer from './Footer'
@@ -17,7 +19,7 @@ import Preloader from './Preloader'
 import Ribbon from './Ribbon'
 import ProofBar from './ProofBar'
 
-const SECTIONS = { hero: Hero, ctaBand: CtaBand, process: ProcessSection, booking: BookingSection, guarantee: GuaranteeSection, services: ServicesSection, gallery: GallerySection, reviews: ReviewsSection }
+const SECTIONS = { hero: Hero, ctaBand: CtaBand, process: ProcessSection, booking: BookingSection, guarantee: GuaranteeSection, services: ServicesSection, shop: ShopSection, gallery: GallerySection, reviews: ReviewsSection }
 
 export default function SitePage({ m }) {
   const { site } = m
@@ -80,6 +82,7 @@ export default function SitePage({ m }) {
         })}
         <Footer m={m} />
       </main>
+      {site.shop && <CartDrawer m={m} />}
     </div>
   )
 }
