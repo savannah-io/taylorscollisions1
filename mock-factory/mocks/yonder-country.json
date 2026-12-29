@@ -1,0 +1,703 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-29T06:31+00:00",
+    "stage": "Research + assets + JSON (single build session, Dec 29, 2026 ET)"
+   }
+  ],
+  "builtFrom": [
+   "Their live site yondercountry.com.au (Square Online/Weebly) — bootstrap state: categories, currency AUD, email, socials, logo files, fulfillment (shipping + pickup)",
+   "Site sitemap: 6 category pages + 49 product URLs; og:title/description/image scraped per product page",
+   "Their Facebook/Instagram posts (search-indexed): address 99 Centre Street Casino NSW 2470, taglines, hide pricing $380-$420, seconds $185, keyrings from $12, layby offered, custom branding",
+   "Ju's brief: Dec 28 11:37 PM ET post 'LOOKING FOR A WEBSITE WHIZ!' + their DM reply with site link asking what we'd improve first for browsing cowhide bags, rugs and country wear"
+  ],
+  "colors": {
+   "sampledFrom": "Their real header logo artwork (editmysite uploads): red #FA0001, sunset orange #FE8301, black; main logo burgundy #2B0000 family",
+   "primary": "#B33A12 deepened from the sunset orange-red family for contrast (Appeal Galore precedent)",
+   "dark": "#17100B warm near-black brown"
+  },
+  "fonts": {
+   "identified": "Site uses the 'square-market' font pair (Square Market grotesque); brand/poster art uses bold western slab lettering (their logo wordmark)",
+   "chosen": "Display 'DM Serif Display' (heavy heritage serif — closest library match to their western slab wordmark), body 'Barlow' (clean utilitarian sans, close to their site's neutral text), accent 'Fraunces'",
+   "checks": "(a) verified against their logo/poster lettering + site pair; (b) all three are highly legible faces — no script/display face in page text; the western slab character lives in their real logo artwork"
+  },
+  "pricePolicy": "AUD. Real published prices only: Seconds Cowhides $185 and Keyrings from $12 are Yonder's own published figures; the A-grade hide range $380-$420 is carried in the Cowhide Skins blurb text. Every other price is null (no price renders) — see fieldGaps.",
+  "fieldGaps": [
+   "Per-product online prices: their storefront loads prices client-side and this sandbox has no rendering-browser route through the egress proxy (Chromium CONNECT fails), so individual product prices could not be read. Prices left null except the published figures in pricePolicy. What fills it: read each product page's rendered price from a working browser and set shop.products[].price.",
+   "Store opening hours are not published on their site or posts found — the hours block uses online-store / in-store framing lines (structural placeholders, same treatment as Appeal Galore).",
+   "Phone number not published anywhere found — phone is null; email + address + the demo checkout carry the contact block.",
+   "Canva finish step could not run (Canva connector cannot upload local files — standing gap, same as Appeal Galore); heroes were finished with a PIL colour/contrast grade and crop instead. Raw generations are kept in the lead folder.",
+   "Reviews: none verified — reviews section omitted (empty array), rating null.",
+   "Their site is hosted on Square Online (Weebly). Research read only their public pages on their own domain; no squareup.com route, Square checkout or gift-card route was opened (Square ban). The mock's demo checkout is the factory's own client-side demo, unrelated to Square."
+  ]
+ },
+ "slug": "yonder-country",
+ "businessName": "Yonder Country",
+ "trade": "Country Store — Cowhides, Leather & Western Goods",
+ "town": "Casino, New South Wales",
+ "headline": "Yonder Country — Cowhides, Leather & Unique Country Finds, Casino NSW",
+ "about": "Yonder Country is a new & used country store at 99 Centre Street, Casino NSW — genuine cowhides, hand-tooled leather, hats, saddles and one-of-a-kind finds, in store and now online. In their own words: cowhides, leather and unique finds — something different awaits, and every piece is wild at heart and made to last.",
+ "address": "99 Centre Street, Casino NSW 2470",
+ "email": "yondercoffeeandcountry@gmail.com",
+ "phone": null,
+ "hours": [
+  {
+   "days": "Online Store",
+   "time": "Open around the clock"
+  },
+  {
+   "days": "In Store",
+   "time": "99 Centre Street, Casino NSW"
+  },
+  {
+   "days": "Questions",
+   "time": "yondercoffeeandcountry@gmail.com"
+  }
+ ],
+ "announcement": {
+  "hours": "Cowhides · Leather · Unique Finds — now online, shipped from Casino, NSW",
+  "mobilePill": "Casino, NSW",
+  "showAddress": true
+ },
+ "theme": {
+  "dark": "#17100B",
+  "primary": "#B33A12"
+ },
+ "fonts": {
+  "accent": "Fraunces",
+  "body": "Barlow",
+  "display": "DM Serif Display"
+ },
+ "vibe": "warm",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true,
+  "aurora": false,
+  "actionBar": false
+ },
+ "model3d": "horse",
+ "model3dTrade": "animals/equestrian — western country store (their logo is a rider-and-horse sunset mark)",
+ "logo": {
+  "alt": "Yonder Country — Casino, New South Wales",
+  "src": "generated/yonder-country-logo.png",
+  "withName": true
+ },
+ "hero": {
+  "background": {
+   "desktop": "generated/yonder-country-hero.jpg",
+   "mobile": "generated/yonder-country-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Casino, NSW · New & Used Country Store",
+  "headline": [
+   "Cowhides, Leather &",
+   "*Something Different Awaits.*"
+  ],
+  "subheadline": "Genuine cowhides, hand-tooled leather, hats, saddles and unique finds — **your little piece of the country in Casino**, now online.",
+  "primaryCta": {
+   "label": "Shop The Store",
+   "target": "shop"
+  },
+  "secondaryCta": {
+   "label": "Browse The Categories",
+   "target": "services"
+  },
+  "scrollCue": "Shop Now",
+  "stats": [
+   {
+    "label": "Departments in the store",
+    "value": "6"
+   },
+   {
+    "label": "Casino, NSW — visit in store",
+    "value": "99 Centre St"
+   },
+   {
+    "label": "Shipping from Casino, NSW",
+    "value": "Australia-wide"
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Shop",
+   "target": "shop"
+  },
+  {
+   "label": "Categories",
+   "target": "services"
+  },
+  {
+   "label": "The Range",
+   "target": "gallery"
+  },
+  {
+   "label": "How It Works",
+   "target": "process"
+  }
+ ],
+ "navCta": {
+  "label": "Shop The Store",
+  "target": "shop"
+ },
+ "ctaText": "Shop The Store",
+ "services": [
+  {
+   "name": "Hides & Skins",
+   "blurb": "Genuine cowhides, patchwork rugs, sheepskin and fox skins — every hide one of a kind in size, pattern and colour.",
+   "icon": "swatch",
+   "image": "generated/yonder-country-product-cowhide-skins.jpg",
+   "price": null
+  },
+  {
+   "name": "Bags, Wallets & Duffle",
+   "blurb": "Leather duffles, handbags, bum bags and toiletry bags built to be used hard and age well.",
+   "icon": "shopping-bag",
+   "image": "generated/yonder-country-product-leather-overnight-duffle.jpg",
+   "price": null
+  },
+  {
+   "name": "Leather Goods",
+   "blurb": "Full-grain wallets, journals, belts, collars and small leather goods — plus custom branding to make them yours.",
+   "icon": "tag",
+   "image": "generated/yonder-country-product-hawthorn-wallet.jpg",
+   "price": null
+  },
+  {
+   "name": "Horns & Skulls",
+   "blurb": "Longhorns, skulls and farmed croc skulls — statement pieces for the wall, cleaned and ready to hang.",
+   "icon": "star",
+   "image": "generated/yonder-country-product-horns-skulls.jpg",
+   "price": null
+  },
+  {
+   "name": "Country Goods",
+   "blurb": "Trucker caps, hip flasks, cushion covers and the one-off finds you won't see anywhere else.",
+   "icon": "gift",
+   "image": "generated/yonder-country-product-trucker-cap.jpg",
+   "price": null
+  },
+  {
+   "name": "Custom Branding",
+   "blurb": "Names and initials branded into leather — pick your letters and spell it out at checkout.",
+   "icon": "fire",
+   "image": "generated/yonder-country-product-branding.jpg",
+   "price": null
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Shop The Store",
+  "featuredLabel": "Shop This Category →",
+  "text": "Cowhides, bags, leather goods, horns and country goods — the full Yonder Country range in one shop, every piece photographed as it sits in the Casino store."
+ },
+ "gallery": {
+  "eyebrow": "THE RANGE",
+  "images": [
+   {
+    "alt": "Inside a rustic country store — cowhide rugs and tooled leather at golden hour — concept photo",
+    "src": "generated/yonder-country-hero.jpg"
+   },
+   {
+    "alt": "Yonder Country genuine cowhide skins — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-cowhide-skins.jpg"
+   },
+   {
+    "alt": "Yonder Country patchwork cowhide rug — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-patchwork-cowhide-rugs.jpg"
+   },
+   {
+    "alt": "Yonder Country leather overnight duffle — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-leather-overnight-duffle.jpg"
+   },
+   {
+    "alt": "Yonder Country horns and skulls — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-horns-skulls.jpg"
+   },
+   {
+    "alt": "Yonder Country signature trucker cap — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-trucker-cap.jpg"
+   },
+   {
+    "alt": "Yonder Country seconds cowhides — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-seconds-cowhides.jpg"
+   },
+   {
+    "alt": "Yonder Country tooled leather hip flask — real product photo from yondercountry.com.au",
+    "src": "generated/yonder-country-product-hip-flask.jpg"
+   }
+  ]
+ },
+ "process": {
+  "eyebrow": "How Ordering Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Genuine cowhides & full-grain leather",
+   "Every hide one of a kind — the piece you see is the piece you get",
+   "Custom branding available on leather gifts",
+   "Layby offered in store"
+  ],
+  "promisesTitle": "The Yonder Way",
+  "steps": [
+   {
+    "body": "Every department in one store — hides, bags, leather goods, horns and country goods — the full range in one place instead of scattered across posts.",
+    "icon": "shopping-bag",
+    "title": "Shop The Range"
+   },
+   {
+    "body": "Every hide is one of a kind in size, pattern and colour. The piece on the card is the piece that ships — no two are ever the same.",
+    "icon": "swatch",
+    "title": "Pick Your Piece"
+   },
+   {
+    "body": "Want it personal? Add custom branding letters to your cart and spell out the name or initials in the checkout notes.",
+    "icon": "fire",
+    "title": "Add Your Branding"
+   },
+   {
+    "body": "Orders ship from the Casino, NSW store, or pick up in person at 99 Centre Street.",
+    "icon": "truck",
+    "title": "Shipped Or Pick Up"
+   }
+  ]
+ },
+ "ctaBand": {
+  "bookLabel": "Shop The Store",
+  "callLabel": "Shop The Categories",
+  "kicker": "Cowhides · Saddles · Workwear · Unique Gifts",
+  "title": [
+   "Wild At Heart.",
+   "Made To Last."
+  ]
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Shop The Store",
+   "target": "shop"
+  },
+  "extraLink": null,
+  "kicker": "Yonder Country — New & Used Country Store · Casino, NSW",
+  "title": "Come Take A Wander Through Yonder."
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/yondercountry",
+  "instagram": "https://www.instagram.com/yondercountrynewandused"
+ },
+ "map": {
+  "query": "99 Centre Street, Casino NSW 2470",
+  "zoom": 15
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "guarantee": null,
+ "press": null,
+ "sections": [
+  "hero",
+  "shop",
+  "services",
+  "gallery",
+  "ctaBand",
+  "process"
+ ],
+ "lead": {
+  "askQuote": "LOOKING FOR A WEBSITE WHIZ!",
+  "askerName": "Yonder Country",
+  "askerHandle": null,
+  "platform": "Facebook",
+  "postDate": "2026-12-28",
+  "sourcePostUrl": null,
+  "contactMethod": "Facebook DM — replied to our ask-DM with their site link (yondercountry.com.au) and asked what we'd improve first for browsing cowhide bags, rugs and country wear",
+  "tier": 1
+ },
+ "shop": {
+  "eyebrow": "The Online Store",
+  "title": [
+   "Take A Wander",
+   "Through Yonder."
+  ],
+  "text": "The full Yonder Country range in one place — genuine cowhides, tooled leather, horns and country goods. Pick your piece, pick up in Casino or have it shipped, and check out from your phone.",
+  "note": "All prices in AUD. Most Yonder pieces are one-offs — pricing is being loaded piece by piece from the live store. Published figures shown where Yonder lists them: seconds cowhides $185 each, keyrings from $12, A-grade hides $380–$420.",
+  "featuredTitle": "Featured / Bestsellers",
+  "lookTitle": "Shop The Look",
+  "instagram": "https://www.instagram.com/yondercountrynewandused",
+  "instagramHandle": "@yondercountrynewandused",
+  "sizeGuide": {
+   "title": "Size Guide — Belts & Collars",
+   "head": [
+    "Item",
+    "Smallest",
+    "Largest",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Cowhide Belts",
+     "34",
+     "48",
+     "Each belt unique in pattern & colour"
+    ],
+    [
+     "Dog Collars",
+     "XS · 40cm",
+     "XL · 72cm",
+     "Leather or cowhide"
+    ]
+   ],
+   "note": "Sizes as listed on Yonder's own product pages."
+  },
+  "shipping": [
+   {
+    "icon": "truck",
+    "title": "Shipping & Pickup",
+    "body": "Orders ship from the Casino, NSW store — rates are calculated at checkout on the live store. In-store pickup is available at 99 Centre Street, Casino."
+   },
+   {
+    "icon": "tag",
+    "title": "One Of A Kind",
+    "body": "Hides and vintage pieces are one-offs: the exact piece in the photo is the piece you get. Colours can differ slightly in photos to the real thing."
+   },
+   {
+    "icon": "shield-check",
+    "title": "Secure Checkout",
+    "body": "Checkout runs through a secure payment provider on the live store. This concept page never takes a real payment."
+   }
+  ],
+  "newsletter": {
+   "title": "Fresh Stock First",
+   "text": "New hides, seconds and one-off finds land in store and online — join the list and hear about them before they go.",
+   "buttonLabel": "Sign Up",
+   "successMessage": "You're on the list — fresh stock news is headed your way."
+  },
+  "products": [
+   {
+    "id": "cowhide-skins",
+    "name": "Cowhide Skins",
+    "category": "Hides & Skins",
+    "price": null,
+    "badge": "One Of A Kind",
+    "blurb": "Genuine cowhides — every hide unique in size, pattern and colour. Yonder's A-grade hides run $380–$420 depending on the piece.",
+    "image": "generated/yonder-country-product-cowhide-skins.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": true,
+    "concept": false
+   },
+   {
+    "id": "patchwork-cowhide-rugs",
+    "name": "Patchwork Cowhide Rugs",
+    "category": "Hides & Skins",
+    "price": null,
+    "badge": "Handmade",
+    "blurb": "Patchwork rugs stitched from genuine cowhide — no two rugs alike, each one its own pattern.",
+    "image": "generated/yonder-country-product-patchwork-cowhide-rugs.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": true,
+    "concept": false
+   },
+   {
+    "id": "seconds-cowhides",
+    "name": "Seconds Cowhides",
+    "category": "Hides & Skins",
+    "price": 185,
+    "badge": "Seconds",
+    "blurb": "Cowhide seconds at a fraction of A-grade money — $185 each, Yonder's published price. Limited stock; when they're gone, they're gone.",
+    "image": "generated/yonder-country-product-seconds-cowhides.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "exotic-sheepskin",
+    "name": "Exotic Sheepskin",
+    "category": "Hides & Skins",
+    "price": null,
+    "badge": null,
+    "blurb": "Uniquely patterned sheepskins, approx. 114cm × 70cm — throws, floor pieces and pure comfort.",
+    "image": "generated/yonder-country-product-exotic-sheepskin.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "fox-skins",
+    "name": "Fox Skins",
+    "category": "Hides & Skins",
+    "price": null,
+    "badge": null,
+    "blurb": "Each fox skin unique, approx. 124cm nose to end of tail.",
+    "image": "generated/yonder-country-product-fox-skins.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "ladies-handbags",
+    "name": "Ladies Handbags",
+    "category": "Bags, Wallets & Duffle",
+    "price": null,
+    "badge": null,
+    "blurb": "Cowhide and leather handbags — the range turns over with the stock, and every bag carries its own pattern.",
+    "image": "generated/yonder-country-product-ladies-handbags.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "leather-overnight-duffle",
+    "name": "Leather Overnight Duffle — Munich",
+    "category": "Bags, Wallets & Duffle",
+    "price": null,
+    "badge": "Bestseller",
+    "blurb": "The Weekender: classic zip-top leather duffle with two end pockets, an internal pocket and a detachable leather strap — a workhorse for travel, gym or town.",
+    "image": "generated/yonder-country-product-leather-overnight-duffle.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": true,
+    "concept": false
+   },
+   {
+    "id": "leather-bum-bag",
+    "name": "Leather Bum Bag — The Jack",
+    "category": "Bags, Wallets & Duffle",
+    "price": null,
+    "badge": null,
+    "blurb": "Genuine cow leather waist pack with easy-access zip pockets and a rear pocket strapped safe against your body.",
+    "image": "generated/yonder-country-product-leather-bum-bag.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "leather-phone-bag",
+    "name": "Leather Phone Bag — Crossbody",
+    "category": "Bags, Wallets & Duffle",
+    "price": null,
+    "badge": null,
+    "blurb": "Slim vintage-leather crossbody for phone, cards, keys and cash — oiled leather with its own grain, D-rings and swivel hooks built for daily use.",
+    "image": "generated/yonder-country-product-leather-phone-bag.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "leather-toiletry-bag",
+    "name": "Leather Toiletry Bag — Geelong",
+    "category": "Bags, Wallets & Duffle",
+    "price": null,
+    "badge": null,
+    "blurb": "Spacious leather toiletry bag — one main compartment, two zip side pockets and an extra zip pocket inside.",
+    "image": "generated/yonder-country-product-leather-toiletry-bag.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "hawthorn-wallet",
+    "name": "Hawthorn Bifold Wallet",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Vintage bifold in distressed Sandal leather with contrast tan stitching and a coin pocket — softens and deepens in patina with use.",
+    "image": "generated/yonder-country-product-hawthorn-wallet.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "hunter-wallet",
+    "name": "Hunter Leather Wallet — RFID",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": "RFID Lined",
+    "blurb": "Cowhide hunter wallet with German-made 5-layer woven RFID lining — privacy and security built into the leather.",
+    "image": "generated/yonder-country-product-hunter-wallet.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "outlaw-biker-wallet",
+    "name": "Outlaw Biker Wallet With Chain",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Rugged trifold in distressed hunter leather, debossed motorcycle front and a detachable brass curb chain — road-worn character that ages well.",
+    "image": "generated/yonder-country-product-outlaw-biker-wallet.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "coin-purse",
+    "name": "Black Leather Coin Purse",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Full-grain cow leather coin purse — compact and unisex, keeps coins secure on a quick errand or a night out.",
+    "image": "generated/yonder-country-product-coin-purse.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "leather-journal",
+    "name": "Leather Journal — Wren",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Refillable leather journal with wrap closure in Sandal leather — warm tan stitching and a wrap-and-knot leather tie.",
+    "image": "generated/yonder-country-product-leather-journal.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "keychain",
+    "name": "Keychain",
+    "category": "Leather Goods",
+    "price": 12,
+    "badge": "From $12",
+    "blurb": "Cowhide and leather keyrings — Yonder's published range starts at $12.",
+    "image": "generated/yonder-country-product-keychain.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "cowhide-belts",
+    "name": "Cowhide Belts",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Cowhide fur outer, suede inner, heavy dark pewter buckle — every belt unique in pattern and colour.",
+    "image": "generated/yonder-country-product-cowhide-belts.jpg",
+    "sizes": [
+     "34",
+     "36",
+     "38",
+     "40",
+     "42",
+     "44",
+     "46",
+     "48"
+    ],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "dog-collars",
+    "name": "Dog Collars",
+    "category": "Leather Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "Leather or cowhide dog collars, from XS at 40cm to XL at 72cm.",
+    "image": "generated/yonder-country-product-dog-collars.jpg",
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "horns-skulls",
+    "name": "Horns & Skulls",
+    "category": "Horns & Skulls",
+    "price": null,
+    "badge": "One Of A Kind",
+    "blurb": "Mounted longhorns and skulls — the statement pieces Yonder is known for, cleaned and ready to hang.",
+    "image": "generated/yonder-country-product-horns-skulls.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "croc-skull",
+    "name": "Croc Skull",
+    "category": "Horns & Skulls",
+    "price": null,
+    "badge": null,
+    "blurb": "Hand-cleaned, taxidermied skulls from farmed Northern Territory saltwater crocodiles, prepared under National Parks & Wildlife rules.",
+    "image": "generated/yonder-country-product-croc-skull.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "trucker-cap",
+    "name": "Yonder Country Signature Trucker Cap",
+    "category": "Country Goods",
+    "price": null,
+    "badge": "Signature",
+    "blurb": "Custom designed with CTC Country Trucker Caps — fully adjustable, YONDER across the front.",
+    "image": "generated/yonder-country-product-trucker-cap.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": true,
+    "concept": false
+   },
+   {
+    "id": "hip-flask",
+    "name": "Hip Flask",
+    "category": "Country Goods",
+    "price": null,
+    "badge": null,
+    "blurb": "7oz stainless steel flask elaborately wrapped in tooled leather, some with cowhide features.",
+    "image": "generated/yonder-country-product-hip-flask.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   },
+   {
+    "id": "branding",
+    "name": "Custom Branding",
+    "category": "Country Goods",
+    "price": null,
+    "badge": "Made To Order",
+    "blurb": "Make a gift extra special — select each letter you'd like branded, add them to your cart, and spell out the name or initials in the checkout notes.",
+    "image": "generated/yonder-country-product-branding.jpg",
+    "sizes": [],
+    "colors": [],
+    "featured": false,
+    "concept": false
+   }
+  ]
+ }
+}
