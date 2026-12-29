@@ -435,7 +435,7 @@ export function buildSite(j, core, ctx) {
   const grounds = opt('grounds', ['light', 'dark'], vibe.grounds || 'dark')
   const TONES = {
     light: { hero: 'light', ctaBand: 'brand', services: 'light', shop: 'light', gallery: 'tint', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'tint', footer: 'dark' },
-    dark: { hero: 'dark', ctaBand: 'brand', services: 'light', shop: 'light', gallery: 'light', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'dark', footer: 'dark' },
+    dark: { hero: 'dark', ctaBand: 'brand', services: 'light', shop: 'dark', gallery: 'light', process: 'dark', booking: 'light', guarantee: 'brand', reviews: 'dark', footer: 'dark' },
   }
   const style = {
     vibe: vibeName,

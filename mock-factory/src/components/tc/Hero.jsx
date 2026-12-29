@@ -8,11 +8,17 @@ import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { Title, Rich, Arrow, CountUp } from './ui'
 import { useIntroPhase } from './intro'
+import ShopHero from './ShopHero'
 
 const EASE = [0.16, 1, 0.3, 1]
 const fadeIn = (play, base) => (delay) => ({ initial: { opacity: 0, y: 14 }, animate: play ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }, transition: { duration: 1, delay: base + delay, ease: EASE } })
 
+/** Storefront mocks (a "shop" block in the JSON) get the full-bleed editorial hero; everyone else the standard one. */
 export default function Hero({ m }) {
+  return m.site.shop ? <ShopHero m={m} /> : <StandardHero m={m} />
+}
+
+function StandardHero({ m }) {
   const { site } = m
   const h = site.hero
   const tone = site.style.tones.hero === 'dark' ? 'dark' : 'light'

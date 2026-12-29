@@ -61,7 +61,7 @@ export default function SitePage({ m }) {
     ...(site.cursor ? { '--cursor-dark': `url(${site.cursor.dark || site.cursor.light})` } : {}),
   }
   return (
-    <div style={style} data-mock={m.slug} data-vibe={S.vibe} data-eyebrow={S.eyebrow} data-align={S.align} {...(site.cursor ? { 'data-cursor': '' } : {})} className="font-body antialiased">
+    <div style={style} data-mock={m.slug} data-vibe={S.vibe} data-eyebrow={S.eyebrow} data-align={S.align} {...(site.cursor ? { 'data-cursor': '' } : {})} {...(site.shop ? { 'data-shop': '' } : {})} className="font-body antialiased">
       <style dangerouslySetInnerHTML={{ __html: site.fontCss }} />
       {(site.fontPreload || []).map((f) => <link key={f} rel="preload" href={f} as="font" type="font/woff2" crossOrigin="anonymous" />)}
       {m.model?.points && site.effects.particles && <link rel="preload" href={m.model.points} as="fetch" crossOrigin="anonymous" />}

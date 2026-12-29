@@ -20,21 +20,39 @@ const BagGlyph = (p) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}><path d="M5.5 8h13l-1 12.5h-11L5.5 8Z" /><path d="M9 10V6.5a3 3 0 0 1 6 0V10" /></svg>
 )
 
-/** Cart button with a live count badge — only on storefront mocks (site.shop). */
-function CartButton({ m, className = '' }) {
+/** Cart button with a live count badge — only on storefront mocks (site.shop). `labelled` = the desktop pill. */
+function CartButton({ m, labelled = false, className = '' }) {
   const count = useCartCount(m.slug)
+  const label = count ? `Open cart, ${count} item${count === 1 ? '' : 's'}` : 'Open cart'
+  if (labelled) {
+    return (
+      <button type="button" onClick={openCart} aria-label={label} className={`shop-cart-btn ${className}`}>
+        <BagGlyph className="w-[18px] h-[18px]" />
+        <span>Cart</span>
+        <span key={count} className={`shop-cart-count ${count ? 'is-on' : ''}`} aria-hidden>{count}</span>
+      </button>
+    )
+  }
   return (
-    <button
-      type="button" onClick={openCart} aria-label={count ? `Open cart, ${count} item${count === 1 ? '' : 's'}` : 'Open cart'}
-      className={`relative ${className}`}
-    >
+    <button type="button" onClick={openCart} aria-label={label} className={`relative shop-cart-icon ${className}`}>
       <BagGlyph className="w-5 h-5" />
-      {count > 0 && (
-        <span className="absolute -right-2 -top-2 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-[rgb(var(--hl))] px-1 text-[10px] font-extrabold text-primary-950 ring-2 ring-[rgb(var(--paper))]">
-          {count}
-        </span>
-      )}
+      {count > 0 && <span key={count} className="shop-cart-count is-on" aria-hidden>{count}</span>}
     </button>
+  )
+}
+
+/** Storefront announcement bar: one clean centred line (short on phones), slides away on scroll. */
+function Announce({ m }) {
+  const a = m.site.announcement
+  const long = a.hours || m.town
+  const short = a.mobilePill || m.town
+  return (
+    <div className="shop-announce">
+      <p className="label container">
+        <span className="hidden md:inline">{long}</span>
+        <span className="md:hidden">{short}{a.mobilePill && m.town ? <><i aria-hidden />{m.town}</> : null}</span>
+      </p>
+    </div>
   )
 }
 
@@ -69,7 +87,8 @@ export default function Header({ m }) {
   useEffect(() => { document.documentElement.style.overflow = open ? 'hidden' : '' }, [open])
 
   return (
-    <header className={`site-header tone-${tone} ${scrolled ? 'is-scrolled' : ''}`}>
+    <header className={`site-header tone-${tone} ${scrolled ? 'is-scrolled' : ''}${site.shop ? ` has-announce ${open ? 'menu-open' : ''}` : ''}`}>
+      {site.shop ? <Announce m={m} /> : (
       <div className="info-strip hidden md:flex">
         <div className="container flex items-center justify-between label !text-[10.5px]">
           <div className="flex items-center gap-7">
@@ -80,16 +99,17 @@ export default function Header({ m }) {
           {site.announcement.hours && <span>{site.announcement.hours}</span>}
         </div>
       </div>
+      )}
 
       <div className="nav-bar">
         <nav className="container nav-row">
           <a href="#top" className={`shrink-0 h-[30px] md:h-[34px] flex items-center ${site.logoWithName ? 'max-w-[80vw] md:max-w-[400px]' : 'max-w-[58vw] md:max-w-[250px]'}`} aria-label={`${m.businessName} — home`}>
             <Logo site={site} name={m.businessName} surface={tone} className="h-full" />
           </a>
-          <div className="hidden md:flex items-center gap-8 ml-auto">
+          <div className={`hidden md:flex items-center gap-8 ml-auto${site.shop ? ' shop-nav' : ''}`}>
             {nav.map((item, i) => <a key={item.label} href={item.href} className={`nav-link ${i === active ? 'is-on' : ''}`}>{item.label}</a>)}
           </div>
-          {site.shop && <CartButton m={m} className="icon-btn ml-4 hidden md:inline-grid" />}
+          {site.shop && <CartButton m={m} labelled className="ml-4" />}
           {site.navCta && <a href={site.navCta.href} className="hidden md:inline-flex btn-cta btn-cta-primary nav-cta ml-4">{site.navCta.label}</a>}
           <div className="md:hidden ml-auto flex items-center gap-2">
             {site.shop && <CartButton m={m} className="icon-btn" />}

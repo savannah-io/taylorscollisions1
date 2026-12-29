@@ -92,3 +92,27 @@ export function useCartUi() {
 
 export function openCart() { ui = { open: true }; emitUi() }
 export function closeCart() { ui = { open: false }; emitUi() }
+
+/** Ask the shop section to open a product's detail view (used by the storefront hero). */
+const VIEW_EVENT = 'mock-shop:view'
+export function viewProduct(id) {
+  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent(VIEW_EVENT, { detail: id }))
+}
+export function onViewProduct(cb) {
+  const h = (e) => cb(e.detail)
+  window.addEventListener(VIEW_EVENT, h)
+  return () => window.removeEventListener(VIEW_EVENT, h)
+}
+
+/** Page scroll lock shared by the overlays (product view, cart drawer); counted, so they can stack. */
+let locks = 0
+export function lockScroll() {
+  if (locks++ === 0) document.documentElement.style.overflow = 'hidden'
+  let done = false
+  return () => { if (done) return; done = true; if (--locks === 0) document.documentElement.style.overflow = '' }
+}
+
+/** Demo shipping maths, shown as "demo" wherever it appears. */
+export const FREE_SHIP_OVER = 100
+export const SHIP_FLAT = 8.95
+export const shippingFor = (subtotal) => (subtotal >= FREE_SHIP_OVER || subtotal === 0 ? 0 : SHIP_FLAT)

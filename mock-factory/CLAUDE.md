@@ -42,6 +42,25 @@ Logos are cleaned in `scripts/lib/logo.mjs` (background keyed out, luma measured
 mock JSON → `scripts/lib/site.mjs` (defaults + theme + fonts) → `prepare.mjs` (assets) →
 `SitePage.jsx`. framer-motion is pinned with motion-dom 12.9.1 (package.json overrides).
 
+## Storefront: the `shop` block (only `appeal-galore` has one today)
+A mock with a `shop` block is a storefront. Everything storefront-specific is gated on
+`site.shop` and styled with the `.shop-*` classes at the end of `globals.css` (unlayered, so they
+outrank Tailwind utilities on the same element: never set `display` there and expect `hidden` to win):
+- `Hero.jsx` hands over to `ShopHero.jsx` (full-bleed image, `*starred*` headline words in the gold
+  gradient, ruled stats strip, quick-view card). Same `hero.*` fields, no new JSON.
+- `Header.jsx` swaps the info strip for the announcement bar (`announcement.hours`; phones show
+  `announcement.mobilePill` + town) and adds the cart button with the live count.
+- `ShopSection.jsx` (featured rail, filter pills, search, grid, product view, info, size guide,
+  look strip, newsletter), `CartDrawer.jsx` (drawer, demo checkout, confirmation, phone cart bar)
+  and `cart.js` (the client-side store). The shop sits on the dark ground on dark-ground vibes
+  (`TONES.dark.shop` in `site.mjs`).
+- Overlays render outside `.z-content` (it is a stacking context under the fixed header) and carry
+  `data-lenis-prevent`. The stage figure is parked off-screen in the hero and the shop
+  (`.shop-hero__stage`), so nothing moves behind the image or the products.
+- Still a demo: no form `action`, no `fetch`; `shop.note` (demo prices) shows in the shop header and
+  at checkout, "Concept photo" chips follow `products[].concept`, and Shop The Look links only
+  non-concept photos to Instagram. Never loosen any of that.
+
 ## Starter, presets, placeholders
 `mocks/starter.json` is the template every mock is copied from (placeholders, live at /starter/).
 `scripts/lib/validate.mjs` PLACEHOLDER_RE: on non-starter mocks, placeholders in essential fields
