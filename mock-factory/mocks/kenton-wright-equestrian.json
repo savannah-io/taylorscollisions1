@@ -1,0 +1,347 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-29T18:52-05:00",
+    "stage": "FRESH-IMMEDIATE build (Master Tracker row 715): research packet pre-saved; phone/email/address corroborated this run on wwarena.com homepage + contact page + services page (tel:509-435-3590, kentwright1@hotmail.com, 85207 Telephone Pole Rd); real WoW logo pulled from wwarena.com header and hand-matted locally; 7 hyper-real generated images realism-inspected PASS; heroes desktop+mobile large-subject PASS. NO SEND this run (Dec 29 platform send hard-stop) — build+publish+verify only."
+   }
+  ],
+  "builtFrom": [
+   "Facebook post Dec 29, 2026 1:59 PM EST by Kenton Wright Equestrian page: existing site has malware issues / Bluehost move, wants site to showcase facility, horses, sale program (proof link in lead).",
+   "wwarena.com fetched Dec 29, 2026: homepage (40-acre facility, father-and-son Kenton & Maverick 'Pavito' Wright, 25+ years facility management, full-size dressage court, outdoor arena with spectator seating, covered event area, cattle on site, trail obstacles, rivers), contact page (phone/email/address), services page (current published prices: Full Training $2,500/mo, Full Care Boarding $1,000/mo, day/overnight stall $30/night, haul-in $20/horse, half-hour lesson $100, lesson horse $25, camping rates).",
+   "Research packet in mock-assets/kenton-wright-equestrian/research-packet.md (USAWE team rider record, 2025 fee schedule, Lusitano/working equitation focus)."
+  ],
+  "colors": {
+   "primary": "#24513A",
+   "dark": "#0C1A12",
+   "source": "The business's published branding is a black 'WoW' wordmark on white (wwarena.com). Palette pairs that near-black with a deep Walla Walla Valley green drawn from the facility's green-roof event structures and pasture setting shown across its own site imagery — recorded as a design match, not a sampled hex."
+  },
+  "fieldGaps": [
+   "hours: NO clock hours are published on wwarena.com (homepage/contact/services checked Dec 29, 2026). A single-source directory listing gives Sun-Sat 8 AM-8 PM, uncorroborated on the business's own site or Facebook page this run — NOT used. JSON carries descriptive rows only (training/lessons by appointment; full-care boarding with daily cleaning + twice-daily feeding). Never invented.",
+   "price discrepancy recorded: the 2025 fee schedule on wwarena.com lists Full Training $2,000/mo, Private Lesson $60, Lesson Horse $20, while the live services page lists Full Training $2,500/mo, half-hour lesson $100, lesson horse $25. The mock uses the live services-page prices; the older schedule is not presented as current.",
+   "logo: real 'WoW' wordmark pulled from wwarena.com's own header (2023 logo file) — the schema WW-Logo.png URL returns 404/a Bluehost HTML page, consistent with the poster's malware/host complaint. Header mark hand-matted locally (white ground keyed to true transparency), QA clean on white/mid-tone/cream; black-on-dark is low contrast, factory logo handling picks per-surface variant as on prior builds. Step 1 of the sourcing order: real logo, found.",
+   "sale horses: no individual horse is listed as for sale — Quiero KD and Lidador Carvalhos are competition horses, NOT confirmed sale horses, and are not presented as for sale anywhere on the mock. Sales service is described as a program only.",
+   "reviews: none verified this run — rating/reviewCount/reviews left null, no reviews section ships.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "image count: 7 distinct generated images reused across hero/services/gallery/story slots (14 instances) — recorded honestly. Generated images are concept photos (alt text says so), not presented as the business's real photos."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Manrope",
+    "display": "Playfair Display"
+   },
+   "dec1Checks": "(a) BRANDING — the business's published mark is a clean, high-contrast black wordmark with no decorative face; an elegant editorial serif fits its dressage / Lusitano / working-equitation competition positioning and its premium training price point. (b) READABILITY — Playfair Display headings + Manrope body are clean and highly legible; no script/display face in page text.",
+   "identified": "No published brand typeface found — wwarena.com uses generic WordPress theme type; the WoW wordmark is a plain geometric sans letterform.",
+   "why": "Playfair Display/Manrope/Newsreader is distinct from Mill Creek Equestrian (Cormorant Garamond/Lato) and Yosemite Trails (Fraunces/Barlow) and matches a premium dressage program."
+  }
+ },
+ "about": "Kenton Wright Equestrian is home to WW Arena, a forty-acre training and boarding facility at the base of the Blue Mountains in Oregon's Walla Walla Valley, run by father-and-son duo Kenton and Maverick 'Pavito' Wright. Kenton — a sixth-generation rancher and USAWE Team Rider — leads a program built around Lusitanos, dressage and working equitation, with over 25 years of experience managing equestrian facilities for competitive show horses. The facility pairs a full-size dressage court and outdoor arena with rivers, trail obstacles and cattle on site, so horses train in the real world, not just the ring.",
+ "address": "85207 Telephone Pole Rd, Milton-Freewater, OR 97862",
+ "announcement": {
+  "hours": "Training · Boarding · Lessons · Sales — By Appointment",
+  "mobilePill": "WW Arena · Milton-Freewater, OR",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Milton-Freewater, OR · Call (509) 435-3590",
+  "cardTitle": "Ask About Training & Boarding",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you interested in?",
+   "placeholder": "Full training, boarding, lessons, a sale horse, an event…"
+  },
+  "eyebrow": "Training, Boarding & Event Questions",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Your horse, your goals, your dates…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Call the arena or send a request — training, boarding, lessons, sales and facility rental all start with a conversation with Kenton.",
+  "title": [
+   "Talk To",
+   "The Arena"
+  ]
+ },
+ "businessName": "Kenton Wright Equestrian",
+ "ctaBand": {
+  "bookLabel": "Ask About A Spot ↓",
+  "callLabel": "See Training & Rates",
+  "kicker": "Full Training · Full Care Boarding · Lessons · Sales · Events",
+  "title": [
+   "Your Horse, Trained",
+   "*The Right Way*"
+  ]
+ },
+ "ctaText": "See Training & Rates",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "kentwright1@hotmail.com",
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Manrope",
+  "display": "Playfair Display"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Ask About A Spot",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "WW Arena · Milton-Freewater, OR · Walla Walla Valley",
+  "title": "Kenton Wright Equestrian."
+ },
+ "gallery": {
+  "eyebrow": "AT WW ARENA",
+  "images": [
+   {
+    "alt": "A grey Lusitano in collected dressage work in the outdoor arena — concept photo",
+    "src": "generated/kenton-wright-equestrian-hero.jpg"
+   },
+   {
+    "alt": "Working equitation training over a trail obstacle bridge, cattle on site — concept photo",
+    "src": "generated/kenton-wright-equestrian-service-training.jpg"
+   },
+   {
+    "alt": "A private lesson in the full-size dressage court — concept photo",
+    "src": "generated/kenton-wright-equestrian-service-lessons.jpg"
+   },
+   {
+    "alt": "Full care boarding — a horse led down the barn aisle — concept photo",
+    "src": "generated/kenton-wright-equestrian-service-boarding.jpg"
+   },
+   {
+    "alt": "A Lusitano stallion in pasture at golden hour — concept photo",
+    "src": "generated/kenton-wright-equestrian-service-sales.jpg"
+   },
+   {
+    "alt": "The 40-acre facility — dressage court, covered event area and trailer parking — concept photo",
+    "src": "generated/kenton-wright-equestrian-service-facility.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Equestrian Training, Boarding & Sales in Milton-Freewater, Oregon",
+ "hero": {
+  "background": {
+   "desktop": "generated/kenton-wright-equestrian-hero.jpg",
+   "mobile": "generated/kenton-wright-equestrian-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Milton-Freewater, Oregon · WW Arena · Walla Walla Valley",
+  "headline": [
+   "Top-Level Equine",
+   "*Athletes, Developed Here*"
+  ],
+  "primaryCta": {
+   "label": "See Training & Rates",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Ask About A Spot",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Full training with board & coaching, per month",
+    "value": "$2,500"
+   },
+   {
+    "label": "Training & boarding facility in the Walla Walla Valley",
+    "value": "40 Acres"
+   },
+   {
+    "label": "Managing facilities for competitive show horses",
+    "value": "25+ Years"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Training & Lessons",
+   "time": "By appointment — call (509) 435-3590"
+  },
+  {
+   "days": "Full Care Boarding",
+   "time": "Daily stall cleaning · Feeding twice a day · Owners live on site"
+  },
+  {
+   "days": "Day & Overnight Stays",
+   "time": "Stalls from $30/night · Haul-in $20 per horse"
+  },
+  {
+   "days": "Events & Facility Rental",
+   "time": "By booking — covered event area, dressage court, trailer parking for 80+"
+  },
+  {
+   "days": "Location",
+   "time": "85207 Telephone Pole Rd, Milton-Freewater, OR 97862"
+  },
+  {
+   "days": "Phone",
+   "time": "(509) 435-3590"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerName": "Kenton Wright Equestrian",
+  "notes": "FRESH-IMMEDIATE (Master Tracker row 715). Facebook post Dec 29, 2026 1:59 PM EST on the business page: existing site (wwarena.com) has malware issues, considering moving hosts from Bluehost, wants website work to showcase facility, horses and sale program; 23 comments, unresolved in hunt record. Has-website REDESIGN mock with honest redesign framing. Post+20 min passed. NOT SENT by this build run — Dec 29 platform send hard-stop; send a later run after a fresh empty-thread check.",
+  "platform": "Facebook",
+  "postDate": "2026-12-29",
+  "sourcePostUrl": "https://www.facebook.com/kentonwrightequestrian/posts/pfbid03xGH2Zvb8QUiYVgAA5kHEnsASCCwmrpaDTAtpgUwuuaG2JD51YGeiueoKsrDg5UJl",
+  "sourceUrl": "https://www.facebook.com/kentonwrightequestrian/posts/pfbid03xGH2Zvb8QUiYVgAA5kHEnsASCCwmrpaDTAtpgUwuuaG2JD51YGeiueoKsrDg5UJl"
+ },
+ "logo": {
+  "alt": "WW Arena — Kenton Wright Equestrian",
+  "src": "generated/kenton-wright-equestrian-logo.png",
+  "withName": true
+ },
+ "map": {
+  "query": "85207 Telephone Pole Rd, Milton-Freewater, OR 97862",
+  "zoom": 13
+ },
+ "model3d": "horse",
+ "model3dTrade": "equestrian",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Training & Boarding",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Ask About A Spot",
+  "target": "schedule"
+ },
+ "phone": "(509) 435-3590",
+ "press": null,
+ "process": {
+  "eyebrow": "The WW Arena Way",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Sixth-generation rancher — riding since childhood",
+   "USAWE Team Rider, USDF + USAWE medalist",
+   "Lusitanos & working equitation specialists",
+   "Owners live on site — horses watched daily"
+  ],
+  "promisesTitle": "Why Riders Choose Kenton",
+  "steps": [
+   {
+    "body": "Training uses the whole property — the natural outdoors, rivers and trail obstacles, plus cattle on site for training activities — alongside the full-size dressage court.",
+    "icon": "sun",
+    "title": "Train In The Real World"
+   },
+   {
+    "body": "We take the appropriate time for each horse and make sure you and your horse get the best training experience possible — no rushing a horse through a program.",
+    "icon": "heart",
+    "title": "Time For Every Horse"
+   },
+   {
+    "body": "Full-time staff feed twice a day and clean stalls daily, with Purina products, alfalfa grown on site and high-altitude grass hay — and the owners live on site.",
+    "icon": "shield-check",
+    "title": "Full Care, Every Day"
+   },
+   {
+    "body": "Kenton's focus now includes preparing youth riders and horses for the Junior World Championships in 2027 — the same standard applied to every horse in the barn.",
+    "icon": "trophy",
+    "title": "Built For Competition"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "A full month of training, board and/or coaching with Kenton Wright — riding sessions, ground handling and owner lessons, about five sessions a week, at a facility built for competitive show horses. $2,500 per month, per the published services page.",
+   "icon": "trophy",
+   "image": "generated/kenton-wright-equestrian-service-training.jpg",
+   "name": "Full Training — $2,500/mo"
+  },
+  {
+   "blurb": "A 12x12 box stall, oversized 12x18 box stall, or outdoor paddock. Stalls and paddocks cleaned daily, hay fed twice a day, and full use of the facilities included. $1,000 per month.",
+   "icon": "home",
+   "image": "generated/kenton-wright-equestrian-service-boarding.jpg",
+   "name": "Full Care Boarding — $1,000/mo"
+  },
+  {
+   "blurb": "Private coaching with Kenton Wright — half-hour lessons at $100, with a lesson horse available for $25 depending on availability and suitability.",
+   "icon": "user-group",
+   "image": "generated/kenton-wright-equestrian-service-lessons.jpg",
+   "name": "Lessons — $100 / Half Hour"
+  },
+  {
+   "blurb": "A sale program that showcases horses properly, plus breeding stallions standing at WW Arena — breeding and stallion/mare care available upon request. Ask Kenton what's currently available.",
+   "icon": "sparkles",
+   "image": "generated/kenton-wright-equestrian-service-sales.jpg",
+   "name": "Horse Sales & Breeding Stallions"
+  },
+  {
+   "blurb": "A covered event area with speaker system and LED lighting, outdoor arena with spectator seating, competition obstacle course, full-size dressage court, ADA-accessible bathrooms with showers, and parking for 80+ trucks and trailers.",
+   "icon": "calendar",
+   "image": "generated/kenton-wright-equestrian-service-facility.jpg",
+   "name": "Event Facility & Rental"
+  },
+  {
+   "blurb": "Day and overnight stalls from $30/night per horse, outdoor pens $25/night, haul-in access to the full property for $20 per horse, plus dry and hookup camping from $20/night.",
+   "icon": "truck",
+   "image": "generated/kenton-wright-equestrian-hero.jpg",
+   "name": "Day Stays, Haul-In & Camping"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Training · Boarding · Lessons · Sales · Events",
+  "featuredLabel": "See This →",
+  "text": "Training, lessons, horse sales and facility rental at a forty-acre arena in the Walla Walla Valley — with the published rates up front.",
+  "title": "The Program."
+ },
+ "slug": "kenton-wright-equestrian",
+ "social": {
+  "facebook": "https://www.facebook.com/kentonwrightequestrian",
+  "instagram": "https://www.instagram.com/kentonwrightequestrian/"
+ },
+ "theme": {
+  "dark": "#0C1A12",
+  "primary": "#24513A"
+ },
+ "town": "Milton-Freewater, Oregon",
+ "trade": "Equestrian training, boarding & sales",
+ "vibe": "editorial"
+}
