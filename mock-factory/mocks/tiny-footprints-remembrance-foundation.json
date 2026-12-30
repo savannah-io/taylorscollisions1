@@ -1,0 +1,348 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-29T20:52-05:00",
+    "stage": "FRESH-IMMEDIATE build (Master Tracker row 720): built ONLY from the verified research packet in mock-assets/tiny-footprints-remembrance-foundation/research-packet.md; 7 hyper-real generated images realism-inspected PASS; heroes desktop+mobile; created logo (step 3, none exists) hand-matted locally. NO SEND this run — build+publish+verify only, per task instruction."
+   }
+  ],
+  "builtFrom": [
+   "Facebook ask Dec 29, 2026 by Katie Ouillette-Harrington (shared by Christiana Maria, AskMidland): ISO a skilled website developer for Tiny Footprints Remembrance Foundation — nonprofit/informational site with donation/event pages (proof link in lead).",
+   "Research packet (Run 566, Dec 29, 2026): WNEM coverage (founder Katie, 3rd-year 5K), Runzy/Run This event pages in Katie's own words (May 2023 origin: twin Piper lost in utero at 31 weeks, survivor Juniper delivered 10 days later, 29 days NICU; proceeds to Covenant NICU, Noah's Footprints bereavement program, free miscarriage care kits), Big Sky Wellness sponsor page (mission, Great Lakes Bay Region), City of Midland council agenda Apr 22, 2024 (5K on Pere Marquette Rail Trail, phone as event contact), Runzy next edition 2027-10-09 ($30 tickets, 9 AM registration, food trucks, raffle, face painting)."
+  ],
+  "colors": {
+   "dark": "#1B2A24",
+   "primary": "#5F7263",
+   "source": "No brand colours are published by the foundation (packet: none found). Palette is a design match recorded as such, not a sampled hex: soft sage green + blush pink drawn from the foundation's remembrance theme and carried consistently through the generated imagery and the created logo."
+  },
+  "fieldGaps": [
+   "phone: (989) 313-1544 is Katie Ouillette-Harrington's publicly published responsible-party/event contact in the City of Midland council agenda (Apr 22, 2024) for this 5K — it is NOT a verified foundation office line. Used with this flag, per the research packet.",
+   "email: none found — left null; contact block is carried by phone + Midland, MI location + the booking form.",
+   "address: no street address is published — address left null; map field set to the real locality 'Midland, MI' only, never invented.",
+   "hours: none published — JSON carries descriptive rows only (annual October 5K, next edition Oct 9, 2027 with 9 AM race-day registration; support by request). Never invented.",
+   "logo: CREATED because none exists (step 3 of the sourcing order) — no real logo was found in the packet or a genuine search. Created mark: two tiny footprints (blush + sage) forming a heart beside 'Tiny Footprints' serif lettering and 'REMEMBRANCE FOUNDATION' spaced caps, matched to the mock's sage/blush palette and the foundation's remembrance theme. Hand-matted locally; QA clean on navy/mid-tone, footprints clean on cream; cream lettering is low-contrast on pure cream by design (factory per-surface variant handles the nav, as on prior builds).",
+   "donation route: no verified donation link exists — the booking/contact section is framed as 'Give & Get Involved' enquiries only; no donation URL, payment claim, or donate button target is invented.",
+   "reviews: none verified — rating/reviewCount/reviews left null, no reviews section ships.",
+   "social: no foundation Facebook page URL verified (the ask travelled via AskMidland / a share post) — social left null rather than guessed.",
+   "model3d: 'teddy-bear' is the closest library match for an infant/family remembrance nonprofit (family/childcare trade) — a loose trade match, checker warning expected, as on StarAngel Babies / Mystica Light precedents; particles explicitly true.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded.",
+   "image count: 7 distinct generated images reused across hero/services/gallery/story slots (14 instances) — recorded honestly. Generated images are concept photos (alt text says so), not presented as the foundation's real photos.",
+   "nav: logo.withName=false — the created logo's own lettering carries the full business name ('Tiny Footprints / REMEMBRANCE FOUNDATION'), the Orange Twins exception form of the nav rule; with the name ALSO set in text beside it, the long name overflowed the 390px mobile nav in the first local verify screenshot. Logo-only nav verified clean at 390px after the change."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Nunito",
+    "display": "Fraunces"
+   },
+   "dec1Checks": "(a) BRANDING — no published brand typeface exists (packet: no logo/branding found); a soft warm serif + gentle rounded sans fits a remembrance foundation's tender, credible tone. (b) READABILITY — Fraunces headings + Nunito body are clean and highly legible; no script/display face in page text (script character lives only in the created logo artwork).",
+   "identified": "No published branding found — no logo, website, or brand typeface exists for the foundation.",
+   "why": "Fraunces/Nunito/Newsreader is distinct from Mystica Light, StarAngel Babies (Cormorant Garamond/Nunito) display face and Kenton Wright (Playfair Display/Manrope) pairings in the review set."
+  }
+ },
+ "about": "Tiny Footprints Remembrance Foundation is a Midland, Michigan nonprofit founded by Katie Ouillette-Harrington to increase awareness of miscarriage, neonatal and infant loss, and to support grieving families and families with babies in the NICU throughout Michigan's Great Lakes Bay Region. It began with Katie and Steve Harrington's own loss: in May 2023 they lost one of their twin babies, Piper, in utero at 31 weeks. Piper's twin, Juniper, was delivered ten days later and spent 29 days in the NICU. Formalized as a nonprofit in 2025, the foundation turns that story into support for other families — funding Covenant's NICU, Covenant's Noah's Footprints bereavement program, and free care kits for mothers going through miscarriages.",
+ "address": null,
+ "announcement": {
+  "hours": "Supporting Grieving & NICU Families — Great Lakes Bay Region",
+  "mobilePill": "Midland, MI · Est. 2025",
+  "showAddress": false
+ },
+ "booking": {
+  "cardSubtitle": "Midland, MI · Call (989) 313-1544",
+  "cardTitle": "Give, Volunteer Or Reach Out",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "How would you like to help or connect?",
+   "placeholder": "Donate, sponsor, volunteer, join the 5K, request support…"
+  },
+  "eyebrow": "Donations, Sponsors & Family Support",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Your story, your family, your dates…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Call or send a request — donations, sponsorships, volunteering, 5K questions and support for your family all start with a conversation with Katie.",
+  "title": [
+   "Talk To",
+   "The Foundation"
+  ]
+ },
+ "businessName": "Tiny Footprints Remembrance Foundation",
+ "ctaBand": {
+  "bookLabel": "Get Involved ↓",
+  "callLabel": "See The 5K & Programs",
+  "kicker": "Covenant NICU · Noah's Footprints · Free Care Kits · Annual Remembrance 5K",
+  "title": [
+   "No Family Walks",
+   "*This Alone*"
+  ]
+ },
+ "ctaText": "See The 5K & Programs",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Nunito",
+  "display": "Fraunces"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Midland, MI · Great Lakes Bay Region · Est. 2025",
+  "title": "Tiny Footprints Remembrance Foundation."
+ },
+ "gallery": {
+  "eyebrow": "IN MIDLAND, MICHIGAN",
+  "images": [
+   {
+    "alt": "Walkers in sage shirts on an autumn rail trail at a remembrance walk, memorial footprints on a fence — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-hero.jpg"
+   },
+   {
+    "alt": "A newborn resting in a NICU incubator under a pink knitted blanket, a caregiver's hands nearby — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-service-nicu.jpg"
+   },
+   {
+    "alt": "Hands packing a care kit box with a blanket, candle and baby socks — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-service-carekits.jpg"
+   },
+   {
+    "alt": "A bereavement memory box with a tiny footprint keepsake and candle — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-service-bereavement.jpg"
+   },
+   {
+    "alt": "A gentle support circle in a bright community room — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-service-support.jpg"
+   },
+   {
+    "alt": "A charity 5K finish area with volunteers, a raffle table and face painting — concept photo",
+    "src": "generated/tiny-footprints-remembrance-foundation-service-5k.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Pregnancy & Infant Loss Support in Midland, Michigan",
+ "hero": {
+  "background": {
+   "desktop": "generated/tiny-footprints-remembrance-foundation-hero.jpg",
+   "mobile": "generated/tiny-footprints-remembrance-foundation-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Midland, Michigan · Great Lakes Bay Region · Nonprofit Est. 2025",
+  "headline": [
+   "Support For Families",
+   "*Who Lose A Baby*"
+  ],
+  "primaryCta": {
+   "label": "See The 5K & Programs",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Get Involved",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Tickets for the next Tiny Footprints Remembrance 5K, Oct 9, 2027",
+    "value": "$30"
+   },
+   {
+    "label": "Days survivor twin Juniper spent in the NICU — the story behind the foundation",
+    "value": "29 Days"
+   },
+   {
+    "label": "The foundation was formalized as a nonprofit",
+    "value": "Est. 2025"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Annual Remembrance 5K",
+   "time": "Every October in Midland, MI — next: Sat Oct 9, 2027"
+  },
+  {
+   "days": "5K Race Day",
+   "time": "Registration begins 9 AM — Pere Marquette Rail Trail, Midland"
+  },
+  {
+   "days": "Family Support",
+   "time": "By request — call (989) 313-1544"
+  },
+  {
+   "days": "Care Kits",
+   "time": "Free of charge for mothers going through miscarriage"
+  },
+  {
+   "days": "Location",
+   "time": "Midland, MI — Michigan's Great Lakes Bay Region"
+  },
+  {
+   "days": "Phone",
+   "time": "(989) 313-1544"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerName": "Katie Ouillette-Harrington",
+  "notes": "FRESH-IMMEDIATE (Master Tracker row 720). Facebook post Dec 29, 2026 9:34 AM EST (share by Christiana Maria of Katie's AskMidland ask): ISO a skilled website developer for Tiny Footprints Remembrance Foundation; nonprofit/informational site with donation/event pages wanted. Post+20 min passed. NOT SENT by this build run — build+publish+verify only per task instruction; send a later run with a fresh empty-thread check, nationwide direct framing, $450 in message 1.",
+  "platform": "Facebook",
+  "postDate": "2026-12-29",
+  "sourcePostUrl": "https://www.facebook.com/christiana.guerrero.14/posts/pfbid0RcHkfT8aJqVwH6MgUn8AbEqLyjFJaYddVj1kxADjuuJAzq51LwMbGKgdDtcWeeKUl",
+  "sourceUrl": "https://www.facebook.com/christiana.guerrero.14/posts/pfbid0RcHkfT8aJqVwH6MgUn8AbEqLyjFJaYddVj1kxADjuuJAzq51LwMbGKgdDtcWeeKUl"
+ },
+ "logo": {
+  "alt": "Tiny Footprints Remembrance Foundation",
+  "src": "generated/tiny-footprints-remembrance-foundation-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Midland, MI",
+  "zoom": 12
+ },
+ "model3d": "teddy-bear",
+ "model3dTrade": "family",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "5K & Programs",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Get Involved",
+  "target": "schedule"
+ },
+ "phone": "(989) 313-1544",
+ "press": null,
+ "process": {
+  "eyebrow": "Piper & Juniper's Story",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Founded by Katie Ouillette-Harrington, a loss mom herself",
+   "Proceeds support Covenant's NICU in the Great Lakes Bay Region",
+   "Mementos for grieving parents through Noah's Footprints",
+   "Care kits given free to mothers going through miscarriage"
+  ],
+  "promisesTitle": "Why Families Trust Tiny Footprints",
+  "steps": [
+   {
+    "body": "In May 2023, Katie and Steve Harrington lost one of their twin babies, Piper, in utero at 31 weeks, after constant monitoring and bed rest.",
+    "icon": "heart",
+    "title": "Piper, Lost At 31 Weeks"
+   },
+   {
+    "body": "Piper's twin, Juniper, was delivered ten days later and spent 29 days in the NICU — days that showed the family exactly what NICU families need.",
+    "icon": "sun",
+    "title": "Juniper, 29 Days In The NICU"
+   },
+   {
+    "body": "The annual Tiny Footprints Remembrance 5K Run/Walk in Midland grew from that story, and in 2025 the work was formalized as the Tiny Footprints Remembrance Foundation.",
+    "icon": "sparkles",
+    "title": "A Foundation, Formalized In 2025"
+   },
+   {
+    "body": "Every dollar raised supports Covenant's NICU, mementos for grieving parents through Noah's Footprints, and free care kits for mothers going through miscarriages.",
+    "icon": "gift",
+    "title": "Proceeds That Comfort Families"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The foundation's signature event — an annual October run/walk on Midland's Pere Marquette Rail Trail, walking in memory of babies gone too soon. Next edition: Saturday, October 9, 2027 — tickets $30, registration begins 9 AM race day, with food trucks, a raffle, complimentary face painting and glitter tattoos.",
+   "icon": "heart",
+   "image": "generated/tiny-footprints-remembrance-foundation-service-5k.jpg",
+   "name": "Remembrance 5K Run/Walk — $30"
+  },
+  {
+   "blurb": "Proceeds from the 5K and the foundation's fundraising go to Covenant's NICU, providing supplies for the unit that cares for the region's smallest babies — including families living the 29 days Katie's family lived.",
+   "icon": "shield-check",
+   "image": "generated/tiny-footprints-remembrance-foundation-service-nicu.jpg",
+   "name": "Covenant NICU Support"
+  },
+  {
+   "blurb": "Support for Covenant's bereavement program, Noah's Footprints, which creates mementos for grieving parents and helps families hold onto something tangible of their baby.",
+   "icon": "gift",
+   "image": "generated/tiny-footprints-remembrance-foundation-service-bereavement.jpg",
+   "name": "Noah's Footprints Bereavement"
+  },
+  {
+   "blurb": "Care kits created by the foundation and given free of charge to support mothers going through miscarriages — practical comfort at the hardest moment, no cost and no questions.",
+   "icon": "sparkles",
+   "image": "generated/tiny-footprints-remembrance-foundation-service-carekits.jpg",
+   "name": "Free Miscarriage Care Kits"
+  },
+  {
+   "blurb": "Support for grieving families and families with babies in the NICU throughout Michigan's Great Lakes Bay Region, and awareness of miscarriage, neonatal and infant loss — so no family feels invisible in it.",
+   "icon": "user-group",
+   "image": "generated/tiny-footprints-remembrance-foundation-service-support.jpg",
+   "name": "Family Support & Awareness"
+  },
+  {
+   "blurb": "An informational home for the foundation's mission, the annual 5K, donations and events — the pages Katie asked for, so families, sponsors and volunteers can find everything in one place.",
+   "icon": "calendar",
+   "image": "generated/tiny-footprints-remembrance-foundation-hero.jpg",
+   "name": "Donations & Events"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "The 5K · Covenant NICU · Bereavement · Care Kits",
+  "featuredLabel": "See This →",
+  "text": "An annual remembrance 5K in Midland, support for Covenant's NICU and its Noah's Footprints bereavement program, and free care kits for mothers — all from one family's story.",
+  "title": "How The Foundation Helps."
+ },
+ "slug": "tiny-footprints-remembrance-foundation",
+ "social": null,
+ "theme": {
+  "dark": "#1B2A24",
+  "primary": "#5F7263"
+ },
+ "town": "Midland, Michigan",
+ "trade": "Pregnancy & infant loss support nonprofit",
+ "vibe": "soft-luxe"
+}
