@@ -1,0 +1,348 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-30T14:52-05:00",
+    "stage": "FRESH-IMMEDIATE build (Master Tracker row 738, Hunt Run 765): research packet pre-saved Dec 30; no real logo found in packet or genuine public search this run (khalani.network is an unrelated business, excluded) \u2014 Step 3 created logo; 8 hyper-real generated images realism-inspected PASS; heroes desktop+mobile large-subject PASS. NO SEND \u2014 Dec 30 Facebook message-request limit hard stop in force; build+publish+verify only."
+   }
+  ],
+  "builtFrom": [
+   "Research packet in mock-assets/khalanis-kitchen/research-packet.md (EatHere profile, business's own Jotform catering form, FindGlocal listing, live domain check Dec 30 2026).",
+   "Facebook direct ask Dec 30, 2026 by Khalani's Kitchen, LLC: 'Looking for an experienced website designer/developer to build a new website for Khalani's Kitchen!' (proof link in lead)."
+  ],
+  "colors": {
+   "primary": "#7C2128",
+   "dark": "#1F0E0C",
+   "source": "No published brand colours verified \u2014 palette is a design match drawn from the business's soul-food imagery world (deep burgundy, warm amber/gold, dark brown) and the created gold logo; recorded as a design match, not a sampled hex."
+  },
+  "fieldGaps": [
+   "phone: NOT found / not verified in the packet or public sources \u2014 left null. Never invented.",
+   "email: NOT found / not verified \u2014 left null.",
+   "zip: pickup address is 8329 N Michigan Rd, Indianapolis, IN \u2014 zip NOT verified, not invented; address and map carry no zip.",
+   "hours: no structured hours published \u2014 cooks weekends by preorder only, some weekends one day or closed. JSON carries descriptive weekend-preorder rows only. Never invented.",
+   "logo: Step 3 \u2014 created because none exists in findable form: no real logo found in the packet or a genuine public search this run (the khalani.network brand page is an unrelated decentralized-clearing business, excluded). Created mark: 'Khalani's Kitchen' in cream/antique-gold script + spaced serif caps with a gold chef-hat/steam motif, spelling verified in the raw generation, matched to the mock's burgundy/gold soul-food palette. Hand-matted locally (Round 2 recipe); QA composites clean on white/navy/mid-tone/cream, no box/halo/fringe.",
+   "has-website framing: khalaniskitchen.com is LIVE (orders run through it, checked Dec 30) \u2014 the poster asks to build a NEW website, so this mock uses honest new-site/redesign framing, never no-website framing.",
+   "reviews: none verified \u2014 rating/reviewCount/reviews left null.",
+   "Canva finish: assets finished locally with PIL \u2014 the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video \u2014 still-image heroes ship; gap recorded (food business, motion would suit).",
+   "image count: 8 distinct generated images reused across hero/services/gallery/story slots (14 instances) \u2014 recorded honestly. Generated images are concept photos (alt text says so), not presented as the business's real photos."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Jost",
+    "display": "DM Serif Display"
+   },
+   "dec1Checks": "(a) BRANDING \u2014 no published brand typeface found for Khalani's Kitchen; a classic warm serif display fits a premium soul-food ghost kitchen and pairs with the created gold script logo (script lives only inside the logo artwork). (b) READABILITY \u2014 DM Serif Display headings + Jost body are clean and highly legible; no script/display face in page text.",
+   "identified": "No published brand typeface found \u2014 no usable logo or brand sheet was findable this run.",
+   "why": "DM Serif Display / Jost / Newsreader is distinct from recent food builds (Fraunces-led Tasties/Tiny Footprints, Playfair-led Kenton Wright) and matches an upscale, warm soul-food brand."
+  }
+ },
+ "about": "Khalani's Kitchen, LLC is an Indianapolis ghost kitchen run by Khalani Armstrong, who has been selling food since she was 14 and opened the kitchen in May 2024 while studying hospitality at Purdue. There is no dining room and no storefront \u2014 she cooks weekends out of The Cooking Station, a shared commercial kitchen on North Michigan Road, sells by preorder, and closes when the plates run out. The weekend menu drops early in the week on Instagram, and pickup happens at The Cooking Station during a set window posted with each menu.",
+ "address": "8329 N Michigan Rd, Indianapolis, IN",
+ "announcement": {
+  "hours": "Weekend Preorders \u00b7 Pickup At The Cooking Station",
+  "mobilePill": "Indianapolis, IN \u00b7 Weekend Preorders",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Indianapolis, IN \u00b7 Pickup At The Cooking Station",
+  "cardTitle": "Ask About Preorders & Catering",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What are you interested in?",
+   "placeholder": "A weekend preorder, catering, the e-book\u2026"
+  },
+  "eyebrow": "Preorders, Catering & Questions",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Your date, your party size, the dishes you have in mind\u2026"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Weekend menus drop on Instagram early in the week \u2014 preorder before plates run out. For catering, send a request and Khalani's Kitchen will quote your menu.",
+  "title": [
+   "Talk To",
+   "The Kitchen"
+  ]
+ },
+ "businessName": "Khalani's Kitchen, LLC",
+ "ctaBand": {
+  "bookLabel": "Ask About Catering \u2193",
+  "callLabel": "See The Menu",
+  "kicker": "Jumbo Wing Dinners \u00b7 Lamb Chop Cajun Alfredo \u00b7 Weekend Preorders \u00b7 Catering",
+  "title": [
+   "Indianapolis' Weekend",
+   "*Preorder Kitchen*"
+  ]
+ },
+ "ctaText": "See The Menu",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": null,
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Jost",
+  "display": "DM Serif Display"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Ask About Catering",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Ghost Kitchen \u00b7 The Cooking Station \u00b7 Indianapolis, IN",
+  "title": "Khalani's Kitchen."
+ },
+ "gallery": {
+  "eyebrow": "FROM THE KITCHEN",
+  "images": [
+   {
+    "alt": "The jumbo wing dinner \u2014 eight wings, baked mac and cheese and candied yams \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-hero.jpg"
+   },
+   {
+    "alt": "Lamb chop Cajun Alfredo with garlic bread \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-service-lamb.jpg"
+   },
+   {
+    "alt": "Spicy garlic beef noodles \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-service-noodles.jpg"
+   },
+   {
+    "alt": "Iced cinnamon bread egg rolls with blue raspberry lemonade \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-service-dessert.jpg"
+   },
+   {
+    "alt": "A catered soul-food buffet with chafing dishes \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-service-catering.jpg"
+   },
+   {
+    "alt": "Plating weekend preorder dinners in the kitchen \u2014 concept photo",
+    "src": "generated/khalanis-kitchen-photo-kitchen.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Weekend Soul-Food Preorders & Catering in Indianapolis, Indiana",
+ "hero": {
+  "background": {
+   "desktop": "generated/khalanis-kitchen-hero.jpg",
+   "mobile": "generated/khalanis-kitchen-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Indianapolis, Indiana \u00b7 Ghost Kitchen \u00b7 Weekend Preorders",
+  "headline": [
+   "Weekend Plates,",
+   "*Gone When They're Gone*"
+  ],
+  "primaryCta": {
+   "label": "See The Menu",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Ask About Catering",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Instagram followers following the weekly menu drops",
+    "value": "~240K"
+   },
+   {
+    "label": "Minimum for catering orders",
+    "value": "$500"
+   },
+   {
+    "label": "Cooking and selling plates since age 14",
+    "value": "Since 14"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Weekend Menu Drop",
+   "time": "Early in the week on Instagram \u2014 @khalaniskitchen"
+  },
+  {
+   "days": "Preorders",
+   "time": "Open every weekend for preorders \u2014 order before plates run out"
+  },
+  {
+   "days": "Pickup",
+   "time": "The Cooking Station, 8329 N Michigan Rd \u2014 set window posted with each menu"
+  },
+  {
+   "days": "Some Weekends",
+   "time": "One day only, or closed entirely \u2014 watch Instagram for the week's plan"
+  },
+  {
+   "days": "Catering",
+   "time": "By inquiry \u2014 $500 minimum, from about $20 per person"
+  },
+  {
+   "days": "Location",
+   "time": "8329 N Michigan Rd, Indianapolis, IN"
+  }
+ ],
+ "lead": {
+  "askQuote": "Looking for an experienced website designer/developer to build a new website for Khalani's Kitchen!",
+  "askType": "direct",
+  "askerName": "Khalani's Kitchen, LLC",
+  "notes": "FRESH-IMMEDIATE (Master Tracker row 738, Hunt Run 765). Facebook direct ask Dec 30, 2026, ~47 min old at hunt, 49 comments. Has-website / new-site ask: khalaniskitchen.com is live and orders run through it; poster asks to build a NEW website \u2014 honest new-site/redesign framing. Post+20 min passed. NOT SENT by this build run \u2014 Dec 30 Facebook message-request limit hard stop; send a later run after a fresh empty-thread check when the limit clears.",
+  "platform": "Facebook",
+  "postDate": "2026-12-30",
+  "sourcePostUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UM5dE9FpZh9cKCjtSXzWFs3ppazXZ3P8WYgkWEuLqoyCZMHcZ9CZupDqXWyTv6Axl&id=61579411685243",
+  "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UM5dE9FpZh9cKCjtSXzWFs3ppazXZ3P8WYgkWEuLqoyCZMHcZ9CZupDqXWyTv6Axl&id=61579411685243"
+ },
+ "logo": {
+  "alt": "Khalani's Kitchen",
+  "src": "generated/khalanis-kitchen-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "8329 N Michigan Rd, Indianapolis, IN",
+  "zoom": 14
+ },
+ "model3d": "fried-chicken",
+ "model3dTrade": "food/restaurant \u2014 soul food, chicken",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Menu & Catering",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Ask About Catering",
+  "target": "schedule"
+ },
+ "phone": null,
+ "press": null,
+ "process": {
+  "eyebrow": "How Khalani's Kitchen Works",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Selling food since she was 14",
+   "Opened May 2024 while studying hospitality at Purdue",
+   "Weekend menu drops on Instagram early each week",
+   "Pickup at The Cooking Station on North Michigan Road"
+  ],
+  "promisesTitle": "Why Indianapolis Orders",
+  "steps": [
+   {
+    "body": "Khalani Armstrong started selling food at 14, helping her mother cook plates for the neighborhood \u2014 and opened Khalani's Kitchen in May 2024 while studying hospitality at Purdue.",
+    "icon": "heart",
+    "title": "Cooking Since 14"
+   },
+   {
+    "body": "Each weekend's menu drops early in the week on Instagram at @khalaniskitchen. Watch for it, pick your plates, and preorder before they sell out.",
+    "icon": "calendar",
+    "title": "Menu Drops On Instagram"
+   },
+   {
+    "body": "Everything is cooked to preorder out of The Cooking Station, a shared commercial kitchen \u2014 no dining room, no storefront, just plates made for pickup.",
+    "icon": "fire",
+    "title": "Cooked Fresh, To Order"
+   },
+   {
+    "body": "Pick up at The Cooking Station, 8329 N Michigan Rd, during the set window posted with each menu. When the plates run out, the kitchen closes.",
+    "icon": "map-pin",
+    "title": "Pickup On Michigan Road"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [],
+ "reviewsSource": null,
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "The signature plate: eight wings with baked mac and cheese and candied yams. Sauces rotate \u2014 Sticky Heat, Garlic Parmesan, Honey Jerk and Garlic Lemon Pepper.",
+   "icon": "fire",
+   "image": "generated/khalanis-kitchen-service-wings.jpg",
+   "name": "Jumbo Wing Dinner"
+  },
+  {
+   "blurb": "The best seller: lamb chops over Cajun Alfredo, served with garlic bread.",
+   "icon": "star",
+   "image": "generated/khalanis-kitchen-service-lamb.jpg",
+   "name": "Lamb Chop Cajun Alfredo"
+  },
+  {
+   "blurb": "Spicy garlic beef noodles \u2014 one of the rotating weekend plates announced with each menu drop on Instagram.",
+   "icon": "fire",
+   "image": "generated/khalanis-kitchen-service-noodles.jpg",
+   "name": "Spicy Garlic Beef Noodles"
+  },
+  {
+   "blurb": "Khalani's Kitchen cooks weekends and sells by preorder. The menu drops early in the week on Instagram, and pickup is at The Cooking Station during the window posted with each menu \u2014 order before plates run out.",
+   "icon": "calendar",
+   "image": "generated/khalanis-kitchen-service-preorder.jpg",
+   "name": "Weekend Preorders & Pickup"
+  },
+  {
+   "blurb": "Catering begins around $20 per person with a $500 minimum. Pickup is complimentary; delivery starts at $50 within Indianapolis. A date is secured once the quote is accepted and the 30% non-refundable deposit is in, with the balance due in full two weeks before the event.",
+   "icon": "user-group",
+   "image": "generated/khalanis-kitchen-service-catering.jpg",
+   "name": "Catering \u2014 From $20/Person"
+  },
+  {
+   "blurb": "Finish with iced cinnamon bread egg rolls and a blue raspberry lemonade \u2014 plus Khalani's e-book on how she built her food business.",
+   "icon": "cake",
+   "image": "generated/khalanis-kitchen-service-dessert.jpg",
+   "name": "Sweets, Lemonade & The E-Book"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Wing Dinners \u00b7 Alfredo \u00b7 Noodles \u00b7 Catering",
+  "featuredLabel": "See This \u2192",
+  "text": "Weekend preorder plates and full catering from an Indianapolis ghost kitchen \u2014 with the signature dishes and the catering terms up front.",
+  "title": "The Menu."
+ },
+ "slug": "khalanis-kitchen",
+ "social": {
+  "facebook": null,
+  "instagram": "https://www.instagram.com/khalaniskitchen/"
+ },
+ "theme": {
+  "dark": "#1F0E0C",
+  "primary": "#7C2128"
+ },
+ "town": "Indianapolis, Indiana",
+ "trade": "Ghost kitchen \u2014 weekend soul-food preorders & catering",
+ "vibe": "editorial"
+}
