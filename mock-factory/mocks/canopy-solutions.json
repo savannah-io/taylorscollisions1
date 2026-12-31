@@ -24,7 +24,8 @@
    "reviews: the four testimonials are the business's own published testimonials from its website, verbatim, with the reviewers' names; no star ratings were published with them, so no ratings are shown and rating/reviewCount stay null.",
    "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
    "motion: no hero video — still-image heroes ship; gap recorded (tree service, motion would suit).",
-   "image count: 11 distinct generated images reused across hero/services/gallery/story slots (16 instances) — recorded honestly. Generated images are concept photos (alt text says so), not presented as the business's real photos."
+   "image count: 11 distinct generated images reused across hero/services/gallery/story slots (14 instances) — recorded honestly. Generated images are concept photos (alt text says so), not presented as the business's real photos.",
+   "services layout: the factory grid renders exactly 6 service cards, so the business's 8 published services are grouped into 6 cards — Brush Removal & Debris Hauling carries Firewood Cutting & Wood Processing in its blurb, and Lot & Land Clearing carries Property Line Clearing & Fence Row Cleanup in its name and blurb. All 8 published services appear on the page; nothing dropped, nothing invented."
   ],
   "fonts": {
    "chosen": {
@@ -118,12 +119,12 @@
     "src": "generated/canopy-solutions-service-stump.jpg"
    },
    {
-    "alt": "Brush chipping and debris hauling — concept photo",
-    "src": "generated/canopy-solutions-service-brush.jpg"
-   },
-   {
     "alt": "Fence row clearing with a skid steer — concept photo",
     "src": "generated/canopy-solutions-service-fencerow.jpg"
+   },
+   {
+    "alt": "Stacked firewood and a splitting stump in autumn — concept photo",
+    "src": "generated/canopy-solutions-service-firewood.jpg"
    },
    {
     "alt": "The crew's rigging gear, ropes and saws laid out on the tailgate — concept photo",
@@ -330,28 +331,16 @@
    "name": "Stump Grinding"
   },
   {
-   "blurb": "Property overrun with brush, fallen limbs, vines, or storm leftovers gets cleaned out fast — everything hauled away, the area left neat, accessible, and safe.",
+   "blurb": "Property overrun with brush, fallen limbs, vines, or storm leftovers gets cleaned out fast and hauled away. Felled trees can also be cut, bucked, and stacked as firewood — for your fireplace, woodworking projects, or clearing a large volume of timber.",
    "icon": "truck",
    "image": "generated/canopy-solutions-service-brush.jpg",
-   "name": "Brush Removal & Debris Hauling"
+   "name": "Brush Removal, Debris Hauling & Firewood"
   },
   {
-   "blurb": "Felled trees repurposed: cutting, bucking, and stacking for fireplace wood, woodworking projects, or clearing a large volume of timber.",
-   "icon": "fire",
-   "image": "generated/canopy-solutions-service-firewood.jpg",
-   "name": "Firewood Cutting & Wood Processing"
-  },
-  {
-   "blurb": "Trees and brush cleared off fences, property lines, driveways, and access roads — restoring boundaries, improving visibility, and preventing future overgrowth.",
-   "icon": "map-pin",
-   "image": "generated/canopy-solutions-service-fencerow.jpg",
-   "name": "Property Line Clearing & Fence Row Cleanup"
-  },
-  {
-   "blurb": "From single-lot cleanups to multi-acre clearing — brush, invasive species, problem trees, and overgrowth removed for new builds, fence lines, pasture expansion, and commercial sites, left clean and ready for your next step.",
+   "blurb": "From single-lot cleanups to multi-acre clearing — brush, invasive species, problem trees, and overgrowth removed for new builds, pasture expansion, and commercial sites. Includes property line clearing and fence row cleanup: boundaries restored, visibility improved, overgrowth kept back.",
    "icon": "sun",
    "image": "generated/canopy-solutions-service-landclearing.jpg",
-   "name": "Lot & Land Clearing"
+   "name": "Lot, Land & Property Line Clearing"
   }
  ],
  "servicesSection": {
