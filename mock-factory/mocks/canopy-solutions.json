@@ -1,0 +1,376 @@
+{
+ "$schema": "../schema/site-schema.json",
+ "_meta": {
+  "buildLog": [
+   {
+    "at": "2026-12-30T20:52-05:00",
+    "stage": "FRESH-IMMEDIATE build (Master Tracker row 747, Hunt Run 772): research packet pre-saved Dec 30; real logo pulled from the business's own Wix site and hand-matted locally; 11 hyper-real generated images realism-inspected PASS; heroes desktop+mobile large-subject PASS. NO SEND — Dec 30 Facebook message-request limit hard stop in force; build+publish+verify only."
+   }
+  ],
+  "builtFrom": [
+   "Research packet in mock-assets/canopy-solutions/research-packet.md (business's own Wix site canopysolutions.info, checked Dec 30 2026).",
+   "Facebook direct ask Dec 30, 2026 by Holden Stewart (proof link in lead)."
+  ],
+  "colors": {
+   "primary": "#3E5A34",
+   "dark": "#1E2B1A",
+   "source": "Sampled from the business's real logo on its own Wix site: deep forest green carried as the site's primary working colour with the logo's bark brown and leaf gold as accents in the artwork; green is a design match to the logo's canopy palette, recorded honestly — the logo itself is brown/gold on cream."
+  },
+  "fieldGaps": [
+   "address: no street address published — address field carries the published service area line only; map query is the Southwest Missouri locality, never invented.",
+   "hours: no regular hours published — 24/7 emergency response only. JSON carries descriptive rows only (Emergency line + service area + free estimates). Never invented.",
+   "logo: Step 1 — the business's REAL logo, pulled from its own Wix site (Canopy Solutions Logo 2), hand-matted locally off its cream ground (Round 2 recipe: distance-from-cream alpha ramp, speckle floor, component cleanup); QA composites clean on white/navy/mid-tone/cream, junction zoom clean, full 'CANOPY SOLUTIONS L.L.C.' lettering intact.",
+   "has-website framing: canopysolutions.info (Wix) is LIVE — this mock uses honest redesign framing, never no-website framing.",
+   "reviews: the four testimonials are the business's own published testimonials from its website, verbatim, with the reviewers' names; no star ratings were published with them, so no ratings are shown and rating/reviewCount stay null.",
+   "Canva finish: assets finished locally with PIL — the Canva connector cannot upload local files; same standing connector gap as prior builds.",
+   "motion: no hero video — still-image heroes ship; gap recorded (tree service, motion would suit).",
+   "image count: 11 distinct generated images reused across hero/services/gallery/story slots (16 instances) — recorded honestly. Generated images are concept photos (alt text says so), not presented as the business's real photos."
+  ],
+  "fonts": {
+   "chosen": {
+    "accent": "Newsreader",
+    "body": "Barlow",
+    "display": "Oswald"
+   },
+   "dec1Checks": "(a) BRANDING — the business's logo lettering is a classic brown serif caps wordmark; Oswald's tall strong caps echo a working-trades wordmark without copying the serif, and the serif character itself lives in the real logo artwork. (b) READABILITY — Oswald headings + Barlow body are clean and highly legible; no script/display face in page text.",
+   "identified": "Logo lettering: classic serif caps (brown) with gold leaf motif on cream — from the real logo on canopysolutions.info. No other published brand typeface found.",
+   "why": "Oswald / Barlow / Newsreader is distinct from recent builds (DM Serif Display/Jost Khalani, Fraunces Tiny Footprints, Bebas-led Taylor's) and fits a rugged veteran-owned tree service."
+  }
+ },
+ "about": "Canopy Solutions LLC is a veteran-owned tree service in Southwest Missouri, run by Holden Stewart. From routine trimming to urgent storm cleanup, the crew shows up on time, works safely, and treats every property like its own — licensed, bonded, and insured, with proof available on request. The company's mission is to honor God through the work of its hands and serve customers with integrity, from hazardous removals near a house to careful shaping of healthy trees across Carthage, Joplin, Webb City, Oronogo, and Carl Junction.",
+ "address": "Southwest Missouri — Carthage · Joplin · Webb City · Oronogo · Carl Junction",
+ "announcement": {
+  "hours": "24/7 Emergency Storm Response · (479) 541-9707",
+  "mobilePill": "Southwest Missouri · 24/7 Emergency Response",
+  "showAddress": true
+ },
+ "booking": {
+  "cardSubtitle": "Southwest Missouri · Carthage, Joplin, Webb City, Oronogo & Carl Junction",
+  "cardTitle": "Request A Free Estimate",
+  "closedDays": [],
+  "closedNote": null,
+  "extraField": {
+   "label": "What do you need done?",
+   "placeholder": "Tree removal, trimming, storm cleanup, stump grinding…"
+  },
+  "eyebrow": "Free Estimates & Questions",
+  "footnote": null,
+  "notesField": {
+   "label": "Anything else we should know?",
+   "placeholder": "Tree location, size, anything it is leaning toward…"
+  },
+  "slots": null,
+  "submitLabel": "Send Request",
+  "text": "Have a question about a tree, or need a free estimate? Call, email, or send a request — for storm damage, Canopy Solutions responds around the clock, with a guaranteed 24-hour response when a tree has broken through your home.",
+  "title": [
+   "Get A",
+   "Free Quote"
+  ]
+ },
+ "businessName": "Canopy Solutions",
+ "ctaBand": {
+  "bookLabel": "Get A Free Quote ↓",
+  "callLabel": "Call (479) 541-9707",
+  "kicker": "Tree Removal · Trimming · 24/7 Storm Cleanup · Stump Grinding · Land Clearing",
+  "title": [
+   "Safe, Honest, Reliable",
+   "*Tree Care*"
+  ]
+ },
+ "ctaText": "Get A Free Quote",
+ "effects": {
+  "cursor": null,
+  "cursorHalo": true,
+  "grain": true,
+  "particles": true,
+  "smoothScroll": true,
+  "waves": true
+ },
+ "email": "holden@canopysolutions.info",
+ "fonts": {
+  "accent": "Newsreader",
+  "body": "Barlow",
+  "display": "Oswald"
+ },
+ "footer": {
+  "about": null,
+  "button": {
+   "label": "Get A Free Quote",
+   "target": "schedule"
+  },
+  "extraLink": null,
+  "kicker": "Tree Service · Southwest Missouri · Licensed, Bonded & Insured · Veteran Owned",
+  "title": "Canopy Solutions."
+ },
+ "gallery": {
+  "eyebrow": "ON THE JOB",
+  "images": [
+   {
+    "alt": "Rigged tree removal beside a Missouri home — concept photo",
+    "src": "generated/canopy-solutions-service-removal.jpg"
+   },
+   {
+    "alt": "Crane-assisted storm cleanup off a roof — concept photo",
+    "src": "generated/canopy-solutions-service-storm.jpg"
+   },
+   {
+    "alt": "Stump grinding in a backyard — concept photo",
+    "src": "generated/canopy-solutions-service-stump.jpg"
+   },
+   {
+    "alt": "Brush chipping and debris hauling — concept photo",
+    "src": "generated/canopy-solutions-service-brush.jpg"
+   },
+   {
+    "alt": "Fence row clearing with a skid steer — concept photo",
+    "src": "generated/canopy-solutions-service-fencerow.jpg"
+   },
+   {
+    "alt": "The crew's rigging gear, ropes and saws laid out on the tailgate — concept photo",
+    "src": "generated/canopy-solutions-photo-crew.jpg"
+   }
+  ]
+ },
+ "guarantee": null,
+ "headline": "Tree Removal, Trimming & 24/7 Storm Cleanup in Southwest Missouri",
+ "hero": {
+  "background": {
+   "desktop": "generated/canopy-solutions-hero.jpg",
+   "mobile": "generated/canopy-solutions-hero-mobile.jpg",
+   "video": null,
+   "videoMobile": null
+  },
+  "eyebrow": "Southwest Missouri · Tree Service · Licensed, Bonded & Insured · Veteran Owned",
+  "headline": [
+   "Expert Tree Care.",
+   "*Trusted Locally.*"
+  ],
+  "primaryCta": {
+   "label": "See Services",
+   "target": "services"
+  },
+  "scrollCue": "See More",
+  "secondaryCta": {
+   "label": "Get A Free Quote",
+   "target": "schedule"
+  },
+  "stats": [
+   {
+    "label": "Emergency storm response, around the clock",
+    "value": "24/7"
+   },
+   {
+    "label": "Guaranteed response when a tree breaks through your home",
+    "value": "24 Hr"
+   },
+   {
+    "label": "Licensed, bonded and insured — proof on request",
+    "value": "L·B·I"
+   }
+  ]
+ },
+ "hours": [
+  {
+   "days": "Emergency Storm Response",
+   "time": "24/7 — around the clock, every day"
+  },
+  {
+   "days": "Tree Through Your Home",
+   "time": "Guaranteed 24-hour response"
+  },
+  {
+   "days": "Estimates",
+   "time": "Free — call (479) 541-9707 or email holden@canopysolutions.info"
+  },
+  {
+   "days": "Scheduling",
+   "time": "Most standard removals and trimming scheduled within a few days to a week"
+  },
+  {
+   "days": "Service Area",
+   "time": "Southwest Missouri — Carthage, Joplin, Webb City, Oronogo, Carl Junction, and parts of KS / OK / AR"
+  }
+ ],
+ "lead": {
+  "askQuote": null,
+  "askType": "direct",
+  "askerName": "Holden Stewart",
+  "notes": "FRESH-IMMEDIATE (Master Tracker row 747, Hunt Run 772). Facebook direct ask Dec 30, 2026, 3:54 PM EST, 26 comments, unresolved, sellers only. Has-website / redesign: existing Wix site canopysolutions.info is live — honest redesign framing. Post+20 min passed. NOT SENT by this build run — Dec 30 Facebook message-request limit hard stop; do not attempt send today.",
+  "platform": "Facebook",
+  "postDate": "2026-12-30",
+  "sourcePostUrl": "https://www.facebook.com/holden.stewart.2025/posts/pfbid0JFVn6fGS5aXF1fxGYRxDHfLv4wUiWmB2J6NY6Vd1wQhFKbvQw8pi8uggv69WviYrl",
+  "sourceUrl": "https://www.facebook.com/holden.stewart.2025/posts/pfbid0JFVn6fGS5aXF1fxGYRxDHfLv4wUiWmB2J6NY6Vd1wQhFKbvQw8pi8uggv69WviYrl"
+ },
+ "logo": {
+  "alt": "Canopy Solutions",
+  "src": "generated/canopy-solutions-logo.png",
+  "withName": false
+ },
+ "map": {
+  "query": "Southwest Missouri",
+  "zoom": 8
+ },
+ "model3d": "chainsaw",
+ "model3dTrade": "home/tree service, arborist",
+ "nav": [
+  {
+   "label": "Home",
+   "target": "top"
+  },
+  {
+   "label": "Services",
+   "target": "services"
+  },
+  {
+   "label": "Gallery",
+   "target": "gallery"
+  },
+  {
+   "label": "Reviews",
+   "target": "reviews"
+  },
+  {
+   "label": "Contact",
+   "target": "schedule"
+  }
+ ],
+ "navCta": {
+  "label": "Get A Free Quote",
+  "target": "schedule"
+ },
+ "phone": "(479) 541-9707",
+ "press": null,
+ "process": {
+  "eyebrow": "Who We Are",
+  "numbers": [],
+  "numbersTitle": null,
+  "promises": [
+   "Licensed, bonded & insured — proof on request",
+   "Veteran owned and locally rooted",
+   "Controlled rigging near houses, fences and shops",
+   "Lawn protection mats on every job"
+  ],
+  "promisesTitle": "Why Southwest Missouri Calls",
+  "steps": [
+   {
+    "body": "Canopy Solutions is more than a tree service — it is a veteran-owned, locally rooted crew founded on integrity, hard work, and stewardship, serving the same Southwest Missouri communities it lives in.",
+    "icon": "shield-check",
+    "title": "Veteran Owned, Locally Rooted"
+   },
+   {
+    "body": "Our mission is to honor God through the work of our hands, serve our customers with integrity, and set a higher standard for tree care in our community — doing what's right, even when no one's watching.",
+    "icon": "heart",
+    "title": "Work Done With Integrity"
+   },
+   {
+    "body": "Trees near houses, fences, and shops come down with controlled rigging, proper cut sequencing, and professional equipment — and lawn protection mats keep your yard from getting torn up.",
+    "icon": "check-badge",
+    "title": "Safe Around Your Property"
+   },
+   {
+    "body": "From hazardous removals to the careful shaping of healthy trees, the goal is simple: show up, do it right, and leave your property better than we found it.",
+    "icon": "hand-thumb-up",
+    "title": "Better Than We Found It"
+   }
+  ]
+ },
+ "rating": null,
+ "reviewCount": null,
+ "reviews": [
+  {
+   "author": "Christy Callaway",
+   "text": "The guys did a great job cutting down and clearing out some storm trees. They showed up when they said they would, worked quickly, and did it all for a very reasonable price. We would definitely use them again!!"
+  },
+  {
+   "author": "Gavin Mosher",
+   "text": "Had a tree rotten and dead about to fall on our house if you looked at it wrong. Holden Stewart showed up and gave me a great price on getting it dropped! I offered to do all the clean-up and he did exactly what I needed and wanted. This is a stand up guy and I'd trust him around my kids and family any day. If you need a trustworthy reliable guy to cut your trees this is the company!"
+  },
+  {
+   "author": "Steve Head",
+   "text": "I had never used Stewart’s Tree Service until today, (but a competitor). Today they were out to trim some trees and to take two out completely. I am so very, very impressed by his professionalism, excellent work but also the attention to detail, even in the cleanup! I truly did NOT expect my yard (front and back) to look even better than before they arrived! Excellent job - HIGHLY RECOMMEND!!!"
+  },
+  {
+   "author": "Bre Reno",
+   "text": "Holden and his crew are great! They work fast and will leave your yard looking pristine. You can tell they genuinely care about the work they do and won’t just give you a quick fix. I would recommend them to anyone."
+  }
+ ],
+ "reviewsSource": "canopysolutions.info",
+ "sections": [
+  "hero",
+  "ctaBand",
+  "services",
+  "gallery",
+  "process",
+  "reviews",
+  "booking"
+ ],
+ "services": [
+  {
+   "blurb": "Safe, controlled removal of hazardous, dead, or unwanted trees — rigged down in sections near houses, fences, and shops, with the cleanup handled too.",
+   "icon": "fire",
+   "image": "generated/canopy-solutions-service-removal.jpg",
+   "name": "Tree Removal"
+  },
+  {
+   "blurb": "Careful trimming and shaping that keeps healthy trees strong, clear of roofs and lines, and looking their best.",
+   "icon": "scissors",
+   "image": "generated/canopy-solutions-service-trimming.jpg",
+   "name": "Tree Trimming"
+  },
+  {
+   "blurb": "Around-the-clock response to storm damage — with a guaranteed 24-hour response time for any tree that has broken through your home.",
+   "icon": "bolt",
+   "image": "generated/canopy-solutions-service-storm.jpg",
+   "name": "24/7 Emergency Storm Cleanup"
+  },
+  {
+   "blurb": "Stumps ground out fully, so roots stop growing and species that sprout back — willow, poplar, sweetgum, maple — don't return.",
+   "icon": "cog",
+   "image": "generated/canopy-solutions-service-stump.jpg",
+   "name": "Stump Grinding"
+  },
+  {
+   "blurb": "Property overrun with brush, fallen limbs, vines, or storm leftovers gets cleaned out fast — everything hauled away, the area left neat, accessible, and safe.",
+   "icon": "truck",
+   "image": "generated/canopy-solutions-service-brush.jpg",
+   "name": "Brush Removal & Debris Hauling"
+  },
+  {
+   "blurb": "Felled trees repurposed: cutting, bucking, and stacking for fireplace wood, woodworking projects, or clearing a large volume of timber.",
+   "icon": "fire",
+   "image": "generated/canopy-solutions-service-firewood.jpg",
+   "name": "Firewood Cutting & Wood Processing"
+  },
+  {
+   "blurb": "Trees and brush cleared off fences, property lines, driveways, and access roads — restoring boundaries, improving visibility, and preventing future overgrowth.",
+   "icon": "map-pin",
+   "image": "generated/canopy-solutions-service-fencerow.jpg",
+   "name": "Property Line Clearing & Fence Row Cleanup"
+  },
+  {
+   "blurb": "From single-lot cleanups to multi-acre clearing — brush, invasive species, problem trees, and overgrowth removed for new builds, fence lines, pasture expansion, and commercial sites, left clean and ready for your next step.",
+   "icon": "sun",
+   "image": "generated/canopy-solutions-service-landclearing.jpg",
+   "name": "Lot & Land Clearing"
+  }
+ ],
+ "servicesSection": {
+  "button": null,
+  "eyebrow": "Removal · Trimming · Storm Cleanup · Stump Grinding · Clearing",
+  "featuredLabel": "See This →",
+  "text": "Full-service tree care across Southwest Missouri — from a single hazardous tree to multi-acre clearing, done safely and cleaned up completely.",
+  "title": "What We Do."
+ },
+ "slug": "canopy-solutions",
+ "social": {
+  "facebook": null,
+  "instagram": null
+ },
+ "theme": {
+  "dark": "#1E2B1A",
+  "primary": "#3E5A34"
+ },
+ "town": "Southwest Missouri",
+ "trade": "Tree service — removal, trimming, storm cleanup & land clearing",
+ "vibe": "bold"
+}
